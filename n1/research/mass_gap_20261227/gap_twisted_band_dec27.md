@@ -85,7 +85,11 @@ $$
  \tag{1}
 $$
 Indeed the stationary rows have a common exponential bound, start at
-one curvature and have at most two curvatures. On the filled space
+one curvature and have at most two curvatures. A full-period label of
+Stationary §3 can have a bounded value of its Lie coordinate $k(U)$
+without being small. Its recorded radius is $n$, so all terms with
+such a label together cost at most $C_L e^{-c_L n}$ at a smaller rate.
+Every other curvature costs at most $C n^{-2}$. On the filled space
 the new Gram matrix is $1+C_0^*C_0$. Insert its Neumann inverse between
 $(1+C_0)H$ and its adjoint. This also gives (1) with a fixed positive
 exponential rate depending on $L$.
@@ -242,7 +246,7 @@ $$
  \langle\Omega_+|T=\langle\Omega_+|.
  \end{aligned}                                                        \tag{9}
 $$
-For any ordered list of $k$ slots from the excitation algebra of
+For any ordered list $W$ of $k$ coordinate slots from the excitation algebra of
 [Startup (1)](../overlap_adjoint_20261205/overlap_occupied_startup_dec24.md)
 a creation on a column projected by $1-H$ and a removal on a column
 projected by $H$ conjugate under $T^{-1}(\cdot)T$ by $1-X$ and $1+X^*$
@@ -253,13 +257,15 @@ In a matrix element from $\Omega_{+\ominus E}$ to $\Omega_+$,
 the count of creations in $E$ minus removals there must equal four.
 Expand the creations into their $E$ components and complements,
 leaving removals together. Even if there are removals, fewer than
-four such creations cannot contribute. Thus its absolute value,
-divided by $A(U)$ in (9), is bounded by
+four such creations cannot contribute. Hence
 $$
-        C_L n^{-8}(2+2C_*)^k .
+ \frac{\big|\langle\Omega_+,W\bigwedge(1+C_0)\Psi_H\rangle\big|}{A(U)}
+    =\big|\langle\Omega_+,T^{-1}WT\Omega_{+\ominus E}\rangle\big|
+    \le C_L n^{-8}(2+2C_*)^k .
  \tag{10}
 $$
-For example sum the choices of subsets with at least four elements
+For general columns multiply the bound by the product of their
+$\ell^1$ norms. Indeed sum the choices of subsets with at least four elements
 and keep the small bound on just four, using $C_*$ for the others.
 Take $h>2+2C_*$ in the original choice of constants. The factor
 $n^{-8}$ is available on **every** error in the excitation norm. It
