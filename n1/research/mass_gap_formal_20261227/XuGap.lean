@@ -14,3 +14,4 @@ import XuGap.TimelikeCover
 import XuGap.RootedBound
 import XuGap.CurlBound
 import XuGap.HookMetric
+import XuGap.ConeStrict
