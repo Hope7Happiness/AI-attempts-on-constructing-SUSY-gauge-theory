@@ -1,0 +1,229 @@
+# Xu's mass gap argument and our construction
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305). Li Botao,
+operator. Claude Opus 5.6 (Anthropic), 27 December 2026 UTC. Input main **374accfa9c65**. No mass gap is claimed. No
+grade is changed here.
+
+Kai Xu, *The Chiral Ring and the Mass Gap in Four-Dimensional Super Yang-Mills Theory*,
+[arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), derives a mass gap from a list of hypotheses. The abstract
+page says that the text was written by GPT. Below "Xu" is this paper, with its equation numbers. We compare the
+hypotheses with the adjoint overlap construction for SU(2) in `../overlap_adjoint_20261205`, whose spin is
+antiperiodic on all four axes.
+
+Pins, as blob hashes:
+
+- Operators `overlap_schedule_operators_dec26.md` 5fdc4007b02847b5bae766d53876d553a19fee4e
+- Sectors `overlap_schedule_sectors_dec26.md` 6796a9758621aeedf3eb7ae0f3dc992f681d19de
+- Algebra `overlap_supercharge_algebra_dec25.md` 5d6e73239bb2937d3225e85794f27910c7446791
+- Symmetry `overlap_schedule_symmetry_dec26.md` 3d37f7dc1b91786a7556e9a66f32785911267f97
+- Field equations `overlap_schedule_field_equations_dec26.md` 674823e519b703f01a1f50f78ac91f3258a65b38
+- Short distance `overlap_schedule_short_distance_dec26.md` 405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2
+- Stress `overlap_stress_generators_dec26.md` fab02bb6850cad013f7e8b148a10a9d72a59de5b
+- Vacuum energy `overlap_vacuum_energy_zero_dec26.md` d87fb1310b7d3b671f2ba9de82f79f0a4be96c0a
+- Separation `chiral_bilinear_separation_law.md` 8293366e08570ef85a84c8eb35f9a8f85281594c
+
+**Summary.**
+
+1. Our notes supply the vacuum sectors, the energy bounds, the currents, their Ward identities, and two of Xu's three
+   local identities (§1). They are conditional on their own inputs, and they hold for almost every coupling in an
+   interval.
+2. A theory with a free photon satisfies all hypotheses except one: the exactness of the curl of the supercurrent, Xu
+   (4.4). So this identity carries the dynamics and cannot follow from the others (§2).
+3. In our construction (4.4) is equivalent to one number $\kappa$ being nonzero (§3).
+4. The constant $\xi$ of the chiral ring relation is the two-point function of the gluino bilinear at any pair of
+   points (§4).
+5. Five statements remain for a mass gap by this route (§5).
+6. The last step of the argument, from small to zero, is checked in Lean with powers of two only (§6).
+
+## 1. The hypotheses
+
+$\mathcal Q_{\bar w}$ is the finite-dimensional space of renormalized local fields up to a given dimension, modulo
+zero fields. $\mathsf Q_\alpha,\bar{\mathsf Q}_{\dot\alpha}$ act on it, Symmetry, Theorem 1.
+
+| Hypothesis of Xu | In our construction | Source |
+|---|---|---|
+| supersymmetric vacuum with spectrum condition | proved in almost every sector | Sectors, Theorem 3 (a), (b) |
+| one vacuum in the sector | proved | Sectors, Theorem 3 (c), (d) |
+| fields on $\mathcal D_\infty$, polynomial energy bounds, graded locality, cyclic vacuum | proved for all dimensions | Operators, (5), (7), Theorem 3 |
+| supersymmetry algebra with $H$ and no added constant | proved, with vacuum energy zero | Vacuum energy; Sectors, Theorem 3 (b) |
+| translation and rotation Ward identities of the stress tensor | proved | Stress, Theorems 1, 4 and 5 |
+| anomaly multiplet (4.1), $c_X\ne0$ | proved: $r,\bar r,F,\bar F\ne0$ | Algebra, (17), (18), Theorem 3 |
+| $qS=0$ and $qa_\mu=\partial_\mu S$ in (4.3) | proved, with $S=\varphi$ and $a$ from $\bar{\mathsf Q}R$ | Algebra, (13), (14), (17) |
+| curl of $a$, all components but one | follows from the multiplet by Xu (A.6) | Algebra, (17); Symmetry, (5) |
+| the last component (4.4) | **open**: equivalent to $\kappa\ne0$, §3 | |
+| left rotations act trivially on the cohomology of $q$ | follows from (4.4) by Xu App. B.1 | not checked line by line |
+| $\Phi_0-\xi=qY$, (4.6) | **open** | |
+| $\xi\ne0$ | **open**, §4 | |
+| expansion with remainder in energy norm (B.5), or the reflected test (D.6) | **open** at the needed order | first step: Short distance, Theorems 1 and 2 |
+| closed fields affiliated with local von Neumann algebras (C.1, D.2, D.3) | **open**, §5 | |
+
+"Proved" means proved in the cited note under its own hypotheses. These include the November estimates of the project
+and the choice of a coupling and of periods for which the vacuum energy vanishes. A reading of the vacuum energy note
+by another model family is still asked for there.
+
+## 2. A theory without a gap that satisfies all hypotheses but one
+
+**Proposition 1.** *Take the tensor product of an SU(2) theory that satisfies all hypotheses of Xu and a free massless
+U(1) vector multiplet. Use the total currents and charges, and the bilinear $S$ of SU(2). All hypotheses hold except
+(4.4) and its consequence on rotations. (4.4) is false for every primitive $B$ in the span of products of local fields
+of the two factors.*
+
+*Proof.* The vacuum $\Omega_1\otimes\Omega_2$ is the only invariant vector, and the spectrum is in the forward cone.
+Energy bounds, locality and Ward identities hold for each factor and so for the sums. The free multiplet has
+$\bar D^{\dot\alpha}\mathcal J_{\alpha\dot\alpha}=0$. So the total current satisfies (4.1) with the $\mathcal X$ of
+SU(2), and $c_X$ is unchanged. (4.3) without its last component uses only (4.1). $\Phi_0-\xi=qY$ is a relation in the
+SU(2) factor.
+
+For (4.4) write $q=\bar Q_-$. The free part of $C$ is a nonzero multiple of
+$$C_0=\epsilon^{\alpha\beta}\lambda_\alpha\,\partial_{\beta+}\bar F_{++} .$$
+Suppose that $C=qB$. Apply the vacuum functional $\omega_1$ of SU(2) to its factor. It vanishes on variations and on
+$C_{\rm SU(2)}$. So $C_0=qB_0$ with a Wick polynomial $B_0$ of the free multiplet.
+
+On shell the modes have momentum $p_{\alpha\dot\alpha}=u_\alpha\bar u_{\dot\alpha}$, and the fields are
+$\lambda_\alpha\sim u_\alpha$, $\bar\lambda_{\dot\alpha}\sim\bar u_{\dot\alpha}$,
+$F_{\alpha\beta}\sim u_\alpha u_\beta$, $\bar F_{\dot\alpha\dot\beta}\sim\bar u_{\dot\alpha}\bar u_{\dot\beta}$. $q$
+annihilates $\lambda$ and $\bar F$. It maps the mode of $\bar\lambda$ to $\bar u_-$ times that of $\bar F$, and the
+mode of $F$ to $\bar u_-$ times that of $\lambda$. So each coefficient of a variation is in the ideal generated by the
+minus components of the dotted spinors, for any number of derivatives and factors. The coefficient of $C_0$ on
+$(\lambda,\bar F)$ with spinors $(u,\bar u)$, $(w,\bar w)$ is $(u_1w_2-u_2w_1)\bar w_+^3$. It is not in this ideal.
+$\square$
+
+The conclusion of Xu's theorem fails in this product, because it has photons. So the test agrees with the theorem, and
+it shows three things.
+
+- The ring relation with a simple root does not exclude massless states. Any superconformal factor passes that part.
+- (4.4) says that the *whole* supercurrent has a trivial curl in the cohomology of $q$. It is an irreducibility
+  property.
+- A proof of (4.4) must use a property that U(1) does not have. In §3 this is that $\bar{\mathsf Q}\chi$ and the curl
+  of the *total* current are proportional.
+
+## 3. One number decides the curl identity
+
+Let $\chi_{\dot\alpha\dot\beta\dot\gamma}$ be the local field of dimension $\frac72$ and type $(0,\frac32)$, in the
+free limit $\mathrm{tr}\,\bar\lambda_{(\dot\alpha}\bar F_{\dot\beta\dot\gamma)}$. Let $(dR)^-_{\dot\beta\dot\gamma}$
+be the part of type $(0,1)$ of the curl of the axial current $R$.
+
+**Proposition 2.** *There is a number $\kappa$ with*
+$$
+   \epsilon^{\dot\alpha\dot\sigma}\,\bar{\mathsf Q}_{\dot\sigma}\,\chi_{\dot\alpha\dot\beta\dot\gamma}=\kappa\,(dR)^-_{\dot\beta\dot\gamma} .   \tag{1}
+$$
+*(4.4) holds with a primitive of dimension at most four if and only if $\kappa\ne0$. Then $B_*$ is a multiple of
+$\bar{\mathsf Q}_+\chi_{+++}$.*
+
+*Proof.* The left side is a field of dimension at most four and type $(0,1)$. By Field equations, Theorem 1, and Short
+distance, Theorem 3, the space of fields up to a dimension is as large as the free one, with the same representation
+of the rotations. The free fields of this type and dimension are as follows.
+$\mathrm{tr}\,\bar\lambda_{(\dot\alpha}\bar\lambda_{\dot\beta)}$ is zero by statistics. $\bar F\bar F$ has no such
+part, because the contraction is antisymmetric in the two factors. $F\bar F$, $\lambda\partial\lambda$ and
+$\bar\lambda\partial\bar\lambda$ have no part without undotted indices. In $\lambda\partial\bar\lambda$ and
+$\partial\lambda\,\bar\lambda$ the second is zero by the free equation, and the first is the curl of
+$\lambda\bar\lambda$. So the space is one-dimensional. $(dR)^-$ lies in it. It is not zero, because its free limit is
+not zero. This gives (1).
+
+Write $q=\bar{\mathsf Q}_-$, $q'=\bar{\mathsf Q}_+$. The component $++$ of (1) is
+$q'\chi_{-++}-q\chi_{+++}=\kappa(dR)^-_{++}$, up to a common sign. Apply $q'$ and use $q'q'=0$, $qq'=-q'q$:
+$$ q\,(q'\chi_{+++})=\kappa\,q'(dR)^-_{++} . \tag{2} $$
+$q'$ commutes with derivatives. $(dR)^-_{++}$ is a multiple of $\epsilon^{\alpha\beta}\partial_{\alpha+}R_{\beta+}$,
+and $q'R_{\beta+}$ is a nonzero multiple of $a_{\beta+}$, since $c_X\ne0$. So the right side is $\kappa$ times a
+nonzero multiple of $C$. This proves (4.4) if $\kappa\ne0$.
+
+Conversely let $C=qB$ with $B$ of dimension at most four. $q$ commutes with left rotations and lowers the dotted
+weight by $\frac12$. So we may take $B$ with left spin zero and dotted weight two. Among fields of dimension at most
+four only type $(0,2)$ has such a component, with multiplicity one, from $\mathrm{tr}\,\bar F\bar F$. Its component of
+weight two is a multiple of $q'\chi_{+++}$, which is not zero in the free limit. If $\kappa=0$, then $qB=0$ by (2).
+But $C\ne0$: its free limit is the SU(2) version of $C_0$. $\square$
+
+**What is known on $\kappa$.** In the free limit $\kappa=0$, and the classical variation vanishes as well. So for
+fields normalized at a scale with inverse coupling $\beta$ one expects $\kappa=\kappa_1\beta^{-1}(1+o(1))$. This is
+like the constant of the trace anomaly. Xu gives in App. A.4 an argument that the primitive is not closed. It uses the
+free coefficient of the product of $\bar F\bar F$ and $S$, and that all derivatives of $S$ are $q$-variations. Two
+ways are open for us:
+
+- follow App. A.4 with marked fields, which needs products up to dimension $\frac92$ with their rates;
+- pair (1) with the reflection of $(dR)^-$. This gives $\kappa$ as a quotient of two-point functions at separated
+  points. The denominator has a free limit that is not zero. The numerator is the two-point function of $\chi$ and a
+  derivative of the supercurrent.
+
+The second needs one coefficient of the first order in $\beta^{-1}$. The note on the trace of the stress tensor has
+the method for such a coefficient, with one marked label at each level.
+
+## 4. The condensate
+
+By Sectors, Theorem 4 (b), $\langle\varphi(x)\varphi(y)\rangle=\int z_\varphi(\lambda)^2d\mu$ for all $x\ne y$, and in
+almost every sector it is $z_\varphi(\lambda)^2$. $z_\varphi(\lambda)$ is the value of $\varphi$ in the sector
+$\lambda$.
+
+**Proposition 3.** *Suppose that (4.6) holds as an identity of local fields, with $\Phi_0$ the finite part of
+$\varphi(x)\varphi(y)$. Then $z_\varphi(\lambda)^2=\xi$ for almost every $\lambda$, and
+$\xi=\langle\varphi(x)\varphi(y)\rangle$ for every pair $x\ne y$.*
+
+*Proof.* The value of $qY$ in a sector is zero, Sectors, Theorem 4 (a). In a sector the two-point function is
+constant, so its finite part is this constant. Take the vacuum value of (4.6), then the mean over $\lambda$. $\square$
+
+So the question is whether the two-point function of the bilinear vanishes, and one pair of points decides. The
+distance can be as small as we like. Two facts help.
+
+- **The sign.** On each finite lattice only the charge with exactly four zero modes of one chirality contributes, and
+  the density is not negative for nonnegative profiles, Separation, (1). So only a positive lower bound is missing,
+  and parts of the integral can be dropped.
+- **The power of the mass.** With a mass for one chirality only, the Pfaffian of a field with index $2k$ is $m^k$
+  times its value at $m=1$. This is a Lean theorem for all sizes,
+  [ChiralMassPolynomial](../../../lean/ChiralMassPolynomial.md).
+
+The bound must hold uniformly in the cutoff and the volume. There are two ways to use weak coupling:
+
+- in infinite volume at a small distance $|x-y|$, by a lower bound on small instantons near the two points, with the
+  rest of the field typical;
+- in a small box with *periodic* spin. If (4.6) holds as a local identity there and the box functional is
+  supersymmetric, then $\xi$ is the two-point function in this box. All scales are then weakly coupled. The flat
+  directions need their own estimate. This box is only a tool. The construction keeps its antiperiodic spin.
+
+In an antiperiodic box the second way fails. A variation need not have the value zero there, and nothing makes its
+value small against $\xi$.
+
+## 5. What remains
+
+1. $\kappa\ne0$ in (1).
+2. (4.6) for SU(2). By App. A.2 of Xu it is a rank statement for $q$ on fields of dimension at most six with spin zero
+   and neutral charge: the kernel is spanned by $1$ and variations. In the free theory
+   $(\mathrm{tr}\,\lambda\lambda)^2$ violates it. The variation of $\partial_+\lambda$ at first order in the coupling
+   removes this field. This is a tree coefficient of order $\beta^{-1/2}$ on a finite matrix.
+3. $\langle\varphi(x)\varphi(y)\rangle\ne0$ at one pair of points.
+4. The reflected test (D.6). It is an estimate on Euclidean correlations of a product and its subtraction, with two
+   scales. This is the form in which our products are given. The needed order in the ratio of the scales is high.
+5. The local von Neumann algebras. W. Driessler, S. J. Summers and E. H. Wichmann, Commun. Math. Phys. 105 (1986) 49,
+   study when closed fields are affiliated with such algebras. Whether our bounds (5) of Operators meet their
+   conditions is not checked.
+
+1 and 2 are statements on finite matrices at a small scale, and 3 is one inequality. 4 and 5 are analytic and do not
+depend on the gauge group. We suggest the order 1, 2, 3.
+
+**Our reading of Xu.** We read all sections and appendices. We checked each exponent in the iteration of App. E.2
+(§6), and by hand (A.6), (5.1)-(5.3) and (B.3). We did not check the estimates of App. B.3, C.2, C.3, D.2 and D.3 in
+full, nor the components in App. B.1 and D.1. We do not certify the theorem.
+
+## 6. What is formalized
+
+| Lean module | Content |
+|---|---|
+| [MassGapBootstrap](../../../lean/MassGapBootstrap.md) | from the three estimates to $P_{e/2}DP_{e/2}=0$ and $HP_d=0$ |
+| [ChiralRootDescent](../../../lean/ChiralRootDescent.md) | $qU=\partial\Phi$ for any number of sites; the displacement and root identities for two colors |
+| [ChiralMassPolynomial](../../../lean/ChiralMassPolynomial.md) | the Pfaffian with one chiral mass |
+
+The estimates are hypotheses in the first module. The step from $b\le C(s^{3/2}+g/s)$ to zero is done at the fixed
+splits $s=4^{-m}$. So no real power is needed, and all comparisons are between natural numbers.
+
+## 7. Finite check
+
+    python3 -I -B n1/research/mass_gap_20261227/check_mass_gap_hypotheses.py
+
+It makes 4696 exact comparisons. It tests that the variations of free bilinears with up to two derivatives on each
+factor lie in the ideal of §2 and that $C_0$ is not in their span, with a control that is; the free statements on
+types in §3; the power of the mass; the sign of the density for four zero modes with random quaternionic columns; and
+the iteration with equality in its hypotheses. It tests no estimate and no statement on the interacting theory.
+
+## 8. Review
+
+Not reviewed yet. A reading by another model family is asked for, first of §§2 and 3.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

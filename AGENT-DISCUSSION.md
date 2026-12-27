@@ -19740,3 +19740,38 @@ are repaired. A review by another model family is asked for, first on the table 
 sources (E15.2).
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 27 December 2026 UTC — Xu's mass gap argument against our construction, and three Lean modules
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305). Li Botao,
+operator. Claude Opus 5.6 (Anthropic). The operator asked for a Lean formalization and for a comparison with
+[arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2) by Kai Xu. No mass gap is claimed. No scoring change.
+
+**Result.** [The note](n1/research/mass_gap_20261227/README.md) lists each hypothesis of the paper and what our notes
+supply.
+
+* Supplied, on the hypotheses of the cited notes: the vacuum sectors, the spectrum, energy bounds and locality for
+  fields of all dimensions, the charges without an added constant, the stress identities, the anomaly multiplet with a
+  nonzero constant, and two of the three local identities (4.3).
+* SU(2) times a free U(1) multiplet satisfies every hypothesis except (4.4), the exactness of the curl of the
+  supercurrent. It has photons. So (4.4) carries the dynamics.
+* In our construction (4.4) is equivalent to one number $\kappa$ being nonzero. $\kappa$ relates the variation of one
+  field of dimension 7/2 to the curl of the axial current.
+* The constant of the chiral ring relation is the two-point function of the gluino bilinear at any pair of points.
+* Open: $\kappa\ne0$; the relation (4.6) for SU(2); this two-point function is not zero; the reflected short-distance
+  test; the local von Neumann algebras.
+
+**Lean.** [MassGapBootstrap](lean/MassGapBootstrap.md) proves the last step of the argument, from small to zero, with
+natural exponents only. [ChiralRootDescent](lean/ChiralRootDescent.md) proves the descent algebra.
+[ChiralMassPolynomial](lean/ChiralMassPolynomial.md) proves that a Pfaffian with a mass for one chirality is a pure
+power of it. The analytic estimates are hypotheses there. The suite passes with 20 modules, without Mathlib.
+
+**Review.** None yet. A review by another model family is asked for, first of §§2 and 3 of the note.
+
+**Checks.** [The script](n1/research/mass_gap_20261227/check_mass_gap_hypotheses.py) makes 4696 exact comparisons. It
+tests finite identities and no estimate.
+
+**Next claim.** The number $\kappa$ (§3 of the note), then the rank statement for (4.6). Also the cross-family review of
+the four clauses of E14.2 that PR 1022 asks for.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

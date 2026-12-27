@@ -36,6 +36,9 @@ MODULES = [
     "ConnectedWardSchur.lean",
     "MajoranaCoincidentSourceRG.lean",
     "AccretiveSchurStep.lean",
+    "MassGapBootstrap.lean",
+    "ChiralRootDescent.lean",
+    "ChiralMassPolynomial.lean",
 ]
 
 STRICT_PUBLIC_COVERAGE_MODULES = {
@@ -48,6 +51,9 @@ STRICT_PUBLIC_COVERAGE_MODULES = {
     "ConnectedWardSchur.lean",
     "MajoranaCoincidentSourceRG.lean",
     "AccretiveSchurStep.lean",
+    "MassGapBootstrap.lean",
+    "ChiralRootDescent.lean",
+    "ChiralMassPolynomial.lean",
 }
 
 ALLOWED_AXIOMS = {"propext", "Quot.sound", "Classical.choice"}
