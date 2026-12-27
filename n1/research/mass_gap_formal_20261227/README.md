@@ -913,6 +913,98 @@ uniform strict rate here as $s$ tends to zero. The common realization
 of the domains, joint spectral calculus and covariant field orbits
 belongs to A1, A2 and H1.
 
+### 2.13. Displacement integral and endpoints
+
+Proof **147577e08dff5f307da064a0a770777c718b4b4d**.
+[Independent AI review](formal_displacement_review_dec27.md), C6.
+Xu §6, lines 957–1069, with the two-site identity of §2.8.
+
+For the cutoff $0<E\le1$, fix an upper bound on $s=\tau/E>0$.
+All reads below use a fixed smooth compact transfer test supported
+where the pairing of transfer with the retained direction $n$ is nonzero.
+Write $P(E)$ for the timelike projection of §2.12.
+[ShellEstimate](XuGap/ShellEstimate.lean) retains both inequalities
+for each compressed read $A$ with exponents $a,b$,
+$$
+ \|A\|\le C E^a s^b,\qquad
+ \lim_{E\downarrow0}\frac{\|P(E)A\Omega\|}{E^a}=0
+ \quad(s\ \text{fixed}).
+$$
+[ShellCharges](XuGap/ShellCharges.lean) uses commutation with
+$P(E)$ and annihilation of $\Omega$. The two charges of either chirality
+raise $a$ by $1/2$.
+
+For the centered field $\sigma=S-v$, use $\partial_n\sigma=q a_n$.
+[ScalarBound](XuGap/ScalarBound.lean) moves the derivative to the
+divided test of §2.11. At boost weight $3/2$,
+$$
+ \tau\|\sigma_\tau\|\le 4\sqrt E\,C E^{5/2}s^{3/2},
+ \qquad \|\sigma_\tau\|\le 4 C E^2\sqrt s .
+$$
+A finite angular subdivision and the centered summation of §2.11
+give $\|\sigma(0)\|\le C' E^2$ after compression. The shrinking
+central term tends to zero.
+
+In [PairScaling](XuGap/PairScaling.lean) multiply the individual
+$\sigma,a,b$ by $r^2,r^{5/2},r^3$ in the ordered products of §2.8.
+With the velocities $\pm r/2$ along $w$, and $t=\log r$,
+$$
+ \begin{aligned}
+  \tfrac12 r^3r^2&=\tfrac12 r^{5/2}r^{5/2}=r^4\tfrac r2,\\
+  r^{5/2}r^2&=r^{9/2}.
+ \end{aligned}
+$$
+[ScaledMotion](XuGap/ScaledMotion.lean) identifies the limiting
+scaled reads as $r^4(M_r)_\tau$ and $r^{9/2}(W_r)_\tau$.
+For $0<t\le\log E^{-1}$ use energy $rE$ and projection
+$P((rE)/r)$ on the scaled fields. [RadialPower](XuGap/RadialPower.lean)
+uses weight two to obtain
+$$
+ \|(M_r)_\tau\|\le C r^{-4}(rE)^3\sqrt s
+                = C E^3\sqrt s\,e^{-t}.
+$$
+For each fixed $t>0$ the timelike vacuum norm divided by $E^3$
+tends to zero. After extension by zero the same quotient is bounded
+by $C\sqrt s\,\|\Omega\|e^{-t}$ on the positive half-line, where
+$\int_0^\infty e^{-t}\,dt=1$. [RadialIntegral](XuGap/RadialIntegral.lean)
+and [RadialShell](XuGap/RadialShell.lean) pass both estimates to
+the integral. In particular,
+$$
+ \lim_{E\downarrow0}\frac1{E^3}
+ \left\|P(E)\int_1^{E^{-1}}(M_r)_\tau\Omega\,\frac{dr}{r}\right\|=0 .
+$$
+
+At the moving endpoint $R=E^{-1}$ the scaled energy is one.
+[FarEndpoint](XuGap/FarEndpoint.lean) and [UnitTerms](XuGap/UnitTerms.lean)
+give
+$$
+ \|(W_R)_\tau\|\le C E^{9/2}s^{3/2},\quad
+ \|(Z_{w,n})_\tau\|\le C E^3\sqrt s,\quad
+ \|(\partial_n Y_>)_\tau\|\le C E^{7/2}s^{5/2}.
+$$
+For $W_R$ the extra $E$ suffices after division by $E^{7/2}$.
+The high derivative acts on each test before estimation.
+
+[DisplacementKey](XuGap/DisplacementKey.lean) identifies the original
+two translated reads with $L_w a_n$ on the shell.
+[RootedBound](XuGap/RootedBound.lean) proves linearity of the
+integrated primitive in the dotted spinor $z$. For the difference
+$$
+ A=\left(L_w a_n-\partial_n\left(K_w+
+                \int_1^{E^{-1}}N_r\,\frac{dr}{r}\right)\right)_\tau
+$$
+it proves both estimates with $(a,b)=(7/2,1/2)$. A factor $i\tau$
+and one further variation give $(5,3/2)$. Recovery of the curl
+from the directional estimates belongs to C7.
+
+The input [ScaledPairFrame](XuGap/ScaledPairFrame.lean) specifies
+the common motions, their point limits on the rescaled products,
+a uniform even boost family with fixed-separation timelike inputs,
+and a uniform odd boost frame at the terminal energy. The unit
+identity supplies the same primitive and the high point derivatives.
+Deriving these data simultaneously for all samples and tests from
+the continuum hypotheses belongs to A1, A2 and H1.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix
