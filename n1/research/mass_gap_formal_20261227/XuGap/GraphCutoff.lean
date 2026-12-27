@@ -1,4 +1,4 @@
-import XuGap.GraphScale
+import XuGap.AffiliatedScale
 
 /-!
 # Local smooth spectral cutoff in D.3

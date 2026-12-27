@@ -33,8 +33,8 @@ variable {ι L : Type*} [Group L] [TopologicalSpace L] [CompleteSpace H]
 
 theorem ContinuumSector.null_generator :
     ∃ f : FourMomentum → ℂ, DirectionSymbol E (r • (2:ℝ) • nullChart z) f ∧
-      S.read f = X.fields.susy.realCut z X.energy he hr *
-        X.fields.susy.realCut z X.energy he hr := by
+      S.read f = X.fields.susy.scaledRealCut z X.energy he hr *
+        X.fields.susy.scaledRealCut z X.energy he hr := by
   have hb := X.spin_rep he z
   have h : DirectionSymbol E (nullChart z) (cutSpinSymbol E z) :=
     ⟨hb.1,spinSymbol_pair z⟩
@@ -44,7 +44,7 @@ theorem ContinuumSector.null_generator :
     rw [spinSymbol_pair z p hp,real_inner_smul_right,real_inner_smul_right]
     push_cast
     ring
-  · let Q := X.fields.susy.realCut z X.energy he hr
+  · let Q := X.fields.susy.scaledRealCut z X.energy he hr
     have hq (u : H) : S.cut E (Q u) = Q u := by
       let a := X.energy.core he.le u
       have ha := X.fields.susy.spin_preserve z X.energy he (X.energy.core_fixed he.le u)

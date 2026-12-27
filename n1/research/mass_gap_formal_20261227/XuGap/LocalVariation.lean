@@ -55,7 +55,7 @@ theorem LocalReading.bound (A : LocalReading S g r K) :
 
 theorem LocalReading.project (A : LocalReading S g r K) :
     P E * A.column p he hr hk hu z =
-    S.realCut z p he hr * compressed (P E) A.op - compressed (P E) A.op * S.realCut z p he hr :=
+    S.scaledRealCut z p he hr * compressed (P E) A.op - compressed (P E) A.op * S.scaledRealCut z p he hr :=
   ContinuousLinearMap.ext fun x => (S.realCut_diff z p he hr A.op A.act A.agrees x).symm
 
 structure WardCore (S : Superalgebra D) (g : Grading D) : Prop where

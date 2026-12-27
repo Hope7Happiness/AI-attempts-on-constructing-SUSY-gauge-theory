@@ -34,9 +34,9 @@ include a w h b hk hu
 
 theorem MeasurementOrbit.odd (ht : 0 < τ) (hl : 0 < L)
     {d : 𝓢(Momentum, ℂ)} (hd : ∀ k, d k ≠ 0 → ‖k‖ ≤ L) :
-    ‖shellRead d τ (fun x => bandAct (S.realCut z p he hr) false (A x))‖ ≤
+    ‖shellRead d τ (fun x => bandAct (S.scaledRealCut z p he hr) false (A x))‖ ≤
       oddPatchCost d (measurementCost z K R) L * τ^((3:ℝ)/2) := by
-  let U := bandAct (S.realCut z p he hr) false
+  let U := bandAct (S.scaledRealCut z p he hr) false
   have o := (restTransfer b.waves b.M b.bounded b.limit).map U
   have i := o.insert zero_lt_one le_rfl ht hl hd
   simp only [map_zero,add_zero] at i
@@ -54,7 +54,7 @@ theorem MeasurementOrbit.patch (ht : 0 < τ) (hl : 0 < L)
     (hs : ∀ k, d k ≠ 0 → ‖k‖ ≤ L) :
     ‖shellRead f τ A‖ ≤ 2 * spinCost z * oddPatchCost d (measurementCost z K R) L *
       (r*E) * √(τ/(r*E)) := by
-  let Q := S.realCut z p he hr
+  let Q := S.scaledRealCut z p he hr
   have hm : Q*Q + Q*Q = (2:ℂ) • (Q*Q) := (two_smul ℂ _).symm
   have hi := a.odd w h b hk hu z ht hl hs
   have hc : ‖bandAct Q true (shellRead d τ (fun x => bandAct Q false (A x)))‖ ≤

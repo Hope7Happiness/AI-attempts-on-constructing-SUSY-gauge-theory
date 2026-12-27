@@ -47,21 +47,21 @@ theorem Superalgebra.scaled_band (x : H) :
   exact h.trans (mul_le_mul_of_nonneg_left (p.core_contract he.le x)
     (mul_nonneg (spinCost_nonneg _) (sqrt_nonneg _)))
 
-def Superalgebra.realCut : H →L[ℂ] H :=
+def Superalgebra.scaledRealCut : H →L[ℂ] H :=
   ((↑(√r) : ℂ) • (D.subtype.comp ((S.spin z).comp (p.core he.le)))).mkContinuous
     (spinCost z * √(r*E)) (S.scaled_band z p he hr)
 
 theorem Superalgebra.realCut_bound :
-    ‖S.realCut z p he hr‖ ≤ spinCost z * √(r*E) :=
-  (S.realCut z p he hr).opNorm_le_bound (mul_nonneg (spinCost_nonneg _) (sqrt_nonneg _))
+    ‖S.scaledRealCut z p he hr‖ ≤ spinCost z * √(r*E) :=
+  (S.scaledRealCut z p he hr).opNorm_le_bound (mul_nonneg (spinCost_nonneg _) (sqrt_nonneg _))
     (S.scaled_band z p he hr)
 
 theorem Superalgebra.realCut_square (x : H) :
-    (S.realCut z p he hr * S.realCut z p he hr) x =
+    (S.scaledRealCut z p he hr * S.scaledRealCut z p he hr) x =
       ((2:ℂ) * r) • (S.spinP z (p.core he.le x) : H) := by
   have h : p.core he.le (S.spin z (p.core he.le x)) = S.spin z (p.core he.le x) :=
     Subtype.ext (S.spin_preserve z p he (p.core_fixed he.le x))
-  change S.realCut z p he hr ((↑(√r) : ℂ) • (S.spin z (p.core he.le x) : H)) = _
+  change S.scaledRealCut z p he hr ((↑(√r) : ℂ) • (S.spin z (p.core he.le x) : H)) = _
   rw [map_smul]
   change (↑(√r) : ℂ) • (↑(√r) : ℂ) •
     (S.spin z (p.core he.le (S.spin z (p.core he.le x))) : H) = _
@@ -72,7 +72,7 @@ def compressed (P : H →L[ℂ] H) (A : H →L[ℂ] H) := P * A * P
 
 theorem Superalgebra.realCut_diff (A : H →L[ℂ] H) (a : Module.End ℂ D)
     (ha : ∀ x : D, A x = a x) (v : H) :
-    (S.realCut z p he hr * compressed (P E) A - compressed (P E) A * S.realCut z p he hr) v =
+    (S.scaledRealCut z p he hr * compressed (P E) A - compressed (P E) A * S.scaledRealCut z p he hr) v =
     P E ((↑(√r) : ℂ) • (oddDiff (S.spin z) a (p.core he.le v) : H)) := by
   let x := p.core he.le v
   have hx : P E (S.spin z x) = S.spin z x := S.spin_preserve z p he (p.core_fixed he.le v)

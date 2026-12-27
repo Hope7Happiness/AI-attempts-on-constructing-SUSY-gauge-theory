@@ -57,8 +57,8 @@ variable {ι L : Type*} [Group L] [TopologicalSpace L] [CompleteSpace H]
 
 theorem ContinuumSector.moving_null (z : ℂ) (x : Momentum) :
     HasLineDerivAt ℝ (S.moving Y E r)
-      (translationAction (X.fields.susy.realCut z X.energy he hr *
-        X.fields.susy.realCut z X.energy he hr) (S.moving Y E r x)) x ((2:ℝ) • nullChart z) := by
+      (translationAction (X.fields.susy.scaledRealCut z X.energy he hr *
+        X.fields.susy.scaledRealCut z X.energy he hr) (S.moving Y E r x)) x ((2:ℝ) • nullChart z) := by
   obtain ⟨f,h,hg⟩ := X.null_generator he hr z
   rw [← hg]
   exact h.derivative Y S x

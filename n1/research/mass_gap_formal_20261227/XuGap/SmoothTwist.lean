@@ -76,7 +76,7 @@ theorem first_variation_local (p : RegularCuts N) (d : Dense (D : Set H))
     (twist_symmetric g.symmetric hq ha ho he) ?_ hb hB b hs
   intro F hf
   obtain ⟨c,h,h₁,h₂⟩ := hw F hf
-  exact twist_commutes c (CoreField.parity_map h) h₁ h₂
+  exact graded_twist_commutes c (CoreField.parity_map h) h₁ h₂
 
 #print axioms XuGap.BoundedTime.diff_order
 #print axioms XuGap.twist_next
