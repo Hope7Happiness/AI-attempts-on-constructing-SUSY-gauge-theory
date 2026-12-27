@@ -28,7 +28,7 @@ theorem Superalgebra.up (x : D) : ‖x‖ ≤ ‖S.shiftEnergy x‖ := by
     inner_add_right,Complex.add_re,he,← sq]
   exact le_add_of_nonneg_right (S.positive _)
 
-theorem Superalgebra.energy_norm (x : D) : ‖S.P 0 x‖ ≤ 2 * ‖S.shiftEnergy x‖ := by
+theorem Superalgebra.shift_energy_norm (x : D) : ‖S.P 0 x‖ ≤ 2 * ‖S.shiftEnergy x‖ := by
   have he : S.P 0 x = S.shiftEnergy x - x := (add_sub_cancel_left _ _).symm
   conv_lhs => rw [he]
   rw [two_mul]
@@ -37,7 +37,7 @@ theorem Superalgebra.energy_norm (x : D) : ‖S.P 0 x‖ ≤ 2 * ‖S.shiftEnerg
 theorem Superalgebra.charge_order (i : Fin 2) (x : D) :
     ‖S.Q i x‖ ≤ 4 * ‖S.shiftEnergy x‖ ∧ ‖S.bar i x‖ ≤ 4 * ‖S.shiftEnergy x‖ := by
   have he := (Complex.re_le_norm ⟪x,S.P 0 x⟫_ℂ).trans (norm_inner_le_norm x _)
-  have hi := he.trans (mul_le_mul (S.up x) (S.energy_norm x) (norm_nonneg _) (norm_nonneg _))
+  have hi := he.trans (mul_le_mul (S.up x) (S.shift_energy_norm x) (norm_nonneg _) (norm_nonneg _))
   have hs := S.component x i
   constructor <;> apply le_of_sq_le_sq _ (by positivity) <;>
     nlinarith [sq_nonneg ‖S.Q i x‖,sq_nonneg ‖S.bar i x‖]
@@ -56,7 +56,7 @@ theorem Superalgebra.cut_tail (j : ℕ) (x : D) :
   rw [Submodule.norm_coe,regularLevel] at h
   change (1+(j:ℝ)) * ‖(x : H) - P (regularLevel j) x‖ ≤ _
   unfold regularLevel at *
-  linarith [S.energy_norm x]
+  linarith [S.shift_energy_norm x]
 
 def Superalgebra.cuts : RegularCuts S.shiftEnergy where
   increasing := S.up
@@ -77,7 +77,7 @@ def Superalgebra.cuts : RegularCuts S.shiftEnergy where
   tail := S.cut_tail r
 
 #print axioms XuGap.Superalgebra.up
-#print axioms XuGap.Superalgebra.energy_norm
+#print axioms XuGap.Superalgebra.shift_energy_norm
 #print axioms XuGap.Superalgebra.charge_order
 #print axioms XuGap.regularLevel_nonneg
 #print axioms XuGap.Superalgebra.cut_tail

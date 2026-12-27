@@ -22,7 +22,7 @@ theorem Superalgebra.powers (A : Superalgebra D) (m : ℕ) (v : D) :
     have hc : Commute (A.P 0) A.shiftEnergy :=
       (Commute.one_right _).add_right (Commute.refl _)
     rw [pow_succ',Module.End.mul_apply]
-    refine (A.energy_norm _).trans ?_
+    refine (A.shift_energy_norm _).trans ?_
     rw [← Module.End.mul_apply,← (hc.pow_left m).eq,Module.End.mul_apply,
       pow_succ',mul_assoc,ep_succ]
     exact mul_le_mul_of_nonneg_left (ih _) (by norm_num)

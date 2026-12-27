@@ -58,7 +58,7 @@ theorem twist_symmetric (hs : G.IsSymmetric) (hq : Q.IsSymmetric) (ha : A.IsSymm
   rw [twist,Module.End.mul_apply,hs,oddDiff_skew hq ha,← Module.End.mul_apply,h,
     LinearMap.neg_apply,neg_neg]
 
-theorem twist_commutes (b : Bool) (hg : F * G = if b then -(G * F) else G * F)
+theorem graded_twist_commutes (b : Bool) (hg : F * G = if b then -(G * F) else G * F)
     (ha : Commute A F) (hv : Commute A (gradedDiff Q F b)) : Commute (twist G Q A) F := by
   change G * oddDiff Q A * F = F * (G * oddDiff Q A)
   rw [mul_assoc,← mul_assoc F,hg]
@@ -129,7 +129,7 @@ theorem CoreField.parity_map [CompleteSpace H] {g : Grading D} {F : CoreField D}
 #print axioms XuGap.oddDiff_skew
 #print axioms XuGap.oddDiff_odd
 #print axioms XuGap.twist_symmetric
-#print axioms XuGap.twist_commutes
+#print axioms XuGap.graded_twist_commutes
 #print axioms XuGap.twist_remove
 #print axioms XuGap.oddDiff_square
 #print axioms XuGap.locality_jacobi

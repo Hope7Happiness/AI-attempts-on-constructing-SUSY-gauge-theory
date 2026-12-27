@@ -20,7 +20,7 @@ variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
   (p : EnergyCut (S.P 0) P) (he : 0 < E) (hr : 0 < r)
 
 omit [CompleteSpace H] in
-theorem Superalgebra.realCut_commute (z : ℂ) : Commute (S.realCut z p he hr) (P E) := by
+theorem Superalgebra.realCut_commute (z : ℂ) : Commute (S.scaledRealCut z p he hr) (P E) := by
   apply ContinuousLinearMap.ext
   intro x
   have hc : p.core he.le (P E x) = p.core he.le x := Subtype.ext (p.idem _ he.le x)
@@ -35,7 +35,7 @@ structure MeasurementOrbit (g : Grading D) (p : EnergyCut (S.P 0) P)
   realize : ∀ x y, A (x + spaceVector y) =
     compressed (P E) ((localRead x).read y).op - center • P E
   deriv : ∀ z x, HasLineDerivAt ℝ A
-    (translationAction (S.realCut z p he hr * S.realCut z p he hr) (A x)) x
+    (translationAction (S.scaledRealCut z p he hr * S.scaledRealCut z p he hr) (A x)) x
     ((2:ℝ) • nullChart z)
 
 variable {p he hr} (a : MeasurementOrbit g p he hr R K A)
@@ -43,8 +43,8 @@ variable {p he hr} (a : MeasurementOrbit g p he hr R K A)
 
 theorem MeasurementOrbit.change (x : Momentum) (y : Spatial) :
     (a.localRead x).measured p he hr hk hu z y =
-      S.realCut z p he hr * A (x + spaceVector y) -
-        A (x + spaceVector y) * S.realCut z p he hr := by
+      S.scaledRealCut z p he hr * A (x + spaceVector y) -
+        A (x + spaceVector y) * S.scaledRealCut z p he hr := by
   rw [ReadingFamily.measured,LocalReading.project,a.realize,mul_sub,sub_mul,
     mul_smul_comm,smul_mul_assoc,(S.realCut_commute p he hr z).eq,sub_sub_sub_cancel_right]
 
@@ -52,16 +52,16 @@ include a hk hu in
 theorem MeasurementOrbit.box (w : WardCore S g) (h : RegularBand A)
     {b : Fin 3 → ℝ} (hb : ∀ i, 0 < b i) (x : Momentum) :
     ‖∫ y, boxKernel spatialKernel b 0 y •
-      bandAct (S.realCut z p he hr) false (A (x + spaceVector y))‖ ≤
+      bandAct (S.scaledRealCut z p he hr) false (A (x + spaceVector y))‖ ≤
       measurementCost z K R * √(b 0 * b 1 * b 2) := by
   have ht : Continuous ((a.localRead x).measured p he hr hk hu z) := by
     have hc : Continuous (fun y => A (x + spaceVector y)) :=
       h.cont.comp (continuous_const.add spaceVector.continuous)
     simp_rw [show (a.localRead x).measured p he hr hk hu z =
-      fun y => S.realCut z p he hr * A (x + spaceVector y) -
-        A (x + spaceVector y) * S.realCut z p he hr from funext (a.change hk hu z x)]
+      fun y => S.scaledRealCut z p he hr * A (x + spaceVector y) -
+        A (x + spaceVector y) * S.scaledRealCut z p he hr from funext (a.change hk hu z x)]
     exact (continuous_const.mul hc).sub (hc.mul continuous_const)
-  have hd (y : Spatial) : bandAct (S.realCut z p he hr) false (A (x + spaceVector y)) =
+  have hd (y : Spatial) : bandAct (S.scaledRealCut z p he hr) false (A (x + spaceVector y)) =
       descentPhase • (a.localRead x).measured p he hr hk hu z y := by
     rw [a.change hk hu]
     rfl

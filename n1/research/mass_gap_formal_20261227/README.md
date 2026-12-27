@@ -710,7 +710,7 @@ control both tails, then send the first moments to zero at each site.
 probability kernels of shrinking radii. Their compressed products
 converge in operator norm to $U$ at each fixed cutoff and unit system.
 The common smooth domain, strong resolutions, time group data and
-spacelike form of locality are inputs. Section 2.17 fixes a sector. H1 still
+spacelike form of locality are inputs. Section 2.19 fixes a sector. H1 still
 requires these products to be realized in it.
 
 ### 2.11. Boosts and the zero-transfer term
@@ -817,7 +817,7 @@ $$
 $$
 The spectral realizations, covariance, energy domain, local density
 and vacuum hypotheses enter explicitly. H1 must realize them together
-on the sector of §2.17. The strict timelike estimate belongs to C5.
+on the sector of §2.19. The strict timelike estimate belongs to C5.
 
 ### 2.12. Timelike vectors created from the vacuum
 
@@ -911,7 +911,7 @@ $$
 over the fixed angular subdivision and spin expansion. There is no
 uniform strict rate here as $s$ tends to zero. The common realization
 of the domains, joint spectral calculus and covariant field orbits
-on the sector of §2.17 belongs to H1.
+on the sector of §2.19 belongs to H1.
 
 ### 2.13. Displacement integral and endpoints
 
@@ -1003,7 +1003,7 @@ a uniform even boost family with fixed-separation timelike inputs,
 and a uniform odd boost frame at the terminal energy. The unit
 identity supplies the same primitive and the high point derivatives.
 Deriving these data simultaneously for all samples and tests from
-the continuum hypotheses on the sector of §2.17 belongs to H1.
+the continuum hypotheses on the sector of §2.19 belongs to H1.
 
 ### 2.14. Two real circles through both poles
 
@@ -1201,7 +1201,128 @@ input realization of §2.15 remain necessary for composition. The
 operator limit with the same denominator needs the local estimates
 of D3–D6.
 
-### 2.17. Common domain and translation spectrum
+### 2.17. The small-region estimate
+
+Input **0859053e07c8f1e111c2eaa049679992c654756a**,
+proof **f9563938122313144a0cd47b49a599660fc49bbb**.
+[Distinct internal AI review](formal_local_review_dec27.md), D3.
+Xu Appendix D.2, lines 1944–2002.
+
+At energy $E$ and radius $r$, work at radius one with $e=Er$.
+Let $A$ be a time-smoothed even Hermitian contraction, $Q_0$ a
+Hermitian charge and $\Gamma$ the grading. With $H$ in these units,
+put $N=1+H$ and $S=i\Gamma[Q_0,A]$ on the common smooth domain.
+[Time differentiation](XuGap/BallSmooth.lean) gives bounded iterated
+commutators of $A$ with $N$. For every natural $m$ the charge bound gives
+$\|N^mSx\|\le C_m\|N^{m+1}x\|$ and
+$\|[N^m,S]x\|\le K_m\|N^mx\|$.
+If $y$ is orthogonal to $N^m(t+S)\mathcal D_\infty$, skew symmetry
+and $t\ge K_{m+1}+1$ give
+$
+ \begin{aligned}
+ \|N^{m+1}x\|^2
+ &\le\operatorname{Re}\langle N^m(t+S)x,N^{m+2}x-y\rangle\\
+ &\le(t+C_m)\|N^{m+1}x\|\|N^{m+2}x-y\|.
+ \end{aligned}
+$
+Take $N^{m+2}x\to y$. Then $N^{m+1}x\to0$.
+Testing against the smooth domain [gives](XuGap/GraphDense.lean) $y=0$.
+
+For a remote generating field of energy order $m$, this density lets
+the inverse $R_t$ of $t+S$ preserve the closed field graph for large $t$.
+For a fixed admissible $u>0$, choose $t\ge u$ separately for each field.
+[Iteration](XuGap/GraphResolvent.lean) of
+$
+ R_u=R_t+(t-u)R_tR_u,\qquad (t-u)\|R_t\|\le1-u/t<1
+$
+on both graph coordinates gives a common inverse. The opposite sign
+of $S$ gives its adjoint. Thus $R_u$ commutes with the remote algebra.
+For a remote even smear $B$ the [two graded identities](XuGap/GraphLocality.lean)
+give
+$
+ [[Q_0,A],B]=0,\qquad
+ \{[Q_0,A],[Q_0,B]\}
+ =[[Q_0^2,A],B]-\{Q_0,[[Q_0,A],B]\}=0 .
+$
+Only ordinary locality with the generators and their variations,
+and locality of the translation derivative with $B$, enter here.
+
+For coefficients $(1,z)$ and their conjugates on the two chiralities,
+$Q_0^2$ is twice the momentum in direction
+$(1+|z|^2,2\operatorname{Re}z,-2\operatorname{Im}z,1-|z|^2)$.
+The choices $0,1,-1,i$ span the four directions. For $|z|\le1$,
+$\|Q_0P_e\|\le8\sqrt e$. The [full first variation](XuGap/BallColumn.lean)
+enters the odd box before compression. A divided test of box cost $K$
+at transfer $\tau$ contributes at most
+$
+ \tau^{-1}16\sqrt e\,K\tau^{3/2}=16K e\sqrt{\tau/e}.
+$
+Write $L$ for the sum of $16K$ over the fixed patches.
+[Centering](XuGap/BallCenter.lean) removes zero transfer.
+At $\tau=e4^{-j}$ the series costs $2Le$. Undoing the average and
+splitting an even contraction $X$ into Hermitian parts gives
+[small_ball](XuGap/BallSmall.lean)
+$
+ \|P_E(X-\langle\Omega,X\Omega\rangle\,1)P_E\|
+ \le 8L\,Er,\qquad 0<Er\le1 .
+$
+The separation margin and normalized bump are fixed before $X,E,r$.
+The [BallObservation](XuGap/BallObservation.lean) input to EvenLocalBand
+includes smooth-domain and spectral data. Sections 2.19 and 2.20 give
+a direct realization of the conclusion on a single continuum sector.
+
+### 2.18. Short time smears in the norm of the full column
+
+[Proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b861ff272878c7f5121363e73bce8288b78eccd2).
+[D4 review](formal_lift_review_dec27.md). Xu v2 D.3, lines 2004–2069,
+using the time smears of C.1, lines 1730–1740.
+
+In each choice of units $i$, let $V_i=P_1$ and
+$Y_{ij}=P_{j+1}X_iP_{j+1}$. Put energy one in the first output
+piece $[0,1]$. The remaining pieces are $(j,j+1]$ for integers $j\ge1$.
+The [transfer generator](XuGap/LiftSpectrum.lean) $A_j$ on each
+piece differs from $\mathrm i j$ by at most one in operator norm.
+For a time test $g$, let $u_j(g)$ be the output piece applied to
+the entire input band, taken in the supremum norm over $i$.
+The bound $\|Y_{ij}\|\le C(1+j)^m$ and $m+3$ integrations by parts
+give, with $L(g)$ the test cost in [LiftBand](XuGap/LiftBand.lean),
+$
+ (1+j)\|u_j(g)\|\le L(g)(1+j)^{-2},\qquad
+ \|\exp(zA_j)\|\le \exp(|z|-j\operatorname{Im}z)
+ \quad(\operatorname{Im}z\ge0).
+$
+Thus the series and its first derivative converge locally uniformly
+up to the real axis. In the quotient by the closed span of columns
+supported in $[-r,r]$, the translates of a smooth bump of radius
+$\rho<r$ vanish on $|t|<r-\rho$. Their boundary derivative vanishes
+there. [Extension by zero](XuGap/LiftEdge.lean) and uniqueness give
+zero on every real translate. Integrate these translates against
+$g$, interchange the tests and send $\rho$ to zero.
+This [density argument](XuGap/LiftDensity.lean) takes place in the
+required column norm. It bypasses the auxiliary four-dimensional
+Schwartz density assertion.
+
+Fix $g$ of integral one, nonnegative and supported in $[-1/4,1/4]$.
+On the first piece the conjugation error is at most
+$2|t|\|Y_{i0}\|$. For any $r,\epsilon>0$,
+[short_compression](XuGap/LiftShort.lean) gives one smooth $f$
+supported in $[-r,r]$ such that for every $i$,
+$
+ \|X_i(f)V_i\|\le 2L(g)+\epsilon,\qquad
+ \|Y_{i0}\|\le2\big(\epsilon+\|V_i X_i(f)V_i\|\big).
+$
+If $\|Y_{ij}^\dagger\Omega\|\to0$ at each fixed $j$, then
+$\|X_i^\dagger(\bar f)\Omega\|\to0$ by the summable bound for
+this fixed test. The [adjoint](XuGap/LiftVacuum.lean) acts before
+output restriction. Its vacuum column includes arbitrarily high energies.
+
+### 2.19. Common domain and translation spectrum
+
+The [integration review](formal_compatibility_review_dec27.md) records
+the names in **43474e2480fed024146477c89542c34dccb5f339**.
+The D5 graph scale proof now lives in
+[AffiliatedScale](XuGap/AffiliatedScale.lean). The original module name
+belongs to the D3 proof in §2.17.
 
 Proof **7c5c309c8330a523a8d706a79c22038df7f11f14**.
 [Independent internal AI review of A1 and A2](formal_sector_review_dec27.md).
@@ -1235,11 +1356,14 @@ continuum inputs. [LorentzSupport](XuGap/LorentzSupport.lean) passes
 covariance to the support of the joint spectrum, including longitudinal
 boosts in each spatial direction.
 
-### 2.18. Uniform measurements in a small cone
+### 2.20. Uniform measurements in a small cone
 
 Proof **3e2786751009bf13db031b11244bafebdc71ca85**.
 [Independent internal AI review of D3](formal_measurement_review_dec27.md).
-Xu Appendix D.2.
+[Integration addendum](formal_measurement_merge_review_dec27.md) for
+**70e21aec239e69bedf9c85c36576069634ecd7a3**. This second proof of
+Xu Appendix D.2 gives the sector interface for the strict lift. The
+rubric keeps the single existing D3 decision of §2.17.
 
 Let $A$ be any even local contraction in the region $|t|+|\mathbf x|\le r$.
 For $E,r>0$ and $rE\le1$, [small_measurement](XuGap/SmallMeasurement.lean)
@@ -1271,11 +1395,13 @@ compressed norm. Real and imaginary parts give the assertion for
 all even contractions. At $r=\eta/E$ this gives the uniform bound
 $C\eta$ used in separation.
 
-### 2.19. Short time supports and local columns
+### 2.21. Short time supports and local columns
 
 Proof **efa1d469ebb69fd4d4ea313bcf502d9f72848c79**.
 [Independent internal AI review of D4](formal_short_review_dec27.md).
-Xu Appendix D.3.
+Xu Appendix D.3. The proof in §2.18 and its evidence remain the basis
+for the D4 score. This version supplies the time averages on the same
+smooth sector as the local observations in §§2.19–2.20.
 
 The source of uniformity in [ShortSpan](XuGap/ShortSpan.lean) is
 the choice of a single normed space for the family of scales.
@@ -1297,14 +1423,14 @@ vacuum convergence and a summable bound for the high tail.
 [ShortLift](XuGap/ShortLift.lean) retains the conjugate coefficients
 in the adjoint vacuum vector.
 
-### 2.20. Bounded local approximation and separation
+### 2.22. Bounded local approximation and separation
 
 Proof **e5fc3d90e6f95f2fbc65f64f129e8c3c4237de13**.
 [Independent internal AI review of D5](formal_graph_review_dec27.md).
 Xu Appendix D.3.
 
 The projection onto the graph of the rescaled closed smear supplies
-the bounded approximants in [GraphScale](XuGap/GraphScale.lean)
+the bounded approximants in [AffiliatedScale](XuGap/AffiliatedScale.lean)
 and [GraphApprox](XuGap/GraphApprox.lean). The construction preserves
 locality and parity. For a short sum [GraphSum](XuGap/GraphSum.lean)
 uses the common adjoint domain to obtain a single-valued closure.
@@ -1326,10 +1452,10 @@ tolerances using a fixed upper bound for $\|B\|$. Only after this
 choice is the threshold on the adjoint vacuum vector used. This
 order gives a norm estimate on the whole band.
 
-### 2.21. Strict smallness on the physical band
+### 2.23. Strict smallness on the physical band
 
 Proof **e433e8af8b890734f8ac935676243e96e567a898**.
-[Independent internal AI review of D6](formal_lift_review_dec27.md).
+[Independent internal AI review of D6](formal_sector_lift_review_dec27.md).
 Xu Appendix D.3.
 
 [PointOperators](XuGap/PointOperators.lean) and
@@ -1360,7 +1486,7 @@ scale. Common bounds on those columns are proved in the lift.
 The reviewed D6 implication leaves the realization of these
 identities on the sector to the composition step.
 
-### 2.22. A fixed profile for the translation charge
+### 2.24. A fixed profile for the translation charge
 
 Proof **95ced22d810684b69e3d963e4dc45e0f7cf09779**.
 [Independent internal AI review of E1](formal_hook_review_dec27.md).
