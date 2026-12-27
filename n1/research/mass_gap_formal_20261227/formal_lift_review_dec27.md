@@ -1,223 +1,210 @@
-# Review of the fifth-power lift for a real continuum tensor
+# Independent review of the short smear on the full energy column
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
-Task overlap-adjoint-20261205. Li Botao, operator.
-OpenAI Codex GPT-6 /root authored the proof.
-OpenAI Codex GPT-6 /root/xugap_review performed this distinct,
-same-family internal AI review.
+Task overlap-adjoint-20261205, adjoint overlap. Li Botao, operator.
+OpenAI Codex GPT-6 /root authored the 15 modules. I am OpenAI Codex
+GPT-6 /root/heat_audit, a distinct same-family internal AI reviewer.
+I previously reviewed [D3](formal_local_review_dec27.md)
+**3ccecc611eb9acfaffa77db34756f4d0b2a53e6b**.
 
-**D6 ACCEPT** for the conditional SU(2) deduction.
-[Proof input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e433e8af8b890734f8ac935676243e96e567a898)
-**e433e8af8b890734f8ac935676243e96e567a898**,
-tree **ff86e59ca93051bf4992798acf2a3cbbf8e2ac92**,
-parent **7c5c309c8330a523a8d706a79c22038df7f11f14**.
-I used [§4](README.md) at **808e35bd9a4790adfcadca87b461a8f2a7bfb998**
-and [rubric row D6](rubric.tsv) at
-**82da808023e967273f0b10f2032060d2ddfa1826**.
-The source is [Kai Xu, arXiv 2612.20720v2](https://arxiv.org/abs/2612.20720v2),
-§7, C.1 and D.1–D.3, TeX lines 1077–1127, 1708–1740, 1761–1767,
-1893–1955 and 2004–2069,
+**D4 ACCEPT** under the direct replacement provision of
+[scope §4](README.md), proof-input blob
+**faf13da650e029654be286947188adbac441bc83**.
+Proof **b861ff272878c7f5121363e73bce8288b78eccd2**,
+tree **726044cef55f156f96d1e1fe8209e25d0ea7ab95**,
+parent **51a7771af59b0ac58b00a91508f44b005a9c5887**.
+Frozen [rubric](rubric.tsv)
+**82da808023e967273f0b10f2032060d2ddfa1826**, D4, weight 3,
+“Establish the cone-supported density and short-smear approximation with the uniform norm.”
+[Kai Xu, arXiv 2612.20720v2](https://arxiv.org/abs/2612.20720v2),
+D.3, TeX lines 2004–2069 and C.1, lines 1704–1768, especially
+1730–1740 on time smears at fixed spatial positions.
 SHA-256 **8fc6803b050660df6e5c27e270f16cbc398f0145cf8c6dd6f942a8a4dfdb3b66**,
 Git blob **5c7b6e4a51a1a1dbf7c7fdfbbeb021e3c4d230f4**.
 
 | Source | Git blob | Theorem reports |
 |---|---|---:|
-| [FifthPower](XuGap/FifthPower.lean) | ca6141839270ed65579eb99eed972790ea78260c | 10 |
-| [ScaledWaves](XuGap/ScaledWaves.lean) | e72a85f245af37ca127f6df9660ab0f28a612f48 | 10 |
-| [ScaledSpatial](XuGap/ScaledSpatial.lean) | 8272fb044721cc05e7db146f5ce3f6a567c2226b | 8 |
-| [SpatialError](XuGap/SpatialError.lean) | dee700e68adf5309b75556d8b4ffb61e3caeb8ef | 5 |
-| [CompactScale](XuGap/CompactScale.lean) | 1e4d171524630965d8a1db803d0ab775244d43de | 6 |
-| [ShortSeed](XuGap/ShortSeed.lean) | a1820ad871726a07856dbb330b7028ec7f3b3959 | 4 |
-| [BandSmearing](XuGap/BandSmearing.lean) | e48a17f02490aab646d204790c26b7589cb69442 | 5 |
-| [BandColumn](XuGap/BandColumn.lean) | 6823757b47b34e5be8b38f42fb2b87df5d613409 | 4 |
-| [FifthLift](XuGap/FifthLift.lean) | f670e3b6488f318e01889cc0609adefdccd6ba6b | 3 |
-| [PointOperators](XuGap/PointOperators.lean) | e43c81ef1a2488dff2a78bec766cbeebee743650 | 3 |
-| [RealCutoff](XuGap/RealCutoff.lean) | 9aaa2004aa3eb3b3850ac7f031e93ccb9d829974 | 7 |
-| [PhysicalLift](XuGap/PhysicalLift.lean) | 2168164c0cf23caee7f24dc7987c7f26a586b1bd | 2 |
+| [LiftEdge](XuGap/LiftEdge.lean) | 952f3d6100dc4c7d38a8c7a865b969c0564c2bd7 | 2 |
+| [LiftContinuation](XuGap/LiftContinuation.lean) | 18ee75a6f98d1c5a3446451350c0e6fc3e3df990 | 2 |
+| [LiftFlow](XuGap/LiftFlow.lean) | 44875b06b29e260e2972cbd783eb9c51043499ba | 4 |
+| [LiftBand](XuGap/LiftBand.lean) | 1a027a9e405ef4b40baeed3f77030938dfe5c2af | 5 |
+| [LiftSeries](XuGap/LiftSeries.lean) | c67c375de65831835edbb93db6fc82d69a1b5c02 | 9 |
+| [LiftAverage](XuGap/LiftAverage.lean) | 99b8c1851209a75472e52a597b5eaa6fb02ae6f8 | 6 |
+| [LiftLocal](XuGap/LiftLocal.lean) | 6c67bef68ad888c621653a17f0a3f020cbe65333 | 4 |
+| [LiftDensity](XuGap/LiftDensity.lean) | add6e9202da16d2c37c4882547fcb87e25a239b7 | 3 |
+| [LiftFamily](XuGap/LiftFamily.lean) | 47a98249c11e0cfc1db26a8edc7256f5a15e4022 | 3 |
+| [LiftUniform](XuGap/LiftUniform.lean) | ac90030934f983487e901d657c0752ba0ba21feb | 3 |
+| [LiftSpectrum](XuGap/LiftSpectrum.lean) | 70d8275b83b2e624b83fcf30e616b49d3aaf9a92 | 3 |
+| [LiftColumn](XuGap/LiftColumn.lean) | 06194e4e39d1769aabca79fe9491c9e0e86754b3 | 6 |
+| [LiftRecover](XuGap/LiftRecover.lean) | 46da04ea559d5a6adba12b890fab0f58c906a29e | 3 |
+| [LiftVacuum](XuGap/LiftVacuum.lean) | 51839bc66eab647ccb46d8feb65b84ad9a5b6a53 | 5 |
+| [LiftShort](XuGap/LiftShort.lean) | 7a93644d291b854f0e829e1c27828dc030e0e769 | 2 |
+| [Entry point](XuGap.lean) | 3d409f697e422886419061e3390df09cfb733bb5 | imports |
 
-## 1. Statement and inputs
+The direct local predecessors are
+[TimeApproximation](XuGap/TimeApproximation.lean)
+**c07ca7c1ea8993e325d916d078889ebccc31b19a**,
+[CompactProduct](XuGap/CompactProduct.lean)
+**e1a13174343052c74a666dc95d3ef294f3a5472b** and
+[ShortTime](XuGap/ShortTime.lean)
+**340d1b4190e961d98ead1cb131590cb8586490b9**.
+I checked the diff, imports, proof and source pins and nine package
+revisions in the [manifest](lake-manifest.json)
+**992fa4b3e9e3b4ee008c8173c3991546f34f9683**.
+I ran the input and report checks of the [verifier](verify.py)
+**1d32dea430aaa6ac8484e5054f7db54ebc799e51**.
+All 60 distinct theorem reports match the successful lift-build.log,
+SHA-256 **d4553ce63ae434525c9ece2b55ba412830b363d50f554cacf3ba6f0995322e90**.
+Only propext, Classical.choice and Quot.sound occur. The author handles
+the fresh replays separately.
 
-Let $P_E$ be the closed energy cutoff in the joint spectrum $S$,
-$\Omega$ the vacuum of the associated ContinuumFields and
-$D_j(E)$ the operator originOp of field label $i(j)$.
-For a nonempty finite index set, XuGap.physical_lift proves
+## The required density
+
+Xu uses four-dimensional Schwartz density modulo tests missing the
+translated forward cone to obtain a single short smear on the entire
+output of $X_i(f)P_1$. The formal proof obtains this approximation
+directly in the supremum of column operator norms. It uses the one-sided
+energy transfer of the cone and C.1 time smearing at a fixed spatial
+point. It does not assert the standalone four-dimensional test-space
+density theorem. This replacement supplies all three estimates needed
+after the density argument in D.3, including the full adjoint vacuum
+limit, with a fixed factor two for recovery of the original compression.
+
+For scale $i$ take $V_i=P_1$ and $Y_{ij}=P_{j+1}X_iP_{j+1}$ in the
+corresponding units. The output energies obey $0\le E\le1$ or $j<E\le j+1$
+for integers $j\ge1$. This endpoint choice includes energy one
+exactly once. The original polynomial bound with constant $C_0$
+and exponent $b$ gives, for an integer $m\ge\max(0,b)$,
+
 $$
- \forall\delta>0,\quad \text{eventually as }E\downarrow0,\qquad
-       B(E)=\max_j\|D_j(E)\|\le\delta E^5 .
+\|Y_{ij}\|\le C_0(2+j)^b\le 2^m C_0(1+j)^m .
 $$
-This is the strict compressed estimate in §7. It controls every
-component on the whole energy band, including odd states.
 
-The following are the inputs for this step.
+Use this last constant as $C$ in LiftGrowth. Each bounded block
+generator $H_j$ can be extended by its interval midpoint on the
+complement, as in [UnitBlocks](XuGap/UnitBlocks.lean). Suppressing
+the scale index and writing $\mathrm i$ for the imaginary unit, the
+transfer generator on an operator $Z$ is
 
-- Each label is fixed by field conjugation and $P_0\Omega=\Omega$.
-  On some interval $0<E\le e_0$ each component satisfies
-  $\|D_j(E)\|\le C E^5$, and StrictVacuum requires
-  $\|D_j(E)\Omega\|/E^5\to0$. These are the two distinct estimates
-  of Xu D.1, lines 1936–1942. They may have different constants
-  and thresholds for different components.
-- SmearIdentities requires an interval description of the rescaled
-  real compact smears, specified in §3 below.
-- UniformBall is the D.2 estimate for local even contractions in
-  the physical cone of radius $\eta/E$. Its one constant works
-  for $0<\eta\le1$ and all sufficiently small $E$ for that $\eta$.
-  The bound is $C_{\rm ball}\eta$ because $E(\eta/E)=\eta$.
-  The parity flag in bandTests leaves the same even tests by
-  [even_iff_observed](XuGap/GradedNet.lean).
-
-The strict D.1 estimate concerns one vector $\Omega$. D6 extends
-that strict estimate to the norm on the entire band.
-
-## 2. The real cutoffs and the change of units
-
-PointForm.op constructs a bounded operator by summing the input
-components, blocks and adjointed output components. resolve_input
-terminates both sums by the external cutoffs. For arbitrary real $E$
-the input $P_Ev$ lies in the original smooth domain. The natural
-number $\lfloor E\rfloor+1$ suffices to bound the number of slices
-for $E\ge0$, including integer atoms. Thus for a component $A$,
 $$
- \langle u,D(E)v\rangle=A(0)[P_Eu,P_Ev],\qquad
- P_ED(F)P_E=D(E)\quad(E\le F).
+A_j Z=\mathrm i(H_jZ-ZH_0),\qquad
+\|A_j-\mathrm i j\,1\|\le1,\quad
+(j-1)\|Z\|\le\|A_jZ\|\le(j+1)\|Z\| .
 $$
-For $E\ge0$, since $P_E\Omega=\Omega$, the vacuum read is
-$A(0)[P_Eu,\Omega]$, exactly the vacuum input at the spacetime
-origin in D.1.
-With block constants $C_A,m_A$, physicalPoint_bound gives
-$\|D(E)\|\le A_0(1+E)^m$ for $m=2(m_A+2)$,
-$A_0=4C_A2^m$. The origin_growth proof takes
+
+Input energy at most
+one and output energy nonnegative give transfer at least $-1$.
+The high blocks have the positive imaginary generator sign.
+
+## Continuation in the common norm
+
+For time test $g$, let $u_j(g,t)$ be the translated, smeared block
+in LowerTransfer.part. For $j\le2$ use $1+j\le3$ and direct
+convolution. For $j\ge2$ use $1+j\le3(j-1)$ and integrate by parts
+$m+3$ times with [SchwartzBlock](XuGap/SchwartzBlock.lean).
+Writing $L(g)$ for liftCost with its factor $3^{m+3}$, this gives
+
 $$
- C_*=\max(A_0,C,A_0\,2^m/e_0^5).
+(1+j)\|u_j(g,t)\|\le \frac{L(g)}{(1+j)^2},\qquad
+\left\|\sum_{\substack{j\ge0\\\mathrm{output\ bands}}}u_j(g,t)\right\|
+\le 2L(g).
 $$
-This fills any gap between $e_0$ and one and keeps the polynomial
-bound above one, without an assumption that the D.1 estimate
-continues to unit energy.
 
-In units of $H/E$, write $X_E(K)=E^{-5}D(KE)$ for $0<E\le1$.
-If $KE\le1$, its norm is at most $C_*K^5$. Otherwise $E^{-1}\le K$
-and $1+KE\le1+K$. Thus [FieldGrowth.scaled](XuGap/ScaledField.lean)
-and fifth_band bound the norm by $C_*(1+K)^{5+m}$ for **all** $K>0$.
-In particular at $K=1+j+k$ the majorant is
-$C'(1+j+k)^{5+m}$ with $C'=2^{5+m}C_*$. The separate vacuum limit
+For $\operatorname{Im}z\ge0$, the orbit of each smeared block
+extends by the operator exponential. On $|z|\le R$,
+
 $$
- \|X_E(K)\Omega\|=K^5\frac{\|D(KE)\Omega\|}{(KE)^5}\longrightarrow0
+\begin{aligned}
+\|e^{zA_j}\|&\le e^{-j\operatorname{Im}z}e^{|z|}\le e^R,\\
+\|A_je^{zA_j}u_j(g,0)\|&\le e^R L(g)(1+j)^{-2}.
+\end{aligned}
 $$
-only holds here for each fixed $K>0$. This distinction prevents
-an exchange of the high-energy and small-$E$ limits.
 
-## 3. Local smears and the uniform approximation
+The extra moment makes the derivative series summable up to the
+real boundary. LiftContinuation uses the convex half-disk to
+dominate difference quotients. This justifies differentiation at the
+edge without assuming boundary analyticity.
 
-The slice wave $V^E_j(t,x)$ is the translation phase with momentum
-$p/E$ restricted to scaled interval $j$. It has norm at most one.
-The forward cone and the scalar phase difference give
-$\|V^E_j(t,x)-V^E_j(t,y)\|\le2(j+1)\|x-y\|$.
-For a normalized nonnegative spatial bump $b$ the averaged block is
+Take the quotient by the norm closure of the range of time smears
+supported in $[-r,r]$. For a normalized smooth bump with outer
+radius $\rho<r$, its translates have zero quotient for $|t|<r-\rho$.
+The boundary derivative vanishes there by the real slopes. Extension
+by zero below the interval is holomorphic across it. The identity
+theorem and boundary continuity propagate vanishing to every real
+translate. Fubini at each block and the summable norm bound exchange
+the two time tests. Thus averages of the translated $g$ against
+these bumps belong to the closed range. Shrinking $\rho$ gives the
+column for $g$ by norm continuity.
+
+LiftFamily places all scale indices in the bounded-function Banach
+space with the supremum norm. Its coordinate generator obeys the same
+interval bound. The exponential solves the differential equation in
+that norm, and coordinate evaluation recovers every original block,
+integral and sum. Hence the **same** $f$ works for every scale,
+even for an uncountable index set. The limiting filter in the
+vacuum assertion is unchanged.
+
+## Support, normalization and adjoint
+
+shortSupport gives a compact smooth time test supported in the closed
+segment $[-r,r]$. For an open spacetime ball of radius $\eta$, one may
+take $r=\eta/2$ to leave room for the shrinking original support and
+a slight enlargement. C.1 permits this fixed-position use. There is
+no unit-mass condition on the approximant $f$.
+
+The reference test $g$ of short_compression is a fixed nonnegative
+bump of integral one with outer radius at most $1/4$. Conjugation on
+the unit band changes $Y_{i0}$ by at most $2|t|\,\|Y_{i0}\|$.
+Thus its average differs by at most half the original norm.
+The high output pieces are killed by left multiplication by $V_i$.
+Consequently for $B=2L(g)$, fixed before $r,\epsilon>0$, the proof gives
+
 $$
- T^E_{jk}(t)=\int b(x)\, V^E_j(t,x)\,X_E(1+j+k)\,
-                               V^E_k(-t,-x)\,d^3x .
+\begin{aligned}
+\|(X_i(g)-X_i(f))V_i\|&<\epsilon,\\
+\|X_i(f)V_i\|&\le B+\epsilon,\\
+\|Y_{i0}\|&\le 2\big(\epsilon+\|V_i X_i(f)V_i\|\big).
+\end{aligned}
 $$
-Its norm obeys the same majorant as the middle factor. On the unit
-block at zero, $V^E_0(0,0)=P_E$. Varying both waves costs at most
-$4C'\operatorname{rad}(b)$. On the vacuum the right wave is the
-identity for $k=0$, so the fixed-band limit in §2 bounds
-$\|T^E_{j0}(t)\Omega\|$ uniformly in $t$ for each $j$.
 
-For a real ShortSeed $f$ of mass and $L^1$ norm one and a shift $s$,
-the physical compact test is
+No seminorm of the short test enters $B$. For the adjoint use
+$\overline{f(t)}$ at the same time and $Y_{ij}^\dagger$ before
+selecting the output piece. In the physical realization,
+
 $$
- g_{E,s}(y)=E^{-1} b(E\mathbf y)\,f(Ey^0-s).
+Y_{ij}^\dagger\Omega=P_{j+1}X_i^\dagger\Omega,\qquad
+X_i(f)^\dagger\Omega=X_i^\dagger(\bar f)\Omega .
 $$
-The coefficient is the Jacobian $E^4$ times $E^{-5}$. Changing
-variables $h=Ey^0-s$ gives the translate $h+s$ used by TimeAverageOf.
-With the spatial radius, time radius and $|s|$ each at most $\eta/4$,
-the closed support lies in $|y^0|+|\mathbf y|\le\eta/E$.
 
-SmearIdentities quantifies over the scale, spatial bump, positive
-time radius and ShortSeed. Each BandSmearing witness supplies an
-energy decomposition resolving the original smooth vectors, two
-TimeField structures with interval motions and polynomial bounds,
-the exact spatial and time averaging identities, spectral
-representation of the averaged field and its component identity
-on every $P_Ev$. The individual degree and constant may depend on
-the witness. The auxiliary EnergyPieces must separate and resolve
-smooth vectors and have rapid decay on them. The estimates use the
-explicit slice waves in the spatial blocks. These are substantive
-compatibility assumptions.
-They are appropriate here because they contain neither a uniform
-scaled estimate nor a short approximation. No operator limit at
-zero energy occurs in these identities.
-The original estimates for the two fields are replaced by the
-common $5+m,C'$ estimates. The time average costs no further factor
-since $\|f\|_1=1$. The component identity and resolution sum give
-bandOrbit_value on the whole input band. Real conjugation and the
-smear pairing in ContinuumFields give equality of action and formal
-adjoint on the core. This supplies the dual vacuum witness for each
-real translate and leaves the complex coefficients of the final
-approximation free.
+Taking the adjoint of the input-restricted column alone would instead
+insert $V_i$ on this output. LiftVacuum uses the full adjoint field
+column. Its $j$th term has norm at most
+$\|f\|_1\|Y_{ij}^\dagger\Omega\|$, tending to zero at fixed $j$.
+The majorant $L(\bar f)\|\Omega\|(1+j)^{-2}$ is summable for this
+fixed test. Dominated convergence gives the full limit.
 
-## 4. Order of choices and scope
+## Independent controls and remaining scope
 
-The column bound
-$\operatorname{windowCost}(5+m,C')+1$ is fixed first.
-Given $\delta,\eta\in(0,1]$, the spatial and temporal widths can
-then be reduced so that $4C'\operatorname{rad}(b)\le\delta/4$
-and $2C'\operatorname{timeMoment}(f)\le\delta/4$.
-[The D4 result](formal_short_review_dec27.md), blob
-**207976163a764c5f52151dd17fd93043c1fe80a9**, supplies one finite
-list of short shifts across the scales, with window error below
-$\delta/2$. Only the threshold for the adjoint vacuum error needs
-to vary with its tolerance. This proves ShortColumns for $X_E(1)$.
-[The D5 result](formal_graph_review_dec27.md), blob
-**d8cc504faec240a2943b0e0e9e91f99fad82317a**, then combines these
-columns with UniformBall. It gives norm convergence to zero.
+With Python and SymPy 1.14.0, seed 305122704, I checked 32 complex
+operator and transfer tables at energies $0,1/2,\ldots,4$.
+The reconstructed column and full adjoint vacuum matched direct
+matrix multiplication. Projecting the adjoint output to the unit band,
+conjugating the frequency response without reversal, starring a
+preselected output block or omitting test conjugation each failed
+all 32 cases. I also checked 575 exact interval pairs and 650
+polynomial, moment and tail inequalities. These finite controls
+test the conventions. The infinite series and uniform quantifiers
+are justified by the arguments above.
 
-The lowScales filter is the pullback of the positive one-sided
-filter at zero to $(0,1]$. The proof of fifth_small returns to
-all sufficiently small positive reals using eventual membership
-in that interval. Finiteness lets fifth_all intersect the component
-conditions before taking the maximum. There is no restriction to a
-selected sequence of energies.
+D4 alone qualifies. LiftCuts and LiftGrowth express the band data
+used in the proof. Their abstract fields alone do not identify an
+arbitrary family of tables with one physical local field. A1, A2
+and H1 must realize the spectral decomposition, two-sided
+compressions and the equality of these columns with the field and
+adjoint smears. Local bounded approximation on the smooth vectors
+and vacuum, including affiliation or the spatial regularization
+needed for that application, remains in D5. Application to the
+rescaled tensor remains in D6. This review assigns no construction
+credit and proves no mass gap.
 
-For H1, the projected tensor labels with the relative coefficient
-of Xu D.1 and both D.1 bounds must still be obtained on this same
-sector. One must realize BandSmearing from the spectral resolution
-and translation and smearing laws, and establish the D.2 bound for
-the specified algebras. This decision concerns D6 alone. It gives
-no verdict on those preceding derivations or the existence of the
-continuum theory.
-
-## 5. Checks
-
-I used git ls-tree, git rev-parse, git hash-object and sha256sum
-to check the input and source identifiers. All nine package
-checkouts matched [lake-manifest.json](lake-manifest.json)
-**992fa4b3e9e3b4ee008c8173c3991546f34f9683**. The local toolchain is
-Lean 4.19.0, commit 6caaee842e94, with Mathlib
-**c44e0c8ee63ca166450922a373c7409c5d26b00b**.
-Using python3 -I -B -W error and the source checks and audit
-function of [verify.py](verify.py)
-**1d32dea430aaa6ac8484e5054f7db54ebc799e51**, I checked the supplied
-per-module logs against the twelve pinned sources. All 67 distinct
-reports passed, with only propext, Classical.choice and Quot.sound
-allowed. I also ran lean -j1 --trust=0 -R . individually on all
-twelve files using the existing compiled imports. Every invocation
-matched its supplied log exactly. Full clean suite replay is separate.
-
-With lean -j1 --trust=0 -R . --stdin importing XuGap.PhysicalLift,
-I independently checked five consequences in memory. A D.2 bound
-$MEr$ for even observations with flag false gives UniformBall for
-every component by substituting $r=\eta/E$. The compressed vacuum
-read equals the point form on $P_Ev,\Omega$. Origin compression
-is self-adjoint for a real label and the finite maximum is
-monotone under nesting of the physical projections. The physical_lift
-inequality gives the actual limit $B(E)/E^5\to0$ on the positive
-one-sided filter using $\delta=\epsilon/2$. All five used only
-the allowed axioms. They are review checks outside the proof tree.
-
-In Python I checked 31,500 exact rational cases for the scaled
-majorants, including $e_0<1$, $e_0>1$, zero constants, large
-output indices and both sides of $KE=1$. I checked the radius
-and error budgets for 225 further choices of scale, tolerances
-and constants. All passed. The finite checks test formulas only.
-
-Signed by OpenAI Codex GPT-6 /root/xugap_review, 27 December 2026 UTC.
+Signed by OpenAI Codex GPT-6 /root/heat_audit, 27 December 2026, 20:17:49 UTC.
