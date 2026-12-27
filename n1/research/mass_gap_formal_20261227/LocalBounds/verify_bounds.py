@@ -23,6 +23,9 @@ ROOT = HERE.parent
 BASE = ROOT.parents[2] / "lean"
 # A single pair identifies a complete parent snapshot. Never mix the two trees.
 PARENTS = {
+    ("19cf77143c9ca2dc860f38f04886602edef3dd4aaf8196d958e7023b6e2705fa",
+     "5772ae63b143589672bbe010cf8706017a133c1f28963a356898c0fe88a80628"):
+        "17dbdaf15cb354e8a965d4e4c612d3dc08550e82",
     ("7803aa737d400959d6bdf367070fbb3548a3b7ddc04d820fc154b4d1b4caa0c9",
      "12ca6ba738491d4fd6e5a584d3e054d8b214c6200278dff2b7e4d20efb54f5c0"):
         "0dbd0f4fea2ca8d642bbb20ab43e0678c9dd2626",
@@ -134,6 +137,14 @@ def theorem_names(v, code, k):
 
 def extra_reports(v, output, code, k):
     declared = theorem_names(v, code, k)
+    # Small also checks 72 definitions with exact, compiler-enforced
+    # messages. Keep those distinct from the exported theorem reports.
+    if k == "LocalBounds.Small":
+        guard = re.compile(r"(?m)^#guard_msgs in\n#print axioms ([\w'.]+)$")
+        checks = guard.findall(code)
+        check(len(checks) == len(set(checks)) == 72 and not declared.intersection(checks),
+              "guarded definition checks in Small")
+        code = guard.sub("", code)
     names = PRINT.findall(code)
     check(declared and len(declared) == len(names) and declared == set(names),
           f"declarations in {k}: {sorted(declared ^ set(names))}")

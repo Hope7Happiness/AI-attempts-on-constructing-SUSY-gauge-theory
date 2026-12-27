@@ -18,12 +18,14 @@ import Mathlib.Topology.Baire.Lemmas
 Kai Xu, arXiv:2612.20720v2, Appendix D.2. The main result is
 `XuGap.D3.small_region`. Its continuum inputs are `Vacuum`, `Units`,
 `EnergyDomain` and `PhysicalNet`, with the original `Superalgebra` and
-`EnergyCut`. See `lift_measurement` and `PhysicalNet.probe_graph` for D.3.
+`EnergyCut`. The equivalent version using the closed graph alone is
+`small_region_from_graph`. See `lift_measurement`, `short_radius` and
+`PhysicalNet.affiliated_probe` for the application to D.3.
 
 We give a resolvent proof of the domain step and a real-space proof of
-the estimate. All powers and all
-graded products below act on the same smooth submodule. In the spatial
-argument the first variation has the **full** Hilbert space as target.
+the estimate. All powers and graded products act on a common smooth
+submodule. The spatial argument bounds the first variation in the
+**full** Hilbert space.
 -/
 noncomputable section
 
@@ -98,7 +100,8 @@ theorem D3.Regular.growth (s : Scale N) (h : D3.Regular N T) (m : ℕ) :
   change ∀ x, ‖T x‖ ≤ b * ‖N x‖ at bb
   refine ⟨a+b, by positivity, fun x => ?_⟩
   rw [pow_succ', Module.End.mul_apply, add_mul]
-  exact (le_trans (le_of_eq (congrArg norm (sub_add_cancel ((N^m) (T x)) (T ((N^m) x))).symm)) (norm_add_le _ _)).trans (add_le_add
+  exact (le_trans (le_of_eq (congrArg norm
+    (sub_add_cancel ((N^m) (T x)) (T ((N^m) x))).symm)) (norm_add_le _ _)).trans (add_le_add
     ((ba x).trans (mul_le_mul_of_nonneg_left (s.expand _) ha)) (bb _))
 
 /-- The generator in this proof is skew symmetric. -/
@@ -599,8 +602,8 @@ theorem D3.derivative_local (A : Spacetime → Module.End ℂ D) {x v : Spacetim
   rw [hb, ← Module.End.mul_apply, ht.eq]
   rfl
 
-/-- Positivity at finitely many spacelike separated sites. Each V i
-is skew, so the two Gram matrices have opposite off-diagonal entries. -/
+/-- The real parts of the off-diagonal Gram entries vanish by skew
+symmetry and spacelike anticommutation. -/
 theorem D3.odd_sum {ι : Type*} [Fintype ι] (V : ι → Module.End ℂ D)
     (sk : ∀ i, Skew (V i))
     (anti : ∀ i j, i ≠ j → V i * V j + V j * V i = 0)
@@ -2580,6 +2583,143 @@ theorem D3.Units.smooth_domain (m : Units V S P Γ) (hd : EnergyDomain S m.cut) 
   exact (le_of_mul_le_mul_right h (norm_pos_iff.mpr hw)).trans (le_max_left _ _)
 
 omit [CompleteSpace H] in
+/-- The adjoint pairing on the dense domain makes the ambient graph
+closure single-valued, even over vectors outside the initial domain. -/
+theorem D3.graph_unique {J : Module.End ℂ D} (hd : Dense (D : Set H))
+    (dual : ∀ a b : D, ⟪F a,b⟫_ℂ = ⟪a,J b⟫_ℂ) {u v w : H}
+    (hv : (u,v) ∈ (D3.graph F).topologicalClosure)
+    (hw : (u,w) ∈ (D3.graph F).topologicalClosure) : v = w := by
+  apply hd.eq_of_inner_left
+  intro y
+  have sub : (D3.graph F : Set (H × H)) ⊆
+      {p | ⟪p.2,(y : H)⟫_ℂ = ⟪p.1,(J y : H)⟫_ℂ} := by
+    rintro _ ⟨a,rfl⟩
+    exact dual a y
+  have closed := closure_minimal sub (isClosed_eq (by fun_prop) (by fun_prop))
+  have a : ⟪v,(y : H)⟫_ℂ = ⟪u,(J y : H)⟫_ℂ := closed hv
+  have b : ⟪w,(y : H)⟫_ℂ = ⟪u,(J y : H)⟫_ℂ := closed hw
+  exact a.trans b.symm
+
+omit [CompleteSpace H] in
+theorem D3.Units.preserves_core (m : Units V S P Γ) (hd : EnergyDomain S m.cut)
+    (x : Spacetime) (v : D) : V.U x v ∈ D := by
+  have shift (u w : D) : ⟪(weight S u : H),V.U x w⟫_ℂ = ⟪(u : H),V.U x (weight S w)⟫_ℂ := by
+    simp only [weight,LinearMap.add_apply,Module.End.one_apply,Submodule.coe_add,
+      inner_add_left,map_add,inner_add_right,m.move x 0]
+  have move (j : ℕ) (u w : D) :
+      ⟪((weight S ^ j) u : H),V.U x w⟫_ℂ = ⟪(u : H),V.U x ((weight S ^ j) w)⟫_ℂ := by
+    induction j generalizing w with
+    | zero => simp
+    | succ j ih =>
+      conv_lhs => rw [pow_succ',Module.End.mul_apply,shift,ih]
+      rw [pow_succ,Module.End.mul_apply]
+  apply m.smooth_domain hd
+  intro j
+  refine ⟨‖V.U x ((weight S ^ j) v)‖,fun u => ?_⟩
+  rw [move,mul_comm]
+  exact norm_inner_le_norm _ _
+
+/-- A vector belongs to all iterated domains of the closure of N when
+it starts an infinite chain in the closed graph of N on D. -/
+def D3.AllPowers (N : Module.End ℂ D) (v : H) : Prop :=
+  ∃ t : ℕ → H, t 0 = v ∧ ∀ j, (t j,t (j+1)) ∈ (D3.graph N).topologicalClosure
+
+omit [CompleteSpace H] in
+theorem D3.cut_nested (p : EnergyCut (S.P 0) P) {E L : ℝ} (he : 0 ≤ E)
+    (hl : E ≤ L) (v : H) : P E (P L v) = P E v := by
+  have h (w : H) : P L (P E w) = P E w := by
+    apply p.of_powers (he.trans hl) (ψ := p.core he w) ‖p.core he w‖
+    intro n
+    exact (p.low_powers he (p.core_fixed he w) n).2.trans
+      (mul_le_mul_of_nonneg_right (pow_le_pow_left₀ he hl n) (norm_nonneg _))
+  apply ext_inner_left ℂ
+  intro u
+  rw [← p.hermitian E he,← p.hermitian L (he.trans hl),h,p.hermitian E he]
+
+/-- The high-energy tail of one extra power makes each sequence of
+cutoff powers Cauchy. Its successive limits lie in a single closed graph. -/
+theorem D3.Units.all_powers (m : Units V S P Γ) (v : H)
+    (hv : ∀ j : ℕ, ∃ C : ℝ, ∀ E (hE : 0 ≤ E),
+      ‖(weight S ^ j) (m.cut.core hE v)‖ ≤ C) : AllPowers (weight S) v := by
+  let w (j n : ℕ) := (weight S ^ j) (m.cut.core (E := (n : ℝ)) (by positivity) v)
+  have step (j n : ℕ) : weight S (w j n) = w (j+1) n := by
+    simp only [w,pow_succ',Module.End.mul_apply]
+  have project (j n k : ℕ) (hnk : n ≤ k) : P n (w j k) = (w j n : H) := by
+    have hn : 0 ≤ (n : ℝ) := by positivity
+    change (m.cut.core hn (w j k) : H) = _
+    apply congrArg Subtype.val
+    unfold w
+    rw [power_reduce]
+    exact congrArg (weight S ^ j) (Subtype.ext
+      (cut_nested m.cut hn (show (n:ℝ) ≤ k by exact_mod_cast hnk) v))
+  have converges (j : ℕ) : ∃ z : H, Tendsto (fun n => (w j n : H)) atTop (𝓝 z) := by
+    apply cauchySeq_tendsto_of_complete
+    rw [Metric.cauchySeq_iff']
+    intro ε hε
+    obtain ⟨C,hC⟩ := hv (j+1)
+    obtain ⟨n,hn,hnε⟩ := ((eventually_gt_atTop (0 : ℕ)).and
+      ((tendsto_const_div_atTop_nhds_zero_nat (4*C)).eventually (gt_mem_nhds hε))).exists
+    have hp : 0 < (n : ℝ) := by exact_mod_cast hn
+    refine ⟨n,fun k hk => lt_of_le_of_lt ?_ hnε⟩
+    rw [dist_eq_norm,le_div_iff₀ hp,mul_comm,← project j n k hk]
+    have a : ‖weight S (w j k)‖ ≤ C := by
+      rw [step]
+      exact hC _ _
+    have b : ‖S.P 0 (w j k)‖ ≤ 2*C := by
+      have h := norm_sub_le (weight S (w j k)) (w j k)
+      rw [show weight S (w j k) - w j k = S.P 0 (w j k) from
+        add_sub_cancel_left _ _] at h
+      rw [two_mul]
+      exact h.trans (add_le_add a ((weight_expand S _).trans a))
+    have d := m.cut.core_contract hp.le (S.P 0 (w j k) : H)
+    change ‖P n (S.P 0 (w j k))‖ ≤ ‖S.P 0 (w j k)‖ at d
+    refine (m.cut.high n hp.le _).trans ((norm_sub_le _ _).trans ?_)
+    rw [Submodule.norm_coe]
+    linarith only [b,d]
+  choose t ht using converges
+  have h0 : Tendsto (fun n : ℕ => P n v) atTop (𝓝 (t 0)) := ht 0
+  refine ⟨t,?_,fun j => ?_⟩
+  · apply S.dense.eq_of_inner_left
+    intro u
+    refine tendsto_nhds_unique_of_eventuallyEq
+      (h0.inner (𝕜 := ℂ) (tendsto_const_nhds (x := (u : H))))
+      ((tendsto_const_nhds (x := v)).inner (𝕜 := ℂ) (cut_limit S m.cut u)) ?_
+    filter_upwards with n
+    exact m.cut.hermitian _ (by positivity) v u
+  · change (t j,t (j+1)) ∈ closure (D3.graph (weight S) : Set (H × H))
+    apply mem_closure_of_tendsto ((ht j).prodMk_nhds (ht (j+1)))
+    filter_upwards with n
+    exact ⟨w j n,Prod.ext rfl (congrArg Subtype.val (step j n))⟩
+
+/-- Equivalence with the usual maximal smooth-domain condition. This
+version mentions only the graph of 1 + H and has no cutoff hypothesis
+on the vector being tested. -/
+theorem D3.Units.domain_iff (m : Units V S P Γ) :
+    EnergyDomain S m.cut ↔ (∀ v : H, v ∈ D ↔ AllPowers (weight S) v) := by
+  constructor
+  · intro hd v
+    refine ⟨fun hv => m.all_powers v ((m.energy_iff hd v).mp hv),?_⟩
+    rintro ⟨t,rfl,ht⟩
+    have pair (u : D) (j : ℕ) : ⟪(weight S u : H),t j⟫_ℂ = ⟪(u : H),t (j+1)⟫_ℂ := by
+      have sub : (D3.graph (weight S) : Set (H × H)) ⊆
+          {p | ⟪(weight S u : H),p.1⟫_ℂ = ⟪(u : H),p.2⟫_ℂ} := by
+        rintro _ ⟨w,rfl⟩
+        exact m.scale.symm u w
+      exact closure_minimal sub (isClosed_eq (by fun_prop) (by fun_prop)) (ht j)
+    have move (k j : ℕ) (u : D) :
+        ⟪((weight S ^ k) u : H),t j⟫_ℂ = ⟪(u : H),t (j+k)⟫_ℂ := by
+      induction k generalizing j with
+      | zero => simp
+      | succ k ih =>
+        rw [pow_succ',Module.End.mul_apply,pair,ih,show j+1+k = j+(k+1) by omega]
+    apply m.smooth_domain hd
+    intro j
+    refine ⟨‖t j‖,fun u => ?_⟩
+    rw [move,zero_add,mul_comm]
+    exact norm_inner_le_norm _ _
+  · exact fun h v hv => (h v).mpr (m.all_powers v hv)
+
+omit [CompleteSpace H] in
 theorem D3.SmoothDomain.change_weight {M : Module.End ℂ D}
     (core : SmoothDomain N) {a b : ℂ} (eq : N = a • 1 + b • M) : SmoothDomain M := by
   intro v hv
@@ -2844,17 +2984,20 @@ theorem D3.PhysicalNet.even (M : PhysicalNet V S Γ) (x : Spacetime) (R : ℝ)
   simp only [ContinuousLinearMap.mul_apply, ha, M.grading_on] at h
   exact h
 
-/-- A homogeneous smear passes the graph tests needed in D.3. For an
-odd smear the input grading is the negative of the output grading. -/
-theorem D3.PhysicalNet.probe_graph (M : PhysicalNet V S Γ) (g : D3.Sym Γ)
-    {x : Spacetime} {R : ℝ} (hr : 0 < R) (hf : F ∈ M.fields x R)
+/-- A homogeneous affiliated smear passes the D.3 tests even if it is
+absent from the chosen generating family. For an odd smear the input
+grading is the negative of the output grading. -/
+theorem D3.PhysicalNet.affiliated_probe (M : PhysicalNet V S Γ) (g : D3.Sym Γ)
+    {x : Spacetime} {R : ℝ} (hr : 0 < R)
+    (hom : ∃ σ : ℂ, (σ = 1 ∨ σ = -1) ∧ F * Γ = σ • (Γ * F))
+    (aff : ∀ B : H →L[ℂ] H, (∀ A ∈ M.full x R, B * A = A * B) → Preserves F B)
     (U : H →L[ℂ] H) (hu : U ∈ M.probes x R) :
     ∃ W : H →L[ℂ] H, ∀ p ∈ closure (Set.range (fun u : D => ((u : H), (F u : H)))),
       (W p.1, U p.2) ∈ closure (Set.range (fun u : D => ((u : H), (F u : H)))) ∧
       (ContinuousLinearMap.adjoint W p.1, ContinuousLinearMap.adjoint U p.2) ∈
         closure (Set.range (fun u : D => ((u : H), (F u : H)))) := by
   rcases hu with rfl|hu
-  · obtain ⟨σ,hσ,hg,_⟩ := M.graded x R hr F hf
+  · obtain ⟨σ,hσ,hg⟩ := hom
     let W := σ • M.grading
     have hw : ContinuousLinearMap.adjoint W = W := by
       unfold W
@@ -2876,20 +3019,30 @@ theorem D3.PhysicalNet.probe_graph (M : PhysicalNet V S Γ) (g : D3.Sym Γ)
       ((Submodule.isClosed_topologicalClosure _).preimage (by fun_prop)) hp
     rw [hw,M.grading_adj g]
     exact ⟨h,h⟩
-  · exact ⟨U,fun p hp => ⟨(hu F hf).1 p hp,(hu F hf).2 p hp⟩⟩
+  · have h := aff U (fun A ha => (M.generation x R hr A).mp ha U hu)
+    have k : Preserves F (ContinuousLinearMap.adjoint U) := by
+      refine aff _ (fun A ha => (M.generation x R hr A).mp ha _ (fun G hG => ?_))
+      rw [ContinuousLinearMap.adjoint_adjoint]
+      exact ⟨(hu G hG).2,(hu G hG).1⟩
+    exact ⟨U,fun p hp => ⟨h p hp,k p hp⟩⟩
+
+/-- A homogeneous smear passes the graph tests needed in D.3. For an
+odd smear the input grading is the negative of the output grading. -/
+theorem D3.PhysicalNet.probe_graph (M : PhysicalNet V S Γ) (g : D3.Sym Γ)
+    {x : Spacetime} {R : ℝ} (hr : 0 < R) (hf : F ∈ M.fields x R)
+    (U : H →L[ℂ] H) (hu : U ∈ M.probes x R) :
+    ∃ W : H →L[ℂ] H, ∀ p ∈ closure (Set.range (fun u : D => ((u : H), (F u : H)))),
+      (W p.1, U p.2) ∈ closure (Set.range (fun u : D => ((u : H), (F u : H)))) ∧
+      (ContinuousLinearMap.adjoint W p.1, ContinuousLinearMap.adjoint U p.2) ∈
+        closure (Set.range (fun u : D => ((u : H), (F u : H)))) := by
+  obtain ⟨σ,hσ,hg,_⟩ := M.graded x R hr F hf
+  exact M.affiliated_probe g hr ⟨σ,hσ,hg⟩ (M.affiliated x R hr F hf) U hu
 
 theorem D3.PhysicalNet.graph_value (M : PhysicalNet V S Γ) {x : Spacetime} {R : ℝ}
     (hr : 0 < R) (hf : F ∈ M.fields x R) {v : D} {w : H}
     (h : ((v : H),w) ∈ (D3.graph F).topologicalClosure) : w = (F v : H) := by
   obtain ⟨J,hj⟩ := M.dual _ _ hr _ hf
-  apply S.dense.eq_of_inner_left
-  intro y
-  have hsub : (D3.graph F : Set (H × H)) ⊆
-      {p : H × H | ⟪p.2,(y : H)⟫_ℂ = ⟪p.1,(J y : H)⟫_ℂ} := by
-    rintro _ ⟨u,rfl⟩
-    exact hj u y
-  exact (show ⟪w,(y : H)⟫_ℂ = ⟪(v : H),(J y : H)⟫_ℂ from
-    closure_minimal hsub (isClosed_eq (by fun_prop) (by fun_prop)) h).trans (hj v y).symm
+  exact graph_unique S.dense hj h ((D3.graph F).le_topologicalClosure ⟨v,rfl⟩)
 
 def D3.PhysicalNet.states (M : PhysicalNet V S Γ) : Submodule ℂ H where
   carrier := {v | ∃ x R, 0 < R ∧ ∃ B ∈ M.full x R, v = B V.Ω}
@@ -3042,7 +3195,8 @@ theorem D3.positive_measurement (m : Units V S P Γ) (core : EnergyDomain S m.cu
     (hn : ‖B‖ ≤ 1) :
     ‖P E * (B - ⟪V.Ω,B V.Ω⟫_ℂ • (1 : H →L[ℂ] H)) * P E‖ ≤ measurementCost * (E*r) := by
   have h := unit_measurement (m.rescaled hr) ((m.smooth_domain core).rescale hr)
-    (M.atRadius m (m.smooth_domain core) a hr) ((M.tests_iff _ hr B).mpr ⟨localB,evenB⟩) hn (mul_pos he hr) band
+    (M.atRadius m (m.smooth_domain core) a hr) ((M.tests_iff _ hr B).mpr ⟨localB,evenB⟩)
+    hn (mul_pos he hr) band
   simp only [compression,scaledCut,mul_div_cancel_right₀ _ hr.ne'] at h
   exact h
 
@@ -3092,6 +3246,16 @@ theorem D3.small_region (m : Units V S P Γ) (core : EnergyDomain S m.cut)
     exact (zero_compress m.cut hs' _).trans
       (positive_measurement m core M a hs' hr ((lt_div_iff₀ hr).mp ht').le localB evenB hn)
   · exact positive_measurement m core M a h hr band localB evenB hn
+
+/-- The same estimate with the domain given by the iterated closed graph. -/
+theorem D3.small_region_from_graph (m : Units V S P Γ)
+    (domain : ∀ v : H, v ∈ D ↔ AllPowers (weight S) v)
+    (M : PhysicalNet V S Γ) (a : Spacetime) {E r : ℝ} (he : 0 ≤ E) (hr : 0 < r)
+    (band : E*r ≤ 1) {B : H →L[ℂ] H} (localB : B ∈ M.full a r)
+    (evenB : Commute M.grading B)
+    (hn : ‖B‖ ≤ 1) :
+    ‖P E * (B - ⟪V.Ω,B V.Ω⟫_ℂ • (1 : H →L[ℂ] H)) * P E‖ ≤ measurementCost * (E*r) :=
+  small_region m (m.domain_iff.mpr domain) M a he hr band localB evenB hn
 
 /-- The projection estimate used in D.3, valid on every admissible band. -/
 theorem D3.projection_measurement (m : Units V S P Γ) (core : EnergyDomain S m.cut)
@@ -3152,7 +3316,12 @@ theorem D3.short_radius (m : Units V S P Γ) (core : EnergyDomain S m.cut)
   obtain ⟨h,e⟩ := (M.probes_iff _ hr L).mp hl
   simpa only [eq,mul_assoc] using small_region m core M a he.le hr band h e hn
 
-/-! ## Declaration audit -/
+/-! ## Declaration audit
+
+Every named public declaration has its own audit. The release checks
+the non-theorem messages against their exact expected text so that
+the theorem stream matches the pinned project checker. All messages
+are also recorded in a separate run of the unguarded audit. -/
 
 #print axioms XuGap.D3.Scale.powers
 #print axioms XuGap.D3.Regular.next
@@ -3288,6 +3457,11 @@ theorem D3.short_radius (m : Units V S P Γ) (core : EnergyDomain S m.cut)
 #print axioms XuGap.D3.Units.energy_iff
 #print axioms XuGap.D3.Sym.power
 #print axioms XuGap.D3.Units.smooth_domain
+#print axioms XuGap.D3.graph_unique
+#print axioms XuGap.D3.Units.preserves_core
+#print axioms XuGap.D3.cut_nested
+#print axioms XuGap.D3.Units.all_powers
+#print axioms XuGap.D3.Units.domain_iff
 #print axioms XuGap.D3.SmoothDomain.change_weight
 #print axioms XuGap.D3.SmoothDomain.rescale
 #print axioms XuGap.D3.field_growth
@@ -3299,6 +3473,7 @@ theorem D3.short_radius (m : Units V S P Γ) (core : EnergyDomain S m.cut)
 #print axioms XuGap.D3.PhysicalNet.translate
 #print axioms XuGap.D3.PhysicalNet.inner
 #print axioms XuGap.D3.PhysicalNet.even
+#print axioms XuGap.D3.PhysicalNet.affiliated_probe
 #print axioms XuGap.D3.PhysicalNet.probe_graph
 #print axioms XuGap.D3.PhysicalNet.graph_value
 #print axioms XuGap.D3.PhysicalNet.state_action
@@ -3310,9 +3485,227 @@ theorem D3.short_radius (m : Units V S P Γ) (core : EnergyDomain S m.cut)
 #print axioms XuGap.D3.positive_measurement
 #print axioms XuGap.D3.zero_compress
 #print axioms XuGap.D3.small_region
+#print axioms XuGap.D3.small_region_from_graph
 #print axioms XuGap.D3.projection_measurement
 #print axioms XuGap.D3.lift_measurement
 #print axioms XuGap.D3.shrinking_measurements
 #print axioms XuGap.D3.short_radius
+
+/-- info: 'XuGap.D3.Scale' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Scale
+/-- info: 'XuGap.D3.bracket' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.bracket
+/-- info: 'XuGap.D3.Regular' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Regular
+/-- info: 'XuGap.D3.Skew' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Skew
+/-- info: 'XuGap.D3.shift' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.shift
+/-- info: 'XuGap.D3.WeightedDense' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.WeightedDense
+/-- info: 'XuGap.D3.Inverse' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Inverse
+/-- info: 'XuGap.D3.graph' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.graph
+/-- info: 'XuGap.D3.FieldsBounded' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.FieldsBounded
+/-- info: 'XuGap.D3.Preserves' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Preserves
+/-- info: 'XuGap.D3.Generated' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Generated
+/-- info: 'XuGap.D3.Sym' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Sym
+/-- info: 'XuGap.D3.Parity' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Parity
+/-- info: 'XuGap.D3.twist' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.twist
+/-- info: 'XuGap.D3.SmoothCost' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.SmoothCost
+/-- info: 'XuGap.D3.cost' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.cost
+/-- info: 'XuGap.D3.Remote' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Remote
+/-- info: 'XuGap.D3.weight' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.weight
+/-- info: 'XuGap.D3.realCharge' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.realCharge
+/-- info: 'XuGap.D3.coord' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.coord
+/-- info: 'XuGap.D3.momentum' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.momentum
+/-- info: 'XuGap.D3.NullRay' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.NullRay
+/-- info: 'XuGap.D3.Cube' depends on axioms: [propext] -/
+#guard_msgs in
+#print axioms XuGap.D3.Cube
+/-- info: 'XuGap.D3.cube_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.cube_nonempty
+/-- info: 'XuGap.D3.offset' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.offset
+/-- info: 'XuGap.D3.Apart' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Apart
+/-- info: 'XuGap.D3.mean' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.mean
+/-- info: 'XuGap.D3.grid' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.grid
+/-- info: 'XuGap.D3.Difference' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Difference
+/-- info: 'XuGap.D3.gridCost' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.gridCost
+/-- info: 'XuGap.D3.Vacuum' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Vacuum
+/-- info: 'XuGap.D3.Vacuum.expect' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Vacuum.expect
+/-- info: 'XuGap.D3.Vacuum.center' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Vacuum.center
+/-- info: 'XuGap.D3.Vacuum.translate' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Vacuum.translate
+/-- info: 'XuGap.D3.east' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.east
+/-- info: 'XuGap.D3.CyclicFar' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.CyclicFar
+/-- info: 'XuGap.D3.matrix' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.matrix
+/-- info: 'XuGap.D3.vector' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.vector
+/-- info: 'XuGap.D3.Units' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Units
+/-- info: 'XuGap.D3.Units.vacuum' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Units.vacuum
+/-- info: 'XuGap.D3.compression' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.compression
+/-- info: 'XuGap.D3.Local' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Local
+/-- info: 'XuGap.D3.Smoothed' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Smoothed
+/-- info: 'XuGap.D3.smoothConstant' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.smoothConstant
+/-- info: 'XuGap.D3.bump' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.bump
+/-- info: 'XuGap.D3.jet' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.jet
+/-- info: 'XuGap.D3.profile' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.profile
+/-- info: 'XuGap.D3.prices' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.prices
+/-- info: 'XuGap.D3.timeVec' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.timeVec
+/-- info: 'XuGap.D3.integrand' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.integrand
+/-- info: 'XuGap.D3.average' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.average
+/-- info: 'XuGap.D3.pair' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.pair
+/-- info: 'XuGap.D3.SmoothDomain' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.SmoothDomain
+/-- info: 'XuGap.D3.Units.onDomain' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Units.onDomain
+/-- info: 'XuGap.D3.EvenLocal' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.EvenLocal
+/-- info: 'XuGap.D3.Separated' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Separated
+/-- info: 'XuGap.D3.Net' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.Net
+/-- info: 'XuGap.D3.hermitianCost' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.hermitianCost
+/-- info: 'XuGap.D3.realPart' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.realPart
+/-- info: 'XuGap.D3.imagPart' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.imagPart
+/-- info: 'XuGap.D3.measurementCost' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.measurementCost
+/-- info: 'XuGap.D3.dilate' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.dilate
+/-- info: 'XuGap.D3.rescale' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.rescale
+/-- info: 'XuGap.D3.scaledCut' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.scaledCut
+/-- info: 'XuGap.D3.EnergyDomain' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.EnergyDomain
+/-- info: 'XuGap.D3.AllPowers' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.AllPowers
+/-- info: 'XuGap.D3.SpatiallyDisjoint' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.SpatiallyDisjoint
+/-- info: 'XuGap.D3.PhysicalNet' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.PhysicalNet
+/-- info: 'XuGap.D3.PhysicalNet.tests' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.PhysicalNet.tests
+/-- info: 'XuGap.D3.PhysicalNet.probes' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.PhysicalNet.probes
+/-- info: 'XuGap.D3.PhysicalNet.states' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.PhysicalNet.states
+/-- info: 'XuGap.D3.PhysicalNet.atRadius' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms XuGap.D3.PhysicalNet.atRadius
 
 end XuGap
