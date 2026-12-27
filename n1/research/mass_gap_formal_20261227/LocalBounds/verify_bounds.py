@@ -23,6 +23,9 @@ ROOT = HERE.parent
 BASE = ROOT.parents[2] / "lean"
 # A single pair identifies a complete parent snapshot. Never mix evidence and imports from different trees.
 PARENTS = {
+    ("d7695f61ac068767eff86d11af8ebe5e8c051273d6ac54785f179cae80050e26",
+     "26d34aa228fda153cd92ad06b61d5a3c3ec71b2a72f4318fe30900405f18b2f7"):
+        "0859053e07c8f1e111c2eaa049679992c654756a",
     ("aa7d9154531872c7313ca53c11f8db4ed6b162d9d895debcbca0d65eaebc9acd",
      "ff6de07b370e78f7ad2ccfcd525c3872ef21751cefd6b1d637213d9a8a868061"):
         "8050f2740bc2237c508c00f275188c3d2c42de19",

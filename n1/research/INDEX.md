@@ -131,4 +131,4 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/wilson_temporal_clover_sources`](wilson_temporal_clover_sources) | 6 | The temporal clover and the full gluino source integral |  |
 | [`n1/research/wilson_thermal_mass_root`](wilson_thermal_mass_root) | 6 | Two inequivalent mass conditions in the finite thermal Wilson integral |  |
 | [`research`](../../research) | 361 | October pure Yang–Mills: reproduction and understanding first | #3, #113, #114, #127 |
-| [`lean`](../../lean) | 42 | Lean verification | #29 |
+| [`lean`](../../lean) | 48 | Lean verification | #29 |

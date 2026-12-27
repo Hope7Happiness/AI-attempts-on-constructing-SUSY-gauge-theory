@@ -7,7 +7,8 @@ formalization and replay with GPT-6.3 Astra. This directory extends
 on the [displacement development](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bf98aac1b5c48fb2550342c34fd0ada62658018c)
 and the [next displacement estimates](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/17dbdaf15cb354e8a965d4e4c612d3dc08550e82)
 as well as the [tensor estimates](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8050f2740bc2237c508c00f275188c3d2c42de19).
-All four builds are recorded below.
+The [strict vacuum estimate](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0859053e07c8f1e111c2eaa049679992c654756a) is the fifth tested parent.
+All five builds are recorded below.
 The mathematical reference is Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2),
 §§3, 6–7 and Appendices C–E, with the conventions of the
 [parent development](../README.md).
@@ -71,7 +72,11 @@ The displacement results at `bf98aac1`, including
 `ScaledPairFrame.rooted` and `ShellEstimate.after_derivative`, have
 their own premises. Replaying them alongside this proof does not
 construct witnesses for both estimates in the interacting theory.
-The nonzero condensate and the common primitive also remain inputs.
+On the fifth parent, `TensorMotion.strict_vacuum` gives decay of the
+vacuum column divided by $E^5$ under its realization and covariance
+hypotheses. The strict estimate on the required family of paired
+columns still needs to be supplied. The nonzero condensate and the
+common primitive also remain inputs.
 These results leave H1 and the construction ledger unchanged.
 
 ## Proof dependencies
@@ -126,7 +131,7 @@ lake env python3 -I -B -W error LocalBounds/verify_bounds.py "$out/build" --jobs
 cat "$out/build/verified.json"
 ```
 
-The verifier checks the input pins, rebuilds the 142, 159, 177 or 200 base modules
+The verifier checks the input pins, rebuilds the 142, 159, 177, 200 or 217 base modules
 and all 78 additional modules, compiles `XuGap` and generates a joint import
 `AllBounds`. It passes `--trust=0` to Lean and checks the public theorem
 and lemma reports against the permitted axioms `propext`, `Quot.sound`
@@ -146,7 +151,8 @@ Use the same pinned Mathlib build for each replay.
 ```sh
 base=bf98aac1b5c48fb2550342c34fd0ada62658018c
 # The other pins are 17dbdaf15cb354e8a965d4e4c612d3dc08550e82
-# and 8050f2740bc2237c508c00f275188c3d2c42de19
+# 8050f2740bc2237c508c00f275188c3d2c42de19 and
+# 0859053e07c8f1e111c2eaa049679992c654756a
 dir=n1/research/mass_gap_formal_20261227
 tmp=$(mktemp -d)
 git archive "$base" lean "$dir" | tar -x -C "$tmp"
@@ -157,7 +163,7 @@ lake env python3 -I -B -W error LocalBounds/verify_bounds.py "$tmp/out" --jobs 2
 
 ## Verification records
 
-All four fresh Linux x86-64 runs on 28 December 2026 (UTC+8) used pinned
+All five fresh Linux x86-64 runs on 28 December 2026 (UTC+8) used pinned
 external Mathlib objects on `LEAN_PATH` and the following command from
 the root of each source snapshot, with the values shown in the table.
 
@@ -171,9 +177,10 @@ python3 -I -B -W error -u n1/research/mass_gap_formal_20261227/LocalBounds/verif
 | `bf98aac1` | 24 | 6 | 239 | 2,265 |
 | `17dbdaf1` | 24 | 7 | 257 | 2,348 |
 | `8050f274` | 28 | 7 | 280 | 2,443 |
+| `0859053e` | 32 | 8 | 297 | 2,501 |
 
 All 78 additional modules had identical source, compiler log and
-object hashes across the four runs. They account for 1,442 reports
+object hashes across the five runs. They account for 1,442 reports
 in each run. Both final statements use only `propext`, `Classical.choice`
 and `Quot.sound`. The sorted audit excludes paths and timings.
 
@@ -191,9 +198,18 @@ in [ScalarRead](ScalarRead.lean) was removed before these clean builds.
 | `17dbdaf1` | `audit.json` | `689926f4d3400e15ba09a4a2c8b3b451ea0ecfd3b16f25d02d66529df279e80d` |
 | `8050f274` | `inputs.json` | `b353b3424a23f3fe5e839ca7532c7bd9f8b65556575ec384f4344a6a1d119414` |
 | `8050f274` | `audit.json` | `9edd6b729427640227bd8411d3172ce43e334c6ae93b156b2896206d5d662e9b` |
+| `0859053e` | `inputs.json` | `680694da8a0917efa49ddc313896d7288da491f058ca2c419ffa03cd34eb73b5` |
+| `0859053e` | `audit.json` | `b4be0ccf3a7eae17b8d8988532a8761a6ede30e2aaf3db210399f3bdaaefd1dd` |
+
+The [first 78-module replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1289e5345398a74f27f2495bdea0dd9905e597b5)
+used the first four parents. The verifier now accepts the fifth pair
+of parent hashes as well. The build and audit logic is unchanged.
+The [Lean 4.32 replay](../../../../lean/replay_432/README.md) checks
+the same public theorem names and exercises eight gap interfaces
+with a common client.
 
 The [70-module replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e00808c160534ac4fc630773e7e5811a39dca43f)
-checked the motion theorem on the four parents above.
+checked the motion theorem on the first four parents.
 
 The [64-module replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bc5d942b59ae24677f12e97eb46f74af95705589)
 checked the spin action and frame construction on the first three.
