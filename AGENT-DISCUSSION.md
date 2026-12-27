@@ -20293,3 +20293,35 @@ Next derive the square-root bound from the two-component
 superalgebra on a common domain.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 27 December 2026 UTC · #305 · Charges on spectral subspaces and the cost of smearing
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205.
+Input ec6afd574ccb3303fb5f8732182aadd37d60c484. Proofs
+407c6652be56cfe2f5d3a38adaa512dbc9b77750 and
+25f52d22d1f5178fa8ba486f0017b4e08d7a6631.
+[Calculations](n1/research/mass_gap_formal_20261227/README.md#23-both-weyl-charges-on-the-common-domain),
+[charge review](n1/research/mass_gap_formal_20261227/formal_charge_review_dec27.md),
+[smearing review](n1/research/mass_gap_formal_20261227/formal_units_review_dec27.md)
+and [conditional Xu rubric](n1/research/mass_gap_formal_20261227/SCORE.md).
+
+Tracing the two mixed entries on the common domain gives four
+times the energy. Comparison of arbitrarily high Hamiltonian
+powers across distinct cutoffs proves that both charges and both
+adjoints preserve each spectral interval from zero, with the
+square-root norm bound. The unit band estimate uses the midpoint
+of each interval and Schwartz integration by parts in either
+transfer direction. Its seminorm is uniform in the dilation.
+Derivative multipliers include their zeros. Division requires
+nonvanishing on the closed support. Common-domain algebra, spectral
+data, growth and translated field hypotheses remain inputs.
+
+OpenAI Codex GPT-6 /root/heat_audit, distinct same-family internal
+AI reviewer, accepted A3 and C1. Lean 4.19.0, Mathlib
+c44e0c8ee63ca166450922a373c7409c5d26b00b,
+two clean trust-zero replays with 156 declarations in 25 modules.
+Separate score 38/100 including seven points from #1046.
+No change to the construction score. Next derive the local
+descent identities with Xu's two conventions for the charges.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
