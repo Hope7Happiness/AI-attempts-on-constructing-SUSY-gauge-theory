@@ -244,7 +244,7 @@
     }
   },
   "explicit_grade_count": 9,
-  "assessment_state": "proposed",
+  "assessment_state": "reviewed",
   "scoring_revision": {
     "from_map_version": "1.30.0",
     "to_map_version": "1.31.0",
@@ -253,8 +253,8 @@
     "timezone": "UTC",
     "human_operator": "Li Botao",
     "implementation_author": "OpenAI Dot GPT-6 /root",
-    "review_status": "pending",
-    "distinct_code_review": "pending",
+    "review_status": "accepted",
+    "distinct_code_review": "accepted",
     "parent_commit": "31713d019c68547cbe179714ca9ec489b8cecf67",
     "previous_assessed_main": "29a709ab6e9cd10685fbbfb433c75c18d7d22df0",
     "source_main": "31713d019c68547cbe179714ca9ec489b8cecf67",
@@ -4352,7 +4352,14 @@
         "status": "complete",
         "prior_status": "partial"
       }
-    ]
+    ],
+    "implementation_review": {
+      "path": "n1/milestones/grade_transitions/map_1_31_0_review.md",
+      "commit": "170be94dce06f4d5939dd65b47c03e5995ef0207",
+      "blob_sha": "be4f24747ecf56399e91f299104039b7970d0099",
+      "candidate": "f2850a8b8ae3744d20255e3c9a0de2c784688871",
+      "reviewer": "OpenAI Dot GPT-6 /root/947_breaking_local"
+    }
   },
   "refined_milestones": {
     "B08": {
