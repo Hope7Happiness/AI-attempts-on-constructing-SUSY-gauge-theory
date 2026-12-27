@@ -7,7 +7,7 @@ Input main **0859053e07c8f1e111c2eaa049679992c654756a**.
 Map 1.34.0, ledger **8fbec700aa52d0577beda717670de3bf9ebd3e2b**.
 Use the following results in this directory.
 
-* [Four-sign law §1](overlap_spin_regulator_dec25.md)
+* [Four-sign law §§1–2](overlap_spin_regulator_dec25.md)
   **e659b37f56ac5a4ba1bd13e4b9806ae4b4310ef4**.
 * [Four-sign limits §3](overlap_spin_limits_dec25.md)
   **c6e4c1918bb588a343d9d1e9d32e0a35983d266a**.
@@ -161,7 +161,7 @@ coordinate first gives the same signed pair. Polarization therefore
 controls **all** ordered rows of this chirality by (3) with their norm
 costs. A second arbitrary row is the partner of some first row.
 
-The index and pair multiplicities in Four-sign law §1 force at
+The index and pair multiplicities in Four-sign law §2 force at
 least four complex kernel coordinates on a singular field. By the
 kernel rule all four must be filled here. Thus equal output
 chiralities leave precisely $(2,2)$ for opposite lines and $(4,0)$
@@ -210,9 +210,15 @@ $$
 This keeps the ordered terms even when both matches occur in
 one positive quartet. Complex weights on the second row enter
 linearly, by conjugating the filter inside the barred entries.
-For general rows one may take the two-by-two determinant directly.
-Equal signs give zero on this stratum, and mixed output
-chiralities leave an unmatched slot.
+For general ordered output rows form the matrix $M$ with those
+rows of (4) using $b,b'$ respectively, on the ordered columns
+$e,\bar e J$. With only the microscopic sign the centered
+coefficient inside $\mathbb E_0$ is $-\tau\det M$. Indeed the
+two matches in the four-slot Pfaffian are $-M_{11}M_{22}$
+and $+M_{12}M_{21}$. Multiplying by the additional output line
+sign $\sigma=-\tau$ gives $+\det M$ in (6). Equal signs give zero
+on this stratum, and mixed output chiralities leave an unmatched
+slot.
 
 After summing over fine lines with a profile $g(A,x_e)$, (6) and
 the polarized entries are bounded bilinear pairings of the vectors
