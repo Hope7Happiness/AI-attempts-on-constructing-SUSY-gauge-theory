@@ -41,6 +41,8 @@ the selected period limit in the same physical units.
   **5f988c639db34254db83b538ce41e709b3d2a66e**.
 * [Norm (1)–(7)](overlap_diagonal_density_norm_dec26.md)
   **9aa07406d81c0526053dc4e3a9777ad3fe560c8b**.
+* [Reflection §5, (13)–(14)](overlap_schedule_reflection_dec26.md)
+  **beb174559c379ad9e4ffc9b8e89671e49aeee1ba**.
 
 ## 1. Which current rows can be used
 
@@ -133,7 +135,15 @@ mean-value theorem in each variable. The kernels
 are derivatives of $|x-y|^{-2}$ and harmonic on
 the two balls in the respective variables.
 
-Use field order. In the orthonormal adjoint frame
+Use field order for (3)–(5), with the centered
+Berezin gluino $\psi=\lambda+\chi$ of Slots (3).
+In these displays write $\psi_\alpha$ for a spin
+component, distinguishing it from the raw reading
+letter $X_\alpha$ of Products (1). A singleton
+odd source uses the same vector, while the
+ordered field $\psi_\alpha\cdot\psi_\beta$
+has reading $-X_\alpha\cdot X_\beta$ by
+Reflection (13). In the orthonormal adjoint frame
 the color factor of a line is the inverse metric.
 Suppress it in the next calculation. For
 $z=x-y$, Original distances (4) gives
@@ -154,20 +164,20 @@ $$
 at these centers. Cross pairings with either of
 the other two cyclic triples vanish.
 
-First read a bilinear $X_\alpha\cdot X_\beta$
+First read a bilinear $\psi_\alpha\cdot \psi_\beta$
 with $\alpha<\beta$. Put (2) with plane $12$
 and spin $\alpha$ on the first bump. If $\beta$
 has opposite chirality, put (2) with that
 chirality and spin $\beta$ on the second.
 If $\beta$ has the same chirality, put on the
 second bump the $\beta$ component of
-$-\gamma_1\gamma_2\gamma(F)\cdot X_\sigma$
+$-\gamma_1\gamma_2\gamma(F)\cdot \psi_\sigma$
 from (1). Its coefficient at $F_{12}-\sigma F_{34}$
-is precisely $X_\beta$, since
+is precisely $\psi_\beta$, since
 $(\gamma_1\gamma_2)^2=-1$. In both cases the
 connected free coefficient at weight three is
 $$
-                \frac8{\pi^2} X_\alpha\cdot X_\beta .               \tag{4}
+                \frac8{\pi^2} \psi_\alpha\cdot \psi_\beta .               \tag{4}
 $$
 There is one curvature contraction. It leaves
 one invariant color pairing, with no trace factor
@@ -187,29 +197,36 @@ next formula. Among the two input rows of
 chirality $\sigma$ choose a nonzero linear
 combination $\alpha$ for which
 $\mathsf S_{\alpha\beta}(-e_4)=0$. There is at
-most one linear condition. Take a row $\lambda$
-of the opposite chirality with
-$\mathsf S_{\alpha\lambda}(-e_4)\ne0$. Use (2)
+most one linear condition. Take a spin row $\lambda$
+of the opposite chirality (here $\lambda$ is
+a spin label) with $\mathsf S_{\alpha\lambda}(-e_4)\ne0$. Use (2)
 with $\alpha$ on the first bump and the ordered
-bilinear $X_\lambda\cdot X_\beta$ on the second.
+bilinear $\psi_\lambda\cdot \psi_\beta$ on the second.
 The two Wick signs are $+,-$, so at weight $7/2$
 the result is
 $$
  \begin{aligned}
  (F_{ij}+\sigma F_{k4})\cdot
- \big(\mathsf S_{\alpha\lambda}(-e_4)X_\beta
-     -\mathsf S_{\alpha\beta}(-e_4)X_\lambda\big)
+ \big(\mathsf S_{\alpha\lambda}(-e_4)\psi_\beta
+     -\mathsf S_{\alpha\beta}(-e_4)\psi_\lambda\big)
     &=\mathsf S_{\alpha\lambda}(-e_4)
-       (F_{ij}+\sigma F_{k4})\cdot X_\beta .                        \tag{5}
+       (F_{ij}+\sigma F_{k4})\cdot \psi_\beta .                        \tag{5}
  \end{aligned}
 $$
 There are no other connected contractions. The
 six curvature combinations are a basis, since
 each sum and difference recovers its two planes.
 Thus (4) gives six independent columns and (5)
-twenty-four. These calculations concern the
-coefficients in Generation §4, before any
-interacting inverse. In particular vanishing
+twenty-four. Explicitly in raw $V_3$ coordinates
+the output of (4) is $-8X_\alpha\cdot X_\beta/\pi^2$.
+For (5) use input $-X_\lambda\cdot X_\beta$
+and output $\mathsf S_{\alpha\lambda}(-e_4)
+(F_{ij}+\sigma F_{k4})\cdot X_\beta$.
+Equivalently for a positive raw input the
+line in (5) is the raw spin contraction
+$-\gamma_4 C^{-1}/\pi^2$. These are the
+columns for Generation §4 after the conversion
+on the entire source coefficient below. In particular vanishing
 of a single chirality pairing in (3) cannot
 eliminate either mass in (4).
 
@@ -266,24 +283,38 @@ The homogeneous coefficient of a single field
 on the common integral-one shape $\psi$ reads
 the identity at $w$ by Generation (8).
 
-For each root $o$ take the actual tuned field
-vector $d_{12}(o)$ and number $N_{12}(o)$ in
-field order. Thus for two odd inputs these are
-the **negatives** of the two subtracted source
-coefficients inside the parentheses of
-Generation (14). More precisely if those
-parentheses have field and number $D,B$, the
-exponential gives coefficient $-O_1O_2-D-B$
-and hence physical remainder $O_1O_2+D+B$.
-Use $O(d_{12},\psi)_o=-D$ and $N_{12}=-B$
-in this case. For an odd and an even input
-the conversion sign is plus. The bilinear
-itself always has its specified internal order.
-This implements Short distance review §2 also
-on partially contracted graphs.
+For each root $o$ take the actual tuned vector
+$d_{12}(o)$ in raw reading coordinates and number
+$N_{12}(o)$ for subtraction in the physical
+remainder. Distinguish the two source expressions.
+In the **raw operator** exponent of Generation
+(14) call the subtracted entries $D,B$, with
+term $-\eta_1\eta_2(D+B)$. By Reflection (14)
+for two odd singles with raw singleton operators
+$H_1,H_2$,
+$$
+ H_{12}=-H_1 H_2-D-B,\qquad
+ A_{12}=\mathrm i^2(-1)H_{12}
+        =(\mathrm i H_1)(\mathrm i H_2)-D-B .
+$$
+Here $H$ denotes left coefficients and $A$ the
+physical operator. Thus $D$ is the raw field
+with vector $d_{12}$ and $B=N_{12}$. In the
+**Berezin** source polynomial for the same
+physical remainder the uncorrected coefficient
+is $-O_1 O_2$ for the physical fields $O_1,O_2$.
+It acquires the positive field and number in
+that coefficient before multiplying the whole
+coefficient by $-1$. For an odd followed by an
+even input $H_{12}=H_1 H_2-D$, $A_{12}=\mathrm i H_{12}$
+and $B=0$. This implements Short distance review
+§2 with the within-label conversion of Reflection
+(13). The shape $\psi$ in the tuning has no spin
+index and is unrelated to the centered letters.
 
 Let $d_{12}^0$ be the corresponding column of
-(4) or (5), in the same order. By Generation
+(4) or (5), with the raw coordinates just given
+and the external coefficient in field order. By Generation
 (12), (16) and (6), uniformly in the root,
 $$
  \begin{aligned}
