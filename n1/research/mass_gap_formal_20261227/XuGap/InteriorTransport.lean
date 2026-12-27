@@ -12,7 +12,7 @@ namespace XuGap
 variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
   (S : JointSpectrum H)
 
-theorem JointSpectrum.interior_move (E : ℝ) (x : Momentum) :
+theorem JointSpectrum.interiorCut_move (E : ℝ) (x : Momentum) :
     Commute (S.interiorCut E) (S.move x) := by
   change S.read (interiorIndicator E) * S.read (translationWave (splitPosition x)) =
     S.read (translationWave (splitPosition x)) * S.read (interiorIndicator E)
@@ -73,7 +73,7 @@ theorem JointSpectrum.fullShift_vacuum {Ω : H} (hΩ : S.cut 0 Ω = Ω)
       rw [← hΩ,← ContinuousLinearMap.mul_apply,h'',h']
     rw [S.fullShift_apply he,S.transport_apply,ContinuousLinearMap.mul_apply,
       show S.move (-x) Ω = Ω from S.fixed_of_ground hΩ _,ContinuousLinearMap.mul_apply,
-      ← ContinuousLinearMap.mul_apply,(S.interior_move E x).eq,ContinuousLinearMap.mul_apply,
+      ← ContinuousLinearMap.mul_apply,(S.interiorCut_move E x).eq,ContinuousLinearMap.mul_apply,
       JointSpectrum.move,S.unitary,compressed,ContinuousLinearMap.mul_apply,h,
       ← ContinuousLinearMap.mul_apply,← mul_assoc,S.interior_nested,ContinuousLinearMap.mul_apply]
   simp [JointSpectrum.fullShift,he]
@@ -85,7 +85,7 @@ def JointSpectrum.shellMotion {Ω : H} (hΩ : S.cut 0 Ω = Ω) :
   norm := S.fullShift_norm
   vacuum := S.fullShift_vacuum hΩ
 
-#print axioms XuGap.JointSpectrum.interior_move
+#print axioms XuGap.JointSpectrum.interiorCut_move
 #print axioms XuGap.JointSpectrum.recompress
 #print axioms XuGap.JointSpectrum.fullShift_apply
 #print axioms XuGap.JointSpectrum.fullShift_motion
