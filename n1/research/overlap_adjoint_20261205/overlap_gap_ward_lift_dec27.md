@@ -19,6 +19,8 @@ energy and November hypotheses.
   **227151097cddfcf5ebc03654df07c4e3d850f2dc**.
 * [Null operators (4)–(12), (27)–(29)](overlap_schedule_null_operators_dec26.md)
   **bd745e458279910f444eaa5ad59139a968b680b9**.
+* [Outer (4) and §4](overlap_full_action_outer_dec26.md)
+  **f6e016a76ac6be44a09e20404bb25294e8abe6dc**.
 * [Ward (1)–(5)](overlap_full_action_ward_dec26.md)
   **607f2d52319db1f4cb2e03dc23d88e2f89852852**.
 * [Stress jets (1)–(5)](overlap_joint_stress_jets_dec27.md)
@@ -207,9 +209,9 @@ For a plateau on all positions with separated exterior,
 the product of the current on its derivative and $Z'$ factors
 across the gap by locality of both changes. Thus the flux is
 the plateau specialization of $X^\circ$. With $W_{\rm ext}=1$
-this total flux vanishes by Ward (2)–(3) applied to every
+this total flux vanishes by Outer (4) applied to every
 term of the finite expansion. For nested plateaus, first
-remove the outer current as in Null operators (28). The
+remove the outer current as in Null operators (28) and Ward §3. The
 variation on the inner current alone is unchanged, since
 all its output tops are at most four. Its improvements
 have zero flux by the symmetric Hessian. Thus (29) there
