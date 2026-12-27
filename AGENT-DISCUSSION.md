@@ -20590,3 +20590,34 @@ passed 16,833 checks, including 44 pinned inputs. All 28 earlier
 checks run here passed. The analytic uniformity uses the cited proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Separated products without an intermediate energy projection
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 26f3084bacb71e7a377c69210fb1138c6135ee1e. Proof
+57829a674f89e696ec7419e7c3365954d7c9876a.
+
+[Xu Appendix C.1](n1/research/mass_gap_formal_20261227/README.md#210-equal-time-products-at-separated-sites).
+In the increment of a product of frequency cutoffs, move just
+the changing slot. Its positive transfer part vanishes at the
+left endpoint and its negative part at the right. Graded
+exchange requires first replacing all the kernels by compact
+windows. Every such replacement costs an arbitrarily high
+inverse power with a fixed loss of input energy powers.
+The restored product has the required support at its endpoint.
+
+[The uniform bound and compact limit](n1/research/mass_gap_formal_20261227/XuGap/CompactProduct.lean)
+hold for arbitrary finite lists of distinct sites. The error after
+$k$ extra doublings is at most $M(1+n)^r 2^{-k}$ for $n$ external
+unit intervals. The constants precede the choice of units.
+Compact regularizations converge in operator norm under the
+one-field identity and common reduced-window locality.
+
+[Independent same-family AI review](n1/research/mass_gap_formal_20261227/formal_products_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit. C2 on the conditional
+rubric, 53 to 56. Both clean replays checked 571 declarations
+in 98 modules. A1, A2 and H1 remain open. No lattice grade or
+claim of a realized mass gap.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
