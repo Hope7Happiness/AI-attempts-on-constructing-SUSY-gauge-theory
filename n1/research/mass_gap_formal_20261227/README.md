@@ -263,6 +263,54 @@ costs $\tau^{-1}$ on patches with $h$ nonzero on the closed support.
 The one-field growth and translated operator data remain inputs.
 The separated product estimate requires C2.
 
+### 2.5. The anomaly multiplet and the two charge conventions
+
+Input **2124a3699a315819db620ec1f8b206a2daa53090**, proof
+**c0d9d30c28be031d4486aea439604f3c36385971**.
+[Independent AI review](formal_descent_review_dec27.md), A4.
+Xu §§3–4 and Appendix B.1.
+
+Apply every field to the same arbitrary real compact smooth test.
+In [GradedVariation](XuGap/GradedVariation.lean), for a homogeneous
+operand $X$ of parity $p$, an odd charge $A$ acts by
+$AX-(-1)^p XA$. In the second variation the parity changes.
+[WeylActions](XuGap/WeylActions.lean) proves that in the physical
+convention the chiral derivative is
+$$
+ \partial_{\alpha\dot\beta}X
+   =\tfrac i2\bar Q_{\dot\beta}(Q_\alpha X),\qquad
+ [P_{\alpha\dot\beta},X]=-i\partial_{\alpha\dot\beta}X .
+$$
+Rotate both odd actions by $e^{i\pi/4}$. Its square is $i$,
+so their mixed anticommutator is $2\partial_{\alpha\dot\beta}$.
+The spin frames are conjugate. Use $q=\bar Q_-$, $q'=\bar Q_+$ in
+this convention. Write $j_\alpha=J_{\alpha+}$, $l_\alpha=J_{\alpha-}$
+for the two columns of the real current.
+
+[Anomaly](XuGap/Anomaly.lean) assumes the first component constraint
+$qj_\alpha-q'l_\alpha=Q_\alpha X_{\rm an}$ with
+$X_{\rm an}=c_X S$ up to a scalar and $c_X\ne0$. The scalar already
+includes the test integral. Taking adjoints **before** the common
+phase gives the conjugate constraint. Apply $q'$ and $q$ in turn.
+Chirality, nilpotence and the mixed bracket give
+$$
+  q q' J_{\alpha\dot\beta}=-2 c_X\partial_{\alpha\dot\beta}S,
+  \qquad a_{\alpha\dot\beta}=-\frac{q'J_{\alpha\dot\beta}}{2c_X},
+  \qquad q a_{\alpha\dot\beta}=\partial_{\alpha\dot\beta}S .
+$$
+With $d_\alpha=\partial_{\alpha-}$ and $c_1=-1/(2c_X)$,
+[FirstDescent](XuGap/FirstDescent.lean) proves
+$$
+ d_\alpha a_\mu-\partial_\mu a_{\alpha-}
+    =q\big(\tfrac12 Q_\alpha a_\mu-c_1\partial_\mu j_\alpha\big).
+$$
+[CurlPrimitive](XuGap/CurlPrimitive.lean) antisymmetrizes the
+two-minus primitive and gives all sixteen ordered pairs.
+For the two-plus curl $C$ its closure is proved. The physical
+identity $C=qB_*$ enters as Xu's §4 input. The calculation is
+on common-domain smears. Construction of the distributions and
+short-distance matching of the primitive remain separate.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix
