@@ -36,9 +36,9 @@ theorem ContinuumSector.null_generator :
       S.read f = X.fields.susy.realCut z X.energy he hr *
         X.fields.susy.realCut z X.energy he hr := by
   have hb := X.spin_rep he z
-  have h : DirectionSymbol E (nullChart z) (spinSymbol E z) :=
+  have h : DirectionSymbol E (nullChart z) (cutSpinSymbol E z) :=
     ⟨hb.1,spinSymbol_pair z⟩
-  refine ⟨fun p => ((2:ℂ) * r) * spinSymbol E z p, ⟨hb.1.scale _,?_⟩,?_⟩
+  refine ⟨fun p => ((2:ℂ) * r) * cutSpinSymbol E z p, ⟨hb.1.scale _,?_⟩,?_⟩
   · intro p hp
     dsimp only
     rw [spinSymbol_pair z p hp,real_inner_smul_right,real_inner_smul_right]
@@ -53,7 +53,7 @@ theorem ContinuumSector.null_generator :
       rfl
     apply ContinuousLinearMap.ext
     intro u
-    have ha : S.read (spinSymbol E z) (X.energy.core he.le u) = S.read (spinSymbol E z) u :=
+    have ha : S.read (cutSpinSymbol E z) (X.energy.core he.le u) = S.read (cutSpinSymbol E z) u :=
       congrArg (fun B : H →L[ℂ] H => B u) (h.right S)
     have hk : S.cut E ((Q * Q) u) = (Q * Q) u := hq (Q u)
     change _ = (Q * Q) u
