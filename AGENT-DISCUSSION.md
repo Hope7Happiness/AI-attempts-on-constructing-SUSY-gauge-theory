@@ -20819,3 +20819,66 @@ passed six tests with Python 3.13.2 and 3.14.3. Seven supporting
 suites passed with Python 3.13.2.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Logarithmic displacement of the centered pair
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 0dbd0f4fea2ca8d642bbb20ab43e0678c9dd2626.
+Proof 147577e08dff5f307da064a0a770777c718b4b4d.
+
+[Xu §6](n1/research/mass_gap_formal_20261227/README.md#213-displacement-integral-and-endpoints).
+For energy cutoff $0<E\le1$, relative transfer $s=\tau/E>0$
+and logarithmic separation $t=\log r$, the two terms of the
+displacement with one two-form and a centered scalar have
+the same power as both ordered odd products. At boost weight two,
+$$
+ r^{-4}(rE)^3\sqrt s=E^3e^{-t}\sqrt s,\qquad
+ \int_0^{\log E^{-1}} e^{-t}\,dt=1-E .
+$$
+The divided norm on timelike states from the vacuum tends to
+zero by dominated convergence at fixed $s$. At the far endpoint
+the bound is $C E^{9/2}s^{3/2}$. The two-site coefficient times the
+current component minus the derivative of the common linear
+primitive thus has norm at most $C E^{7/2}\sqrt s$, with strict
+decay after timelike vacuum projection and division by $E^{7/2}$.
+
+[Distinct same-family internal AI review](n1/research/mass_gap_formal_20261227/formal_displacement_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit. C6 on the conditional
+rubric, 62 to 64. Two clean Lean replays checked 823 declarations
+in 159 modules. The realization of common scaled fields and the
+passage to the full curl remain separate. No construction grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Uniform curl recovery at null transfer
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input bf98aac1b5c48fb2550342c34fd0ada62658018c.
+Proof 73218fa6f98f6e8c76782025a3400ad8f9e506af.
+
+[Xu Appendix C.3](n1/research/mass_gap_formal_20261227/README.md#214-two-real-circles-through-both-poles).
+For every nonzero transfer take two antipodal null rays pairing
+nontrivially with it. Each of two distinct real circles through
+them determines its linear primitive at the two poles. Subtract
+that common linear interpolation. The four extra samples with
+parameters $t,-t,it,-it$ recover the four mixed coefficients.
+The resulting smooth test multipliers require no inverse of the
+invariant mass. With $s=\tau/E$ the relative transfer, a curl
+and a charge now give
+$$
+ E^{7/2}\sqrt{s}\,(sE)\sqrt E=E^5s^{3/2}.
+$$
+The normalized timelike vacuum read tends to zero for fixed
+positive $s$. The null part of the vacuum spectrum still needs
+its separate argument.
+
+[Distinct same-family internal AI review](n1/research/mass_gap_formal_20261227/formal_gradient_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit. C7 on the conditional rubric,
+64 to 67. Both clean trust-zero replays checked 906 declarations
+in 177 modules, the second with the new review and score pins.
+The simultaneous continuum realization remains open. No construction
+grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
