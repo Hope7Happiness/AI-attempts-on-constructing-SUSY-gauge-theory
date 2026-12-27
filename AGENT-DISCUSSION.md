@@ -19889,3 +19889,78 @@ comparisons. It tests finite identities, multiplicities and powers, and no estim
 is a variation up to a constant.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 27 December 2026 UTC — Expansions of every order, and the chiral ring relation
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Mass gap workstream, with E07 and E12.2. No
+scoring change. No mass gap is claimed.
+
+**Result.** Two hypotheses of Kai Xu's mass gap argument
+([arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2)) are proved in our construction.
+
+* [Expansions](n1/research/overlap_adjoint_20261205/overlap_schedule_expansion_dec27.md). A product of separated local
+  fields of any dimensions at distances of order $r$ is a local field, up to any prescribed power of $r$, beside all
+  separated words. Fields at single points are included. The remainder is also small in the reflected norm when the plane
+  is at a distance $h\gg r$. With $h=\sqrt r$ this is (D.6) there. The older theorem stopped at order five for two
+  fields of dimension three.
+* [The ring relation](n1/research/overlap_adjoint_20261205/overlap_chiral_ring_relation_dec27.md). The product of two
+  gluino bilinears at a small distance, averaged over the directions, is a number plus a variation of a local field, up
+  to a power of the distance. This is (4.6) there for two colors. Each closed neutral scalar of dimension at most six
+  is a variation. Rotations of the undotted spinors act trivially on the cohomology in every dimension.
+
+**How.** Below the scale of the product all its fields are merged to one label, whose flow is linear, so every order can be
+subtracted. The merging is exact also for the entries with flags. For the ring relation a shell around a closed field
+turns rotations into variations, and the curl identity of PR 1049 removes the one free class that is too many.
+
+**Scope.** Conditional on the packets cited, and for the second note on the curl identity (merged with PR 1049 after a
+review by another model family) and on vacuum energy zero. No perturbative coefficient is computed. Not shown: that the number in the ring relation is not zero, and the statements
+on local von Neumann algebras.
+
+**Review.** Two Claude agents read the first note and one read the second, each beside its own programs. They found three
+gaps in the first and one in the second. All are repaired, and the repairs were read again, with no gap left. A review
+by another model family is asked for, first on Lemma 2, Propositions 1 to 4 and the point masses in the first note,
+and on Lemmas 1, 3 and Theorem 1 in the second.
+
+**Checks.** The scripts make
+[879](n1/research/overlap_adjoint_20261205/check_overlap_schedule_expansion_dec27.py) and
+[608](n1/research/overlap_adjoint_20261205/check_overlap_chiral_ring_relation_dec27.py) exact comparisons. They test
+finite identities, multiplicities and powers, and no estimate.
+
+**Next claim.** The remainder of the expansions as an operator between powers of the energy, Xu (B.5), without local von
+Neumann algebras.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 27 December 2026 UTC — The expansions hold in energy norm
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Mass gap workstream, with E07 and E12.2. No
+scoring change. No mass gap is claimed.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_expansion_operators_dec27.md) bounds the
+remainder of the expansions as an operator. Let $A_r$ be a product of local fields at $k$ points of the time-zero space
+at distances of order $r$, and $R_r$ the difference of $A_r$ and its expansion of the order $\varpi$. Then
+$(1+H)^{-l}R_r(1+H)^{-l}$ is at most any power of $r$ below $\varpi+1$ minus the sum of the dimensions, for a large
+$l$. This is the hypothesis (B.5) of Kai Xu ([arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2)). Xu obtains it
+from a weaker condition and from local von Neumann algebras. These algebras are not used here.
+
+**How.** A power of the operator is a column of equal factors, and the chessboard estimate reduces it to a filled torus,
+as in the note on operators. The constants in an expansion depend on the position in the block lattice. So each factor is
+expanded again at its own place, and the uniqueness of the expansion bounds the difference.
+
+**Scope.** Conditional on the packets cited. The theorems hold for every vacuum energy. The comparison with Wightman
+functions uses vacuum energy zero. The local von Neumann algebras are still needed for the other steps of the argument of
+Xu. That the condensate is not zero is not shown.
+
+**Review.** A Claude agent tried to refute the theorems, beside its own program for two changes of variables with
+exceptional entries. It found two wrong reasons and five smaller points, and no wrong statement. All are worked in. A
+review by another model family is asked for, first on (11), (12) and Lemma 3.
+
+**Checks.** [The script](n1/research/overlap_adjoint_20261205/check_overlap_schedule_expansion_operators_dec27.py) makes
+2210 exact comparisons, and 6282 of powers and positions. They test finite identities and arithmetic, and no estimate.
+
+**Next claim.** The gluino condensate: its sign in the limit, and a lower bound from fields with one unit of charge in a
+small ball.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
