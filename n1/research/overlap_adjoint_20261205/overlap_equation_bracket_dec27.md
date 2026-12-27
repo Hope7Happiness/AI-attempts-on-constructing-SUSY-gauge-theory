@@ -300,9 +300,9 @@ For a pre-existing smooth spin matrix $u_q$ the same
 identification holds if the correction (9) also carries
 $(u_q)_N$ immediately to the right of $B_s$. Indeed the
 frozen maps of Strings (5) satisfy
-$
+$$
   R_b[J](u,m_1,\ldots,m_b)=u R_b[J](1,m_1,\ldots,m_b).
-$
+$$
 At constant $u$ pull its action out on the left passive
 index in the starting column. Every transfer of this index
 acts by a spin sign and a color matrix. The ordinary
