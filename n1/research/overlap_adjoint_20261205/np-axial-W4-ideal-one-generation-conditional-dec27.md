@@ -47,4 +47,15 @@ N_c=2, analytic Bloch continuation q=(.01)^4 (NOT allowed finite AP mode; auxili
 
 Uses donor gamma/spec helper file check_overlap_q_hessian.py SHA256 b7cc719ee3565bad4549e8de01c3248a235de88d3f20f63941e1a300b85dec22. Python NumPy, OPENBLAS_NUM_THREADS=1, argv coarse size, optional q component, optional 'reverse' tree. Includes all rooted filter and path moments, tree-slice covariance and graph checks. Not interval certified. No repo writes.
 
-The exact diagnostic is `check_axial_W4_ideal_one_generation.py` beside the literal Hessian helper.
+The reproducible one-generation ideal checker is `check_axial_W4_ideal_one_generation.py`.
+
+## 5. Further test results and exact coarse harmonic effect
+
+N_c=2 analytic q=.001 all components: projection −0.05793400094517882, spin residual8.0836e−8 (versus q=.01 residual8.088e−6), Hess minimum0.0203789202, root gradient residual1.17e−13. N_c=4/fine12 q=.01 all components: projection −0.005488514684847308, residual1.75190e−6, Hess minimum0.020327673003459605, root residual1.17587e−14; all 256 coarse p blocks checked. Strong finite-volume difference, not extrapolation. For Nc2 q=.001 isolate p=0: projection −0.06250011111069378, unscaled Vc×value −1.0000017777711006. Other p sum +0.004566110165514965. Nc4 total versus soft harmonic −1/256 suggests remaining −.0015823 but q=.01 exact harmonic contribution not separately measured there.
+
+Exact harmonic soft limit explanation. At coarse p=0, Q_r has only principal alias because f1(nonprincipal)=0 by box zeros and q′ψ=0. The tree slice quotient removes gradients, and physical constant fine-mode normalized alias α/L² maps to coarse gauge wave α/L; noise Hessian κ/L² gives covariance L²/κ for α, independent of transverse nonprincipal modes. Root-gradient Ward check ensures tree slice choice does not alter this observable. All nonprincipal ℓ at p=0 have one of incoming/outgoing fine spin aliases away zero; source map derivatives analytic, stationary gauge δK has at most one external soft pole, two external coarse inverse factors force graph C1(q→0)=0. For principal uniform commuting gauge mode (linear Cartan), gauge covariance on cover shifts all momenta by fine gauge field, or coarse wave L×fine; stationary curvature graph jets vanish on locally flat uniform mode and Bands derivative ∂P_H(0)=iΓγ/2 for smooth Mθ_M=1. Thus stripped color graph Cν=P_+γν P_-/(2L), B_- =−P_-γμ P_+/2. Σν γνγμγν=−2γμ. Multiply by color Casimir and covariance L²/κ, unscaled p0 R=+C_A P_+γμP_-/(4κ). Projection on B_+=−P_+γμP_-/2 gives exactly −C_A/(2κ); SU2 κ1 −1, multiply Vc^-1 for finite period. This applies to the first primitive ideal generation at any smooth input width under the pinned analytic gauge jets, before four-open propagation over ages. It is a finite-volume removable contribution in the ideal BZ limit, not actual toron integration. Numerical check above independently recovers it. Code pzero diagnostic variation simply prints the term before summing, as in below line (base complete checker unchanged):
+
+ term=2*np.einsum('ji,iab,bc,jcd->ad',cov,back,Bq,fwd,optimize=True)/Nc**4
+ if idxp==0: print('pzero projection',np.vdot(B0,term)/np.vdot(B0,B0),'unscaled',Nc**4*np.vdot(B0,term)/np.vdot(B0,B0))
+ R+=term
+
