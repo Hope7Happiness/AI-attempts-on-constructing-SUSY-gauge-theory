@@ -36,6 +36,11 @@
       "file": "formal_descent_review_dec27.md",
       "blob": "bc566d88bb2d39967430a336a75da0a5bd5f68bf",
       "input": "c0d9d30c28be031d4486aea439604f3c36385971"
+    },
+    "rotation": {
+      "file": "formal_rotation_review_dec27.md",
+      "blob": "88e02bc4b12d754a0eda3309e0d645e8b60dcb34",
+      "input": "b98f09ae0c3305bb492df78196841c7c7a6e791a"
     }
   },
   "modules": {
@@ -68,7 +73,14 @@
     "XuGap.WeylActions": "01fb172a5782af75f356385a357b32d31b8ad4e4",
     "XuGap.Anomaly": "3c82d896a0175745e29e5b661677771c48c93be3",
     "XuGap.FirstDescent": "1ca39776534a6bf7564e3a94b11e1be9bd71da9c",
-    "XuGap.CurlPrimitive": "60a10c0c89aa5bebee05a97aa231cedd21488a0d"
+    "XuGap.CurlPrimitive": "60a10c0c89aa5bebee05a97aa231cedd21488a0d",
+    "XuGap.RotationAlgebra": "49d7ff6a72ec53a0af15fc8b86bd01bb99a8f9c3",
+    "XuGap.RotationBlocks": "2d85878a41c0396019a67a45e16724a5899d4432",
+    "XuGap.RotationTests": "2705014c5d640e89ea82638d307108c08c9f2cb6",
+    "XuGap.RotationFlux": "e23c4405ea105c73b50b2433a404cd4cdb0c00a5",
+    "XuGap.RotationHomotopy": "6181d70b61efcb0182f06c61d0bb33ae9b3f78c2",
+    "XuGap.RotationCollision": "c503810a27de4d0fb18a4714b99f382ce8a697fb",
+    "XuGap.PointMultiplet": "8ff707af8cc3d81f9325ac9710ad7941c6df2760"
   },
   "evidence": {
     "A3": [
@@ -174,6 +186,45 @@
       "XuGap.root_smooth",
       "XuGap.inverse_derivatives",
       "XuGap.inverse_patch"
+    ],
+    "B5": [
+      "rotation",
+      "XuGap.RotationFields.qq_j",
+      "XuGap.RotationFields.trace_A",
+      "XuGap.RotationFields.Q_square",
+      "XuGap.RotationFields.anomaly_twice",
+      "XuGap.RotationFields.q_commutator",
+      "XuGap.RotationFields.q_reduction",
+      "XuGap.RotationFields.dA",
+      "XuGap.RotationFields.pA",
+      "XuGap.RotationFields.pp_block",
+      "XuGap.RotationFields.L_swap",
+      "XuGap.RotationFields.mm_block",
+      "XuGap.RotationFields.QQ_X",
+      "XuGap.RotationFields.pretrace",
+      "XuGap.RotationFields.trace_reduction",
+      "XuGap.RotationFields.pm_block",
+      "XuGap.RotationFields.mp_block",
+      "XuGap.RotationTests.p_z_velocity",
+      "XuGap.RotationTests.d_y_velocity",
+      "XuGap.RotationTests.p_y_velocity",
+      "XuGap.RotationTests.d_z_velocity",
+      "XuGap.RotationTests.dg",
+      "XuGap.RotationTests.pg_one",
+      "XuGap.RotationTests.pg_two",
+      "XuGap.RotationFields.flux_reduction",
+      "XuGap.RotationFields.flux_vanishes",
+      "XuGap.RotationFields.flux_primitive",
+      "XuGap.RotationShell.closed_image",
+      "XuGap.RotationShell.varied_remainder",
+      "XuGap.RotationShell.point_rotation",
+      "XuGap.RotationShell.weight_exact",
+      "XuGap.RotationShell.collision",
+      "XuGap.PointMultiplet.mixed",
+      "XuGap.PointMultiplet.anomaly_eq",
+      "XuGap.PointMultiplet.adj_eq",
+      "XuGap.PointMultiplet.curl_eq",
+      "XuGap.PointMultiplet.collision"
     ],
     "C1": [
       "units",

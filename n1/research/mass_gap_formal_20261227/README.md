@@ -311,6 +311,67 @@ identity $C=qB_*$ enters as Xu's §4 input. The calculation is
 on common-domain smears. Construction of the distributions and
 short-distance matching of the primitive remain separate.
 
+### 2.6. A point primitive for the left rotation
+
+Input **826c17c2495386efd750c3bf33dc5e4d58c69d0a**, proof
+**b98f09ae0c3305bb492df78196841c7c7a6e791a**.
+[Independent AI review](formal_rotation_review_dec27.md), B5.
+Xu §5 and Appendix B.1.
+
+[PointMultiplet](XuGap/PointMultiplet.lean) applies §2.5 separately
+to the two parities at each real test. Assume these smears detect
+point fields and intertwine the two charge actions and translations.
+For $p_\alpha=\partial_{\alpha+}$ put
+$\widetilde a_\alpha=q'j_\alpha$,
+$A_{\alpha\beta}=Q_\beta\widetilde a_\alpha$ and
+$v_0=d^\alpha j_\alpha-p^\alpha l_\alpha$.
+[RotationAlgebra](XuGap/RotationAlgebra.lean) gives, modulo the
+image of $q$,
+$$
+ d^\gamma A_{\alpha\gamma}\equiv p_\alpha v_0,\qquad
+ p^\alpha A_{\alpha\gamma}\equiv 2d_\gamma(-2c_X B_*).
+$$
+The last factor restores the normalization of $\widetilde a$.
+In [RotationBlocks](XuGap/RotationBlocks.lean) the symmetric mixed
+block before trace subtraction has antisymmetric part
+$v_0\varepsilon/4$. Its contraction with both mixed metric blocks
+gives $v_0$. Subtracting the trace changes $1/4$ to $-3/4$.
+
+For traceless $M$ the velocities are $\xi_1=Mz$, $\xi_2=My$
+on the two coordinate columns. Use only the derivatives of the
+cutoff $f$, supported off its constant central region.
+[RotationFlux](XuGap/RotationFlux.lean) computes the flux with
+both velocities and all four blocks. Modulo $q$ it reduces to
+$$
+   \int \xi_1^t(A\varepsilon\, df-v_0\,pf).
+$$
+[RotationTests](XuGap/RotationTests.lean) writes
+$\xi_1=\varepsilon\,pg$ with $g=(z^2\xi_1^1-z^1\xi_1^2)/2$,
+where the superscripts label components. Apply the two differentiated
+identities to $g\,pf$ and $g\,df$. The mixed derivatives cancel by
+commutation and the two remaining Hessians by antisymmetry.
+[RotationHomotopy](XuGap/RotationHomotopy.lean) takes values in the
+quotient of admissible shell families by the range of their charge.
+Vanishing there gives one primitive for the entire shrinking family.
+
+Insert a closed point field $O$ at the center. Assume the rotation
+and supersymmetry Ward identities and a Wilson truncation of the
+primitive beside $O$ in one fixed finite-dimensional space.
+[RotationCollision](XuGap/RotationCollision.lean) transfers the
+charge to the spectators. Thus the varied remainder tends to zero
+on every separated probe. The finite-dimensional image of the
+truncation is closed in the product of the probe spaces. Separation
+then gives exactness as a point field. Using the §4 input
+$\Phi_0-\xi 1=qY$ and $qU_{0,\alpha+}=p_\alpha\Phi_0$,
+$$
+  q(U_{0,\alpha+}-p_\alpha Y)=0,\qquad
+  U_{0,\alpha+}=p_\alpha Y+q Z_\alpha .
+$$
+The second assertion uses the nonzero left Cartan weight of
+each component. This proof requires the stated smearing, shell,
+Ward, covariance and Wilson data. The angular and radial finite
+parts are a separate step.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix
