@@ -25,6 +25,8 @@ Take the cutoff limit at fixed selected period first.
   **62a24320746e84e9a011578754baed6f9886bbbd**.
 * [Columns (1)–(5)](overlap_schedule_columns_dec26.md)
   **0af3494e8e99bbc22130965f8848da43fbe0af50**.
+* [Integration §1](overlap_order_integration_dec26.md)
+  **b02b1eb09ca4622023ba5ec0ac1bf3cbfb7130e9**.
 * [Marks §4](overlap_order_marks_dec26.md)
   **8f15ec7cbb92f9f578b34d0b69d17cec24aed34b**.
 * [Transport (1)–(5)](overlap_microscopic_marks_transport_dec26.md)
@@ -163,22 +165,15 @@ decision is involved.
 The flat passive kernel has absolute sum $C_jL^{-5/2}$ and
 first fine difference sum $C_jL^{-7/2}$ with the second output
 moment by Zero (4). In the affine term subtract its value at
-the child root. For distance $d'\le L$ the difference costs
-$C_jd'L^{-7/2}$. The affine argument costs at most the first
-placement moment, so this uses at most the second. For $d'>L$
-use the value bound with the output moment on the far end
-as in Zero §3. More explicitly the affine argument is a
-**direction of the input differential** and the endpoint
-weight is in its absolute coefficient sum. In the joint
-moment convention if both are charged to the farthest
-distance $D$, cap the affine argument at the range $D\le L$
-in this comparison. For $D>L$ estimate the actual deterministic
-row by $C_j/L$ with $(1+D/L)^2\le4(1+D)^2/L^2$.
-In the subtracted root term the passive output is at bounded
-distance and the affine input costs $C_j(1+D)L^{-2}
-\le 2C_j(1+D)^2L^{-3}$. Here $D$ includes the gauge
-directions whenever their placement is charged. Equivalently
-use the separate direction and slot costs of Transport.
+the child root. Integration §1 gives separate costs for
+the direction and the slot sum. The affine direction uses
+$C_j L^{-2}$ in the former, with the full absolute sum
+still weighted by $(1+d')^2$ for passive distance $d'$.
+For $d'\le L$ the difference of kernels costs
+$C_j d' L^{-7/2}$ by telescoping with comparable output
+moments. For $d'>L$ the two values together cost
+$C_j(1+d'/L)^2L^{-5/2}\le4C_j(1+d')^2L^{-9/2}$.
+Thus the subtracted term costs at most $C_jL^{-11/2}$.
 With the unchanged root column the signed coefficient is exactly
 (1) on the complete lifted short list. This gives the second
 line of (2) after the child count. It would not be valid to
@@ -230,8 +225,11 @@ $$
   L^{1/2}\|T_lD_{l+1}\|&\le C'_j(1+K(j)/L).
  \end{aligned}
 $$
-Here both constants are pre-ratio. Step (1) bounds the inverse
-link ratio. Choose $K(i)$ above the raw cost and four times
+Here both constants are pre-ratio. By Step §1 the link scale
+$t(x)=x^{-1/2}\exp((\log\log x)^2)$ has logarithmic
+derivative in $\log x$ equal to $-1/2+2\log\log x/\log x$,
+negative eventually. Thus $t_{l+1}/t_l\le1$ above a fixed
+lower level. Choose $K(i)$ above the raw cost and four times
 the resulting compact bound for each of the two incoming
 orders, then increase the pre-ratio requirements as in Columns
 (5). The first error is at most $L^{-9/10}$ and the second

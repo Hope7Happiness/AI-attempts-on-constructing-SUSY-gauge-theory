@@ -46,7 +46,7 @@ Take the cutoff limit at fixed selected period first.
 * [Hits (1)–(7)](overlap_marginal_hits_dec27.md)
   **040b0ea1ceb9c61557941c00b36f3505e49a0d6d**.
 * [Curvature (1)–(8)](overlap_passive_curvature_dec27.md)
-  **4fe822b56c5875d3af4c4e67b882b952b1909e31**.
+  **7ce1679bad01e2211930aac400b32fdef6694718**.
 
 ## 1. Statement
 
@@ -125,7 +125,8 @@ $C_{d,s,I,h} M^{-1/3}$. The bound uses only fixed smooth
 seminorms. For $h=f\otimes\Phi$ its subsequent period limit
 on local reads is $(\mathfrak D_{V,f}Z[\eta;Y])_I(\Phi)$
 of Incidence (4). The same kernel acts on joint tests.
-There is **no** operation on two measured letters in (3).
+There is **no explicit double fermion deletion** in (3).
+The weak derivative still acts on the whole conditional law.
 
 In particular with no weight-four coordinates there is just
 one weak link operation, one curvature coefficient independent
@@ -261,7 +262,12 @@ without any condition on two measured positions.
 Now follow one passive slot. With consumed set $J$ the
 ordinary parity is even for $J\in\mathcal A$ and odd for
 $J\in\mathcal B$. These are parities after stripping the
-physical sources. First work on $\mathcal A$ in order of
+physical sources. Choose $r$ once for the single curvature column and the
+spin reading, independently of the list. Use the fixed-order
+constants of Transport §§2–3 at the finitely many lower steps
+whose index does not yet include the given list. No growing
+order of derivatives is needed for the two leading readings.
+First work on $\mathcal A$ in order of
 increasing cardinality. Use the following exact recursion.
 
 1. At $N$ take the signed sum of the births (5) on $J$.
@@ -329,7 +335,11 @@ lift. Take out the positive raw letter of that reading on
 the common diagonal $h_J$ at this root, leaving the old
 entry minus that raw letter on the two signed lists of
 Hits (2). Write $m_{l,N}(J)$ for the matrix so obtained,
-in the replacement order of §2. The incoming entry includes
+in the replacement order of §2. Thus after bringing the
+combined tags to their prescribed place, a literal
+$\zeta'{}^T\eta X$ in the left-source convention corresponds
+to $m=-\eta$ for the ordinary replacement with the source
+on the right. The incoming entry includes
 all the sources from (8), the linear continuation of the
 preceding difference and the hits of those differences with
 further weight-four parts. The diagonal profile has two
