@@ -179,6 +179,253 @@ AUTH_130 = {'D03.2.2': {'proofs': {'9327f144481ac45a29055df2d0aa0bca40092993:n1/
 WEIGHTS_130 = {"D03.2.2": F(6,5), "D09": F(2), "F01": F(1), "F05": F(2)}
 HELD_130 = ["D01.2", "D06.2", "D08", "D11", "D12", "E07.2", "E08.2", "E09", "E10.2", "E11",
             "E12.2", "E13.2", "E14.2", "E15.2", "E16.2", "F06"]
+AUTH_134 = {'row': {'atom': 'E13.2',
+         'route': 'adjoint_overlap',
+         'weight': '8/5',
+         'prior_grade': '3/4',
+         'grade': '1',
+         'status': 'complete',
+         'grade_basis': 'The original selected physical multi-current distributional hierarchy, including the '
+                        'complete original paired current measurement and retained prescription on their '
+                        'common domain, has the six antisymmetric equation-source contacts calibrated by '
+                        'original inside-integral mixed counterterms. The common replacement and '
+                        'event-deletion estimates handle all finitely many coincident, nested, tied and '
+                        'crossing collision orders, with same-profile refinement and no separate numerical '
+                        'limits of unsubtracted terms. The exact unmodified Ward pull-through of sharp plus '
+                        'nonvanishing gamma-trace current supplies the current-current stress, gauge, '
+                        'derivative, improvement and surface contacts on the declared e=0 local physical '
+                        'domain, and the nonlinear Legendre exchange is retained and compared. Independent '
+                        'Google Antigravity (Gemini) third-model-family scientific and rubric review on PR '
+                        '#1062, issue comment 8120348280, explicitly ACCEPTS all four unchanged E13.2 clauses. '
+                        'This is local distributional data, not new Hilbert-space anticommutators or '
+                        'unrestricted separate raw-generator or anomaly completion.',
+         'review': 'overlap_original_current_scope_dec27.md',
+         'reviewer': 'Google Antigravity Gemini (Google DeepMind)',
+         'reviewer_family': 'Google Gemini',
+         'author_family': 'OpenAI GPT-6',
+         'review_sections': 'Signed AI review PR #1062 issue comment 8120348280 §1 six equation readings, '
+                            'original inside-integral counterterm and refinement; §2 all collision orders, '
+                            'nonlinear Legendre exchange, complete sharp plus trace Ward and all four '
+                            'unchanged frozen E13.2 clauses; explicit conditional upstream hypotheses and held '
+                            'adjacent gates. Immutable inspected proof commit and actual merged scope note, '
+                            'not an external human review or GitHub submitted review.',
+         'review_receipt': {'kind': 'signed_issue_comment',
+                            'id': 8120348280,
+                            'commit': '92e1021e962cf5cbbd181a5baaa4892b09dde6a8',
+                            'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1062#issuecomment-8120348280',
+                            'author_id': 256404220,
+                            'author_login': 'lbotao399-stack',
+                            'inspected_commit': '29fa390443d01d241c27564e7b7f38d890ead01b',
+                            'inspected_tree': '5467458963af492bd6360d3afa9d6fedfacca9b7',
+                            'comment_record_path': 'n1/milestones/grade_transitions/map_1_34_0_scientific_comment.json',
+                            'comment_record_blob': 'c985ffc5907b09be907daccedec9a8b73ec7a74b',
+                            'body_sha256': '5e537225add82f75698728d641f0338aec459dcc314b3ee248e9c443d52a0db1',
+                            'created_at': '2026-12-27T12:30:19Z',
+                            'updated_at': '2026-12-27T12:30:19Z'},
+         'proofs': ['check_overlap_original_current_dec27.py',
+                    'overlap_original_current_matrix_dec27.md',
+                    'overlap_original_current_readings_dec27.md',
+                    'overlap_original_current_output_dec27.md',
+                    'overlap_original_current_hybrid_dec27.md',
+                    'overlap_original_current_events_dec27.md',
+                    'overlap_original_current_prescription_dec27.md',
+                    'overlap_original_current_ward_dec27.md',
+                    'overlap_original_current_generation_dec27.md',
+                    'overlap_original_current_four_dec27.md',
+                    'overlap_original_current_exchange_dec27.md'],
+         'proof_sections': {'check_overlap_original_current_dec27.py': 'Independent finite checker replay, '
+                                                                       'exact finite fixture verification '
+                                                                       'only, not analytic proof.',
+                            'overlap_original_current_matrix_dec27.md': 'Matrix: full sharp and gamma-trace '
+                                                                        'current decomposition; original '
+                                                                        'source matrix, common selected '
+                                                                        'trajectory.',
+                            'overlap_original_current_readings_dec27.md': 'Readings (1)–(5): six same-color '
+                                                                          'spin-pair equation readings, exact '
+                                                                          'inside-integral local counterterm '
+                                                                          'and exponential test/actual '
+                                                                          'comparison, including same-cell '
+                                                                          'axial shift.',
+                            'overlap_original_current_output_dec27.md': 'Output (8)–(9): replacement estimates '
+                                                                        'at separated, nested and overlapping '
+                                                                        'diagonal scales with post-summation '
+                                                                        'bound.',
+                            'overlap_original_current_hybrid_dec27.md': 'Hybrid: common microscopic/retained '
+                                                                        'measured and polynomial source '
+                                                                        'comparison in the declared '
+                                                                        'prescription.',
+                            'overlap_original_current_events_dec27.md': 'Events: uniform spectator-independent '
+                                                                        'exhaustion, event deletion and '
+                                                                        'crossing cluster control.',
+                            'overlap_original_current_prescription_dec27.md': 'Prescription (4)–(6): '
+                                                                              'simultaneous renormalized '
+                                                                              'original multi-current '
+                                                                              'prescription on all finite '
+                                                                              'sublists; mesh refinement and '
+                                                                              'common contact comparisons.',
+                            'overlap_original_current_ward_dec27.md': 'Ward (1)–(3): original centered '
+                                                                      'difference and weak Haar pairing, '
+                                                                      'complete sharp and flat current '
+                                                                      'contact; stress, derivative, '
+                                                                      'improvement and surface terms under '
+                                                                      'e=0.',
+                            'overlap_original_current_generation_dec27.md': 'Generation: full current '
+                                                                            'generation and complete physical '
+                                                                            'local hierarchy in the same '
+                                                                            'prescription.',
+                            'overlap_original_current_four_dec27.md': 'Four: weight-four column basis and '
+                                                                      'moment-cancelled bump, all defined '
+                                                                      'lower and derivative coordinates.',
+                            'overlap_original_current_exchange_dec27.md': 'Exchange (3),(6): positive free '
+                                                                          'reflected Gram witness, nonzero '
+                                                                          'original nonlinear Legendre '
+                                                                          'exchange and inside-integral '
+                                                                          'cancellation on all sublists.'},
+         'hypothesis_checks': ['Same original selected massless adjoint-overlap SU(2) trajectory with '
+                               'four-axis AP spin, periodic gauge and trivial center; common original measured '
+                               'and retained-level physical local distributional source prescription. '
+                               'Conditional on November upstream multiscale pure-gauge inputs and physical e=0 '
+                               'vacuum selection #882.',
+                               'Readings (1)–(5) compares six same-cell antisymmetric spin-pair equation '
+                               'readings in actual original integral, free of invertibility assumption, with '
+                               'correct SU(2) factor 1/3 and native source shift. The mixed local '
+                               'scalar/bilinear subtraction is inserted inside the original integral and '
+                               'preserves axial shift/refinement with all other sources and common '
+                               'denominator. No numerical value or separate unsubtracted limit asserted.',
+                               'Output and Prescription replacement/deletion estimates, Matrix/Four/Generation '
+                               'and Events keep complete sharp and nonvanishing gamma trace, bounded degree '
+                               'contact basis, tied, crossing and nested clusters, one spectator-independent '
+                               'slow exhaustion; all current multiplicities finite, complete same prescription '
+                               'on common physical domain.',
+                               'Exchange nonzero positive free reflected two-by-two Gram witness gives genuine '
+                               'nonzero exchange, negative restored contact; inside-integral correction '
+                               'preserves same nonlinear Legendre prescription across all sublists. Does not '
+                               'prove nonzero interacting numerical exchange by finite fixture alone.',
+                               'Ward (1)–(3) original centered lattice-current difference and weak Haar collar '
+                               'pairing, completed gamma-trace current and identified '
+                               'stress/derivative/improvement/contact terms on local e=0 continuum '
+                               'distributional hierarchy; gauge and surface terms treated in original physical '
+                               'quotient.',
+                               'The independent review is the signed third-family Google Gemini AI dispatch '
+                               'via original operator GitHub issue comment (not human refereeing), exact '
+                               'inspected proof commit and actual merged scope pinned. Independent verifier '
+                               'replay PASS reported; finite checkers test finite formulas only.'],
+         'excluded_claims': ['No external human peer review, no extra score from checker replay, no unique '
+                             'continuum theory or mass gap.',
+                             'No new Hilbert-space charge-domain algebra; that is separately accounted in F. '
+                             'Local distributional E13.2 result does not complete separate gauge/gluino '
+                             'field-equation channels, unmodified defect operator expansion or independent raw '
+                             'generator actions.',
+                             'No claim of separately limiting unsubtracted counterterms, arbitrary raw '
+                             'unpaired microscopic source data outside original common physical domain, or '
+                             'numerical contact value inferred solely from a fixed-volume bare calculation.',
+                             'All original held clauses D01.2, E07.2, E08.2, E10.2, E12.2, E15.2 and E16.2 '
+                             'remain held, with their frozen original acceptance, weights and scopes. No new '
+                             'E14.1 displacement, mass gap, or Wilson credit.'],
+         'next_action': 'Maintain exact original renormalized multi-current prescription, same physical domain '
+                        'and corrections in future Ward/anomaly comparisons; continue the seven held atomic '
+                        'obligations independently.'},
+ 'sources': {'overlap_original_current_scope_dec27.md': {'id': '92e1021e962cf5cbbd181a5baaa4892b09dde6a8:n1/research/overlap_adjoint_20261205/overlap_original_current_scope_dec27.md',
+                                                         'path': 'n1/research/overlap_adjoint_20261205/overlap_original_current_scope_dec27.md',
+                                                         'commit': '92e1021e962cf5cbbd181a5baaa4892b09dde6a8',
+                                                         'blob_sha': 'd11f75647da8decb9f2047ac11797820383bd0c8',
+                                                         'kind': 'scope_review',
+                                                         'pull_request': 1062,
+                                                         'availability': 'assessed_main',
+                                                         'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/92e1021e962cf5cbbd181a5baaa4892b09dde6a8/n1/research/overlap_adjoint_20261205/overlap_original_current_scope_dec27.md'},
+             'check_overlap_original_current_dec27.py': {'id': '92e1021e962cf5cbbd181a5baaa4892b09dde6a8:n1/research/overlap_adjoint_20261205/check_overlap_original_current_dec27.py',
+                                                         'path': 'n1/research/overlap_adjoint_20261205/check_overlap_original_current_dec27.py',
+                                                         'commit': '92e1021e962cf5cbbd181a5baaa4892b09dde6a8',
+                                                         'blob_sha': '081c39b81864cab572cdd00d4c8d673b21736fd4',
+                                                         'kind': 'proof_note',
+                                                         'pull_request': 1062,
+                                                         'availability': 'assessed_main',
+                                                         'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/92e1021e962cf5cbbd181a5baaa4892b09dde6a8/n1/research/overlap_adjoint_20261205/check_overlap_original_current_dec27.py'},
+             'overlap_original_current_matrix_dec27.md': {'id': '29fa390443d01d241c27564e7b7f38d890ead01b:n1/research/overlap_adjoint_20261205/overlap_original_current_matrix_dec27.md',
+                                                          'path': 'n1/research/overlap_adjoint_20261205/overlap_original_current_matrix_dec27.md',
+                                                          'commit': '29fa390443d01d241c27564e7b7f38d890ead01b',
+                                                          'blob_sha': 'acf29996bf35b5d5b40bd7b2b3ae0c87598527e7',
+                                                          'kind': 'proof_note',
+                                                          'pull_request': 1062,
+                                                          'availability': 'assessed_main',
+                                                          'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/29fa390443d01d241c27564e7b7f38d890ead01b/n1/research/overlap_adjoint_20261205/overlap_original_current_matrix_dec27.md'},
+             'overlap_original_current_readings_dec27.md': {'id': '29fa390443d01d241c27564e7b7f38d890ead01b:n1/research/overlap_adjoint_20261205/overlap_original_current_readings_dec27.md',
+                                                            'path': 'n1/research/overlap_adjoint_20261205/overlap_original_current_readings_dec27.md',
+                                                            'commit': '29fa390443d01d241c27564e7b7f38d890ead01b',
+                                                            'blob_sha': '5664d2ed2b2f56c73257681c776f70dff3fe18a6',
+                                                            'kind': 'proof_note',
+                                                            'pull_request': 1062,
+                                                            'availability': 'assessed_main',
+                                                            'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/29fa390443d01d241c27564e7b7f38d890ead01b/n1/research/overlap_adjoint_20261205/overlap_original_current_readings_dec27.md'},
+             'overlap_original_current_output_dec27.md': {'id': '29fa390443d01d241c27564e7b7f38d890ead01b:n1/research/overlap_adjoint_20261205/overlap_original_current_output_dec27.md',
+                                                          'path': 'n1/research/overlap_adjoint_20261205/overlap_original_current_output_dec27.md',
+                                                          'commit': '29fa390443d01d241c27564e7b7f38d890ead01b',
+                                                          'blob_sha': '147d23e999d9203fc71e0d7b3c264754b653770a',
+                                                          'kind': 'proof_note',
+                                                          'pull_request': 1062,
+                                                          'availability': 'assessed_main',
+                                                          'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/29fa390443d01d241c27564e7b7f38d890ead01b/n1/research/overlap_adjoint_20261205/overlap_original_current_output_dec27.md'},
+             'overlap_original_current_hybrid_dec27.md': {'id': '29fa390443d01d241c27564e7b7f38d890ead01b:n1/research/overlap_adjoint_20261205/overlap_original_current_hybrid_dec27.md',
+                                                          'path': 'n1/research/overlap_adjoint_20261205/overlap_original_current_hybrid_dec27.md',
+                                                          'commit': '29fa390443d01d241c27564e7b7f38d890ead01b',
+                                                          'blob_sha': '447ccfffabbbf4103f96167ce1f398de064e2c30',
+                                                          'kind': 'proof_note',
+                                                          'pull_request': 1062,
+                                                          'availability': 'assessed_main',
+                                                          'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/29fa390443d01d241c27564e7b7f38d890ead01b/n1/research/overlap_adjoint_20261205/overlap_original_current_hybrid_dec27.md'},
+             'overlap_original_current_events_dec27.md': {'id': '29fa390443d01d241c27564e7b7f38d890ead01b:n1/research/overlap_adjoint_20261205/overlap_original_current_events_dec27.md',
+                                                          'path': 'n1/research/overlap_adjoint_20261205/overlap_original_current_events_dec27.md',
+                                                          'commit': '29fa390443d01d241c27564e7b7f38d890ead01b',
+                                                          'blob_sha': '066f39f36f9cdcb43d754ad9b3caa4b87225b948',
+                                                          'kind': 'proof_note',
+                                                          'pull_request': 1062,
+                                                          'availability': 'assessed_main',
+                                                          'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/29fa390443d01d241c27564e7b7f38d890ead01b/n1/research/overlap_adjoint_20261205/overlap_original_current_events_dec27.md'},
+             'overlap_original_current_prescription_dec27.md': {'id': '29fa390443d01d241c27564e7b7f38d890ead01b:n1/research/overlap_adjoint_20261205/overlap_original_current_prescription_dec27.md',
+                                                                'path': 'n1/research/overlap_adjoint_20261205/overlap_original_current_prescription_dec27.md',
+                                                                'commit': '29fa390443d01d241c27564e7b7f38d890ead01b',
+                                                                'blob_sha': 'ead8c229f462735691838a261f357c34e3747886',
+                                                                'kind': 'proof_note',
+                                                                'pull_request': 1062,
+                                                                'availability': 'assessed_main',
+                                                                'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/29fa390443d01d241c27564e7b7f38d890ead01b/n1/research/overlap_adjoint_20261205/overlap_original_current_prescription_dec27.md'},
+             'overlap_original_current_ward_dec27.md': {'id': '29fa390443d01d241c27564e7b7f38d890ead01b:n1/research/overlap_adjoint_20261205/overlap_original_current_ward_dec27.md',
+                                                        'path': 'n1/research/overlap_adjoint_20261205/overlap_original_current_ward_dec27.md',
+                                                        'commit': '29fa390443d01d241c27564e7b7f38d890ead01b',
+                                                        'blob_sha': '5ebe06f7204ec638758fd011d6a364b08e2ecc68',
+                                                        'kind': 'proof_note',
+                                                        'pull_request': 1062,
+                                                        'availability': 'assessed_main',
+                                                        'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/29fa390443d01d241c27564e7b7f38d890ead01b/n1/research/overlap_adjoint_20261205/overlap_original_current_ward_dec27.md'},
+             'overlap_original_current_generation_dec27.md': {'id': '29fa390443d01d241c27564e7b7f38d890ead01b:n1/research/overlap_adjoint_20261205/overlap_original_current_generation_dec27.md',
+                                                              'path': 'n1/research/overlap_adjoint_20261205/overlap_original_current_generation_dec27.md',
+                                                              'commit': '29fa390443d01d241c27564e7b7f38d890ead01b',
+                                                              'blob_sha': '45c85c32ba057f1bd0a1e7540d0cdb6a89bf64a1',
+                                                              'kind': 'proof_note',
+                                                              'pull_request': 1062,
+                                                              'availability': 'assessed_main',
+                                                              'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/29fa390443d01d241c27564e7b7f38d890ead01b/n1/research/overlap_adjoint_20261205/overlap_original_current_generation_dec27.md'},
+             'overlap_original_current_four_dec27.md': {'id': '29fa390443d01d241c27564e7b7f38d890ead01b:n1/research/overlap_adjoint_20261205/overlap_original_current_four_dec27.md',
+                                                        'path': 'n1/research/overlap_adjoint_20261205/overlap_original_current_four_dec27.md',
+                                                        'commit': '29fa390443d01d241c27564e7b7f38d890ead01b',
+                                                        'blob_sha': 'bb8b8165a172ced83decfb314c9997e7bf02706b',
+                                                        'kind': 'proof_note',
+                                                        'pull_request': 1062,
+                                                        'availability': 'assessed_main',
+                                                        'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/29fa390443d01d241c27564e7b7f38d890ead01b/n1/research/overlap_adjoint_20261205/overlap_original_current_four_dec27.md'},
+             'overlap_original_current_exchange_dec27.md': {'id': '29fa390443d01d241c27564e7b7f38d890ead01b:n1/research/overlap_adjoint_20261205/overlap_original_current_exchange_dec27.md',
+                                                            'path': 'n1/research/overlap_adjoint_20261205/overlap_original_current_exchange_dec27.md',
+                                                            'commit': '29fa390443d01d241c27564e7b7f38d890ead01b',
+                                                            'blob_sha': '1904ba197dab1fed14f0a06c1fde489272d7218d',
+                                                            'kind': 'proof_note',
+                                                            'pull_request': 1062,
+                                                            'availability': 'assessed_main',
+                                                            'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/29fa390443d01d241c27564e7b7f38d890ead01b/n1/research/overlap_adjoint_20261205/overlap_original_current_exchange_dec27.md'}},
+ 'source_main': {'commit': '0d9f05203b3f9541830535dd9acb488aef6368af',
+                 'tree': '0cf44c018727890f548494783c5cb69fa5fa7d65'}}
+HELD_134 = ['D01.2', 'E07.2', 'E08.2', 'E10.2', 'E12.2', 'E15.2', 'E16.2']
+WEIGHTS_134 = {"E13.2": F(8,5)}
+COMPLETION_134_REASON = 'Cross-family reviewed completion of existing adjoint overlap E13.2 on the unchanged original multi-current local distributional contact prescription; no criterion, weight, route, or scoring-rule change.'
 AUTH_133 = {'row': {'atom': 'E14.2',
          'route': 'adjoint_overlap',
          'weight': '4/5',
@@ -1069,6 +1316,8 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     require, same, blob = api["require"], api["grade_same"], api["git_blob_sha"]
     exact = api["grade_json_bytes"]
     version = assessment["map_version"]
+    if version == "1.34.0":
+        require(AUTH_134 is not None, "Map 1.34 scientific authorization is pending")
     if version == "1.33.0":
         require(AUTH_133 is not None, "Map 1.33 scientific authorization is pending")
     if version == "1.32.0":
@@ -1086,7 +1335,16 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     require(plan["version"] == version and
             plan["predecessor"] == "1." + str(int(version.split(".")[1])-1) + ".0",
             "incremental grade predecessor is not the immediately prior version")
-    completion = version in {"1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0", "1.30.0", "1.31.0", "1.32.0", "1.33.0"}
+    completion = version in {"1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0", "1.30.0", "1.31.0", "1.32.0", "1.33.0", "1.34.0"}
+    completion134 = version == "1.34.0"
+    if completion134:
+        require(plan["sources"] == AUTH_134["sources"] and plan["decisions"] == [AUTH_134["row"]]
+                and plan["source_main"] == AUTH_134["source_main"] and plan["refused"] == HELD_134,
+                "Map 1.34 exact cross-family E13.2 issue-comment authorization or held frontier changed")
+        rr=AUTH_134["row"]["review_receipt"]
+        data=(root/rr["comment_record_path"]).read_bytes()
+        item=json.loads(data)
+        require(blob(data)==rr["comment_record_blob"] and item["id"]==rr["id"] and item["html_url"]==rr["url"] and item["user"]["id"]==rr["author_id"] and item["user"]["login"]==rr["author_login"] and item["created_at"]==rr["created_at"] and item["updated_at"]==rr["updated_at"] and __import__("hashlib").sha256(item["body"].encode()).hexdigest()==rr["body_sha256"], "Map 1.34 exact external comment record changed")
     completion133 = version == "1.33.0"
     if completion133:
         require(plan["sources"] == AUTH_133["sources"] and plan["decisions"] == [AUTH_133["row"]]
@@ -1161,7 +1419,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
         require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
                 == [("F03", "adjoint_overlap", F(1)), ("F07", "adjoint_overlap", F(1))],
                 "1.22 ordered F03/F07 completion decision set changed")
-    completion_weights = (WEIGHTS_133 if completion133 else WEIGHTS_132 if completion132 else WEIGHTS_131 if completion131 else WEIGHTS_130 if completion130 else {"F09": F(2)} if completion129 else
+    completion_weights = (WEIGHTS_134 if completion134 else WEIGHTS_133 if completion133 else WEIGHTS_132 if completion132 else WEIGHTS_131 if completion131 else WEIGHTS_130 if completion130 else {"F09": F(2)} if completion129 else
                           {"F10": F(2)} if completion124 else
                           {"F03": F(1), "F07": F(1)} if completion122 else
                           {"F04": F(1), "F08": F(2)} if completion121 else {"F02": F(2)})
@@ -1330,7 +1588,15 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
             frozen_ids = {x["id"] for x in before["evidence"]}
             receipt = row["review_receipt"]
             scope_source = plan["sources"][row["review"]]
-            if completion133:
+            if completion134:
+                require(ids[row["review"]] not in frozen_ids and isinstance(receipt, dict)
+                        and receipt == AUTH_134["row"]["review_receipt"]
+                        and receipt["kind"] == "signed_issue_comment" and type(receipt["id"]) is int
+                        and receipt["commit"] == scope_source["commit"]
+                        and receipt["url"] == ("https://github.com/" + before["repository"] + "/pull/"
+                            + str(scope_source["pull_request"]) + "#issuecomment-" + str(receipt["id"])),
+                        "Map 1.34 requires exact signed issue-comment receipt")
+            elif completion133:
                 require(ids[row["review"]] not in frozen_ids and isinstance(receipt, dict)
                         and set(receipt) == {"kind","id","commit","url","author_id","author_login"}
                         and receipt == AUTH_133["row"]["review_receipt"]
@@ -1348,7 +1614,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                             + str(scope_source["pull_request"]) + "#pullrequestreview-" + str(receipt["id"])),
                         version + (" needs a new exact cross-family partial scope receipt" if partial123 or partial125 or partial126 or partial127 else
                                    " needs a new exact cross-family completion scope receipt"))
-            if completion121 or completion122 or completion130 or completion131 or completion132 or completion133:
+            if completion121 or completion122 or completion130 or completion131 or completion132 or completion133 or completion134:
                 require(ids[row["review"]] not in completion_scope_ids and receipt["id"] not in completion_receipt_ids,
                         version + " requires independent distinct scope sources and review receipt IDs")
                 completion_scope_ids.add(ids[row["review"]])
@@ -1403,6 +1669,9 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                         and scope_source["pull_request"] == 941
                         and receipt["id"] == 6515458380,
                         "1.27 requires the exact independently reviewed E15.2 scope receipt (#941)")
+            elif completion134:
+                fresh_proof = row == AUTH_134["row"] and any(ids[p] not in frozen_ids for p in row["proofs"])
+                require(fresh_proof, "Map 1.34 exact new E13.2 proof set changed")
             elif completion133:
                 fresh_proof = row == AUTH_133["row"] and any(ids[p] not in frozen_ids for p in row["proofs"])
                 require(fresh_proof, "Map 1.33 exact new E14.2 proof set changed")
@@ -1519,6 +1788,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                previous_route_scores_rational=old["route_scores_rational"],
                previous_main_only_route_scores_rational=old["main_only_route_scores_rational"],
                accounting_change_reason=(MIXED_128_REASON if mixed128 else
+                                         COMPLETION_134_REASON if completion134 else
                                          COMPLETION_133_REASON if completion133 else
                                          COMPLETION_132_REASON if completion132 else
                                          COMPLETION_131_REASON if completion131 else
@@ -1555,9 +1825,9 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
         require(actual["explicit"] == prior["explicit"] - completed_count + (1 if completion132 else 0)
                 and same(actual["statuses"], status_expected)
                 and same(actual["complete"], {r:prior["complete"][r]+completion_gains[r] for r in route_ids})
-                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":95 if completion133 else 94 if completion132 else 91 if completion131 else 87 if completion130 else 83 if completion129 else 79 if completion124 else 78 if completion122 else 76 if completion121 else 74,
-                    "3/4":6 if completion133 else 7 if completion132 else 9 if completion131 else 13 if completion130 else 17 if completion129 or completion124 or completion122 else 19 if completion121 else 21,
-                    "1/2":2 if completion132 or completion133 else 3 if completion129 or completion130 or completion131 else 7 if completion124 else 8,"1/4":0},
+                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":96 if completion134 else 95 if completion133 else 94 if completion132 else 91 if completion131 else 87 if completion130 else 83 if completion129 else 79 if completion124 else 78 if completion122 else 76 if completion121 else 74,
+                    "3/4":5 if completion134 else 6 if completion133 else 7 if completion132 else 9 if completion131 else 13 if completion130 else 17 if completion129 or completion124 or completion122 else 19 if completion121 else 21,
+                    "1/2":2 if completion132 or completion133 or completion134 else 3 if completion129 or completion130 or completion131 else 7 if completion124 else 8,"1/4":0},
                 version + " invalid completion frontier or count")
     else:
         require(actual["explicit"] == prior["explicit"] + len(rows)
@@ -1649,6 +1919,13 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                 and actual["categories"]["E"]["adjoint_overlap"] == F(83,5)
                 and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
                 "1.27 incorrect authorized E15.2 arithmetic")
+    if completion134:
+        require(gains["adjoint_overlap"] == F(2,5) and completion_gains["adjoint_overlap"] == F(8,5)
+                and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(969,10)
+                and actual["complete"]["adjoint_overlap"] == F(91) and actual["explicit"] == 5
+                and actual["coverage"] == actual["main_coverage"] == F(969,10)
+                and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
+                "Map 1.34 incorrect authorized arithmetic")
     if completion133:
         require(gains["adjoint_overlap"] == F(1,5) and completion_gains["adjoint_overlap"] == F(4,5)
                 and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(193,2)
@@ -1706,7 +1983,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
         for counts_key in (("atomic_status_counts",) if mixed128 else ("status_counts", "atomic_status_counts")):
             # D03.2.2 is a leaf of a frozen historical aggregate; seven other
             # Map 1.30 decisions are unsplit top-level milestones.
-            count = (0 if completion133 else 2 if completion132 else 3) if (completion130 or completion132 or completion133) and counts_key == "status_counts" else completed_count
+            count = (0 if completion133 or completion134 else 2 if completion132 else 3) if (completion130 or completion132 or completion133 or completion134) and counts_key == "status_counts" else completed_count
             expected[counts_key]["adjoint_overlap"]["partial"] -= count
             expected[counts_key]["adjoint_overlap"]["complete"] += count
     expected.update(map_version=version, assessment_date=rev["date"],
@@ -1730,7 +2007,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
             require(atom not in expected["refined_milestones"], "cannot grade a refined parent")
             continue
         top = expected["refined_milestones"][names[0]]
-        closing = (mixed128 or completion130 or completion132 or completion133) and row["status"] == "complete"
+        closing = (mixed128 or completion130 or completion132 or completion133 or completion134) and row["status"] == "complete"
         require(top["atomic_part_route_grades"][atom][route] == ("3/4" if closing else "1/2")
                 and top["atomic_part_route_statuses"][atom][route] == "partial", "incorrect parent atomic predecessor")
         top["atomic_part_route_grades"][atom][route] = "1" if closing else "3/4"
