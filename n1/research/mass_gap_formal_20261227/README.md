@@ -1071,6 +1071,136 @@ primitive per circle before choosing the test. Obtaining the
 simultaneous realizations and the adjoint data in a common continuum
 theory is a separate obligation.
 
+### 2.15. The real tensor and its two chiral components
+
+Input **4ffdc6654be6dd5a322e5f9e842ac3e6d8c8425d**,
+proof **ef4a25619eebb4b343223a1d2b95ae9b4dd46fe2**.
+[Distinct internal AI review](formal_tensor_review_dec27.md), D1.
+Xu §§6–7 and Appendix D.1, lines 1893–1919.
+
+At dotted polarization $z$ write $j_a=J_{az}$ for the axial vector
+and $p_a=-i\partial_{az}$. In physical charges the symmetric
+Ferrara–Zumino input has real stress coefficient $\kappa\ne0$.
+The product of the two descent phases is $i$.
+[HookFrame](XuGap/HookFrame.lean) uses the adjoint anomaly and
+$\bar Q_z^2=0$ to recover the skew part. [HookVariation](XuGap/HookVariation.lean)
+then gives
+$$
+\begin{aligned}
+ Q_b\bar Q_z j_a
+ &=\kappa T_{az,bz}+\tfrac32p_bj_a-\tfrac12 p_aj_b,\\
+ Q_b(p^a\bar Q_z j_a)
+ &=-i\kappa\partial_z^a T_{az,bz}
+     -\tfrac32\partial_{bz}\partial_z^a j_a.
+\end{aligned}
+$$
+
+Let $\Pi$ remove the symmetric first pair, the three-form and the
+metric trace, as in [HookProjection](XuGap/HookProjection.lean).
+For lower spacetime components $\mu,\nu,\rho=0,1,2,3$ put
+$$
+ D_{\mu\nu\rho}
+ =\Pi\big(\partial_\mu T_{\nu\rho}
+          + c\,\partial_\rho(*dJ)_{\mu\nu}\big).
+$$
+[HookMetric](XuGap/HookMetric.lean) checks the Pauli conversion with
+$\eta=\operatorname{diag}(1,-1,-1,-1)$ and $\varepsilon_{0123}=1$.
+The Lorentzian star exchanges the electric and magnetic entries,
+with a minus on the return. For the tested eigenvalue
+$\lambda_*=\pm i$, the alternating contraction $\mathcal R_z$ of
+the first two slots satisfies
+$$
+\begin{aligned}
+ (\mathcal R_zD)_b
+ &=-\partial_z^aT_{az,bz}-2c\lambda_*\partial_{bz}\partial_z^a j_a,\\
+ 2i\kappa c\lambda_*&=\tfrac32,\qquad
+ c=\frac{3}{4i\kappa\lambda_*}\in\mathbb R .
+\end{aligned}
+$$
+The conjugate identity follows from [HookStress](XuGap/HookStress.lean).
+Both $i\kappa$ and $\lambda_*$ reverse sign. For the adjoint test
+at momentum $k$ use $\overline{\chi(-k)}$. Pauli transposition
+separately reflects the second spatial coordinate.
+
+[HookSplit](XuGap/HookSplit.lean) reconstructs the projected tensor
+from the two polarized cubics. Thus §2.14 with the two charge
+actions gives [the real component bounds](XuGap/HookShell.lean).
+For $0<E\le1/8$ and $0<s=\tau/E\le S$,
+$$
+ \|P_E(D_I)_\tau P_E\|\le C E^5s^{3/2},
+ \qquad
+ \lim_{E\downarrow0}E^{-5}\|P(E)(D_I)_{sE}\Omega\|=0
+ \quad\text{for fixed }s.
+$$
+Here $I$ ranges over all 64 Cartesian entries and $P(E)$ is the
+timelike projection. This uses the same compression and translations
+for both chiralities, including the two families of circle inputs.
+The null part of the vacuum vector requires a separate argument.
+
+### 2.16. The null cone and the innermost transfer
+
+Input **8050f2740bc2237c508c00f275188c3d2c42de19**,
+proof **ec101b730e82ddf05a762b4f4280586d24b979c0**.
+[Distinct internal AI review](formal_cone_review_dec27.md), D2.
+Xu Appendix D.1, lines 1920–1942.
+
+Let $s(k,v)$ be the squared axial spectral amplitude at momentum $k$
+on a pair $v$ of Weyl test spinors. With a common sigma-finite
+control measure $\mu$, covariance gives
+$$
+ s(k,v)\,d\mu(k)=s(gk,gv)\,d((g^{-1})_*\mu)(k).
+$$
+[Cross multiplication](XuGap/ConeDensity.lean) for tests $v,w$,
+[Fubini](XuGap/ConeOrbit.lean) and a countable dense family give,
+for almost every $k$ with nonzero form and almost every $g$,
+$s(gk,gv)=c_gs(k,v)$ for all $v$, with $c_g>0$.
+At such a $k$, take any $h$ fixing $k$. Right translation preserves
+Haar null sets. Choose $g$ for which both $g$ and $gh$ work. Then
+[for every stabilizer element](XuGap/ConeStabilizer.lean)
+$$
+ c_gs(k,hv)=s(gk,g(hv))=c_{gh}s(k,v).
+$$
+
+For the Pauli matrix $K$ of $k$ and dotted spinor $w$, put
+$n=(-(Kw)_1,(Kw)_0)^t$ and $Au=(u^tKw)n$.
+[At $\det K=0$](XuGap/ConeSymbol.lean),
+$A^2=A^tK=K\bar A=0$. Hence $1+tA$ stabilizes $k$.
+For the bilinear axial amplitude $J$, a nonunit factor forces $J=0$
+by applying the identity first to $(Au,\bar A z)$, then to
+$(Au,z),(u,\bar A z),(u,z)$. At unit factor, use
+$\|x+y\|^2+\|x-y\|^2=2\|x\|^2+2\|y\|^2$ with the two signs of each
+shear. [The two parameters](XuGap/ConeShear.lean) $t=1,i$ give
+$$
+ J(Au,z)+J(u,\bar A z)=0,\qquad
+ iJ(Au,z)-iJ(u,\bar A z)=0.
+$$
+[Both axial curls vanish](XuGap/ConeDerivative.lean), including
+at $k=0$ by the derivative symbol. The two graded variations commute
+with the timelike projection on vacuum vectors by
+[ConeCharges](XuGap/ConeCharges.lean). The two cubics of §2.15
+therefore [remove the null contribution](XuGap/ConeTensor.lean)
+of every Cartesian component.
+
+For each fixed $0<E\le1/8$ let $U_n$ be the inner cutoff at transfer
+$4^{-n}E$, with $U_0=P_ED_IP_E$. Every component is a sum of
+derivatives, so [the final cutoff tends to zero](XuGap/ConeLow.lean).
+Thus
+$$
+ \|U_n-U_{n+1}\|\le CE^5\,8^{-n},\qquad
+ \|U_n\|\le \tfrac87 CE^5\,8^{-n}.
+$$
+Apply the timelike limit to the finitely many differences up to $n$
+and then send $n$ to infinity. [TensorMotion.strict_vacuum](XuGap/ConeStrict.lean)
+gives
+$$
+ B(E)\le\tfrac87 CE^5,\qquad
+ \lim_{E\downarrow0}\frac{\|P_ED_I\Omega\|}{E^5}=0 .
+$$
+Common spectral amplitudes, spin covariance, band actions and the
+input realization of §2.15 remain necessary for composition. The
+operator limit with the same denominator needs the local estimates
+of D3–D6.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix
