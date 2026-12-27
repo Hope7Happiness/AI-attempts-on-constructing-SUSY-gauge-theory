@@ -1531,6 +1531,37 @@ product using a common sufficiently large radius. Matching the weak
 field equation, the D.1 components and the ordinary stress charge in
 one theory is part of H1.
 
+### 2.25. The graph projection and the two cutoffs
+
+Proof **fcbe8ae00506a79943780c4daf6172fdc0ca9863**.
+[Independent review and correction](formal_strict_review_dec27.md).
+[Joint replay and attribution](formal_strict_merge_review_dec27.md).
+
+In [SmallCutoffs](XuGap/SmallCutoffs.lean), $B(E)$ denotes the full
+energy projection and $P(E)$ its strictly timelike part. For $E>0$,
+
+$$
+ B(E)\Omega=\Omega,\qquad P(E)\Omega=0.
+$$
+
+Consequently the full adjoint vacuum column in
+[EffectSeparation](XuGap/EffectSeparation.lean) uses $B(E)$.
+The physical time test for the rescaled column is $E^{-4}f(Et)$.
+For $f$ supported in $[-r,r]$ and spatial support of radius less
+than $r/E$, the double cone has scaled radius $2r$.
+The graph projection proof of **uniform_graph_separation** and
+[LocalPoint.strict](XuGap/SmallField.lean) give
+[TensorMotion.strict and TensorMotion.start](XuGap/SmallTensor.lean)
+under the stated motion, locality and smearing hypotheses. For each
+$e_0>0$ and $\delta>0$, there is $0<e\le e_0$ with
+
+$$
+ \max_{I\in\{0,1,2,3\}^{3}}\|D_I(e)\|\le\delta e^5 .
+$$
+
+The sector proof in §§2.22–2.23 and this application share one
+D5 decision and one D6 decision.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix
