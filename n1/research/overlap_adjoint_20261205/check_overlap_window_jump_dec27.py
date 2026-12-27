@@ -208,11 +208,16 @@ def experiment(n):
     d = np.linalg.inv(np.eye(4*n)+k)
     equal("circle", d+d.conj().T, 2*d.conj().T@d)
     equal("height", np.linalg.svd(d, compute_uv=False), np.repeat(h[::-1], 4))
+    cinv = np.kron(np.diag([1., -1.]), partner(n))
+    centered = q*(np.linalg.inv(np.linalg.inv(cinv)@d) - cinv)
+    equal("centered covariance", centered, q*k@cinv)
     for sigma in (1, -1):
         x, z = (u, v) if sigma == 1 else (v, -u)
         raw = (x*tvec)@z.conj().T
         parts = np.array([(x*(tvec*np.repeat(h == c, 2)))@z.conj().T for c in heights])
-        blocks = q*parts@(sigma*partner(n))
+        blocks = q*parts@(-sigma*partner(n))
+        block = centered[:2*n, 2*n:] if sigma == 1 else centered[2*n:, :2*n]
+        equal("signed covariance block", blocks.sum(axis=0), block)
         equal("complete bands", parts.sum(axis=0), raw)
         one_line(blocks, raw, q, a, heights, n)
         for _ in range(3):
