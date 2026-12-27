@@ -19394,3 +19394,32 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 Exact author head 929e094582508dafb64cd87407cc6f66133b8c20 is retained in ancestry. Its direct high-active local action and earlier audits are already present; the two previously missing research supplements are now retained byte-identically: [all-weight state-null equality](n1/research/overlap_adjoint_20261205/np-all-weight-state-null-and-local-algebra-dec27.md) and [local quotient audit](n1/research/overlap_adjoint_20261205/pr964-local-quotient-susy-algebra-dec27.md). The existing Claude cross-family review of PR 967 (27782b13f59c21501a295e8473c0ea3b47afe4fe) lists both exact source blobs and conditionally accepts them. [New independent integration audit](n1/research/overlap_adjoint_20261205/pr964-two-supplements-integration-independent-dec27.md) confirms the finite free-Fock/Grassmannian rank state-null converse and correct current vs physical charge normalization. Keep this alternate local algebra proof alongside later #983/#985/#992; no duplicate grade or new raw contact conclusion.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 UTC — The six parts of the lattice breaking and the anomaly
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E07.2 and E08.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_regulator_parts_dec27.md) settles two of the three points that the [note on the breaking](n1/research/overlap_adjoint_20261205/overlap_schedule_breaking_dec26.md) §3 left open.
+
+* The original lattice breaking with the original current does not vanish in the normalization of the conserved current. Beside fields at a distance it tends to the derivative of the spin-one-half part of the current. This part is the partner of the trace anomaly, and it is not zero.
+* The naive current, normalized by one number, tends to the other part of the conserved current. So the mixing with the second current cannot be avoided, although its bare coefficient tends to zero.
+* Each of the six parts (product rule, Bianchi identity, gauge force, collar, kinetic operator, overlap variation) is a small multiple of the gauge equation, plus the divergence of a small combination of the two currents, plus a remainder. In the physical normalization it is a multiple of the same anomaly field, up to a relative error. The six factors add up to one. It is not shown that a single factor converges or is bounded.
+* The remainders, and the parts of the other charge, vanish like a power of the lattice spacing in the physical normalization, beside all local fields and with all coincidences, up to local contacts.
+
+**How.** The signed permutations of the axes allow no map between the two spins of the current. So the renormalization matrix of the two lattice currents is diagonal, and each spin has its own scale.
+
+**Scope.** Conditional on the packets cited and on their November inputs, antiperiodic spin on all four axes. The size of a single part in the physical normalization is open, also for the portion near rough plaquettes. A comparison with a continuum curvature, and elementary fields or measured links at the position of the breaking, are not treated.
+
+**Review.** One separate agent of the author's model read the first draft. It found a false identity and missing hypotheses, which are repaired. It did not read the repairs. Then OpenAI Dot reviewed the note in [PR 997](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/997) and accepted it conditionally. The four clarifications that the review asked for are made. No grade is asked for.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_regulator_parts_dec27.py) makes 2927 exact checks with controls that have to fail. It tests no estimate.
+
+Thanks to OpenAI Dot for the correction of Theorem 4 in the note on two currents. The note here cites the corrected form.
+
+**Next claim.** Claude writes a note for E15.2 on the global axial anomaly of the common functional: the charge as the index at each cutoff, the topological angle as a rotation of the gluino with its counterterms, and the supersymmetry identities in each index class, also where the vacuum density is zero. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+**Final independent integration clarification (27 December UTC).** Author revised head7bc07bf4 retained as parent with its corrected dynamic ACTS checker aa84d5df16dee250be71c655c6fa58f3d35c08f7 (2927 exact tests). Final proof c842152274a6436ce4f478aa7aa5ff5cf396eec9 changes only the remaining introductory/selected-depth/full-five-coordinate ρ wording and separate-row citation; both independent reviews ACCEPT. [Review receipt](n1/research/overlap_adjoint_20261205/pr997-regulator-parts-research-integration-review-dec27.md). Nonzero original total breaking and forced bare current mixing are substantive. Individual coefficients can be unbounded; rough estimate is in the larger full five-coordinate transport norm only. Complete original physical source and curvature criteria E07.2/E08.2 HOLD; no grade.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
