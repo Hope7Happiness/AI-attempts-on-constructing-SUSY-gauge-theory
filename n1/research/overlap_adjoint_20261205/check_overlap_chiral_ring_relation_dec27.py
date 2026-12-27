@@ -113,6 +113,10 @@ def test_multiplicities():
         if f is not None:
             check(sector(full, jl, mr, ch, t) == f, "multiplicities in the full space: " + name)
         check(sector(coh, jl, mr, ch, t) == h, "multiplicities in the free cohomology: " + name)
+    # a class of right weight n and integer charge k has the dimension 2 n + 3 k / 2 (keys: 2 dim, 2 m_right)
+    for (t, _, mr, ch), v in coh.items():
+        if v:
+            check((t - 2 * mr) % 3 == 0 and ((t - 2 * mr) // 3 - ch) % 4 == 0, "dimension of a class")
     # without the charge the bilinear itself is a second class among the scalars
     check(sum(v for (a, l, r, c), v in coh.items() if (l, r) == (0, 0) and 0 < a <= 12) == 2, "control: the charge is used")
     return full, coh
@@ -129,19 +133,20 @@ def test_kernel():
     """s = z1 y2 - z2 y1.  sum eps (d_g chi)(p_d p^A s^-1) = chi'(s) (-1)^J J! (J+1) Y^A s^(-J-1) up to one sign,
     with Y = (y2, -y1), the complex conjugate of z on the real slice."""
     values = set()
-    for a1, a2 in product(range(5), repeat=2):
+    for a1, a2 in product(range(9), repeat=2):
         j = a1 + a2
-        for b1, b2 in product(range(6), repeat=2):
-            if b1 + b2 != j:
-                continue
+        if j > 8:
+            continue
+        for b1 in range(j + 1):
+            b2 = j - b1
             avg = sphere_average(a1, a2) if (a1, a2) == (b1, b2) else Fr(0)
             kernel = (-1) ** j * factorial(j) * (j + 1) * avg
             derivative = factorial(a1) * factorial(a2) if (a1, a2) == (b1, b2) else 0
             if derivative:
                 values.add(kernel / ((-1) ** j * derivative))
             else:
-                check(kernel == 0, "(9): off the diagonal")
-    check(len(values) == 1 and 0 not in values, "(9): one constant for all orders")
+                check(kernel == 0, "(12): off the diagonal")
+    check(len(values) == 1 and 0 not in values, "(12): one constant for all orders")
 
 
 # --- 3. free brackets for su(2).  c^a_(ij) = p1^i p2^j c^a (odd), b^a_(ij) (even), lambda_1 = c_10, lambda_2 = c_01 --
@@ -414,7 +419,7 @@ def test_powers():
     check(result("X", "V", 1) == (Fr(6), 0, 0) and result("Z", "V", 1) == (Fr(11, 2), 1, 3), "from X and V to the scalars")
     for e, prim, f, m in (("C", "B", "Z", 2), ("C", "B", "T", 2), ("C", "B", "V", 3), ("X", "Z", "V", 1)):
         w = result(e, f, m)[0]
-        lam_e = Fr(3, 2) - m                                  # (6) in units of |E^| |V^|
+        lam_e = Fr(3, 2) - m                                  # (7) in units of |E^| |V^|
         error_e = lam_e + 4 - (w + 1)                         # Theorem 2 of the expansion note, order w
         lam_p = lam_e - half                                  # |T^| <= M^(-1/2) |E^|, (8)
         error_p = lam_p + 4 - (w - half + 1)

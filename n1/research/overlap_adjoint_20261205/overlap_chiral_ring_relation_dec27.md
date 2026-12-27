@@ -74,8 +74,8 @@ $|Y_r|\le Cr^{-2-\varepsilon'}$ and*
 $$
    \boxed{\ \Big|\,\omega\big(\Phi_r(z)\,W\big)-\xi\,\omega(W)-\omega\big(\overline O(q\,Y_r;\delta_z)\,W\big)\Big|\le C\,r^{1-\varepsilon'}\ }                    \tag{3}
 $$
-*for all $z$ in a bounded set and all words $W$ of a class as in Expansion §1. In the space $\mathcal H$ of the
-reflection positive form*
+*for all $z$ in a bounded set and all words $W$ of a class as in Expansion §1. $Y_r$, $r_0$ and $C$ depend on
+$\varepsilon'$. In the space $\mathcal H$ of the reflection positive form*
 $$
    \big\|\,[\Phi_r(he_4)]-\xi\,\Omega-[\overline O(q\,Y_r;\delta_{he_4})]\,\big\|\le C\,r^{1-\varepsilon'}\,h^{-7-\varepsilon'}\qquad(r^{1-\varepsilon'}\le h\le h_0) .                 \tag{4}
 $$
@@ -92,7 +92,17 @@ $$
    |\widehat V|\le M^{\bar w-4+2\epsilon}|V|\quad(V\in\mathcal Q_{\bar w}),\qquad |(I_qu)_{w,\beta}|\le M^{4-w-|\beta|+2\epsilon}|u| .              \tag{5}
 $$
 By Symmetry, Theorem 3, $\widehat q:=e^{\mathrm i\vartheta_q}a_q^{1/2}I_q^{-1}qI_q\to q^0$, and similarly for
-$\mathsf Q_\gamma$ and for the projections onto sectors. So $|I_q^{-1}\mathsf Q_\gamma V|\le CM^{1/2}|\widehat V|$.
+$\mathsf Q_\gamma$ and for the rotations. So $|I_q^{-1}\mathsf Q_\gamma V|\le CM^{1/2}|\widehat V|$.
+
+*The charge.* $I_q$ commutes with the charge modulo four. By Symmetry, Theorem 3,
+$I_q=a_r^{-4}\mathcal L_{q,r}^{-1}E_q$, and $\mathcal L_{q,r}$ is a product of the matrices of Charge, Lemma 4. $E_q$
+is made from the vectors $e_q(v)$ of Short (8). The arrays there start with the lifts, which preserve the charge by
+Charge, Lemma 3. The Wick order (6) there removes pairs of a creation and a removal. The regular letters have other
+arguments but the same type, and the charge counts the types. The array is transported by steps, which preserve the
+charge by Charge, Lemma 1, and it is read by the operation
+$G\mapsto\mathcal D_q(\mathcal P\mathcal D_q)^{-1}\mathcal PG$, which does so by Lemma 4 there. The charge commutes
+with $\mathrm{Spin}(4)$, because $\Theta$ is neutral (Axial (6)). So $I_q^{-1}\Pi I_q\to\Pi^0$ for the projections
+$\Pi$ onto the sectors.
 
 **The shell.** Let $\chi,\theta\in C_c^\infty(\mathbb R^4)$ be radial, $\chi=1$ on $|x|\le2$,
 $\operatorname{supp}\chi$ in $|x|\le3$, $\operatorname{supp}\theta$ in $|x|\le1$, $\int\theta=1$. Let $g$ be a
@@ -113,8 +123,9 @@ $$
    \operatorname{cov}_W\big(\mathcal S_g(E_q,V_q)(f)\big)=\lambda_q\,\omega\big(\overline O(I_qv_q;f)\,W\big)+O\big(C_{f,W}\,\lambda_q\,M^{3-w_*+C\epsilon}\big) .        \tag{7}
 $$
 *Up to phases $v_q$ converges to $v^0=v^0_g(E^0,V^0)$. This is the part of dimension at most $w_*$ in the
-short-distance expansion of the same shell with $a_q=1$ and slowly varying $f$ in the free theory, with at least one
-line between the two factors.*
+short-distance expansion of the same shell with $a_q=1$ and slowly varying $f$ in the free theory. If $E^0$ and $V^0$
+are homogeneous of the dimensions $\bar w_E$, $\bar w_V$, only graphs with at least one line between the two factors
+contribute, since the others have a dimension of at least $\bar w_E+\bar w_V+\frac12>w_*$.*
 
 *Proof.* Expand $g(z(x-y))=a_q^m\,g\big(z(\tfrac{x-z}{a_q})-z(\tfrac{y-z}{a_q})\big)$ into products of profiles, and
 use $d_\gamma\chi_z=a_q^{-1}(d_\gamma\chi)_z$. So (6) is a finite sum of terms
@@ -122,10 +133,10 @@ $a_q^{m-1}\,a_q^{-4}\int\mathrm dz\,\overline O(\mathsf Q_\gamma E_q;h_z)\,\over
 $\theta'_z(y)f(y)$ at $z$ in the terms $a_q^{|\gamma|}\partial^\gamma f(z)\,\theta'^\gamma_z(y)$. In terms of thin
 fields the vectors are $I_q^{-1}\mathsf Q_\gamma E_q$ and $\widehat V_q$. Apply Expansion, Theorem 2, with the order
 $w_*-|\gamma|$ to the terms with $\gamma$, and with a profile $\psi$ all of whose moments of the orders $1,\dots,2w_*$
-vanish. If $w_*-|\gamma|$ is less than the lowest dimension $w_{\min}$ of the parity, no field is subtracted. Then the
-arrays in the proof there have the decay with $\theta=w_{\min}-\epsilon$, and the error is
-$O(M^{-w_{\min}+3\epsilon})$. In all cases the error of the term with $\gamma$ is at most $M^{-(w_*+1)+3\epsilon}$,
-together with the factor $a_q^{|\gamma|}$. The integral over $z$ costs $a_q^{-4}=M^4$. So the total error is
+vanish. If $w_*-|\gamma|$ is less than the lowest dimension $w_{\min}$ of the parity, take the order $w_{\min}-1$, for
+which no field is subtracted. The error is $O(M^{-w_{\min}+3\epsilon})$, and $w_{\min}\ge w_*-|\gamma|+1$. In all
+cases the error of the term with $\gamma$ is at most $M^{-(w_*+1)+3\epsilon}$, together with the factor
+$a_q^{|\gamma|}$. The integral over $z$ costs $a_q^{-4}=M^4$. So the total error is
 $$
         M^{1-m}\cdot M^{1/2}|\widehat E_q||\widehat V_q|\cdot M^4\cdot M^{-(w_*+1)+3\epsilon}=\lambda_q\,M^{3-w_*+3\epsilon} .
 $$
@@ -173,8 +184,7 @@ $|I_qv_q+(\lambda'_q/\lambda_q)\,q\,I_qv'_q|\le CM^{3-w_*+C\epsilon}$ in $\mathc
 the distance of $v_q$ from $I_q^{-1}q\,\mathcal Q_{w_*-1/2}$ is at most $CM^{-1+C\epsilon}$. This gives the first
 statement. For the second one use $\Pi q=q\Pi'$ and $I_q^{-1}\Pi I_q\to\Pi^0$. $\square$
 
-The number $C$ in the last exponent does not depend on $\epsilon$. If it is large, take $\epsilon$ smaller. All bounds
-hold for each $\epsilon>0$ at large interior levels.
+The last exponent is $-1+9\epsilon<0$: (7) loses $3\epsilon$, (8) loses $4\epsilon$ and $I_q^{-1}$ loses $2\epsilon$.
 
 **When (8) holds.** Let $E=qT$ be in a sector that does not occur in $\mathcal Q_{\bar w_E-1}$. The components of
 $I_q\widehat E$ of total dimension less than $\bar w_E$ are in $\mathcal Q_{\bar w_E-1}$, and the projection onto the
@@ -212,7 +222,8 @@ them.*
 * *(b) For $C^0=\mathrm{tr}\,p_\alpha c\,p^\alpha b$ the substitution (10) is the derivation of the letters along the
   vector field $v_g=(p_\alpha g)\,p^\alpha$, up to a nonzero factor. So linear $g$ give $p_\alpha V^0$, and quadratic
   $g$ give all left rotations of $V^0$.*
-* *(c) If $V^0=q^0T^0$ and $q^0E^0=0$, then $v^0_g(E^0,V^0)$ is in the image of $q^0$.*
+* *(c) If $V^0=q^0T^0$ and $q^0E^0=0$, then $v^0_g(E^0,V^0)$ is in the image of $q^0$. Here $T^0$ and $E^0$ need not
+  be homogeneous.*
 
 *Proof.* (a) $\mathsf Q^0_\delta$ acts on the letters of $E^0$ by $\lambda_\alpha\to k_1F_{\delta\alpha}$ and
 $b\to k_2\,p_\delta\bar\lambda_+$. The letters of $\mathcal A$ have no contractions with each other. So there is
@@ -272,17 +283,29 @@ $\Pi^0_j\mathcal B_\infty$. Since $\widehat q\to q^0$, the image of $q^0$ is con
 
 Apply Lemma 3 to $E=C$, $V_q=I_qu_q$ and quadratic $g$. Here $w_*=\frac92+\bar w-\frac52-2=\bar w$. So
 $v^0_g(C^0,u^0)\in\mathcal B_\infty$. Write $u^0=u'+q^0T^0$ with $u'\in\mathcal A$. By Lemma 4 (c)
-$v^0_g(C^0,q^0T^0)\in\operatorname{im}q^0\subset\mathcal B_\infty$. By Lemma 4 (b) $v^0_g(C^0,u')$ runs over all left
-rotations of $u'$. A left rotation of $q^0T^0$ is in the image of $q^0$. So $\Sigma u^0\in\mathcal B_\infty$ for all
-$\Sigma$. $\mathcal B_\infty$ is invariant under left rotations, since $I_q^{-1}\Sigma I_q\to\Sigma^0$. Hence
-$j(j+1)u^0$, the Casimir operator on $u^0$, is in $\Pi^0_j\mathcal B_\infty$. This contradicts the choice of $u^0$.
+$v^0_g(C^0,q^0T^0)\in\operatorname{im}q^0\subset\mathcal B_\infty$.
+
+*Parts of different dimension.* $u'$ need not be homogeneous. Let $u'_w$ be its part of dimension $w\le\bar w$. The
+part of dimension $w$ of the shell of $C^0$ and $u'_w$ is given by Lemma 4 (b), and it runs over all left rotations of
+$u'_w$. The shell also has parts of other dimensions that are at most $\bar w$: terms with factors $y$ in the proof of
+Lemma 4 (a), and for low $w$ the graph without lines. We show that these are in the image of $q^0$. Since $q^0C^0=0$
+and $q^0u'_w=0$, the whole shell is annihilated by $q^0$, as in Lemma 2, and so is each part of it with a dimension, a
+right weight and a charge, which in the free theory is an integer. The shell has the right weight and the integer
+charge of $u'_w$, since $C^0$, $\mathsf Q^0_\gamma$, $d_\gamma$ and $g$ add up to zero in both. In (9) a letter of
+right weight $n$ and charge $k$ has the dimension $2n+\frac32k$, so all elements of $\mathcal A$ with the numbers of
+$u'_w$ have the dimension $w$. So the cohomology class of a part of another dimension is zero.
+
+Hence for each $\Sigma$ a suitable $g$ gives $v^0_g(C^0,u')\in\Sigma u'+\operatorname{im}q^0$. A left rotation of
+$q^0T^0$ is in the image of $q^0$. So $\Sigma u^0\in\mathcal B_\infty$ for all $\Sigma$. $\mathcal B_\infty$ is
+invariant under left rotations, since $I_q^{-1}\Sigma I_q\to\Sigma^0$. Hence $j(j+1)u^0$, the Casimir operator on
+$u^0$, is in $\Pi^0_j\mathcal B_\infty$. This contradicts the choice of $u^0$.
 
 So $\mathcal Z/\mathcal B$ contains only the left spin zero. This is (a). $\square$
 
 ## 5. Scalars of dimension six
 
-**Multiplicities.** By Symmetry, Theorem 3, and since $I_q$ commutes with the charge modulo four, the multiplicity of
-a sector in $\mathcal Q_{\bar w}$ is that in the free theory. The checker computes, for the multiplicity of the left
+**Multiplicities.** By Symmetry, Theorem 3, and since $I_q$ commutes with the charge (§2), the multiplicity of a
+sector in $\mathcal Q_{\bar w}$ is that in the free theory. The checker computes, for the multiplicity of the left
 spin in $\mathcal Q_{\bar w}$ and in the cohomology of $q^0$,
 
 | Name | Sector | $\bar w$ | in $\mathcal Q_{\bar w}$ | free cohomology | representatives in $\mathcal A$ |
@@ -374,15 +397,14 @@ place of $q$ also $d_\beta\varphi$ is a variation. Since $q\varphi=\bar{\mathsf 
 that $\omega(\overline O(\varphi;f)\,\overline O(\varphi;\partial_\nu g))=0$ for separated supports. The same holds
 for the first factor. So the function is constant on the connected set $x\ne y$.
 
-*The expansion.* Apply Expansion, Theorem 1, to $k=2$, $V_1=V_2=\varphi$, $\varpi=6$ and the point masses at $uc_1$,
-$uc_2$, uniformly in $u$. It gives $D_r^u\in\mathcal V_6$ with the error $Cr^{7-6-\varepsilon'}$ and components
-$(w,\beta)$ of at most $Cr^{w+|\beta|-6-\varepsilon'}$. By the rotation covariance of Symmetry (4), and since
-$D(u)\varphi=\varphi$, both $D_r^u$ and $D(u)D_r^1$ satisfy (2) of Expansion for the same product. By the uniqueness
-there they agree in $\mathcal Q_6$ up to $Cr^{1-\varepsilon'}$. The dependence on $u$ can be chosen measurable, for
-example by minimal norms on finitely many tests. So the average of $D_r^u$ is $D_r=\Pi D_r^1+O(r^{1-\varepsilon'})$
-with the projection $\Pi$ onto the scalars of $\mathrm{Spin}(4)$. In the same way the charge of $D_r$ can be taken to
-be four, that is zero modulo four. So we may take $D_r\in\mathcal R$, with $|D_r|\le Cr^{-2-\varepsilon'}$, since the
-neutral scalars have dimensions at least four.
+*The expansion.* Apply Expansion, Theorem 1, to $k=2$, $V_1=V_2=\varphi$, $\varpi=6$ and the point masses at $c_1$,
+$c_2$. It gives $D_r^1\in\mathcal V_6$ with the error $Cr^{7-6-\varepsilon'}$ and components $(w,\beta)$ of at most
+$Cr^{w+|\beta|-6-\varepsilon'}$. For $u\in\mathrm{SO}(4)$ let $D_r^u=D(u)D_r^1$. By Symmetry (4), applied to the
+rotated word $W$, and since $D(u)\varphi=\varphi$, $D_r^u$ satisfies (2) of Expansion for the points $uc_1,uc_2$, with
+one constant for all $u$. The average of $D_r^u$ is $D_r=\Pi D_r^1$ with the projection $\Pi$ onto the scalars of
+$\mathrm{Spin}(4)$. By Charge §4 the projection of $D_r$ onto the charge of $\varphi\varphi$, that is zero modulo
+four, satisfies the same estimate. So we may take $D_r\in\mathcal R$. The neutral scalars have dimensions at least
+four, so $|D_r|\le Cr^{-2-\varepsilon'}$.
 
 *Variation.* By $q\varphi=0$ and Symmetry (3) $\omega(\Phi_r(z)\,qW)=0$, and $\omega(qW)=0$. Apply the expansion to
 the words in $qW$, after smearing over $z$ with a test function $f$:
@@ -394,10 +416,11 @@ injective on a complement of $\ker q\cap\mathcal R$ in $\mathcal R$. So there is
 $|D_r-D'_r|\le Cr^{1-\varepsilon'}$. By Theorem 1 (b) $D'_r=qY_r$, where $Y_r$ is a fixed linear function of $D'_r$ in
 the sector $(0;\frac12;-1)$. This gives (3) and the bound on $Y_r$.
 
-*The norm.* By Theorem 3 of Expansion the error of the expansion is at most
-$Cr^{-6-\varepsilon'}(r/h)^7=Cr^{1-\varepsilon'}h^{-7}$. The field of $D_r-D'_r\in\mathcal Q_6$ has at $he_4$ a norm
-of at most $Ch^{-6-\varepsilon'}\,r^{1-\varepsilon'}$. For this use Theorem 3 there for one field, with
-$r=h^{1+\varepsilon''}$ and an order below the lowest dimension, so that nothing is subtracted. $\square$
+*The norm.* By Theorem 3 of Expansion, whose constant is the same for all pairs $uc_1,uc_2$, the error of the
+expansion at $he_4$ is at most $Cr^{-6-\varepsilon'}(r/h)^7=Cr^{1-\varepsilon'}h^{-7}$ for a vector that satisfies (2)
+there. By the uniqueness there it differs from $D^u_r$ in $\mathcal Q_6$ by at most $Cr^{1-\varepsilon'}$. The same
+bound holds for $D_r-D'_r$. By (30) of Expansion a vector $V\in\mathcal Q_6$ has at $he_4$ a norm of at most
+$Ch^{-6-\varepsilon'}|V|$. This gives (4). $\square$
 
 ## 7. What this gives and what it does not
 
@@ -429,10 +452,13 @@ $r=h^{1+\varepsilon''}$ and an order below the lowest dimension, so that nothing
 * the table in §5 by characters, that the sectors do not occur in lower dimensions, the numbers $6$, $24$, $69$ of the
   free fields of dimension $3$, $\frac72$, $4$, the free cohomology on one letter, and that the Euler characteristics
   of the free complex and of its cohomology agree on all complete lines through dimension $\frac{11}2$. As a control,
-  without the charge there is a second scalar class, $S$ itself;
-* (12) for all $|B|\le8$ by averages over the sphere, with one constant for all $B$;
+  without the charge there is a second scalar class, $S$ itself. The dimension of each class is $2n+\frac32k$ with an
+  integer $k$ equal to the charge modulo four;
+* (12) for all $|B|\le8$ by averages over the sphere, with the closed form of the derivatives of $s^{-1}$ and with one
+  constant for all $B$;
 * Lemma 4 (b) for the linear, quadratic and cubic monomials $g$ on all fields in the table, in a Grassmann algebra of
-  jets for $\mathrm{SU}(2)$. As a control, with the other sign in (10) the result is not a vector field;
+  jets for $\mathrm{SU}(2)$. The rules (10) with their sign are an input here. As a control, with the other sign the
+  result is not a vector field;
 * Lemma 6, and that the components of $U^0,G^0,P^0$ are linearly independent;
 * the dimensions, weights and charges of the four shells that are used, and the powers of $M$ in Lemmas 1 and 3.
 
