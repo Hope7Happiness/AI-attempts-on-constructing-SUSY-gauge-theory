@@ -7,6 +7,11 @@ toolchains and verification commands. See the
 [conditional mass-gap statements](../../n1/research/mass_gap_formal_20261227/LocalBounds/README.md)
 for the hypotheses that still require a physical realization.
 
+The [small-region supplement](REGIONS.md) extends the fifth snapshot
+to the ball and lift imports at `145d1c75`. It derives the observation
+on the field net and checks both releases in a separate build.
+The counts below refer to the five original snapshots.
+
 One compiler checks the tracked Lean sources in five separate groups.
 The repository version of each source stays in place. [The edit list](edits.jsonl)
 gives 401 exact substitutions across 111 files in the largest snapshot.

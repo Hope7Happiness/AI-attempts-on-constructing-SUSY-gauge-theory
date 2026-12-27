@@ -9,6 +9,10 @@ and the [next displacement estimates](https://github.com/lbotao399-stack/AI-atte
 as well as the [tensor estimates](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8050f2740bc2237c508c00f275188c3d2c42de19).
 The [strict vacuum estimate](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0859053e07c8f1e111c2eaa049679992c654756a) is the fifth tested parent.
 All five builds are recorded below.
+A [separate proof on the later ball and lift imports](../../../../lean/replay_432/REGIONS.md)
+constructs the observation required by the small-region theorem, including
+the case of finite polynomial variations. It uses the original cuts
+and bounded algebras.
 The mathematical reference is Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2),
 §§3, 6–7 and Appendices C–E, with the conventions of the
 [parent development](../README.md).
