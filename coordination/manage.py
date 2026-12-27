@@ -1919,7 +1919,8 @@ def render(project, assessment, task_document):
         grade_only = assessment["map_version"] == "1.13.0" or incremental
         mixed_128 = assessment["map_version"] == "1.28.0"
         dual_completion = assessment["map_version"] in {"1.21.0", "1.22.0"}
-        completion = assessment["map_version"] in {"1.20.0", "1.21.0", "1.22.0", "1.29.0", "1.30.0"}
+        completion = assessment["map_version"] in {"1.20.0", "1.21.0", "1.22.0", "1.29.0", "1.30.0", "1.31.0"}
+        completion131 = assessment["map_version"] == "1.31.0"
         completion130 = assessment["map_version"] == "1.30.0"
         f09_completion = assessment["map_version"] == "1.29.0"
         physical = grade_only or spin or spectral or ward or products or assessment["map_version"] == "1.8.0"
@@ -1940,6 +1941,9 @@ def render(project, assessment, task_document):
                     phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
                     title = ("**" + phase + " partial-grade reassessment of D03.2.2 and completions"
                              " of the existing D04.2, D07.2 and D10.2 gates**")
+                elif completion131:
+                    phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
+                    title = "**" + phase + " completions of the existing D12, E09, E11 and F06 gates**"
                 elif f09_completion:
                     phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
                     title = "**" + phase + " completion of the existing F09 gate**"
@@ -2009,6 +2013,11 @@ def render(project, assessment, task_document):
                                + f"Total: +{score_text(total_weight)} completed-weight, +{score_text(proof_credit)} graded proof credit"
                                + f" and +{score_text(scope_credit)} scope-grade credit."
                                + " Original refined parent aggregate scientific statuses are unchanged.")
+                elif completion131:
+                    phase = "Proposed completions" if assessment.get("assessment_state") == "proposed" else "Reviewed completions"
+                    message = (phase + " of D12, E09, E11 and F06 under their stated physical scope; "
+                               "completed-weight increment 4 and graded proof credit increment 1. "
+                               "All other criteria and statuses stay unchanged.")
                 elif dual_completion or completion130:
                     completed = [d for d in decisions if d["status"] == "complete"]
                     pieces = []

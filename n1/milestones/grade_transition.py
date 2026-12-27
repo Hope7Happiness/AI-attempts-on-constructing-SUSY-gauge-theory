@@ -24,6 +24,7 @@ COMPLETION_STAGES = {
     '1.22.0': (('adjoint_overlap', 'F03', F(1)), ('adjoint_overlap', 'F07', F(1))),
     '1.24.0': (('adjoint_overlap', 'F10', F(2)),),
     '1.29.0': (('adjoint_overlap', 'F09', F(2)),),
+    '1.31.0': tuple(('adjoint_overlap', atom, F(1)) for atom in ('D12', 'E09', 'E11', 'F06')),
     # Exact four-leaf reviewed frontier.
     '1.30.0': tuple(('adjoint_overlap', atom, F(weight)) for atom, weight in (
         ('D03.2.2', '6/5'), ('D09', '2'), ('F01', '1'), ('F05', '2'))),
@@ -38,6 +39,8 @@ COMPLETION_REASONS = {
     '1.24.0': ('Cross-family reviewed completion of existing adjoint overlap F10; '
                'no criterion, weight, route, or scoring-rule change.'),
     '1.29.0': ('Cross-family reviewed completion of existing adjoint overlap F09; '
+               'no criterion, weight, route, or scoring-rule change.'),
+    '1.31.0': ('Cross-family reviewed completion of existing adjoint overlap D12, E09, E11 and F06; '
                'no criterion, weight, route, or scoring-rule change.'),
     '1.30.0': ('Cross-family reviewed completion of the four existing adjoint overlap local hierarchy and '
                'physical operator obligations; no criterion, weight, route, or scoring-rule change.'),
@@ -205,6 +208,238 @@ AUTH_130 = {'D03.2.2': {'proofs': {'9327f144481ac45a29055df2d0aa0bca40092993:n1/
                     'limits; signed different-family scientific reviewer, exact root-recorder receipt.')}}
 HELD_130 = ["D01.2", "D06.2", "D08", "D11", "D12", "E07.2", "E08.2", "E09", "E10.2", "E11",
             "E12.2", "E13.2", "E14.2", "E15.2", "E16.2", "F06"]
+AUTH_131 = {'D12': {'proofs': {'911e15e7618d82a0f2feb996392779b66af75e72:n1/research/overlap_adjoint_20261205/overlap_d12_cross_family_review_dec26.md': ('d868659401bd5926a53f16614e93ca3e43dc8198',
+                                                                                                                                               982,
+                                                                                                                                               'Proposition '
+                                                                                                                                               '1, '
+                                                                                                                                               '§§1–4: '
+                                                                                                                                               'supported '
+                                                                                                                                               'selection '
+                                                                                                                                               'with '
+                                                                                                                                               'simultaneous '
+                                                                                                                                               'Lusin '
+                                                                                                                                               'continuity, '
+                                                                                                                                               'all-field '
+                                                                                                                                               'boundary '
+                                                                                                                                               'and '
+                                                                                                                                               'charge '
+                                                                                                                                               'transfer, '
+                                                                                                                                               'and '
+                                                                                                                                               'unchanged '
+                                                                                                                                               'D12 '
+                                                                                                                                               'criteria.'),
+                    '79cb259c89e4fb2b066f55442cf0a778c28eb202:n1/research/overlap_adjoint_20261205/np-D12-supported-selection-adoption-dec27.md': ('f0aa2ce1b04dc6c98b0bd6797a25064e0efc42a5',
+                                                                                                                                                   986,
+                                                                                                                                                   '§§1–4: '
+                                                                                                                                                   'adopt '
+                                                                                                                                                   'the '
+                                                                                                                                                   'restricted-measure '
+                                                                                                                                                   'support, '
+                                                                                                                                                   'realizability '
+                                                                                                                                                   'by '
+                                                                                                                                                   'central-vector '
+                                                                                                                                                   'expectations '
+                                                                                                                                                   'in '
+                                                                                                                                                   'the '
+                                                                                                                                                   'original '
+                                                                                                                                                   'representation, '
+                                                                                                                                                   'and '
+                                                                                                                                                   'all '
+                                                                                                                                                   'three '
+                                                                                                                                                   'D12 '
+                                                                                                                                                   'clauses.')},
+         'review': ('79cb259c89e4fb2b066f55442cf0a778c28eb202:n1/research/overlap_adjoint_20261205/pr982-D12-proposition1-independent-frozen-ACCEPT-dec27.md',
+                    'fb67fd6bbf994af4d837adfd59931ee410a4e2e4',
+                    986,
+                    6518083036,
+                    'OpenAI Dot GPT-6 /root/944_ward_scope',
+                    'OpenAI GPT-6',
+                    'Anthropic Claude',
+                    '§1 Proposition 1 support refinement, §2 pinned inputs, and exact assessment of all three '
+                    'unchanged D12 clauses.')},
+ 'E09': {'proofs': {'351e7368e9bcd37fdf21abc02b3739d74a5c483a:n1/research/overlap_adjoint_20261205/overlap_physical_current_line_dec26.md': ('033ce6d20691f5d7dcf0cb69eda3142b63755f15',
+                                                                                                                                             953,
+                                                                                                                                             '§§1–5, '
+                                                                                                                                             'equations '
+                                                                                                                                             '(1)–(8): '
+                                                                                                                                             'finite '
+                                                                                                                                             'current '
+                                                                                                                                             'mixing '
+                                                                                                                                             'and '
+                                                                                                                                             'line, '
+                                                                                                                                             'physical '
+                                                                                                                                             'units, '
+                                                                                                                                             'common '
+                                                                                                                                             'product '
+                                                                                                                                             'hierarchy '
+                                                                                                                                             'and '
+                                                                                                                                             'prescription '
+                                                                                                                                             'scope.'),
+                    '351e7368e9bcd37fdf21abc02b3739d74a5c483a:n1/research/overlap_adjoint_20261205/overlap_physical_current_normalization_dec26.md': ('fde0603d4a872a79d59330396ea202445539385f',
+                                                                                                                                                      953,
+                                                                                                                                                      '§§1–5, '
+                                                                                                                                                      'equation '
+                                                                                                                                                      '(1): '
+                                                                                                                                                      'physical '
+                                                                                                                                                      'normalized '
+                                                                                                                                                      'opposite '
+                                                                                                                                                      'flux '
+                                                                                                                                                      'transformation '
+                                                                                                                                                      'with '
+                                                                                                                                                      'arbitrary '
+                                                                                                                                                      'distant '
+                                                                                                                                                      'spectators; '
+                                                                                                                                                      'exact '
+                                                                                                                                                      'coefficient '
+                                                                                                                                                      'and '
+                                                                                                                                                      'common '
+                                                                                                                                                      'modulus.'),
+                    '351e7368e9bcd37fdf21abc02b3739d74a5c483a:n1/research/overlap_adjoint_20261205/overlap_physical_current_local_dec26.md': ('1d8c0631f1ffcc0b3ae1151fd5bdd09ea1fc20d1',
+                                                                                                                                              953,
+                                                                                                                                              '§§1–5, '
+                                                                                                                                              'equation '
+                                                                                                                                              '(12): '
+                                                                                                                                              'actual '
+                                                                                                                                              'localized '
+                                                                                                                                              'flux '
+                                                                                                                                              'extraction '
+                                                                                                                                              'and '
+                                                                                                                                              'spectator-independent '
+                                                                                                                                              'estimate '
+                                                                                                                                              'at '
+                                                                                                                                              'fixed '
+                                                                                                                                              'period.')},
+         'review': ('09f2e712560375c334f2c069fe29ae34aba2958c:n1/research/overlap_adjoint_20261205/map131-frozen-review-E09-dec27.md',
+                    'fc4708c72732cbf24ac3b5c109362569c6bb782a',
+                    989,
+                    6518088097,
+                    'Claude Opus 5.6',
+                    'Anthropic Claude',
+                    'OpenAI GPT-6',
+                    '§1 exact source and hypotheses, §2 verbatim original #987 §5 E09 ACCEPT, §3 root-recorder '
+                    'scope; §4 A/B qualifications do not change this verdict.')},
+ 'E11': {'proofs': {'351e7368e9bcd37fdf21abc02b3739d74a5c483a:n1/research/overlap_adjoint_20261205/overlap_physical_current_deletions_dec26.md': ('edab90a8a9682744de1942fb76ac6a3278f9a0cc',
+                                                                                                                                                  953,
+                                                                                                                                                  'Proposition '
+                                                                                                                                                  'and '
+                                                                                                                                                  '§§1–4: '
+                                                                                                                                                  'separated '
+                                                                                                                                                  'equations '
+                                                                                                                                                  'in '
+                                                                                                                                                  'the '
+                                                                                                                                                  'full '
+                                                                                                                                                  'physical '
+                                                                                                                                                  'polynomial '
+                                                                                                                                                  'and '
+                                                                                                                                                  'auxiliary '
+                                                                                                                                                  'list, '
+                                                                                                                                                  'exact '
+                                                                                                                                                  'deletion '
+                                                                                                                                                  'and '
+                                                                                                                                                  'their '
+                                                                                                                                                  'sums.'),
+                    '351e7368e9bcd37fdf21abc02b3739d74a5c483a:n1/research/overlap_adjoint_20261205/overlap_physical_current_breaking_dec26.md': ('477bdb1d3696b666bd5bb1da8248c4c04b4c15c4',
+                                                                                                                                                 953,
+                                                                                                                                                 '§§3–5, '
+                                                                                                                                                 'equations '
+                                                                                                                                                 '(9)–(10): '
+                                                                                                                                                 'direct '
+                                                                                                                                                 'opposite-charge '
+                                                                                                                                                 'bound '
+                                                                                                                                                 'and '
+                                                                                                                                                 'physical '
+                                                                                                                                                 'normalized '
+                                                                                                                                                 'conservation '
+                                                                                                                                                 'at '
+                                                                                                                                                 'each '
+                                                                                                                                                 'period '
+                                                                                                                                                 'and '
+                                                                                                                                                 'on '
+                                                                                                                                                 'four-space.'),
+                    '351e7368e9bcd37fdf21abc02b3739d74a5c483a:n1/research/overlap_adjoint_20261205/overlap_physical_current_line_dec26.md': ('033ce6d20691f5d7dcf0cb69eda3142b63755f15',
+                                                                                                                                             953,
+                                                                                                                                             '§4, '
+                                                                                                                                             'equation '
+                                                                                                                                             '(8): '
+                                                                                                                                             'conserved '
+                                                                                                                                             'physical '
+                                                                                                                                             'current '
+                                                                                                                                             'combination '
+                                                                                                                                             'against '
+                                                                                                                                             'all '
+                                                                                                                                             'products '
+                                                                                                                                             'of '
+                                                                                                                                             'the '
+                                                                                                                                             'common '
+                                                                                                                                             'hierarchy.')},
+         'review': ('09f2e712560375c334f2c069fe29ae34aba2958c:n1/research/overlap_adjoint_20261205/map131-frozen-review-E11-dec27.md',
+                    'a908627008915bad0e5ce044be45c588c8e0b455',
+                    989,
+                    6518088177,
+                    'Claude Opus 5.6',
+                    'Anthropic Claude',
+                    'OpenAI GPT-6',
+                    '§1 exact source and hypotheses, §2 verbatim original #987 §5 E11 ACCEPT, §3 root-recorder '
+                    'scope; §4 A/B qualifications do not change this verdict.')},
+ 'F06': {'proofs': {'82a2a324620a07644bac5a6f891b27beed164607:n1/research/overlap_adjoint_20261205/overlap_full_action_ward_dec26.md': ('607f2d52319db1f4cb2e03dc23d88e2f89852852',
+                                                                                                                                        981,
+                                                                                                                                        '§§1–4, '
+                                                                                                                                        'equations '
+                                                                                                                                        '(1)–(5): '
+                                                                                                                                        'exact '
+                                                                                                                                        'charge '
+                                                                                                                                        'derivations '
+                                                                                                                                        'and '
+                                                                                                                                        'product '
+                                                                                                                                        'Ward '
+                                                                                                                                        'brackets '
+                                                                                                                                        'on '
+                                                                                                                                        'completed '
+                                                                                                                                        'local '
+                                                                                                                                        'products.'),
+                    '82a2a324620a07644bac5a6f891b27beed164607:n1/research/overlap_adjoint_20261205/overlap_full_action_cone_dec26.md': ('bcb145815c642316efb7af87b585df84a3adaf51',
+                                                                                                                                        981,
+                                                                                                                                        '§§1,3,4, '
+                                                                                                                                        'equation '
+                                                                                                                                        '(6): '
+                                                                                                                                        'positive-form '
+                                                                                                                                        'descent, '
+                                                                                                                                        'graph '
+                                                                                                                                        'product '
+                                                                                                                                        'and '
+                                                                                                                                        'Euclidean '
+                                                                                                                                        'charge '
+                                                                                                                                        'insertion '
+                                                                                                                                        'commutator.'),
+                    '82a2a324620a07644bac5a6f891b27beed164607:n1/research/overlap_adjoint_20261205/overlap_full_action_fields_dec26.md': ('ba569a56e10b303433ddcf7913b4a5b994c8d2b9',
+                                                                                                                                          981,
+                                                                                                                                          'Theorem '
+                                                                                                                                          'and '
+                                                                                                                                          '§§1–4, '
+                                                                                                                                          'equation '
+                                                                                                                                          '(1): '
+                                                                                                                                          'unique '
+                                                                                                                                          'local '
+                                                                                                                                          'odd '
+                                                                                                                                          'action '
+                                                                                                                                          'of '
+                                                                                                                                          'either '
+                                                                                                                                          'chirality '
+                                                                                                                                          'in '
+                                                                                                                                          'every '
+                                                                                                                                          'finite '
+                                                                                                                                          'field '
+                                                                                                                                          'dimension.')},
+         'review': ('09f2e712560375c334f2c069fe29ae34aba2958c:n1/research/overlap_adjoint_20261205/map131-frozen-review-F06-dec27.md',
+                    '7d8ea69a3ae1ea86503ec73d8131f2ab35652e82',
+                    989,
+                    6518088230,
+                    'Claude Opus 5.6',
+                    'Anthropic Claude',
+                    'OpenAI GPT-6',
+                    '§1 exact source and hypotheses, §2 verbatim original #987 §5 F06 ACCEPT, §3 root-recorder '
+                    'scope; §4 A/B qualifications do not change this verdict.')}}
+HELD_131 = [x for x in HELD_130 if x not in {"D12", "E09", "E11", "F06"}]
 # The one explicitly mixed stage uses a single joint cross-family receipt.
 # Other stages retain their own distinct completion-review guards.
 MIXED_128 = (
@@ -335,6 +570,8 @@ def plan_path(api, version):
 
 def plan(api, version=FIRST_VERSION):
     """Read the exact stage descriptor; source/review pin checks occur on replay."""
+    if version == '1.31.0':
+        require(AUTH_131 is not None, 'Map 1.31 scientific authorization is pending')
     if version == '1.30.0':
         require(AUTH_130 is not None, 'Map 1.30 scientific authorization is pending')
     raw = plan_path(api, version).read_bytes()
@@ -490,6 +727,9 @@ def _pending(api, version):
     if completion:
         require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions']) == authorized,
                 'unexpected authorized completion frontier for ' + version)
+    if version == '1.31.0':
+        require(set(AUTH_131) == {'D12', 'E09', 'E11', 'F06'} and descriptor['refused'] == HELD_131,
+                'Map 1.31 exact authorization or held frontier changed')
     if version == '1.30.0':
         require(set(AUTH_130) == {x[1] for x in authorized} and descriptor['refused'] == HELD_130,
                 'unexpected Map 1.30 exact authorization or held frontier')
@@ -567,6 +807,14 @@ def _pending(api, version):
                 and all(_text(x) for x in row['proof_sections'].values())
                 and all(held[ids[name]]['kind'] == 'proof_note' for name in row['proofs']),
                 'missing direct proof or proof sections: ' + atom)
+        if version == '1.31.0':
+            authority = AUTH_131[atom]
+            supplied = {ids[name]: (held[ids[name]]['blob_sha'], held[ids[name]]['pull_request'],
+                                    row['proof_sections'][name]) for name in row['proofs']}
+            require(supplied == authority['proofs'], 'Map 1.31 exact new proof set changed: ' + atom)
+            require((ids[rname], rsrc['blob_sha'], rsrc['pull_request'], receipt['id'],
+                     row['reviewer'], row['reviewer_family'], row['author_family'], row['review_sections'])
+                    == authority['review'], 'Map 1.31 exact signed scope receipt changed: ' + atom)
         if version == '1.30.0':
             authority = AUTH_130[atom]
             supplied = {ids[name]: (held[ids[name]]['blob_sha'], held[ids[name]]['pull_request'],
@@ -774,6 +1022,15 @@ def validate(api, ledger, candidate=False):
                     and after['grade_counts'][route] == {'0':0,'1':87,'3/4':13,'1/2':3,'1/4':0}
                     and all(deltas[r] == 0 for r in deltas if r != route),
                     'Map 1.30 unexpected authorized arithmetic')
+        if version == '1.31.0':
+            route = 'adjoint_overlap'
+            require(deltas[route] == F(1)
+                    and after['route_scores'][route] == after['main_only_route_scores'][route] == F(473,5)
+                    and after['route_credit_breakdown'][route]['completed_weight'] == F(419,5)
+                    and after['explicit_grade_count'] == 9
+                    and after['grade_counts'][route] == {'0':0,'1':91,'3/4':9,'1/2':3,'1/4':0}
+                    and all(deltas[r] == 0 for r in deltas if r != route),
+                    'Map 1.31 unexpected authorized arithmetic')
         require(after['assessment_state'] == ('proposed' if candidate else 'reviewed'),
                 'candidate/publication state mismatch')
         return []

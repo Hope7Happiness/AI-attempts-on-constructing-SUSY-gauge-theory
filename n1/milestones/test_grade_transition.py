@@ -322,6 +322,19 @@ if STAGE130_ARCHIVE is not None:
         "prior_score": F("92.05"), "score": F("93.60"),
         "completed": F("79.80"), "explicit_grades": 13,
     }
+STAGE131_ARCHIVE = {'prior_ledger_blob': '8a9b8d053ca4afc1571e387e73ef7edc47c66a71', 'prior_assessment_blob': 'b654950eef256a6a5ca2d2c934e6048d32caf327', 'prior_test_blob': '5cf51b452ada943a4e3035006639f54e32730970', 'prior_workflow_blob': '7e46969d3ee0e54d4666bfaff6f291ee6de811f7'}
+# Fail closed while D12 exact proof/receipt and source_main are pending.
+STAGE131_AUTHORIZED = True
+if STAGE131_AUTHORIZED:
+    APPROVED_STAGES["1.31.0"] = {
+        "predecessor": "1.30.0", **STAGE131_ARCHIVE,
+        "decisions": {(a, "adjoint_overlap"): F(1) for a in ("D12", "E09", "E11", "F06")},
+        "held": {"D01.2","D06.2","D08","D11","E07.2","E08.2","E10.2","E12.2","E13.2","E14.2","E15.2","E16.2"},
+        "prior_grades": {(a, "adjoint_overlap"): F(3,4) for a in (
+            "D06.2","D08","E08.2","E10.2","E12.2","E13.2","E14.2","E15.2","E16.2")},
+        "prior_score": F("93.60"), "score": F("94.60"),
+        "completed": F("83.80"), "explicit_grades": 9,
+    }
 CANDIDATE = "--candidate" in sys.argv
 if CANDIDATE:
     sys.argv.remove("--candidate")
@@ -336,7 +349,7 @@ else:
                if CANDIDATE else json.loads((HERE / "ledger.json").read_bytes())["map_version"])
 assert VERSION in APPROVED_STAGES, "unauthorized incremental regression stage"
 APPROVED = APPROVED_STAGES[VERSION]
-COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0", "1.30.0")
+COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0", "1.30.0", "1.31.0")
 MIXED = VERSION == "1.28.0"
 PREDECESSOR = APPROVED["predecessor"]
 ROUTE = "adjoint_overlap"
@@ -648,6 +661,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                                  "1.24.0": {"0": 0, "1": 79, "3/4": 17, "1/2": 7, "1/4": 0},
                                  "1.29.0": {"0": 0, "1": 83, "3/4": 17, "1/2": 3, "1/4": 0},
                                  "1.30.0": {"0": 0, "1": 87, "3/4": 13, "1/2": 3, "1/4": 0},
+                                 "1.31.0": {"0": 0, "1": 91, "3/4": 9, "1/2": 3, "1/4": 0},
                              }[VERSION])
         if VERSION == "1.23.0":
             self.assertEqual(after["grade_counts"][ROUTE],
@@ -783,7 +797,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                 ("empty completion exclusions", set_row("excluded_claims", [])),
                 ("empty completion next action", set_row("next_action", "")),
             ])
-        if VERSION == "1.30.0":
+        if VERSION in {"1.30.0", "1.31.0"}:
             def wrong_receipt_for(index):
                 def change(p):
                     receipt = p["decisions"][index]["review_receipt"]
@@ -1368,6 +1382,19 @@ class Map130SkeletonAuthorization(unittest.TestCase):
         else:
             self.assertIsNotNone(STAGE130_ARCHIVE, "map activation needs independent archived regression pins")
 
+
+class Map131SkeletonAuthorization(unittest.TestCase):
+    def test_unpublished_scientific_authorization_fails_closed(self):
+        if engine["AUTH_131"] is None:
+            self.assertFalse(STAGE131_AUTHORIZED)
+            with self.assertRaisesRegex(ValueError, "scientific authorization is pending"):
+                engine["plan"](vars(manager), "1.31.0")
+            with self.assertRaisesRegex(ValueError, "scientific authorization is pending"):
+                runpy.run_path(str(ROOT / "coordination/grade_transition.py"))["validate_transition"](
+                    vars(coord), {"map_version": "1.31.0"}, (), {}, candidate=True)
+        else:
+            self.assertTrue(STAGE131_AUTHORIZED)
+            self.assertIsNotNone(STAGE131_ARCHIVE)
 
 if __name__ == "__main__":
     unittest.main()
