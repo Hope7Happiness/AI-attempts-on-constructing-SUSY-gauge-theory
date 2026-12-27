@@ -21,8 +21,11 @@ import time
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 BASE = ROOT.parents[2] / "lean"
-# A single pair identifies a complete parent snapshot. Never mix the two trees.
+# A single pair identifies a complete parent snapshot. Never mix evidence and imports from different trees.
 PARENTS = {
+    ("aa7d9154531872c7313ca53c11f8db4ed6b162d9d895debcbca0d65eaebc9acd",
+     "ff6de07b370e78f7ad2ccfcd525c3872ef21751cefd6b1d637213d9a8a868061"):
+        "8050f2740bc2237c508c00f275188c3d2c42de19",
     ("19cf77143c9ca2dc860f38f04886602edef3dd4aaf8196d958e7023b6e2705fa",
      "5772ae63b143589672bbe010cf8706017a133c1f28963a356898c0fe88a80628"):
         "17dbdaf15cb354e8a965d4e4c612d3dc08550e82",
