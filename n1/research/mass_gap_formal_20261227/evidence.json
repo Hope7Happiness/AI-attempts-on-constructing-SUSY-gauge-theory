@@ -377,12 +377,12 @@
     "XuGap.EffectPair": "6d4badcba217085939526a5205f28ac01f481df6",
     "XuGap.EffectSpatial": "1f06f463cf45e235096ac2962b2ec7bed7d6e8eb",
     "XuGap.EffectMeasure": "3d316f11d66dfef712b014d9220bd675dc208719",
-    "XuGap.EffectSeparation": "71fd9e72c7bc43e5f5e85a6fe64b640154d3ade3",
+    "XuGap.EffectSeparation": "14bcdac8512c1e0b1ab6c1f9c34ca3dac3d326e5",
     "XuGap.SmallGrowth": "de84ee12199289312ad48b604e68a684270f44de",
     "XuGap.SmallVacuum": "d2b31b4eeb4e72e2aa3ae6e10a3a8a35570e56f4",
     "XuGap.SmallDilation": "615901623e9cd67e61ec9dc2cbc96e824d72ed68",
     "XuGap.SmallSpatial": "aa6f05594b5d75571592f0ef1e47957609fbf3a3",
-    "XuGap.SmallField": "9d59e6f804d97f5179e8076c4e7ab5643af38411",
+    "XuGap.SmallField": "857dbf5db023b2ee94dd3d7f4e80b8eb063b88cd",
     "XuGap.SmallMaximum": "10c2c224c36590450d5d24fd55d96e3e4a436725",
     "XuGap.SmallCutoffs": "3d1c7d778a392b39a9ae2f8b6ba122b2f629f8cf",
     "XuGap.SmallTensor": "42ed084930811251d7de7866f31da18986f9315d"
@@ -1620,7 +1620,7 @@
       "XuGap.lift_limit",
       "XuGap.LiftCuts.full_eq",
       "XuGap.LiftCuts.dagger_eq",
-      "XuGap.uniform_separation"
+      "XuGap.uniform_graph_separation"
     ],
     "D6": [
       "strict",

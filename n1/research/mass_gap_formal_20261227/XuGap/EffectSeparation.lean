@@ -39,7 +39,7 @@ def ShrinkingLocal (l : Filter ι) (R : ℝ) (p : ∀ i, LiftCuts (V i) Ω)
         ((p i).full (fun j => star (Y i j)) hf.dagger Ω)
 
 include h in
-theorem uniform_separation {R : ℝ} (hc : 0 ≤ C)
+theorem uniform_graph_separation {R : ℝ} (hc : 0 ≤ C)
     (hv : ∀ j, Tendsto (fun i => ‖star (Y i j) Ω‖) l (𝓝 0))
     (hs : ShrinkingLocal l R p Y) : Tendsto (fun i => Y i 0) l (𝓝 0) := by
   obtain ⟨b,K,hb,hk,hu⟩ := observed_bound H R
@@ -61,6 +61,6 @@ end
 
 #print axioms XuGap.LiftCuts.full_eq
 #print axioms XuGap.LiftCuts.dagger_eq
-#print axioms XuGap.uniform_separation
+#print axioms XuGap.uniform_graph_separation
 
 end XuGap

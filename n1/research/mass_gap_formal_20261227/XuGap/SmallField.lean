@@ -54,7 +54,7 @@ theorem LocalPoint.strict (hc : 0 ≤ C)
     (hv : Tendsto (fun E => ‖D E Ω‖ / E^5) (𝓝[>] 0) (𝓝 0)) :
     Tendsto (fun E => ‖D E‖ / E^5) (𝓝[>] 0) (𝓝 0) := by
   obtain ⟨L,n,hl,h⟩ := scaledField_poly hc low a.band a.growth
-  have u := uniform_separation p h hl (scaledField_strict hd hv) (a.localized hd)
+  have u := uniform_graph_separation p h hl (scaledField_strict hd hv) (a.localized hd)
   apply from_lift
   simpa only [scaledField_norm,Nat.cast_zero,add_zero,one_mul,norm_zero] using u.norm
 
