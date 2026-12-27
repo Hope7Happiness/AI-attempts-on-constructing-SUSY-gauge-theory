@@ -1,6 +1,6 @@
 # Xu conditional mass-gap formalization
 
-Rubric 1.0 · **33/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)
+Rubric 1.0 · **38/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)
 
 This measures verified steps of the conditional deduction. The lattice construction has a separate ledger.
 See [scope and assumptions](README.md) and [proof pins](evidence.json).
@@ -9,7 +9,7 @@ See [scope and assumptions](README.md) and [proof pins](evidence.json).
 |---|---:|---|---|---|
 | A1 | 2 | §3, C.1 | Open | Define the continuum domain, graded fields, closures, local observations and input energy bounds on one common space. |
 | A2 | 2 | §3 | Open | Realize translations, their vector measures, cutoffs, rotations and boosts with the spectral condition and covariance. |
-| A3 | 2 | §§3–4 | Open | Implement the superalgebra on the common domain and derive the square-root charge bound. |
+| A3 | 2 | §§3–4 | [Checked](formal_charge_review_dec27.md) | Implement the superalgebra on the common domain and derive the square-root charge bound. |
 | A4 | 2 | §4, B.1 | Open | Express the anomaly multiplet, graded variations, chiral and translation identities in those fields with Xu's phases. |
 | B1 | 1 | (5.3) | [Checked](../mass_gap_20261227/pr1046-mass-gap-comparison-independent-audit-dec27.md) | Prove product closure and first descent for arbitrary finite lists. |
 | B2 | 1 | §5 | [Checked](../mass_gap_20261227/pr1046-mass-gap-comparison-independent-audit-dec27.md) | Prove the two-site split and the two-color root subtraction as exact graded algebra. |
@@ -18,7 +18,7 @@ See [scope and assumptions](README.md) and [proof pins](evidence.json).
 | B5 | 3 | B.1 | Open | Derive the left rotation homotopy and exactness of the required component at collision. |
 | B6 | 4 | B.3 | Open | Control angular finite parts, primitives and remainders and obtain the unit-separation decomposition with the required boost weights. |
 | B7 | 3 | §5, B.2 | Open | Transfer the separated descent to fields, remove all linear fluctuations and integrate the logarithmic displacement to the transfer identity. |
-| C1 | 3 | C.1 | Open | Prove scaled block and smearing bounds with controlled high-energy transfers. |
+| C1 | 3 | C.1 | [Checked](formal_units_review_dec27.md) | Prove scaled block and smearing bounds with controlled high-energy transfers. |
 | C2 | 3 | C.1 | Open | Prove the separated product bound by locality without an intermediate low-energy truncation. |
 | C3 | 3 | C.2 | Open | Derive the odd momentum-box estimate from spacelike anticommutation. |
 | C4 | 3 | §6, C.2 | Open | Derive even and odd boost estimates on a finite angular cover and justify removal of zero transfer. |

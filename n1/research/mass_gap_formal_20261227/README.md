@@ -171,6 +171,98 @@ conclusions of §1 in **gap_of_tensor_shells**. The shell estimate,
 the divergence, strict smallness, the smeared Ward and spectral
 data and the vacuum hypotheses still enter the theorem.
 
+### 2.3. Both Weyl charges on the common domain
+
+Input **ec6afd574ccb3303fb5f8732182aadd37d60c484**, proof
+**407c6652be56cfe2f5d3a38adaa512dbc9b77750**.
+[Independent AI review](formal_charge_review_dec27.md), A3.
+Xu §3 and Appendix C.1.
+
+For the two Weyl components $Q_\alpha$ with adjoints on the same
+invariant dense subspace, [Superalgebra](XuGap/Superalgebra.lean)
+takes the three anticommutators and momentum commutation relations
+of §3 as hypotheses. The diagonal mixed entries are $2(H+P_3)$ and
+$2(H-P_3)$, where $P_3$ is the third lower spatial component. Hence
+for every domain vector $\psi$,
+$$
+ \sum_{\substack{\alpha\in\{1,2\}\\\mathrm{Weyl\ components}}}
+ \big(\|Q_\alpha\psi\|^2+\|Q_\alpha^\dagger\psi\|^2\big)
+ =4\operatorname{Re}\langle\psi,H\psi\rangle .
+$$
+This proves positivity and annihilation of zero-energy vectors.
+Write $A$ for any of the four operators. For $P_E\psi=\psi$ and $F>E$
+the low and high spectral inequalities for $H$ give
+$$
+ F^n\|(1-P_F)A\psi\|\le\|(1-P_F)A H^n\psi\|
+       \le 4\sqrt E\, E^n\|\psi\| .
+$$
+[ChargeSpectrum](XuGap/ChargeSpectrum.lean) lets $n$ tend to infinity
+and then uses right continuity at $E$. Thus $P_E A\psi=A\psi$.
+[ChargeBounds](XuGap/ChargeBounds.lean) proves
+$$
+ \|A P_E\|\le2\sqrt E,\qquad
+ (A P_E)^\dagger=A^\dagger P_E,\qquad
+ \|(A P_E)U-zU(A P_F)\|\le2(\sqrt E+\sqrt F)\|U\|
+$$
+for any bounded block $U$, $|z|\le1$, with $E,F$ now in either order.
+For a variation of a field the input is the corresponding form identity.
+
+### 2.4. Scaled smearing and transfer patches
+
+Proof **25f52d22d1f5178fa8ba486f0017b4e08d7a6631**.
+[Independent AI review](formal_units_review_dec27.md), C1.
+Xu §6 and Appendix C.1.
+
+For the field compression $D(E)$ at the origin assume the bounds
+$CE^\Delta$ below unit energy and $C(1+E)^m$ above. For an integer
+$p\ge\Delta\ge0$ and $r\ge1$, [ScaledField](XuGap/ScaledField.lean)
+proves
+$$
+ r^\Delta\|D(L/r)\|\le
+ \begin{cases} C L^\Delta & 0<L\le r,\\
+ C r^\Delta(1+L/r)^m & L\ge r
+ \end{cases}
+ \le C(1+L)^{p+m}.
+$$
+For intervals $I_j=[j,j+1)$, $I_k=[k,k+1)$ of the dilated Hamiltonian
+$rH$, use $L=1+j+k$. Restrict the time generators $A,B$ to these
+intervals and extend each by its midpoint on the complement. Each
+deviation from its midpoint has norm at most $1/2$. A translated
+block $U$ has time derivative $i(AU-UB)$. Thus
+$$
+ (|j-k|-1)\|U\|\le\|AU-UB\|.
+$$
+[SchwartzBlock](XuGap/SchwartzBlock.lean) integrates this derivative
+by parts in a smear. If $|j-k|\ge2$, then
+$1+|j-k|\le3(|j-k|-1)$. For closer intervals use the test directly.
+For the dilated field $A_r(x)=r^\Delta A(rx)$,
+[UnitBlocks](XuGap/UnitBlocks.lean) and **FieldGrowth.unit_blocks**
+give, at every nonnegative integer order $N$,
+$$
+ \|P_{I_j} A_r(f)P_{I_k}\|
+ \le 3^N C\,2^{p+m}\,\mathrm{weightIntegral}(\nu)
+       \frac{(1+j+k)^{p+m}}{(1+|j-k|)^N}p_N(f).
+$$
+Here $\nu$ is the integration measure on time or spacetime.
+The continuous seminorm $p_N$ is **blockTest**. It controls the
+integrals of the absolute values of $f$ and its $N$th time derivative
+with the common integrable weight in **weightIntegral**.
+
+For a real linear map $L$ on momentum space and Schwartz profile $g$,
+[TransferPatch](XuGap/TransferPatch.lean) gives
+$$
+ \int d^4x\,(\mathcal F^{-1}g)(x)
+     \exp(i\langle-2\pi L^*x,k\rangle)=g(Lk).
+$$
+Keeping the integral in these coordinates bounds the cost by
+$\|\mathcal F^{-1}g\|_1$ times the uniform block bound, even for
+singular $L$. For a smooth compact cutoff $\chi$, a linear component
+$h$ and scale $\tau>0$, the derivative profile $\chi h$ costs the
+additional factor $\tau$ on the whole shell. The quotient $\chi/h$
+costs $\tau^{-1}$ on patches with $h$ nonzero on the closed support.
+The one-field growth and translated operator data remain inputs.
+The separated product estimate requires C2.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix

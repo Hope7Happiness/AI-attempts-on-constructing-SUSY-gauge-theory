@@ -21,6 +21,16 @@
       "file": "formal_multiplier_review_dec27.md",
       "blob": "8df5cc0f58cfcc4c3870abee65bb204918c0ffcf",
       "input": "15ae542b0d897b51522b9107d360f7bad0e2242a"
+    },
+    "charge": {
+      "file": "formal_charge_review_dec27.md",
+      "blob": "fe0fa6d9830c3125e98ae462ffb8cec9ee163204",
+      "input": "407c6652be56cfe2f5d3a38adaa512dbc9b77750"
+    },
+    "units": {
+      "file": "formal_units_review_dec27.md",
+      "blob": "48cee4a8b4c238b6df3cc74f73a039287d0cafa5",
+      "input": "25f52d22d1f5178fa8ba486f0017b4e08d7a6631"
     }
   },
   "modules": {
@@ -41,9 +51,41 @@
     "XuGap.ZeroTransfer": "8c9976ff0027c849f7ad39ae93d68c105f52fc7a",
     "XuGap.ShellSplit": "7e1810939b20753824cbc02770484993c5fa1a80",
     "XuGap.TransferKernel": "b87fead037340def5220b504fb6ceebee3ce1150",
-    "XuGap.TensorGap": "fd8384b1b0f0b8f139ba3b095e4d2f7d47aad794"
+    "XuGap.TensorGap": "fd8384b1b0f0b8f139ba3b095e4d2f7d47aad794",
+    "XuGap.Superalgebra": "8cc14b81903cf99fe85c7baf9abdfcb4b241f8db",
+    "XuGap.ChargeSpectrum": "66ae8ed9717364aa22b3be21e3716776ccf76d10",
+    "XuGap.ChargeBounds": "5d67320dae17a63b0b42fe45444d91ac25a4a174",
+    "XuGap.SchwartzBlock": "5aad5e4537501e4100ce7940678f4e44267671a8",
+    "XuGap.UnitBlocks": "920f6372b851c2c5e7df643fe6cdbf3c3a3c6749",
+    "XuGap.ScaledField": "ad310876aa55c587e9ab57cd166d8a7127abcd1b",
+    "XuGap.TransferPatch": "11849c8e682863a618d0182db0a812aa0d233867"
   },
   "evidence": {
+    "A3": [
+      "charge",
+      "XuGap.Superalgebra.adj_bar",
+      "XuGap.Superalgebra.trace",
+      "XuGap.Superalgebra.diagonal",
+      "XuGap.Superalgebra.charge_cost",
+      "XuGap.Superalgebra.positive",
+      "XuGap.Superalgebra.component",
+      "XuGap.Superalgebra.vacuum",
+      "XuGap.Superalgebra.charge_bound",
+      "XuGap.EnergyCut.low_powers",
+      "XuGap.EnergyCut.high_powers",
+      "XuGap.EnergyCut.of_powers",
+      "XuGap.EnergyCut.preserve",
+      "XuGap.Superalgebra.preserve",
+      "XuGap.Superalgebra.bar_variation",
+      "XuGap.EnergyCut.core_fixed",
+      "XuGap.EnergyCut.core_contract",
+      "XuGap.Superalgebra.on_cut",
+      "XuGap.Superalgebra.op_norm",
+      "XuGap.Superalgebra.cut_adjoint",
+      "XuGap.Superalgebra.cut_mixed",
+      "XuGap.variation_bound",
+      "XuGap.Superalgebra.variation"
+    ],
     "B1": [
       "foundation",
       "ChiralRootDescent.phi_closed",
@@ -69,6 +111,27 @@
       "XuGap.root_smooth",
       "XuGap.inverse_derivatives",
       "XuGap.inverse_patch"
+    ],
+    "C1": [
+      "units",
+      "XuGap.blockTest_continuous",
+      "XuGap.weightIntegral_nonneg",
+      "XuGap.schwartz_L1",
+      "XuGap.smear_integrable",
+      "XuGap.convolution_L1",
+      "XuGap.schwartz_ibp",
+      "XuGap.schwartz_transfer",
+      "XuGap.unit_separation",
+      "XuGap.unit_transfer",
+      "XuGap.unit_smear",
+      "XuGap.FieldGrowth.scaled",
+      "XuGap.FieldGrowth.unit_blocks",
+      "XuGap.shell_derivative",
+      "XuGap.inverse_cost",
+      "XuGap.rescaled_phase",
+      "XuGap.patch_cost",
+      "XuGap.patch_reciprocal",
+      "XuGap.patch_kernels"
     ],
     "E2": [
       "transfer",
