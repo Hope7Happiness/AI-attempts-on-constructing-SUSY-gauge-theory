@@ -713,6 +713,112 @@ The common smooth domain, strong resolutions, time group data and
 spacelike form of locality are inputs. A1, A2 and H1 still require
 their joint realization.
 
+### 2.11. Boosts and the zero-transfer term
+
+Proof **3bc10610386feb6aba0e2959893f00210db9c434**.
+[Independent AI review](formal_boost_review_dec27.md), C4.
+Xu §6 and Appendix C.2.
+
+In a frame adapted to the expanding direction, [BoostGeometry](XuGap/BoostGeometry.lean)
+uses $0<E\le1$, rapidity $\log(1/E)$ and the transformed coordinates
+$$
+ p'{}^0+p'{}^3=(p^0+p^3)/E,\qquad
+ p'{}^0-p'{}^3=E(p^0-p^3).
+$$
+For $|p^3|\le p^0\le E$ this gives $0\le p'{}^0\le1$.
+For transfer $|k|\le R\tau$ the three spatial widths are
+$R\tau,R\tau,R\tau/E$. Here $R$ is the outer support radius
+of a fixed test $\chi$ and $\tau>0$ is its dilation.
+[BoostPatch](XuGap/BoostPatch.lean) inserts this spatial box in
+the mixed translation orbit. On each finite spectral sum the box
+multiplier is one wherever $\chi(k/\tau)$ is nonzero.
+[WavePlateau](XuGap/WavePlateau.lean) passes to the limit first
+in the spatial integral, then in the four-dimensional integral.
+The input is a uniformly bounded plane-wave approximation of the
+orbit. No absolute sum of the spectral coefficients is needed.
+
+For boost weight $j$, let $C$ include the odd constant of §2.9,
+the inverse kernel's integral norm and $R^{3/2}$.
+[OddBoost](XuGap/OddBoost.lean) gives
+$$
+ \|A_\tau(\chi)\|\le C E^j\sqrt{\tau^2\,\tau/E}
+               = C E^{j+1}(\tau/E)^{3/2}.
+$$
+All fields here are compressed to the external energy band.
+For an even field [InnerBoost](XuGap/InnerBoost.lean) intertwines
+each charge separately on each side of the boosted field. This gives
+weight $j+1/2$ for both inner variations. [BandActions](XuGap/BandActions.lean)
+keeps the two orderings with their descent phase, yielding
+$2\partial_n A$. Each outer variation costs at most $4\sqrt E$.
+On a patch avoiding the zero of the transfer pairing with $n$,
+take $d(k)\langle k,n\rangle=\chi(k)$. [KernelDivision](XuGap/KernelDivision.lean)
+and [ShellDerivative](XuGap/ShellDerivative.lean) differentiate
+the inverse kernel and integrate by parts, giving
+$$
+ (\partial_n A)_\tau(d)=i\tau A_\tau(\chi),\qquad
+ \|A_\tau(\chi)\|
+ \le\frac{2\cdot4\sqrt E}{2\tau}\,
+      C E^{j+1/2+1}(\tau/E)^{3/2}
+ =4C E^{j+1}\sqrt{\tau/E}.
+$$
+Here $C$ uses $d$ and the maximum of the two odd costs.
+The pairing in the Fourier coordinates is Euclidean.
+
+For a spinor coordinate $z\in\mathbb C$ the frame
+$(1,z),(-\bar z,1)$ has determinant $1+|z|^2$.
+[SpinWeight](XuGap/SpinWeight.lean) takes the undotted and
+conjugate dotted powers of the expanding line. The weight is
+$j_1+j_2$ at spins $(j_1,j_2)$. [NullChart](XuGap/NullChart.lean)
+uses the corresponding future null direction
+$$
+ n=\frac{(1+|z|^2,2\Re z,-2\Im z,1-|z|^2)}{1+|z|^2}.
+$$
+Every nonzero transfer admits a nonempty open set of such directions.
+A linear functional vanishing on their extremal components yields
+a polynomial vanishing on $(z,\bar z)$ there. Restrict to real
+lines in the open set and continue the line parameter to $i$ to
+obtain independent arguments. [ExtremalSpan](XuGap/ExtremalSpan.lean)
+thus gives $(2j_1+1)(2j_2+1)$ samples. Use a finite cover of the
+test support, keeping all corresponding pairings nonzero on each
+patch. For the resulting bumps $b_i$, [Subdivision](XuGap/Subdivision.lean)
+uses the weights $b_i\prod_{\ell<i}(1-b_\ell)$ in cover order.
+[AngularBoost](XuGap/AngularBoost.lean) places the final constants
+outside the choice of energy and transfer. For separated products
+one uses only individual estimates with boosts fixing the offsets.
+
+To remove zero transfer, [VacuumHull](XuGap/VacuumHull.lean)
+takes the closed real convex hull of translates of a centered
+vector. Its unique minimum-norm vector is invariant and centered,
+hence zero. Suppose that for every fixed offset the matrix
+coefficient along a spatial ray eventually stays in the closed
+disc of radius $M$ about a scalar $z$. The same is true of
+each finite convex combination. Approximating zero gives $|z|\le M$.
+
+[CenteredLocal](XuGap/CenteredLocal.lean) commutes a compact
+spacetime smear through a local word on the vacuum far along this
+ray. The graded adjoint acts on the fixed smooth bra.
+[PointForm](XuGap/PointForm.lean) bounds the two full interval sums
+by $4C p_{m+2}(u)p_{m+2}(v)$ for growth degree $m$, energy seminorms
+$p$ and smooth external vectors $u,v$. This extends the disc
+estimate to limits of local kets and Schwartz kernels.
+
+Use the cutoff of [TransferBand](XuGap/TransferBand.lean) at
+$\tau_i=E4^{-i}$ for nonnegative integers $i$. It equals one
+on the full external transfer range at $i=0$. Consecutive differences
+are the annular tests. For a bound $CE^{j+1}(\tau/E)^q$ with $q>0$,
+the low cutoffs converge in norm uniformly in translations.
+[ShiftLimit](XuGap/ShiftLimit.lean) uses translation continuity of
+the inverse kernel in $L^1$ to make the limit constant. The disc
+estimate forces every matrix element of this constant to vanish.
+[CenteredBoost](XuGap/CenteredBoost.lean) concludes
+$$
+ \|A(0)\|\le \frac{C E^{j+1}}{1-4^{-q}},\qquad
+ q=\frac32\ \text{for odd fields},\qquad q=\frac12\ \text{for even fields}.
+$$
+The spectral realizations, covariance, energy domain, local density
+and vacuum hypotheses enter explicitly. Their joint realization
+belongs to A1, A2 and H1. The strict timelike estimate belongs to C5.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix
@@ -774,10 +880,17 @@ conclusion directly, subject to a recorded scope review.
 The [application comparison](../mass_gap_20261227/README.md) and its
 [independent audit](../mass_gap_20261227/pr1046-mass-gap-comparison-independent-audit-dec27.md)
 distinguish the local chiral relation from nonvanishing of its
-constant. The selected massless four-axis antiperiodic construction
-still needs a nonzero condensate, control of the small local measurement
-and uniform vacuum separation, and the displacement transfer. The
-conditional proof does not change the ledger for that construction.
+constant.
+The subsequent written argument uses [separated descent](../mass_gap_20261227/gap_separated_descent_dec27.md),
+[locality of the curl](../mass_gap_20261227/gap_curl_locality_dec27.md)
+and [sector reduction](../mass_gap_20261227/gap_sector_dec27.md).
+[Nonvanishing](../mass_gap_20261227/gap_nonvanishing_dec27.md)
+uses an auxiliary fixed magnetic period to obtain a positive chiral
+moment for the selected construction under its cited November and
+construction inputs. The stated conclusion is sectorwise almost
+everywhere. It supplies no common positive lower bound over sectors.
+These written implications receive no Lean credit here. The construction
+has a separate ledger.
 
 ## 5. Reproduction
 
