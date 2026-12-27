@@ -819,6 +819,100 @@ The spectral realizations, covariance, energy domain, local density
 and vacuum hypotheses enter explicitly. Their joint realization
 belongs to A1, A2 and H1. The strict timelike estimate belongs to C5.
 
+### 2.12. Timelike vectors created from the vacuum
+
+[Proof input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e7b191dab83619608d1c5efc12123b379880a64e).
+[Independent AI review](formal_timelike_review_dec27.md), C5.
+For the time-smeared odd field and its adjoint let $v,w$ be
+their full vacuum vectors. [SpatialSpectrum](XuGap/SpatialSpectrum.lean)
+uses the finite joint measure $\mu_v$ and spatial translations
+$U(x)$. If the spatial projection of a measurable set $S$
+is in the plateau box of the kernel $g$, with half-widths
+$b_0,b_1,b_2$, then
+$$
+ \mu_v(S)=
+ \left\langle P(S)v,\int g(x)U(x)v\,d^3x\right\rangle .
+$$
+By [VacuumLocality](XuGap/VacuumLocality.lean), Cauchy–Schwarz
+and the anticommutator estimate bound this by
+$C(v,w)b_0 b_1 b_2$. Here $C(v,w)$ is the sum of squared norms
+times the fixed locality-ball volume and squared kernel integral.
+[VacuumOrbit](XuGap/VacuumOrbit.lean) uses cross locality between
+every two rotated fields. For rotations $V$ close to the identity
+the same proof on $v-Vv,w-Vw$ has constant at most any prescribed
+$\varepsilon>0$ by strong continuity.
+
+For energy $0<E\le1$, [InteriorBoost](XuGap/InteriorBoost.lean)
+puts every boosted timelike momentum $p$ of the original
+energy band in the window
+$$
+  p^0\le1,\quad |p^1|,|p^2|\le E,\quad
+  0<p^0-|\mathbf p|\le p^0-p^3\le2E^2 .
+$$
+Its spatial distance from $p^0$ times the north pole is at most
+$3E$. Below any fixed $d>0$ the box estimate costs $C(v,w)dE^2$.
+For the other momenta, [CapTurn](XuGap/CapTurn.lean)
+maps the pole to $(u,v',\sqrt{1-u^2-(v')^2})$ by two
+reflections, with a continuous choice equal to the identity at zero.
+Choose $0<\delta\le1/2$ small enough for the difference estimate
+on the square $[0,\delta]^2$. [CapGrid](XuGap/CapGrid.lean)
+takes both parameters in multiples of $8E/d$ strictly below
+$\delta$. At each fixed $p^0\ge d$ the centers are separated
+by at least $8E$. There are $\lceil\delta d/(8E)\rceil^2$
+disjoint copies, all in the same rotation-invariant strip.
+
+[CapAverage](XuGap/CapAverage.lean) and [BandSplit](XuGap/BandSplit.lean)
+therefore give
+$$
+ \frac{\mu_v(\mathrm{thinBand}(E))}{E^2}
+ \le C(v,w)d+2\varepsilon+
+    \frac{128\,\mu_v(0<p^0-|\mathbf p|\le2E^2)}{(\delta d)^2}.
+$$
+Choose $d$ and $\varepsilon$ first. For their fixed $\delta$
+the last measure tends to zero by continuity from above.
+[TimelikeBand](XuGap/TimelikeBand.lean) thus proves that the
+projected norm divided by $E$ tends to zero. Cone-supported
+measures contribute nothing to the strip.
+
+[InteriorFrame](XuGap/InteriorFrame.lean) removes the common time
+smear with loss at most two. At boost weight $j$ the inverse
+boost contributes $E^j$. [TimelikeOdd](XuGap/TimelikeOdd.lean)
+obtains, for the compressed field $A$, timelike projection $P(E)$,
+vacuum $\Omega$ and any scale function $\tau$ of the fixed shell test,
+$$
+  \lim_{E\downarrow0}
+     \frac{\|P(E)A_{\tau(E)}\Omega\|}{E^{j+1}}=0 .
+$$
+
+[TimelikeKernel](XuGap/TimelikeKernel.lean) integrates the square
+of the invariant mass squared against each joint vector measure
+in the forward energy band. Its positivity set is exactly the
+timelike part. Thus the kernel of this projection is the kernel
+of the mass-squared operator after energy compression.
+[InteriorCharge](XuGap/InteriorCharge.lean) uses commutation
+with the four generators to preserve that kernel for both
+charges. Adjointness gives commutation with $P(E)$, and the
+charge bound annihilates the zero-energy vacuum.
+
+For the even estimate [TimelikeAlgebra](XuGap/TimelikeAlgebra.lean)
+uses the two inner variations of weight $j+1/2$.
+Write $x$ for the projected even vacuum norm and $y,z$
+for the two projected odd norms on the divided test of §2.11.
+[VacuumVariation](XuGap/VacuumVariation.lean) and
+[TimelikeEven](XuGap/TimelikeEven.lean) give, at fixed
+$s=\tau/E>0$,
+$$
+    \tau x\le\sqrt E\,(y+z),\qquad
+    0\le\frac{x}{E^{j+1}}
+       \le\frac1s\left(\frac{y}{E^{j+3/2}}+
+                        \frac{z}{E^{j+3/2}}\right)\longrightarrow0 .
+$$
+[TimelikeCover](XuGap/TimelikeCover.lean) sums both strict estimates
+over the fixed angular subdivision and spin expansion. There is no
+uniform strict rate here as $s$ tends to zero. The common realization
+of the domains, joint spectral calculus and covariant field orbits
+belongs to A1, A2 and H1.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix

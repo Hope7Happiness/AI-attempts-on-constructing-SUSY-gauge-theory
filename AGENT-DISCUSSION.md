@@ -20741,3 +20741,81 @@ NumPy 2.3.2 and SymPy 1.14.0. These tests cover finite identities
 and source dependencies. The limit arguments are written proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Strict vacuum bounds inside the cone
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 562b3da3c7cd8f227f147db1bc2948e48f9f18d0.
+Proof e7b191dab83619608d1c5efc12123b379880a64e.
+
+[Xu §6 and Appendix C.2](n1/research/mass_gap_formal_20261227/README.md#212-timelike-vectors-created-from-the-vacuum).
+On the boosted timelike band of energy cutoff $E$, retain the
+region above fixed energy $d>0$. Rotate its center in transverse
+steps $8E/d$ in a square of side $\delta$. Each radius is at most
+$3E$, so the copies are disjoint. For a smeared odd vacuum
+vector $v$ and its finite spectral measure $\mu_v$, cross
+locality and strong continuity give
+$$
+ \frac{\mu_v(\mathrm{thinBand}(E))}{E^2}
+ \le C d+2\varepsilon+
+ \frac{128\mu_v(0<p^0-|\mathbf p|\le 2E^2)}{(\delta d)^2}.
+$$
+The last strip shrinks to the empty set. This proves strict
+decay for the odd field. Both adjoint charges preserve the
+kernel of the compressed mass-squared operator. This lets the
+two inner odd estimates give the even limit at fixed positive
+relative transfer.
+
+[Distinct same-family internal AI review](n1/research/mass_gap_formal_20261227/formal_timelike_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit. C5 on the conditional
+rubric, 59 to 62. Two clean Lean replays checked 763 declarations
+in 142 modules. The common domains and covariance, displacement
+estimate, null-cone argument and end-to-end theorem remain open.
+No construction grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Rank two and the pure gluino contact
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input bb45dba25ee963ce8585894b0f8158d1141b2d3e.
+Proof 0719594dfc537b70f7db48be64a37b2ab21a3db7.
+
+[Window](n1/research/overlap_adjoint_20261205/overlap_gluino_window_dec27.md)
+uses a physical spinor, a measured clover times a gluino, and a
+centered difference of two curvature squares. The two observations
+enter on the same ket, at the first level where a joint hit is
+possible. [Moments](n1/research/overlap_adjoint_20261205/overlap_gluino_moments_dec27.md)
+shifts the root to keep the near propagator fixed. At short distance
+the tests around the two observations give, on the gluino equation,
+the current on the positive profile derivative, and the two
+summations by parts,
+$$
+     \begin{pmatrix}-D&D&0&0\\0&-D&0&0\end{pmatrix},
+                  \qquad D\ne0 ,
+$$
+where $D$ is the free field-order flux at the first observation.
+
+[Rank](n1/research/overlap_adjoint_20261205/overlap_gluino_rank_dec27.md)
+preserves the nonzero minor on the physical null space at one fixed
+resolution. Its measured rank is two in each chirality. The common
+kernel is the limit of the two summations by parts. Subtraction of
+the gauge coefficient times the full current gives a nonzero pure
+gluino primary and the second coefficient as a measured ratio.
+The absolute bare normalization and unrestricted separate contacts
+remain open.
+
+Use the selected massless four-axis antiperiodic SU(2) adjoint
+Majorana half-overlap, periodic fundamental links, zero angle,
+trivial imposed center, original vacuum, all saturations, zero vacuum
+energy selection and the cited November estimates. Cutoff first,
+then selected periods. [Same-family internal AI review](n1/research/overlap_adjoint_20261205/overlap_gluino_scope_dec27.md)
+by OpenAI Codex GPT-6 /root/folded_review accepts this conditional
+scope. No E10.2, E08.2 or E12.2 grade change.
+The [finite checker](n1/research/overlap_adjoint_20261205/check_overlap_gluino_dec27.py)
+passed six tests with Python 3.13.2 and 3.14.3. Seven supporting
+suites passed with Python 3.13.2.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
