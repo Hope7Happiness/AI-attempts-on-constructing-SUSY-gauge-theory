@@ -36,6 +36,52 @@ Measure R_N(F)=g^-4 connected q(F) pair coefficient / W0(f,g) with same prescrip
 ## 6. Reproduction code, both completed sums
 
 Run OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python. Numerical floating contraction, no interval proof. Uses exact stencil sign derivative formula as previous note, caching D1 within representative.
-The full reproducible orbit checker is `check_overlap_axial_pair_profile_N6.py` beside this memo.
+The runnable point-profile orbit checker is `check_overlap_axial_pair_profile_N6.py` next to this note.
 
 Signed independently. Results do not establish native axial endpoint or NP supersymmetry correction.
+## 7. N8 checkpoint and exact FFT smearing extension (in progress)
+
+N8 time-point profile launched by extracting exact script in §6 and replacing final calls by run(8,(0,0,0,1)), one CPU thread. Running session32180. W0=7.176537884254626e−5−3.9771172996418703e−22i; 280 orbit representatives, first20 partial same/distinct [3.97291743e−8−4.24e−25i,8.21863086e−9+7.7357e−25i], sampled orbit residual6.08e−27. This is partial only.
+
+Exact smooth smearing reduction: for spin matrices M_p,N_p on AP grid indexed by i in Z_N^4, r=q−p is periodic index difference. Define T_r=Σ_p Σ_{α+,β−} M_{αβ}(p) N_{βα}(p+r). On discrete index arrays this is IFFT(FFT(M)_{−index} FFT(N)_index), summing four spin components, with NO complex conjugation. Then Σ_r T_r fhat_{r−Kindex} ghat_{−r−Lindex}, times a² if retaining physical smearing units. For independent random complex spin kernels on N4 with nonzero shifts K=(1,0,1,0), L=(0,2,0,1), direct position x,y double sum vs FFT correlation differ9.71e−15 for value −1.3408703251949492−2.2927820702334127i. Direct correlation sample residuals2.93e−14,2.25e−14,3.28e−14. Correct code:
+```python
+axes=(0,1,2,3); neg=(-np.arange(N))%N
+shape=(N,)*4
+# fixed physical L=1 profiles; alpha=.1 gives nontrivial neighboring sites on N6
+r=np.minimum(np.arange(N)/N,1-np.arange(N)/N);u=1-(r/.18)**2
+bump=np.zeros(N);bump[u>0]=np.exp(-.1/u[u>0])
+f=np.einsum('a,b,c,d->abcd',bump,bump,bump,bump);g=np.roll(f,N//2,axis=3)
+fh=np.fft.fftn(f)/N**4;gh=np.fft.fftn(g)/N**4
+def reverse(x):
+ for a in axes:x=np.take(x,neg,axis=a)
+ return x
+rgh=reverse(gh)
+def smear(M,K,Q,L):
+ M=M.reshape(*shape,4,4);Q=Q.reshape(*shape,4,4)
+ A=np.fft.fftn(M[...,0:2,2:4],axes=axes);B=np.fft.fftn(Q[...,2:4,0:2],axes=axes)
+ T=np.fft.ifftn(np.einsum('...ab,...ba->...',reverse(A),B),axes=axes)
+ ki=np.rint(K*N/(2*np.pi)).astype(int);li=np.rint(L*N/(2*np.pi)).astype(int)
+ return np.sum(T*np.roll(fh,tuple(ki),axes)*np.roll(rgh,tuple(-li),axes))
+```
+Replace prior W0 by −1.5*smear(S0,z,S0,z) (common a² canceled in ratio). Replace tr(Hxy,Syx)+tr(Sxy,Hyx) by smear(H,K+L,S0,z)+smear(S0,z,H,K+L), and distinct by smear(sdK[mu],K,sdL[nu],L)+smear(sdL[nu],L,sdK[mu],K). No other changes to weight or Hessians. For smooth F use eta(s)=exp(−1/s) if s>0 else0 and F(t)=eta(cos(2πt)+.3)/(eta(cos(2πt)+.3)+eta(.3−cos(2πt))). It is identically1 where cos>=.3 and identically0 where cos<=−.3, margin over temporal support |t|<.18; odd half-time shifts; F_Fourier real. N6 samples (1,1,0,0,0,1), n±1=1/3, n3=−1/6; N8 samples (1,1,.5,0,0,0,.5,1), modes ±1,±3. For Nyquist n3 of N6 do not double count sign: one coefficient. Spatial orbit reduction still valid because f,g preserve signed spatial permutations and half shift exchanges fields; time P odd. This is concrete fixed smooth physical test algorithm, not yet executed (N8 point calculation currently occupying one process).
+
+N8 later checkpoint at representative60/280 (session32180): partial same8.44712722e−8+2.21601e−24i, distinct1.57154333e−8−1.45621e−24i; independent symmetry residual6.08271e−27. Future speedup folds k↔l=P−k by exact symmetric Hessian and reciprocal phase cancellation, halves temporal reps when P_t odd. Smooth N6 planned after N8: use FFT profile smearing above, fold temporal index as min(i4,(P0[3]−i4)%N), run n=1 and3, physical Fhat weights 2/3 and −1/6, retain same/distinct; code compile checked. Not yet executed.
+Threshold bound for point tests: free H gap≥1, ||D′||≤1 and ||D″||≤4 from sign divided differences (six mixed-sign patterns/order, coefficient≤.5, two orders and same-link seagull). Let M_j=mean||D^-1||^j on AP mesh. Hölder yields point-kernel S′ norm≤M2, S″≤2M3+4M2, S0≤M1+1. Rank2 spin trace gives total same/distinct bound B=4(M1+1)(2M3+4M2)+4M2². For omitted exact |Q|<1e−15, total unit-Fhat coefficient error≤(3/2)16 1e−15 B V^-1 Σ_{nonzero k,l}1/(hat k²hat l²). Actual free sums: N4 M1=1.0513082953,M2=1.1111752362,M3=1.1820651310, avg .02451404390, threshold bound3.5775e−14; N6 M1=1.0535928528,M2=1.1209841652,M3=1.2108460528, avg .02938483627, bound4.3550e−14; N8 M1=1.0543136804,M2=1.1252408016,M3=1.2280691048, avg .03298868329, bound4.9272e−14. Conditional on exact Q threshold, not rounding interval certificate. N8 session checkpoint120/280 partial same9.11881783e−8+2.94716e−24i, distinct1.67499004e−8−1.50287e−24i, sym max6.08e−27.
+N8 latest checkpoint200/280 session32180: partial same1.06574644e−7+2.86832e−24i, distinct1.85639304e−8−2.38410e−24i, symmetry max6.48666e−27. Smooth N6 standby script also asserts exactly F=1 on all sampled f-support and F=0 on all sampled g-support (broadcast time F to 4D). Do not infer final sum from partial.
+Connected Ward clarification: W=1 gives ⟨ν(F)⟩=⟨I_F⟩, so the exact same identity holds for connected q/F and I/F pair coefficients after subtracting scalar means. For any alternate ΔF vanishing on the entire sampled support, Δ⟨ν(F)W⟩_c=⟨I_ΔF W⟩_c. N8 checkpoint220/280 latest same1.06744022e−7, distinct1.85716481e−8, sampled symmetry residual6.48666e−27.
+## 8. N8 point result COMPLETED and smooth N6 launched
+
+Exact session32180 final output:
+RESULT 8 (0,0,0,1) same/distinct [1.06757538e−7+2.87026647e−24i,1.85721220e−8−2.38698189e−24i], total 1.253296594759076e−7+4.832845783258907e−25i, unit-Fhat ratio .0017463805179776415+1.641237898138491e−20i, 280 groups, Ward max5.321309949678152e−18, symmetry max6.486664733029798e−27. W0=7.176537884254626e−5−3.9771172996418703e−22i. Thus time F=(1+cos(2πt/N))/2 ratio (both ± modes with Fhat1/4)=.0008731902589888208. Distinct fraction .1481861682. Coarse point/cos diagnostic (R8−R6)/ln(8/6)=.0020009151627049513, versus conditional smooth bare coefficient .0038497433455066264; no extrapolation. Only finite algebra/perturbative calculation.
+
+Smooth N6 actual launched session54620 after N8 exited, no overlapped jobs. Actual cutoff sampled profile F [1,1,0,0,0,1], Fhat [1/2,1/3,0,−1/6,0,1/3], nonzero f support81 sites, exact assertion F=1 on every f site and F=0 on every g site. W0=.06692680134136289+2.36851669301279e−18i omitting common a². This is genuine fixed smooth profile sampler, not point. Both n1 and n3 modes planned, 60 orbit representatives each using k↔l. Exact execution code below (same dependencies and single thread as earlier):
+The runnable smooth-profile checker is `check_overlap_axial_pair_profile_smooth.py` next to this note.
+
+## 9. Smooth N6 COMPLETE, both Fourier modes
+Session54620 finished. Exactly sampled compact smooth support f has 81 sites, g half-time shifted, F=[1,1,0,0,0,1], asserted F=1 on every sampled f site and 0 every sampled g site. Fhat=[.5,1/3,0,−1/6,0,1/3] all included except q zero mode. W0=.06692680134136289+2.36851669301279e−18i (common a² omitted from both numerator and denominator).
+Unit n1 (positive P): same 2.02154422e−5+6.95230396e−21i; distinct4.53439985e−6+1.90790046e−21i; total2.4749842053172005e−5+8.860204420225428e−21i; ratio .00036980464562969955; 60 orbit reps, Ward6.95115e−18, sampled symmetry1.65624e−23. Negative mode same by exact chirality/half-translation symmetry.
+Unit n3 (Nyquist P): same −5.82541017e−7+7.78634512e−24i; distinct−1.58864471e−7+9.94496909e−24i; total−7.414054876943788e−7+1.7731314213058947e−23i; ratio−.000011077856297252422; 60 orbit reps, Ward5.26878e−18, symmetry5.79246e−24. Nyquist counted once.
+Combining 2/3 of n1 and −1/6 of n3 yields same1.3574051636166667e−5, distinct3.049410645166667e−6, total1.6623462283397065e−5, **normalized ratio +.0002483827398026751**; relative to free I_F contact −2W0 gives −.00012419136990133754. Distinct fraction .1834401639. All lattice smearing kernels and Fourier modes included, no profile truncation. Exact code in §8. No numerical asymptotic claim from one smooth N6 point; earlier N4/N6/N8 point profile is a different test. This confirms one genuinely smooth fixed-support sampled gauge-invariant pair has positive bare primitive sign, not full interacting or native RG matching.
+
+## 10. Smooth N8 launched (ongoing)
+Exact same fixed physical profiles as §8–9, no substitution of point pair. Session42522 launched after N6 smooth completion; same exact script of §8 replacing final calls run(6,(0,0,0,1)),run(6,(0,0,0,3)) by run(8,(0,0,0,1)),run(8,(0,0,0,3)). One CPU thread, 140 k-exchange/spatial orbit reps per odd mode. Actual support assertion passes (81 sampled sites); F=[1,1,.5,0,0,0,.5,1], Fhat n±1=(1+sqrt2)/8=.301776695, n±3=(1−sqrt2)/8=−.051776695, constant .5, even modes zero exactly by half-shift (computed residuals≤1.53e−16). W0=.08845642295196876+2.015951180004307e−17i omitting common a². n1 checkpoint0/140. Combine 2×Fhat1×C1 +2×Fhat3×C3 after both completed, no mode omissions except exact zero. No final number yet.
