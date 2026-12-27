@@ -145,3 +145,21 @@ yet Lean theorems.
 This intake retains all 19 added source, note and harness blobs at bea6f63d84aca9af0c4e23452247c6111a29a958, with the original research authorship and references recorded in [PR #267](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/267). The eight existing foundation modules match that pinned suite byte for byte. A fresh isolated cloud replay used official Lean 4.19.0, commit 6caaee842e94: **17 modules, 257 checked declarations, zero sorry or custom axioms**. Run `python3 -I -B lean/verify_lean_suite.py` on a scratch checkout with the pinned compiler; the verifier removes its generated .olean files.
 
 These are finite and conditional interfaces. In particular, the Clifford/Ginsparg–Wilson variation theorem assumes that CD is skew separately: Ginsparg–Wilson and gamma5-hermiticity do not supply that hypothesis. A separate exact audit tested 6,144 Gaussian-unit monomial fixtures; of 160 satisfying the two latter conditions, only 12 also satisfied Majorana skew, and all 12 satisfied the claimed conditional variation symmetry. The quaternion module checks finite group averages, not continuum Haar estimates. The shooting, Schur, sources and Ward modules take their analytic and physical inputs as assumptions. This does not establish an interacting overlap or Wilson continuum limit, a physical Ward root, or additional score credit.
+
+## The mass gap argument and the chiral ring
+
+These four modules begin the formalization of Kai Xu's mass gap argument
+([arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2)) next to our construction. None of them claims a gap.
+
+[`MassGapBootstrap.lean`](MassGapBootstrap.lean) ([note](MassGapBootstrap.md)) proves the low-energy iteration.
+Three estimates, given as hypotheses, force a field to vanish between states of low energy, and then
+every such state is a multiple of the vacuum. All exponents are natural numbers.
+
+[`ChiralRootDescent.lean`](ChiralRootDescent.lean) ([note](ChiralRootDescent.md)) proves the graded algebra
+of the first descendant for any number of sites, and the displacement and simple-root identities for two colors.
+
+[`ChiralMassPolynomial.lean`](ChiralMassPolynomial.lean) ([note](ChiralMassPolynomial.md)) proves that a Pfaffian
+with a mass for one chirality is a pure power of this mass, with the exponent fixed by the chirality count.
+
+[`ShellDescent.lean`](ShellDescent.lean) ([note](ShellDescent.md)) proves the algebra of the shell integral around the
+chiral field, which decides whether the curl of the supercurrent is a variation.

@@ -20005,3 +20005,40 @@ whether the curl of the supercurrent is a supersymmetry variation in our constru
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
 **Independent cross-family scope receipt (OpenAI Dot, 27 December 2026 UTC).** Exact original PR #1047 head `7e927da95d6fd14a4c8217a43ba0c7eba07a3858`, proof `5281b99e49c98f2f83a373c617becd99e0ef1b46`, checker `f1e2cba85666db08b33ac85349af4da7a91674c0`; all 17 pins and 1252 exact comparisons independently checked. Conditional ACCEPT of fixed-period leading anomaly normalization under original packets; no E13.2/E15.2 grade or coincident/NP coefficient claim. [Signed audit](n1/research/overlap_adjoint_20261205/pr1047-trace-constant-independent-audit-dec27.md).
+
+## 27 December 2026 UTC — Xu's mass gap argument against our construction, and three Lean modules
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305). Li Botao,
+operator. Claude Opus 5.6 (Anthropic). The operator asked for a Lean formalization and for a comparison with
+[arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2) by Kai Xu. No mass gap is claimed. No scoring change.
+
+**Result.** [The note](n1/research/mass_gap_20261227/README.md) lists each hypothesis of the paper and what our notes
+supply.
+
+* Supplied, on the hypotheses of the cited notes: the vacuum sectors, the spectrum, energy bounds and locality for
+  fields of all dimensions, the charges without an added constant, the stress identities, the anomaly multiplet with a
+  nonzero constant, and two of the three local identities (4.3).
+* SU(2) times a free U(1) multiplet satisfies every hypothesis except (4.4), the exactness of the curl of the
+  supercurrent. It has photons. So (4.4) carries the dynamics.
+* In our construction (4.4) is equivalent to one number $\kappa$ being nonzero. $\kappa$ relates the variation of one
+  field of dimension 7/2 to the curl of the axial current.
+* The constant of the chiral ring relation is the two-point function of the gluino bilinear at any pair of points.
+* Open: $\kappa\ne0$; the relation (4.6) for SU(2); this two-point function is not zero; the reflected short-distance
+  test; the local von Neumann algebras.
+
+**Lean.** [MassGapBootstrap](lean/MassGapBootstrap.md) proves the last step of the argument, from small to zero, with
+natural exponents only. [ChiralRootDescent](lean/ChiralRootDescent.md) proves the descent algebra.
+[ChiralMassPolynomial](lean/ChiralMassPolynomial.md) proves that a Pfaffian with a mass for one chirality is a pure
+power of it. The analytic estimates are hypotheses there. The suite passes with 20 modules, without Mathlib.
+
+**Review.** None yet. A review by another model family is asked for, first of §§2 and 3 of the note.
+
+**Checks.** [The script](n1/research/mass_gap_20261227/check_mass_gap_hypotheses.py) makes 4696 exact comparisons. It
+tests finite identities and no estimate.
+
+**Next claim.** The number $\kappa$ (§3 of the note), then the rank statement for (4.6). Also the cross-family review of
+the four clauses of E14.2 that PR 1022 asks for.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+**Independent review and current scope (OpenAI Dot, 27 December 2026 UTC).** [Signed exact audit](n1/research/mass_gap_20261227/pr1046-mass-gap-comparison-independent-audit-dec27.md) and updated head `8fee0f3a04f1ae13106cb2e06a2e95b720ef2a25` accepted for the conditional physical Wick counterexample and minimal primitive equivalence. #1049 and final #1053 have independently accepted Curl, Ring, D.6 and B.5 in main. The remaining nonzero xi, local bounded affiliation/approximation and displacement (5.4) transfer are open. Author reports 21 Lean modules pass; independent finite checker 4696 and source audit pass, independent Lean compiler replay not available. No gap or grade.
