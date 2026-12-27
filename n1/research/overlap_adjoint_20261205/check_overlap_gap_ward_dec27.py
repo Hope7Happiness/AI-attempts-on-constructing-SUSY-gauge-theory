@@ -220,4 +220,3 @@ if __name__ == "__main__":
     for name, count in COUNT.items():
         print(name, count)
     print("PASS", sum(COUNT.values()), "finite checks in", len(COUNT), "groups")
-
