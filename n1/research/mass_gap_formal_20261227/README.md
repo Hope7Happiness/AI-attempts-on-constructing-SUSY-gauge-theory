@@ -116,6 +116,61 @@ inputs. The finite-energy smears must be genuine integrals in a physical
 realization. Strict smallness, interpolation, the local Ward identities,
 cyclicity, vacuum inclusion and uniqueness remain hypotheses.
 
+### 2.2. The simple root and the interpolation estimate
+
+Input **92e1021e962cf5cbbd181a5baaa4892b09dde6a8**, proof
+**15ae542b0d897b51522b9107d360f7bad0e2242a**.
+[Independent AI review](formal_multiplier_review_dec27.md), B4 and F1.
+Xu §§5–7, Appendices C.1 and E.2.
+
+For a nonzero condensate $v$, $v^2=\xi$, the two linear terms at
+distance $r$ and displacement direction $w$ have coefficient
+$v(e^{irt/2}+e^{-irt/2})=2v\cos(rt/2)$ where $t=k\cdot w$ is the
+transfer in that direction. At unit separation
+[SimpleRoot](XuGap/SimpleRoot.lean) gives
+$$
+  L_w(0)=2v,\qquad |L_w(k)|\ge 7|v|/4
+                  \quad (|k\cdot w|\le1).
+$$
+The inverse is smooth at these points. For a real linear functional
+$w$ including patch dilation, its derivative bound of order $j$
+on $|w(k)|<1$ is $C_j\|w\|^j$, with $C_j$ independent of $w$.
+The field identity removing the linear term still requires B7.
+
+For the translated compression $A(x)$ of a component $D_I$ take
+the Schwartz kernel $f$ of [TransferKernel](XuGap/TransferKernel.lean).
+Its integral is one and its multiplier at phase $e^{ik\cdot x}$
+equals one on $|k|\le1$ and zero on $|k|\ge2$. Put
+$\tau=E4^{-m}$ and $R=1/\tau$. Use the integral
+$\int d^4x\,f(x)A(Rx)$. The difference with radius $4R$ has
+multiplier supported in $\tau/4\le|k|\le2\tau$.
+Assume its squared norm is bounded by $K^2E^7\tau^3$.
+
+In [ZeroTransfer](XuGap/ZeroTransfer.lean) a translated bounded
+primitive $U$ in a direction $v$ of the divergence (7.1) gives
+$$
+ \left\|\int d^4x\,f(x)(\partial_v U)(Rx)\right\|
+ \le \frac{\|\partial_v f\|_1}{R}\sup_x\|U(x)\|.
+$$
+At fixed $E$ this removes the innermost term of the telescoping
+sum. [Interpolation](XuGap/Interpolation.lean) bounds the
+complement by the four coordinate derivatives. Thus
+[ShellSplit](XuGap/ShellSplit.lean) proves
+$$
+ \begin{aligned}
+ B(E)&\le K E^5\sum_{\substack{j\ge m\\\mathrm{transfer\ shells}}}2^{-3j}
+       +4 R G(E)\int d^4x\, |f(x)|\|x\|_\infty \\
+     &=\tfrac87 K E^5 2^{-3m}
+       +4\,2^{2m}G(E)E^{-1}\int d^4x\,|f(x)|\|x\|_\infty .
+ \end{aligned}
+$$
+This proves the split of §2 by a first-moment estimate for the
+whole complement. [TensorGap](XuGap/TensorGap.lean) propagates the
+derivatives from the origin by translation and composes both
+conclusions of §1 in **gap_of_tensor_shells**. The shell estimate,
+the divergence, strict smallness, the smeared Ward and spectral
+data and the vacuum hypotheses still enter the theorem.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix
@@ -198,7 +253,7 @@ executable encounters the macOS loader error for __DATA_CONST.
 
 ~~~sh
 MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
-lake env lean --run .lake/packages/mathlib/Cache/Main.lean get Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts Mathlib.Analysis.Normed.Group.Tannery Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap Mathlib.Analysis.InnerProductSpace.Adjoint Mathlib.Analysis.InnerProductSpace.Projection Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.SpecificLimits.Basic Mathlib.MeasureTheory.Integral.Bochner.Basic Mathlib.MeasureTheory.Constructions.BorelSpace.Real Mathlib.Tactic.Linarith Mathlib.Tactic.GCongr Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Tactic.FieldSimp Mathlib.Tactic.NormNum
+lake env lean --run .lake/packages/mathlib/Cache/Main.lean get Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.Distribution.FourierSchwartz Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts Mathlib.Analysis.Normed.Group.Tannery Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap Mathlib.Analysis.InnerProductSpace.Adjoint Mathlib.Analysis.InnerProductSpace.Projection Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.SpecificLimits.Basic Mathlib.MeasureTheory.Integral.Bochner.Basic Mathlib.MeasureTheory.Constructions.BorelSpace.Real Mathlib.Tactic.Linarith Mathlib.Tactic.GCongr Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Tactic.FieldSimp Mathlib.Tactic.NormNum
 ~~~
 
 The checker rebuilds the pinned proof files at trust level zero in a

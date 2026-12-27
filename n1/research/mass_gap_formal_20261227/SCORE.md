@@ -1,6 +1,6 @@
 # Xu conditional mass-gap formalization
 
-Rubric 1.0 · **29/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)
+Rubric 1.0 · **33/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)
 
 This measures verified steps of the conditional deduction. The lattice construction has a separate ledger.
 See [scope and assumptions](README.md) and [proof pins](evidence.json).
@@ -14,7 +14,7 @@ See [scope and assumptions](README.md) and [proof pins](evidence.json).
 | B1 | 1 | (5.3) | [Checked](../mass_gap_20261227/pr1046-mass-gap-comparison-independent-audit-dec27.md) | Prove product closure and first descent for arbitrary finite lists. |
 | B2 | 1 | §5 | [Checked](../mass_gap_20261227/pr1046-mass-gap-comparison-independent-audit-dec27.md) | Prove the two-site split and the two-color root subtraction as exact graded algebra. |
 | B3 | 1 | (B.3) | [Checked](../mass_gap_20261227/pr1046-mass-gap-comparison-independent-audit-dec27.md) | Prove the two-site displacement, including the relative minus of the two odd terms. |
-| B4 | 2 | §5 | Open | Prove the simple-root coefficient and smooth local inverse with quantitative control on transfer patches. |
+| B4 | 2 | §5 | [Checked](formal_multiplier_review_dec27.md) | Prove the simple-root coefficient and smooth local inverse with quantitative control on transfer patches. |
 | B5 | 3 | B.1 | Open | Derive the left rotation homotopy and exactness of the required component at collision. |
 | B6 | 4 | B.3 | Open | Control angular finite parts, primitives and remainders and obtain the unit-separation decomposition with the required boost weights. |
 | B7 | 3 | §5, B.2 | Open | Transfer the separated descent to fields, remove all linear fluctuations and integrate the logarithmic displacement to the transfer identity. |
@@ -36,7 +36,7 @@ See [scope and assumptions](README.md) and [proof pins](evidence.json).
 | E3 | 3 | E.2 | [Checked](formal_transfer_review_dec27.md) | Prove the required Schwartz high-transfer estimates with their dilation factors. |
 | E4 | 3 | E.2 | [Checked](formal_transfer_review_dec27.md) | Sum the intermediate bands, justify the point limit and derive the uniform high-energy error at shrinking cutoffs. |
 | E5 | 2 | E.2 | [Checked](formal_transfer_review_dec27.md) | Prove the fixed positive-transfer tails for the charge and its adjoint on the lower band. |
-| F1 | 2 | (7.5) | Open | Derive dyadic low-high interpolation from the shell estimate and inverse derivative multipliers. |
+| F1 | 2 | (7.5) | [Checked](formal_multiplier_review_dec27.md) | Derive dyadic low-high interpolation from the shell estimate and inverse derivative multipliers. |
 | F2 | 2 | E.2 | [Checked](../mass_gap_20261227/pr1046-mass-gap-comparison-independent-audit-dec27.md) | Choose the integer exponents and close the scalar induction through all shrinking bands. |
 | F3 | 1 | E.2 | [Checked](../mass_gap_20261227/pr1046-mass-gap-comparison-independent-audit-dec27.md) | Derive exact scalar vanishing from the geometric bound and the lower comparison. |
 | F4 | 1 | E.2 | [Checked](formal_spectral_review_dec27.md) | Realize the ordered size structure over the nonnegative reals and prove both power conversions. |

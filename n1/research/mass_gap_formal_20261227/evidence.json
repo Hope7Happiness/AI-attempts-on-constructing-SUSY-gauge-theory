@@ -16,6 +16,11 @@
       "file": "formal_transfer_review_dec27.md",
       "blob": "94b4709e77bce9007c10e9fe431f647645419c47",
       "input": "37aebd14a0eda5bfbdc0e8a462e07e93fb002eac"
+    },
+    "multiplier": {
+      "file": "formal_multiplier_review_dec27.md",
+      "blob": "8df5cc0f58cfcc4c3870abee65bb204918c0ffcf",
+      "input": "15ae542b0d897b51522b9107d360f7bad0e2242a"
     }
   },
   "modules": {
@@ -30,7 +35,13 @@
     "XuGap.PointLimit": "4d4cb0cb37cf1ee117928cebf4423fe2d4b54b2d",
     "XuGap.Shrinking": "51d9e0ff19bbfd2456b4bbe3b0af84b7c91b0828",
     "XuGap.FixedTransfer": "42b1155ce1822ab01bc0081a4184920117de31a2",
-    "XuGap.Resolution": "214107737bef19f6d39923f6195ffd586e9e8f33"
+    "XuGap.Resolution": "214107737bef19f6d39923f6195ffd586e9e8f33",
+    "XuGap.SimpleRoot": "85b4c2df3b85de5e8b19585151f783492f34d29e",
+    "XuGap.Interpolation": "27f5c9af45cac64f2bf294aef5339086d4733164",
+    "XuGap.ZeroTransfer": "8c9976ff0027c849f7ad39ae93d68c105f52fc7a",
+    "XuGap.ShellSplit": "7e1810939b20753824cbc02770484993c5fa1a80",
+    "XuGap.TransferKernel": "b87fead037340def5220b504fb6ceebee3ce1150",
+    "XuGap.TensorGap": "fd8384b1b0f0b8f139ba3b095e4d2f7d47aad794"
   },
   "evidence": {
     "B1": [
@@ -46,6 +57,18 @@
     "B3": [
       "foundation",
       "ChiralRootDescent.two_color_displacement"
+    ],
+    "B4": [
+      "multiplier",
+      "XuGap.two_site_phases",
+      "XuGap.root_extract",
+      "XuGap.root_cos",
+      "XuGap.root_derivative",
+      "XuGap.root_lower",
+      "XuGap.root_inverse",
+      "XuGap.root_smooth",
+      "XuGap.inverse_derivatives",
+      "XuGap.inverse_patch"
     ],
     "E2": [
       "transfer",
@@ -92,6 +115,40 @@
       "XuGap.norm_of_exhaustion",
       "XuGap.fixed_transfer",
       "XuGap.gap_of_resolutions"
+    ],
+    "F1": [
+      "multiplier",
+      "XuGap.LowPass.moment_nonneg",
+      "XuGap.four_partials",
+      "XuGap.orbit_difference",
+      "XuGap.scaled_integrable",
+      "XuGap.high_difference",
+      "XuGap.low_shell_sum",
+      "XuGap.dilated_direction",
+      "XuGap.DirectionalTerm.integrable",
+      "XuGap.derivative_cut",
+      "XuGap.derivative_tail",
+      "XuGap.derivative_vanishes",
+      "XuGap.divergence_vanishes",
+      "XuGap.radii_grow",
+      "XuGap.shell_units",
+      "XuGap.low_interpolation",
+      "XuGap.interpolate",
+      "XuGap.split_of_shell",
+      "XuGap.shell_support",
+      "XuGap.smooth_multiplier",
+      "XuGap.kernel_coordinates",
+      "XuGap.kernel_transform",
+      "XuGap.kernel_integral",
+      "XuGap.kernel_direction",
+      "XuGap.transfer_phase",
+      "XuGap.multiplier_plateau",
+      "XuGap.multiplier_outside",
+      "XuGap.Translations.origin",
+      "XuGap.Translations.bound",
+      "XuGap.Translations.differentiable",
+      "XuGap.Translations.direction",
+      "XuGap.gap_of_tensor_shells"
     ],
     "F2": [
       "foundation",
