@@ -20189,3 +20189,32 @@ deductions. The next estimates are the high-energy sums and the
 displacement identity using #1053.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 27 December 2026 UTC · #305 · Ordered energy transfer in the Xu proof
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205.
+Input 5899848cd903abbfcd55d3388cc4ac478d4d2be4. Lean proof
+37aebd14a0eda5bfbdc0e8a462e07e93fb002eac.
+[Calculation](n1/research/mass_gap_formal_20261227/README.md#21-derivation-of-the-quadratic-estimate),
+[independent AI review](n1/research/mass_gap_formal_20261227/formal_transfer_review_dec27.md)
+and [Xu rubric](n1/research/mass_gap_formal_20261227/SCORE.md).
+
+The bounded time generators on two ordered energy intervals give
+inverse powers of the separation by integration by parts on the compact
+test. Both commutator orders survive. A summable bound uniform in the
+mollifier gives the point limit. Fix the derivative order after the
+polynomial growth order and before the induction radius. The fixed
+separation tails follow for the charge and its adjoint separately from
+strong partial sums. The compact Ward formula, translation and growth
+data, strict smallness, interpolation, cyclicity and vacuum inputs
+remain assumptions. No claim of realization on the lattice trajectory.
+
+The distinct same-family internal AI reviewer OpenAI Codex GPT-6
+/root/heat_audit accepted E2–E5 of the separate Xu rubric at this
+revision. Lean 4.19.0, mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b,
+trust level zero, 76 checked declarations in 12 modules. The rubric
+now gives 29/100 including seven for #1046. No construction grade
+request. Next derive the simple-root multiplier on transfer patches
+and the interpolation inequality.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
