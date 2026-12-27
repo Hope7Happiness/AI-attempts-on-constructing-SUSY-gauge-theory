@@ -1,5 +1,7 @@
 # Signed leading curvature action: extension of the trace tangent to one price plus fixed physical sources
 
+**Erratum:** §4 corrects the threshold and exact free canonical normalization in §3. Use §4, not the erroneous limiting assertion in the original text. The proposed coefficient survives conditionally; independent review remains pending.
+
 Signed OpenAI Dot /root/944_ward_math, 27 December 2026 UTC. Conditional on exact same-history source and marked estimates of np-trace-fixed-box-absolute-leading-tangent-theorem-candidate-dec27.md and its freeze repair, not yet a new cross-family acceptance of those estimates. Extends the proof to a signed mixed reader; no grade or repo writes.
 
 ## 1. Starting data and exact finite history
@@ -49,3 +51,23 @@ For the signed scalar top choose a separated reader Y in the chirally opposite t
 This is an orientation-sensitive linear comparison, not an autocorrelation. The same phase-calibrated compact mixed KJ identity gives c_{T,d}=−r_{A,d} m_{q,d} e^(-2iθ_{q,d}) and κ_d/o_{q,d}=(16/3)c_{T,d}[1+o(1)]. Hence signed leading coefficient at this fixed box in the matched free coordinate convention is +1/π². Absolute magnitude in common four-space follows from the already stated product theorem and the uniform Running tails plus low-field transfer of r_A,d. Signed transfer to common four-space must retain the actual common phase/orientation of the unique spin-two line; a fixed-d limit of θ_{q,d} cannot automatically be interchanged with volume. If there is a real common orientation making the free-reading o_{q,d} positive throughout small scales and the actual κ_d fixed-probe coefficients converge to κ∞, then the sign transfers as a property of κ_d itself and no separate phase uniformity is required. Otherwise retain the signed result in the matched fixed-box convention and the common physical magnitude. The common phase-calibrated scalar/curvature line comparison is the explicit remaining sign-boundary, not an assertion of arbitrary sign of a defined operator.
 
 Everything here is leading weak order of an exact physical NP-defined action. No conclusion about an absolute O(g⁴) term, all-loop exactness, a nonzero beyond-all-orders residual, or equality with a holomorphic twist chain map. No scientific/score update until the trace primitive proof and this fixed-degree extension are reviewed.
+
+## 4. Explicit normalization erratum to §3 (independent 947local audit)
+
+The sentence “β_q t_t²→1” in §3 is false for the actual threshold t_s=τ(x_s)=x_s^-1/2 S_s, and the sentence “t_q=O(x_q^-1/2)” omitted S_q. Do not use either assertion. The following exact repair preserves the coefficient in (C),(D).
+
+The actual free cutoff-coordinate gauge letter in the stop model is F_nat,t=t_t^-1 (linearized link curl). Short(3)–(5), the flat step (13) and covariance composition (15)–(16) use the same common comparison covariance with inverse coupling β_q, hence its normalization factor is Ŝ_{t|q}=t_t√β_q, not one. If F_can is the canonical free curvature with usual component gauge potential covariance δ/(4π²r²), the normalized color metric of Short(4) gives
+
+    (√β_q t_t) F_nat,t = F^0_native = 2 F_can,
+    F_can=(√β_q t_t/2) F_nat,t .
+
+Equivalently the actual t_t-scaled free slot has variance 4/(β_q t_t²) times the canonical one. This is a linear normalization, not a dynamical limit. The unit action model has coefficient (t_t²/8)Σ_{μ<ν,a}(F_nat,t)^2 in native metric. Multiplying by β_q and expressing the same slot via F_can gives EXACT
+
+    β_q (t_t²/8) Σ_ind F_nat,t² = (1/2)Σ_ind F_can²
+                                 = (1/4)Σ_{μν,a} F_can². (E)
+
+No factor has been replaced by a limit. In particular β_q t_t² is O(S_t²) and may diverge, but is covered by p_t in the coefficient norm of the stop model; it cancels against the free covariance factors in (E). The actual scalar β'_t/β'_N→1 remains a separate, valid source normalization by Trace(18),(19). Retaining the actual β_s inside the comparison covariance introduces the same already estimated relative drift O(K/x_q) at leading order; this is not a new NLO statement.
+
+The weak cutoff threshold is t_q=x_q^-1/2 S_q=x_q^-1/2+o(1), with log S_q=O((loglog x_q)^2). Uniformly for |s−q|≤3K, K=(log x_q)^u, u<1, p_s≤p_q^C and S_s≤p_q^C; hence log(p_q^{CK} S_q) = O(K (loglog x_q)^2)=o(log x_q). Every window comparison error p_q^{CK} t_q (including extra stop coefficient β_q t_t²≤p_q^C and finite model factors) tends to zero as x_q^-1/2+o(1). Nonlinear unit model remainder O(p_t t_t) after dividing its t_t² coefficient has the same smallness when multiplied by β_q t_t². The first-tangent high-tail error (A) is still propagated only by the distinguished-price fixed-degree difference lemma and is NOT multiplied by this rough window factor. Thus neither the high-tail proof nor the fixed-box terminal division changes; the quantitative window error uses the true threshold with its subpower factor.
+
+Finally the linear signed density identity used in (D) is Trace Theorem1(30) for a separated physical word W, not (34), its two-price autocorrelation corollary. The nested disjoint physical charge-shell word Y is an admitted fixed finite separated word, so (30) applies. With (E), multiplying θ=(3/π²)P by g_q^-2=β_q/4 yields exactly 3/(16π²) times the canonical free scalar gauge top in the mixed ratio. The signed benchmark and subsequent real quotient argument survive this repair. All conclusions remain conditional on independent acceptance of the actual trace primitive/localization supplier.
