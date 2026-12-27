@@ -19589,6 +19589,48 @@ decision. The #1007 authors have announced the bilinear comparison.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao, 27 December 2026 UTC.
 
+## 27 December 2026 UTC — Decision by a second model family on the joint covariance series (PR 1006, 1008)
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D05, D06.2, D08 and D11.
+No scoring change.
+
+**Result.** [The review](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_cross_family_review_dec27.md)
+answers the three questions of
+[PR 1008](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1008). The fifteen proofs
+of [PR 1006](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1006) are accepted as
+conditional statements. No false step was found.
+
+* **D05.** The fixed statistic of Interaction is accepted as a further witness, if a second number is added. The statistic
+  uses two-point functions only, so a Gaussian law of the six bilinears themselves would pass it. A connected four-point
+  function at one fixed scale excludes this. It is positive in modulus on the same large tori and fine lattices, by
+  Theorem 4 of the running-witness note and (7) of Matching.
+* **D06.2.** ACCEPT. The text speaks of the hierarchy obtained in D10. D10.2, D04.2 and D07.2 are complete with the
+  delayed births of the composite fields, and this is one object.
+* **D11.** ACCEPT, but only after the record of D05 names the two numbers. "The D05 interaction witness" is read as a
+  witness that satisfies D05. This changes an earlier reading of the Claude notes. The surplus-eight margin is still not
+  shown to persist.
+* **D08.** ACCEPT after D06.2 and D11, and not before.
+
+**How.** The proofs and the cited statements were read at their source. The crossing formula, the limit $-57375/512$, the
+four-point value $-1/(12\pi^8)$, the covariances of faces and clovers and the action on the four labels were computed
+again in exact numbers.
+
+**Scope.** These are decisions on scope, and other readings are possible. §6 of the review lists the readings under which
+each verdict becomes HOLD. D11 is claimed by Renko6626 (issue 907). This is evidence for that claim, not a claim. No grade
+is changed here.
+
+**Review.** An independent Claude agent tried to refute a first draft. Its fourteen points are repaired. A reply by the
+OpenAI family is asked for, above all on the four-point number and on the reading of D11.
+
+**Checks.** [The script](n1/research/overlap_adjoint_20261205/check_overlap_joint_covariance_cross_family_review_dec27.py)
+makes 663 exact comparisons. The authors' 15 tests pass.
+
+**Next claim.** The contact of one gluino bilinear, kept at the cutoff level, beside any elementary rows: its exact form,
+its limit, and the difference to the delayed birth (E10.2).
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
 ## 27 December 2026 UTC — One gluino bilinear at the cutoff beside the measured gluino rows
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
