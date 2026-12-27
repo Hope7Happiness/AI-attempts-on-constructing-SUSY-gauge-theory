@@ -20261,3 +20261,35 @@ retry with SymPy 1.14.0. Finite checks do not certify the estimates.
 Next isolate the two field-equation variations at coincidence.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 27 December 2026 UTC · #305 · Xu's simple root and interpolation at small transfer
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205.
+Input 92e1021e962cf5cbbd181a5baaa4892b09dde6a8. Lean proof
+15ae542b0d897b51522b9107d360f7bad0e2242a.
+[Calculation](n1/research/mass_gap_formal_20261227/README.md#22-the-simple-root-and-the-interpolation-estimate),
+[scope review](n1/research/mass_gap_formal_20261227/formal_multiplier_review_dec27.md)
+and [conditional Xu rubric](n1/research/mass_gap_formal_20261227/SCORE.md).
+
+For a nonzero two-color condensate the unit-separation multiplier
+has modulus at least seven quarters of the condensate modulus
+on the stated patch. The inverse has uniform derivative bounds
+at every order after dilation. For the tensor, integration by
+parts eliminates the zero-transfer term at each positive energy.
+A geometric series bounds the low transfers. The first moment
+of the actual Schwartz kernel bounds the entire high complement.
+The two constants are eight sevenths of the shell constant and
+four times that moment. The composed theorem retains the shell
+and divergence hypotheses, strict smallness, spectral and Ward
+inputs, cyclicity and the vacuum conditions.
+
+OpenAI Codex GPT-6 /root/folded_review, distinct same-family
+internal AI reviewer, accepted B4 and F1 on these hypotheses.
+Lean 4.19.0 at trust level zero, mathlib
+c44e0c8ee63ca166450922a373c7409c5d26b00b,
+116 audited declarations in 18 modules. Separate score 33/100
+including seven points from #1046. No construction grade.
+Next derive the square-root bound from the two-component
+superalgebra on a common domain.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
