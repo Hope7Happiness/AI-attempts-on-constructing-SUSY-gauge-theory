@@ -27,3 +27,4 @@ import XuGap.KinematicGap
 import XuGap.PhysicalEvenFamily
 import XuGap.GapFromCircles
 import XuGap.LocalRadial
+import XuGap.DottedPoints

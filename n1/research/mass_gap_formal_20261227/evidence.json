@@ -729,7 +729,22 @@
     "XuGap.LocalEvenFamily": "d8ec65171b5860b682f3319b52070cb13b6c1473",
     "XuGap.RadialRead": "3a20362b1de195cbfcedb8ec2f5c07ce6dacf6cc",
     "XuGap.LocalEndpoint": "06b1211795e8c9c954c94fbae6c153073ce76f0e",
-    "XuGap.LocalRadial": "4820a5a76906fb3c6d93dd5cb8c58c7f0ed5ed65"
+    "XuGap.LocalRadial": "4820a5a76906fb3c6d93dd5cb8c58c7f0ed5ed65",
+    "XuGap.FilterActions": "4140a67b3634715d9111906bcf8534991af31964",
+    "XuGap.BoostReframe": "1e09731aad5b213f1b660ce6d71c6ec64f72e043",
+    "XuGap.EvenReframe": "e3820ae9862c8bcf4df3a2e8aa540492bc4df04d",
+    "XuGap.RadialAxes": "405fabe5a2974b16a2af15319b141bec0c2ca44c",
+    "XuGap.MotionFilter": "45fe9c425c9ceef126ab5bc264a4a6c108efe26a",
+    "XuGap.GradientFilter": "53f8e8968a0d8f05fe1e4df26d4ecf1ac6f64e8f",
+    "XuGap.PairMeasure": "22f7698aed0749629048e8d56d83d506cddf9b18",
+    "XuGap.PhysicalPair": "54ff060d2ba4f7fb6ed44981f80fa104266c295a",
+    "XuGap.UnitMeasure": "e4f3cd4fcdaef383a89af3f1691e8ed81d1eea59",
+    "XuGap.UnfilteredCircle": "08a58078d18114fe73ea30c1679a1e2af9778ca8",
+    "XuGap.RayToCircle": "1fd9b492d210f1ad994cdb897527444ddbebb7e8",
+    "XuGap.WeylCircles": "361548413c6a3430fdc4cd37ba137102f1151d79",
+    "XuGap.HighPointSpan": "df22ea8f1e12b19a8f9da14446eff2f13deb0ff2",
+    "XuGap.SpinPointField": "7cfd2fbbb13c8da32db2b4756d3f9871b3567801",
+    "XuGap.DottedPoints": "c0fabbbb954c93a29f1415e942cc426fd3352473"
   },
   "evidence": {
     "A3": [
