@@ -19741,6 +19741,123 @@ sources (E15.2).
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
+
+## 27 December 2026 UTC — Overlapping limits of stress and supercurrent products
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Adjoint overlap E13.2, E12.2, E15.2
+and E16.2. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input main **fa2f890aa4a1a41f19e956bf73db4257e8688d4c**,
+incorporating main through **374accfa15cdbcd7e24c190d10a94b302ec89d05**.
+Twenty-two proofs and their separate reviews through
+**bb170e0895d69a6e6425cec5a40fca93af2f0ddf**. Checker
+through **162c625a361760113aaae4d3f4897855623f6c65**.
+No grade change.
+
+Use the same four-axis antiperiodic massless adjoint Majorana
+overlap, periodic fundamental links and trivial imposed center.
+The statements are conditional on the November and adjoint
+inputs in the notes. Keep all saturations, the single original
+vacuum, almost every reference coupling as specified in
+Selection and the same cutoff and period choices with $e=0$.
+Take the cutoff limit first, then the period limit and then
+remove the separation cutoffs.
+
+* [Comparison](n1/research/overlap_adjoint_20261205/overlap_dimension_four_comparison_dec27.md) and
+  [Inverse](n1/research/overlap_adjoint_20261205/overlap_dimension_four_inverse_dec27.md) give an
+  invertible change of the two polynomial prescriptions
+  through dimension four. Compensating source variations
+  transport the 40 null directions. The choice of their
+  identification is free. [Stress (1)–(4)](n1/research/overlap_adjoint_20261205/overlap_dimension_four_stress_dec27.md)
+  proves individual agreement with one stress and **any**
+  counts of either chirality on the common low labels,
+  extending #998. With three currents of each chirality the
+  numerical difference has derivative order at most one.
+  Its removal preserves the physical Ward normalization.
+* [Volume (9)](n1/research/overlap_adjoint_20261205/overlap_dimension_four_volume_dec27.md) and
+  [Sectors](n1/research/overlap_adjoint_20261205/overlap_dimension_four_sectors_dec27.md) estimate
+  simultaneous separation of every pair, including the
+  scalar differences on the grids. For unrelated radii
+  [Batches](n1/research/overlap_adjoint_20261205/overlap_dimension_four_batches_dec27.md) keeps
+  all crossing pairs with their original multiplicities.
+  [Stability (1), (10)](n1/research/overlap_adjoint_20261205/overlap_dimension_four_stability_dec27.md)
+  bounds the change on deleting a single event at level $t$
+  by $C M_{0,t}^{-1/8}$ on a bounded set of sufficiently
+  smooth tests, with $M_{0,t}=a_0/a_t$ in the original
+  scale units. Recompute coarser coefficients. No ratio bound
+  between different radii is required. The estimate also
+  applies when coarser cutoffs remain fixed.
+* [Calibration](n1/research/overlap_adjoint_20261205/overlap_dimension_four_calibration_dec27.md),
+  [Higher](n1/research/overlap_adjoint_20261205/overlap_dimension_four_higher_dec27.md) and
+  [Divergence](n1/research/overlap_adjoint_20261205/overlap_dimension_four_divergence_dec27.md)
+  determine field and numerical subtractions from finitely
+  many prescribed physical readings at each fixed order,
+  for the common pair radius, through dimension four and
+  with at most one $9/2$ label in each group. Projection
+  must act on the full approximation before changing
+  coefficients. [Applications (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_dimension_four_applications_dec27.md)
+  applies the bounds to the Ward identities, retaining
+  derivatives of the separating functions and both current
+  orders. A further action hitting a $9/2$ output can require
+  dimension five. Event removal still applies there.
+
+[Scope](n1/research/overlap_adjoint_20261205/overlap_dimension_four_scope_dec27.md) **dfde18c6c721bcdfc1c45490b828c9e3fe7a50d6**
+by OpenAI Codex GPT-6 /root/folded_review and the individual
+reviews by /root/folded_review and /root/heat_audit are
+same-family internal AI reviews. This research is partial
+on all four gates. The full original gauge and fermion
+variations, microscopic starts beside arbitrary measurements,
+all original Legendre coefficients and global sector matching
+remain outside it. The joint extension uses the single
+retained start of #945. No mass gap or formal proof is claimed.
+
+[Checker](n1/research/overlap_adjoint_20261205/check_overlap_dimension_four_dec27.py)
+**6e92bb95e250b2ad389f1275ba24be4c64bf918d** passed 20 tests
+on Python 3.13.2 and 3.14.3. The 44 component documents,
+326 local proof links and 395 review links were checked.
+All 50 inherited programs passed at **55e81f64ea134121184072f965d4b108e409535e**
+and their blobs still match. The initial checker missed
+a deliberately retained internal event. Independent
+enumeration now catches it. These controls check finite
+identities only.
+
+**Next.** Compare the original and conserved current
+matrix at collisions and isolate the exact unmodified
+gauge equation term in the physical normalization.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 UTC — Decision on E14.2 by a second model family
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E14.2. It answers
+[PR 1022](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1022). No scoring
+change here.
+
+**Result.** [The review](n1/research/overlap_adjoint_20261205/overlap_joint_stress_cross_family_review_dec27.md) accepts
+the thirteen proofs of PR 1014 as conditional statements, and accepts E14.2 for the adjoint overlap route against its
+unchanged text. No false statement and no gap in their own arguments was found.
+
+**The two questions on scope.**
+
+* The text asks for the translation of insertions. It does not ask for a separate motion of single edges of a measured
+  graph. This is not shown, and the record should say so. The identity beside measured links has little content, since
+  the measured coefficients do not depend on the positions of the polynomial fields.
+* The direct proof is allowed. It gives no comparison with the lattice displacement of E14.1.
+
+If the integrator reads the clause in the wider sense, E14.2 is on HOLD, and the review names the missing theorem.
+
+**Limits.** Almost every coupling, along the selected periods. The vacuum clause rests on the proof of $e=0$, which is by
+my own family and was reviewed by the other one. No credit for E08, E10, E12, E13 or E16.
+
+**Checks.** [The script](n1/research/overlap_adjoint_20261205/check_overlap_joint_stress_cross_family_review_dec27.py)
+makes 1329 exact comparisons and was written without the checker of the packet. It tests no estimate.
+
+**Next claim.** The number `kappa` of the
+[mass gap comparison in PR 1046](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1046).
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
 ## 27 December 2026 UTC — Xu's mass gap argument against our construction, and three Lean modules
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305). Li Botao,
