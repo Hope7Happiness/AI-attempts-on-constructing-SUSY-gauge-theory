@@ -1,0 +1,107 @@
+"""Check frozen algebra evidence, optionally replay all computations."""
+import argparse
+import ast
+from hashlib import sha1, sha256
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+
+HERE = Path(__file__).resolve().parent
+if not __debug__:
+    raise RuntimeError("assertions required")
+
+
+def read(name):
+    return (HERE/name).read_text().splitlines()
+
+
+def inputs():
+    t = (HERE.parent/"reduced_differential_20261228"/"First.md").read_bytes()
+    assert sha1(b"blob "+str(len(t)).encode()+b"\0"+t).hexdigest() == (
+        "7e2782608c928f42c08c2967ecef9a8501b63f94")
+    checked = set()
+    for line in read("FILES.sha256"):
+        digest, name = line.split("  ")
+        assert Path(name).name == name and name not in checked
+        assert sha256((HERE/name).read_bytes()).hexdigest() == digest, name
+        checked.add(name)
+    assert len(checked) == 36
+    runs = [row.split("\t") for row in read("runs.tsv")[1:]]
+    assert len(runs) == len({r[2] for r in runs}) == 15
+    assert {p for p in checked if p.endswith(".txt")} == {r[2] for r in runs}
+    assert {p for p in checked if p.endswith(".py")} == {r[0] for r in runs} | {"check.py"}
+    print("First pin, 36 file digests, 15 source/output assignments OK")
+    return runs
+
+
+def test(runs):
+    a = read("ray_count.txt")
+    counts = [tuple(map(int,r.split()[7:10])) for r in a[:3]]
+    assert counts == [(14288,2247,58), (30340,1485,0), (14171,46,0)]
+    for i, expected in [(0,[9,6,3,1,1]),(2,[37,24,11,3,1])]:
+        assert ast.literal_eval(read("ray_colors.txt")[i].split("kernel ")[1]) == expected
+    v = read("ray_ten_one.txt")
+    assert sum(int(w.split()[-1]) for w in v if w.startswith("column ")) == 1485
+    assert sorted(int(w.split()[1]) for w in v if w.startswith("remove ")) == [
+        i for i in range(32) if i not in (9,10,11,15)]
+    assert [int(w.split("needed ")[1].split()[0]) for w in v
+            if w.startswith("block ")] == [15,11,11,9,10]
+    assert v[-1] == "PASS conditional on the three local odd-spin tests"
+    packed = read("ray_local_packed.txt")
+    sparse = [row for p,_,f in runs if p=="ray_local_spin.py" for row in read(f)]
+    assert packed[0]=="lane control PASS" and len(packed)==9
+    assert sorted(packed[1:]) == sorted(sparse)
+    for row in sparse:
+        x,y,r,w,n,_,i,j,_,g = row.split()[5:]
+        assert int(n)==int(i)+int(j) and r=="6" and g=="0"
+        assert "|"+"|".join([x+","+y,w,n,i,j])+"|" in read("TEN-ONE.md")
+    upper = 2247-1971-58
+    w = read("wedge.txt")
+    assert w[0]=="wedge characteristic 65521"
+    assert w[1].endswith("read 376 pivots 58") and w[3].endswith("read 10451 pivots 1971")
+    assert w[-3:]==["joint rational inverses 4952",f"cohomology upper {upper}","PASS"]
+    for p in (1009,1013):
+        lines = read(f"ray_certificate-{p}.txt")
+        assert lines[2]=="length 11 domain 58 lower 58 kernel upper 0"
+        assert lines[5:]==["length 10 domain 2247 lower 1971 kernel upper 276",
+                          f"central upper {upper}"]
+        assert read(f"ray_axis_cert-{p}.txt")==[
+            f"prime {p} axis 14 14 10 monomials 358 samples 218 rank {upper}"]
+    assert read("ray_axis.txt")[:2]==["xy,r 14 14 10 axis 358",f"products lower {upper}"]
+    spin = read("spin.txt")
+    m = []
+    for j,line in enumerate(spin[:9]):
+        degree,dim,lower,products,rank,copies = map(int,line.split()[1::2])
+        assert degree==j and copies==rank-lower and rank<=dim
+        assert "|"+line.split()[1]+"|"+"|".join(line.split()[3::2])+"|" in read("Character.md")
+        m.append(copies)
+    assert m==[11,32,41,46,38,27,15,6,2] and sum(m)==upper
+    assert sum(v*(2*j+1) for j,v in enumerate(m))==1592
+    two = read("minimum.txt")
+    assert two[2].endswith(" 288") and two[-1]=="PASS"
+    assert [int(r.split()[-1]) for r in two if r.startswith("after")] == [46,30,14,4,2,1]
+    print("length 10 central",upper+1,"singlets",m[0],"total",1592+5)
+    print("length 11 zero, local checks OK")
+
+
+def replay(runs):
+    for script,args,out in runs:
+        cmd = [sys.executable,"-I","-B","-W","error",script]
+        if args!="-":
+            cmd.extend(args.split())
+        env = dict(os.environ,OPENBLAS_NUM_THREADS="1",OMP_NUM_THREADS="1",MKL_NUM_THREADS="1")
+        result = subprocess.run(cmd, cwd=HERE, env=env, check=True, capture_output=True)
+        assert not result.stderr and result.stdout==(HERE/out).read_bytes(), out
+        print(out,"reproduced",flush=True)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--replay",action="store_true")
+    args = parser.parse_args()
+    records = inputs()
+    test(records)
+    if args.replay:
+        replay(records)
