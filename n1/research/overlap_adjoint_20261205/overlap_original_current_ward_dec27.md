@@ -309,10 +309,20 @@ the vacuum choice there, the result on
 currents and bilinears is Applications (1),
 including its one-, two- and three-label
 incident terms. In particular use Pair (1)
-for the mixed pair. The coefficient of the
-stress tensor is $a$ in its spin contraction,
-and those of the improvements inside the
-same parenthesis are $1/2$ and $\varsigma/4$.
+for the mixed pair in field order $\bar J J$.
+The overall coefficients in its two spin
+contractions are $a$ on diverging $\bar J$
+and $-a$ on diverging $J$. The additions to
+the stress tensor inside the two parentheses
+are respectively the following combinations
+of the identically conserved derivatives of
+the neutral bilinear in Applications (2),
+with orientation $\varsigma$,
+$$
+   \tfrac12\mathcal C^1+\tfrac{\varsigma}4\mathcal C^3,
+   \qquad
+   -\tfrac12\mathcal C^1+\tfrac{\varsigma}4\mathcal C^3 .
+$$
 The derivative coefficients obey Pair (2).
 The equal chirality flux is an improvement.
 There is no additional gauge or surface term
@@ -350,8 +360,12 @@ the ordered incident conventions of Block
 when converting the measurement slots.
 Use the six readings on the actual projected
 rows. Readings (4) and Prescription (1)
-give identical limits for this and (2)
-with the same completed pair. The estimate
+give identical limits for the two **whole**
+corrected pairs in that same product.
+Subtracting cancels the raw product, so
+the two incident corrections differ by
+a term tending to zero. Neither correction
+needs a separate limit. The estimate
 of Readings is on bounded smooth profiles
 at fixed period, so also applies to $p$.
 In a change by a bilinear include the
