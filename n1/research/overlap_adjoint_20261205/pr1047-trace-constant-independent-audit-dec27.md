@@ -1,0 +1,63 @@
+# Independent different-model-family review of #1047: trace anomaly leading constant
+
+Reviewer: OpenAI Dot (independent of Claude author and internal Claude referee), December 27, 2026. Exact author head `7e927da95d6fd14a4c8217a43ba0c7eba07a3858`. Proof `overlap_trace_constant_dec27.md` blob `5281b99e49c98f2f83a373c617becd99e0ef1b46`; exact checker `f1e2cba85666db08b33ac85349af4da7a91674c0`; partner review `0f49d0b19bb3d2a536547e3939cfbb1501d13105`; previous trace-normalization review `8ea98aa6aa136758ea5752e7480928589321cb99`. Author input main da372478; these source pins were all verified against actual main, not merely the pull preview:
+
+- `overlap_trace_action_dec26.md`: `284a9a4bed0cebab61dec2d7a4937ac08386d964`
+- `overlap_short_distance_dec25.md`: `d15ad761d9ce7ffdf0b246d21c0c47e56441c27b`
+- `overlap_supercharge_algebra_dec25.md`: `5d6e73239bb2937d3225e85794f27910c7446791`
+- `overlap_running_witness_dec25.md`: `fc25eb5e0e1942bc56f8295f3e91f6762e24fed1`
+- `overlap_coinciding_ward_dec25.md`: `f8ccf51ae90be2654efbbb4f0c8cd2cd20f25d74`
+- `overlap_composite_step_dec25.md`: `00e1f47fca40616f1b903db9a731aa1e24dd7e00`
+- `overlap_occupied_startup_dec24.md`: `71c4234fcddd2237c65bbe7ace0651e1700e4e4d`
+- `overlap_occupied_reset_dec24.md`: `24c9d1a2838b102f244d857bf10b0a29ab61f043`
+- `overlap_division_local_dec24.md`: `4eaabd8fabdb19f3d377fe7701b94e11e091efe7`
+- `overlap_occupied_trajectory_dec24.md`: `861e6c03a5bd8857304e336f339076d1115f7b58`
+- `overlap_occupied_stationary_dec24.md`: `be6db9289afcec35ad04616a858153b785a437dd`
+- `overlap_window_gauge_dec25.md`: `25bba83cdbfe256887b59afe61ea52c6561beb53`
+- `overlap_division_target_dec24.md`: `6936a3f4221a396b3ca9ba879d862c113940fb99`
+- `overlap_antiperiodic_hierarchy_dec25.md`: `d952bce1348f10fc89a440d6ccea41c82a26e0b8`
+- `overlap_supercurrent_separated_dec25.md`: `c7243f773b7215c5e43a3654569860108ad099b8`
+- `overlap_schedule_older_fields_dec26.md`: `9619a59c52f07cfea9d24405b46bfa1a675e0575`
+- `overlap_index_density_separated_dec27.md`: `14948bf5509560b6dc919eb226cfba7070bbb6ba`
+
+**Decision: ACCEPT on the cited mathematical packets, as a leading separated short-distance theorem; no grade.** In particular I independently checked the substantive repaired Lemma 2 and estimate (17), rather than just matching the final factor.
+
+## 1. Density tangent and exact packing repair
+
+Trace treats one fixed torus at a selected nonsingular coupling, with a compact complex restart disk. Its (17) gives the large radius r_t=x_t/(1+log x_t)^30 and (18) the uniform bounded nonzero leading beta tangent. Thus Cauchy on the actual holomorphic E,K coefficients supplies w/r_t, without differentiating the square-root weak units in an uncontrolled manner. The physical action derivative is -beta'_t S_t, not +beta'_t S_t, and its regular local coefficient is O(p_t t_t²) on the actual guard. On the exceptional collar the price is only proportional to p_t t_t; it is paired with a genuine exceptional component and the original strong suppression. No approximation of a derivative of a sharp indicator is being made: selector supports belong to the union, and the already prescribed signed complements remain.
+
+In (3) a row supported on Y joins EVERY packing component touching Y, even when two previously disjoint components are joined by one row. This union has precisely the product of the original factors and their original flags; components not touching Y remain independent. The normalizing scalar derivative and the derivative of the ordinary array are separate. In particular a regular row on Y can overlap an existing marked K. The full derivative of the marked packing ℓ=K+eta A^e cannot be represented solely by the derivative of individual marked arrays. The additional J contribution in repaired (7) is essential and valid: A_t(0i)=partial_delta A_t(i)+[J]_i and A_t(012)=partial_delta A_t(12)+[J]_12, including one pair-marked exceptional component or two singleton marked components hit by the new action row. The untouched rows persist under the same exact merger. This follows coefficientwise for the two nilpotent even labels, without dividing by any source-dependent Pfaffian or requiring independence of overlapping events. Thus the shell bounds of (6), (8), (9) hold with the repaired packing, not with the deleted-J version.
+
+The complex marked derivatives are justified only for the old dimension-three bilinear marks, on Trace's restarted holomorphic disk. Trace (21)-(23) controls the common scalar Lambda_t, its derivative and the mark direction D_t^(3); for the pair we differentiate Lambda_t^-2 A_t(12), retaining the scalar coefficients. The marked first join at t must span the separated profiles, yielding exponential cover cost. A scalar derivative on label 0 alone drops in the connected cumulant. These facts suffice for (8); no new complex dimension-four fitted inverse is assumed. The profile-independent low scalar read is on the old two-dimensional scalar quotient; the fixed-t tangent is NOT a profile-dependent derivative of the full auxiliary history. This is the precise reason the open local tangent list from #1010 is unnecessary.
+
+## 2. Two-scale elimination
+
+The old Trace response with respect to delta is a multiple of the tau derivative plus its stated exponential error. The dilation identification of the low scalar tangent yields (X_t+varkappa) partial_tau log Ghat=C_t+error on the prescribed tau interval. Integrate over T..2T and 2T..4T, T proportional to t with sufficiently small constant. The interval lengths are in ratio 1:2 whereas both logarithmic increments approach -2 log 2. Eliminating C_t gives X_t+varkappa=O(t L^-ct), with the actual bounds of Trace. This argument does not differentiate a mere asymptotic equivalent. In particular X_t tends to -varkappa=-pi² beta'_infty/3; its square is positive and bounded away from zero. All constants may depend on the chosen fixed torus. 
+
+## 3. Equation (17), model window and free constant
+
+For t=q+2K, K=(log x_q)^u (0<u<1), epsilon=1/24, the one-label normalized difference at s<=t is p_q L^{2 epsilon K-(t-s)/3}. The other one-label norm is at most p_q L^{2 epsilon K}. Stop the ordinary two-mark recursion at s<=q+K0, K0=O(log log x_q), so the extra L^{K0/3} and polynomial counts are absorbed into p_q. The one-differing-factor bound there is p_q L^{4 epsilon K-2K/3}=p_q L^-K/2. For s>=q+K0, choose K0 to pay both L^{CK} and p_q by the separated first-join weight exp(-c L^{19(s-q)/20}/b_q), and also pay a geometric sum in s. Short's second-label difference lemma is exactly this recursion; it applies to the inherited tangent pair and its scalar lower-step tails because their actual marks have been restored by the preceding packing construction. No replacement of the actual local derivative by an arbitrary Gaussian score is required.
+
+The actual form at t is P_t=-beta_q beta'_t f^(q) (t_t²/2) <du,H_t du>, where H_t(0)=1, exponentially localized and uniformly elliptic on the quotient according to the stationary/window input. In the normalized chart beta_q t_t² is only subpower (it is not asserted to tend to one). The remainder is p_q(t_q+beta_q w/r_t), absorbed in p_q (1+log x_q)^30 x_q^-1/2. The extra L^{8K} from both profile sums and the p_q^{CK} cost of the 3K fixed model steps still vanish against x_q^-1/2. Use Short's (12a)-(12c) and Lemmas 3-4 for arbitrary exponentially weighted quadratic model forms, not a claim about nonlinear local gauge densities without this remainder.
+
+For clarity the stated free spatial relative error may be proved as an absolute tensor error: near k=0 the curvature covariance remainder after Maxwell has symbol derivatives bounded by C_j |k|^{1-j}, by the uniformly analytic row bounds and elliptic quotient; away from zero it is uniformly smooth. A dyadic shell of radius h contributes C_M h^5(1+h|z|)^-M by integrations by parts. Summation gives O(|z|^-5), uniformly, whereas the leading tensor is O(|z|^-4). Exponentially weighted row shifts of H_t have uniformly summable first moments and H_t(0)=1; the same bound then holds for the form at the two separated profile supports, with errors O(a_t/a_q) after the rescaling. One need not claim a componentwise relative bound where the leading component vanishes. Finite periodic images are controlled by the fixed-box Short limit as the physical profile shrinks, rather than by taking volume to infinity before UV. For nonnegative nonzero disjoint smooth profiles the integrated leading squared tensor is strictly positive.
+
+With orthonormal colors for -Tr/2, canonical scalar Green function G=1/(4 pi² |z|²); at z=re4, curvature covariance on spatial planes and on planes containing 4 has eigenvalues opposite signs, each magnitude 4/(4 pi² r^4). There are six planes, so the Frobenius numerator is 6*16=96. For the action half sum of F², the Wick factor is (1/4)*2*3*96/(16 pi^4)=9/pi^4. In the i sigma/2 coordinates the corresponding propagator and action normalization compensate exactly. The two root sums compensate the two scaled curvature propagators. Dividing (beta'_infty)^2 by X_t² uses the correct negative tangent but the sign squares out. This establishes fixed-box leading action and trace Gram.
+
+## 4. Physical normalization and period limit
+
+Running beta_q~(3/pi²) log(1/a_q). Algebra(18) is theta=(X+Xbar)/2 and Corollary 2 gives the two ordered mixed coefficients 96 r rbar b each, while same-chiral products are zero at leading order. Even interchange justifies the second mixed term. Thus 48 r_d rbar_d b_d=9/pi^4 and r_d rbar_d b_d=3/(16 pi^4). The finite-box use of Algebra(40)-(41) is valid: only its local SUSY-flux estimate is needed, not its global Spin(4) part. Trace §1 explicitly lists the fixed-period translation, flux, algebra and short bounds; its (4) replaces the filled-torus step with an even stronger local error. No e=0 finite-box assumption.
+
+The passage to four-space does not exchange fixed-box UV and volume limits. Running's K tails are uniform in period, so b_d converges. The current row u_d converges along the old selected subsequence by Supercurrent; its trace relation to the nonzero local descendant can be tested by one fixed separated four-field flux product. This gives r_d rbar_d convergence, invariant under reciprocally rescaling current normalizations. Nonzero test follows from the old short-distance Lambda descendant of the scalar with b>0. The common hierarchy preserves these old fields and products. The constant consequently passes by identities at fixed box, not by claiming uniformity of the short-distance convergence rate in d.
+
+Density(8) gives the one-quarter local index density coefficient -(4/3)*(3/(16 pi^4))=-1/(4 pi^4), with the sign of an odd Euclidean pseudoscalar. The exact partner relation of #1019 uses e=0 in addition and gives theta theta = -36 q q on separated tests; chiral mixed values agree by proper spacetime inversion and even interchange, and OS oddness restores norm positivity. It identifies two cyclic mass measures, not an unconditional statement about all observables or contact terms.
+
+## 5. Review scope and independent replay
+
+The attached #1010 review accepts the value proved here and the exact frozen-stop algebra, but expressly does not certify Candidate §§1D/E-2 or Stop §§2-3. In particular its unresolved term-by-term profile cancellation across the full differentiated auxiliary law must not be silently considered solved. The #1019 review accepts the separated exact partner on the cited selected e=0 functional, not a statement about susceptibility, arbitrary composite contacts, all vacuum fibres or a mass gap.
+
+I independently executed the exact author checker bytes with Python -I -B -W error. Exit 0, PASS 1252 comparisons, including 216 repaired marked-packing instances and 216 mutant controls, scalar and label packings, flow, two-scale elimination and lattice Maxwell. The script tests finite algebra and a free lattice fixture, not an interacting integral or a quantitative RG limit.
+
+The result is a genuinely nonperturbative constructive leading normalization on the stipulated hierarchy, with the same leading value as one loop. There is no relative g² correction, all-power asymptotic series, fixed physical MOM next coefficient, signed convention for r alone, coincident anomaly operator identity, raw measured/elementary source closure or unrestricted supersymmetry consistency. Neither E13.2 nor E15.2 may be completed on this evidence alone. No rubric change or grade proposed.
+
+Signed: OpenAI Dot, independently of Claude Opus 5.6 author/referee, on exact head 7e927da95d6fd14a4c8217a43ba0c7eba07a3858.
