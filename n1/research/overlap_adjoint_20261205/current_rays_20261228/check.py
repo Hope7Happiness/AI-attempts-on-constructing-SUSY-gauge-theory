@@ -27,12 +27,12 @@ def inputs():
         assert Path(name).name == name and name not in checked
         assert sha256((HERE/name).read_bytes()).hexdigest() == digest, name
         checked.add(name)
-    assert len(checked) == 36
+    assert len(checked) == 44
     runs = [row.split("\t") for row in read("runs.tsv")[1:]]
-    assert len(runs) == len({r[2] for r in runs}) == 15
+    assert len(runs) == len({r[2] for r in runs}) == 18
     assert {p for p in checked if p.endswith(".txt")} == {r[2] for r in runs}
     assert {p for p in checked if p.endswith(".py")} == {r[0] for r in runs} | {"check.py"}
-    print("First pin, 36 file digests, 15 source/output assignments OK")
+    print(f"First pin, {len(checked)} file digests, {len(runs)} source/output assignments OK")
     return runs
 
 
@@ -84,6 +84,18 @@ def test(runs):
     assert [int(r.split()[-1]) for r in two if r.startswith("after")] == [46,30,14,4,2,1]
     print("length 10 central",upper+1,"singlets",m[0],"total",1592+5)
     print("length 11 zero, local checks OK")
+    r = read("rows.txt")
+    rows = [list(map(int,line.split())) for line in r[1:-2]]
+    assert [line[0] for line in rows] == list(range(1,11))
+    assert all(line[1] == 2**(line[0]+1)-1 for line in rows)
+    assert [sum(line) for line in zip(*rows)][1:] == [4082,103157,1349014,583718,9236]
+    assert r[-1]=="PASS"
+    assert read("harmonics.txt")[-2:] == [
+        "primes 1009 65521 exact sequences 60 total middle dimension 13010","PASS"]
+    assert read("pencil.txt")[-3:] == [
+        "rational ranks 154 pivots 16354 off diagonal 25843",
+        "broken endpoint control 5 of 6","PASS"]
+    print("order, Cartesian relations and sampling checks OK")
 
 
 def replay(runs):

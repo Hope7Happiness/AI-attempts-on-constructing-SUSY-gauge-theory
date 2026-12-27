@@ -43,9 +43,19 @@ The following three runs use the Python standard library alone.
 
 [Exterior](Exterior.md) explains the different joint homotopy on sorted exterior words. Its [output](wedge.txt) agrees on both rank bounds. [Character](Character.md) proves the integer extraction of multiplicities in [spin.txt](spin.txt) and the final projection and test product in [minimum.txt](minimum.txt).
 
+## First possible order at all lengths
+
+The proof in [Minimum](Minimum.md) uses the one-ray result and the general local tests in the first two sections of Neighbors and the first section of Ten plus one. It does not use their ten-current counts. [Pencil](Pencil.md) gives two ways of constructing the products in every degree. The following independent checks require only the Python standard library.
+
+    python3 -I -B -W error rows.py
+    python3 -I -B -W error harmonics.py
+    python3 -I -B -W error pencil.py
+
+[Rows](rows.txt) tests the order on configurations against all competitors at a fixed derivative pair through degree ten. [Harmonics](harmonics.txt) tests the Cartesian relation matrices and the three-factor exchange through spin eight. [Pencil](pencil.txt) checks the sample ranks by integer elimination and the ordered leading terms by full expansion in the two middle layers. It also tests the loss of rank after removal of an endpoint. The bounds for every length use the proofs, independently of these finite ranges.
+
 ## Integrity and replay
 
-[The run list](runs.tsv) records the scripts, arguments and raw standard outputs of fifteen successful single-CPU runs using Python 3.10.12. The dash in the argument field means an empty list. The files are identical to the respective executed source and output bytes. [The manifest](FILES.sha256) contains the SHA-256 digest of every other file in this directory. The local checks test the source pin, manifest, arithmetic summaries and agreement of independent outputs.
+[The run list](runs.tsv) records the scripts, arguments and raw standard outputs of eighteen successful single-CPU runs using Python 3.10.12. The dash in the argument field means an empty list. The files are identical to the respective executed source and output bytes. [The manifest](FILES.sha256) contains the SHA-256 digest of every other file in this directory. The local checks test the source pin, manifest, arithmetic summaries and agreement of independent outputs.
 
     python3 -I -B -W error check.py
 

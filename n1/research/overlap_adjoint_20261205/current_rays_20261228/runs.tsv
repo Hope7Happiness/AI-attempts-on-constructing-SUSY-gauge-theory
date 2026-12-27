@@ -14,3 +14,6 @@ ray_axis.py	-	ray_axis.txt
 wedge.py	-	wedge.txt
 spin.py	-	spin.txt
 minimum.py	-	minimum.txt
+pencil.py	-	pencil.txt
+harmonics.py	-	harmonics.txt
+rows.py	-	rows.txt
