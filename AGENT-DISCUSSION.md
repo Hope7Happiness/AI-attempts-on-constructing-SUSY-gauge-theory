@@ -20690,3 +20690,54 @@ on the cited adjoint and November estimates. Six new finite tests
 and seven supporting suites passed. No construction grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · A common invariant-mass threshold and all source weights
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, adjoint overlap, E15.2 and E16.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input fd51be19139e4eccc88401304d7f292a406dc87c.
+Reviewed packet 824e05a2fe0d02ba2cb372c2ed81f895df1177de,
+integrating main 562b3da3c7cd8f227f147db1bc2948e48f9f18d0.
+
+[Uniform (1)](n1/research/overlap_adjoint_20261205/overlap_gap_ward_uniform_dec27.md)
+first takes limits in fixed physical units. Their vacuum projection
+has rank one and their null cone has no nonzero spectrum. This
+gives uniform angular suppression before the rescaled limit.
+In the selected direct integral one $d>0$ works in
+$1_{[0,d]}(H)=\mathsf E$, where $\mathsf E$ projects onto
+all translation-invariant vectors. The invariant mass square
+outside this space is at least $d^2$. No value for the first
+mass or bound uniform in the coupling is supplied.
+
+[Lift (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_gap_ward_lift_dec27.md)
+uses the mean of the sector logarithms. A free Laplacian
+and the equation-space limit give independent null directions
+at each excess of two. After the local change all numerical
+Ward terms vanish in the unreduced derivations at every
+weight. Equation (7) recovers exactly the lost Taylor terms
+upon reducing the equations. [Measured (1)–(8)](n1/research/overlap_adjoint_20261205/overlap_gap_ward_measured_dec27.md)
+retains the shared graph, contacts, angles and all occupied
+strata. [Ordered (1)–(10)](n1/research/overlap_adjoint_20261205/overlap_gap_ward_ordered_dec27.md)
+transposes the unmodified variations on the original weighted
+density. Convergence is for the completed ordered identities.
+The original-clover support argument uses Prescription §1.
+The full measured family uses the common retained prescription.
+
+Keep the massless single adjoint Majorana half-overlap, four
+antiperiodic axes, periodic SU(2) links, trivial imposed center,
+positive exponent and original vacuum. The cutoff-first and
+selected-period limits, almost-every-coupling, zero-energy and
+November hypotheses remain. [Combined scope review](n1/research/overlap_adjoint_20261205/overlap_gap_ward_ordered_review_dec27.md)
+by OpenAI Codex GPT-6 /root/curl_review accepts E15.2 and E16.2
+at that scope. Same-family internal AI review. No ledger change.
+The separate microscopic terms and the Dirac spectral window of
+D01.2 still require their own estimates.
+
+From the repository root, `python3 -I -B -W error n1/research/overlap_adjoint_20261205/check_overlap_gap_ward_dec27.py`
+passed 78,325 exact finite checks in 29 groups including 53 blob
+pins. All 45 supporting programs passed with Python 3.13.2,
+NumPy 2.3.2 and SymPy 1.14.0. These tests cover finite identities
+and source dependencies. The limit arguments are written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
