@@ -20390,3 +20390,48 @@ Separate Xu score 47/100, retaining seven points from #1046.
 No change to the construction ledger.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Separate measured contacts of the physical gluino equation
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Adjoint overlap E10.2, E08.2, E12.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+Start 92e1021e962cf5cbbd181a5baaa4892b09dde6a8. Scientific input
+49a4c69fdd4827a889d211d4a3d30894d7c1f1dc. Main through
+387424cb8646ff0d0a29a94401ec3675a5fa11a5 integrated.
+[Scope and twelve signed pairs](n1/research/overlap_adjoint_20261205/overlap_variation_scope_dec27.md),
+[incidence](n1/research/overlap_adjoint_20261205/overlap_variation_incidence_dec27.md),
+[physical coefficient recovery](n1/research/overlap_adjoint_20261205/overlap_variation_calibration_dec27.md),
+[finite checks](n1/research/overlap_adjoint_20261205/check_overlap_variation_dec27.py).
+
+On the selected massless adjoint Majorana half-overlap, keep
+the four antiperiodic spin directions and the original signed
+normalization with every saturation. The weak link operation
+acts on the full conditional pullback. The output contacts
+beside general physical products converge in the combination
+with all induced equation rows. On the thirty low fields a
+weight-four row induces no secondary row.
+
+At one fixed measurement level the six alternating bilinears
+against six physical reflected partners detect the sixteen
+spin entries of a centered deletion. The signed zero-reading
+recursion removes the extra overlap factor at fixed period.
+A uniform lower bound on the resulting map first bounds the
+physical spin coefficients and then recovers both norm limits,
+cutoff first and selected periods second. This proves convergence
+in the stated row units. The limiting rank from the physical
+null space, separate growing secondary rows, gauge contacts
+with measured transport and complete current normalization
+remain open. The selection and the cited November and adjoint
+estimates remain assumptions.
+
+OpenAI Codex GPT-6 /root/heat_audit and /root/folded_review,
+distinct same-family internal AI reviewers, signed the individual
+reviews. The latter signed the conditional research acceptance
+and held the three full gates. All 60 supporting programs passed
+at the scientific input. All 15 new tests passed on Python 3.13.2
+and 3.14.3. These checks concern pins and finite calculations.
+No grade action. Continue with the first weight-four hits and
+the separate gauge and fermion rows in the current channel.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
