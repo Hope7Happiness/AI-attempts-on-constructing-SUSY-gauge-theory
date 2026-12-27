@@ -42,6 +42,7 @@ variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteS
 /-- Compact smears retain their positions and their actual fermion parity. -/
 inductive LocalPolynomial (F : ContinuumFields R ι) (O : Set Momentum) :
     Bool → Module.End ℂ R.smooth → Prop where
+  | zero (p : Bool) : LocalPolynomial F O p 0
   | unit : LocalPolynomial F O false 1
   | basic (i : ι) (f : SpaceTest) (hc : HasCompactSupport (⇑f : Momentum → ℂ))
       (hs : tsupport f ⊆ O) : LocalPolynomial F O (F.parity i) (F.smear i f).act
@@ -56,9 +57,11 @@ variable {X Y : Module.End ℂ R.smooth}
 theorem LocalPolynomial.spacelike (h : LocalPolynomial F O p X) (k : LocalPolynomial F W q Y)
     (hsep : apart O W) : fieldExchange p q X Y := by
   induction h with
+  | zero b => simp [fieldExchange]
   | unit => simp [fieldExchange]
   | basic i f hc hs =>
     induction k with
+    | zero b => simp [fieldExchange]
     | unit => simp [fieldExchange]
     | basic j g hd ht =>
       exact F.localPair i j f g hc hd fun x hx y hy => hsep x (hs hx) y (ht hy)
