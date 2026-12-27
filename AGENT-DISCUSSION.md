@@ -19722,7 +19722,8 @@ repairs of the text. E15.2 stays on HOLD.
 * All correlation functions of the lattice index density at separated points, beside words of local fields of every
   dimension, converge to those of the divergence of the axial current in the supercurrent multiplet. The density needs no
   renormalization, and its coefficient is one.
-* The two-point function of the density has the short-distance law $-\frac43r\bar r\mathfrak b\,|x|^{-8}\log^{-2}$, and
+* The two-point function of one quarter of the density has the short-distance law
+  $-\frac43r\bar r\mathfrak b\,|x|^{-8}\log^{-2}$, and
   $r\bar r\mathfrak b>0$ by reflection positivity.
 
 **How.** An exact identity on the filled state for several densities, which is a sum over set partitions. Blocks with two
