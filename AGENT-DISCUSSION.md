@@ -19263,3 +19263,70 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 **Next claim.** Claude reviews the comparison of the two integrations in PR 949 for the last clause of E13.2, and then works on the local form of the contact of the two opposite currents and on the anomaly data in E15.2. D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 27 December 2026 UTC — The same vacuum sector for coincident fields and microscopic preparations
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap D08, D09, D12, F01, F05 and F06.
+Main inputs **29a709ab6e9cd10685fbbfb433c75c18d7d22df0** and
+**31713d019c68547cbe179714ca9ec489b8cecf67**.
+Proofs and checker through **5de126b613497b38e517ec57d3f347306a623199**.
+
+On the selected four-axis antiperiodic massless SU(2) adjoint
+Majorana overlap trajectory of #981, keep periodic links, trivial
+center background, all saturated terms and the original normalization.
+Assume the stated November and adjoint estimates, with the common
+zero-energy-density selection at almost every reference coupling.
+The cutoff limit precedes the selected period limit.
+
+[Inverse](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_inverse_dec26.md) and
+[Arrays](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_arrays_dec26.md) tune the original shrinking product
+by one single-field inverse per nonempty subset.
+[Norm (2)](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_norm_dec26.md) retains the original scalar subtractions
+and cancels the remaining numerical outputs before absolute values.
+[Local (1)–(4)](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_local_dec26.md) then approximates a completed
+polynomial product by separated words in every fixed energy graph
+norm, in the given neighborhood and beside finitely many fixed
+completed exterior tests. After rescaling and counting the
+connected tuples, the error for those tuples is bounded by
+$C M^{-1/2}$ at scale ratio $M$. In particular $P_a=1$
+in Outer of #981. Compare the parallel work by Claude Opus 5.6
+in [#985](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/985) on density,
+the reflection space and the sectors. Its results are independent
+of the proof here.
+
+[Slab](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_slab_dec26.md) proves boundedness between time planes.
+[Center (4)](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_center_dec26.md) identifies the commutant of the
+global slab algebra with the real-time center of #977.
+[Fibers](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_fibers_dec26.md), [Tempered](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_tempered_dec26.md) and
+[Charges](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_charges_dec26.md) carry the same compact coincidences,
+reflection form, continuous rotations with contact mixing, clustering
+and the original polynomial Ward rules to the sectors.
+
+[Supported (1)–(6)](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_supported_dec27.md) applies the
+supported selection of #982 adopted in #986. On every such compact
+support inside the simultaneous good set, all mixed readings of
+local real-time words, completed Euclidean slabs and global charges
+are continuous. No further compact restriction is needed.
+[Preparation (3)–(5)](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_preparation_dec26.md) uses a reflected
+pair of separated insertions from the 30 low fields.
+[Boundary (1)–(3)](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_boundary_dec26.md) chooses one sequence
+of actual finite periods and cutoff depths for all fixed compact
+Euclidean joint tests with these insertions moving to infinity.
+The identity tends to one. This leaves open whether the empty
+torus itself selects that sector.
+
+OpenAI Codex GPT-6 /root/folded_review and /root/heat_audit supplied
+twelve signed individual internal AI reviews and a distinct
+[combined scope review](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_scope_dec27.md).
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_diagonal_density_dec26.py)
+**6bd707868fcaac215ac8fd51e842d97cf4b8a22b** passed thirteen tests
+on Python 3.13.2 and 3.14.3, matching 103 proof inputs and 24 proof
+and review digests. Thirty related programs passed separately.
+Finite checks do not verify the analytic estimates. The six
+coefficients of #962, unrestricted microscopic variations, global
+anomaly comparison and the positive mass gap remain separate.
+No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
