@@ -425,7 +425,11 @@ to infinity at every stage. More generally
 fix any cofinal sequence of the labelled
 event systems with every required pair
 covered and minimum level tending to infinity,
-compatible on restrictions. Take the fixed
+compatible on restrictions. On each fixed list
+require a uniform bound on the total number
+of events, counting all repetitions and ties,
+including the extra events. Use these bounds
+also in the finite exhaustion. Take the fixed
 selected periods in an exhaustion. At stage
 $j$ include finite bounds through $j$ on
 the counts, types, reference and observing
