@@ -20360,3 +20360,33 @@ ledger is unchanged. Continue with the finite parts, weights
 and separated displacement.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — The even primitive at unit separation in Lean
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 0d9f05203b3f9541830535dd9acb488aef6368af, proof
+b6c40a40de645acaf3d8a315d1b5b12132930512.
+[Calculation](n1/research/mass_gap_formal_20261227/README.md#27-unit-separation-with-a-common-finite-part),
+[review](n1/research/mass_gap_formal_20261227/formal_finite_review_dec27.md),
+[conditional rubric](n1/research/mass_gap_formal_20261227/SCORE.md).
+
+Use one linear extension of ordinary limits for the mean, the
+angular tests and the inward integrated identity in Xu §5 and
+Appendix B.3. The angular lift fixes one test for all dotted
+directions. A polynomial in a boost removes the extraneous
+weights of the collision primitive without changing its charge
+image. The two-site formula gives the common linear gradient,
+an even localized primitive of weight two and a higher-spin
+point remainder. The local relation, separated motions, tested
+covariance, common Wilson estimates and field realization
+remain hypotheses. B7 and the full implication remain open.
+
+OpenAI Codex GPT-6 /root/heat_audit, a distinct same-family
+internal AI reviewer, accepted B6 at the pin above. Lean 4.19.0
+and Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b passed
+two clean trust-zero replays, 321 declarations in 53 modules.
+Separate Xu score 47/100, retaining seven points from #1046.
+No change to the construction ledger.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

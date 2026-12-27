@@ -372,6 +372,92 @@ each component. This proof requires the stated smearing, shell,
 Ward, covariance and Wilson data. The angular and radial finite
 parts are a separate step.
 
+### 2.7. Unit separation with a common finite part
+
+Input **0d9f05203b3f9541830535dd9acb488aef6368af**, proof
+**b6c40a40de645acaf3d8a315d1b5b12132930512**.
+[Independent AI review](formal_finite_review_dec27.md), B6.
+Xu §5 and Appendix B.3, lines 884–954 and 1606–1702.
+
+For $t=-\log r$ let $F$ extend the ordinary limit at positive
+infinity on scalar functions. [FinitePart](XuGap/FinitePart.lean)
+constructs such a complex linear extension. Testing against the
+continuous dual gives a unique value on a finite sum of local
+coefficients plus a convergent remainder. Write $A(t)$ for a word
+on the fixed spatial ray and $\mathcal R(t)$ for its remainder
+in the energy-weighted norm. [WilsonWord](XuGap/WilsonWord.lean)
+uses local integrability and the eventual bound
+$\|\mathcal R(t)\|\le C e^{-\delta t}$ with $\delta>0$ to obtain
+$$
+ F\left(\int_0^t A(u)\,du\right)
+ =
+ \sum_{\substack{\ell\\\mathrm{Wilson\ terms}}}
+ F\left(\int_0^t c_\ell(u)\,du\right)\mathcal O_\ell
+      +\int_0^\infty\mathcal R(u)\,du .
+$$
+[WilsonOperations](XuGap/WilsonOperations.lean) passes continuous
+linear actions and locality tests through this value. For the
+radial primitives $V,Z'$ of displacement,
+[RadialDescent](XuGap/RadialDescent.lean) integrates
+$dU_n/dt=-(\partial_n V+qZ')$. The sign of both integrated terms
+in $U_n(1)$ is positive. The endpoint at separation one is $t=0$.
+
+On the finite Euclidean angular expansion let $d$ be the transpose
+of the differential, from the one-form dual to the mean-zero
+scalar dual. Let $\mathrm{ev}(w)$ be evaluation in the latter.
+[AngularLift](XuGap/AngularLift.lean) evaluates any linear functional
+annihilating the image of $d$ on a smooth arc. Its derivative is
+zero, hence its value is constant, and averaging gives zero. Thus
+$$
+   \mathrm{ev}(w)\in\operatorname{ran}d,\qquad
+   d b=\mathrm{ev}(w),\qquad b\in(\ker d)^\perp .
+$$
+The solution $b$ is unique. If a stabilizer and its adjoint both
+intertwine $d$, the stabilizer preserves $(\ker d)^\perp$ and fixes
+$b$. This applies to a complexified boost without assuming it unitary.
+[AngularTests](XuGap/AngularTests.lean) uses the angular equation
+tested before taking the finite part. There is no estimate of a
+differentiated remainder. [AngularMotion](XuGap/AngularMotion.lean)
+uses the same $b$ for every null direction at fixed $w$.
+[DirectionalMatch](XuGap/DirectionalMatch.lean) uses equality of the
+finite local sums on the spatial ray.
+
+For the mean use [DottedSpin](XuGap/DottedSpin.lean) to project
+the scalar primitive in one frame and rotate it. The components
+above the fundamental have Casimir eigenvalues
+$(k+3/2)(k+5/2)$ for nonnegative integers $k$.
+[PointSelection](XuGap/PointSelection.lean) applies §2.6 to the
+two mean entries before contraction. For a primitive $X$ with
+$qX$ of weight $3/2$, write $B(t)$ for the boost at rapidity $t$.
+Then $qB(t)X=e^{2t}qX$. To remove each weight $k\ne2$ from
+a finite boost orbit, [BoostSelection](XuGap/BoostSelection.lean)
+replaces $X$ by
+$$
+                \frac{B(1)X-e^k X}{e^2-e^k}.
+$$
+The charge image is unchanged, also under the final even projection.
+[CollisionDescent](XuGap/CollisionDescent.lean) combines these steps.
+[TwoSiteWeights](XuGap/TwoSiteWeights.lean) adds the weights
+$2+0=0+2=1/2+3/2=3/2+1/2$ on the four ordered terms.
+[UnitPrimitive](XuGap/UnitPrimitive.lean) preserves the vanishing
+of the compactly smeared spacelike commutator tests and gives
+polynomial bounds from the weighted cutoff maps.
+
+[UnitSeparation](XuGap/UnitSeparation.lean) fixes one linear map
+$K_w$ before choosing $z$. [CollisionDescent.initial](XuGap/Initial.lean)
+gives, for $n=uz$ perpendicular to the spatial direction $w$,
+$$
+       U_n(1)=\partial_n K_w(z)+qZ_{w,n}+\partial_n Y_>(z,z'),
+       \qquad B(t)Z_{w,n}=e^{2t}Z_{w,n}.
+$$
+Here $Z_{w,n}$ is even and passes the specified locality tests.
+The result assumes the scalar relation, rotation and smearing
+data of §2.6, the finite tensor and harmonic representation data,
+tested separated motion, a common Wilson expansion with its
+weighted bounds, and compatibility of the indicated actions on
+the selected fields. Realizing these inputs and deriving the
+separated motion from the field products are separate obligations.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix
@@ -454,7 +540,7 @@ executable encounters the macOS loader error for __DATA_CONST.
 
 ~~~sh
 MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
-lake env lean --run .lake/packages/mathlib/Cache/Main.lean get Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.Distribution.FourierSchwartz Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts Mathlib.Analysis.Normed.Group.Tannery Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap Mathlib.Analysis.InnerProductSpace.Adjoint Mathlib.Analysis.InnerProductSpace.Projection Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.SpecificLimits.Basic Mathlib.MeasureTheory.Integral.Bochner.Basic Mathlib.MeasureTheory.Constructions.BorelSpace.Real Mathlib.Tactic.Linarith Mathlib.Tactic.GCongr Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Tactic.FieldSimp Mathlib.Tactic.NormNum
+lake env lean --run .lake/packages/mathlib/Cache/Main.lean get Mathlib.Analysis.Normed.Module.Dual Mathlib.Analysis.SpecialFunctions.ImproperIntegrals Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.Distribution.FourierSchwartz Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts Mathlib.Analysis.Normed.Group.Tannery Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap Mathlib.Analysis.InnerProductSpace.Adjoint Mathlib.Analysis.InnerProductSpace.Projection Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.SpecificLimits.Basic Mathlib.MeasureTheory.Integral.Bochner.Basic Mathlib.MeasureTheory.Constructions.BorelSpace.Real Mathlib.Tactic.Linarith Mathlib.Tactic.GCongr Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Tactic.FieldSimp Mathlib.Tactic.NormNum
 ~~~
 
 The checker rebuilds the pinned proof files at trust level zero in a
