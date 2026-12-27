@@ -64,8 +64,8 @@ for its cutoff limit as a measure on the history
 from $s$ to zero, with the full output, in Fixed
 limit §4. For the physical polynomial entries we
 use the corrected singletons and completed
-products of Translations. Their marginal is the
-same at the microscopic and retained starts by
+products of Translations. Their limiting marginal
+is the same at the microscopic and retained starts by
 Reflection (12) and Fixed limit. In this note
 the auxiliary rows on the resulting measure
 are centered. Raw auxiliary measurements in
@@ -431,10 +431,10 @@ reflection in two adjacent cells and take
 the square root. This use of reflection
 requires the stated half-space margins.
 For a general local observation in the
-one-cell integral first average at level
-$s$ over site rotations, split by parity,
-and transfer every earlier read on the
-same history as in Joint volume §3. For
+one-cell integral first transfer every earlier
+read on the same history to $s$, then average
+over site rotations there and split by parity,
+as in Joint volume §3. For
 the scalar evaluation one obtains, in the
 notation $\|\cdot\|_*$ there,
 $$
