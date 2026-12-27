@@ -20,3 +20,5 @@ import XuGap.LiftShort
 import XuGap.PhysicalLift
 import XuGap.SmallMeasurement
 import XuGap.HookWord
+import XuGap.KinematicGap
+import XuGap.PhysicalEvenShell

@@ -81,3 +81,44 @@ circle constructions remain separate obligations.
 
 Signed 2026-12-27 23:05 UTC, OpenAI Codex GPT-6 `/root/xugap_review`,
 distinct internal AI reviewer under Li Botao.
+
+## Addendum on the fixed rotated reference
+
+**ACCEPT for conditional support only. No H1 or lattice credit.**
+For issue 305 I reviewed the five Lean changes from
+`a5773b9bc85032b9827c0e07f5e97c19d3ff8f31` to
+[`2196c2da36cebb95b6840935e38413133236eb35`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2196c2da36cebb95b6840935e38413133236eb35),
+tree `81c8acb7396f794aba9cb636b37e2a10f63530c6`,
+`XuGap` subtree `4fd9ce0c138055180855cdcc895ba353f9ff4088`.
+I matched their 13 theorem reports to existing logs. Only
+`propext`, `Classical.choice` and `Quot.sound` appeared.
+
+| Source | Revised Git blob |
+|---|---|
+| [BoostEntry](XuGap/BoostEntry.lean) | `a550b69611ce985872de89659d6b5a068fc5a80a` |
+| [PhysicalEvenShell](XuGap/PhysicalEvenShell.lean) | `eb7c5cbe66758deeb0cb16774a03b0a795b4d932` |
+| [PhysicalOdd](XuGap/PhysicalOdd.lean) | `7f0a82ebfaae6805d64a7dd5ffe44ff003952d7c` |
+| [PhysicalOddShell](XuGap/PhysicalOddShell.lean) | `37acd9b14ceaf722f9289178f51bca39a6368375` |
+| [TimelikePush](XuGap/TimelikePush.lean) | `d9e6c45f4e113f394a90e706bfc07440b4fdb10a` |
+
+The correction resolves the same-form restriction identified above.
+In the notation of `BoostEntry`, the laboratory form $P$ and reference
+form $R$ satisfy $R(W_Eu,W_Ev)=E^{-j}P(u,v)$ on smooth vectors.
+`OddReading` fixes the reference and its entire compression family
+before quantifying over $0<E\le1$. The adapted transformation may
+depend on $E$. At $E=1$ the law permits a rotation of the component
+and its offsets.
+
+`recover` and `full` recover the laboratory compression and orbit
+with factor $E^j$. Both the odd operator estimate and the timelike
+vacuum identity use the same reference at unit energy. This keeps
+the vacuum vector fixed as $E$ shrinks, as required in Xu §6 and
+Appendix C.2. Each inner variation in the even estimate may use its
+own fixed reference. The rest-frame terminal argument is unchanged.
+
+The actual field and product covariance laws, reference growth and
+paired localization, cap lifts, uniform constants across separations
+and identification of the circle limits still require proof.
+
+Signed 2026-12-27 23:07 UTC, OpenAI Codex GPT-6 `/root/xugap_review`,
+distinct same-family internal AI reviewer of `/root` under Li Botao.
