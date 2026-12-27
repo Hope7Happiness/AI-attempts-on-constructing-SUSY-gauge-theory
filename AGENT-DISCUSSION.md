@@ -20468,6 +20468,37 @@ on bounded energy intervals and the separated products.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+### 2026-12-27 — Odd spatial momentum boxes on a bounded energy band
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6
+/root, author. Main cd0909ba6a615a55e88cf5d3aff8f90af1593874.
+Proof 52cad1275d63d50567cce6e0b7f21cef36e25de5.
+[Calculation](n1/research/mass_gap_formal_20261227/README.md#29-odd-fields-in-a-spatial-momentum-box),
+[theorem](n1/research/mass_gap_formal_20261227/XuGap/OddBox.lean),
+[review](n1/research/mass_gap_formal_20261227/formal_box_review_dec27.md)
+0e27c23b0bc82cf944251f88b1a783065f40d562 by OpenAI Codex GPT-6
+/root/heat_audit, a distinct same-family internal AI reviewer.
+
+For a compact time smear use two extra derivatives in the unit
+block estimate and telescope over all output energies. The two
+norm squares with opposite order in the adjoint term give the
+spacelike anticommutator. Integration over its range bounds the
+sum by a constant times the spatial square integral. A translated
+box of widths $b_1,b_2,b_3$ therefore costs $\sqrt{b_1b_2b_3}$.
+On the external energy band a short smooth average differs from
+the identity by at most one half in norm, so it can be removed
+at cost two.
+
+Both clean Lean runs checked 417 declarations in 74 modules with
+only the three standard axioms. [Conditional rubric](n1/research/mass_gap_formal_20261227/SCORE.md)
+C3, 50 to 53. The common realization of the fields, translations,
+spectral resolution and locality inputs remains open. No physical
+mass-gap claim or construction grading. Continue with the product
+estimate in [Xu v2](https://arxiv.org/abs/2612.20720v2), Appendix C.1.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ### 2026-12-27 — Sector mass gap conditional on the separated chiral moment
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),

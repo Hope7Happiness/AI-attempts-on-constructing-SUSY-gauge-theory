@@ -542,6 +542,93 @@ special curl for each smear. Realizing the families and their
 bounds from the continuum inputs, including locality in C2 and a
 common family of transfer tests for H1, remains open.
 
+### 2.9. Odd fields in a spatial momentum box
+
+Proof **52cad1275d63d50567cce6e0b7f21cef36e25de5**.
+[Independent AI review](formal_box_review_dec27.md), C3.
+Xu Appendix C.2, first estimate.
+
+For input energy at most $L$, take the finitely many unit intervals
+of §2.4 meeting that band and restrict the last one if necessary.
+For a fixed compact smooth time smear and growth degree $m$,
+[BandColumns](XuGap/BandColumns.lean) uses $m+2$ derivatives.
+For input interval $k$ and output interval $j$,
+$$
+ \frac{(1+j+k)^m}{(1+|j-k|)^{m+2}}
+ \le\frac{(1+2k)^m(1+k)^2}{(1+j)^2}
+ \le 2(1+2k)^m(1+k)^2
+       \left(\frac1{1+j}-\frac1{2+j}\right).
+$$
+Summing and taking the strong output limit gives bounds $M,N$
+for the time-smeared odd field $A_x$ and its adjoint $A_x^\dagger$
+on the input band, respectively. Both outputs run over the full
+Hilbert space.
+
+For a vector $v$ in the input band and a spatial kernel $f$,
+put $U(x)=f(x)A_xv$ and $V(x)=\overline{f(x)}A_x^\dagger v$.
+The inner product is linear in its second argument.
+[OddAnticommutator](XuGap/OddAnticommutator.lean) gives
+$$
+ \begin{aligned}
+ \left\|\int U\right\|^2+\left\|\int V\right\|^2
+ &=\int d^3x\,d^3y\,
+      \big(\langle U(x),U(y)\rangle+\langle V(y),V(x)\rangle\big)\\
+ &=\int d^3x\,d^3y\,\overline{f(x)}f(y)
+       \langle v,\{A_x^\dagger,A_y\}v\rangle .
+ \end{aligned}
+$$
+The second line denotes the two forms in the first. Assume their
+anticommutator vanishes for $|y-x|>R$. Inside this radius its
+absolute value on $v$ is bounded by $(M^2+N^2)\|v\|^2$.
+Use $2|f(x)f(y)|\le |f(x)|^2+|f(y)|^2$ and integrate the two
+terms in opposite orders. With $B_R$ the closed spatial ball,
+[SpatialRange](XuGap/SpatialRange.lean) and
+[OddBand](XuGap/OddBand.lean) give
+$$
+ \left\|\int U\right\|^2
+ \le (M^2+N^2)\|v\|^2\,\mathrm{vol}(B_R)\|f\|_2^2 .
+$$
+
+For positive widths $b_i$ and center $p$, let $b$ act diagonally
+in the three spatial directions. [SpatialDilation](XuGap/SpatialDilation.lean)
+and [SpatialBox](XuGap/SpatialBox.lean) take $g$ to be the inverse
+Fourier transform of a smooth bump equal to one on the ball of
+radius $2/(2\pi)$ and zero outside radius $3/(2\pi)$. Thus
+$$
+ \begin{aligned}
+ f(x)&=\det(b)\,g(bx)e^{-i\langle x,p\rangle},&
+ \|f\|_2^2&=b_1b_2b_3\|g\|_2^2,\\
+ \int d^3x\,f(x)e^{i\langle x,k\rangle}
+   &=\widehat g\!\left(-\frac{b^{-1}(k-p)}{2\pi}\right).
+ \end{aligned}
+$$
+The last value is one when all three $|k_i-p_i|\le b_i$
+and zero if any $|k_i-p_i|\ge3b_i$.
+
+[ShortTime](XuGap/ShortTime.lean) removes the time smear directly.
+Choose a nonnegative smooth probability density supported in
+$[-r,r]$ with $4Lr\le1$. For the two time translations $u(t),v(t)$
+on the band, each generator has norm at most $L$. For a bounded
+operator $B$ let $T(B)$ be the average of $u(t)Bv(t)$. Then
+$$
+ \|u(t)Bv(t)-B\|\le2L|t|\,\|B\|,\qquad
+ \|B-T(B)\|\le\tfrac12\|B\|,\qquad
+ \|B\|\le2\|T(B)\|.
+$$
+For the unsmeared two-sided band compression $D(x)$, assume
+$T(D(x))=P_L A_x P_L$ at each spatial point. The continuous
+linear map $T$ passes through the spatial integral. Only now
+apply the left contraction $P_L$. [odd_momentum_box](XuGap/OddBox.lean)
+gives
+$$
+ \left\|\int d^3x\,f(x)D(x)\right\|
+ \le 2\sqrt{(M^2+N^2)\mathrm{vol}(B_R)}\,\|g\|_2
+           \sqrt{b_1b_2b_3}.
+$$
+The unit block bounds, strong resolution, continuity, the
+spacelike form identity and translated compression data are
+inputs to this step. H1 still requires their common realization.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix
@@ -624,7 +711,7 @@ executable encounters the macOS loader error for __DATA_CONST.
 
 ~~~sh
 MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
-lake env lean --run .lake/packages/mathlib/Cache/Main.lean get Mathlib.Analysis.Normed.Module.Dual Mathlib.Analysis.SpecialFunctions.ImproperIntegrals Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.Distribution.FourierSchwartz Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts Mathlib.Analysis.Normed.Group.Tannery Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap Mathlib.Analysis.InnerProductSpace.Adjoint Mathlib.Analysis.InnerProductSpace.Projection Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.SpecificLimits.Basic Mathlib.MeasureTheory.Integral.Bochner.Basic Mathlib.MeasureTheory.Constructions.BorelSpace.Real Mathlib.Tactic.Linarith Mathlib.Tactic.GCongr Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Tactic.FieldSimp Mathlib.Tactic.NormNum
+lake env lean --run .lake/packages/mathlib/Cache/Main.lean get Mathlib.Analysis.Calculus.BumpFunction.Normed Mathlib.Analysis.Normed.Module.Dual Mathlib.Analysis.SpecialFunctions.ImproperIntegrals Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.Distribution.FourierSchwartz Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts Mathlib.Analysis.Normed.Group.Tannery Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap Mathlib.Analysis.InnerProductSpace.Adjoint Mathlib.Analysis.InnerProductSpace.Projection Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.SpecificLimits.Basic Mathlib.MeasureTheory.Integral.Bochner.Basic Mathlib.MeasureTheory.Constructions.BorelSpace.Real Mathlib.Tactic.Linarith Mathlib.Tactic.GCongr Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Tactic.FieldSimp Mathlib.Tactic.NormNum
 ~~~
 
 The checker rebuilds the pinned proof files at trust level zero in a
