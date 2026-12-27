@@ -322,6 +322,29 @@ if STAGE130_ARCHIVE is not None:
         "prior_score": F("92.05"), "score": F("93.60"),
         "completed": F("79.80"), "explicit_grades": 13,
     }
+STAGE131_ARCHIVE = {'prior_ledger_blob': '8a9b8d053ca4afc1571e387e73ef7edc47c66a71', 'prior_assessment_blob': 'b654950eef256a6a5ca2d2c934e6048d32caf327', 'prior_test_blob': '5cf51b452ada943a4e3035006639f54e32730970', 'prior_workflow_blob': '7e46969d3ee0e54d4666bfaff6f291ee6de811f7'}
+# Fail closed while D12 exact proof/receipt and source_main are pending.
+STAGE131_AUTHORIZED = True
+if STAGE131_AUTHORIZED:
+    APPROVED_STAGES["1.31.0"] = {
+        "predecessor": "1.30.0", **STAGE131_ARCHIVE,
+        "decisions": {(a, "adjoint_overlap"): F(1) for a in ("D12", "E09", "E11", "F06")},
+        "held": {"D01.2","D06.2","D08","D11","E07.2","E08.2","E10.2","E12.2","E13.2","E14.2","E15.2","E16.2"},
+        "prior_grades": {(a, "adjoint_overlap"): F(3,4) for a in (
+            "D06.2","D08","E08.2","E10.2","E12.2","E13.2","E14.2","E15.2","E16.2")},
+        "prior_score": F("93.60"), "score": F("94.60"),
+        "completed": F("83.80"), "explicit_grades": 9,
+    }
+STAGE132_ARCHIVE = {'prior_ledger_blob': '5dd20902c7b63ee7108ed39056f3f30b496702a9', 'prior_assessment_blob': 'fff8172ba43a738c3704b2551c4e654a49727b62', 'prior_test_blob': 'f5b44b692b32e3b97e6e242ae26b858e65a8d1fc', 'prior_workflow_blob': '7e46969d3ee0e54d4666bfaff6f291ee6de811f7'}
+STAGE132_AUTHORIZED = True
+if STAGE132_AUTHORIZED:
+    APPROVED_STAGES["1.32.0"] = {
+        "predecessor": "1.31.0", **STAGE132_ARCHIVE,
+        "decisions": {("D06.2","adjoint_overlap"): F(4,5), ("D11","adjoint_overlap"): F(2), ("D08","adjoint_overlap"): F(2)},
+        "held": {"D01.2","E07.2","E08.2","E10.2","E12.2","E13.2","E14.2","E15.2","E16.2"},
+        "prior_grades": {(a,"adjoint_overlap"): F(3,4) for a in ("E08.2","E10.2","E12.2","E13.2","E14.2","E15.2","E16.2")},
+        "prior_score": F("94.60"), "score": F("96.30"), "completed": F("88.60"), "explicit_grades": 7,
+    }
 CANDIDATE = "--candidate" in sys.argv
 if CANDIDATE:
     sys.argv.remove("--candidate")
@@ -336,7 +359,7 @@ else:
                if CANDIDATE else json.loads((HERE / "ledger.json").read_bytes())["map_version"])
 assert VERSION in APPROVED_STAGES, "unauthorized incremental regression stage"
 APPROVED = APPROVED_STAGES[VERSION]
-COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0", "1.30.0")
+COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0", "1.30.0", "1.31.0", "1.32.0")
 MIXED = VERSION == "1.28.0"
 PREDECESSOR = APPROVED["predecessor"]
 ROUTE = "adjoint_overlap"
@@ -355,14 +378,14 @@ else:
                      if (atom, ROUTE) not in APPROVED["prior_grades"])
 HELD_MUTATION_GRADE = F(1, 2) if (VERSION == "1.24.0" and
     APPROVED["prior_grades"].get((HELD_ATOM, ROUTE)) == F(3, 4)) else F(3, 4)
-DELTA = sum((w / 4 for w in APPROVED["decisions"].values()), F(0))
+DELTA = sum((w / 4 for w in APPROVED["decisions"].values()), F(0)) + (F(1,2) if VERSION == "1.32.0" else F(0))
 COMPLETE_ATOMS = (set(APPROVED["decisions"]) if COMPLETION else
                   {("D04.2", ROUTE), ("D07.2", ROUTE), ("D10.2", ROUTE)} if MIXED else set())
 COMPLETE_DELTA = sum((APPROVED["decisions"][key] for key in COMPLETE_ATOMS), F(0))
-SCOPE_DELTA = DELTA - COMPLETE_DELTA / 4
-FORGED_REVIEWER = ("OpenAI Codex GPT-6 /root/forged_reviewer" if MIXED or VERSION == "1.29.0"
+SCOPE_DELTA = F(0) if VERSION == "1.32.0" else DELTA - COMPLETE_DELTA / 4
+FORGED_REVIEWER = ("OpenAI Codex GPT-6 /root/forged_reviewer" if MIXED or VERSION in {"1.29.0", "1.32.0"}
                    else "Anthropic Claude Opus 5.6 /root/forged_reviewer")
-FORGED_FAMILY = "OpenAI GPT-6" if MIXED or VERSION == "1.29.0" else "Claude Opus 6"
+FORGED_FAMILY = "OpenAI GPT-6" if MIXED or VERSION in {"1.29.0", "1.32.0"} else "Claude Opus 6"
 STEM = "map_" + VERSION.replace(".", "_")
 PRIOR_STEM = "map_" + PREDECESSOR.replace(".", "_")
 PLAN = "n1/milestones/grade_transitions/" + STEM + ".json"
@@ -635,7 +658,7 @@ class IncrementalGradeTransition(unittest.TestCase):
         for key in ("status_counts", "atomic_status_counts"):
             expected = copy.deepcopy(self.before_assessment[key])
             changed = len(COMPLETE_ATOMS) if key == "atomic_status_counts" else (
-                0 if MIXED else 3 if VERSION == "1.30.0" else len(COMPLETE_ATOMS))
+                0 if MIXED else 2 if VERSION == "1.32.0" else 3 if VERSION == "1.30.0" else len(COMPLETE_ATOMS))
             expected[ROUTE]["partial"] -= changed
             expected[ROUTE]["complete"] += changed
             self.assertEqual(after[key], expected)
@@ -648,6 +671,8 @@ class IncrementalGradeTransition(unittest.TestCase):
                                  "1.24.0": {"0": 0, "1": 79, "3/4": 17, "1/2": 7, "1/4": 0},
                                  "1.29.0": {"0": 0, "1": 83, "3/4": 17, "1/2": 3, "1/4": 0},
                                  "1.30.0": {"0": 0, "1": 87, "3/4": 13, "1/2": 3, "1/4": 0},
+                                 "1.31.0": {"0": 0, "1": 91, "3/4": 9, "1/2": 3, "1/4": 0},
+                                 "1.32.0": {"0": 0, "1": 94, "3/4": 7, "1/2": 2, "1/4": 0},
                              }[VERSION])
         if VERSION == "1.23.0":
             self.assertEqual(after["grade_counts"][ROUTE],
@@ -689,7 +714,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                 prior = old_node["routes"][route]
                 if (atom, route) in APPROVED["decisions"]:
                     complete = (atom, route) in COMPLETE_ATOMS
-                    self.assertEqual(manager.grade_of(prior), F(3, 4) if complete else F(1, 2))
+                    self.assertEqual(manager.grade_of(prior), F(3,4) if complete and not (VERSION == "1.32.0" and atom == "D11") else F(1,2))
                     self.assertEqual(manager.grade_of(state), F(1) if complete else F(3, 4))
                     self.assertEqual(prior["status"], "partial")
                     self.assertEqual(state["status"], "complete" if complete else prior["status"])
@@ -718,6 +743,13 @@ class IncrementalGradeTransition(unittest.TestCase):
                     else:
                         self.assertEqual(state["grade_basis"], row["grade_basis"])
                         self.assertEqual(state["grade_review"]["reviewer"], row["reviewer"])
+                elif VERSION == "1.32.0" and atom == "D05" and route == ROUTE:
+                    expected = copy.deepcopy(prior)
+                    adoption = self.plan["d05_adoption"]
+                    expected["closure_note"] += " " + adoption["closure_note_append"]
+                    expected["closure_evidence"] += [dict(source=self.plan["sources"][x["name"]]["id"], sections=x["sections"], scope=x["scope"]) for x in adoption["evidence"]]
+                    self.assertEqual(state, expected)
+                    self.assertEqual(manager.grade_of(state), 1)
                 else:
                     self.assertEqual(state, prior, (atom, route))
         for (atom, route), grade in APPROVED["prior_grades"].items():
@@ -728,7 +760,7 @@ class IncrementalGradeTransition(unittest.TestCase):
         audit = after["physical_supplier_audit"]
         self.assertEqual(audit["scope_grade_score_increment_rational"][ROUTE],
                          {"numerator": SCOPE_DELTA.numerator, "denominator": SCOPE_DELTA.denominator})
-        proof_delta = COMPLETE_DELTA / 4
+        proof_delta = DELTA if VERSION == "1.32.0" else COMPLETE_DELTA / 4
         self.assertEqual(audit["new_mathematical_score_increment_rational"][ROUTE],
                          {"numerator": proof_delta.numerator, "denominator": proof_delta.denominator})
         if MIXED:
@@ -783,7 +815,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                 ("empty completion exclusions", set_row("excluded_claims", [])),
                 ("empty completion next action", set_row("next_action", "")),
             ])
-        if VERSION == "1.30.0":
+        if VERSION in {"1.30.0", "1.31.0", "1.32.0"}:
             def wrong_receipt_for(index):
                 def change(p):
                     receipt = p["decisions"][index]["review_receipt"]
@@ -801,6 +833,8 @@ class IncrementalGradeTransition(unittest.TestCase):
                 mutations.extend([(f"wrong receipt for {atom}", wrong_receipt_for(index)),
                                   (f"wrong proof section for {atom}", wrong_sections_for(index))])
             mutations.append(("unauthorized held atom instead of reviewed one", set_row("atom", "E10.2")))
+        if VERSION == "1.32.0":
+            mutations.extend([("changed D05 adoption", lambda p: p["d05_adoption"].update(closure_note_append="forged")), ("removed D05 evidence", lambda p: p["d05_adoption"].update(evidence=[])), ("wrong D11 prior 3/4", lambda p: p["decisions"][1].update(prior_grade="3/4"))])
         if VERSION == "1.29.0":
             mutations.extend([("wrong F09 receipt ID", lambda p: p["decisions"][0]["review_receipt"].update(id=6517343813, url=p["decisions"][0]["review_receipt"]["url"].replace("6517343812", "6517343813"))),
                               ("wrong atom-specific scope", set_row("review_sections", "§2 PR 960")),
@@ -1368,6 +1402,32 @@ class Map130SkeletonAuthorization(unittest.TestCase):
         else:
             self.assertIsNotNone(STAGE130_ARCHIVE, "map activation needs independent archived regression pins")
 
+
+class Map131SkeletonAuthorization(unittest.TestCase):
+    def test_unpublished_scientific_authorization_fails_closed(self):
+        if engine["AUTH_131"] is None:
+            self.assertFalse(STAGE131_AUTHORIZED)
+            with self.assertRaisesRegex(ValueError, "scientific authorization is pending"):
+                engine["plan"](vars(manager), "1.31.0")
+            with self.assertRaisesRegex(ValueError, "scientific authorization is pending"):
+                runpy.run_path(str(ROOT / "coordination/grade_transition.py"))["validate_transition"](
+                    vars(coord), {"map_version": "1.31.0"}, (), {}, candidate=True)
+        else:
+            self.assertTrue(STAGE131_AUTHORIZED)
+            self.assertIsNotNone(STAGE131_ARCHIVE)
+
+class Map132SkeletonAuthorization(unittest.TestCase):
+    def test_unpublished_scientific_authorization_fails_closed(self):
+        if engine["AUTH_132"] is None or engine["AUTH_132_D05"] is None:
+            self.assertFalse(STAGE132_AUTHORIZED)
+            with self.assertRaisesRegex(ValueError, "scientific authorization is pending"):
+                engine["plan"](vars(manager), "1.32.0")
+            with self.assertRaisesRegex(ValueError, "scientific authorization is pending"):
+                runpy.run_path(str(ROOT / "coordination/grade_transition.py"))["validate_transition"](
+                    vars(coord), {"map_version": "1.32.0"}, (), {}, candidate=True)
+        else:
+            self.assertTrue(STAGE132_AUTHORIZED)
+            self.assertIsNotNone(STAGE132_ARCHIVE)
 
 if __name__ == "__main__":
     unittest.main()
