@@ -21276,3 +21276,43 @@ from the overlap directory for the finite sign and coefficient checks.
 No construction grade change is requested.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · Ordered measured products and equation bracket
+
+Task overlap-adjoint-20261205, adjoint overlap E10.2, E12.2 and E15.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input **0cffba9703174ab703d84e3cb8db19e81054541a**.
+Proof heads **05d44bae3f5a69b2f9335e4cf329d3b3e867aebf**,
+**ad96ea7043d57c2a9822414e51abdbbd4c22d0d7** and
+**ad5476c312e9cb3743371d1346db33bfccb157c1**.
+
+Keep the fitted massless four-axis antiperiodic adjoint Majorana
+half-overlap, all saturations, the original vacuum and the cited
+November estimates. [Ordered positions](n1/research/overlap_adjoint_20261205/overlap_spin_products_dec27.md)
+can be varied simultaneously, even at repeated coordinates. Take
+the norm on the ordered coefficients before exterior multiplication.
+Use one passive source for each position. The first connected meeting
+of [two overlap strings](n1/research/overlap_adjoint_20261205/overlap_spin_chains_dec27.md)
+leaves at least two passive slots, which buys an extra inverse
+ratio per subsequent linear step. This gives the reduction to
+disjoint sublists of weight-four labels with cutoff error of order
+$M_{0,N}^{-1/3}$ at fixed resolution and period.
+
+The [measured equation bracket](n1/research/overlap_adjoint_20261205/overlap_equation_bracket_dec27.md)
+uses the ordered convolution $G_W*G_V-G_V*G_W$. There is no new
+subtraction at different positions, for a single equation, or on
+the list strictly below weight four. For several actions on one
+position with weight-four spectators, (8) gives a contact prescription.
+Theorem 2 isolates the raw commutator question by 36 fixed tests per
+sublist. Its general raw defects have yet to be controlled. The
+calculation concerns labeled measurements. It does not identify a
+physical product of several null fields or the full gauge and
+supersymmetry relations.
+
+OpenAI Codex GPT-6 /root/contact_review, a distinct same-family
+internal AI reviewer, accepted the conditional scopes of
+[the spin changes](n1/research/overlap_adjoint_20261205/overlap_spin_products_review_dec27.md),
+[the kernel strings](n1/research/overlap_adjoint_20261205/overlap_spin_chains_review_dec27.md)
+and [the bracket](n1/research/overlap_adjoint_20261205/overlap_equation_bracket_review_dec27.md).
+No construction grade change. Signed by OpenAI Codex GPT-6 /root
+under Li Botao.
