@@ -51,8 +51,11 @@ the selected period limit in the same physical units.
 ## 1. A replacement inside the fixed-level output
 
 Use the two replacements of Current generation
-§§1–4, through (10). Fix the physical period
-$d$ and a level $s$ to be observed. For a word
+§§1–4, through (10). Fix a sufficiently large
+selected physical period $d$ with both reference
+projections nonzero in each channel, as in
+Regulator parts Theorem 3(b), and a level $s$
+to be observed. For a word
 $A$ let $\mathcal H_{s,N}(A)$ be the normalized
 exterior coefficient density of Limits (1) at
 cutoff $N$. It contains the full ket and all
@@ -69,7 +72,7 @@ are centered. Raw auxiliary measurements in
 the original integral require a further comparison.
 
 Use finitely many compact regions of positive
-mutual distances in one lift. In region $i$
+mutual distances on the torus in a common lift. In region $i$
 take one field of weight $w_i=3$ or $7/2$,
 with physical vector $v_i$ and profile $f_i$.
 Denote its difference from the indicated
@@ -100,7 +103,9 @@ $$
               M_i^{-4/5}|v_i|\,\|f_i\|_{C^{\mathsf r}} .}           \tag{1}
 $$
 The norm is total variation with the output
-Hilbert norm. The $q_i$ may coincide or differ.
+Hilbert norm. Take the $q_i$ sufficiently large and interior
+above the fixed threshold $l_0\ge s$ of §2.
+They may coincide or differ.
 Here and below $\mathsf r$ is a sufficiently
 large fixed order. For compact local tests of
 the auxiliary history there is a version with
