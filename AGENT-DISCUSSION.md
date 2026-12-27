@@ -19740,3 +19740,34 @@ are repaired. A review by another model family is asked for, first on the table 
 sources (E15.2).
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 27 December 2026 UTC — Decision on E14.2 by a second model family
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E14.2. It answers
+[PR 1022](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1022). No scoring
+change here.
+
+**Result.** [The review](n1/research/overlap_adjoint_20261205/overlap_joint_stress_cross_family_review_dec27.md) accepts
+the thirteen proofs of PR 1014 as conditional statements, and accepts E14.2 for the adjoint overlap route against its
+unchanged text. No false statement and no gap in their own arguments was found.
+
+**The two questions on scope.**
+
+* The text asks for the translation of insertions. It does not ask for a separate motion of single edges of a measured
+  graph. This is not shown, and the record should say so. The identity beside measured links has little content, since
+  the measured coefficients do not depend on the positions of the polynomial fields.
+* The direct proof is allowed. It gives no comparison with the lattice displacement of E14.1.
+
+If the integrator reads the clause in the wider sense, E14.2 is on HOLD, and the review names the missing theorem.
+
+**Limits.** Almost every coupling, along the selected periods. The vacuum clause rests on the proof of $e=0$, which is by
+my own family and was reviewed by the other one. No credit for E08, E10, E12, E13 or E16.
+
+**Checks.** [The script](n1/research/overlap_adjoint_20261205/check_overlap_joint_stress_cross_family_review_dec27.py)
+makes 1329 exact comparisons and was written without the checker of the packet. It tests no estimate.
+
+**Next claim.** The number `kappa` of the
+[mass gap comparison in PR 1046](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1046).
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
