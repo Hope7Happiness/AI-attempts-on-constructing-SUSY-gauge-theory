@@ -1,0 +1,99 @@
+{
+  "version": "1.0",
+  "target": "Kai Xu, arXiv:2612.20720v2, (1.3) and invariant gap, SU(2)",
+  "reviews": {
+    "foundation": {
+      "file": "../mass_gap_20261227/pr1046-mass-gap-comparison-independent-audit-dec27.md",
+      "blob": "59d2f7e28dc9ac05b55d27851609071d648ec3f1",
+      "input": "92efdfcd10f95ab6f55513d272d187fd4656b920"
+    },
+    "spectral": {
+      "file": "formal_spectral_review_dec27.md",
+      "blob": "c4eaca4b1ce5b492d9e75f71b43cbf3582fbb2f9",
+      "input": "ff20bd237c3ffebfff16614fb226c6fdb0dec04b"
+    }
+  },
+  "modules": {
+    "ChiralRootDescent": "9d1b809332df630f25d8606a28280784f4fecebf",
+    "MassGapBootstrap": "d6d2b02fd84333de59f64315f5e8f8df30bdbe03",
+    "XuGap.RealBand": "e1dde2d93d5d1dbd60a250018f6752df28ed46ab",
+    "XuGap.Spectrum": "4f004d6e9504a9b55d1a61b38561b44ba788de7e",
+    "XuGap.Ward": "824d5ae044fa807a7696812e912d266d378ff785",
+    "XuGap.LastStep": "eceb530c48d8b4be91af031a79d70181aeb6a2a5"
+  },
+  "evidence": {
+    "B1": [
+      "foundation",
+      "ChiralRootDescent.phi_closed",
+      "ChiralRootDescent.descendant_exact"
+    ],
+    "B2": [
+      "foundation",
+      "ChiralRootDescent.two_color_split",
+      "ChiralRootDescent.two_color_root"
+    ],
+    "B3": [
+      "foundation",
+      "ChiralRootDescent.two_color_displacement"
+    ],
+    "F2": [
+      "foundation",
+      "MassGapBootstrap.exponents_exist",
+      "MassGapBootstrap.bootstrap_step",
+      "MassGapBootstrap.bootstrap"
+    ],
+    "F3": [
+      "foundation",
+      "MassGapBootstrap.vanishes"
+    ],
+    "G1": [
+      "foundation",
+      "MassGapBootstrap.compression_vanishes",
+      "MassGapBootstrap.mass_gap"
+    ],
+    "F4": [
+      "spectral",
+      "XuGap.up_real",
+      "XuGap.down_real",
+      "XuGap.vanishes_real"
+    ],
+    "F5": [
+      "spectral",
+      "XuGap.empty_band",
+      "XuGap.band_gap",
+      "XuGap.band_range"
+    ],
+    "F6": [
+      "spectral",
+      "XuGap.magnitude_mono",
+      "XuGap.magnitude_zero",
+      "XuGap.BandEstimates.zero_compression"
+    ],
+    "G2": [
+      "spectral",
+      "XuGap.recover_charge",
+      "XuGap.low_charge_zero",
+      "XuGap.WardBand.zero_energy"
+    ],
+    "G3": [
+      "spectral",
+      "XuGap.cyclic_ward"
+    ],
+    "G4": [
+      "spectral",
+      "XuGap.vacuum_range",
+      "XuGap.sector_gap"
+    ],
+    "G5": [
+      "spectral",
+      "XuGap.measure_empty",
+      "XuGap.energy_gap"
+    ],
+    "G6": [
+      "spectral",
+      "XuGap.boost_energy",
+      "XuGap.invariant_gap",
+      "XuGap.sector_invariant_mass"
+    ]
+  }
+}
