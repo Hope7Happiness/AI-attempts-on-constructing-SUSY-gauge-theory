@@ -98,7 +98,8 @@ This bound holds for $N\ge n$ on the graph-free marginal with
 a constant depending on $s,d,I,k$ and the fixed test bounds.
 After the cutoff limit it holds for the local reads with a
 constant independent of large selected $d$, times the local
-reference norm of the original ordered measurement. The change at
+reference norm of the ordered coefficients before any exterior
+identifications, defined in §3. The change at
 level $n$ means the row $B_{s,n}g_{i,n}B_n$. The error estimate
 uses the same level for comparison only at the end.
 
@@ -251,11 +252,23 @@ on $K$ and the nonzero supremum costs off $K$. Multiply
 each difference by $M_{0,t_i}^{\delta'}$. We claim the local
 pairing of this scaled coefficient after the cutoff limit
 is bounded by $C\|Y\|_{L^1}$, uniformly in **all** $t_i$
-and all large selected periods. Use Period §1 for the norm,
-with the original coordinates of the word specified. If a
-sum of ordered words is used, first sum the norms over its
-coordinate expansion on the local arguments. This conversion
-is at a fixed level on a fixed region.
+and all large selected periods. For this statement set
+$
+ \|Y\|_{L^1}=\int\sum_{\mathbf a}|Y_{\mathbf a}(\omega)|
+                                                    \,d\lambda(\omega),
+$
+where $\lambda$ is the local reference probability of
+Period §1 on the original arguments. The coefficients are
+those of the given ordered expansion on coordinate tuples
+$\mathbf a$, **before** any exterior multiplication or
+identification of positions. A coordinate word has unit
+cost even when a coordinate repeats. In particular the
+unchanged exterior polynomial may be zero and this norm
+positive. The conversion uses only a fixed level on a
+fixed region. For a given tuple the actual exterior operator
+after transferring the specified rows is bounded by the
+sum of its absolute coefficients, which is the estimate
+used in the restoration below.
 
 Choose the margins of Period §2 for all the profiles, original
 columns and reads through $s$ together. The union of all
