@@ -12,9 +12,10 @@ variable {H ι : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
 
 
 theorem hookAxis_sum {M : Type*} [AddCommGroup M] [Module ℝ M]
-    (j : HookIdx) (P : HookIdx → M) : ∑ k, hookAxis j k • P k = P j := by
-  simp only [hookAxis,ite_smul,one_smul,zero_smul,Finset.sum_ite_eq',
-    Finset.mem_univ,if_true]
+    (j : HookIdx) (P : HookIdx → M) :
+    ∑ k, hookAxis j k • P k = (if j = 0 then P j else -P j) := by
+  simp only [hookAxis,ite_smul,zero_smul,Finset.sum_ite_eq',
+    Finset.mem_univ,if_true,hookSign,neg_smul,one_smul]
 
 variable {F} {i : TripleIndex → ι} (W : StressSystem F i)
 
@@ -25,7 +26,7 @@ theorem StressSystem.local_action (a : ι) (g : SpaceTest) (hg : HasCompactSuppo
       probeWord (F.smear a g).act (F.susy.P j) := by
   have hs : apart (hookShell r) (tsupport g) :=
     fun x hx y hy => hookShell_apart ht x hx y (hk hy)
-  let P := fun k => probeWord (F.smear a g).act (F.susy.P k)
+  let P := fun k => probeWord (F.smear a g).act (F.raisedP k)
   let D := fun p => (probeWord (F.smear a g).act).comp (F.tensors i p)
   have h : hookCharge D (hookAxis j) r = ∑ k, hookAxis j k • P k := by
     have e := (W.weak a g hg).to_ordinary hr hs (hookAxis j)
@@ -33,9 +34,11 @@ theorem StressSystem.local_action (a : ι) (g : SpaceTest) (hg : HasCompactSuppo
     unfold hookCharge
     simp only [Fintype.sum_prod_type,hookComponent,map_smul,← hookTest_scale hr]
     exact e
-  unfold ContinuumFields.localCharge coordinateCharge hookCharge
+  unfold ContinuumFields.localCharge hookCharge
   rw [map_sum]
-  exact h.trans (hookAxis_sum j P)
+  refine h.trans ((hookAxis_sum j P).trans ?_)
+  by_cases hj : j = 0 <;> simp only [P,ContinuumFields.raisedP,hj,if_true,if_false,
+    map_neg,neg_neg]
 
 include W in
 theorem StressSystem.local_commute (a : ι) (g : SpaceTest) (hg : HasCompactSupport ⇑g)

@@ -46,7 +46,7 @@ structure StressSystem (i : TripleIndex → ι) where
       (∀ t, r < |t| → h t = 0) → (∫ t, h t) = 1 →
       (∀ y, ‖y‖ ≤ 2*r → φ y = 1) → (∀ y, 3*r ≤ ‖y‖ → φ y = 0) →
       ∀ f : HookFn, (∀ x, f.val x = φ (spatialPart x) * h (timePart x)) →
-      ∀ j, Commute (T j 0 f - F.susy.P j) (F.smear a g).act
+      ∀ j, Commute (T j 0 f - F.raisedP j) (F.smear a g).act
 
 variable {F} {i : TripleIndex → ι} (W : StressSystem F i)
 
@@ -88,7 +88,7 @@ theorem StressSystem.weak (a : ι) (g : SpaceTest) (hg : HasCompactSupport ⇑g)
 
 theorem StressSystem.stress_law (a : ι) (g : SpaceTest) (hg : HasCompactSupport ⇑g) :
     ∀ᶠ r in atTop, StressLaw (W.probeT a g hg)
-      (fun j => probeWord (F.smear a g).act (F.susy.P j)) r := by
+      (fun j => probeWord (F.smear a g).act (F.raisedP j)) r := by
   filter_upwards [W.ordinary a g hg] with r h
   intro u φ hu hφ ht hm ho hz f hf j
   change probeWord _ (W.T j 0 f) = probeWord _ _

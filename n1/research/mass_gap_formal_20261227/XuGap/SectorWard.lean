@@ -28,7 +28,7 @@ theorem ContinuumSector.energy_word (h : X.fields.compactLaw D)
         X.fields.operatorWord l (coordinateCharge D 0 R X.fields.vacuum) := by
   filter_upwards [X.fields.translate_word h l] with R hr
   have e := DFunLike.congr_fun (hr 0).eq X.fields.vacuum
-  simp only [Module.End.mul_apply,LinearMap.sub_apply,X.fields.word_apply,X.ground_energy,
+  simp only [Module.End.mul_apply,LinearMap.sub_apply,X.fields.raisedP_zero,X.fields.word_apply,X.ground_energy,
     sub_zero] at e
   rw [eq_sub_iff_add_eq,add_comm]
   exact (sub_eq_iff_eq_add.mp e).symm

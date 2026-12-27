@@ -17,7 +17,9 @@ variable {H ι : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
 
 variable (i : TripleIndex → ι)
 
-def hookAxis (j : HookIdx) : HookIdx → ℝ := fun k => if k = j then 1 else 0
+/-- The lower components of the coordinate vector used as the test
+in the raised stress charge. The resulting action is by lower P_j. -/
+def hookAxis (j : HookIdx) : HookIdx → ℝ := fun k => if k = j then hookSign j else 0
 
 def chargeTest (j : HookIdx) (p : TripleIndex) (r : ℝ) :=
   hookScale r (hookComponent (hookAxis j) p)
@@ -30,12 +32,12 @@ def ContinuumFields.tensors (p : TripleIndex) :
     HookFn →ₗ[ℝ] Module.End ℂ R.smooth := F.hookOperator (i p)
 
 def ContinuumFields.localCharge (j : HookIdx) (r : ℝ) :=
-  coordinateCharge (F.tensors i) j r
+  hookCharge (F.tensors i) (hookAxis j) r
 
 theorem ContinuumFields.charge_apply (j : HookIdx) (r : ℝ) (u : R.smooth) :
     (F.localCharge i j r u : H) =
       ∑ p, (F.tensors i p (chargeTest j p r) u : H) := by
-  unfold localCharge coordinateCharge hookCharge
+  unfold localCharge hookCharge
   rw [LinearMap.sum_apply,Submodule.coe_sum]
   rfl
 
@@ -68,7 +70,7 @@ def ContinuumFields.stressInputs : Prop :=
       (J : DualCurrent (Module.End ℂ R.smooth) K) (c : ℝ),
       IsCompact K ∧
       WeakHook (fun p => (probeWord (F.smear a g).act).comp (F.tensors i p)) B J c ∧
-      ∀ᶠ r in atTop, StressLaw B (fun k => probeWord (F.smear a g).act (F.susy.P k)) r
+      ∀ᶠ r in atTop, StressLaw B (fun k => probeWord (F.smear a g).act (F.raisedP k)) r
 
 theorem ContinuumFields.stress_translation (w : F.stressInputs i) :
     F.compactLaw (F.tensors i) := by

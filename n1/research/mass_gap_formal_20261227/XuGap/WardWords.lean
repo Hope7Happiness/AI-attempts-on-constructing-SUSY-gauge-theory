@@ -45,18 +45,25 @@ theorem ContinuumFields.word_dense (h : F.cyclic) :
 
 variable {D : TripleIndex → HookFn →ₗ[ℝ] Module.End ℂ R.smooth}
 
+/-- The spacetime generators in the superalgebra have a lower index.
+The ordinary stress charge integrates the raised component. -/
+def ContinuumFields.raisedP (j : HookIdx) := if j = 0 then F.susy.P j else -F.susy.P j
+
+theorem ContinuumFields.raisedP_zero : F.raisedP 0 = F.susy.P 0 := by
+  exact if_pos rfl
+
 def ContinuumFields.compactLaw
     (D : TripleIndex → HookFn →ₗ[ℝ] Module.End ℂ R.smooth) : Prop :=
   ∀ i (f : SpaceTest), HasCompactSupport (⇑f : Momentum → ℂ) →
-    TranslatesOn D F.susy.P (F.smear i f).act
+    TranslatesOn D F.raisedP (F.smear i f).act
 
 theorem ContinuumFields.translate_word (h : F.compactLaw D) (l : List (F.fields univ)) :
-    TranslatesOn D F.susy.P (F.operatorWord l) := by
+    TranslatesOn D F.raisedP (F.operatorWord l) := by
   induction l with
   | nil => exact Eventually.of_forall fun _ _ => Commute.one_right _
   | cons A l ih =>
     obtain ⟨i,f,hf,_,he⟩ := A.property
-    have ha : TranslatesOn D F.susy.P A.val.act := he.symm ▸ h i f hf
+    have ha : TranslatesOn D F.raisedP A.val.act := he.symm ▸ h i f hf
     filter_upwards [ha,ih] with t ht ht'
     intro j
     exact (ht j).mul_right (ht' j)
@@ -64,6 +71,7 @@ theorem ContinuumFields.translate_word (h : F.compactLaw D) (l : List (F.fields 
 #print axioms XuGap.ContinuumFields.word_apply
 #print axioms XuGap.ContinuumFields.word_adjoint
 #print axioms XuGap.ContinuumFields.word_dense
+#print axioms XuGap.ContinuumFields.raisedP_zero
 #print axioms XuGap.ContinuumFields.translate_word
 
 end XuGap

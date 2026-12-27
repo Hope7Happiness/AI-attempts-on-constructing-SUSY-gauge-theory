@@ -28,11 +28,6 @@ theorem ContinuumSector.weak_origin (Z : ContinuumSector J Λ ι) (i : ι) (e : 
   exact ⟨fun t => (Z.fields.form i).read t u w,(Z.fields.form i).continuous _ _,
     (physicalPoint_element _ _ _ _ _).symm,fun f hf => (Z.fields.sample i f hf u w).symm⟩
 
-theorem ContinuumSector.vacuum_energy (Z : ContinuumSector J Λ ι) :
-    Z.fields.susy.P 0 Z.fields.vacuum = 0 := by
-  apply norm_eq_zero.mp
-  exact le_antisymm ((Z.energy.low 0 le_rfl _ Z.ground).trans (by simp)) (norm_nonneg _)
-
 variable (C : MultipletChart Z F)
 
 def MultipletChart.represents (i : ι) (v : V) : Prop :=
@@ -56,7 +51,7 @@ def MultipletChart.motion :
     TensorMotion O W F Z.energy Z.fields.vacuum Z.shell C.full
       C.primary C.secondary S v where
   joint := Z.jointInterior
-  vacuum := Z.vacuum_energy
+  vacuum := Z.ground_energy
   nonzero := hv
   first := C.right_orbit
   other := C.left_orbit
@@ -92,7 +87,6 @@ theorem MultipletChart.gap (loc : OperatorLocality Z.fields)
     Z.shell_agrees loc ward hi stress
 
 #print axioms XuGap.ContinuumSector.weak_origin
-#print axioms XuGap.ContinuumSector.vacuum_energy
 #print axioms XuGap.MultipletChart.read_origin
 #print axioms XuGap.MultipletChart.gap
 
