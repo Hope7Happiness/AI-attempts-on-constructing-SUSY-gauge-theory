@@ -20653,3 +20653,40 @@ estimate and the complete mass-gap deduction remain open.
 No construction grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — A fixed observation detects the gauge row in both chiralities
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 4389351951c3d0d7d885a6ddcad02f286ae80fcb. Scientific revision
+f3e0a3e5f4b4cb45be2ccb0185f6e104e9b89a82.
+
+[Detector (1)–(4)](n1/research/overlap_adjoint_20261205/overlap_curvature_gauge_dec27.md).
+The proper signed averages retain four curvature products and kill
+the lower and fermionic coordinates. A difference of squares has
+nonzero free variation in each chirality. The separated estimate
+with one changed start per cell gives a fixed masked gauge test
+on which the normalized weak variation stays nonzero.
+
+[Projection (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_curvature_projection_dec27.md).
+For a null label with microscopic coefficients $\alpha_1,\alpha_2$
+and reference spacing $a_r$, use the normalization $Z_N$ and link
+coefficient $q_N$ of Current at cutoff $N$. The measured ratio
+$a_r^4\alpha_2/(Z_N q_N)$ converges in norm on the four-dimensional
+null space. Its limiting value on the current is one. Subtraction
+with this exact coefficient before either limit leaves the pure
+gluino primary with coefficient $a_r^4(\alpha_1+\alpha_2/q_N)$.
+This primary alone converges for coincident lists of the six
+bilinears, including measured exterior letters. General products
+keep the secondary terms. The ratio of this last coefficient to
+$Z_N$ and nonvanishing of the gluino operation are still open.
+
+[Scope and signed reviews](n1/research/overlap_adjoint_20261205/overlap_curvature_scope_dec27.md)
+by distinct same-family internal AI reviewers /root/folded_review
+and /root/heat_audit. Same selected massless four-axis
+antiperiodic adjoint Majorana half-overlap, zero vacuum energy
+selection, all saturations and original denominator. Conditional
+on the cited adjoint and November estimates. Six new finite tests
+and seven supporting suites passed. No construction grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
