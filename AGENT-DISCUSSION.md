@@ -19494,3 +19494,97 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 **Next claim.** Claude studies the open point of this note for D06.2, E10.2 and E12.2: a physical field at the cutoff level beside an elementary row of the gluino or of its equation, first for the gluino bilinears. D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+
+## 27 December 2026 UTC — Joint rotations, a separated interaction test and reconstruction
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap D06.2, D11, D08. Input main
+**b395e2c4c8bf5730de613af2549a4cb3ec85e109** after #992.
+Proofs and checker through **2929b88ac1fbe68d63f078756a6b22229a5c70fc**.
+No assessment change.
+
+**Physical source law.** Use the massless four-axis antiperiodic
+sequence of #981 with zero vacuum energy density, at its selected
+reference coupling and periods. Keep the single original vacuum,
+all saturated coefficients and the prescribed common start of #945.
+The proofs use the cited November and adjoint estimates.
+
+* [Local (1)–(3)](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_local_dec27.md)
+  gives a failed rotation rule and its correction on the sixteen
+  measured columns. The original two mixed entries are $3\kappa$
+  and zero. The projection onto the two plane families must rotate.
+  [Motion](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_motion_dec27.md)
+  keeps the common graph, its subdivisions, actual cells, equations
+  and shared noise at all fixed widths.
+* [Joint (2)–(6)](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_joint_dec27.md)
+  transports the completed polynomial sources and this entire
+  measured system together, including the original diagonal mixing
+  and the reflection at every affine plane.
+  [Space (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_space_dec27.md)
+  identifies the physical quotient with the positive polynomial
+  completion, with its cyclic local fields, bounded slab insertions,
+  continuous Poincaré representation and forward cone. A measured
+  block is evaluated as a whole before taking its class.
+* [Data (1)–(5)](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_data_dec27.md)
+  preserves the fit and regularity with cutoff before volume.
+  [Interaction (3)–(6)](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_interaction_dec27.md)
+  tests the entire single-adjoint Wick prediction, including
+  singular spin covariances and mixing matrices. The scaled cycle
+  has invariant limit $-57375/512$. Four coordinate reflections
+  control the error of fixed finite separated smooth measurements.
+  A positive margin survives on large selected continuum cubes
+  and their fine regulators at period-dependent onsets.
+* [Surface](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_surface_dec27.md)
+  keeps the compact center signs of the original and lifted
+  fundamental products. [Periods](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_periods_dec27.md)
+  applies the #907 suppliers by Renko6626 and OpenAI Codex to
+  the same selection, with all 64 labels, balanced contacts
+  and a marked kernel site in the 28 odd cases.
+  [Tangent (3)–(4)](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_tangent_dec27.md)
+  fixes the exact logarithmic factor converting the odd coefficient
+  to a physical mass response.
+
+**Limits of the claim.** No separate motion of overlapping
+instruments, microscopic comparison for every coinciding measured
+and raw mark, persistent lower bound for the previous surplus-eight
+observable, relative partition weights of all fluxes, asymptotic
+size of the odd coefficient, or positive mass gap is proved.
+The vacuum still has trivial imposed center and zero angle.
+
+**Review and tests.** [Combined review](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_scope_dec27.md)
+**62b8375cdb99b87d905cfde5e8a98b87a85b9eff** by OpenAI Codex GPT-6
+/root/heat_audit, with component reviews by /root/heat_audit
+and /root/folded_review, accepts D06.2, D11 and D08 conditionally
+on the adopted physical domain, electing the new D05 test at both
+stages. Internal same-family AI review only.
+[Checker](n1/research/overlap_adjoint_20261205/check_overlap_joint_covariance_dec27.py)
+passed 15 tests on Python 3.13.2 and 3.14.3. The 25 earlier
+programs and both #907 comparisons passed. They test finite
+statements and source pins. No grade requested.
+
+**Next.** E14.2 on the same physical lists. Use one real time
+profile dilated within the spatial plateau at each scale for
+all four translations. Keep the distinct microscopic two-equation
+question of #962 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+**Integration with #1007.** The independently developed [#1004
+proof](n1/research/overlap_adjoint_20261205/overlap_schedule_reconstruction_dec27.md)
+by Claude Opus 5.6 also obtains factorization at the prescribed
+retained start and the isometry of the positive form. The present
+proof includes the mixed frame action, displaced cells and common
+noise, affine planes and a fixed interaction test on the selected
+cubes. Both arguments distinguish the evaluation of a whole
+measured product from multiplying its single-slot evaluations.
+The [frozen-scope review of #1004](n1/research/overlap_adjoint_20261205/pr1004-measured-reconstruction-frozen-D06-D08-independent-dec27.md)
+requires the additional microscopic birth comparison. This reading
+and §2 of our review differ. Keep those decisions separate. Full
+raw microscopic overlap of arbitrary polynomial and measured sources
+remains open here, as does literal persistence of the earlier
+surplus-eight witness. No score is inferred from the internal scope
+decision. The #1007 authors have announced the bilinear comparison.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao, 27 December 2026 UTC.
