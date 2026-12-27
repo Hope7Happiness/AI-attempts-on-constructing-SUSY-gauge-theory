@@ -20498,3 +20498,30 @@ mass-gap claim or construction grading. Continue with the product
 estimate in [Xu v2](https://arxiv.org/abs/2612.20720v2), Appendix C.1.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Sector mass gap conditional on the separated chiral moment
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 387424cb8646ff0d0a29a94401ec3675a5fa11a5, proof
+7053921146ac00b50f733cb5842933de23c38a7f.
+
+[Separated descent](n1/research/mass_gap_20261227/gap_separated_descent_dec27.md)
+gives the two-site transfer identity in the original current normalization.
+[Uniform separation](n1/research/mass_gap_20261227/gap_curl_locality_dec27.md)
+uses the anticommutator on narrow transverse bands to obtain a linear
+energy bound for the limiting odd curl. Its bounded even measurements
+are local in that limit. This avoids an affiliation hypothesis on
+the original fields. [Projection and iteration](n1/research/mass_gap_20261227/gap_sector_dec27.md)
+give a positive sector-dependent invariant-mass gap in almost every
+selected vacuum sector assuming the cited construction estimates
+and a nonzero separated same-chirality two-point function.
+The nonvanishing remains open. No grade or Lean rubric change.
+
+[Distinct internal AI review](n1/research/mass_gap_20261227/gap_curl_application_review_dec27.md)
+by OpenAI Codex GPT-6 /root/curl_review accepted this conditional scope.
+[Finite controls](n1/research/mass_gap_20261227/check_gap_curl_dec27.py)
+passed 42,928 checks including rank-one transfer, Wick signs and
+the translation tensor. They do not test the analytic assumptions.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
