@@ -23,23 +23,23 @@ LIE = ROOT / "research/october_ym_reproduction_20261125/one_loop/replay.py"
 COMPILER = "8c9756b28d64dab099da31a4c09229a9e6a2ef35"
 MANIFEST = "015c7e00ead0f05f2a72b32d9bdef782d4689d05a6297f0ceb0ab5d196c164bd"
 SNAPSHOTS = {
-    (399, "07bbe6a84ee7bc29f7d3222c0f049ac6724cb2823f8dff75e79bee493092dfed"): "0859053e",
-    (324, "151e37a8e829e09f148cbc48efe79a461db6f592522f16d0f24c59f4990e6e29"): "0dbd0f4f",
-    (341, "11fd2162d51b0a1de023f099ef4c1c2c50c351ca5013f84dac9abc01484fd714"): "bf98aac1",
-    (359, "68c11d0ca096977aa43713e69cb233557ed1982685e6c0855312e18a56a937c6"): "17dbdaf1",
-    (382, "27dda8fc126db898c0b7e41f5d8fbb361bcd6042cdfc7538bb5448ecea1e0dee"): "8050f274",
+    (344, "dd7b0e1d04cd7be1b9f87d2dbbbe0282d565d4ae613bada6c73f7587017f6b09"): "0dbd0f4f",
+    (361, "245064d5bb00a6992434c9a030bd2876478cc84333d71f26911c86aa40eed1b5"): "bf98aac1",
+    (379, "fc807b8bc2399bc0a86496153ed9e338381c890a75f2679fc8af8ee58ad11447"): "17dbdaf1",
+    (402, "ecd2d70cda578704747cb3b032d4eb9a1d8be1faec1c75a72689f50d403049da"): "8050f274",
+    (419, "7997c55dbfaf70917b8acbc46382a2a1759e87db5d5260e26a8962909e35769b"): "0859053e",
 }
 STAGED = {
-    "0859053e": (296, "d2339eb1e541edd8114b03befc5208530114b7d55b7c353ab2cc83eff4c5d558"),
     "standalone": (75, "1334a337ce43866af0d655ef076940814b6307ea2411a523b592867604997bd6"),
     "october": (28, "23e98126bb2138b3e9c22b665b5132a1b7970fecefbe75297674c7974111a6c1"),
     "november": (4, "1a3de3dba14ef62110eb803e415277d369e9b825728d34f8a241d33676d699d9"),
-    "0dbd0f4f": (221, "80c418ba95c054598d91ceeb1053bd351cbf727b16d8bfc0984b3ec146cfc3b2"),
-    "bf98aac1": (238, "ef67c145e6834e7b29be80ca4628f5a789cad1c079bd8a2300fdf8cb7fc12443"),
-    "17dbdaf1": (256, "0b597fb3f0da1dfd5e5d2138b49c2d1b22de1b7b078fe3db7d7e4d2c421a1239"),
-    "8050f274": (279, "1bc2f15956a10a93f4c4c3d69beb5b744e2dfce227ad6a00119b70dfb14ce198"),
+    "0dbd0f4f": (241, "0f3fba2fd1a63411f35a692cb1e44e367fd21397915bdc036b3842ffb3324638"),
+    "bf98aac1": (258, "cea39d491661578487679e8b370c0c592bc15bcaf2385b88de28269ca5021533"),
+    "17dbdaf1": (276, "c27bc34e2a61f849a6131d35f8331fbd976e453ae3e7c75a7a80bd5c9c8214d6"),
+    "8050f274": (299, "c617c1af43f0009d109b76f108719806d3815479bbeeb61e8955293f61cb6cd9"),
+    "0859053e": (316, "3c35b5d1bfe0c5fcf16db899ab7faf6173bc8d2597ca0f8689bb8a4e2be684c6"),
 }
-XU_REPORTS = {221: 2205, 238: 2265, 256: 2348, 279: 2443, 296: 2501}
+XU_REPORTS = {241: 2307, 258: 2367, 276: 2450, 299: 2545, 316: 2603}
 DONORS = {
     "october": (563, "d1a1e90679446806f9b73feb5b72da52388040101a376ae75e5aa2a819431e2e"),
     "november": (444, "011870939e22718d61d25a82b017a34ef552f4eac6faf8bfb7e10ad2ecbb62e8"),
@@ -384,7 +384,7 @@ def main():
     require("november" not in scopes or args.qcd, "provide --qcd")
     destination = args.output.resolve()
     require(not destination.is_relative_to(ROOT), "use new scratch space outside this repository")
-    require(sha(HERE / "edits.jsonl") == "82c130a8aa6b8725f2dabb46d0be67af98a417046634f89736d5557ab31ef2c6",
+    require(sha(HERE / "edits.jsonl") == "d8ce687e0cd25dfb3ae055c7e43ff6b6fe485b9e0cfa78287cb7ab4b82892f3e",
             "edit list changed")
     require(sha(HERE / "Audit.in") == "df3ce7d962ca8a8c2d44933f776012e6a925636958c5518f69920f62b706c136",
             "axiom scanner changed")

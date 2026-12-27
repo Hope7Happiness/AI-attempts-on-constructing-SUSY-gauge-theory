@@ -9,7 +9,7 @@ for the hypotheses that still require a physical realization.
 
 One compiler checks the tracked Lean sources in five separate groups.
 The repository version of each source stays in place. [The edit list](edits.jsonl)
-gives 395 exact substitutions across 107 files in the largest snapshot.
+gives 401 exact substitutions across 111 files in the largest snapshot.
 They include changes to imports, tactics and Mathlib interfaces. For example,
 the transfer kernel uses wrappers for the Schwartz derivative and Fourier
 transform with explicit application lemmas. [The runner](replay.py) checks
@@ -70,21 +70,21 @@ cd "$tree"
 
 The base determines which Xu modules exist. The current branch carries
 the first parent. The last row uses the newest of these five pinned
-parents together with the same 78 additional modules. Counts in the
+parents together with the same 98 additional modules. Counts in the
 first column of numbers are deduplicated across repository paths.
 
 | Parent | Repository files | Xu group | Public Xu reports | Jobs × threads | Warnings |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| `0dbd0f4f` | 324 | 221 | 2,205 | 26 × 7 | 543 |
-| `bf98aac1` | 341 | 238 | 2,265 | 25 × 7 | 555 |
-| `17dbdaf1` | 359 | 256 | 2,348 | 24 × 7 | 566 |
-| `8050f274` | 382 | 279 | 2,443 | 24 × 8 | 583 |
-| `0859053e` | 399 | 296 | 2,501 | 28 × 8 | 590 |
+| `0dbd0f4f` | 344 | 241 | 2,307 | 26 × 7 | 580 |
+| `bf98aac1` | 361 | 258 | 2,367 | 25 × 7 | 592 |
+| `17dbdaf1` | 379 | 276 | 2,450 | 24 × 7 | 603 |
+| `8050f274` | 402 | 299 | 2,545 | 24 × 8 | 620 |
+| `0859053e` | 419 | 316 | 2,603 | 28 × 8 | 627 |
 
 | Other group | Files from repository | Total modules | Reports | Workers on first / last parent | Warnings |
 | --- | ---: | ---: | ---: | --- | ---: |
 | standalone | 75 | 75 | 725 | 16 × 6 / 19 × 6 | 215 |
-| october | 28 | 592 | 151 | 25 × 6 / 33 × 7 | 195 |
+| october | 28 | 592 | 151 | 25 × 6 / 27 × 6 | 195 |
 | november | 4 | 448 | 21 | 32 × 5 / 30 × 5 | 85 |
 | ward | 8 | 6,091 | 21,158 | 144 × 1 / 138 × 1 | 0 |
 
@@ -97,8 +97,8 @@ generated `OctoberSU2Lie` source. Eight of the 6,091 Ward sources are
 tracked templates, leaving 6,083 distinct extra inputs. The Ward verifier
 checks axiom reports using its own exact output rules.
 
-For the first parent, coverage returned 324 files, 17,113 constants and 10,558 theorem declarations. For the last it returned
-399 files, 18,227 constants and 11,307 theorem declarations. Constant and theorem counts include compiler-generated declarations
+For the first parent, coverage returned 344 files, 17,310 constants and 10,729 theorem declarations. For the last it returned
+419 files, 18,424 constants and 11,478 theorem declarations. Constant and theorem counts include compiler-generated declarations
 and the small compatibility layer. They cannot measure mathematical
 credit or count independent scientific results.
 
@@ -118,11 +118,11 @@ from the public theorem and lemma count.
 
 For a direct interface check, [contracts.py](contracts.py) emits one Lean
 client from the original declarations. On both 4.19.0 and 4.32.0 it applies
-each of the eight endpoints with explicit arguments, compares the elaborated
+each of the ten endpoints with explicit arguments, compares the elaborated
 type with the imported declaration after aligning universe parameters, and
 checks the allowed axioms. The same file passed on all five parents on
 both toolchains, without elaboration flags on the client. Its SHA-256
-is `97ccc7904522acdf05c1ecb3adba5d12e7764a9233eb241c6bfe38314db289ad`. A test that added a redundant argument of type `True`
+is `2d269fd73e2db66f2afd9c2368c3bace49971b1f58556ffee9d1e96e1d55bd9c`. A test that added a redundant argument of type `True`
 to one client declaration failed the type comparison on both compilers.
 This tests the stated interfaces. Other ported declarations can have
 different elaborated terms on the two versions.
@@ -163,11 +163,11 @@ The two endpoint snapshots agreed for each non-Xu group.
 
 | 4.32.0 group | SHA-256 |
 | --- | --- |
-| Xu `0dbd0f4f` | `d62ae79778368ee8dd1e00c67fb9b3d94eb04a472dda8b176cd090423b996726` |
-| Xu `bf98aac1` | `be7903fa3fbb334d258d5e5f853f7e60bd641a42373ea9d843ad834d6cfe85e2` |
-| Xu `17dbdaf1` | `13b13e851e354b147164e81e0cf7482bb719dc2484e9c2128acf1478a03ae75a` |
-| Xu `8050f274` | `a25ea508c8b17c07b467868ec7363166ef2b8d043901a07bfa77e2f2e2294c09` |
-| Xu `0859053e` | `ab708f5c123c1d85b25fb4fe637ddb683025c56df55484381bbdd7916890c8f3` |
+| Xu `0dbd0f4f` | `2bedf4cda1314da54ce53d749635038e4ba513b001476abde40ec1c66ce645b7` |
+| Xu `bf98aac1` | `31fa1c6112a11d99ab8c4d9061a928b593d20fced18f6105547c5d3c7b7d45dc` |
+| Xu `17dbdaf1` | `261bad9e93ad84eb04a3db7fd648f74a2329872f320fde8fcefd9078bbc35823` |
+| Xu `8050f274` | `fe394f9b5129a0ebb8d2718f11df922de6f2f07c70c862633f0da625d0957030` |
+| Xu `0859053e` | `6ece587f00339b7a2a18bed59217aa32dbfff03775bc2133630a76bd43505d61` |
 | standalone | `21b39d0d4ad9b02d6ce7ae203856ab19ec2ed0614a673f0d2efa3bb301bd5caf` |
 | october | `275fadc0ad5dfceb6ecd67379f45dcb8b7ba35a5ebf9a3b6aeb5d4b3611386e1` |
 | november | `e9690b5152053bae3bf2fc25d01093e3784f78ac078acd3ca4a9b8e662ead8ac` |

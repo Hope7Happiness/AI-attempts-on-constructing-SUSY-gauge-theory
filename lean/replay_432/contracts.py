@@ -1,19 +1,20 @@
-"""Emit a single unmodified client for both Lean builds of the eight public corollaries."""
+"""Emit a single unmodified client for both Lean builds of the ten public corollaries."""
 from pathlib import Path
 from hashlib import sha256
 
 ROOT = Path(__file__).resolve().parents[2] / "n1/research/mass_gap_formal_20261227/LocalBounds"
 TARGETS = {
+    "A2Gap": ("translations", "stress cons cyclic locality ward T unit mul strong motion field"),
     "Master": ("fields", "B₀ agree stress cons cyclic locality ward ν k embed null I link norm comp meas dual T motion field p₀ transitive base"),
     "SpinGap": ("spin", "B₀ agree stress cons cyclic locality ward I link norm T motion field"),
     "SpinPhysical": ("motion", "action stress cons cyclic locality ward I link norm T unit mul strong motion field"),
     "JointChart": ("joint_chart", "action stress cons cyclic locality ward T unit mul strong motion field"),
 }
-CHECKSUM = "97ccc7904522acdf05c1ecb3adba5d12e7764a9233eb241c6bfe38314db289ad"
+CHECKSUM = "2d269fd73e2db66f2afd9c2368c3bace49971b1f58556ffee9d1e96e1d55bd9c"
 
 
 def client(root):
-    lines = ["import Lean", "import LocalBounds.JointChart", ""]
+    lines = ["import Lean", "import LocalBounds.A2Gap", ""]
     targets = []
     for mod, (tag, tail) in TARGETS.items():
         code = (root / (mod + ".lean")).read_text(encoding="utf-8")

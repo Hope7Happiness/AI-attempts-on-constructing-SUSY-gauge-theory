@@ -3,7 +3,7 @@
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305)
 covers the adjoint overlap route. Shaoyang Guo operated this AI-assisted
 formalization and replay with GPT-6.3 Astra. This directory extends
-`0dbd0f4fea2ca8d642bbb20ab43e0678c9dd2626`. The same 78 modules also compile
+`0dbd0f4fea2ca8d642bbb20ab43e0678c9dd2626`. The same 98 modules also compile
 on the [displacement development](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bf98aac1b5c48fb2550342c34fd0ada62658018c)
 and the [next displacement estimates](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/17dbdaf15cb354e8a965d4e4c612d3dc08550e82)
 as well as the [tensor estimates](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8050f2740bc2237c508c00f275188c3d2c42de19).
@@ -15,16 +15,18 @@ The mathematical reference is Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs
 
 ## What the final Lean statement says
 
-[JointChart.lean](JointChart.lean) proves two conditional statements on one
-graded Hilbert space with a common smooth domain.
+[A2Gap.lean](A2Gap.lean) proves two conditional statements on one graded
+Hilbert space with a common smooth domain. Both now use the spectral
+measure and the timelike projection determined by the translations.
+The caller no longer has to choose a diagonal representation.
 
-1. `XuGap.Compose.from_joint_chart` selects two finite families of probes
+1. `XuGap.Compose.from_translations` selects two finite families of probes
    before the second orbit, the nonzero condensate and the common
    primitive are specified. The exact quantifiers are in
    [`from_tests`](Probes.lean). An ordinary displacement estimate on the
    first family and a strict displacement estimate on the paired vacuum
    columns on the second family suffice for the conclusion.
-2. `XuGap.Compose.gap_of_joint_chart` takes fixed witnesses for both estimates
+2. `XuGap.Compose.gap_of_translations` takes fixed witnesses for both estimates
    on every covered probe and applies the first theorem. It gives a
    single positive cutoff $d$. The projected components vanish at $2d$,
    the compressed energy at $d$ is zero, the range of the cut at $d$ is
@@ -49,9 +51,9 @@ packet law from four vacuum identities for each compactly supported
 real test. [SpinPhysical](SpinPhysical.lean) combines these steps.
 
 The theorem in [SpinPhysical](SpinPhysical.lean) still takes an
-isometric realization of the null projection as an input. The new
-argument uses a single scalar translation chart on the full Hilbert
-space. [ScalarRead](ScalarRead.lean) localizes the integration argument
+isometric realization of the null projection as an input.
+[JointChart](JointChart.lean) derives the projection from a single scalar
+translation chart on the full Hilbert space. [ScalarRead](ScalarRead.lean) localizes the integration argument
 to the support of an integrable scalar product. [ConeWeight](ConeWeight.lean)
 and [ConeSample](ConeSample.lean) turn the four vacuum columns into a
 finite measure on momentum and normalized column data. The positive
@@ -61,8 +63,19 @@ assertion concerns scalar quadratic forms. [ConeCoeffs](ConeCoeffs.lean),
 [ConeDistribution](ConeDistribution.lean) and [Conditional](Conditional.lean)
 derive the two-direction read and covariance from the same measure.
 
-The hypotheses still include a point multiplet, nonzero normalization,
-real smears with the prescribed primary fields, a joint spectral model,
+[PositiveChart](PositiveChart.lean) constructs that chart from commuting
+translations, the four generators on the physical windows and positivity
+of the energy form. The charges supply positivity in
+`Compose.charged_model`. Its sign convention is `m.U x = S.U (-x)`.
+[Intrinsic](Intrinsic.lean) and [PhysicalProjection](PhysicalProjection.lean)
+identify the vector measures and projections independently of the chart.
+[PhysicalPVM](PhysicalPVM.lean) proves strong countable additivity for
+disjoint measurable sets with just the generators and energy positivity.
+[Kinematics](Kinematics.lean) derives the boost and rotation laws from a
+single spin representation with the stated translation covariance.
+
+The hypotheses still include the motion, generators and charges, a point
+multiplet, nonzero normalization, real smears with the prescribed primaries,
 a strongly continuous spin representation with translation covariance
 and the four axial vacuum identities. The stress law, conservation,
 energy cyclicity, strong locality and a local polynomial variation are
@@ -83,8 +96,8 @@ These results leave H1 and the construction ledger unchanged.
 
 - [Continuum](Continuum.lean), [SpectralRealization](SpectralRealization.lean)
   and [Common](Common.lean) relate the smooth domain, unitary action,
-  energy cutoffs and spectral integrals on the same space. The diagonal
-  representation of the joint spectral measure is an input.
+  energy cutoffs and spectral integrals on the same space. The earlier results here take the diagonal representation
+  as input. The translation theorems supply it via `charged_model`.
   `Fields.energy_cyclic` gives energy cyclicity from Hilbert cyclicity,
   positivity and the generators. `Currents.conserved` uses the divergence law.
 - [Displace](Displace.lean), [Gradient](Gradient.lean) and [Timelike](Timelike.lean)
@@ -132,7 +145,7 @@ cat "$out/build/verified.json"
 ```
 
 The verifier checks the input pins, rebuilds the 142, 159, 177, 200 or 217 base modules
-and all 78 additional modules, compiles `XuGap` and generates a joint import
+and all 98 additional modules, compiles `XuGap` and generates a joint import
 `AllBounds`. It passes `--trust=0` to Lean and checks the public theorem
 and lemma reports against the permitted axioms `propext`, `Quot.sound`
 and `Classical.choice`. The 72 separate `#guard_msgs` definition checks in
@@ -173,14 +186,14 @@ python3 -I -B -W error -u n1/research/mass_gap_formal_20261227/LocalBounds/verif
 
 | Parent | Jobs | Threads | Targets including the generated import | Distinct axiom reports |
 | --- | ---: | ---: | ---: | ---: |
-| `0dbd0f4f` | 24 | 8 | 222 | 2,205 |
-| `bf98aac1` | 24 | 6 | 239 | 2,265 |
-| `17dbdaf1` | 24 | 7 | 257 | 2,348 |
-| `8050f274` | 28 | 7 | 280 | 2,443 |
-| `0859053e` | 32 | 8 | 297 | 2,501 |
+| `0dbd0f4f` | 24 | 7 | 242 | 2,307 |
+| `bf98aac1` | 24 | 7 | 259 | 2,367 |
+| `17dbdaf1` | 25 | 7 | 277 | 2,450 |
+| `8050f274` | 25 | 8 | 300 | 2,545 |
+| `0859053e` | 31 | 8 | 317 | 2,603 |
 
-All 78 additional modules had identical source, compiler log and
-object hashes across the five runs. They account for 1,442 reports
+All 98 additional modules had identical source, compiler log and
+object hashes across the five runs. They account for 1,544 reports
 in each run. Both final statements use only `propext`, `Classical.choice`
 and `Quot.sound`. The sorted audit excludes paths and timings.
 
@@ -189,23 +202,25 @@ in [ScalarRead](ScalarRead.lean) was removed before these clean builds.
 
 | Parent | File | SHA-256 |
 | --- | --- | --- |
-| All | `ProofSources.sha256` | `f898fe89aaf474bbbf2c127bbe2565cc4b20a91c6317e21ecab90d60327e877c` |
-| `0dbd0f4f` | `inputs.json` | `5f619e244e647b7eeb3f3df9ceed8d9e45d892977a7b671fa3fe59c2cfcb16a9` |
-| `0dbd0f4f` | `audit.json` | `068756587f39b85ef16b7788316bc5c90741222c8855ee1d75e4ab5fbf4a5e18` |
-| `bf98aac1` | `inputs.json` | `3b2ea3e0aae22c71f18fbf1a161e1bc949cf5ce0b7fc2bf24e33056084fb7a3b` |
-| `bf98aac1` | `audit.json` | `d7a0635d8b181d91fcc23669cd34b5aeb817d565561e6fbc57dc286db3fccc33` |
-| `17dbdaf1` | `inputs.json` | `f84e4f82cd01abe0099f411cdf082d87bdd7ddec3f52cdd6a2c6af04f0718c28` |
-| `17dbdaf1` | `audit.json` | `689926f4d3400e15ba09a4a2c8b3b451ea0ecfd3b16f25d02d66529df279e80d` |
-| `8050f274` | `inputs.json` | `b353b3424a23f3fe5e839ca7532c7bd9f8b65556575ec384f4344a6a1d119414` |
-| `8050f274` | `audit.json` | `9edd6b729427640227bd8411d3172ce43e334c6ae93b156b2896206d5d662e9b` |
-| `0859053e` | `inputs.json` | `680694da8a0917efa49ddc313896d7288da491f058ca2c419ffa03cd34eb73b5` |
-| `0859053e` | `audit.json` | `b4be0ccf3a7eae17b8d8988532a8761a6ede30e2aaf3db210399f3bdaaefd1dd` |
+| All | `ProofSources.sha256` | `cc8d215529d04c34bdd2f77fe8f6a345426db42c236eb6865667eca87a7c2c37` |
+| `0dbd0f4f` | `inputs.json` | `81a37f3b12b684aec17c46f05840aaee5966b6cf0d6aae58c033b952dcdc35dd` |
+| `0dbd0f4f` | `audit.json` | `07f88e9fecbfd089f7ab8e6c88a40771fb92b546ee7da84d27a7298c75eac81f` |
+| `bf98aac1` | `inputs.json` | `46b2b13468c517d8ec4690590f0354f9089034b376a89731dd2ce3f552f2b0a8` |
+| `bf98aac1` | `audit.json` | `3471d457399fb110fc2d780bafb06f8aed5ae0bed50deb69273938e224ed746d` |
+| `17dbdaf1` | `inputs.json` | `537c2fa0202cd367c202bd82917f7787610fd91405aa79cb4c7b6d1d0e38a153` |
+| `17dbdaf1` | `audit.json` | `7022a6847d40ac5b2dbb0447aef3cd5331bec6c046cd5dd5f61e70d4e9bd3fcc` |
+| `8050f274` | `inputs.json` | `f0c17788df2286f6baa5fe972d426b9a5d78b3ffae9a397fb22a82039f38da86` |
+| `8050f274` | `audit.json` | `e95e729c5a62210f14d30909a99bebccf090ad9b38090d868ac963f7ddc1d328` |
+| `0859053e` | `inputs.json` | `00a71779ed7950004ae89835b7915ff6df9960514ed22d7efcc497e3fc894743` |
+| `0859053e` | `audit.json` | `5cb690b5d65b81d82f6e3afdf532cc2c3316bd59fd14a2a246e2c6bf9643caab` |
 
 The [first 78-module replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1289e5345398a74f27f2495bdea0dd9905e597b5)
-used the first four parents. The verifier now accepts the fifth pair
-of parent hashes as well. The build and audit logic is unchanged.
+used the first four parents. The
+[five-parent replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e1bd736484c63b72c6d3ba62219f57e724be3823)
+extended the verifier to the fifth pair of parent hashes. The current
+98-module replay uses that same verifier.
 The [Lean 4.32 replay](../../../../lean/replay_432/README.md) checks
-the same public theorem names and exercises eight gap interfaces
+the same public theorem names and exercises ten gap interfaces
 with a common client.
 
 The [70-module replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e00808c160534ac4fc630773e7e5811a39dca43f)
