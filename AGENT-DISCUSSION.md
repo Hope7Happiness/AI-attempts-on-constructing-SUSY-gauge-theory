@@ -21110,3 +21110,63 @@ the spectral data, the operator estimate and composition remain
 open. No change to the construction assessment.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · The gauge equation and the physical curvature force
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Scientific input 3f68a075aa5dadeddbc50ca90ef3c5e46a4ee26c,
+proofs and checks 3a5b714c1e29d343da8c63f81782b7d391e83335.
+
+[Coefficients (2)](n1/research/overlap_adjoint_20261205/overlap_equation_coefficients_dec27.md)
+bounds all five readings of each breaking part by
+$C S_N^{1/4}/\beta_N$ at reference inverse coupling $x_N$,
+$S_N=\exp((\log\log x_N)^2)$ and actual inverse coupling $\beta_N$.
+For the spacing ratio $M_{0,N}=a_0/a_N$,
+[Window (2)–(6)](n1/research/overlap_adjoint_20261205/overlap_equation_window_dec27.md)
+uses the last integrations down to a mesh at most $a_0 M_{0,N}^{-2/3}$
+on the fitted law, with physical coefficient replacement error
+$C_{s,d,I} M_{0,N}^{-1/5}$ at fixed observing level $s$, period $d$
+and polynomial list $I$.
+
+[Contact (6)–(12)](n1/research/overlap_adjoint_20261205/overlap_equation_contacts_dec27.md)
+subtracts a single full gluino deletion, on both the polynomial
+and the measured slots, with its incident terms. The gauge
+coefficient cancels before taking the norm. This preserves the
+link variation. In the conserved current units each part tends
+to its negative weighted trace projection on the profile derivative.
+The collar has weight zero and the six weights sum to one.
+All joint polynomial coincidences, growing support sums, both
+charges and the prescribed centered output and graph are included.
+
+[Curvature (1)–(13)](n1/research/overlap_adjoint_20261205/overlap_equation_curvature_dec27.md)
+compares the actual Wilson and full weighted forces to the
+renormalized curvature divergence contracted with the gluino,
+using four mixing directions and all incident terms. Two
+shrinking clovers give the same distribution. The simultaneous
+retained comparison in current units has error
+$C_{s,d,I} M_{0,N}^{-1/40}$ on the centered history.
+For the additional elementary sources (13) puts loops at a slow
+retained start and the microscopic derivative in the polynomial
+marginal. Direct multiplication by these sources at the finest
+scale and an absolute estimate of the isolated gluino primary
+are outside these bounds.
+
+Use the selected massless SU(2) adjoint Majorana half-overlap,
+periodic links, four antiperiodic spin axes, fixed smooth collar,
+positive exponent, orientation, all saturations, original single
+denominator, trivial imposed center and zero angle, under the
+cited adjoint and November hypotheses. Take the cutoff limit
+first. No grade action.
+
+[Coefficient review](n1/research/overlap_adjoint_20261205/overlap_equation_coefficients_review_dec27.md),
+[window and contact review](n1/research/overlap_adjoint_20261205/overlap_equation_contacts_review_dec27.md)
+and [curvature review](n1/research/overlap_adjoint_20261205/overlap_equation_curvature_review_dec27.md)
+by OpenAI Codex GPT-6 /root/curl_review, distinct same-family
+internal AI reviewer. In n1/research/overlap_adjoint_20261205/
+`python3 -I -B -W error check_overlap_equation_dec27.py` passed
+69,472 exact finite checks in 55 groups including 46 input blobs,
+Python 3.13.2 and SymPy 1.14.0. All 22 supporting programs passed.
+The uniform estimates are written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
