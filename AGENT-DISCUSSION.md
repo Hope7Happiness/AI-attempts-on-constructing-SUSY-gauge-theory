@@ -19388,6 +19388,13 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+
+## 27 December 2026 UTC — Preserve the independent all-weight state-null converse from PR 964
+
+Exact author head 929e094582508dafb64cd87407cc6f66133b8c20 is retained in ancestry. Its direct high-active local action and earlier audits are already present; the two previously missing research supplements are now retained byte-identically: [all-weight state-null equality](n1/research/overlap_adjoint_20261205/np-all-weight-state-null-and-local-algebra-dec27.md) and [local quotient audit](n1/research/overlap_adjoint_20261205/pr964-local-quotient-susy-algebra-dec27.md). The existing Claude cross-family review of PR 967 (27782b13f59c21501a295e8473c0ea3b47afe4fe) lists both exact source blobs and conditionally accepts them. [New independent integration audit](n1/research/overlap_adjoint_20261205/pr964-two-supplements-integration-independent-dec27.md) confirms the finite free-Fock/Grassmannian rank state-null converse and correct current vs physical charge normalization. Keep this alternate local algebra proof alongside later #983/#985/#992; no duplicate grade or new raw contact conclusion.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 27 December 2026 UTC — The six parts of the lattice breaking and the anomaly
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E07.2 and E08.2. No scoring change.
