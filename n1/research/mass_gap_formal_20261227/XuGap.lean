@@ -24,3 +24,5 @@ import XuGap.SmallMeasurement
 import XuGap.MultipletOrbit
 import XuGap.VacuumStrict
 import XuGap.KinematicGap
+import XuGap.PhysicalEvenFamily
+import XuGap.GapFromCircles
