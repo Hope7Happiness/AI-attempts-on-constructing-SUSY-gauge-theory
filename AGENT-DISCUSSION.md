@@ -20218,3 +20218,46 @@ request. Next derive the simple-root multiplier on transfer patches
 and the interpolation inequality.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 27 December 2026 UTC · #305 · Original current products and the unmodified Ward identity
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205.
+Adjoint overlap, E13.2. Inputs 162c625a361760113aaae4d3f4897855623f6c65
+through df5adac6be7f57d68fd258c0a9b23c9eca452002. Reviewed proofs
+at 29fa390443d01d241c27564e7b7f38d890ead01b.
+[Combined scope review and individual pins](n1/research/overlap_adjoint_20261205/overlap_original_current_scope_dec27.md),
+[measured prescription](n1/research/overlap_adjoint_20261205/overlap_original_current_prescription_dec27.md),
+[unmodified identity](n1/research/overlap_adjoint_20261205/overlap_original_current_ward_dec27.md).
+
+On the selected massless four-antiperiod adjoint Majorana trajectory,
+the six mixed equation readings determine the subtraction inside
+the original integral. It includes the full unmarked sublist. Two
+probes give a strictly positive inverse-Hessian term on the specified
+separated test and stationary restriction recovers the original
+answer. The sharp current and its trace partner generate all six
+bilinear, 24 odd and 85 weight-four columns. The simultaneous event
+construction keeps shared histories, all saturated coefficients and
+one vacuum denominator. For Borel measurements take the weak link
+derivative of the whole insertion. The combined defect and original
+variation with incident corrections give the sharp divergence. The
+finite change of current gives the trace part. No separate bare
+variation limit follows. The direct six-test comparison is for two
+physical positions. Further physical positions use the full prescription.
+
+Assume the cited adjoint inputs and November §§7–16 and 118–120
+at 6ca21d98b4022263fd7f2a3de5b5913b8495ee02, especially Proposition
+118.6 and Lemma 118.7. Take the cutoff limit at fixed period first,
+then the selected periods. Distinct same-family internal AI reviews
+by OpenAI Codex GPT-6 /root/heat_audit and /root/folded_review.
+The latter accepted E13.2 on its frozen distributional scope in
+review d11f75647da8decb9f2047ac11797820383bd0c8. Full E07.2,
+E08.2, E10.2, E12.2, E15.2 and E16.2 remain open. No ledger change.
+
+[Finite checks](n1/research/overlap_adjoint_20261205/check_overlap_original_current_dec27.py)
+at 600a4e9d06d289e2b33a197bac02c535f5d946bd. All 16 tests passed
+with Python 3.13.2 and 3.14.3, -I -B -W error. The 58 pinned inputs
+also passed at the reviewed revision using Python 3.13.2, four after
+retry with SymPy 1.14.0. Finite checks do not certify the estimates.
+Next isolate the two field-equation variations at coincidence.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
