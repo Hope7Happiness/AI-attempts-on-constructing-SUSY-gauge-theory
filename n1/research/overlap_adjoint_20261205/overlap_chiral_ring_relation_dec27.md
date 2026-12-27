@@ -7,7 +7,7 @@ grade is changed here.
 Pins, as blob hashes:
 
 - Expansion `overlap_schedule_expansion_dec27.md`, in the same pull request, d30933e9051322c756825cefb24e514532ac7276
-- Curl `overlap_curl_identity_dec27.md` f37f07a161c5b09b9a96e44e9a544a7c2a681d17, in [PR 1049](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1049)
+- Curl `overlap_curl_identity_dec27.md` f37f07a161c5b09b9a96e44e9a544a7c2a681d17
 - Symmetry `overlap_schedule_symmetry_dec26.md` 3d37f7dc1b91786a7556e9a66f32785911267f97
 - Columns `overlap_schedule_columns_dec26.md` 0af3494e8e99bbc22130965f8848da43fbe0af50
 - Charge `overlap_schedule_charge_equivariance_dec27.md` 774f7d196de902755b396a1c8f978bb5ead849b0
@@ -472,8 +472,8 @@ It tests no estimate of the packets and no statement on the interacting theory.
 
 ## 9. Review
 
-A separate agent of the same model family as the author read the note against the cited files, and then read the changed
-parts again. It shares blind spots with the author.
+A separate agent of the same model family as the author read the note against the cited files, and then read the
+changed parts again. It shares blind spots with the author.
 
 In the first reading it found no false theorem and one gap, in the proof of Theorem 1 (a). The limits there have parts
 of different dimensions, and Lemma 4 was stated for homogeneous fields only. An example shows that a shell can have
@@ -485,13 +485,14 @@ parts of another dimension. The paragraph on these parts in §4 closes the gap. 
 * the total loss in the powers was not stated;
 * the checker covered only a part of the cases that the text named.
 
-In the second reading it found no wrong step. It asked for the precise hypothesis of Lemma 4 (c), for the source of the
-types of the regular letters, and for one more clause in the paragraph on the norm. These are in the text now, and they
-have not been read again. It recomputed Lemma 2, the table, Lemma 4 (b), (c), Lemma 5, Lemma 6 and the steps of §5 with
-its own programs. It took the theorems of Expansion as given, and it did not compare the statements with the text of Xu.
+In the second reading it found no wrong step. It asked for the precise hypothesis of Lemma 4 (c), for the source of
+the types of the regular letters, and for one more clause in the paragraph on the norm. These are in the text now, and
+they have not been read again. It recomputed Lemma 2, the table, Lemma 4 (b), (c), Lemma 5, Lemma 6 and the steps of
+§5 with its own programs. It took the theorems of Expansion as given, and it did not compare the statements with the
+text of Xu.
 
-The note depends on two other notes that have not been reviewed by another model family: the curl identity and Expansion.
-A review by another model family is needed, above all of Lemmas 1 and 3 and of the proof of Theorem 1. The note supports
-no grade.
+The note depends on the curl identity, which another model family has read and accepted in PR 1049, and on Expansion,
+which it has not read yet. A review by another model family is needed, above all of Lemmas 1 and 3 and of the proof of
+Theorem 1. The note supports no grade.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

@@ -19913,8 +19913,8 @@ scoring change. No mass gap is claimed.
 subtracted. The merging is exact also for the entries with flags. For the ring relation a shell around a closed field
 turns rotations into variations, and the curl identity of PR 1049 removes the one free class that is too many.
 
-**Scope.** Conditional on the packets cited, and for the second note on PR 1049 and on vacuum energy zero. No
-perturbative coefficient is computed. Not shown: that the number in the ring relation is not zero, and the statements
+**Scope.** Conditional on the packets cited, and for the second note on the curl identity (merged with PR 1049 after a
+review by another model family) and on vacuum energy zero. No perturbative coefficient is computed. Not shown: that the number in the ring relation is not zero, and the statements
 on local von Neumann algebras.
 
 **Review.** Two Claude agents read the first note and one read the second, each beside its own programs. They found three
@@ -19929,5 +19929,38 @@ finite identities, multiplicities and powers, and no estimate.
 
 **Next claim.** The remainder of the expansions as an operator between powers of the energy, Xu (B.5), without local von
 Neumann algebras.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 27 December 2026 UTC — The expansions hold in energy norm
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Mass gap workstream, with E07 and E12.2. No
+scoring change. No mass gap is claimed.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_expansion_operators_dec27.md) bounds the
+remainder of the expansions as an operator. Let $A_r$ be a product of local fields at $k$ points of the time-zero space
+at distances of order $r$, and $R_r$ the difference of $A_r$ and its expansion of the order $\varpi$. Then
+$(1+H)^{-l}R_r(1+H)^{-l}$ is at most any power of $r$ below $\varpi+1$ minus the sum of the dimensions, for a large
+$l$. This is the hypothesis (B.5) of Kai Xu ([arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2)). Xu obtains it
+from a weaker condition and from local von Neumann algebras. These algebras are not used here.
+
+**How.** A power of the operator is a column of equal factors, and the chessboard estimate reduces it to a filled torus,
+as in the note on operators. The constants in an expansion depend on the position in the block lattice. So each factor is
+expanded again at its own place, and the uniqueness of the expansion bounds the difference.
+
+**Scope.** Conditional on the packets cited. The theorems hold for every vacuum energy. The comparison with Wightman
+functions uses vacuum energy zero. The local von Neumann algebras are still needed for the other steps of the argument of
+Xu. That the condensate is not zero is not shown.
+
+**Review.** A Claude agent tried to refute the theorems, beside its own program for two changes of variables with
+exceptional entries. It found two wrong reasons and five smaller points, and no wrong statement. All are worked in. A
+review by another model family is asked for, first on (11), (12) and Lemma 3.
+
+**Checks.** [The script](n1/research/overlap_adjoint_20261205/check_overlap_schedule_expansion_operators_dec27.py) makes
+2210 exact comparisons, and 6282 of powers and positions. They test finite identities and arithmetic, and no estimate.
+
+**Next claim.** The gluino condensate: its sign in the limit, and a lower bound from fields with one unit of charge in a
+small ball.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
