@@ -158,6 +158,25 @@ cat "$tmp/checked/verified.json"
 sha256sum "$tmp/inc/public.json" "$tmp/checked/client.json"
 ```
 
+### Compare the saved runs
+
+Set `native` and `modern` to the two scratch directories used above.
+[The comparator](compare_regions.py) checks the saved inputs, the six
+client sources and logs, the ten applications, the full theorem
+inventories and the public names, module origins and sorted axiom sets.
+The native inventory is also checked against the safe declaration totals.
+This step reads saved evidence and does not invoke Lean.
+
+```sh
+python3 -I -B -W error "$r/compare_regions.py" \
+  "$native/inc" "$native/checked" "$modern/inc" "$modern/checked"
+```
+
+The recorded result was `PASS 2879 public declarations, matching modules and axiom sets, 10 interfaces`.
+Separate negative tests rejected all 16 mutations, including a dropped
+empty module, a duplicated interface, an unsupported proof dependency
+and a reassigned native declaration ordinal.
+
 ## Verification record
 
 Each run used only project objects checked in the corresponding earlier
