@@ -53,7 +53,7 @@ theorem columnBall_shift (e : GapScale) {r R : ℝ} (b : ContDiffBump (0:ℝ))
 
 theorem ContinuumSector.column_reading {A : CoreField S.resolution.smooth} {r R : ℝ}
     (e : GapScale) (b : ContDiffBump (0:ℝ)) (hr : r+b.rOut ≤ R)
-    (ha : LocalCore X.fields (columnBall e r 0) p A) (y : Spatial) (v : H) (t : ℝ) :
+    (ha : LocalCorePair X.fields (columnBall e r 0) p A) (y : Spatial) (v : H) (t : ℝ) :
     LocalVector X.fields (columnBall e R y) p ((S.input e).includeBand v)
       (b.normed volume t • A.movingColumn e y v t)
       (b.normed volume t • A.reverse.movingColumn e y v t) := by
@@ -64,7 +64,7 @@ theorem ContinuumSector.column_reading {A : CoreField S.resolution.smooth} {r R 
   let T := S.shiftSymmetry (scaledPosition e t y)
   have h := X.carries_shift (scaledPosition e t y) (columnBall e r 0)
   have hi := columnBall_shift e b hr y ht
-  have k : LocalCore X.fields (columnBall e R y) p (T.map A) :=
+  have k : LocalCorePair X.fields (columnBall e R y) p (T.map A) :=
     ⟨(h.polynomial ha.1).enlarge hi,(h.polynomial ha.2).enlarge hi⟩
   rw [A.moving_value,A.reverse.moving_value]
   exact subset_closure (P.smul_mem (b.normed volume t) (show

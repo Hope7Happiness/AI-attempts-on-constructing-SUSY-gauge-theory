@@ -15,21 +15,21 @@ variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteS
 
 variable {A B : CoreField R.smooth} {x : R.smooth} {u v w z : H}
 
-def LocalCore (F : ContinuumFields R ι) (O : Set Momentum) (p : Bool)
+def LocalCorePair (F : ContinuumFields R ι) (O : Set Momentum) (p : Bool)
     (A : CoreField R.smooth) : Prop :=
   LocalPolynomial F O p A.act ∧ LocalPolynomial F O p A.back
 
-theorem LocalCore.product (h : LocalCore F O p A) (k : LocalCore F O q B) :
-    LocalCore F O (p ^^ q) (A.product B) := by
+theorem LocalCorePair.product (h : LocalCorePair F O p A) (k : LocalCorePair F O q B) :
+    LocalCorePair F O (p ^^ q) (A.product B) := by
   refine ⟨h.1.product k.1,?_⟩
   rw [Bool.xor_comm]
   exact k.2.product h.2
 
-theorem LocalCore.basic (i : ι) {f g : SpaceTest}
+theorem LocalCorePair.basic (i : ι) {f g : SpaceTest}
     (hf : HasCompactSupport ⇑f) (hs : tsupport f ⊆ O)
     (hg : HasCompactSupport ⇑g) (ht : tsupport g ⊆ O)
     (he : ∀ a, conj (f a) = g a) :
-    LocalCore F O (F.parity i) (F.smear i f) := by
+    LocalCorePair F O (F.parity i) (F.smear i f) := by
   have hback : (F.smear i f).back = (F.smear (F.conjugate i) g).act := by
     apply LinearMap.ext
     intro u
@@ -48,7 +48,7 @@ theorem LocalCore.basic (i : ι) {f g : SpaceTest}
   rw [hback,← F.same i]
   exact .basic _ _ hg ht
 
-theorem LocalCore.anti (h : LocalCore F O true A) (k : LocalCore F W true B)
+theorem LocalCorePair.anti (h : LocalCorePair F O true A) (k : LocalCorePair F W true B)
     (hs : apart O W) (x : R.smooth) :
     ⟪(A.act x : H),(B.act x : H)⟫_ℂ + ⟪(B.back x : H),(A.back x : H)⟫_ℂ = 0 := by
   have he : A.back * B.act = -(B.act * A.back) := h.2.spacelike k.1 hs
@@ -62,10 +62,10 @@ theorem LocalCore.anti (h : LocalCore F O true A) (k : LocalCore F W true B)
 /-- A vector and its adjoint reading are approximated by the same polynomials. -/
 def LocalVector (F : ContinuumFields R ι) (O : Set Momentum) (p : Bool)
     (x : R.smooth) (u v : H) : Prop :=
-  (u,v) ∈ closure {a : H × H | ∃ A, LocalCore F O p A ∧
+  (u,v) ∈ closure {a : H × H | ∃ A, LocalCorePair F O p A ∧
       a = ((A.act x : H),(A.back x : H))}
 
-theorem LocalCore.localize (h : LocalCore F O p A) (x : R.smooth) :
+theorem LocalCorePair.localize (h : LocalCorePair F O p A) (x : R.smooth) :
     LocalVector F O p x (A.act x : H) (A.back x : H) :=
   subset_closure ⟨A,h,rfl⟩
 
@@ -82,10 +82,10 @@ theorem LocalVector.anti (h : LocalVector F O true x u v)
   simp only [eA,eB]
   exact (hA.anti hB hs x).symm
 
-#print axioms XuGap.LocalCore.product
-#print axioms XuGap.LocalCore.basic
-#print axioms XuGap.LocalCore.anti
-#print axioms XuGap.LocalCore.localize
+#print axioms XuGap.LocalCorePair.product
+#print axioms XuGap.LocalCorePair.basic
+#print axioms XuGap.LocalCorePair.anti
+#print axioms XuGap.LocalCorePair.localize
 #print axioms XuGap.LocalVector.anti
 
 end XuGap

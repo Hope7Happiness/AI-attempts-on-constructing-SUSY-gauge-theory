@@ -45,8 +45,8 @@ theorem SliceGrowth.place {D : ℝ → H →L[ℂ] H} {m : ℕ} {C : ℝ}
   ⟨h.nonneg,fun j => (S.transport_bound _ _).trans (h.poly j)⟩
 
 theorem ContinuumSector.placed_local
-    (h : LocalCore X.fields (columnBall e r 0) p A) :
-    LocalCore X.fields (columnBall e r y) p (A.placed e y) := by
+    (h : LocalCorePair X.fields (columnBall e r 0) p A) :
+    LocalCorePair X.fields (columnBall e r y) p (A.placed e y) := by
   let z := (e:ℝ)⁻¹ • spaceVector y
   have hz : translated z (columnBall e r 0) = columnBall e r y := by
     ext x

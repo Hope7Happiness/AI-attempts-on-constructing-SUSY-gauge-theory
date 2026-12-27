@@ -28,7 +28,7 @@ theorem FieldApprox.placed_limit (y : Spatial) (j : ℕ) :
   exact ((S.transport ((e:ℝ)⁻¹ • spaceVector y)).continuous.tendsto _).comp (d.limit j)
 
 theorem FieldApprox.placed_inside (n : ℕ) (y : Spatial) (h : r+‖y‖ ≤ R) :
-    LocalCore X.fields (columnBall e R 0) p ((d.A n).placed e y) := by
+    LocalCorePair X.fields (columnBall e R 0) p ((d.A n).placed e y) := by
   have hi := columnBall_enlarge e y h
   have ha := X.placed_local e _ y (d.radius n)
   exact ⟨ha.1.enlarge hi,ha.2.enlarge hi⟩
@@ -38,7 +38,7 @@ theorem FieldApprox.pairs :
     ∃ W : ℕ → PolynomialPair S e m C b,
       MatrixLimit (fun n => (W n).left.corner e) (S.atSite e x D) atTop ∧
       MatrixLimit (fun n => (W n).right.corner e) (S.atSite e y F) atTop ∧
-      ∀ n, LocalCore X.fields (columnBall e R 0) (p ^^ q) ((W n).left.product (W n).right) := by
+      ∀ n, LocalCorePair X.fields (columnBall e R 0) (p ^^ q) ((W n).left.product (W n).right) := by
   obtain ⟨N,hN⟩ := eventually_atTop.1 (hd.and hf)
   have ha (n : ℕ) := hN (n+N) (Nat.le_add_left N n)
   refine ⟨fun n => X.spaced e (d.radius (n+N)) (f.radius (n+N)) hs

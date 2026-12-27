@@ -20,7 +20,7 @@ variable {H ι L : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
 
 structure FieldApprox (e : GapScale) (r : ℝ) (p : Bool) (D : ℝ → H →L[ℂ] H) where
   A : ℕ → CoreField S.resolution.smooth
-  radius : ∀ n, LocalCore X.fields (columnBall e r 0) p (A n)
+  radius : ∀ n, LocalCorePair X.fields (columnBall e r 0) p (A n)
   k : ℕ
   K : ℝ
   growth : ∀ n, SliceGrowth ((A n).corner e) k K

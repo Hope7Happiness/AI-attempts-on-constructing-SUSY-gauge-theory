@@ -33,16 +33,16 @@ theorem columnBall_time (hr : r+b.rOut ≤ R)
   simpa only [he,columnBall,map_zero,smul_zero,Metric.mem_closedBall,dist_eq_norm,
     sub_zero,← sub_sub] using hz
 
-theorem ContinuumSector.time_local (ha : LocalCore X.fields (columnBall e r y) p A)
+theorem ContinuumSector.time_local (ha : LocalCorePair X.fields (columnBall e r y) p A)
     (hr : r+b.rOut ≤ R) {t : ℝ} (ht : |t| < b.rOut) :
-    LocalCore X.fields (columnBall e R y) p (A.atTime e t) := by
+    LocalCorePair X.fields (columnBall e R y) p (A.atTime e t) := by
   have h := X.carries_shift (scaledPosition e t 0) (columnBall e r y)
   have hi := columnBall_time e hr y ht
   exact ⟨(h.polynomial ha.1).enlarge hi,(h.polynomial ha.2).enlarge hi⟩
 
 def ContinuumSector.spaced {m : ℕ} {C : ℝ}
-    (ha : LocalCore X.fields (columnBall e r 0) p A)
-    (hb : LocalCore X.fields (columnBall e r 0) q B)
+    (ha : LocalCorePair X.fields (columnBall e r 0) p A)
+    (hb : LocalCorePair X.fields (columnBall e r 0) q B)
     (hs : 6*(r+b.rOut) < ‖y-x‖)
     (h : SliceGrowth (A.corner e) m C) (g : SliceGrowth (B.corner e) m C) :
     PolynomialPair S e m C b where

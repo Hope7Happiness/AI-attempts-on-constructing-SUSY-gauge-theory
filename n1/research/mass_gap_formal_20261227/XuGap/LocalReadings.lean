@@ -32,7 +32,7 @@ variable [CompleteSpace H] {ι : Type} {R : UnitResolution H}
     (F : ContinuumFields R ι) (O : Set Momentum) (p : Bool) (x : R.smooth)
 
 def localReadings : Submodule ℝ (H × H) where
-  carrier := {a : H × H | ∃ A, LocalCore F O p A ∧ a = ((A.act x : H),(A.back x : H))}
+  carrier := {a : H × H | ∃ A, LocalCorePair F O p A ∧ a = ((A.act x : H),(A.back x : H))}
   zero_mem' := by
     let Z : CoreField R.smooth := ⟨0,0,fun u v => by simp⟩
     exact ⟨Z,⟨.zero _,.zero _⟩,rfl⟩

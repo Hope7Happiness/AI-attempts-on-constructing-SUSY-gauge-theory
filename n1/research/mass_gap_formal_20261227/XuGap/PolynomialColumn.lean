@@ -29,7 +29,7 @@ theorem CoreField.column_adjoint (y : Spatial) (v : H) :
 variable {ι L : Type} [Group L] [TopologicalSpace L] (X : ContinuumSector S L ι)
 
 theorem ContinuumSector.polynomial_column {p : Bool} {r R : ℝ}
-    (hr : r+b.rOut ≤ R) (ha : LocalCore X.fields (columnBall e r 0) p A) :
+    (hr : r+b.rOut ≤ R) (ha : LocalCorePair X.fields (columnBall e r 0) p A) :
     SliceLocalized S e hg h X.fields R p (timeBump b) := by
   intro y v
   rw [A.column_eq e y v hg h,A.column_adjoint e hg h]
