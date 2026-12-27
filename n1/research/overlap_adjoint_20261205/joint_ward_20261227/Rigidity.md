@@ -36,7 +36,7 @@ For $r=3$ the bound on a numerical change of the physical product is four. Thus 
 
 ## 2. Two numerical legs with proper rotation covariance in four dimensions
 
-Write $p_1=p$, $p_2=-p$, $s=p\cdot p$, and let $k=2j+1\in\{1,3,5\}$ be the degree of the first divergence. The second is obtained by exchanging legs and momenta. For $k=1$ the symmetric first-moment condition by itself gives a primitive with a pair in each slot. The two resulting metric products below have the required exchange symmetry.
+Write $p_1=p$, $p_2=-p$, $s=p\cdot p$, and let $k=2j+1\in\{1,3,5\}$ be the degree of the first divergence. The second is obtained by exchanging legs and momenta. At $k=1$ the first moment gives a primitive for the first leg. Under the proper rotation covariance and relabeling assumed here, the two metric products below make this primitive exchange-symmetric and hence solve the second leg as well.
 
 For all three degrees a covariant vector at slot one and a pair at slot two have the form
 $$
