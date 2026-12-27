@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.32.0 · assessed 2026-12-27.**
 
-**Map 1.32.0: graded credit; assessment state: proposed.**
+**Map 1.32.0: graded credit; assessment state: reviewed.**
 
 Cross-family reviewed completion of existing adjoint overlap D06.2, D11 and D08 after zero-credit D05 paired-witness evidence adoption; no criterion, weight, route, or scoring-rule change.
 
@@ -29,8 +29,6 @@ The main-only total for each active route equals its own score. [Publication aud
 **Independent completion review on the unchanged D06.2 and D11 and D08 criteria**
 
 [Frozen map 1.31.0](history/map_1_31_0/assessment.json) · [Decision plan](grade_transitions/map_1_32_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/754eea2c4b9c14db782458d6327b57c6cce539cb/n1/research/overlap_adjoint_20261205/map132-frozen-review-D06-2-dec27.md) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/754eea2c4b9c14db782458d6327b57c6cce539cb/n1/research/overlap_adjoint_20261205/map132-frozen-review-D11-dec27.md) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/754eea2c4b9c14db782458d6327b57c6cce539cb/n1/research/overlap_adjoint_20261205/map132-frozen-review-D08-dec27.md)
-
-**Local candidate, not published.** Independent implementation review is pending.
 
 The previously reviewed partial credit is retained and only the unearned graded share is added. The full atomic weight moves into completed credit; the scoring rule, weights, routes and acceptance conditions stay unchanged.
 
