@@ -6,7 +6,7 @@ For the full application, see [the six invariant calculations on words](WORDS.md
 
 ## What to check
 
-Let $E,F$ be the two lists of raising equations on the preceding and middle weight-zero word spaces. Let $X,Y$ be the matrices of the two differentials multiplied by $25200$. Each multiplication acts on a column vector from the left. The theorem `NormalizedExact` in [RawFields.lean](RawFields.lean) has the conclusion
+Let $E,F$ be the two lists of raising equations on the preceding and middle weight-zero word spaces. Let $X,Y$ be the matrices of the two differentials multiplied by $25200$. Each multiplication acts on a column vector from the left. The proposition `NormalizedExact` in [RawFields.lean](RawFields.lean) follows by `AmbientExact.normalized` from ambient exactness and the support bound on the preceding coordinates. Its conclusion is
 
 $$
  Fx=0\quad\Longrightarrow\quad
@@ -38,3 +38,5 @@ ce="$PWD/n1/research/overlap_adjoint_20261205/joint_ward_20261227/ce"
 The two runs print 49 and 67 axiom reports respectively. The second includes the first. The checker builds in a fresh directory with `--trust=0`, rejects warnings and accepts only `propext`, `Classical.choice` and `Quot.sound` in those reports. The arithmetic tests use `decide +kernel`. No compiled certificate is needed.
 
 These lemmas prove implications from finite identities. A complete application still has to specify the matrices, derive their entries and show that the word lists exhaust the relevant weights. Identification with the nonlinear field transformations and the analytic construction are separate arguments.
+
+The [clean build record](Replay.md) gives the exact input and result digests. A [separate scope review](Review.md) examines the field interpretation and the limits of the proof.
