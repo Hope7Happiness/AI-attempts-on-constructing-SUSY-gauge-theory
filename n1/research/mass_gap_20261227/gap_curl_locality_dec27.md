@@ -135,8 +135,11 @@ Equation (4) for the smeared field gives a factor $Es$ from the square root of
 the spatial volume. Undoing the boost contributes $(Es)^j$. The error in
 the squared estimate goes to zero with $E$ for each $L,s$. This proves (5).
 
-For an even form $B$ of weight $j$ take a transfer patch where the expanded
-null component has modulus at least $cEs$ before the boost. Its two inner
+For an even form $B$ of weight $j$ take a transfer patch where the component
+along the weight $+1$ null generator has modulus at least $cEs$ before the
+boost. The generator expands under conjugation by $U_\eta^{-1}$ while its
+eigenvalue on the transformed vectors contracts. Division is in the original
+frame. The two inner
 variations in the superalgebra have weight $j+1/2$. Applying (5), then the
 outer charge and the derivative inverse, gives
 $$
@@ -496,7 +499,7 @@ and the time derivative bounds the output energy on that band.
 The same holds for its adjoint. The odd anticommutation (18) at a fixed
 spatial margin gives (2) with a uniform constant.
 On a shell of radius $t\le c\eta$ the two variations and division by
-the expanded derivative cost
+the chosen nonvanishing transfer component cost
 $$
              c\,t^{3/2}\sqrt\eta/t=c\sqrt{\eta t}.
 $$
@@ -547,4 +550,3 @@ The order of limits is essential in three places. In (4) the transverse
 width tends to zero at fixed boosted energy. In (10) $E$ tends to zero
 at fixed $L,s$ before the block summations in (14). In (19) the positive
 averages are removed at fixed $f,\lambda$ before taking the other limits.
-
