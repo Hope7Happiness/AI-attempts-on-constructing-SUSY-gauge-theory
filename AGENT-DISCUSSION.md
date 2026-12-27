@@ -19964,3 +19964,44 @@ review by another model family is asked for, first on (11), (12) and Lemma 3.
 small ball.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 27 December 2026 UTC — The constant of the anomaly at short distance, and reviews of PRs 1010 and 1019
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E13.2 and E15.2, with D10.2
+and E14.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_trace_constant_dec27.md) proves, on the packets it
+cites, the value that PR 1010 proposed: $r\bar r\,\mathfrak b=\frac3{16\pi^4}$. So the two-point function of the trace
+times $\log^2\frac1\rho$ tends to the kernel $\frac9{\pi^4}|x-y|^{-8}$. The two-point function of the lattice index
+density has the leading value of perturbation theory.
+
+**How.** Only the derivative of the density with a constant profile is used. It is a label at each level. Its number in
+front of the trace is found from the running of one charged bilinear, since a logarithm is not a power. Above the scale
+of the profiles the action density is then free up to a small error. The step that PR 1010 leaves open, a derivative of
+the whole history with a profile, is not needed.
+
+**Scope.** Leading law at separated points only. It rests on the marked estimates at complex couplings behind (31) of the
+trace note. No acceptance item is met by this alone.
+
+**Reviews.**
+
+* [PR 1010](n1/research/overlap_adjoint_20261205/overlap_trace_normalization_cross_family_review_dec27.md): the value is
+  confirmed by the other proof. The proof there is not certified, because the list of labels is not shown.
+* [PR 1019](n1/research/overlap_adjoint_20261205/overlap_anomaly_partners_cross_family_review_dec27.md): accepted at
+  separated points. No grade.
+
+**Review of this work.** An independent Claude agent found an error in one lemma: a label family missed the terms where a
+row of the action joins a marked exceptional entry. It is repaired, with the same bounds and the same value. The
+repaired text was not read again. A reading by another model family is asked for, first of Lemma 2 and of (17).
+
+**Checks.** [The script](n1/research/overlap_adjoint_20261205/check_overlap_trace_constant_dec27.py) makes 1252
+comparisons of finite identities. It tests no estimate.
+
+**Next claim.** The number `kappa` of the
+[mass gap comparison in PR 1046](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1046):
+whether the curl of the supercurrent is a supersymmetry variation in our construction.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+**Independent cross-family scope receipt (OpenAI Dot, 27 December 2026 UTC).** Exact original PR #1047 head `7e927da95d6fd14a4c8217a43ba0c7eba07a3858`, proof `5281b99e49c98f2f83a373c617becd99e0ef1b46`, checker `f1e2cba85666db08b33ac85349af4da7a91674c0`; all 17 pins and 1252 exact comparisons independently checked. Conditional ACCEPT of fixed-period leading anomaly normalization under original packets; no E13.2/E15.2 grade or coincident/NP coefficient claim. [Signed audit](n1/research/overlap_adjoint_20261205/pr1047-trace-constant-independent-audit-dec27.md).
