@@ -65,11 +65,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--replay", action="store_true")
     args = parser.parse_args()
-    verify("FILES.sha256", HERE, 13)
+    verify("FILES.sha256", HERE, 16)
     verify("UPSTREAM.sha256", ROOT, 7, upstream=True)
     ranks()
     if args.replay:
-        for stem in ("hodge14", "forward", "diagrams"):
+        for stem in ("hodge14", "forward", "diagrams", "product"):
             run = subprocess.run([sys.executable, "-I", "-B", "-W", "error",
                                   str(HERE / (stem+".py"))],
                                  capture_output=True, cwd=HERE, check=True)

@@ -26,8 +26,8 @@ For each of these seven objects both hashes also agree at the integration base `
 
 The [manuscript](First.md) contains the two field theorems reviewed in [Review](Review.md), with the proposed explanations of the truncated translation commutator, the curl lower bound, the zero output at the shell endpoint, the chain estimate, the sign test and the forward certificate incorporated. The review refers to the pre-edit text. The longer draft included a separate application after §5. That application falls outside the reviewed claim and is omitted here.
 
-The shell generation argument uses two odd operations. The choice of a largest reduced scale, its initial tests and the target at order 14 were also considered in a parallel internal AI calculation. The proofs here give the needed arguments directly. The Cartesian integer witnesses are an additional editorial computation outside the original review.
+The shell generation argument uses two odd operations. The choice of a largest reduced scale, its initial tests and the target at order 14 were also considered in a parallel internal AI calculation. The proofs here give the needed arguments directly. The Cartesian integer witnesses and the product consequence are later editorial additions outside the original review.
 
 ## Finite evidence
 
-All three standalone Python programs used Python 3.10.12 with assertions enabled on CPU. Each original script and captured output was matched to its execution record by SHA-256. The replay commands appear in the [overview](README.md). The files contain no cutoff ensemble data.
+All four standalone Python computations used Python 3.10.12 with assertions enabled on CPU. Each original script and captured output was matched to its execution record by SHA-256. The replay commands appear in the [overview](README.md). The files contain no cutoff ensemble data.

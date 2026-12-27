@@ -8,6 +8,8 @@ Take derivatives before setting $c(0)=0$. The proof uses the nonzero curl and Wa
 
 [Theorem 2](First.md#5-a-direct-test-on-the-single-target-space) applies this comparison at $N=14$, $n=3$, $c_{\rm ph}=0$, opposite spin $j=0$. Here $w=18$ and $\beta=w+n=21$. The physical associated-graded cohomology in this sector is zero. The incoming and outgoing comparison ranks exhaust the 46 and 15 dimensions of the two nonempty invariant blocks.
 
+[A further consequence](Product.md) gives a quantitative test of the comparison on products. In the free algebra $J_1 X=0$. At a finite normalization level the reduced bilinear map on the same inputs has a component, modulo closed corrections, of size comparable to $|\gamma_l/\zeta_l|$. It tends to zero more slowly than $M^{-4\epsilon}$. The proof uses one linear shell to transfer the nonzero curl bound and then a product Ward estimate. It concerns a separated expansion with fixed profiles.
+
 ## Scope
 
 Work on the selected centered separated-field quotient for the massless adjoint overlap construction on four antiperiodic spin axes. Keep the periodic gauge links, trivial center background, all saturations and the original normalization. First take the cutoff limit at fixed period and then the selected period limit. The proof assumes the analytic construction, zero vacuum energy and the seven [pinned inputs](Inputs.md), including their November hypotheses.
@@ -27,7 +29,7 @@ python3 -I -B -W error check.py
 python3 -I -B -W error check.py --replay
 ```
 
-The first command verifies the files, upstream pins and agreement of the three records. The second also repeats the three CPU calculations. Original runs used Python 3.10.12. The finite checks address the comparison algebra. The physical estimates are written arguments in [First](First.md).
+The first command verifies the files, upstream pins and agreement of the three records. The second also repeats the three rank calculations and a small free-product check. Original runs used Python 3.10.12. The finite checks address the comparison algebra. The physical estimates are written arguments in [First](First.md).
 
 ## Provenance
 
