@@ -21170,3 +21170,41 @@ Python 3.13.2 and SymPy 1.14.0. All 22 supporting programs passed.
 The uniform estimates are written proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Uniform local measurements in Xu Appendix D.2
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 0859053e07c8f1e111c2eaa049679992c654756a.
+Proof f9563938122313144a0cd47b49a599660fc49bbb.
+
+For $N=1+H$ in radius-one units and $S=i\Gamma[Q_0,A]$,
+[weighted density](n1/research/mass_gap_formal_20261227/XuGap/GraphDense.lean)
+of $N^m(t+S)\mathcal D_\infty$ at sufficiently large $t$ gives
+graph preservation by the resolvent $R_t$. The energy order $m$
+can depend on the field. Iterating $R_u=R_t+(t-u)R_tR_u$ on both
+graph coordinates with $(t-u)\|R_t\|<1$ gives one common $u>0$
+for all generators and the adjoint. This proves commutation of
+the first variation with remote even smears, hence the odd
+anticommutator. The odd box uses the full column.
+
+At energy $E$ and radius $r$, the centered shells cost
+$L Er\,2^{-j}$ at transfer $Er\,4^{-j}$ in the scaled units,
+with $L$ the fixed sum of patch costs. Centering, removal of
+the time average and the two Hermitian parts give
+[the bound](n1/research/mass_gap_formal_20261227/XuGap/BallSmall.lean)
+$$
+ \|P_E(X-\langle\Omega,X\Omega\rangle\,1)P_E\|\le8L Er
+ \qquad(0<Er\le1)
+$$
+for every even local contraction under EvenLocalBand.
+[Distinct internal AI review](n1/research/mass_gap_formal_20261227/formal_local_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit, same family.
+Lean 4.19.0, lake build XuGap and two clean trust-zero replays
+including python3 -I -B -W error verify.py --render agreed on
+1,164 declarations in 244 modules. D3 moves the separate
+[conditional deduction](n1/research/mass_gap_formal_20261227/SCORE.md)
+from 72 to 76. The uniform lift and common continuum realization
+remain open. No construction grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
