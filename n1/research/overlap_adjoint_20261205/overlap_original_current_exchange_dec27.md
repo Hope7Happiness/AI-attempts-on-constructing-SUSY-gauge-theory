@@ -264,8 +264,10 @@ The second argument on the right is $\zeta$.
 This is an identity on **all** coefficients
 and implies the same equality after differentiating,
 including the dependence of $\psi_*$ on the
-marks. At $\varphi=0$ the first marked derivative
-along this section is the partial derivative,
+marks. Now put the real tilt, the other spectator
+sources and $\varphi$ at zero, and evaluate the
+resulting derivatives at zero marks. The first
+marked derivative along this section is the partial derivative,
 by stationarity. The second on the right is
 $-G_{22}$ by Two-current (13). Thus the change
 from (6) in the restored second derivative is
