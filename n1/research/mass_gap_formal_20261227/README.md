@@ -41,7 +41,7 @@ on the nonnegative reals and transfers its exact inequalities to the reals.
 
 For $E_n=e(1+2^{-n})/2$, $E_n-E_{n+1}=e\,2^{-n}/4$.
 The transfer estimate at relative transfer $4^{-m}$, $m$ natural,
-and the derivative estimate at radius $2^{l+2n}/e$ are the assumptions
+and the derivative estimate at radius $2^{l+2n}/e$ are the two inputs of **sector_gap**
 $$
  \begin{aligned}
  B(E)&\le C(E^5 2^{-3m}+2^{2m}G(E)/E),\\
@@ -66,6 +66,55 @@ $$
       \quad\Longrightarrow\quad D_I(e/2)=0
 $$
 in the notation of the Lean compression. This is **zero_compression**.
+
+### 2.1. Derivation of the quadratic estimate
+
+Input **5899848cd903abbfcd55d3388cc4ac478d4d2be4**, proof
+**37aebd14a0eda5bfbdc0e8a462e07e93fb002eac**.
+[Independent AI review](formal_transfer_review_dec27.md), E2–E5.
+
+In [Transfer](XuGap/Transfer.lean) let $A,B$ be the bounded generators
+on the upper and lower energy bands with lower bound $a$ and upper
+bound $b$, respectively. For a block $U$ between the bands and
+$0<h\le a-b$,
+$$
+ h\|U\|\le\|AU\|-\|UB\|\le\|AU-UB\|.
+$$
+In dilated coordinates $y$ the translated block has derivative
+$iR(AU-UB)$ by [Resolution](XuGap/Resolution.lean). For a compact
+test $f$ write $S(f)=R^4\int d^4y\,f(y)U(y)$. Then
+$$
+ iR(AS(f)-S(f)B)=-S(\partial_0 f),\qquad
+ (Rh)^k\|S(f)\|\le R^4\|\partial_0^k f\|_1\sup_y\|U(y)\|.
+$$
+Write $C(k)$ for the bound on the total derivative norm over the
+test components. [Intermediate](XuGap/Intermediate.lean) gives
+$2C(0)R^4 B(E_n)^2$ for the two low commutator terms together.
+For the high bands $(E_n,2e]$ and $(2^j e,2^{j+1}e]$, $j\ge1$,
+the respective gaps are bounded below by $2^j h_n$ starting at
+$j=0$, where $h_n=E_n-E_{n+1}$. Use the block bound $K e^5 2^{mj}$
+with fixed growth order $m$. At $k=\max(56,2m+1)$ the majorant
+is uniform in the mass-one mollifier used in
+[PointLimit](XuGap/PointLimit.lean). Both commutator orders give
+$$
+ \sum_{\substack{j\ge0\\\mathrm{energy\ bands}}}
+  2 C(k) R^4 K^2 e^{10}(Rh_n)^{-k}2^{(2m-k)j}
+ \le 4 C(k) R^4 K^2 e^{10}(Rh_n)^{-k}.
+$$
+The point limit therefore passes through the series. With
+$R=2^{l+2n}/e$, [Shrinking](XuGap/Shrinking.lean) bounds the last
+expression by $4 C(k)K^2 4^k e^6 2^{-44l-40n}$.
+
+At fixed separation $h>0$, with one block bound $M2^{mj}$, the
+same calculation at $k=m+5$ bounds each entire high tail by
+$2C(m+5)M/(Rh^{m+5})$ for $R\ge1$.
+[FixedTransfer](XuGap/FixedTransfer.lean) proves **gap_of_resolutions**
+from the tested Ward expansion, translation and growth data and
+strong band exhaustions for the charge and its adjoint. This removes
+the quadratic estimate and the two high-transfer limits as independent
+inputs. The finite-energy smears must be genuine integrals in a physical
+realization. Strict smallness, interpolation, the local Ward identities,
+cyclicity, vacuum inclusion and uniqueness remain hypotheses.
 
 ## 3. Dense cyclic family and spectrum
 
@@ -149,7 +198,7 @@ executable encounters the macOS loader error for __DATA_CONST.
 
 ~~~sh
 MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
-lake env lean --run .lake/packages/mathlib/Cache/Main.lean get Mathlib.Analysis.InnerProductSpace.Adjoint Mathlib.Analysis.InnerProductSpace.Projection Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.SpecificLimits.Basic Mathlib.MeasureTheory.Integral.Bochner.Basic Mathlib.MeasureTheory.Constructions.BorelSpace.Real Mathlib.Tactic.Linarith Mathlib.Tactic.GCongr Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Tactic.FieldSimp Mathlib.Tactic.NormNum
+lake env lean --run .lake/packages/mathlib/Cache/Main.lean get Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts Mathlib.Analysis.Normed.Group.Tannery Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap Mathlib.Analysis.InnerProductSpace.Adjoint Mathlib.Analysis.InnerProductSpace.Projection Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.SpecificLimits.Basic Mathlib.MeasureTheory.Integral.Bochner.Basic Mathlib.MeasureTheory.Constructions.BorelSpace.Real Mathlib.Tactic.Linarith Mathlib.Tactic.GCongr Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Tactic.FieldSimp Mathlib.Tactic.NormNum
 ~~~
 
 The checker rebuilds the pinned proof files at trust level zero in a
