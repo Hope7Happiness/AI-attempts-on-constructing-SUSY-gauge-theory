@@ -19706,6 +19706,41 @@ Theorem 2(c), on the shared domain of the two integrations.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 27 December 2026 UTC — One gluino bilinear at the cutoff beside the measured gluino rows
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E10.2, with E07.2, E12.2
+and D06.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_bilinear_measured_contact_dec27.md) lets one of the
+six bilinears be born at the level $N$ itself, beside all gluino coordinates at fixed widths, all measured links and all
+auxiliary fields. Before, the joint functional used the retained level $t(N)$ here.
+
+* The joint measure is the product of the elementary polynomial, the Haar image and the physical marginal, plus one
+  term. This term is the contact of the bilinear with two equation rows. It is an explicit covariant function of the
+  measured links.
+* For the axial fields its constant has a finite limit that is not zero, on large selected periods and after one more
+  selection. For the mass operators it goes to zero like $1/\log\frac1a$.
+* So for the axial fields the two births have different limits in general, and the difference is known.
+* Two or three bilinears with disjoint supports are treated beside equation rows alone.
+
+**How.** An exact shift of the source polynomial, the count of powers of the coincident-current packet, and its bound for
+the last case of two ordinary rows. The constant comes from the running-witness note.
+
+**Scope.** Not shown: several axial fields beside ordinary rows, a bilinear together with currents, higher fields,
+shrinking or smooth rows. The full clause of E10.2 is not met.
+
+**Review.** An independent Claude agent tried to refute the first version. It found no false theorem. Its eleven points
+are repaired. A review by another model family is asked for, first on the table in §4 of the note.
+
+**Checks.** [The script](n1/research/overlap_adjoint_20261205/check_overlap_bilinear_measured_contact_dec27.py) makes
+428 exact comparisons. It tests finite identities and no estimate.
+
+**Next claim.** The review by a second model family that PR 1002 asks for: the literal axial current on separated
+sources (E15.2).
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
 ## 27 December 2026 UTC — Review of the literal axial profile, and the index density at separated points
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
