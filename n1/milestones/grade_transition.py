@@ -24,6 +24,7 @@ COMPLETION_STAGES = {
     '1.22.0': (('adjoint_overlap', 'F03', F(1)), ('adjoint_overlap', 'F07', F(1))),
     '1.24.0': (('adjoint_overlap', 'F10', F(2)),),
     '1.29.0': (('adjoint_overlap', 'F09', F(2)),),
+    '1.33.0': (('adjoint_overlap', 'E14.2', F(4,5)),),
     '1.32.0': (('adjoint_overlap', 'D06.2', F(4,5)), ('adjoint_overlap', 'D11', F(2)), ('adjoint_overlap', 'D08', F(2))),
     '1.31.0': tuple(('adjoint_overlap', atom, F(1)) for atom in ('D12', 'E09', 'E11', 'F06')),
     # Exact four-leaf reviewed frontier.
@@ -41,6 +42,7 @@ COMPLETION_REASONS = {
                'no criterion, weight, route, or scoring-rule change.'),
     '1.29.0': ('Cross-family reviewed completion of existing adjoint overlap F09; '
                'no criterion, weight, route, or scoring-rule change.'),
+    '1.33.0': 'Cross-family reviewed completion of existing adjoint overlap E14.2 on the same retained physical stress/translation and vacuum normalization scope; no criterion, weight, route, or scoring-rule change.',
     '1.32.0': 'Cross-family reviewed completion of existing adjoint overlap D06.2, D11 and D08 after zero-credit D05 paired-witness evidence adoption; no criterion, weight, route, or scoring-rule change.',
     '1.31.0': ('Cross-family reviewed completion of existing adjoint overlap D12, E09, E11 and F06; '
                'no criterion, weight, route, or scoring-rule change.'),
@@ -210,6 +212,252 @@ AUTH_130 = {'D03.2.2': {'proofs': {'9327f144481ac45a29055df2d0aa0bca40092993:n1/
                     'limits; signed different-family scientific reviewer, exact root-recorder receipt.')}}
 HELD_130 = ["D01.2", "D06.2", "D08", "D11", "D12", "E07.2", "E08.2", "E09", "E10.2", "E11",
             "E12.2", "E13.2", "E14.2", "E15.2", "E16.2", "F06"]
+AUTH_133 = {'row': {'atom': 'E14.2',
+         'route': 'adjoint_overlap',
+         'weight': '4/5',
+         'prior_grade': '3/4',
+         'grade': '1',
+         'status': 'complete',
+         'grade_basis': 'On the same selected massless all-four-axis AP common continuum of retained D10.2 '
+                        'polynomial and measured words, construct the normalized local stress tensor Θ=rΘ¹ by '
+                        'unit translation flux, identify the allowed two improvement directions (dimension at '
+                        'most four, symmetric representative fixed by flux), prove insertion translation Ward '
+                        'identities with local bounded-degree product-determined contacts and rigid measured '
+                        'graph-frame translation, and identify the averaged integrated stress action with the '
+                        'actual reconstructed translation generators H,P by the common graph core and strong '
+                        'resolvent limits. The physical supersymmetry vacuum-energy normalization is m=−ae=0 '
+                        'from Algebra (23) and Energy (25), with its separately accepted cross-family review '
+                        '6512288511 on PR #882; shifting the reconstructed H alone is not sufficient. '
+                        'Independent signed Claude Opus 5.6 PR #1048 explicitly accepts E14.2 against its '
+                        'unchanged text and the scope of §§3–4. No separate edge deformation or '
+                        'lattice-displacement comparison is implied.',
+         'review': 'overlap_joint_stress_cross_family_review_dec27.md',
+         'reviewer': 'Claude Opus 5.6 (Anthropic)',
+         'reviewer_family': 'Anthropic Claude',
+         'author_family': 'OpenAI GPT-6',
+         'review_sections': '§1 exact thirteen proof pins and independence; §2 all frozen clauses; §3 rigid '
+                            'measured-graph and E14.1 displacement scope; §4 limits and six clarifications '
+                            'including actual e=0 by Algebra (23), Energy (25); §5 finite checks only.',
+         'review_receipt': {'kind': 'signed_pull_request',
+                            'id': 6075890006,
+                            'commit': '477ae46957d6b01bf84b38ed5d959f50e9bd54b3',
+                            'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1048',
+                            'author_id': 256404220,
+                            'author_login': 'lbotao399-stack'},
+         'proofs': ['overlap_joint_stress_freedom_dec27.md',
+                    'overlap_joint_stress_jets_dec27.md',
+                    'overlap_joint_stress_transport_dec27.md',
+                    'overlap_joint_stress_symmetric_dec27.md',
+                    'overlap_joint_stress_measured_dec27.md',
+                    'overlap_joint_stress_real_dec27.md',
+                    'overlap_joint_stress_polarization_dec27.md',
+                    'overlap_joint_stress_strip_dec27.md',
+                    'overlap_joint_stress_ends_dec27.md',
+                    'overlap_joint_stress_surface_dec27.md',
+                    'overlap_joint_stress_prepared_dec27.md',
+                    'overlap_joint_stress_filter_dec27.md',
+                    'overlap_joint_stress_uniform_dec27.md'],
+         'proof_sections': {'overlap_joint_stress_freedom_dec27.md': 'Freedom (2)–(4), §4: unit translation '
+                                                                     'flux, two improvements, dimension ≤4, '
+                                                                     'symmetry and mean-zero stress '
+                                                                     'normalization.',
+                            'overlap_joint_stress_jets_dec27.md': 'Jets (1)–(5): normal-derivative contact '
+                                                                  'expansion, complete product-determined '
+                                                                  'contacts on polynomial fields.',
+                            'overlap_joint_stress_transport_dec27.md': 'Transport (2)–(4): triangular '
+                                                                       'normal-coordinate/position '
+                                                                       'transformation, physical spin rotation '
+                                                                       'and Ward contact transport.',
+                            'overlap_joint_stress_symmetric_dec27.md': 'Symmetric (1),(3)–(5): covariant '
+                                                                       'symmetric tensor contact choice; '
+                                                                       'homogeneous freedoms at degree 2,3.',
+                            'overlap_joint_stress_measured_dec27.md': 'Measured (1),(3): joint retained-level '
+                                                                      'measured and polynomial hierarchy, '
+                                                                      'rigid graph-frame insertion '
+                                                                      'translation; no edge deformation.',
+                            'overlap_joint_stress_real_dec27.md': 'Real §§1–4: energy-bounded words, averaged '
+                                                                  'stress flux signs and translation action, '
+                                                                  'time support below R/4.',
+                            'overlap_joint_stress_polarization_dec27.md': 'Polarization: full off-diagonal '
+                                                                          'extension and common reflected '
+                                                                          'semigroup tests.',
+                            'overlap_joint_stress_strip_dec27.md': 'Strip §2: analytic strip, positive support '
+                                                                   'margin R/4−rho_E with R>8rho_E.',
+                            'overlap_joint_stress_ends_dec27.md': 'Ends: endpoint moments and uniformly '
+                                                                  'controlled averaged stress insertion.',
+                            'overlap_joint_stress_surface_dec27.md': 'Surface: spatially and temporally '
+                                                                     'averaged flux convergence on common core '
+                                                                     'to actual H,P.',
+                            'overlap_joint_stress_prepared_dec27.md': 'Prepared §2: prepared local core and '
+                                                                      'strong/resolvent limit; zero mean '
+                                                                      'tensor tied to HΩ=0.',
+                            'overlap_joint_stress_filter_dec27.md': 'Filter: common energy graph core and '
+                                                                    'spectral localization.',
+                            'overlap_joint_stress_uniform_dec27.md': 'Uniform: uniform stress/translation '
+                                                                     'estimates, strong resolvent '
+                                                                     'identification without assuming '
+                                                                     'commutation of finite operators.'},
+         'hypothesis_checks': ['Same original massless adjoint-overlap SU(2) fitted family, Selection (1)–(3), '
+                               'almost every reference coupling on the selected cutoffs and periods; all four '
+                               'antiperiodic spin axes and trivial center background, common retained D10.2 '
+                               'and D08 continuum functional. Conditional on the cited packets and November '
+                               'inputs.',
+                               'Θ=rΘ¹ in the common functional has unit translation flux. Freedom (2) '
+                               'classifies dimension-at-most-four improvements: y₁ imaginary and y₃ real for '
+                               'reflection covariance, with two free improvement numbers and the independent '
+                               'covariant contact choice K. A symmetric representative is fixed by flux and '
+                               'short-distance comparison. Symmetric K homogeneous contact freedom has '
+                               'dimensions 20 and 60 at degrees 2 and 3, not uniqueness there.',
+                               'Jets (1)–(5), Transport and Symmetric give bounded-degree local contacts '
+                               'determined by the products, including normal derivatives and frame spin '
+                               'generators. Rotation covariance is simple for T°; T uses Transport change of '
+                               'variables. Measured (3) translates the whole retained graph/frame insertion; '
+                               'measured coefficient measure is outside the polynomial functional and '
+                               'independent of its positions.',
+                               'Real, Surface, Prepared, Filter and Uniform identify the averaged integral '
+                               'T00=−Θ44, T0j=iΘ4j with reconstructed H≥0,P on the exact preserved common '
+                               'core, strong and strong-resolvent limits. Real §4 uses Operators Thm2, Real §3 '
+                               'tν is Ward §3; Euclidean time support below one quarter. Strip §2 margin '
+                               'R/4−rho_E requires R>8rho_E.',
+                               'Vacuum clause specifically physical local current bracket m=−ae=0 by Algebra '
+                               '(23), Energy (25), not merely shifting H to annihilate Ω. Energy uses color '
+                               'flux and periodic spin at fixed period via lifts; prior OpenAI cross-family PR '
+                               '#882 review 6512288511 accepted Lemma2. The thirteen proof review does not '
+                               're-audit every antecedent packet or the November input.'],
+         'excluded_claims': ['No uniqueness of continuum limit, no unique vacuum sector and no mass gap. '
+                             'Almost every reference coupling, only selected cutoffs and periods.',
+                             'No separate independent motion of measured-graph edges, no renormalized loop '
+                             'Ward identity, no arbitrary microscopic raw-at-N measured source. The direct '
+                             'identity for rigid insertion translation is the declared retained hierarchy, not '
+                             'a wider deformation theorem.',
+                             'No comparison with lattice displacement E14.1 or identification of separate '
+                             'finite-lattice stress pieces at mass zero. E14.1 has its distinct massive '
+                             'coupling sequence; if the wider displacement/edge-deformation interpretation '
+                             'were required, review is HOLD.',
+                             'Contacts are local, bounded-degree and determined by products, but no numerical '
+                             'contact is computed. Freedom classification dimension at most four. Finite '
+                             'checker 1329 exact comparisons tests no estimate.',
+                             'No additional credit for E08/E10/E12/E13/E16, or any other held criterion. No '
+                             'reassessment of D08, D06.2 or others, unchanged rubric and weights.'],
+         'next_action': 'Keep the same selected physical stress/translation and vacuum normalization. Continue '
+                        'held D01.2, E07.2, E08.2, E10.2, E12.2, E13.2, E15.2 and E16.2 independently; '
+                        'separate measured edge deformation and E14.1 lattice-displacement comparison remain '
+                        'outside E14.2 credit.'},
+ 'sources': {'overlap_joint_stress_freedom_dec27.md': {'id': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f:n1/research/overlap_adjoint_20261205/overlap_joint_stress_freedom_dec27.md',
+                                                       'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_stress_freedom_dec27.md',
+                                                       'commit': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f',
+                                                       'blob_sha': '556ddf606ea744dcd424d074ad8f2401c87b7893',
+                                                       'kind': 'proof_note',
+                                                       'pull_request': 1014,
+                                                       'availability': 'assessed_main',
+                                                       'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f/n1/research/overlap_adjoint_20261205/overlap_joint_stress_freedom_dec27.md'},
+             'overlap_joint_stress_jets_dec27.md': {'id': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f:n1/research/overlap_adjoint_20261205/overlap_joint_stress_jets_dec27.md',
+                                                    'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_stress_jets_dec27.md',
+                                                    'commit': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f',
+                                                    'blob_sha': '9ed6805a35efc5960c8a3c0f82d055fb0dea1b38',
+                                                    'kind': 'proof_note',
+                                                    'pull_request': 1014,
+                                                    'availability': 'assessed_main',
+                                                    'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f/n1/research/overlap_adjoint_20261205/overlap_joint_stress_jets_dec27.md'},
+             'overlap_joint_stress_transport_dec27.md': {'id': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f:n1/research/overlap_adjoint_20261205/overlap_joint_stress_transport_dec27.md',
+                                                         'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_stress_transport_dec27.md',
+                                                         'commit': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f',
+                                                         'blob_sha': '6dd0765ca4a57fba179b3266357d5bb04c8edb5f',
+                                                         'kind': 'proof_note',
+                                                         'pull_request': 1014,
+                                                         'availability': 'assessed_main',
+                                                         'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f/n1/research/overlap_adjoint_20261205/overlap_joint_stress_transport_dec27.md'},
+             'overlap_joint_stress_symmetric_dec27.md': {'id': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f:n1/research/overlap_adjoint_20261205/overlap_joint_stress_symmetric_dec27.md',
+                                                         'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_stress_symmetric_dec27.md',
+                                                         'commit': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f',
+                                                         'blob_sha': '96c925efc533d89c3d398527d501033624f470b0',
+                                                         'kind': 'proof_note',
+                                                         'pull_request': 1014,
+                                                         'availability': 'assessed_main',
+                                                         'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f/n1/research/overlap_adjoint_20261205/overlap_joint_stress_symmetric_dec27.md'},
+             'overlap_joint_stress_measured_dec27.md': {'id': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f:n1/research/overlap_adjoint_20261205/overlap_joint_stress_measured_dec27.md',
+                                                        'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_stress_measured_dec27.md',
+                                                        'commit': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f',
+                                                        'blob_sha': '4ce4f2a83f8b636b03723e37bc880a1b0f563936',
+                                                        'kind': 'proof_note',
+                                                        'pull_request': 1014,
+                                                        'availability': 'assessed_main',
+                                                        'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f/n1/research/overlap_adjoint_20261205/overlap_joint_stress_measured_dec27.md'},
+             'overlap_joint_stress_real_dec27.md': {'id': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f:n1/research/overlap_adjoint_20261205/overlap_joint_stress_real_dec27.md',
+                                                    'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_stress_real_dec27.md',
+                                                    'commit': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f',
+                                                    'blob_sha': '2963efb39779780601048ba6d19fcc145df15187',
+                                                    'kind': 'proof_note',
+                                                    'pull_request': 1014,
+                                                    'availability': 'assessed_main',
+                                                    'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f/n1/research/overlap_adjoint_20261205/overlap_joint_stress_real_dec27.md'},
+             'overlap_joint_stress_polarization_dec27.md': {'id': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f:n1/research/overlap_adjoint_20261205/overlap_joint_stress_polarization_dec27.md',
+                                                            'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_stress_polarization_dec27.md',
+                                                            'commit': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f',
+                                                            'blob_sha': 'b06d62a15c79d3fa6c583de635cfc99502ed052b',
+                                                            'kind': 'proof_note',
+                                                            'pull_request': 1014,
+                                                            'availability': 'assessed_main',
+                                                            'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f/n1/research/overlap_adjoint_20261205/overlap_joint_stress_polarization_dec27.md'},
+             'overlap_joint_stress_strip_dec27.md': {'id': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f:n1/research/overlap_adjoint_20261205/overlap_joint_stress_strip_dec27.md',
+                                                     'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_stress_strip_dec27.md',
+                                                     'commit': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f',
+                                                     'blob_sha': '40c69c612a2e1a577b0d0947da0c7f0fe7b9f679',
+                                                     'kind': 'proof_note',
+                                                     'pull_request': 1014,
+                                                     'availability': 'assessed_main',
+                                                     'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f/n1/research/overlap_adjoint_20261205/overlap_joint_stress_strip_dec27.md'},
+             'overlap_joint_stress_ends_dec27.md': {'id': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f:n1/research/overlap_adjoint_20261205/overlap_joint_stress_ends_dec27.md',
+                                                    'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_stress_ends_dec27.md',
+                                                    'commit': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f',
+                                                    'blob_sha': '70b2c09524ae103d6f4f09968730a8ff6917d5c0',
+                                                    'kind': 'proof_note',
+                                                    'pull_request': 1014,
+                                                    'availability': 'assessed_main',
+                                                    'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f/n1/research/overlap_adjoint_20261205/overlap_joint_stress_ends_dec27.md'},
+             'overlap_joint_stress_surface_dec27.md': {'id': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f:n1/research/overlap_adjoint_20261205/overlap_joint_stress_surface_dec27.md',
+                                                       'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_stress_surface_dec27.md',
+                                                       'commit': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f',
+                                                       'blob_sha': '017fbb06adc8c1a9036107fe507a005e3f1ee0c5',
+                                                       'kind': 'proof_note',
+                                                       'pull_request': 1014,
+                                                       'availability': 'assessed_main',
+                                                       'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f/n1/research/overlap_adjoint_20261205/overlap_joint_stress_surface_dec27.md'},
+             'overlap_joint_stress_prepared_dec27.md': {'id': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f:n1/research/overlap_adjoint_20261205/overlap_joint_stress_prepared_dec27.md',
+                                                        'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_stress_prepared_dec27.md',
+                                                        'commit': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f',
+                                                        'blob_sha': '9968e811981bda7224672023d0c50c130cc34489',
+                                                        'kind': 'proof_note',
+                                                        'pull_request': 1014,
+                                                        'availability': 'assessed_main',
+                                                        'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f/n1/research/overlap_adjoint_20261205/overlap_joint_stress_prepared_dec27.md'},
+             'overlap_joint_stress_filter_dec27.md': {'id': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f:n1/research/overlap_adjoint_20261205/overlap_joint_stress_filter_dec27.md',
+                                                      'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_stress_filter_dec27.md',
+                                                      'commit': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f',
+                                                      'blob_sha': 'aa3664da5e10754451ca3e77d5b57a7651e5b7f6',
+                                                      'kind': 'proof_note',
+                                                      'pull_request': 1014,
+                                                      'availability': 'assessed_main',
+                                                      'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f/n1/research/overlap_adjoint_20261205/overlap_joint_stress_filter_dec27.md'},
+             'overlap_joint_stress_uniform_dec27.md': {'id': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f:n1/research/overlap_adjoint_20261205/overlap_joint_stress_uniform_dec27.md',
+                                                       'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_stress_uniform_dec27.md',
+                                                       'commit': '8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f',
+                                                       'blob_sha': 'a75ececd62d3174de146215912c010306ad13002',
+                                                       'kind': 'proof_note',
+                                                       'pull_request': 1014,
+                                                       'availability': 'assessed_main',
+                                                       'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f/n1/research/overlap_adjoint_20261205/overlap_joint_stress_uniform_dec27.md'},
+             'overlap_joint_stress_cross_family_review_dec27.md': {'id': '477ae46957d6b01bf84b38ed5d959f50e9bd54b3:n1/research/overlap_adjoint_20261205/overlap_joint_stress_cross_family_review_dec27.md',
+                                                                   'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_stress_cross_family_review_dec27.md',
+                                                                   'commit': '477ae46957d6b01bf84b38ed5d959f50e9bd54b3',
+                                                                   'blob_sha': 'a14f206c181603a4bec278803a3d6655df054a85',
+                                                                   'kind': 'scope_review',
+                                                                   'pull_request': 1048,
+                                                                   'availability': 'assessed_main',
+                                                                   'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/477ae46957d6b01bf84b38ed5d959f50e9bd54b3/n1/research/overlap_adjoint_20261205/overlap_joint_stress_cross_family_review_dec27.md'}},
+ 'source_main': {'commit': '3e9bccbcc84468cb37424a469b00f86a9324d0b5',
+                 'tree': '6de4b00ece1c8b6cd606095efc315c7beb4d52cb'}}
+HELD_133 = ['D01.2', 'E07.2', 'E08.2', 'E10.2', 'E12.2', 'E13.2', 'E15.2', 'E16.2']
 AUTH_132 = {'D06.2': {'proofs': {'b6a91e1520ef1d338db34ef91100a82d0d61d0fd:n1/research/overlap_adjoint_20261205/overlap_joint_covariance_joint_dec27.md': ('9fa47ef5e44830ca1cd6a6b248637c0a923896e0',
                                                                                                                                                 1006,
                                                                                                                                                 'Joint '
@@ -856,6 +1104,8 @@ def plan_path(api, version):
 
 def plan(api, version=FIRST_VERSION):
     """Read the exact stage descriptor; source/review pin checks occur on replay."""
+    if version == '1.33.0':
+        require(AUTH_133 is not None, 'Map 1.33 scientific authorization is pending')
     if version == '1.32.0':
         require(AUTH_132 is not None and AUTH_132_D05 is not None and AUTH_132_D05_PINS is not None, 'Map 1.32 scientific authorization is pending')
     if version == '1.31.0':
@@ -1015,6 +1265,8 @@ def _pending(api, version):
     if completion:
         require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions']) == authorized,
                 'unexpected authorized completion frontier for ' + version)
+    if version == '1.33.0':
+        require(descriptor['sources'] == AUTH_133['sources'] and descriptor['decisions'] == [AUTH_133['row']] and descriptor['source_main'] == AUTH_133['source_main'] and descriptor['refused'] == HELD_133, 'Map 1.33 exact cross-family E14.2 signed PR authorization or held frontier changed')
     if version == '1.32.0':
         require(set(AUTH_132) == {'D06.2','D11','D08'} and descriptor['refused'] == HELD_132 and descriptor['d05_adoption'] == AUTH_132_D05, 'Map 1.32 exact authorization, D05 adoption or held frontier changed')
     if version == '1.31.0':
@@ -1097,13 +1349,22 @@ def _pending(api, version):
         rname = row['review']
         rsrc = held[ids[rname]]
         receipt = row['review_receipt']
-        require(rsrc['kind'] == 'scope_review' and ids[rname] not in old_ids
-                and isinstance(receipt, dict) and set(receipt) == {'id', 'commit', 'url'}
-                and type(receipt['id']) is int and receipt['id'] > 0
-                and receipt['commit'] == rsrc['commit']
-                and receipt['url'] == ('https://github.com/' + ledger['repository'] + '/pull/'
-                                       + str(rsrc['pull_request']) + '#pullrequestreview-' + str(receipt['id'])),
-                'missing new exact cross-family scope receipt: ' + atom)
+        if version == '1.33.0':
+            require(rsrc['kind'] == 'scope_review' and ids[rname] not in old_ids
+                    and isinstance(receipt, dict) and set(receipt) == {'kind','id','commit','url','author_id','author_login'}
+                    and receipt == AUTH_133['row']['review_receipt']
+                    and receipt['kind'] == 'signed_pull_request' and type(receipt['id']) is int
+                    and receipt['commit'] == rsrc['commit'] and receipt['url'] ==
+                        ('https://github.com/' + ledger['repository'] + '/pull/' + str(rsrc['pull_request'])),
+                    'missing exact E14.2 signed PR artifact receipt: ' + atom)
+        else:
+            require(rsrc['kind'] == 'scope_review' and ids[rname] not in old_ids
+                    and isinstance(receipt, dict) and set(receipt) == {'id', 'commit', 'url'}
+                    and type(receipt['id']) is int and receipt['id'] > 0
+                    and receipt['commit'] == rsrc['commit']
+                    and receipt['url'] == ('https://github.com/' + ledger['repository'] + '/pull/'
+                                           + str(rsrc['pull_request']) + '#pullrequestreview-' + str(receipt['id'])),
+                    'missing new exact cross-family scope receipt: ' + atom)
         _unique(row['proofs'], 'duplicate proof references: ' + atom)
         require(row['proofs'] and isinstance(row['proof_sections'], dict)
                 and set(row['proof_sections']) == set(row['proofs'])
@@ -1325,6 +1586,15 @@ def validate(api, ledger, candidate=False):
                     and after['grade_counts'][route] == {'0':0,'1':87,'3/4':13,'1/2':3,'1/4':0}
                     and all(deltas[r] == 0 for r in deltas if r != route),
                     'Map 1.30 unexpected authorized arithmetic')
+        if version == '1.33.0':
+            route = 'adjoint_overlap'
+            require(deltas[route] == F(1,5)
+                    and after['route_scores'][route] == after['main_only_route_scores'][route] == F(193,2)
+                    and after['route_credit_breakdown'][route]['completed_weight'] == F(447,5)
+                    and after['explicit_grade_count'] == 6
+                    and after['grade_counts'][route] == {'0':0,'1':95,'3/4':6,'1/2':2,'1/4':0}
+                    and all(deltas[r] == 0 for r in deltas if r != route),
+                    'Map 1.33 unexpected authorized arithmetic')
         if version == '1.32.0':
             route = 'adjoint_overlap'
             require(deltas[route] == F(17,10)
