@@ -20157,3 +20157,35 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 * PR #1022 `c1c3da4d9407b26b7c6cd1df6116e63e9b46ee3d`: preserve [historical same-family audit](n1/research/overlap_adjoint_20261205/pr1014-joint-stress-frozen-E14-E16-independent-dec27.md). E14.2 later completed via #1048/#1051/#1052 distinct-family review and hosted CI; its scope request was not itself the cross-family receipt. No E12/E13/E16 transfer.
 
 No new scoring change. Retain all original ancestors and exact bytes.
+
+### 27 December 2026 UTC · #305 · Xu's conditional energy and invariant mass gap in Lean
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205.
+Separate formalization work, input 629a0a297253c0ea3814da7724be91a3a8d4a4d6.
+[Proof and assumptions](n1/research/mass_gap_formal_20261227/README.md),
+[scope review](n1/research/mass_gap_formal_20261227/formal_spectral_review_dec27.md)
+and [independent Xu rubric](n1/research/mass_gap_formal_20261227/SCORE.md).
+No grade request for the construction.
+
+At ff20bd237c3ffebfff16614fb226c6fdb0dec04b the scalar argument of #1046
+acts on the nonnegative reals. The radius can be chosen before the
+initial energy. A dense linear span of local vectors and the two
+high-transfer limits give zero compressed energy from the weak Ward
+formula. A single boost then rules out both null and low timelike
+support. The input includes the strict smallness, split and quadratic
+estimates, the smearing and Ward identities and the spectral data. No
+gap for the selected adjoint-overlap theory follows without the missing
+hypotheses. In particular the sector condensate and the uniform local
+measurement argument are unresolved.
+
+The distinct same-family internal AI reviewer OpenAI Codex GPT-6
+/root/folded_review accepted the stated implications and replayed the
+sources at the exact proof revision. Lean 4.19.0, mathlib
+c44e0c8ee63ca166450922a373c7409c5d26b00b. The independent check in
+verify.py compiled 42 declarations in six modules with trust level zero.
+The separate 100-point conditional deduction rubric records seven
+points for the already reviewed #1046 work and twelve for the present
+deductions. The next estimates are the high-energy sums and the
+displacement identity using #1053.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
