@@ -14,13 +14,13 @@ variable {H L ι V τ : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
     {F : PointMultiplet X.fields.susy V τ} (a : MultipletLabels X F)
     {E : ℝ}
 
-theorem split_joint (p : FourMomentum) : splitPosition (jointVector p) = p := by
+theorem split_jointVector (p : FourMomentum) : splitPosition (jointVector p) = p := by
   apply Prod.ext
   · rfl
   ext i
   rfl
 
-theorem joint_split (k : Momentum) : jointVector (splitPosition k) = k := by
+theorem jointVector_split (k : Momentum) : jointVector (splitPosition k) = k := by
   ext i
   cases i using Fin.cases <;> rfl
 
@@ -36,10 +36,10 @@ def LorentzAction.four (g : L) : Momentum ≃ᵐ Momentum where
   invFun k := jointVector (A.momentum g⁻¹ (splitPosition k))
   left_inv k := by
     dsimp only
-    rw [split_joint,A.inverse_momentum,joint_split]
+    rw [split_jointVector,A.inverse_momentum,jointVector_split]
   right_inv k := by
     dsimp only
-    rw [split_joint,← A.productMomentum,mul_inv_cancel,A.unitMomentum,joint_split]
+    rw [split_jointVector,← A.productMomentum,mul_inv_cancel,A.unitMomentum,jointVector_split]
   measurable_toFun := (jointVector.continuous.comp ((A.motion g).continuous.comp
     splitPosition_continuous)).measurable
   measurable_invFun := (jointVector.continuous.comp ((A.motion g⁻¹).continuous.comp
@@ -49,7 +49,7 @@ omit [CompleteSpace H] in
 theorem LorentzAction.four_joint (g : L) (p : FourMomentum) :
     A.four g (jointVector p) = jointVector (A.momentum g p) := by
   change jointVector (A.momentum g (splitPosition (jointVector p))) = _
-  rw [split_joint]
+  rw [split_jointVector]
 
 omit [CompleteSpace H] in
 theorem LorentzAction.four_mul (g l : L) (k : Momentum) :
@@ -91,8 +91,8 @@ theorem JointSpectrum.select_hermitian (S : JointSpectrum H) {s : Set Momentum}
   exact (S.starLaw (f := f) (spectralEvent_bounded
     (hs.preimage jointVector.continuous.measurable)) x y).trans (by rw [h]; rfl)
 
-#print axioms XuGap.split_joint
-#print axioms XuGap.joint_split
+#print axioms XuGap.split_jointVector
+#print axioms XuGap.jointVector_split
 #print axioms XuGap.LorentzAction.inverse_momentum
 #print axioms XuGap.LorentzAction.four_joint
 #print axioms XuGap.LorentzAction.four_mul

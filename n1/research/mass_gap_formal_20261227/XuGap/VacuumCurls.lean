@@ -1,5 +1,5 @@
 import XuGap.VacuumAxial
-import XuGap.VacuumSymbol
+import XuGap.AxialSymbolLimit
 
 /-!
 # The differentiated axial tests in both chiral orientations
