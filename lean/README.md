@@ -148,7 +148,7 @@ These are finite and conditional interfaces. In particular, the Clifford/Ginspar
 
 ## The mass gap argument and the chiral ring
 
-These three modules begin the formalization of Kai Xu's mass gap argument
+These four modules begin the formalization of Kai Xu's mass gap argument
 ([arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2)) next to our construction. None of them claims a gap.
 
 [`MassGapBootstrap.lean`](MassGapBootstrap.lean) ([note](MassGapBootstrap.md)) proves the low-energy iteration.
@@ -160,3 +160,6 @@ of the first descendant for any number of sites, and the displacement and simple
 
 [`ChiralMassPolynomial.lean`](ChiralMassPolynomial.lean) ([note](ChiralMassPolynomial.md)) proves that a Pfaffian
 with a mass for one chirality is a pure power of this mass, with the exponent fixed by the chirality count.
+
+[`ShellDescent.lean`](ShellDescent.lean) ([note](ShellDescent.md)) proves the algebra of the shell integral around the
+chiral field, which decides whether the curl of the supercurrent is a variation.
