@@ -201,3 +201,6 @@ def run(Nc):
 for Nc in map(int,sys.argv[1:]):run(Nc)
 
 ```
+
+## Periodic orbit-grid extension (01:24 UTC)
+At q=(0.001,0,0,0), the same ideal first conditional with Nc=4,6,8,10 gives total respectively −0.00548753006158484, −0.005283490163563195, −0.004974678828546006, −0.003460702530826586. The nonzero-mode contributions are −0.00158128179769843, −0.00451188556822761, −0.00473053831205311, −0.003360702575271094. Last Nc=10 run has 560 orbit representatives, gauge-root Ward residual 1.4813150874695243e−13, imaginary total 7.985133631342297e−15 and p=0 contribution −9.999995555549213e−5. These are floating diagnostics for finite complete ideal rows; the nonzero-mode sequence has not converged and is not a rigorous sign for a BZ or stationary coefficient.
