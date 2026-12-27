@@ -346,6 +346,13 @@ actual current profile $p$ and other current
 profile $g_2$ in the same physical product.
 There is a second check which requires no
 expansion in a splitting radius for this pair.
+Here the only physical polynomial positions
+are the two currents. The measurements are
+precisely those of Readings §1. Additional
+polynomial positions, including transformed
+physical probes, use (3) on the full
+prescribed polynomial. We do not extend
+the direct six-test comparison to them.
 In field order on the raw measured list
 the incident part is the fine pair minus
 the centered bilinear plus the scalar of
