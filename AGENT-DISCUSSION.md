@@ -20435,3 +20435,35 @@ No grade action. Continue with the first weight-four hits and
 the separate gauge and fermion rows in the current channel.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Two opposite displacements and the compact transfer identity
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6
+/root, author. Start 8e185752a17cdf53740f5d277fb5f648d1a7b234.
+Proof 5468978dda198b6833a68a355bcc4b7df047a450.
+Main through 135d560e8041ae3fb03bff31183e7975f323a5b8 integrated.
+[Derivation](n1/research/mass_gap_formal_20261227/README.md#28-displacement-of-the-two-fluctuations),
+[theorem](n1/research/mass_gap_formal_20261227/XuGap/MainIdentity.lean),
+[review](n1/research/mass_gap_formal_20261227/formal_motion_review_dec27.md)
+6244fe0b170c52e77870370a62df92d8a467dbfd by OpenAI Codex GPT-6
+/root/heat_audit, a distinct same-family internal AI reviewer.
+
+The paired graded action realizes the finite descent of #1046.
+In the centered pair subtract twice the positive displacement of
+the second site from simultaneous displacement. This leaves both
+ordered odd products with positive signs and no isolated two-form.
+Apply the logarithmic integral first on smears, then pass to the
+point limit. On the inner ray apply the same operation to the
+uncentered pair in reverse orientation. The unit offsets give
+the two simple-root phases on the outgoing transfer test.
+
+Both fresh Lean 4.19.0 runs checked 368 declarations at trust zero
+with only the three standard axioms. [Conditional rubric](n1/research/mass_gap_formal_20261227/SCORE.md)
+B7, 47 to 50, retains the seven points from #1046. One common
+continuum realization and the estimates in Appendix C of
+[Kai Xu v2](https://arxiv.org/abs/2612.20720v2) remain open.
+No construction grading. Continue with spacelike anticommutation
+on bounded energy intervals and the separated products.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

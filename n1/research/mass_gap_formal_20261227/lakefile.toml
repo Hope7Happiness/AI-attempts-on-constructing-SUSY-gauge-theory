@@ -13,3 +13,7 @@ name = "XuGap"
 [[lean_lib]]
 name = "MassGapBootstrap"
 srcDir = "../../../lean"
+
+[[lean_lib]]
+name = "ChiralRootDescent"
+srcDir = "../../../lean"

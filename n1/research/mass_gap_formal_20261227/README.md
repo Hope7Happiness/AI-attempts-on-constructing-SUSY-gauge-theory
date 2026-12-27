@@ -135,7 +135,7 @@ $$
 The inverse is smooth at these points. For a real linear functional
 $w$ including patch dilation, its derivative bound of order $j$
 on $|w(k)|<1$ is $C_j\|w\|^j$, with $C_j$ independent of $w$.
-The field identity removing the linear term still requires B7.
+Section 2.8 removes the linear term at this fixed separation.
 
 For the translated compression $A(x)$ of a component $D_I$ take
 the Schwartz kernel $f$ of [TransferKernel](XuGap/TransferKernel.lean).
@@ -455,8 +455,92 @@ The result assumes the scalar relation, rotation and smearing
 data of §2.6, the finite tensor and harmonic representation data,
 tested separated motion, a common Wilson expansion with its
 weighted bounds, and compatibility of the indicated actions on
-the selected fields. Realizing these inputs and deriving the
-separated motion from the field products are separate obligations.
+the selected fields. Section 2.8 derives the two radial motions on tested
+products and identifies the remaining analytic inputs.
+
+### 2.8. Displacement of the two fluctuations
+
+Input **8e185752a17cdf53740f5d277fb5f648d1a7b234**, proof
+**5468978dda198b6833a68a355bcc4b7df047a450**.
+[Independent AI review](formal_motion_review_dec27.md), B7.
+Xu §5 and Appendix B.2, with the common finite part of Appendix B.3.
+
+For the physical dotted charge $Q$ of §2.5,
+[PairedDescent](XuGap/PairedDescent.lean) realizes the algebra of
+[ChiralRootDescent](../../../lean/ChiralRootDescent.lean) on pairs
+of common-domain operators. On a pair $(A,B)$, parity interchanges
+the entries and
+$$
+ q(A,B)=e^{i\pi/4}(QA-BQ,AQ-QB).
+$$
+On $(A,A)$ the first entry is the phased commutator and on
+$(A,-A)$ it is the phased anticommutator.
+[DirectionalSite](XuGap/DirectionalSite.lean) contracts the first
+and second descents on each real smear for both bispinor directions.
+For the two sites $x=X+rw/2$, $y=X-rw/2$ write $\sigma=S-v$
+and use $a_x=a_n(x)$, $e_x=a_w(x)$, $b_x=b_{wn}(x)$ and likewise
+at $y$. [SeparatedSite](XuGap/SeparatedSite.lean) gives
+$$
+ U=a_xS_y+S_xa_y,\qquad qU=\partial_n(S_xS_y),\qquad
+ W=U-v(a_x+a_y)=a_x\sigma_y+\sigma_xa_y .
+$$
+For the displacement of $y$ alone along positive $w$,
+[RelativeMotion](XuGap/RelativeMotion.lean) gives
+$$
+ a_x\partial_w\sigma_y+\sigma_x\partial_w a_y
+     =\partial_n(\sigma_x e_y)+q(\sigma_x b_y-a_x e_y).
+$$
+Subtract twice this equation from the simultaneous displacement.
+[TestMotion](XuGap/TestMotion.lean) differentiates the two ordered
+products on the test functions. In $t=\log r$ the velocities are
+$\pm rw/2$. [SmearedPair](XuGap/SmearedPair.lean) gives
+$$
+ \begin{aligned}
+ N_r&=\tfrac r2(e_x\sigma_y-\sigma_x e_y),\\
+ M_r&=\tfrac r2(b_x\sigma_y-\sigma_x b_y+e_xa_y+a_xe_y),\\
+ \frac{dW}{dt}&=\partial_n N_r+qM_r .
+ \end{aligned}
+$$
+Only the two ordered products of $N_r$ and the four of $M_r$
+require compatibility of the weighted reads with their actions.
+No term with $b$ alone occurs.
+
+[InnerMotion](XuGap/InnerMotion.lean) uses the uncentered
+products in $t=-\log r$. On both rays
+[MotionLimit](XuGap/MotionLimit.lean) passes the integrated
+identity through the point limit on each finite interval.
+[RayGradient](XuGap/RayGradient.lean) keeps the spinor dependence
+of the integrated $N$ linear via the individual displacement
+components. For each smooth compact transfer test,
+[OffsetTransfer](XuGap/OffsetTransfer.lean) shifts its inverse
+Fourier kernel by the spatial offset divided by $2\pi$ in
+the coordinates of §2.4.
+[RootTest](XuGap/RootTest.lean) obtains multiplication on tests
+by $L_w(k)=2v\cos(k\cdot w/2)$, and division on the support in
+§2.2. This uses no density of a spectral measure.
+[TransferIdentity](XuGap/TransferIdentity.lean) and
+[CollisionDescent.main_identity](XuGap/MainIdentity.lean)
+give for every $R\ge1$
+$$
+ L_w(k)a_n
+ =\partial_n\left(K_w+\int_1^R N_r\,\frac{dr}{r}\right)
+  +q\left(Z_{w,n}+\int_1^R M_r\,\frac{dr}{r}\right)
+  +\partial_n Y_>-W_R .
+$$
+The compact transfer convolution belongs to the outgoing reads
+in $H$, including the derivative and charge maps. The lift into
+$E$ retains the unfiltered primitives. Locality and boost weight
+two apply to $Z_{w,n}$ in $E$ before convolution.
+
+The hypotheses include the inputs of §2.7 on the collision and
+angular part, a common weighted realization of the smears with the
+individual site equations, test continuity, translation covariance,
+domination and point convergence on finite intervals, agreement at
+unit separation, and the two translated single-field reads. The
+algebraic site equations follow from the anomaly multiplet and
+special curl for each smear. Realizing the families and their
+bounds from the continuum inputs, including locality in C2 and a
+common family of transfer tests for H1, remains open.
 
 ## 3. Dense cyclic family and spectrum
 
