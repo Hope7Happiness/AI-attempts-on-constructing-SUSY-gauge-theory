@@ -141,12 +141,13 @@ def transport():
         a = a0/L**depth
         G, K, M = eye(2), 1, eye(2)
         for j in range(depth):
-            step = eye(2)+Matrix([[1, 3], [3, 1]])/(j+9)**2
+            step = eye(2)+Matrix([[-3, 3], [3, -3]])/(j+9)**2
             ratio = Rational(beta0+j+1, beta0+j)
             scalar = Rational(j+11, j+10)
             G = G*step
             K *= scalar
             M = M*step*ratio*scalar/L**3
+        check("signed direction", G*Matrix([1, 1]) == Matrix([1, 1]))
         for x in (Matrix([1, 0]), Matrix([0, 1])):
             bare = x*a/(beta0+depth)
             ref = h**2*M*bare/a**4
