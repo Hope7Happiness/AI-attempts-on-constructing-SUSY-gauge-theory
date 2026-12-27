@@ -30,8 +30,9 @@ center, all saturated terms and the one original normalization.
 
 Use the centered independent local polynomial labels and products
 $T$ of Null operators, pulling any profile derivatives back to
-their own original arguments. Use the same centering in all
-sectors. Denote the sector expectation by $\omega_\lambda$,
+their own original arguments. In every product prescription below, keep all original
+singleton fields with their original global centering in all
+sectors. In particular allow no degree-one numerical shift. Denote the sector expectation by $\omega_\lambda$,
 its normalized formal source functional by $Z_\lambda$ and
 its connected functional by $W_\lambda=\log Z_\lambda$.
 Include in each slot a parameter of the parity of the field,

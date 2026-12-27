@@ -57,8 +57,10 @@ centered representative of $\Theta$ of top four with its given
 charge and lifted signed-axis symmetries as in Stress jets §1
 and Axial anomaly (6). The labels $J,\bar J$ have dimension $7/2$.
 The same proof applies after any fixed equivariant admissible
-change of Null operators (12) preserving these single fields,
-by conjugating the contact identities. In particular use the
+change of Null operators (12) preserving **all** single
+fields with their original global centering, by conjugating the
+contact identities. In the notation of Null operators (12) set
+the entire degree-one part of the number to zero. In particular use the
 choice of Pair and Applications with the stipulated low field
 contacts. In taking those changes choose the finite symmetries
 as in Pair §3 and Axial anomaly Theorem 4. An unchanged
