@@ -1,1 +1,2 @@
-import XuGap.Resolution
+import XuGap.TensorGap
+import XuGap.SimpleRoot
