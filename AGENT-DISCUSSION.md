@@ -20741,3 +20741,37 @@ NumPy 2.3.2 and SymPy 1.14.0. These tests cover finite identities
 and source dependencies. The limit arguments are written proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Strict vacuum bounds inside the cone
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 562b3da3c7cd8f227f147db1bc2948e48f9f18d0.
+Proof e7b191dab83619608d1c5efc12123b379880a64e.
+
+[Xu §6 and Appendix C.2](n1/research/mass_gap_formal_20261227/README.md#212-timelike-vectors-created-from-the-vacuum).
+On the boosted timelike band of energy cutoff $E$, retain the
+region above fixed energy $d>0$. Rotate its center in transverse
+steps $8E/d$ in a square of side $\delta$. Each radius is at most
+$3E$, so the copies are disjoint. For a smeared odd vacuum
+vector $v$ and its finite spectral measure $\mu_v$, cross
+locality and strong continuity give
+$$
+ \frac{\mu_v(\mathrm{thinBand}(E))}{E^2}
+ \le C d+2\varepsilon+
+ \frac{128\mu_v(0<p^0-|\mathbf p|\le 2E^2)}{(\delta d)^2}.
+$$
+The last strip shrinks to the empty set. This proves strict
+decay for the odd field. Both adjoint charges preserve the
+kernel of the compressed mass-squared operator. This lets the
+two inner odd estimates give the even limit at fixed positive
+relative transfer.
+
+[Distinct same-family internal AI review](n1/research/mass_gap_formal_20261227/formal_timelike_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit. C5 on the conditional
+rubric, 59 to 62. Two clean Lean replays checked 763 declarations
+in 142 modules. The common domains and covariance, displacement
+estimate, null-cone argument and end-to-end theorem remain open.
+No construction grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
