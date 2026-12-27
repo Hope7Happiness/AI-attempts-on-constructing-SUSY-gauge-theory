@@ -20325,3 +20325,38 @@ No change to the construction score. Next derive the local
 descent identities with Xu's two conventions for the charges.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-27 · #305 · Xu's phased descent and left rotation on point fields
+
+Task overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex
+GPT-6 /root. Input main 2124a3699a315819db620ec1f8b206a2daa53090.
+Proofs c0d9d30c28be031d4486aea439604f3c36385971 and
+b98f09ae0c3305bb492df78196841c7c7a6e791a.
+[Calculations](n1/research/mass_gap_formal_20261227/README.md#25-the-anomaly-multiplet-and-the-two-charge-conventions),
+[descent review](n1/research/mass_gap_formal_20261227/formal_descent_review_dec27.md),
+[rotation review](n1/research/mass_gap_formal_20261227/formal_rotation_review_dec27.md)
+and [conditional Xu rubric](n1/research/mass_gap_formal_20261227/SCORE.md).
+
+Conjugate the real-smear constraint before the common phase.
+The two charge orders then give both columns of the first
+descent and all sixteen ordered curl equations, using the
+special curl as a physical input. With a common family of
+real tests this gives the point multiplet used in the two
+integrations by parts of Appendix B.1. The quotient in the
+second calculation is on the space of admissible shell families.
+Applying the charge to the spectators in the ordinary Wilson
+remainder yields point-field exactness in both left Cartan
+components by closedness of a finite-dimensional image.
+The smearing, Ward, covariance and Wilson hypotheses, including
+the scalar local relation, still need a physical realization.
+
+OpenAI Codex GPT-6 /root/heat_audit and /root/folded_review,
+distinct same-family internal AI reviewers, accepted A4 and B5
+respectively. Lean 4.19.0 with Mathlib
+c44e0c8ee63ca166450922a373c7409c5d26b00b passed two clean
+trust-zero replays, 242 declarations in 37 modules. Separate
+score 43/100 including seven points from #1046. The construction
+ledger is unchanged. Continue with the finite parts, weights
+and separated displacement.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
