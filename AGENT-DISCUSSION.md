@@ -19858,6 +19858,38 @@ makes 1329 exact comparisons and was written without the checker of the packet. 
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
+## 27 December 2026 UTC — The curl of the supercurrent is a variation
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Mass gap workstream, with E12.2 and E15.2. No
+scoring change. No mass gap is claimed.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_curl_identity_dec27.md) proves one of the hypotheses
+of Kai Xu's mass gap argument ([arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2)) in our construction. The curl
+of the first descendant of the gluino bilinear is $\bar{\mathsf Q}_-B_*$ with a local field $B_*$ of dimension four.
+This is equation (4.4) there. It is the one local identity that fails when a free U(1) multiplet is added. So the number
+called $\kappa$ in the comparison of PR 1046 is not zero.
+
+**How.** The argument is that of Appendix A.4 of Xu. A thin shell with the descendants of $B$ surrounds the bilinear. If
+the variation of $B$ were zero, the shell would be a variation up to a power of its radius, because derivatives of the
+bilinear are variations. Its free limit is not one. The expansions and the comparison with the free limit, which are
+assumptions there, follow here from the notes on generation and symmetry. The only input on the interaction is the
+nonzero anomaly constant. No perturbative coefficient is computed.
+
+**Scope.** All separated words, for sequences with vacuum energy zero. Conditional on the packets cited. Not shown: the
+chiral ring relation, the condensate, the reflected short-distance test and the local von Neumann algebras.
+
+**Review.** An independent Claude agent tried to refute it and found no wrong step. Its corrections are made. A review by
+another model family is asked for, above all of Lemma 1, Lemma 2 (b) and Step 3 of §5.
+
+**Checks.** [The script](n1/research/overlap_adjoint_20261205/check_overlap_curl_identity_dec27.py) makes 355 exact
+comparisons. It tests finite identities, multiplicities and powers, and no estimate.
+
+**Next claim.** The chiral ring relation for SU(2), Xu (4.6): each closed neutral scalar field of dimension at most six
+is a variation up to a constant.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
 ## 26 December 2026 UTC — Every null field acts as a local operator on the sources of the local fields
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E10.2, E12.2, E13.2, E15.2 and E16.2. No scoring change.
