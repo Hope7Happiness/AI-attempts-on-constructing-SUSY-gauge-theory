@@ -345,6 +345,13 @@ if STAGE132_AUTHORIZED:
         "prior_grades": {(a,"adjoint_overlap"): F(3,4) for a in ("E08.2","E10.2","E12.2","E13.2","E14.2","E15.2","E16.2")},
         "prior_score": F("94.60"), "score": F("96.30"), "completed": F("88.60"), "explicit_grades": 7,
     }
+APPROVED_STAGES["1.33.0"] = {
+    "predecessor":"1.32.0", **{'prior_ledger_blob': '79326c782dd6c06be421377847be178271a62e8c', 'prior_assessment_blob': '1f46abdeae9e0eb8fcb9ff2b4f8ec845a9cc13d0', 'prior_test_blob': '663203085c345f398a2e9005e91f61091a615921', 'prior_workflow_blob': '7e46969d3ee0e54d4666bfaff6f291ee6de811f7'},
+    "decisions":{("E14.2","adjoint_overlap"): F(4,5)},
+    "held":set(['D01.2', 'E07.2', 'E08.2', 'E10.2', 'E12.2', 'E13.2', 'E15.2', 'E16.2']),
+    "prior_grades":{(a,"adjoint_overlap"):F(3,4) for a in ("E08.2","E10.2","E12.2","E13.2","E15.2","E16.2")},
+    "prior_score":F("96.30"),"score":F("96.50"),"completed":F("89.40"),"explicit_grades":6,
+}
 CANDIDATE = "--candidate" in sys.argv
 if CANDIDATE:
     sys.argv.remove("--candidate")
@@ -359,7 +366,7 @@ else:
                if CANDIDATE else json.loads((HERE / "ledger.json").read_bytes())["map_version"])
 assert VERSION in APPROVED_STAGES, "unauthorized incremental regression stage"
 APPROVED = APPROVED_STAGES[VERSION]
-COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0", "1.30.0", "1.31.0", "1.32.0")
+COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0", "1.30.0", "1.31.0", "1.32.0", "1.33.0")
 MIXED = VERSION == "1.28.0"
 PREDECESSOR = APPROVED["predecessor"]
 ROUTE = "adjoint_overlap"
@@ -383,9 +390,9 @@ COMPLETE_ATOMS = (set(APPROVED["decisions"]) if COMPLETION else
                   {("D04.2", ROUTE), ("D07.2", ROUTE), ("D10.2", ROUTE)} if MIXED else set())
 COMPLETE_DELTA = sum((APPROVED["decisions"][key] for key in COMPLETE_ATOMS), F(0))
 SCOPE_DELTA = F(0) if VERSION == "1.32.0" else DELTA - COMPLETE_DELTA / 4
-FORGED_REVIEWER = ("OpenAI Codex GPT-6 /root/forged_reviewer" if MIXED or VERSION in {"1.29.0", "1.32.0"}
+FORGED_REVIEWER = ("OpenAI Codex GPT-6 /root/forged_reviewer" if MIXED or VERSION in {"1.29.0", "1.32.0", "1.33.0"}
                    else "Anthropic Claude Opus 5.6 /root/forged_reviewer")
-FORGED_FAMILY = "OpenAI GPT-6" if MIXED or VERSION in {"1.29.0", "1.32.0"} else "Claude Opus 6"
+FORGED_FAMILY = "OpenAI GPT-6" if MIXED or VERSION in {"1.29.0", "1.32.0", "1.33.0"} else "Claude Opus 6"
 STEM = "map_" + VERSION.replace(".", "_")
 PRIOR_STEM = "map_" + PREDECESSOR.replace(".", "_")
 PLAN = "n1/milestones/grade_transitions/" + STEM + ".json"
@@ -658,7 +665,7 @@ class IncrementalGradeTransition(unittest.TestCase):
         for key in ("status_counts", "atomic_status_counts"):
             expected = copy.deepcopy(self.before_assessment[key])
             changed = len(COMPLETE_ATOMS) if key == "atomic_status_counts" else (
-                0 if MIXED else 2 if VERSION == "1.32.0" else 3 if VERSION == "1.30.0" else len(COMPLETE_ATOMS))
+                0 if MIXED or VERSION == "1.33.0" else 2 if VERSION == "1.32.0" else 3 if VERSION == "1.30.0" else len(COMPLETE_ATOMS))
             expected[ROUTE]["partial"] -= changed
             expected[ROUTE]["complete"] += changed
             self.assertEqual(after[key], expected)
@@ -673,6 +680,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                                  "1.30.0": {"0": 0, "1": 87, "3/4": 13, "1/2": 3, "1/4": 0},
                                  "1.31.0": {"0": 0, "1": 91, "3/4": 9, "1/2": 3, "1/4": 0},
                                  "1.32.0": {"0": 0, "1": 94, "3/4": 7, "1/2": 2, "1/4": 0},
+                                 "1.33.0": {"0": 0, "1": 95, "3/4": 6, "1/2": 2, "1/4": 0},
                              }[VERSION])
         if VERSION == "1.23.0":
             self.assertEqual(after["grade_counts"][ROUTE],
@@ -815,7 +823,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                 ("empty completion exclusions", set_row("excluded_claims", [])),
                 ("empty completion next action", set_row("next_action", "")),
             ])
-        if VERSION in {"1.30.0", "1.31.0", "1.32.0"}:
+        if VERSION in {"1.30.0", "1.31.0", "1.32.0", "1.33.0"}:
             def wrong_receipt_for(index):
                 def change(p):
                     receipt = p["decisions"][index]["review_receipt"]
@@ -833,6 +841,15 @@ class IncrementalGradeTransition(unittest.TestCase):
                 mutations.extend([(f"wrong receipt for {atom}", wrong_receipt_for(index)),
                                   (f"wrong proof section for {atom}", wrong_sections_for(index))])
             mutations.append(("unauthorized held atom instead of reviewed one", set_row("atom", "E10.2")))
+        if VERSION == "1.33.0":
+            mutations.extend([
+                ("fake GitHub review submission", lambda p: p["decisions"][0].update(review_receipt={"id":6075890006,"commit":p["decisions"][0]["review_receipt"]["commit"],"url":p["decisions"][0]["review_receipt"]["url"]+"#pullrequestreview-6075890006"})),
+                ("wrong PR author", lambda p: p["decisions"][0]["review_receipt"].update(author_id=1)),
+                ("wrong receipt kind", lambda p: p["decisions"][0]["review_receipt"].update(kind="review_submission")),
+                ("altered signed PR URL", lambda p: p["decisions"][0]["review_receipt"].update(url=p["decisions"][0]["review_receipt"]["url"].replace("/1048","/1051"))),
+                ("widened scope", lambda p: p["decisions"][0].update(excluded_claims=["no limitations"])),
+                ("changed vacuum clause", lambda p: p["decisions"][0].update(hypothesis_checks=["shift H only"])),
+            ])
         if VERSION == "1.32.0":
             mutations.extend([("changed D05 adoption", lambda p: p["d05_adoption"].update(closure_note_append="forged")), ("removed D05 evidence", lambda p: p["d05_adoption"].update(evidence=[])), ("wrong D11 prior 3/4", lambda p: p["decisions"][1].update(prior_grade="3/4"))])
         if VERSION == "1.29.0":
