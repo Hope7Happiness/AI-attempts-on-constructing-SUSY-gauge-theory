@@ -151,6 +151,11 @@
       "file": "formal_point_estimates_review_dec27.md",
       "blob": "5501fd5ede96ab028da358b5e923e7971c0aa97a",
       "input": "2c985bea604526bfae043c9c74cc8e51707c94fb"
+    },
+    "radial_columns": {
+      "file": "formal_radial_columns_review_dec27.md",
+      "blob": "80b35000dd8abd009d53623160087419fe4d0e62",
+      "input": "aa780462fdcc32ef5c3f1857fd7750ae28c99d82"
     }
   },
   "modules": {
