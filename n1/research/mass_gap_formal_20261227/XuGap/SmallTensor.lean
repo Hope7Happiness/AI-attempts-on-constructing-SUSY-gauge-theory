@@ -1,7 +1,10 @@
-import XuGap.SmallMaximum
+import XuGap.SmallCutoffs
 
 /-!
 # Strict smallness of the maximum for the real projected tensor
+
+B is the full cutoff of the Hamiltonian. P is restricted to the
+strict timelike cone and enters only the preliminary vacuum argument.
 -/
 noncomputable section
 open MeasureTheory Real Filter Topology
@@ -30,7 +33,7 @@ variable {V τ : Type} [AddCommGroup V] [Module ℂ V]
     (c : VacuumResolution F m.joint o X μ L)
     (d : ∀ E, 0 < E → E ≤ 1/8 → Nonempty (BandActions F r X E))
     (u : ∀ i j k, OuterBands T (X (cartesian (F.tensor U κ l) i j k)))
-    {ρ : ℝ} {p : ∀ E : LiftEnergy, LiftCuts (P E.val) (o:H)}
+    {ρ : ℝ} {p : ∀ E : LiftEnergy, LiftCuts (B E.val) (o:H)}
     {Z : SpatialSpectrum H}
     (dagger : ∀ z E, 0 < E → star (X z E) = X (M z) E)
     (points : ∀ i j k, Nonempty (LocalPoint ρ p Z D
