@@ -22,3 +22,4 @@ import XuGap.SmallMeasurement
 import XuGap.HookWord
 import XuGap.KinematicGap
 import XuGap.PhysicalEvenShell
+import XuGap.RegularSlice

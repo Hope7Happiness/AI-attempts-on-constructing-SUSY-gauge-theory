@@ -161,6 +161,11 @@
       "file": "formal_turn_frames_review_dec27.md",
       "blob": "dbbd1ba6aa8e823eb15ea2b2c8f2021d413519f4",
       "input": "2196c2da36cebb95b6840935e38413133236eb35"
+    },
+    "pair_fields": {
+      "file": "formal_pair_fields_review_dec27.md",
+      "blob": "d1266bea65083be3a115da9750d2d6f7d470f28b",
+      "input": "542e3c950650c22ba28af780adbd838af4314e7f"
     }
   },
   "modules": {
@@ -657,7 +662,42 @@
     "XuGap.PhysicalOddShell": "37acd9b14ceaf722f9289178f51bca39a6368375",
     "XuGap.ScaledSpinBand": "0f8642a922ee0ff53c62248f1ab436e446fd4c2e",
     "XuGap.SpinColumnCut": "1201c9a021e6c56136859c25549de98cd74b3b59",
-    "XuGap.PhysicalEvenShell": "eb7c5cbe66758deeb0cb16774a03b0a795b4d932"
+    "XuGap.PhysicalEvenShell": "eb7c5cbe66758deeb0cb16774a03b0a795b4d932",
+    "XuGap.FiniteLow": "36dbe74be791f4bb2cda6deee3a571bdbaf97411",
+    "XuGap.LocalReadings": "cc7369ac45a7b7ad85982f22fbfe1eedec4508b2",
+    "XuGap.TimeColumnLimit": "01d061aafa921313ae0a72346561739e0846a95f",
+    "XuGap.UniformDyadic": "d2cd39fda2a7daaa762aad113b801b36bda63bd1",
+    "XuGap.SmoothInput": "b41a9861c1d6a931c9bf1fcb4cbfc9636a719795",
+    "XuGap.ColumnRotate": "8e689f8a7872908f12a1dcf718f5715fff72fea6",
+    "XuGap.ColumnIdentity": "77e53a46d3f3d4f31bbf046563bb00c26dcae15f",
+    "XuGap.ColumnSupport": "2c8c82b74fcbff7c12188699765a3566a70097b9",
+    "XuGap.PolynomialColumn": "e2d403e9014f125905cd4d1cffd19b12ab8b36cb",
+    "XuGap.FieldApprox": "ad5650e3c8b0f401f0ac4f9a729b6d5459bd7454",
+    "XuGap.PointCorner": "2f87565942626c2036f18ba5fe3d036ea2455440",
+    "XuGap.ShortBump": "3416a6bfd0ebb3f9457f1ca358f6478be9b431fe",
+    "XuGap.PointApprox": "1898877ada8d2883036ae22f48ee6dacd705d7fb",
+    "XuGap.PlacedCore": "ca776052ed89ce6326de5a3eaf630125491d8d6b",
+    "XuGap.SliceAlgebra": "54faa5169c0c0b2d043d0da81ca418201561d962",
+    "XuGap.ApproxAlgebra": "f701044ccd425a7d375936605a8c43e5d6a1e394",
+    "XuGap.ApproxControl": "58c6be1726450620b4a6695f3ff530b542827b9b",
+    "XuGap.PolynomialOrbit": "b8b3e34d5f2902915f2dc676d1a84096c15d1efc",
+    "XuGap.LowMatrix": "fc686dc1bdc94b57be7be635e4399ba024427ecb",
+    "XuGap.PolynomialIntegral": "e36bd666b234ae2e7a405054ad961e0a3188ac9d",
+    "XuGap.SliceTruncate": "ff823c22a4a2662ca03a1ecfdcde7eeb7bfc093f",
+    "XuGap.DilationValue": "2e8941a816258c1c869c6276b96852189d62247f",
+    "XuGap.SliceExtension": "3c047cdf073276cb5210ebd2d749c54ee1d5eadb",
+    "XuGap.PolynomialSmear": "0a940dca6e047562249460009d3fabdc41b811ba",
+    "XuGap.TimeExchange": "1b2f49abee7156aa4e55cd896f5a629b0090e319",
+    "XuGap.PolynomialPair": "4aad481d5dad78ef6cd9a79ce8e770b23317e55b",
+    "XuGap.PairIdentity": "3a0a22429753a87ae772f3409398b442e403179e",
+    "XuGap.LowPair": "a0f6629aade42e010f60630e5987c4a3a8b8f519",
+    "XuGap.PairCost": "c4b8b4e3022f4d5106f20562eb1eade73c0d5fdf",
+    "XuGap.PairBand": "d0e3d4f753d28741e5585f68155400e8bdf4b55d",
+    "XuGap.PairSlice": "baf6dc6ba1ce2f2fbb273542ba36fcb9f919920c",
+    "XuGap.PlacedLocal": "103f2cc769abcadb92419629da1bcf0f980daab5",
+    "XuGap.PairedApprox": "b8787370fb8d0c2540e2242efc82728120e3b78f",
+    "XuGap.CornerCoherence": "4ed208c031c45599d60989ff210aea7ec28cd7f2",
+    "XuGap.RegularSlice": "7354d95c2fc98ac35a2e285c6d650e1460e72b04"
   },
   "evidence": {
     "A3": [
