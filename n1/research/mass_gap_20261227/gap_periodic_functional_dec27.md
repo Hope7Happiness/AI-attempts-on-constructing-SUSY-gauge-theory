@@ -590,15 +590,20 @@ means. In thin units these means in the limit are at most $\Xi_q^C$
 by Short (11) and the centering step of Expansion (20).
 The identity term is exact. Passing from the smoothed local
 subtraction to the A-centered one changes the number by its
-A mean in **both** functionals. The empty-word A estimate therefore
-allows the resulting number to be replaced by $\omega(A_r(0))$
-with error $C\Xi_q^C M_{0,q}^{-\theta}$ in thin units.
+A mean in **both** functionals. By Expansion (16) with the empty
+word the error in the A number is bounded in thin units by
+$C\Xi_q^C M_{0,q}^{-\theta+\epsilon/2}$. Replacing the resulting
+number by $\omega(A_r(0))$ therefore gives this latter bound
+in **both** functionals. The extra $\epsilon/2$ also applies to
+the A estimate with spectators.
 For the two reference fields with normalized profiles the total
 conversion costs at most $C\Xi_q^C r^{-\bar\sigma-\epsilon'}$
 for each $\epsilon'>0$ by Expansion, Proposition 2. The term
 $O(d,\psi)_0$ converts to the reference field with normalized
 profile $\psi^{r,0}$ using the matrix $a_q^4 I_q$ there.
-Taking $\epsilon'$ small gives (9) at zero. Translation of the
+For instance take $\epsilon'=1/100$ and absorb the total
+$\Xi_q^C$ into $M_{0,q}^{1/100}$. The loss is at most
+$3\epsilon/2+1/100+1/100=7/200<1/10$, giving (9) at zero. Translation of the
 entire test gives (9) at $z$, with identical coefficients. For
 A use translation in four-space as in Expansion (20). In P
 use §3. For the estimate in A the scalar-product proof with a
