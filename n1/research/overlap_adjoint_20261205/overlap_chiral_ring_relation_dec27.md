@@ -12,6 +12,8 @@ Pins, as blob hashes:
 - Columns `overlap_schedule_columns_dec26.md` 0af3494e8e99bbc22130965f8848da43fbe0af50
 - Charge `overlap_schedule_charge_equivariance_dec27.md` 774f7d196de902755b396a1c8f978bb5ead849b0
 - Axial `overlap_schedule_axial_anomaly_dec27.md` d517f1289ea54951a6948ee0fa24ee3da62a02f3
+- Short `overlap_schedule_short_distance_dec26.md` 405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2
+- Phase `overlap_current_phase_dec25.md` 74ff4c73469dbef9ecc1b11e5e54a8da1c763000
 
 **Summary.**
 
@@ -97,12 +99,14 @@ $\mathsf Q_\gamma$ and for the rotations. So $|I_q^{-1}\mathsf Q_\gamma V|\le CM
 *The charge.* $I_q$ commutes with the charge modulo four. By Symmetry, Theorem 3,
 $I_q=a_r^{-4}\mathcal L_{q,r}^{-1}E_q$, and $\mathcal L_{q,r}$ is a product of the matrices of Charge, Lemma 4. $E_q$
 is made from the vectors $e_q(v)$ of Short (8). The arrays there start with the lifts, which preserve the charge by
-Charge, Lemma 3. The Wick order (6) there removes pairs of a creation and a removal. The regular letters have other
-arguments but the same type, and the charge counts the types. The array is transported by steps, which preserve the
-charge by Charge, Lemma 1, and it is read by the operation
-$G\mapsto\mathcal D_q(\mathcal P\mathcal D_q)^{-1}\mathcal PG$, which does so by Lemma 4 there. The charge commutes
-with $\mathrm{Spin}(4)$, because $\Theta$ is neutral (Axial (6)). So $I_q^{-1}\Pi I_q\to\Pi^0$ for the projections
-$\Pi$ onto the sectors.
+Charge, Lemma 3. The Wick order (6) there removes pairs of clovers, which are neutral, and pairs of letters of
+opposite type. The regular letters are $a^\dagger((1-P)x)$ and $a(Py)$ with $x,y$ of all spin components (Phase §1).
+So the projection changes the argument and not the type, and the charge counts the types. The array is transported by
+steps, which preserve the charge by Charge, Lemma 1. By Lemma 4 there the operation
+$G\mapsto\mathcal D_q(\mathcal P\mathcal D_q)^{-1}\mathcal PG$ preserves it, and so does $\mathcal D_q$, which is
+injective. So $v\mapsto e_q(v)$ preserves it. The charge commutes with $\mathrm{Spin}(4)$, because $\Theta$ is neutral
+(Axial (6)), $\omega$ is invariant and the maps in Symmetry (2) are unique. So $I_q^{-1}\Pi I_q\to\Pi^0$ for the
+projections $\Pi$ onto the sectors.
 
 **The shell.** Let $\chi,\theta\in C_c^\infty(\mathbb R^4)$ be radial, $\chi=1$ on $|x|\le2$,
 $\operatorname{supp}\chi$ in $|x|\le3$, $\operatorname{supp}\theta$ in $|x|\le1$, $\int\theta=1$. Let $g$ be a
@@ -210,7 +214,7 @@ For a polynomial $E$ in the jets of $c,b$ with coefficients that are polynomials
 $\mathcal E_b$ be the Euler operators, for example $\mathcal E_bE=\sum_A(-1)^{|A|}p^A\,\partial E/\partial(p^Ab)$,
 where $p$ acts on the coefficients too.
 
-**Lemma 4.** *Let $E^0,V^0\in\mathcal A$ be homogeneous, with degrees $\bar w_E,\bar w_V$.*
+**Lemma 4.** *In (a) and (b) let $E^0,V^0\in\mathcal A$ be homogeneous, with degrees $\bar w_E,\bar w_V$.*
 
 * *(a) $v^0_g(E^0,V^0)$ is, up to a nonzero factor that depends only on the parities and the normalization of the
   letters, the value at $z=0$ of*
@@ -222,8 +226,8 @@ them.*
 * *(b) For $C^0=\mathrm{tr}\,p_\alpha c\,p^\alpha b$ the substitution (10) is the derivation of the letters along the
   vector field $v_g=(p_\alpha g)\,p^\alpha$, up to a nonzero factor. So linear $g$ give $p_\alpha V^0$, and quadratic
   $g$ give all left rotations of $V^0$.*
-* *(c) If $V^0=q^0T^0$ and $q^0E^0=0$, then $v^0_g(E^0,V^0)$ is in the image of $q^0$. Here $T^0$ and $E^0$ need not
-  be homogeneous.*
+* *(c) Let $E^0$, $T^0$ be invariant polynomials in the jets, each with a parity, and not necessarily homogeneous. If
+  $q^0E^0=0$, then $v^0_g(E^0,q^0T^0)$ is in the image of $q^0$.*
 
 *Proof.* (a) $\mathsf Q^0_\delta$ acts on the letters of $E^0$ by $\lambda_\alpha\to k_1F_{\delta\alpha}$ and
 $b\to k_2\,p_\delta\bar\lambda_+$. The letters of $\mathcal A$ have no contractions with each other. So there is
@@ -290,10 +294,11 @@ part of dimension $w$ of the shell of $C^0$ and $u'_w$ is given by Lemma 4 (b), 
 $u'_w$. The shell also has parts of other dimensions that are at most $\bar w$: terms with factors $y$ in the proof of
 Lemma 4 (a), and for low $w$ the graph without lines. We show that these are in the image of $q^0$. Since $q^0C^0=0$
 and $q^0u'_w=0$, the whole shell is annihilated by $q^0$, as in Lemma 2, and so is each part of it with a dimension, a
-right weight and a charge, which in the free theory is an integer. The shell has the right weight and the integer
-charge of $u'_w$, since $C^0$, $\mathsf Q^0_\gamma$, $d_\gamma$ and $g$ add up to zero in both. In (9) a letter of
-right weight $n$ and charge $k$ has the dimension $2n+\frac32k$, so all elements of $\mathcal A$ with the numbers of
-$u'_w$ have the dimension $w$. So the cohomology class of a part of another dimension is zero.
+right weight and a charge, which in the free theory is an integer. A component on a derivative of $f$ is a total
+derivative and counts with its total dimension. The shell has the right weight and the integer charge of $u'_w$, since
+$C^0$, $\mathsf Q^0_\gamma$, $d_\gamma$ and $g$ add up to zero in both. In (9) a letter of right weight $n$ and charge
+$k$ has the dimension $2n+\frac32k$, so all elements of $\mathcal A$ with the numbers of $u'_w$ have the dimension
+$w$. So the cohomology class of a part of another dimension is zero.
 
 Hence for each $\Sigma$ a suitable $g$ gives $v^0_g(C^0,u')\in\Sigma u'+\operatorname{im}q^0$. A left rotation of
 $q^0T^0$ is in the image of $q^0$. So $\Sigma u^0\in\mathcal B_\infty$ for all $\Sigma$. $\mathcal B_\infty$ is
@@ -419,7 +424,8 @@ the sector $(0;\frac12;-1)$. This gives (3) and the bound on $Y_r$.
 *The norm.* By Theorem 3 of Expansion, whose constant is the same for all pairs $uc_1,uc_2$, the error of the
 expansion at $he_4$ is at most $Cr^{-6-\varepsilon'}(r/h)^7=Cr^{1-\varepsilon'}h^{-7}$ for a vector that satisfies (2)
 there. By the uniqueness there it differs from $D^u_r$ in $\mathcal Q_6$ by at most $Cr^{1-\varepsilon'}$. The same
-bound holds for $D_r-D'_r$. By (30) of Expansion a vector $V\in\mathcal Q_6$ has at $he_4$ a norm of at most
+bounds hold for the change of $D_r$ by the projection onto the neutral part, again by the uniqueness, and for
+$D_r-D'_r$. By (30) of Expansion a vector $V\in\mathcal Q_6$ has at $he_4$ a norm of at most
 $Ch^{-6-\varepsilon'}|V|$. This gives (4). $\square$
 
 ## 7. What this gives and what it does not
@@ -466,6 +472,26 @@ It tests no estimate of the packets and no statement on the interacting theory.
 
 ## 9. Review
 
-REVIEW_PLACEHOLDER
+A separate agent of the same model family as the author read the note against the cited files, and then read the changed
+parts again. It shares blind spots with the author.
+
+In the first reading it found no false theorem and one gap, in the proof of Theorem 1 (a). The limits there have parts
+of different dimensions, and Lemma 4 was stated for homogeneous fields only. An example shows that a shell can have
+parts of another dimension. The paragraph on these parts in §4 closes the gap. The other findings were smaller:
+
+* the reason why $I_q$ commutes with the charge modulo four was missing (§2);
+* the average over the rotations used an expansion for each $u$ and a measurable choice, which are not needed (§6);
+* the norm of a point field and the order below the lowest dimension had no exact reference;
+* the total loss in the powers was not stated;
+* the checker covered only a part of the cases that the text named.
+
+In the second reading it found no wrong step. It asked for the precise hypothesis of Lemma 4 (c), for the source of the
+types of the regular letters, and for one more clause in the paragraph on the norm. These are in the text now, and they
+have not been read again. It recomputed Lemma 2, the table, Lemma 4 (b), (c), Lemma 5, Lemma 6 and the steps of §5 with
+its own programs. It took the theorems of Expansion as given, and it did not compare the statements with the text of Xu.
+
+The note depends on two other notes that have not been reviewed by another model family: the curl identity and Expansion.
+A review by another model family is needed, above all of Lemmas 1 and 3 and of the proof of Theorem 1. The note supports
+no grade.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
