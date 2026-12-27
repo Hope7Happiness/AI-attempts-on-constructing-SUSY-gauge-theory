@@ -85,8 +85,10 @@ No separation between any of the profiles is needed.
 **Theorem 1.** The result has a limit in the variation norm
 of Spin at fixed $d,s$, including the stabilized shared graph,
 and a subsequent limit on the local tests of Measured volume.
-In the local assertion use the smooth profiles in one fixed
-enclosing cell, or constant spin matrices. One may tensor the
+This local assertion concerns the specified auxiliary word
+and physical list, with the stabilized graph allowed. There
+are no extra noisy fermion insertions. Use smooth profiles
+in one fixed enclosing cell, or constant spin matrices. One may tensor the
 profiles and take smooth joint tests with the given transitions.
 All limits use the original selection. For any fixed
 $0<\delta<1-\sigma$, replacing all changes by the ones at a
@@ -253,10 +255,10 @@ each difference by $M_{0,t_i}^{\delta'}$. We claim the local
 pairing of this scaled coefficient after the cutoff limit
 is bounded by $C\|Y\|_{L^1}$, uniformly in **all** $t_i$
 and all large selected periods. For this statement set
-$
+$$
  \|Y\|_{L^1}=\int\sum_{\mathbf a}|Y_{\mathbf a}(\omega)|
                                                     \,d\lambda(\omega),
-$
+$$
 where $\lambda$ is the local reference probability of
 Period §1 on the original arguments. The coefficients are
 those of the given ordered expansion on coordinate tuples
