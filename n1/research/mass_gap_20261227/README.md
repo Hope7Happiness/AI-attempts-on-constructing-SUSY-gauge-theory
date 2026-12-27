@@ -21,6 +21,7 @@ Pins, as blob hashes:
 - Stress `overlap_stress_generators_dec26.md` fab02bb6850cad013f7e8b148a10a9d72a59de5b
 - Vacuum energy `overlap_vacuum_energy_zero_dec26.md` d87fb1310b7d3b671f2ba9de82f79f0a4be96c0a
 - Separation `chiral_bilinear_separation_law.md` 8293366e08570ef85a84c8eb35f9a8f85281594c
+- Curl `overlap_curl_identity_dec27.md` f37f07a161c5b09b9a96e44e9a544a7c2a681d17
 
 **Summary.**
 
@@ -29,10 +30,12 @@ Pins, as blob hashes:
    interval.
 2. A theory with a free photon satisfies all hypotheses except one: the exactness of the curl of the supercurrent, Xu
    (4.4). So this identity carries the dynamics and cannot follow from the others (§2).
-3. In our construction (4.4) is equivalent to one number $\kappa$ being nonzero (§3).
+3. In our construction (4.4) is equivalent to one number $\kappa$ being nonzero (§3). This is proved now, in the [Curl
+   note](../overlap_adjoint_20261205/overlap_curl_identity_dec27.md), which another model family has accepted.
 4. The constant $\xi$ of the chiral ring relation is the two-point function of the gluino bilinear at any pair of
    points (§4).
-5. Five statements remain for a mass gap by this route (§5).
+5. Of the five statements that were open in the first version, two remain for a mass gap by this route: a nonzero
+   condensate, and the use of local von Neumann algebras (§5).
 6. The last step of the argument, from small to zero, is checked in Lean with powers of two only (§6).
 
 ## 1. The hypotheses
@@ -50,11 +53,11 @@ zero fields. $\mathsf Q_\alpha,\bar{\mathsf Q}_{\dot\alpha}$ act on it, Symmetry
 | anomaly multiplet (4.1), $c_X\ne0$ | proved: $r,\bar r,F,\bar F\ne0$ | Algebra, (17), (18), Theorem 3 |
 | $qS=0$ and $qa_\mu=\partial_\mu S$ in (4.3) | proved, with $S=\varphi$ and $a$ from $\bar{\mathsf Q}R$ | Algebra, (13), (14), (17) |
 | curl of $a$, all components but one | follows from the multiplet by Xu (A.6) | Algebra, (17); Symmetry, (5) |
-| the last component (4.4) | **open**: equivalent to $\kappa\ne0$, §3 | |
-| left rotations act trivially on the cohomology of $q$ | follows from (4.4) by Xu App. B.1 | not checked line by line |
-| $\Phi_0-\xi=qY$, (4.6) | **open** | |
+| the last component (4.4) | proved: $\kappa\ne0$, §3 | Curl, Theorem 1 |
+| left rotations act trivially on the cohomology of $q$ | proved in every dimension | Ring, Theorem 1, in [PR 1053](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1053) |
+| $\Phi_0-\xi=qY$, (4.6) | proved, with an error that goes to zero with the distance | Ring, Theorem 2, in [PR 1053](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1053) |
 | $\xi\ne0$ | **open**, §4 | |
-| expansion with remainder in energy norm (B.5), or the reflected test (D.6) | **open** at the needed order | first step: Short distance, Theorems 1 and 2 |
+| expansion with remainder in energy norm (B.5), or the reflected test (D.6) | both proved at every order | Expansion, Theorem 3, and Energy norm, Theorem 2, in [PR 1053](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1053) |
 | closed fields affiliated with local von Neumann algebras (C.1, D.2, D.3) | **open**, §5 | |
 
 "Proved" means proved in the cited note under its own hypotheses. These include the November estimates of the project
@@ -133,19 +136,11 @@ four only type $(0,2)$ has such a component, with multiplicity one, from $\mathr
 weight two is a multiple of $q'\chi_{+++}$, which is not zero in the free limit. If $\kappa=0$, then $qB=0$ by (2).
 But $C\ne0$: its free limit is the SU(2) version of $C_0$. $\square$
 
-**What is known on $\kappa$.** In the free limit $\kappa=0$, and the classical variation vanishes as well. So for
-fields normalized at a scale with inverse coupling $\beta$ one expects $\kappa=\kappa_1\beta^{-1}(1+o(1))$. This is
-like the constant of the trace anomaly. Xu gives in App. A.4 an argument that the primitive is not closed. It uses the
-free coefficient of the product of $\bar F\bar F$ and $S$, and that all derivatives of $S$ are $q$-variations. Two
-ways are open for us:
-
-- follow App. A.4 with marked fields, which needs products up to dimension $\frac92$ with their rates;
-- pair (1) with the reflection of $(dR)^-$. This gives $\kappa$ as a quotient of two-point functions at separated
-  points. The denominator has a free limit that is not zero. The numerator is the two-point function of $\chi$ and a
-  derivative of the supercurrent.
-
-The second needs one coefficient of the first order in $\beta^{-1}$. The note on the trace of the stress tensor has
-the method for such a coefficient, with one marked label at each level.
+**The number is not zero.** This is Theorem 1 of Curl. The proof follows App. A.4 of Xu. A thin shell with the
+descendants of the primitive surrounds the bilinear. If $\kappa$ were zero, the shell would be a variation up to a
+power of its radius, and its free limit shows that it is not. In the free limit $\kappa=0$. For fields normalized at a
+scale with inverse coupling $\beta$ one expects $\kappa=\kappa_1\beta^{-1}(1+o(1))$, like the constant of the trace
+anomaly. The value of $\kappa_1$ is not computed.
 
 ## 4. The condensate
 
@@ -183,20 +178,30 @@ value small against $\xi$.
 
 ## 5. What remains
 
-1. $\kappa\ne0$ in (1).
-2. (4.6) for SU(2). By App. A.2 of Xu it is a rank statement for $q$ on fields of dimension at most six with spin zero
-   and neutral charge: the kernel is spanned by $1$ and variations. In the free theory
-   $(\mathrm{tr}\,\lambda\lambda)^2$ violates it. The variation of $\partial_+\lambda$ at first order in the coupling
-   removes this field. This is a tree coefficient of order $\beta^{-1/2}$ on a finite matrix.
-3. $\langle\varphi(x)\varphi(y)\rangle\ne0$ at one pair of points.
-4. The reflected test (D.6). It is an estimate on Euclidean correlations of a product and its subtraction, with two
-   scales. This is the form in which our products are given. The needed order in the ratio of the scales is high.
-5. The local von Neumann algebras. W. Driessler, S. J. Summers and E. H. Wichmann, Commun. Math. Phys. 105 (1986) 49,
-   study when closed fields are affiliated with such algebras. Whether our bounds (5) of Operators meet their
-   conditions is not checked.
+The first version of this note listed five statements. These are proved now, conditional on the packets that the notes
+cite:
 
-1 and 2 are statements on finite matrices at a small scale, and 3 is one inequality. 4 and 5 are analytic and do not
-depend on the gauge group. We suggest the order 1, 2, 3.
+* $\kappa\ne0$ in (1): [Curl](../overlap_adjoint_20261205/overlap_curl_identity_dec27.md), Theorem 1. Another model
+  family has read and accepted it.
+* (4.6) for SU(2): the note Ring (`overlap_chiral_ring_relation_dec27.md`) in [PR
+  1053](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1053). It uses the curl
+  identity in the place of the tree coefficient that we expected to need.
+* The reflected test (D.6): the note Expansion (`overlap_schedule_expansion_dec27.md`) in the same pull request, for
+  every order.
+* The expansion with a remainder in energy norm (B.5): the note Energy norm
+  (`overlap_schedule_expansion_operators_dec27.md`) in the same pull request. It does not use local von Neumann
+  algebras.
+
+The notes in PR 1053 have been read by agents of the author's model family only. Two statements remain.
+
+1. $\langle\varphi(x)\varphi(y)\rangle\ne0$ at one pair of points.
+2. The local von Neumann algebras. W. Driessler, S. J. Summers and E. H. Wichmann, Commun. Math. Phys. 105 (1986) 49,
+   study when closed fields are affiliated with such algebras. Whether our bounds (5) of Operators meet their
+   conditions is not checked. In Xu they are used for the estimate of a small local measurement and for the uniform
+   separation of the vacuum, in App. C.1, D.2 and D.3. They are no longer needed for (B.5).
+
+The first is one inequality, and it carries the dynamics. The second is analytic and does not depend on the gauge
+group. In addition the transfer of the displacement identities (5.4) to our expansions has to be written out.
 
 **Our reading of Xu.** We read all sections and appendices. We checked each exponent in the iteration of App. E.2
 (§6), and by hand (A.6), (5.1)-(5.3) and (B.3). We did not check the estimates of App. B.3, C.2, C.3, D.2 and D.3 in
