@@ -19630,3 +19630,41 @@ makes 663 exact comparisons. The authors' 15 tests pass.
 its limit, and the difference to the delayed birth (E10.2).
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 27 December 2026 UTC — Review of the literal axial profile, and the index density at separated points
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E15.2. No scoring change.
+
+**Result.** [The first note](n1/research/overlap_adjoint_20261205/overlap_axial_profile_cross_family_review_dec27.md) is
+the review by a second model family that
+[PR 1002](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1002) asks for. The four
+answers are positive. The theorem in §4 of the bridge note there is accepted as a conditional statement, with six
+repairs of the text. E15.2 stays on HOLD.
+
+[The second note](n1/research/overlap_adjoint_20261205/overlap_index_density_separated_dec27.md) extends the theorem:
+
+* All correlation functions of the lattice index density at separated points, beside words of local fields of every
+  dimension, converge to those of the divergence of the axial current in the supercurrent multiplet. The density needs no
+  renormalization, and its coefficient is one.
+* The two-point function of the density has the short-distance law $-\frac43r\bar r\mathfrak b\,|x|^{-8}\log^{-2}$, and
+  $r\bar r\mathfrak b>0$ by reflection positivity.
+
+**How.** An exact identity on the filled state for several densities, which is a sum over set partitions. Blocks with two
+densities are exponentially small. The rest is the marked recursion of the schedule.
+
+**Scope.** Not shown: densities at coinciding points, so no susceptibility. No measured or elementary rows. No limits of
+single index sectors. The number $r\bar r\mathfrak b$ is not computed. The value $\frac3{16\pi^4}$ that
+[PR 1010](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1010) proposes agrees with
+the leading order of perturbation theory in this law.
+
+**Review.** An independent Claude agent tried to refute both notes. It found no false formula, but two gaps in the first
+proof of the second note: the scalars of a single even label, and several rows of infinite range in one word. They are
+closed. A review of the second note by another model family is asked for, first on Lemma 3.
+
+**Checks.** [The script](n1/research/overlap_adjoint_20261205/check_overlap_axial_profile_dec27.py) makes 1062 exact
+comparisons. It tests finite identities and no estimate.
+
+**Next claim.** The review by a second model family that PR 1010 asks for: the absolute normalization of the trace.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
