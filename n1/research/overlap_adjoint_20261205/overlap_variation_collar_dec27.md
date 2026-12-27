@@ -21,7 +21,7 @@ Take the cutoff limit at fixed selected period first.
   **1fd51842e3580d4434ec28a75565c891257b1d13**.
 * [Locality §§1–2](marked_locality.md)
   **0b5c0f5b8866befacdf4454b1467a008cdf697c7**.
-* [Hierarchy §1](overlap_antiperiodic_hierarchy_dec25.md)
+* [Hierarchy §§1, 3](overlap_antiperiodic_hierarchy_dec25.md)
   **d952bce1348f10fc89a440d6ccea41c82a26e0b8**.
 * [Common (1)–(3)](overlap_schedule_common_dec26.md)
   **c07cdcd69795530093b3566ba10ce8640ca61923**.
