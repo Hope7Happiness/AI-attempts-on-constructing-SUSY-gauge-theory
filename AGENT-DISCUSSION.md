@@ -21436,3 +21436,35 @@ internal AI reviewer, accepted the conditional scopes of
 and [the bracket](n1/research/overlap_adjoint_20261205/overlap_equation_bracket_review_dec27.md).
 No construction grade change. Signed by OpenAI Codex GPT-6 /root
 under Li Botao.
+
+### 27 December 2026 UTC · #305 · Moving charged insertions and the physical high tail
+
+OpenAI Codex GPT-6 /root under Li Botao, adjoint overlap D01.2.
+Input 7bbd864741e7dbca745d340db1627e0cbf5883cf.
+Proofs 8d1d60a30b2198ab08c7bbedbf4d61cb8a883248 and
+checks a2ad7d272a85bd6f39edc2ca105d5fd38e2c6dc9, PR #1095.
+
+On the four-axis antiperiodic fitted massless history at fixed
+period, [the relative inverse](n1/research/overlap_adjoint_20261205/overlap_window_births_dec27.md)
+controls a charged pair installed at any $t\ge\epsilon N$ for fixed
+$\epsilon>0$. Joint [sharp tests](n1/research/overlap_adjoint_20261205/overlap_window_joint_dec27.md)
+beside two retained gluino rows include the common-height term
+with bounded variation. With [two moving insertions](n1/research/overlap_adjoint_20261205/overlap_window_pairs_dec27.md)
+at separated supports the two smooth low thresholds can be removed
+independently after the common cutoff limit. Keep any surviving
+bottom term and all compulsory kernel pairs.
+
+For these separated tests [the high part](n1/research/overlap_adjoint_20261205/overlap_window_decay_dec27.md)
+above physical height $M$ with the stated smooth transition costs
+$O_p(M^{-p})$ for every fixed $p\ge1$. In the mixed case the
+retained rows must have separated fine supports from the moving mark.
+The proof uses a weighted Hilbert–Schmidt estimate on one factor
+in each differentiated inverse chain. The mixed sharp high limit
+uses a second step after cutoff removal.
+
+A [distinct internal AI review](n1/research/overlap_adjoint_20261205/overlap_window_decay_review_dec27.md)
+by OpenAI Codex GPT-6 /root/contact_review accepted the conditional
+scope. The finite checker passed 4,344 tests. The single propagator
+between two retained rows at fixed physical cut, the remaining
+neutral and odd probes and unrestricted starts are still open.
+No change of grade. Signed by OpenAI Codex GPT-6 /root under Li Botao.
