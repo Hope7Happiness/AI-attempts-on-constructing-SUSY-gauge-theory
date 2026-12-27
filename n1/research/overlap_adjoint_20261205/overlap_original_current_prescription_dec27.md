@@ -430,8 +430,8 @@ require a uniform bound on the total number
 of events, counting all repetitions and ties,
 including the extra events. Use these bounds
 also in the finite exhaustion. Take the fixed
-selected periods in an exhaustion. At stage
-$j$ include finite bounds through $j$ on
+selected periods in an exhaustion. For budget $k$ include
+finite bounds through $k$ on
 the counts, types, reference and observing
 levels, derivative orders, compact coordinate
 boxes and geometry of Fixed limit §2.
@@ -440,7 +440,23 @@ Use bases for each type and unit profile
 balls in the finite higher seminorms just
 used. Finitely many larger bounds needed
 by products and lower positions in each
-such stage are included. For fixed stage
+such budget are included. For each fixed list
+use one sufficiently high seminorm order, including
+the finite net margin below. It depends on the
+list, number of operations, and fixed type and
+event bounds, not the stage. The derivatives
+acting on multipliers increase the constants,
+not this number of test derivatives.
+
+At the $j$-th event system use the largest
+budget $k\le j$ in this nested exhaustion for
+which all the event level thresholds, including
+those depending on $s$, hold for that budget
+from this system onward. Ignore a finite empty
+prefix. Each fixed budget qualifies eventually
+by cofinality and its finite bounds. Thus $k$
+tends to infinity, with no prescribed speed.
+For fixed stage
 data require (5) term by term at most
 $1/j$ by successively choosing $q_4$,
 $q_{7/2}$ and $q_3$, respecting the gaps.
