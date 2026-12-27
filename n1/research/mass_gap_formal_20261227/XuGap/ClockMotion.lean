@@ -93,6 +93,7 @@ theorem spatialBlock_motion (D : ℝ → H →L[ℂ] H) (e : GapScale)
 #print axioms XuGap.clockMotion_cont
 #print axioms XuGap.clockMotion_derivative
 #print axioms XuGap.JointSpectrum.slice_clock
+#print axioms XuGap.JointSpectrum.borel_commute
 #print axioms XuGap.JointSpectrum.slice_clock_right
 #print axioms XuGap.spatialBlock_motion
 
