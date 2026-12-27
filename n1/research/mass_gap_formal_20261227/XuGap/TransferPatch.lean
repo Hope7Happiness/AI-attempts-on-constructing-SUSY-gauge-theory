@@ -76,6 +76,39 @@ theorem patch_kernels {χ : Momentum → ℂ} (hs : ContDiff ℝ ∞ χ) (hc : H
   have hp : (↑τ : ℂ) ≠ 0 := by exact_mod_cast ht.ne'
   constructor <;> field_simp
 
+/-- A derivative on the whole shell costs one power of the radius,
+including at zeros of the component. Only division requires a patch. -/
+theorem shell_derivative {χ : Momentum → ℂ} (hs : ContDiff ℝ ∞ χ) (hc : HasCompactSupport χ)
+    (h : Momentum →L[ℝ] ℝ) :
+    ∃ g : 𝓢(Momentum, ℂ), ∀ τ : ℝ, 0 < τ →
+      (∀ k, (↑τ : ℂ) * g (τ⁻¹ • k) = χ (τ⁻¹ • k) * (h k : ℂ)) ∧
+      ∀ (A : Momentum → Y) (M : ℝ), Continuous A → (∀ x, ‖A x‖ ≤ M) →
+        ‖(↑τ : ℂ) • (∫ x, inverseKernel g x •
+          A (translateBy (τ⁻¹ • ContinuousLinearMap.id ℝ Momentum) x))‖ ≤
+          τ * ((∫ x, ‖inverseKernel g x‖) * M) := by
+  have hh : ContDiff ℝ ∞ (fun k => (h k : ℂ)) := Complex.ofRealCLM.contDiff.comp h.contDiff
+  refine ⟨compactSchwartz (hs.mul hh) hc.mul_right,?_⟩
+  intro τ ht
+  constructor
+  · intro k
+    change (↑τ : ℂ) * (χ _ * (↑(h (τ⁻¹ • k)) : ℂ)) = _
+    rw [map_smul, smul_eq_mul, Complex.ofReal_mul, Complex.ofReal_inv]
+    have hp : (↑τ : ℂ) ≠ 0 := by exact_mod_cast ht.ne'
+    field_simp
+  · intro A M ha hm
+    rw [norm_smul, Complex.norm_real, Real.norm_of_nonneg ht.le]
+    exact mul_le_mul_of_nonneg_left (patch_cost _ _ ha hm).2 ht.le
+
+theorem inverse_cost (g : 𝓢(Momentum, ℂ)) {τ : ℝ} (ht : 0 < τ)
+    {A : Momentum → Y} {M : ℝ} (ha : Continuous A) (hm : ∀ x, ‖A x‖ ≤ M) :
+    ‖(↑τ : ℂ)⁻¹ • (∫ x, inverseKernel g x •
+        A (translateBy (τ⁻¹ • ContinuousLinearMap.id ℝ Momentum) x))‖ ≤
+      τ⁻¹ * ((∫ x, ‖inverseKernel g x‖) * M) := by
+  rw [norm_smul, norm_inv, Complex.norm_real, Real.norm_of_nonneg ht.le]
+  exact mul_le_mul_of_nonneg_left (patch_cost _ _ ha hm).2 (inv_nonneg.mpr ht.le)
+
+#print axioms XuGap.shell_derivative
+#print axioms XuGap.inverse_cost
 #print axioms XuGap.rescaled_phase
 #print axioms XuGap.patch_cost
 #print axioms XuGap.patch_reciprocal
