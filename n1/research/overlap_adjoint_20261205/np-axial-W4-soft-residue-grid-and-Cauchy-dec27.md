@@ -222,3 +222,81 @@ for p in [np.zeros(4),np.array([pi,0.,0.,0.]),np.array([.02,0.,0.,0.]),np.array(
 ```
 
 For very small p use the equivalent positive Schur representation K1=P′_T(κ^-1 I+AΓ_T A†)^−1P′_T instead of subtracting κ(I−QA1) (write `K=Pt@inv@Pt` in code). This avoids cancellation between two identity-scale terms. Exact because P′_T Q A1=A X_T and coarse longitudinal residual is zero. Independent comparison with dense formula at test points remains ≤7.28e−14; use this for any future small-p numerical certification. The earlier grid finite p≥π/6 aliases did not experience dangerous subtraction.
+
+Fast exact-soft full second-generation N=4: nonzero +0.0026091858324565594, harmonic −0.00390625, total −0.0012970641675434406, imaginary +2.9727581567802075e−18; 39 spatial orbits, max individual off-axis-line residual .185062595. In particular nonzero-mode contribution has opposite sign from first-generation N=4 (−.00158128399059). This is finite grid/generation, not stationary integral sign. N=6 fast run pending.
+
+Complete second N=4 independent dense old covariance total −0.0012970641675434315 versus low-rank −0.0012970641675434406 (difference 9.1e−18). N=6 fast exact-soft completed: nonzero +0.002128868198870471, harmonic −0.0007716049382716049, total +0.0013572632605988663, imag −8.34e−19; 119 proper spatial orbits, max off-axis block residual .832383656. This total changes sign relative to first generation N=6 (−.00528349918). No continuum/stationary sign inferred.
+
+## 8. Improved direct stationary residue contraction test
+Define U_s(p)=D_s(p)R_s^stat(p), left amputating the raw soft residue. Analytic locality and exact constant Cartan shift give common finite U_s(0) (the apparent pole R_s~1/ρ is a free propagator pole). In particular in the homogeneous difference of two rows with same tree soft Ward data, δU_s(0)=0. For ||δU||_ρ=sup_{p≠0}||δU(p)||/ρ(p), any fixed same-gauge/free transfer is bounded by
+
+ t_s = sup_{p≠0} L^-2 Σ_{ell∈alias(p)} |w(ell)| ||D_{s+1}(p) D_s(ell)^-1|| ||A_{s+1}(p)_ell|| ρ(ell)/ρ(p).
+
+Matrix norms are spectral (uniform in the four gauge directions with Euclidean operator norm; exact tensor block norm may be stronger). More formally use Hilbert-Schmidt norm on the spin matrices and operator norm on gauge maps, then each Kronecker product is bounded by the displayed factors. Principal p→0 has D ratio L, A ratio L, ρ ratio 1/L, so limit contribution 1/L; high aliases have w→0. This subtracts universal residue and is not the erroneous bare weighted 1/ρ contraction. If t_s≤t<1 uniformly and the affine forcing/gauge/free-map drifts converge in the same weighted norm (difference constant zero, controlled first derivatives near p=0), this proves stationary residue convergence by geometric Duhamel. The resulting bounded full graph C and covariance converge under §3, giving complete W4 primitive integral and inherited tail. It remains to certify uniform t_s<1 including all p and s; no general proof from sample values. First ideal L3 numerical sampled maxima on N=4,6,8,10 respectively .30684917,.34894818,.34862927,.34497445, soft .333333334. This suggests a robust contraction at first step but is neither continuous bound nor stationary limit. Exact test code appended (same base and A1fast positive Schur representation):
+```python
+
+def jet_factor(p):
+ ls=alias(p);A,_=A1fast(p);_,D1,_=coarse(p);_,D0inv,_,_,_=freek(ls)
+ rho=np.linalg.norm(np.expm1(1j*ls),axis=1);rho0=np.linalg.norm(np.expm1(1j*p));w=weights(ls)
+ normD=np.linalg.norm(D1@D0inv,ord=2,axis=(-2,-1))
+ normA=np.linalg.norm(A.reshape(n,4,4),ord=2,axis=(-2,-1))
+ return np.sum(abs(w)*normD*normA*rho/rho0)/L**2
+for N in [4,6,8,10]:
+ mx=(-1,None);seen=set()
+ for p0 in it.product(range(N),repeat=4):
+  if p0 in seen or not any(p0):continue
+  # authorized frame preserves time, use spatial rotations
+  orb={tuple((R@np.array(p0))%N) for R,U in rotations()};seen.update(orb)
+  p=(2*pi*np.array(p0)/N+pi)%(2*pi)-pi;v=jet_factor(p)
+  if v>mx[0]:mx=(v,p)
+ print('jet weighted factor first',N,mx,flush=True)
+for p in [np.array([1e-2,0,0,0]),np.array([1e-4]*4)]:
+ print('soft factor',p,jet_factor(p),flush=True)
+
+```
+
+### Analytic large-L sufficient contraction, using the exact rooted gauge decomposition
+Fix J≥4 and original κ. Assume classical *two-sided* transverse gauge precision c ρ(k)^2 P_T≤K_s(k)≤C ρ(k)^2 P_T and free spin norms ||D_s(k)^-1|| ρ(k)≤C_D, ||D_s(k)||≤C_D ρ(k), uniformly in all generations and sufficiently large fixed L, constants fixed before L. These are the precise classical suppliers to check in November (8.5)–(8.16), Proposition18.2 and Bands(2)–(5). Free spin bounds follow from principal simple pole with nondegenerate slope and bounded high-alias tail plus D normal contractive away zero. Do not infer uniform classical gauge constants merely from per-generation positivity.
+
+For p in fundamental cube, fine aliases ell=(p+2πr)/L, principal r=0. ρ(ell)≥c|r|/L for r≠0 and ρ(ell0)≈ρ(p)/L. Exact normalized Q=F+d′ψ:
+F_r=L^-2 diag[L-link factor × smooth J-box powers] satisfies ||F_r||≤C/L × a_r, a_r=∏(1+|r_i|)^−J by sine bounds. The rooted ψ_r obeys ||ψ_r||≤C/L: each U−1 or U−W divided by e^{iell_μ}−1 is a discrete path derivative of length O(L), then L^-2 normalization; all remaining box powers bounded by1. Crucially ψ has no high-alias decay in all axes, so cannot bound prior QΓ_TQ† directly by treating this term as smooth. Instead the exact transverse A=P′_T Q=P′_T F eliminates it.
+
+For p small, A_0 on fine transverse space has smallest singular value ≥c_0/L, since normalized F_0→I/L, fine and coarse gradients have same direction up to O(|p|), and smooth box factor tends 1 uniformly in L at fixed small |p|. With upper K_s bound this gives AΓ_TA†≥c_1 ρ(p)^-2 P'_T. Thus B=(κ^-1+AΓ_TA†)^-1 has transverse norm ≤Cρ(p)^2 near zero, ≤κ elsewhere. Low-rank XT_r=(Γ_T)_r A_r† B consequently satisfies ||XT_0||≤CL (small p: L²ρ^-2 × C/L × Cρ²; away zero: same with fixed lower ρ) and ||XT_r||≤ CL a_r/(1+|r|²) for r≠0. Summation against smooth F and bounded ψ gives ||Q XT||≤C Σ a_r/(1+|r|²)≤C, independent of L and s. In root correction r_vector=L² d_0 at principal alias, ||r_vector||≤CL ρ(p), so ||r_vector d′†(I−QXT)/ρ(p)^2||≤CL. Therefore ||A_{s+1}(p)_r||≤CL uniformly, including p→0 (and harmonic p=0 exact). This recovers the needed Fourier stationary transfer bound without a false smoothing claim for ψ.
+
+Substituting in t_s expression above, spin bounds give ||D_{s+1}(p)D_s(ell)^-1||ρ(ell)/ρ(p)≤C_D². Smooth spin four-box weights |w_r|≤C ∏(1+|r_i|)^−4 give uniformly summable alias series. Thus t_s≤C′/L, strict contraction for admitted L chosen sufficiently large after constants C′ fixed. This is a concrete sufficient proof for direct U weighted residue difference; it does not certify the small numerical L=3 or alter the original admitted choice. To complete stationary induction require the affine term evaluated at a common smooth reference U_ref(p) with U_ref(0)=universal Ward value to converge in the ||·||_ρ norm. This follows if normalized classical K_s, D_s and transfer first derivatives converge in a local analytic norm after removing principal momentum pole; identical constant Ward values and C^1 convergence remove the division by ρ. The original November/Stationary/Bands stationary cover convergence is the candidate supplier, not a conclusion from floating grid values. With these precise hypotheses Duhamel gives stationary U, then bounded primitive graph and W4 integral via §§3,5. No need postulate convergence of an arbitrary full source tensor: one regularized soft residue suffices.
+
+Second numerical jet-factor sampled maxima N4 .2943693466300679, N6 .34588786587109843; soft .333333334077. Same source as previous diagnostics, positive Schur A2 and free width L². Reproducible code appended:
+```python
+
+def A2fast(p):
+ ls=alias(p);Q=gauge_Q(p);d=np.expm1(1j*ls);dp=np.expm1(1j*p);r2=np.vdot(dp,dp).real
+ if r2<1e-14:
+  ar=np.zeros((4*n,4),complex);l0=idx[(0,0,0,0)];ar[4*l0:4*l0+4]=L*I
+  return ar,np.zeros((4,4),complex)
+ rhos=np.sum(abs(d)**2,axis=1);PL=d[:,:,None]*d[:,None,:].conj()/rhos[:,None,None]
+ Ks=np.array([A1fast(ell)[1] for ell in ls])
+ Gt=np.linalg.solve(Ks+PL,I-PL);Pt=I-dp[:,None]*dp[None,:].conj()/r2;A=Pt@Q
+ GA=(Gt@A.conj().T.reshape(n,4,4)).reshape(4*n,4)
+ inv=np.linalg.inv(I/kap+A@GA);XT=GA@inv
+ r=np.zeros(4*n,complex);l0=idx[(0,0,0,0)];r[4*l0:4*l0+4]=L**2*d[l0]
+ ar=XT+r[:,None]@(dp.conj()[None,:]@(I-Q@XT))/r2
+ return ar,Pt@inv@Pt
+def jet_factor2(p):
+ ls=alias(p);A,_=A2fast(p);_,D2,_=coarse2(p);D1inv=np.array([I+coarse(ell)[0] for ell in ls])
+ rho=np.linalg.norm(np.expm1(1j*ls),axis=1);rho0=np.linalg.norm(np.expm1(1j*p));w=weights(ls)
+ normD=np.linalg.norm(D2@D1inv,ord=2,axis=(-2,-1));normA=np.linalg.norm(A.reshape(n,4,4),ord=2,axis=(-2,-1))
+ return np.sum(abs(w)*normD*normA*rho/rho0)/L**2
+for N in [4,6]:
+ mx=(-1,None);seen=set()
+ for p0 in it.product(range(N),repeat=4):
+  if p0 in seen or not any(p0):continue
+  orb={tuple((R@np.array(p0))%N) for R,U in rotations()};seen.update(orb)
+  p=(2*pi*np.array(p0)/N+pi)%(2*pi)-pi;v=jet_factor2(p)
+  if v>mx[0]:mx=(v,p)
+ print('jet weighted factor second',N,mx,flush=True)
+for p in [np.array([1e-2,0,0,0]),np.array([1e-4]*4)]:
+ print('soft factor2',p,jet_factor2(p),flush=True)
+
+```
+
+**Gauge representative and analytic regularity.** Alternate quotient A contains P_T and root longitudinal ratios that need not be individually differentiable at p=0. For the exact centered source together with the path endpoint derivative, a fine gauge variation fixing all coarse roots annihilates the coarse source; therefore replacing alternate mean by actual rooted tree-slice mean leaves R_stat unchanged. In a difference of two sources with the same gauge covariance/transport prescription, affine path terms cancel, so the homogeneous residue difference also kills root-fixing gradients. Norm contraction may thus use bounded alternate A while differentiability of the actual affine forcing must be established in the pinned analytic tree-slice chart (or directly for the gauge-invariant combined row). Never differentiate the singular quotient indicators termwise at p=0. This is an explicit required regularity bridge in the sufficient criterion, and exact source Ward/root-gradient tests above validate finite cases only.
