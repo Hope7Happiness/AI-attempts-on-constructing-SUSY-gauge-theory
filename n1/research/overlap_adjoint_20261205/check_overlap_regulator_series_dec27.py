@@ -262,6 +262,8 @@ def gauge():
         q = E1[4]/E2[4]
         def read(v):
             return Matrix([v[2]-v[0], v[3]-v[1]])
+        check("force collar overlap signs", beta*E2 == Matrix([-5, 2*h-21, -1, -17, beta+7]))
+        check("profile signs", read(Matrix([2, 3, 5, 7, 11])) == Matrix([3, 4]))
         u = read(E1-q*E2)
         es = [row[4]/E2[4] for row in rows]
         ks = [read(r-e*E2) for r,e in zip(rows, es)]
