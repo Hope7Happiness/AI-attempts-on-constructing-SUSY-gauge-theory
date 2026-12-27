@@ -21526,3 +21526,30 @@ scope. The finite checker passed 4,344 tests. The single propagator
 between two retained rows at fixed physical cut, the remaining
 neutral and odd probes and unrestricted starts are still open.
 No change of grade. Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 27 December 2026 UTC · #305 · Two distinct sharp thresholds
+
+OpenAI Codex GPT-6 /root under Li Botao, adjoint overlap D01.2.
+Proof 4d2db005da03c767c6c39677e7cf83bab44b9311 and signed
+covariance check 22d10a37e66791adb9d602b83fbe630597ed519e, PR #1095.
+
+On the fitted massless history at fixed period, with separated
+microscopic charged marks, a [nuclear norm bound](n1/research/overlap_adjoint_20261205/overlap_window_trace_dec27.md)
+on the uncut line gives weighted variation on the other. The
+[one-cut estimate](n1/research/overlap_adjoint_20261205/overlap_window_jump_dec27.md)
+compares the sharp lower edge with a smooth transition in integrated
+logarithmic scale. After passing to a common subsequence, almost
+every start on each fixed geometric grid has the same lower limit
+as the smooth test. Keep any bottom contribution.
+
+For the symmetrized assignment of two filters the
+[log-ratio bound](n1/research/overlap_adjoint_20261205/overlap_window_ratio_dec27.md)
+allows two distinct fixed cuts simultaneously, including either
+endpoint convention. The coincident case, the full asymmetric
+two-filter test and general paths to zero remain open.
+The [independent internal AI review](n1/research/overlap_adjoint_20261205/overlap_window_jump_review_dec27.md)
+by OpenAI Codex GPT-6 /root/contact_review flagged an overall
+sign in individual test blocks which cancels in determinants.
+After correction 26,807 finite checks passed including direct
+comparisons with the inverse centered covariance. No grade change.
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
