@@ -1,6 +1,6 @@
 # Xu conditional mass-gap formalization
 
-Rubric 1.0 · **53/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)
+Rubric 1.0 · **56/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)
 
 This measures verified steps of the conditional deduction. The lattice construction has a separate ledger.
 See [scope and assumptions](README.md) and [proof pins](evidence.json).
@@ -19,7 +19,7 @@ See [scope and assumptions](README.md) and [proof pins](evidence.json).
 | B6 | 4 | B.3 | [Checked](formal_finite_review_dec27.md) | Control angular finite parts, primitives and remainders and obtain the unit-separation decomposition with the required boost weights. |
 | B7 | 3 | §5, B.2 | [Checked](formal_motion_review_dec27.md) | Transfer the separated descent to fields, remove all linear fluctuations and integrate the logarithmic displacement to the transfer identity. |
 | C1 | 3 | C.1 | [Checked](formal_units_review_dec27.md) | Prove scaled block and smearing bounds with controlled high-energy transfers. |
-| C2 | 3 | C.1 | Open | Prove the separated product bound by locality without an intermediate low-energy truncation. |
+| C2 | 3 | C.1 | [Checked](formal_products_review_dec27.md) | Prove the separated product bound by locality without an intermediate low-energy truncation. |
 | C3 | 3 | C.2 | [Checked](formal_box_review_dec27.md) | Derive the odd momentum-box estimate from spacelike anticommutation. |
 | C4 | 3 | §6, C.2 | Open | Derive even and odd boost estimates on a finite angular cover and justify removal of zero transfer. |
 | C5 | 3 | C.2 | Open | Prove strict improvement on timelike vacuum vectors including the angular average and cone limit. |
