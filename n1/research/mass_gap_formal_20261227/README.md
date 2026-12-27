@@ -1273,6 +1273,12 @@ a direct realization of the conclusion on a single continuum sector.
 
 ### 2.18. Common domain and translation spectrum
 
+The [integration review](formal_compatibility_review_dec27.md) records
+the names in **43474e2480fed024146477c89542c34dccb5f339**.
+The D5 graph scale proof now lives in
+[AffiliatedScale](XuGap/AffiliatedScale.lean). The original module name
+belongs to the D3 proof in §2.17.
+
 Proof **7c5c309c8330a523a8d706a79c22038df7f11f14**.
 [Independent internal AI review of A1 and A2](formal_sector_review_dec27.md).
 
