@@ -7,3 +7,4 @@ import XuGap.PointMultiplet
 import XuGap.Initial
 import XuGap.MainIdentity
 import XuGap.OddBox
+import XuGap.CompactProduct

@@ -629,6 +629,90 @@ The unit block bounds, strong resolution, continuity, the
 spacelike form identity and translated compression data are
 inputs to this step. H1 still requires their common realization.
 
+### 2.10. Equal-time products at separated sites
+
+Proof **57829a674f89e696ec7419e7c3365954d7c9876a**.
+[Independent AI review](formal_products_review_dec27.md), C2.
+Xu Appendix C.1, separated product estimate.
+
+For the unit energy intervals $I_j=[j,j+1)$ and a smooth vector $u$,
+[EnergyDomain](XuGap/EnergyDomain.lean) uses
+$$
+ p_r(u)=\sup_{j\ge0}(1+j)^r\|P_{I_j}u\|.
+$$
+With growth degree $m$ and time test $f$,
+[EnergyBlocks](XuGap/EnergyBlocks.lean) applies §2.4 with
+$r+m+2$ derivatives. The bound for each output interval sums
+over **all** input intervals. The factor left in interval $k$ is
+bounded by
+$$
+ \frac{1}{(1+k)^2}
+ \le 2\left(\frac1{1+k}-\frac1{2+k}\right).
+$$
+Thus $p_r(A(f)u)$ is bounded by $p_{r+m+2}(u)$ times the test
+seminorm and a constant independent of the unit system.
+
+Let $\chi$ be the smooth frequency cutoff equal to one on $[-1,1]$
+and zero outside $(-2,2)$. [TimeFrequency](XuGap/TimeFrequency.lean)
+chooses the kernel $h$ with
+$$
+ \int dt\,K h(Kt)e^{it(E'-E)}=\chi((E'-E)/K),\qquad K>0 .
+$$
+Here $E'$ is output energy and $E$ input energy.
+[TimeShell](XuGap/TimeShell.lean) splits $\chi(z/2)-\chi(z)$
+into smooth positive and negative transfer shells, supported in
+$[1,4]$ and $[-4,-1]$. [TimeWaves](XuGap/TimeWaves.lean)
+approximates the two interval time groups separately by finite
+spectral sums. This gives the one-field support rule without
+assuming a measure of bounded variation in two energies.
+
+For any ordered list of distinct sites let $W_K$ be the product
+with kernel $K h(Kt)$ in every slot. Telescope $W_{2K}-W_K$
+one slot at a time. Let $b$ be a fixed compact time window equal
+to one near zero, chosen inside the spacelike margin.
+[TimeTail](XuGap/TimeTail.lean) and [LocalSmear](XuGap/LocalSmear.lean)
+show, for any of the kernels $f$ in this expansion, that
+$$
+ K^d p_r\big(A((1-b)Kf(K\,\cdot))u\big)
+ \le C_{r,d,f,b}\,p_{r+m+2}(u),\qquad K\ge1 .
+$$
+The input order is independent of $d$. This absorbs every
+polynomial factor from the other slots. Window **every** kernel,
+commute the shell by graded locality, then restore all kernels
+in the exchanged order. For external energies below $n$ and
+$K\ge n$, the positive shell at the far left would require
+$E'\ge K$ and the negative shell at the far right would require
+$E\ge K$. Both full products vanish.
+[HighFactor](XuGap/HighFactor.lean) and
+[TimeTelescope](XuGap/TimeTelescope.lean) leave only the rapidly
+decaying errors. No intermediate cutoff occurs.
+
+Take $n=\lfloor L\rfloor+1$ for energy cutoff $L\ge0$ and
+$N=\lfloor\log_2(n+1)\rfloor+1$. Then $n\le2^N\le2(1+n)$.
+For $W_K$ compressed at the two ends, [SeparatedBound](XuGap/SeparatedBound.lean)
+and [EqualTime](XuGap/EqualTime.lean) give a limit $U$ with
+$$
+ \|W_{2^{N+k}}-U\|\le M(1+n)^r 2^{-k},
+ \qquad \|P U\|\le 2^r M(1+L)^r,\qquad \|P\|\le1 .
+$$
+The constants precede the choice of unit system, cutoff and
+external contractions.
+
+For normalized time averages assume the one-field translated block
+identity and the same bounds and locality in a common reduced
+window. [TimeRegularization](XuGap/TimeRegularization.lean) and
+[TimeApproximation](XuGap/TimeApproximation.lean) keep either
+regularizer fixed and remove the other at cost of its absolute
+first moment and one extra energy power. [TimeProduct](XuGap/TimeProduct.lean)
+does this through the product before compression. First fix $k$ to
+control both tails, then send the first moments to zero at each site.
+[CompactProduct](XuGap/CompactProduct.lean) supplies compact smooth
+probability kernels of shrinking radii. Their compressed products
+converge in operator norm to $U$ at each fixed cutoff and unit system.
+The common smooth domain, strong resolutions, time group data and
+spacelike form of locality are inputs. A1, A2 and H1 still require
+their joint realization.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix
