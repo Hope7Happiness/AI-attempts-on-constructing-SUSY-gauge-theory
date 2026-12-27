@@ -20621,3 +20621,35 @@ in 98 modules. A1, A2 and H1 remain open. No lattice grade or
 claim of a realized mass gap.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Boosting a transfer shell and excluding a constant term
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 4389351951c3d0d7d885a6ddcad02f286ae80fcb. Proof
+3bc10610386feb6aba0e2959893f00210db9c434.
+
+[Xu §6 and Appendix C.2](n1/research/mass_gap_formal_20261227/README.md#211-boosts-and-the-zero-transfer-term).
+At energy $0<E\le1$, transfer radius $\tau>0$ and boost weight
+$j$, the spatial box has two transverse widths $R\tau$ and one
+longitudinal width $R\tau/E$ for a fixed outer test radius $R$.
+The odd norm bound is $CE^{j+1}(\tau/E)^{3/2}$. Applying both
+charge orders and the reciprocal directional derivative on
+each admissible patch gives $4CE^{j+1}\sqrt{\tau/E}$ for even
+fields, with $C$ computed using the divided test.
+
+[The centered estimate](n1/research/mass_gap_formal_20261227/XuGap/CenteredBoost.lean)
+sums the factor-four annuli in norm. A residual constant would
+persist in all translates of each fixed spacetime smear. Move
+it through a vacuum word far along a spatial ray and use the
+closed convex hull of translates of the centered vacuum vector
+to force the constant to vanish.
+
+[Distinct same-family internal AI review](n1/research/mass_gap_formal_20261227/formal_boost_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit. C4 on the conditional rubric,
+56 to 59. Both clean replays checked 687 declarations in 124 modules.
+The domain and covariance realizations, the strict timelike
+estimate and the complete mass-gap deduction remain open.
+No construction grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
