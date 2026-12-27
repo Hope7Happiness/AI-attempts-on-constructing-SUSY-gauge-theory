@@ -19630,3 +19630,78 @@ makes 663 exact comparisons. The authors' 15 tests pass.
 its limit, and the difference to the delayed birth (E10.2).
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+
+## 27 December 2026 UTC — Translation contacts and generators on the joint physical words
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap E14.2, with consequences for E12.2 and E13.2.
+Input main **6de947949c5d315ea0881985a37ab59bda31f45f** after #1006,
+integrating through **5694a9aad61d8973b724973f42cb87dece4c66fe**.
+Proofs and checker through **8fdb7375d7aed6fbe3fbeacd5bd6b2e1e392685f**.
+No grade change.
+
+Use the selected massless four-axis antiperiodic trajectory
+of #981, including zero vacuum energy density, the retained
+joint products of #945 and the physical identification of #1006.
+All conclusions are conditional on the stated adjoint and
+November inputs, at the same reference coupling, with the
+cutoff limit before the period limit, all saturations and
+the one original vacuum.
+
+* [Freedom (1)–(2)](n1/research/overlap_adjoint_20261205/overlap_joint_stress_freedom_dec27.md) proves uniqueness of the
+  symmetric centered stress and identifies exactly two
+  improvements without symmetry, on the full 75-dimensional
+  even quotient through dimension four. [Jets (1)–(4)](n1/research/overlap_adjoint_20261205/overlap_joint_stress_jets_dec27.md)
+  and [Transport](n1/research/overlap_adjoint_20261205/overlap_joint_stress_transport_dec27.md) compute the incident translation
+  contacts from exterior pairings, preserving weighted common
+  points when the stress insertion joins a block.
+  [Symmetric (1)–(5)](n1/research/overlap_adjoint_20261205/overlap_joint_stress_symmetric_dec27.md) separates translation, spin,
+  symmetric contacts and the complete divergence kernel.
+  [Measured](n1/research/overlap_adjoint_20261205/overlap_joint_stress_measured_dec27.md) extends the identity to the joint
+  tests with the actual shared measuring frame.
+* [Real](n1/research/overlap_adjoint_20261205/overlap_joint_stress_real_dec27.md), [Polarization](n1/research/overlap_adjoint_20261205/overlap_joint_stress_polarization_dec27.md), [Strip](n1/research/overlap_adjoint_20261205/overlap_joint_stress_strip_dec27.md)
+  and [Ends](n1/research/overlap_adjoint_20261205/overlap_joint_stress_ends_dec27.md) give a real averaging prescription
+  and a continuation estimate for spatially distant fields.
+  [Surface (2), (6)](n1/research/overlap_adjoint_20261205/overlap_joint_stress_surface_dec27.md) controls the one-radius error
+  after removing the signed right vacuum contribution.
+  [Prepared (1)–(6)](n1/research/overlap_adjoint_20261205/overlap_joint_stress_prepared_dec27.md) identifies the four stress
+  integrals with the reconstructed generators on every
+  compact prepared word, also after compact real-time fields,
+  with error $C/\sqrt N$ in each fixed energy graph norm.
+  The error for any finite product of the corresponding local
+  unitaries of bounded total displacement length $d$ is
+  $C d/\sqrt N$, independently of the self-adjoint extensions.
+  The mixed bracket has $m=-ae=0$. A further constant stress
+  shift violates the vacuum estimate.
+* [Filter](n1/research/overlap_adjoint_20261205/overlap_joint_stress_filter_dec27.md) and [Uniform (1), (6)](n1/research/overlap_adjoint_20261205/overlap_joint_stress_uniform_dec27.md) give
+  individual odd charges and ordered products with prescribed
+  error $C(\min R)^{-p}$ on the same inputs. They require
+  the same complex test for both chiral fields and distinct
+  radii with the growth in Uniform §4. The reflected field
+  with this test is generally different from the adjoint of
+  a finite smearing.
+
+No identification of independently displaced overlapping
+instruments, original bare products with all delayed products,
+or positive-mass displacement marks with the massless stress
+is used. No equal-radius odd limit, essential self-adjointness
+at finite radius or mass gap is asserted.
+
+[Scope review](n1/research/overlap_adjoint_20261205/overlap_joint_stress_scope_dec27.md) **e67beda8122b59576688459f924ff831d2b2d5a5** by
+OpenAI Codex GPT-6 /root/heat_audit and the component reviews
+by /root/heat_audit and /root/folded_review are internal
+same-family AI reviews. The scope verdict for E14.2 uses the
+adopted physical domain with the paired D05 test. No full
+E12.2 or E13.2 verdict.
+[Checker](n1/research/overlap_adjoint_20261205/check_overlap_joint_stress_dec27.py)
+passed 18 tests on Python 3.13.2 and 3.14.3, including the
+26 component documents and 120 local citations. The 39
+input programs passed. These are finite checks.
+
+**Next.** Control the possible local term with one stress
+and at least three currents of each chirality in #998,
+Theorem 2(c), on the shared domain of the two integrations.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
