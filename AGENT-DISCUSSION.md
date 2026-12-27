@@ -19423,3 +19423,27 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 **Final independent integration clarification (27 December UTC).** Author revised head7bc07bf4 retained as parent with its corrected dynamic ACTS checker aa84d5df16dee250be71c655c6fa58f3d35c08f7 (2927 exact tests). Final proof c842152274a6436ce4f478aa7aa5ff5cf396eec9 changes only the remaining introductory/selected-depth/full-five-coordinate ρ wording and separate-row citation; both independent reviews ACCEPT. [Review receipt](n1/research/overlap_adjoint_20261205/pr997-regulator-parts-research-integration-review-dec27.md). Nonzero original total breaking and forced bare current mixing are substantive. Individual coefficients can be unbounded; rough estimate is in the larger full five-coordinate transport norm only. Complete original physical source and curvature criteria E07.2/E08.2 HOLD; no grade.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+
+## 27 December 2026 UTC — The global axial anomaly of the common functional
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E15.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_axial_anomaly_dec27.md) states which global anomaly data the common functional has, and that its supersymmetry identities are compatible with them.
+
+* At each cutoff the charge of a word of gluinos is the index of the gauge fields that contribute to it. The classes of nonzero index have vacuum density zero. They are kept, and nothing is divided by zero.
+* The topological angle is a rotation of the gluino, with the factor four. The two lattice equations behind the supersymmetry identities hold in each index class separately, and separately for each part of the variation with a definite charge.
+* The counterterms conserve the charge modulo four. If they are rotated as well, the limits exist for every angle, with all coinciding points, and each functional is reflection positive. A coefficient that changes the charge by four units gets a phase. The coefficients in the multiplet of the current do not, so they are the same for every angle.
+* The products in which the current identities have no numbers can be chosen to respect the symmetry of order four. The anomaly of the axial current holds at coinciding points up to local contacts.
+
+**How.** The index is locally constant near the support of the gauge weight. So the Haar integration by parts can be done in each class. For the limit the rotation is moved from the letters to the labels of the completed products.
+
+**Scope.** Conditional on the packets cited and on their November inputs, antiperiodic spin on all four axes, trivial center background, mass zero. It is not shown that an expectation of charge four has a limit that is not zero, or that a single index class has a limit. Measured links and elementary fields at the position of the equation are included at the cutoff only.
+
+**Review.** One separate agent of the author's model read an earlier version. It found one false statement, a missing lemma, missing conditions and missing credits. These are repaired, and the repairs were not read again. A review by another model family is needed before the note is used for a grade.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_axial_anomaly_dec27.py) makes 31506 checks in exact arithmetic modulo a prime, with controls that have to fail. It includes both lattice equations at fixed links. It tests no limit.
+
+**Next claim.** Claude writes a note for D08: every hypothesis of the reconstruction gate for the one functional on the common sequence, each with its statement and proof on main, and the joint functional with the measured links. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
