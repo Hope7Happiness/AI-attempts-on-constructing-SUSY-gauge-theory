@@ -21,7 +21,7 @@ variable {V τ : Type} [AddCommGroup V] [Module ℂ V]
     {Y : Type} [NormedAddCommGroup Y] [InnerProductSpace ℂ Y]
     {μ : Measure Momentum}
 
-variable (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y)
+variable (C : MultipletChart Z F)
 
 def MultipletChart.vacuumVector (e : ℝ) : V →ₗ[ℂ] H where
   toFun v := C.full v e Z.fields.vacuum
@@ -40,14 +40,23 @@ theorem MultipletChart.restrict_vacuum {e r : ℝ} (he : 0 ≤ e) (h : e ≤ r) 
   rw [← C.nested h v,compressed,ContinuousLinearMap.mul_apply,
     ContinuousLinearMap.mul_apply,J.cut_ground Z.ground he]
 
+def MultipletChart.vacuumScope : Set H :=
+  {x | ∃ e : ℝ, 0 ≤ e ∧ ∃ v, C.vacuumVector e v = x}
+
+theorem MultipletChart.mem_scope {e : ℝ} (he : 0 ≤ e) (v : V) :
+    C.vacuumVector e v ∈ C.vacuumScope :=
+  ⟨e,he,v,rfl⟩
+
+variable (D : SpectralCoordinates J μ Y C.vacuumScope)
+
 def MultipletChart.amplitude (k : Momentum) : V →ₗ[ℂ] Y :=
   (D.eval k).comp (C.vacuumVector ⌈k 0⌉₊)
 
 theorem MultipletChart.band_agreement {e r : ℝ} (he : 0 ≤ e) (hr : 0 ≤ r) (v : V) :
     ∀ᵐ k ∂μ, k 0 ≤ e → k 0 ≤ r →
       D.eval k (C.vacuumVector e v) = D.eval k (C.vacuumVector r v) := by
-  filter_upwards [D.energy e (C.vacuumVector (max e r) v),
-    D.energy r (C.vacuumVector (max e r) v)] with k h g
+  filter_upwards [D.energy e _ (C.mem_scope (he.trans (le_max_left e r)) v),
+    D.energy r _ (C.mem_scope (hr.trans (le_max_right e r)) v)] with k h g
   intro hk hl
   rw [C.restrict_vacuum he (le_max_left _ _),if_pos hk] at h
   rw [C.restrict_vacuum hr (le_max_right _ _),if_pos hl] at g
@@ -63,7 +72,7 @@ theorem MultipletChart.band_amplitude {e : ℝ} (he : 0 ≤ e) (v : V) :
 theorem MultipletChart.band_indicator {e : ℝ} (he : 0 ≤ e) (v : V) :
     ∀ᵐ k ∂μ, D.eval k (C.vacuumVector e v) =
       if k ∈ forwardCut e then C.amplitude D k v else 0 := by
-  filter_upwards [D.forward e (C.vacuumVector e v),C.band_amplitude D he v] with k h a
+  filter_upwards [D.forward e _ (C.mem_scope he v),C.band_amplitude D he v] with k h a
   rw [C.restrict_vacuum he le_rfl] at h
   by_cases hf : k ∈ forwardCut e
   · rw [if_pos hf]
@@ -72,6 +81,7 @@ theorem MultipletChart.band_indicator {e : ℝ} (he : 0 ≤ e) (v : V) :
 
 #print axioms XuGap.MultipletChart.nested
 #print axioms XuGap.MultipletChart.restrict_vacuum
+#print axioms XuGap.MultipletChart.mem_scope
 #print axioms XuGap.MultipletChart.band_agreement
 #print axioms XuGap.MultipletChart.band_amplitude
 #print axioms XuGap.MultipletChart.band_indicator

@@ -30,7 +30,7 @@ theorem spin_components (b : WeylPair →ₗ[ℂ] WeylPair →ₗ[ℂ] ℂ)
   simp only [spinEval,map_add,map_smul,LinearMap.add_apply,LinearMap.smul_apply,smul_eq_mul]
   ring
 
-variable (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y)
+variable (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y C.vacuumScope)
 
 theorem MultipletChart.direction_amplitude (u z : WeylPair) (v : V) :
     ∀ᵐ k ∂μ, C.amplitude D k (F.rightHook.direction v u z) =

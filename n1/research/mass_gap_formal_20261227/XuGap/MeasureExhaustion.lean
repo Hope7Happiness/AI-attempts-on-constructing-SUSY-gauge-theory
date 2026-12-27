@@ -45,15 +45,15 @@ theorem JointSpectrum.cut_measure_le (S : JointSpectrum H) (e : ℝ) (x : H) :
   exact ENNReal.ofReal_le_ofReal (pow_le_pow_left₀ (norm_nonneg _)
     ((S.cut_band e).apply _) _)
 
-variable (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y)
+variable (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y C.vacuumScope)
 
 theorem MultipletChart.time_measure {e : ℝ} (he : 0 ≤ e) (v : V) :
     J.vectorMeasure (C.vacuumVector e v) = (C.density D v).restrict (energyBelow e) := by
-  rw [D.norm,density,spectralDensity,spectralDensity,
+  rw [D.norm _ (C.mem_scope he v),density,spectralDensity,spectralDensity,
     restrict_withDensity (energyBelow_measurable e),← withDensity_indicator
       (energyBelow_measurable e)]
   apply withDensity_congr_ae
-  filter_upwards [D.energy e (C.vacuumVector e v),C.band_amplitude D he v] with k h a
+  filter_upwards [D.energy e _ (C.mem_scope he v),C.band_amplitude D he v] with k h a
   rw [C.restrict_vacuum he le_rfl] at h
   by_cases hk : k 0 ≤ e
   · simp [Set.indicator,energyBelow,hk,a hk]

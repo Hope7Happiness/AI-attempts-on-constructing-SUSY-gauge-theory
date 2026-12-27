@@ -23,7 +23,7 @@ variable {V τ : Type} [AddCommGroup V] [Module ℂ V]
     {μ : Measure Momentum}
     [MeasurableSpace Λ] [IsTopologicalGroup Λ] [BorelSpace Λ]
     [LocallyCompactSpace Λ] [SecondCountableTopology Λ]
-    [SigmaFinite μ] (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y)
+    [SigmaFinite μ] (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y C.vacuumScope)
     (B : SpinKinematics Z.action) (hb : C.axialCovariance B)
 
 variable {v : ℂ} {S : ℝ} {O W : Type} [Ring O] [Algebra ℂ O]

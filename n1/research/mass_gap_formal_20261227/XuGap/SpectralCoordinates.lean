@@ -4,9 +4,9 @@ import XuGap.ConeDensity
 /-!
 # Multiplication coordinates for a joint spectral measure
 
-These are spectral theorem data for Hilbert vectors. The field at a
-point need not produce a Hilbert vector when applied to the vacuum.
-No field or local symmetry occurs in the representation.
+Only the indicated vectors and their bounded spectral multipliers
+enter this representation. Other sectors may have singular measures,
+even an uncountable family on disjoint mass shells.
 -/
 noncomputable section
 open MeasureTheory Filter Topology Set
@@ -32,22 +32,22 @@ theorem split_joint (p : FourMomentum) : splitPosition (jointVector p) = p := by
 arbitrary multiplicity and point spectrum. The exceptional sets can
 depend on the vector and the symbol. -/
 structure SpectralCoordinates (J : JointSpectrum H) (μ : Measure Momentum)
-    (Y : Type) [NormedAddCommGroup Y] [InnerProductSpace ℂ Y] where
+    (Y : Type) [NormedAddCommGroup Y] [InnerProductSpace ℂ Y] (M : Set H) where
   eval : Momentum → H →ₗ[ℂ] Y
-  meas : ∀ x : H, StronglyMeasurable fun k => eval k x
-  norm : ∀ x : H, J.vectorMeasure x = spectralDensity μ (fun k => ‖eval k x‖^2)
-  multiply : ∀ f, BoundedSymbol f → ∀ x : H, ∀ᵐ k ∂μ,
+  meas : ∀ x ∈ M, StronglyMeasurable fun k => eval k x
+  norm : ∀ x ∈ M, J.vectorMeasure x = spectralDensity μ (fun k => ‖eval k x‖^2)
+  multiply : ∀ f, BoundedSymbol f → ∀ x ∈ M, ∀ᵐ k ∂μ,
     eval k (J.read f x) = f (splitPosition k) • eval k x
 
-variable (D : SpectralCoordinates J μ Y)
+variable {M : Set H} (D : SpectralCoordinates J μ Y M)
 
-theorem SpectralCoordinates.energy (e : ℝ) (x : H) :
+theorem SpectralCoordinates.energy (e : ℝ) (x : H) (hx : x ∈ M) :
     ∀ᵐ k ∂μ, D.eval k (J.cut e x) = if k 0 ≤ e then D.eval k x else 0 := by
-  filter_upwards [D.multiply _ (energySymbol_bounded e) x] with k hk
+  filter_upwards [D.multiply _ (energySymbol_bounded e) x hx] with k hk
   rw [JointSpectrum.cut,hk,energySymbol,ite_smul,one_smul,zero_smul]
   rfl
 
-theorem SpectralCoordinates.future (x : H) :
+theorem SpectralCoordinates.future (x : H) (hx : x ∈ M) :
     ∀ᵐ k ∂μ, ‖(splitPosition k).2‖ ≤ k 0 ∨ D.eval k x = 0 := by
   let f : FourMomentum → ℂ := fun p => if ‖p.2‖ ≤ p.1 then 0 else 1
   have h : BoundedSymbol f := by
@@ -56,7 +56,7 @@ theorem SpectralCoordinates.future (x : H) :
     unfold f
     split <;> simp
   have hz : J.read f x = 0 := J.future_zero h (by intro p hp; simp [f,hp]) x
-  filter_upwards [D.multiply f h x] with k hk
+  filter_upwards [D.multiply f h x hx] with k hk
   by_cases hw : ‖(splitPosition k).2‖ ≤ k 0
   · exact Or.inl hw
   right
@@ -64,10 +64,10 @@ theorem SpectralCoordinates.future (x : H) :
   exact hk.symm
 
 open scoped Classical in
-theorem SpectralCoordinates.forward (e : ℝ) (x : H) :
+theorem SpectralCoordinates.forward (e : ℝ) (x : H) (hx : x ∈ M) :
     ∀ᵐ k ∂μ, D.eval k (J.cut e x) =
       if k ∈ forwardCut e then D.eval k x else 0 := by
-  filter_upwards [D.energy e x,D.future x] with k hc hf
+  filter_upwards [D.energy e x hx,D.future x hx] with k hc hf
   rw [hc]
   rcases hf with h|h
   · have a := forward_iff_le (splitPosition k) h e

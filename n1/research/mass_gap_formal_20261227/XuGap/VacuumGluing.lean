@@ -36,21 +36,21 @@ theorem measurable_by_index {P : Type} [MeasurableSpace P] {n : P → ℕ}
     · intro j _ hj
       simp [f,Set.indicator,Ne.symm hj]
 
-variable (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y)
+variable (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y C.vacuumScope)
 
 theorem MultipletChart.amplitude_measurable (v : V) :
     StronglyMeasurable fun k => C.amplitude D k v :=
   measurable_by_index (n := fun k : Momentum => ⌈k 0⌉₊)
     ((show Monotone (Nat.ceil : ℝ → ℕ) from fun _ _ h => Nat.ceil_mono h).measurable.comp
       (show Continuous (fun k : Momentum => k 0) by fun_prop).measurable)
-    (fun j k => D.eval k (C.vacuumVector j v)) (fun _ => D.meas _)
+    (fun j k => D.eval k (C.vacuumVector j v)) (fun j => D.meas _ (C.mem_scope (Nat.cast_nonneg j) v))
 
 def MultipletChart.density (v : V) :=
   spectralDensity μ (fun k => ‖C.amplitude D k v‖^2)
 
 theorem MultipletChart.spectral_measure {e : ℝ} (he : 0 ≤ e) (v : V) :
     J.vectorMeasure (C.vacuumVector e v) = (C.density D v).restrict (forwardCut e) := by
-  rw [D.norm,density,spectralDensity,spectralDensity,restrict_withDensity
+  rw [D.norm _ (C.mem_scope he v),density,spectralDensity,spectralDensity,restrict_withDensity
     (forwardCut_measurable e),← withDensity_indicator (forwardCut_measurable e)]
   apply withDensity_congr_ae
   filter_upwards [C.band_indicator D he v] with k h

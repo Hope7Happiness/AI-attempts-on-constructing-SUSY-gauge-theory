@@ -57,7 +57,7 @@ theorem pauli_value (k : Momentum) (i j : Fin 2) {e : ℝ}
   fin_cases i <;> fin_cases j <;> simp [pauliSymbol,pauliEntry,h,momentumPair_apply,
     spinSymbol,spinUnit,Pi.single_apply]
 
-variable (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y)
+variable (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y C.vacuumScope)
 
 theorem MultipletChart.vacuum_derivative {e : ℝ} (he : 0 ≤ e) (i j : Fin 2) (v : V) :
     C.vacuumVector e (F.deriv i j v) =
@@ -73,8 +73,8 @@ theorem MultipletChart.component_amplitude (i j : Fin 2) (v : V) :
     ∀ᵐ k ∂μ, C.amplitude D k (F.deriv i j v) =
       (Complex.I * momentumPair k (spinUnit i) (spinUnit j)) • C.amplitude D k v := by
   have h := ae_all_iff.mpr (fun n : ℕ => D.multiply _ (J.read_pauli n i j).1
-    (C.vacuumVector n v))
-  have g := ae_all_iff.mpr (fun n : ℕ => D.future (C.vacuumVector n v))
+    _ (C.mem_scope (Nat.cast_nonneg n) v))
+  have g := ae_all_iff.mpr (fun n : ℕ => D.future _ (C.mem_scope (Nat.cast_nonneg n) v))
   filter_upwards [h,g] with k hk hg
   let n := ⌈k 0⌉₊
   have a := hk n

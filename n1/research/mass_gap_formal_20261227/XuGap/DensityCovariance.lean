@@ -20,7 +20,7 @@ variable {V τ : Type} [AddCommGroup V] [Module ℂ V]
     {Y : Type} [NormedAddCommGroup Y] [InnerProductSpace ℂ Y]
     {μ : Measure Momentum}
 
-variable (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y)
+variable (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y C.vacuumScope)
     {g : Λ} {v w : V}
 
 theorem MultipletChart.contravariant.symm (h : C.contravariant g v w) :

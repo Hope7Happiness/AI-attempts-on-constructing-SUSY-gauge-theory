@@ -21,7 +21,7 @@ variable {V τ : Type} [AddCommGroup V] [Module ℂ V]
     {μ : Measure Momentum}
 
 variable [MeasurableSpace Λ] (C : MultipletChart Z F)
-    (D : SpectralCoordinates J μ Y) (B : SpinKinematics Z.action)
+    (D : SpectralCoordinates J μ Y C.vacuumScope) (B : SpinKinematics Z.action)
     (h : C.axialCovariance B)
 
 omit [MeasurableSpace Λ] in

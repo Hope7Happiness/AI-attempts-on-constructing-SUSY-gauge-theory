@@ -32,7 +32,7 @@ theorem spinEval_measurable {P : Type} [MeasurableSpace P] {s : P → WeylPair}
   ((((measurable_pi_apply _).comp h).stronglyMeasurable).smul (g 0)).add
     ((((measurable_pi_apply _).comp h).stronglyMeasurable).smul (g 1))
 
-variable (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y)
+variable (C : MultipletChart Z F) (D : SpectralCoordinates J μ Y C.vacuumScope)
 
 theorem MultipletChart.axial_eval (k : Momentum) (v : WeylPair × WeylPair) :
     F.axialForm (C.amplitude D k) v.1 v.2 =
