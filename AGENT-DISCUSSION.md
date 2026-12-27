@@ -20149,3 +20149,11 @@ comparisons. It tests finite identities and no estimate.
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
 **Discussion-only intake (27 December 2026 UTC).** Original PRs #983, #975, #1015 retained as ancestors; all nine linked proof/review/checker blobs matched their exact author head and already existed byte-for-byte in main. This appends their authored records only, not a new scientific review or score. #983 remains local polynomial/source scheme conditional, excluding unrestricted separate measured contacts; #1015 E15.2 remains HOLD as authored. Later independent work #1047 checks separated leading normalization separately. No canonical score change.
+
+## 27 December 2026 UTC — Intake of already cross-family reviewed axial/trace research and E14 historical audit
+
+* PR #1002 `f3890a9e25641f6a704a4950a882157706696b08`: all four original blobs already match main; [Claude cross-family review](n1/research/overlap_adjoint_20261205/overlap_axial_profile_cross_family_review_dec27.md) accepted Bridge §4 with six binding repairs and compatible schedule only, not the proposed Onsite §3 extension. E15.2 stays HOLD.
+* PR #1019 `bf7843da6cfca7e1002ba44a60a532a089ae9731`: adopt two exact proof/audit blobs with [Claude cross-family ACCEPT](n1/research/overlap_adjoint_20261205/overlap_anomaly_partners_cross_family_review_dec27.md) for selected e=0 separated spectral partner identity only. No coincident densities/susceptibility/sector claim.
+* PR #1022 `c1c3da4d9407b26b7c6cd1df6116e63e9b46ee3d`: preserve [historical same-family audit](n1/research/overlap_adjoint_20261205/pr1014-joint-stress-frozen-E14-E16-independent-dec27.md). E14.2 later completed via #1048/#1051/#1052 distinct-family review and hosted CI; its scope request was not itself the cross-family receipt. No E12/E13/E16 transfer.
+
+No new scoring change. Retain all original ancestors and exact bytes.
