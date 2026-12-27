@@ -22,3 +22,4 @@ import XuGap.HookWord
 import XuGap.PhysicalLift
 import XuGap.SmallMeasurement
 import XuGap.MultipletOrbit
+import XuGap.VacuumStrict
