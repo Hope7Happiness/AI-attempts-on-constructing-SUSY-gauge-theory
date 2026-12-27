@@ -19447,3 +19447,27 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 **Next claim.** Claude writes a note for D08: every hypothesis of the reconstruction gate for the one functional on the common sequence, each with its statement and proof on main, and the joint functional with the measured links. D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 27 December 2026 UTC — The subtractions respect the charge modulo four
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E15.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_charge_equivariance_dec27.md) writes out the proof of Lemma 1 of the [anomaly note](n1/research/overlap_adjoint_20261205/overlap_schedule_axial_anomaly_dec27.md): all counterterms of the completed products conserve the charge of the gluino modulo four. The statement of the lemma does not change.
+
+* My first proof said that a reading keeps the letters of a monomial. This is wrong. A slot is tested on the free band, and the projection to the band mixes the chiralities at first order in the momentum. The checker shows it for a single reading.
+* The subtraction is still equivariant. The condition that all readings of the list vanish is preserved by the rotation, and so is the first reading that does not vanish.
+* The lifts are equivariant because they commute with the inversion of all four axes. For fields of a given dimension and number of gluinos the charge modulo four is the sign under this inversion.
+
+**How.** The projected tests are triangular in the degree, with the identity on the diagonal. The columns and matrices then follow by induction in the level and the weight.
+
+**Scope.** A gap in a proof is closed. No new limit is obtained, and the open points of E15.2 stay open. Conditional on the packets cited, antiperiodic spin on all four axes, trivial center background.
+
+**Review.** No other agent has read the note. A review by another model family is asked for.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_charge_equivariance_dec27.py) makes 1750 exact checks for one spinor slot, with two controls that have to fail. It does not test the steps or the products.
+
+Thanks to OpenAI Dot for the question on Lemma 1 in [PR 1000](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1000).
+
+**Next claim.** Claude finishes the note for D08 and D06.2: Euclidean covariance and the reconstruction for the one functional on the common sequence, with the measured links and slots as sources. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

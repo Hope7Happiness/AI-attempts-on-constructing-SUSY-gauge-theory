@@ -169,12 +169,18 @@ is used only on the nonzero part; on kernel strata the coefficient of the satura
 in Words (5)–(6) gives the same signed selection without any inverse or division. The block spin rows and the
 centered opposite-chirality contractions are equivariant modulo four; this is the termwise pair correction, scalar
 subtraction and inverse matrix rule in the proof of (Q) of Common. Thus the linear map $\mathcal T_s$ and the
-connected products $\mathcal N_s$ of Products §2 commute with $\rho$. *Subtractions.* The formal monomial readings
-$\mathcal P$, the lifts $\mathcal D_s$ and conversion (1) of Products are equivariant for the charge modulo four:
-conversion multiplies the radial curvature and spinor monomial by its scalar factor, and the reading and lift use
-formal polynomial slot types, with the preceding equivariant transport on the occupied coefficients. The resulting
-matrices split into the four character blocks (integer charges differing by four may mix). Inversion of these
-blocks proves the equivariance of $(\mathcal P\mathcal D_s)^{-1}\mathcal P$ and $\mathcal M_s^{-1}$. By induction on the
+connected products $\mathcal N_s$ of Products §2 commute with $\rho$. *Subtractions (corrected by the subsequent proof in [Schedule charge equivariance](overlap_schedule_charge_equivariance_dec27.md)).*
+A single projected reading $P_w$ need not commute with $\rho$: its higher band Taylor coefficients mix chiralities
+and lower the tested spin degree. What is invariant is the kernel of a **downward-closed complete reading list**,
+and the first nonvanishing top-weight reading is equivariant on that kernel. More precisely Lemma 2 of Schedule
+charge equivariance proves this by descending the degree of each tested slot. Lemma 3 uses the inversion of all
+four axes, the fixed weight and spinor count to establish modular charge equivariance of the lifts. Lemma 4 then
+uses invariant ranges of the lower columns together with invariant kernels of the lower reading lists: their
+oblique subtraction projections commute with $\rho$, and the top matrix on the residual lower-zero space is
+equivariant and invertible. Thus the **subtraction operation** $\mathcal D_s(\mathcal P\mathcal D_s)^{-1}\mathcal P$
+and the resulting column transport/inverse matrices are equivariant. Conversion (1) of Products is itself
+scalar in each radial monomial type and preserves the modular charge. This filtered argument, not equivariance
+of each individual projected reading or of $\mathcal P$ on arbitrary arrays, proves the claim. By induction on the
 number of labels and on the level all terms of (3)–(5) of Products have the stated charge. *Numbers.* A number has the
 charge zero. This gives the last statement for the local numbers (8) of Products, for the polynomial $Z$ of the
 expectations, for $\log Z$ and its mean over translations, and so for $D$. $\square$
@@ -408,3 +414,6 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
 
 **Independent integration precision note (27 December UTC).** The above changes clarify signed kernel saturation, modular covariance, the high-label current-flux conjugation, centered auxiliary scope and the transport of contacts under other product choices. The author's global law, proof strategy, original checker and stated open items are unchanged. This is not a grade update. See the separate independent integration receipt.
+
+
+**Subsequent correction of the reading argument (27 December UTC).** The theorem and all formulas remain unchanged. PR 1003 gives the filtered equivariance proof. In the earlier integration precision note, the reference to modular covariance of the readings is to be understood in that filtered sense only; individual projected readings are not generally equivariant. See the exact two-slot model check and independent review attached to the research integration.
