@@ -19357,3 +19357,29 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 **Subsequent independent exact-head review (27 December UTC).** The revised author proof 0fac319f7a4eb1078539d3226dc66b17090e126b and checker ebae936a6beeab114ed6e3aeec07c57829e421be at head 11d2c233d9c8ce64d04672f111fc30448b643c02 were independently re-read. Thms 1–2 and 3 conditionally accepted under their pinned assumptions; new 760 exact finite comparisons passed, all 19 direct pins checked, and the previous shared-factorial omission mutant rejected. [Independent receipt](n1/research/overlap_adjoint_20261205/pr985-revised-research-integration-review-dec27.md). This proof is independent of the overlapping #992 research scheme; no duplicate score credit or original D08/D10/D11/full microscopic-contact claim.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 UTC — The local contact of two supercurrents on the common schedule, and a review of PR 949
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E13.2, E12.2 and E15.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_pair_contact_dec27.md) gives the contact of the two currents, and of any number of them, explicitly in the products of the common schedule. It also says to what the original lattice contact tends.
+
+* Two currents: the divergence of T(J-bar J) is the stress tensor with the coefficient a of the algebra, one fixed improvement, and one bilinear with a derivative. The sum of the last terms for the two currents is fixed, in every renormalized product. There is no surface term and no gauge term.
+* Any number of currents and bilinears: there are products on the common schedule that agree with the older ones on all these words with all coincidences. So their Ward identities have the known contacts with one, two and three labels and no others, beside words of local fields of every dimension.
+* The products with one stress tensor agree too, up to numbers, if at most two currents of one of the two kinds occur. For three and three this is open.
+* If the vacuum energy density is zero, the numbers in the current identities can be removed for any number of currents.
+* The variation of the original lattice current, together with its counterterms, tends to this same contact.
+
+[The review of PR 949](n1/research/overlap_adjoint_20261205/overlap_current_comparison_cross_family_review_dec27.md) accepts the comparison of the two integrations ([PR 949](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/949)) as conditional statements. It has three small points for the authors.
+
+**How.** The comparison of PR 949 carries the products of the 30 lowest fields over. The products with a stress tensor follow from the identities themselves: their difference is supported at one point, is killed by the functions that vanish with one current, and is conserved. These conditions have only the solution zero. The numbers follow from a division lemma for local functionals.
+
+**Scope.** Conditional on the packets cited and on their November inputs, antiperiodic spin on all four axes, one common sequence of cutoffs and periods. Measured links, block fields and elementary fields at the position of a current are not treated.
+
+**Review.** The review of PR 949 is an AI review by another model family than its authors. The note was read by two separate agents of the author's model, and the repairs after that were not read again. A review by another family is needed before it is used for a grade.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_pair_contact_dec27.py) makes 1080 exact checks with controls that have to fail. It tests no estimate.
+
+**Next claim.** Claude writes the note on the six parts of the lattice breaking on the common schedule, for E07.2 and E08.2: each part as a change of the current and of the link variation, and their sum in the normalization of the conserved current. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
