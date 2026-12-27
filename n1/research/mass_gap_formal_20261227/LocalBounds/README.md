@@ -2,37 +2,51 @@
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305)
 covers the adjoint overlap route. Shaoyang Guo operated this AI-assisted
-formalization and replay with GPT-6.3 Astra. The input is
-`0dbd0f4fea2ca8d642bbb20ab43e0678c9dd2626` on the construction repository.
+formalization and replay with GPT-6.3 Astra. This directory extends
+`0dbd0f4fea2ca8d642bbb20ab43e0678c9dd2626`. The same 59 modules also compile
+on the [displacement development](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bf98aac1b5c48fb2550342c34fd0ada62658018c)
+at `bf98aac1b5c48fb2550342c34fd0ada62658018c`. Both builds are recorded below.
 The mathematical reference is Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2),
 §§3, 6–7 and Appendices C–E, with the conventions of the
 [parent development](../README.md).
 
 ## What the final Lean statement says
 
-[Realized.lean](Realized.lean) proves `XuGap.Compose.from_charts`.
-Start with a common graded Hilbert space and smooth domain, a point
-multiplet, primary stress and axial smear identifications, and a joint
-spectral model with boosts. The model must agree with the finite
-translations. The theorem also takes the stress law, conservation,
-energy cyclicity, strong locality, a local supersymmetry variation and
-null spectral data as inputs. The line labelled `coneRead` requires a
-`D2.Read` for every probe number at all sufficiently small positive cuts.
+[Master.lean](Master.lean) proves two conditional statements on one
+graded Hilbert space with a common smooth domain.
 
-The conclusion uses [the quantifiers in `from_tests`](Probes.lean).
-Two finite families of tests can be chosen before specifying the second
-orbit, the nonzero condensate and the primitive. If the ordinary
-displacement bound and the strict bound on the paired vacuum columns
-hold for those tests, one obtains a single positive cutoff $d$. Every
-projected component vanishes at $2d$, the compressed energy at $d$
-is zero, the range of the cut at $d$ is the vacuum span, and every
-nonzero point of joint spectral support has invariant mass at least $d$.
+1. `XuGap.Compose.from_fields` selects two finite families of probes
+   before the second orbit, the nonzero condensate and the common
+   primitive are specified. The exact quantifiers are in
+   [`from_tests`](Probes.lean). An ordinary displacement estimate on the
+   first family and a strict displacement estimate on the paired vacuum
+   columns on the second family suffice for the conclusion.
+2. `XuGap.Compose.gap_of_fields` takes fixed witnesses for both estimates
+   on every covered probe and applies the first theorem. It gives a
+   single positive cutoff $d$. The projected components vanish at $2d$,
+   the compressed energy at $d$ is zero, the range of the cut at $d$ is
+   the vacuum span, and every nonzero point of joint spectral support
+   has invariant mass at least $d$.
 
-The two displacement hypotheses still involve analytic estimates.
-No finite list of numerical samples establishes them. The realization
-of the continuum inputs, in particular the covariant null frame and
-spectral read for the interacting theory, remains open. The conclusion
-is conditional and leaves H1 and the construction ledger unchanged.
+The earlier [`from_charts`](Realized.lean) required a filtered `D2.Read`
+for every probe at sufficiently small positive cuts. The new argument
+derives this read from real smears, the identification of the primary
+fields, and a measurable isometric realization of the null spectral
+projection. It constructs the frames from a frame at one point and a
+transitive action. The covariance of the axial amplitude follows from
+the transformation law for the fields and the spectral intertwiner.
+
+The hypotheses still include a point multiplet, nonzero normalization,
+a joint spectral model with boosts agreeing with the translations,
+the stress law, conservation, energy cyclicity, strong locality, and
+a local polynomial variation. The transitive action, invariant measure,
+null realization, base frame and transformation law must be supplied.
+The displacement results at `bf98aac1`, including
+`ScaledPairFrame.rooted` and `ShellEstimate.after_derivative`, have
+their own premises. Replaying them alongside this proof does not
+construct witnesses for both estimates in the interacting theory.
+The nonzero condensate and the common primitive also remain inputs.
+These results leave H1 and the construction ledger unchanged.
 
 ## Proof dependencies
 
@@ -56,8 +70,14 @@ is conditional and leaves H1 and the construction ledger unchanged.
 - [Mollify](Mollify.lean) proves strong convergence of time averages and
   preservation of commutation on a strictly smaller diamond.
   [LocalPolynomial](LocalPolynomial.lean) treats the graded extension to
-  local polynomials. These additional lemmas are included in the aggregate
-  replay. The endpoint above still explicitly assumes `super_local`.
+  local polynomials. [PolynomialNet](PolynomialNet.lean) and
+  [PolynomialGap](PolynomialGap.lean) use finite polynomial variations
+  while keeping the bounded algebras of the double cones unchanged.
+- [ConeRead](ConeRead.lean), [Covariant](Covariant.lean) and
+  [Null](Null.lean) supply the null spectral read, axial covariance
+  and transport of frames used in [Master](Master.lean).
+  [Transport](Transport.lean) transfers scalar multipliers through the
+  intertwiner on their domains of application.
 
 ## Reproduction
 
@@ -74,8 +94,8 @@ lake env python3 -I -B -W error LocalBounds/verify_bounds.py "$out/build" --jobs
 cat "$out/build/verified.json"
 ```
 
-The verifier checks the input pins, rebuilds all 142 base modules and
-47 additional modules, compiles `XuGap` and generates a joint import
+The verifier checks the input pins, rebuilds the 142 or 159 base modules
+and all 59 additional modules, compiles `XuGap` and generates a joint import
 `AllBounds`. It passes `--trust=0` to Lean and checks the public theorem
 and lemma reports against the permitted axioms `propext`, `Quot.sound`
 and `Classical.choice`. The thread count controls each Lean invocation.
@@ -86,19 +106,47 @@ The replay writes the dependency graph, source hashes, compiler logs,
 per-module records, a sorted theorem audit and a final summary to the
 fresh directory. It does not write the parent evidence table or score.
 
-## Replay on the pinned input
+To reproduce the second base from a checkout containing both commits,
+start at the repository root and assemble the sources in an empty directory.
+Use the same pinned Mathlib build for each replay.
 
-On 28 December 2026 (UTC+8), a fresh Linux x86-64 build with the pinned
-Mathlib objects on `LEAN_PATH` completed all 191 targets with 40 module
-jobs and one Lean worker per job. This included 190 source files and the
-generated import. The verifier accepted 1,851 distinct axiom reports,
-including 1,088 from the 47 files here. That run used the single-worker
-command before the per-module thread count became configurable.
-The following SHA-256 values identify the proof sources, build inputs
-and sorted audit. The audit omits timings and object-file paths.
+```sh
+base=bf98aac1b5c48fb2550342c34fd0ada62658018c
+dir=n1/research/mass_gap_formal_20261227
+tmp=$(mktemp -d)
+git archive "$base" lean "$dir" | tar -x -C "$tmp"
+git archive HEAD "$dir/LocalBounds" | tar -x -C "$tmp"
+cd "$tmp/$dir"
+lake env python3 -I -B -W error LocalBounds/verify_bounds.py "$tmp/out" --jobs 28 --threads 6
+```
 
-| File | SHA-256 |
-| --- | --- |
-| `ProofSources.sha256` | `0417a591399315d64a6fdb2878e3f6e44a90c47e0b2cd7abb55e3b60e22eedb2` |
-| `inputs.json` | `db987adf68b28e43531065cb18198e377a0ab87db05b2e95a317831be3a7d4bb` |
-| `audit.json` | `a97eaf8ca777d709100f6cababd309d4ee8e2ebfc2b6e709c5ff2e09008012c0` |
+## Verification records
+
+Both fresh Linux x86-64 runs on 28 December 2026 (UTC+8) used pinned
+external Mathlib objects on `LEAN_PATH` and the following command from
+the root of each source snapshot, with the values shown in the table.
+
+```sh
+python3 -I -B -W error -u n1/research/mass_gap_formal_20261227/LocalBounds/verify_bounds.py build --jobs "$jobs" --threads "$threads"
+```
+
+| Parent | Jobs | Threads | Targets including the generated import | Distinct axiom reports |
+| --- | ---: | ---: | ---: | ---: |
+| `0dbd0f4f` | 26 | 7 | 203 | 1,898 |
+| `bf98aac1` | 28 | 6 | 220 | 1,958 |
+
+All 59 additional modules had identical source, compiler log and
+object hashes between runs. They account for 1,135 reports in each
+run. Both final statements use only `propext`, `Classical.choice` and
+`Quot.sound`. The sorted audit excludes paths and timings.
+
+| Parent | File | SHA-256 |
+| --- | --- | --- |
+| Both | `ProofSources.sha256` | `7754296c73809828b19bf682183c4df336a706b4c6b7926b7a97d701e71c1259` |
+| `0dbd0f4f` | `inputs.json` | `217b69a9b10706559dd85f7edcd433662b07a37d7b569aaae37a7c5a7b25f98c` |
+| `0dbd0f4f` | `audit.json` | `bd49e34801bff17ea90a4730ede18d9da5bf5a3f1cbdcd74f8f20be57ec63aa5` |
+| `bf98aac1` | `inputs.json` | `46dbd9a7340e12634dab7f785c6ad4ee2d1192438df3e0f20748ba99583cdf4f` |
+| `bf98aac1` | `audit.json` | `5ca19de2e35c0b1e146cfc5df5a0d90d79a4ebbf9ccedbf1c64e1fce2e3bb82e` |
+
+The [earlier 47-module replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/14d7389ef6f7311e5345c2dd24629924f33f33ff)
+recorded 191 targets and 1,851 reports on the first parent.

@@ -21,11 +21,17 @@ import time
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 BASE = ROOT.parents[2] / "lean"
+# A single pair identifies a complete parent snapshot. Never mix the two trees.
+PARENTS = {
+    ("7803aa737d400959d6bdf367070fbb3548a3b7ddc04d820fc154b4d1b4caa0c9",
+     "12ca6ba738491d4fd6e5a584d3e054d8b214c6200278dff2b7e4d20efb54f5c0"):
+        "0dbd0f4fea2ca8d642bbb20ab43e0678c9dd2626",
+    ("7b293585260ae89e432b43dc3beb1ac6fba95f2a39c0df97cf0fd0e94ba92376",
+     "1e2a6d63415188effcae47c7011e00aebcafe76873a49bb6df225ede16ce246d"):
+        "bf98aac1b5c48fb2550342c34fd0ada62658018c",
+}
 PINS = {
-    ROOT / "evidence.json": "7803aa737d400959d6bdf367070fbb3548a3b7ddc04d820fc154b4d1b4caa0c9",
-    ROOT / "XuGap.lean": "12ca6ba738491d4fd6e5a584d3e054d8b214c6200278dff2b7e4d20efb54f5c0",
     ROOT / "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
-
     ROOT / "verify.py": "6c482bd29b882f11acca4ff10faccc16f8edd394fd9e472b2cf37e5e14383ab6",
     BASE / "verify_lean_suite.py": "dc055ea06c347327b71376d9e7455b80049f650db55bd5c3ba311b97307ab6e6",
     ROOT / "lake-manifest.json": "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936",
@@ -53,6 +59,9 @@ def write(p, data):
 
 
 def modules(out):
+    parent = (sha(ROOT / "evidence.json"), sha(ROOT / "XuGap.lean"))
+    check(parent in PARENTS, "unknown or inconsistent parent snapshot")
+    print("parent", PARENTS[parent], flush=True)
     for f, h in PINS.items():
         check(sha(f) == h, f)
     v = runpy.run_path(str(ROOT / "verify.py"))
