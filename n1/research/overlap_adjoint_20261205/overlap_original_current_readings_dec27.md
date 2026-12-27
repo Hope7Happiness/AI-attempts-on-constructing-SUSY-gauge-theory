@@ -63,7 +63,12 @@ current, and $\alpha,\beta$ label the four microscopic
 spin components. Choose a single fixed cell $Q$
 at one of the admissible widths, and smooth profiles
 $f_1,f_2$ supported in its interior in one lift with
-$\int_Q f_1 f_2\ne0$. There are no ordinary or auxiliary
+$\int_Q f_1 f_2\ne0$. For a common multilinear calibration choose
+$f_1=f_2$ equal to the same real nonzero bump for
+every component. Reversing two current components
+then reverses (1) exactly by graded symmetry.
+Distinct test profiles are allowed for a single
+reading with comparison (2). There are no ordinary or auxiliary
 sources, no gauge tilt and no gauge test. In the spin
 frame of Local take $C^{-1}\xi_Q$ to have two
 independent odd entries in the same adjoint color
@@ -227,10 +232,10 @@ the retained limit on all fixed lists is equivalent
 to its six coefficients differing from (1) by
 $o(1)$ at fixed period. Necessity follows by testing
 on $Q$ again, sufficiency by (4) and the uniform
-bound on $\nu^0$. With the right side of (4) as
-requested precision the same equivalence holds
-at that precision, allowing a smaller positive
-$c$. In particular (4) proves a comparison after
+bound on $\nu^0$. For the **finite comparison** (4)
+the same equivalence holds at the precision of its
+right side, allowing a smaller positive $c$. This
+gives no rate for the subsequent retained limit. In particular (4) proves a comparison after
 mixed renormalization. It does not prove that the
 six **unsubtracted** numbers tend to zero.
 
@@ -327,16 +332,20 @@ $$
 $$
 Here $\mathsf z_d\ne0$ and the four spin matrices
 are linearly independent by the six-element basis
-of Measured bilinear §1. The changes in (7) have
+of Measured bilinear §1. Fix one independent pair of
+distinct component labels and first allow arbitrary
+$v$ there. The changes in (7) have
 rank six at every sufficiently fine cutoff by
 Matching (1). The limiting map of changes has rank
 four and kernel exactly the mass span. In particular
 two prescriptions differing by a nonzero axial
 component cannot both have uncorrected agreement
 with their respective retained measurements.
-This assertion concerns the allowed changes on
-an ordered component pair, before any extra
-symmetry restrictions on $v$.
+For a graded product the value on reversing the
+labels is $-v$ and the value on repeated identical
+labels is zero, by Low contacts (2). Any charge or
+other symmetry constraint further restricts the
+map to the corresponding allowed subspace.
 
 There is an exact check of the sign in the other
 coordinates. Pull the two slots back from
