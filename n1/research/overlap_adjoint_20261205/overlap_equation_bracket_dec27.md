@@ -296,6 +296,25 @@ at each position. We make no assertion that adding (9) at
 each intermediate stage of a raw iteration before applying
 another operation would give the same finite-cutoff word.
 
+For a pre-existing smooth spin matrix $u_q$ the same
+identification holds if the correction (9) also carries
+$(u_q)_N$ immediately to the right of $B_s$. Indeed the
+frozen maps of Strings (5) satisfy
+$
+  R_b[J](u,m_1,\ldots,m_b)=u R_b[J](1,m_1,\ldots,m_b).
+$
+At constant $u$ pull its action out on the left passive
+index in the starting column. Every transfer of this index
+acts by a spin sign and a color matrix. The ordinary
+contractions never target it. The reading is linear in
+this index, with only the color trace and ordinary-slot
+test, and the subtracted raw column has the very same
+left action. Induction through the signed splits and
+physical hits proves the formula, also for $b=0$. For
+varying $u_q$ use the freezing estimates of Strings §§2–3
+including this first argument. This supplies the extra
+left factor on both terms in (10).
+
 For example, for just one weight-four spectator $i$ the
 coefficient in (11) on that label is
 $$
@@ -335,7 +354,8 @@ fixed period followed by the local period limit.
 
 1. The raw commutator converges for each of these sublists,
    arbitrary additional fields below four and the specified
-   measurements, with final local answer (11).
+   measurements, for all allowed profiles of $V$, $W$ and
+   the spectator fields, with final local answer (11).
 2. It converges to that final answer on the $36\cdot2^{|B|}$
    fixed tests described below.
 3. The matrices (13) have cutoff limits on every sublist,
