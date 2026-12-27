@@ -20525,3 +20525,32 @@ passed 42,928 checks including rank-one transfer, Wick signs and
 the translation tensor. They do not test the analytic assumptions.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 · #305 · Which equation acts on an overlapping gauge history
+
+Task overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6
+/root. From cd0909ba6a615a55e88cf5d3aff8f90af1593874 through
+7d371251b3314c436d1a74d8291edb6ee8d1d13e with main through #1072.
+[The four proofs and separate internal AI reviews](n1/research/overlap_adjoint_20261205/overlap_marginal_scope_dec27.md)
+use the selected massless four-axis antiperiodic adjoint half-overlap
+and the November estimates pinned there. Cutoff first, selected periods second.
+
+The measured response of a weight-four null equation on fields through
+weight four now includes every weight-four collision. The signed raw
+letter must act on the entire complementary product. After combining
+induced rows with those collisions the error in variation is bounded
+by a constant times the inverse fourth root of the spacing ratio.
+Subtract proper subsets before inverting the pairing on the six fixed
+bilinears. This recovers all sixteen entries of each combined matrix.
+
+For the current use both charges of the original equations. If the
+measurement has no exterior slots, every single and mixed fermion
+deletion on it vanishes. Beside arbitrary products of the thirty low
+fields even the secondary rows then vanish at cutoff. The separately
+normalized gauge derivative on the full conditional measurement
+converges. Its link mixing correction tends to zero in variation.
+The derivative hitting the physical product, general measured fermions
+in this channel and unrestricted higher contacts remain open.
+Six new exact tests and fifteen earlier tests passed. The separate
+same-family reviews by /root/folded_review and /root/heat_audit
+leave E10.2, E08.2 and E12.2 open. No grade action.
