@@ -1,4 +1,5 @@
 """Recheck the finite exactness lemmas from source, in an empty build directory."""
+
 import argparse
 import hashlib
 import os
@@ -18,7 +19,10 @@ def audit(source, stdout):
     if re.search(r"warning:|error:|sorryAx|ofReduceBool|Lean\.trustCompiler", stdout):
         raise ValueError(stdout)
     names = re.findall(r"^#print axioms (\S+)$", source, re.M)
-    rows = re.findall(r"'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])", stdout)
+    rows = re.findall(
+        r"'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])",
+        stdout,
+    )
     if len(rows) != len(names):
         raise ValueError((names, stdout))
     for expected, (name, assumptions) in zip(names, rows):
@@ -32,7 +36,9 @@ def audit(source, stdout):
 
 def lean_env(build, fields=True):
     env = dict(os.environ)
-    libs = [str(Path(d).resolve()) for d in env.get("LEAN_PATH", "").split(os.pathsep) if d]
+    libs = [
+        str(Path(d).resolve()) for d in env.get("LEAN_PATH", "").split(os.pathsep) if d
+    ]
     env["LEAN_PATH"] = os.pathsep.join([str(build)] + (libs if fields else []))
     env["LEAN_NUM_THREADS"] = "1"
     return env
@@ -46,8 +52,8 @@ def compiler():
     print(banner, flush=True)
     if "version 4.19.0," not in banner or "6caaee842e94" not in banner:
         raise RuntimeError("expected release 4.19.0 (6caaee842e94)")
-    prefix = subprocess.check_output([exe, '--print-prefix'], text=True).strip()
-    return str(Path(prefix).resolve() / 'bin' / 'lean')
+    prefix = subprocess.check_output([exe, "--print-prefix"], text=True).strip()
+    return str(Path(prefix).resolve() / "bin" / "lean")
 
 
 def main():
@@ -63,8 +69,13 @@ def main():
             shutil.copyfile(HERE / f.name, f)
             result = subprocess.run(
                 [exe, "-j1", "-s65536", "--trust=0", "-o", name + ".olean", f.name],
-                env=lean_env(build, name in FIELDS), cwd=build,
-                stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, timeout=300)
+                env=lean_env(build, name in FIELDS),
+                cwd=build,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT,
+                text=True,
+                timeout=300,
+            )
             if result.returncode:
                 raise RuntimeError(result.stdout)
             n = audit(f.read_text(), result.stdout)

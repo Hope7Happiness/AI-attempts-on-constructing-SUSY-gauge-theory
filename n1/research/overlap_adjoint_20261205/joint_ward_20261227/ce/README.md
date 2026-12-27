@@ -2,6 +2,8 @@
 
 The obstruction calculation for a simultaneous stress and supercurrent Ward identity uses two consecutive differentials, restricted to the joint raising kernels. Here is a certificate for this particular type of exactness. Its verification uses integer arithmetic in the Lean kernel and gives a formula for a primitive over any field of characteristic zero.
 
+For the full application, see [the six invariant calculations on words](WORDS.md).
+
 ## What to check
 
 Let $E,F$ be the two lists of raising equations on the preceding and middle weight-zero word spaces. Let $X,Y$ be the matrices of the two differentials multiplied by $25200$. Each multiplication acts on a column vector from the left. The theorem `NormalizedExact` in [RawFields.lean](RawFields.lean) has the conclusion
