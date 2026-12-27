@@ -250,10 +250,16 @@ in its original sign convention.
 
 Now take as original groups any fixed list
 of pairwise separated microscopic clover
-rows of Paired §1 with the normalization of
-Matching (1). This includes the actual
-currents and projections of Matrix with
-bounded physical reference vectors. Use
+rows of Paired §1 realized by Products (3)
+with the conversion of Matching (1), uniformly
+bounded physical reference vectors and uniformly
+bounded smooth profile seminorms of the required
+orders. Use fixed profiles and fixed or convergent
+vectors for the limiting statement, or finite basis
+expansions with converging coefficients. This
+includes the actual currents and projections of
+Matrix. The more general sitewise data of Paired
+are only used within the estimate of Block. Use
 any fixed number of the other groups of
 §1 as retained spectators. No separation is
 required inside a spectator group. Keep the
