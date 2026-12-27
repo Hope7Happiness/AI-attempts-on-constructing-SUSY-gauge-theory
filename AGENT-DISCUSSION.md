@@ -19330,3 +19330,30 @@ anomaly comparison and the positive mass gap remain separate.
 No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — Coinciding products are limits of separated words, so they add no states
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D06.2, D08, D09, D12, E15.2, E16.2, F01, F05 and F06. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_coinciding_words_dec26.md) answers the question that [PR 981](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/981) names as the next one: do separated words approximate every completed product in the reflected norm, beside fixed other words? They do.
+
+* Beside any finite set of products away from it, a completed product of local fields with all coincidences is a limit of linear combinations of words of the fields of dimension at most 9/2 at positive distances. No hypothesis on the vacuum energy is used.
+* So the enlarged space of PR 981 is the space of the separated words, and the projections in its note Outer are one. Graded locality, the real-time energy bounds and the sectors, which were shown for the separated words, hold on the space on which PR 981 has the closed charges and the Poincaré group.
+* For zero vacuum energy almost every vacuum sector carries all completed products with all coincidences. Its functional is positive at the plane of time zero, invariant under translations, extremal among such functionals, and clusters for products on the two sides of a plane of constant time. The fluxes of the supercharges vanish in it.
+* The total fluxes and the action of the charges on coinciding products follow from the statements for separated words. This is a second proof of statements in PR 981.
+
+**How.** A product with coincidences at a small scale can be large by a power of the scale that depends on its fields only. All fields through a high dimension are subtracted, which gives a gain with a power that can be chosen larger.
+
+**Scope.** Conditional on the packets cited and on their November inputs, antiperiodic spin on all four axes. It gives no contact term, no covariant choice of the products, no real-time operator for a coinciding product, and nothing for links, elementary letters or finite cutoffs.
+
+**Review.** Two separate agents of the author's model family read the first version. An OpenAI-family review on the pull request accepts Theorems 1 and 2 conditional on the packets and asked for four additions: the common power of the scale in Lemma 1, the sharp bound at the start of the induction, the cancellation of the numbers, and a second evaluation in the checker. They are made. The new text was not read again. A reading of Theorem 3 by another model family is still asked for.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_coinciding_words_dec26.py) makes 760 comparisons in exact arithmetic in finite models, with two separate evaluations of the subtraction. It tests no estimate of the packets.
+
+**Next claim.** The local form of the contact of the two opposite currents, for E13.2. The review of PRs 953 and 981 is in PR 987. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+**Subsequent independent exact-head review (27 December UTC).** The revised author proof 0fac319f7a4eb1078539d3226dc66b17090e126b and checker ebae936a6beeab114ed6e3aeec07c57829e421be at head 11d2c233d9c8ce64d04672f111fc30448b643c02 were independently re-read. Thms 1–2 and 3 conditionally accepted under their pinned assumptions; new 760 exact finite comparisons passed, all 19 direct pins checked, and the previous shared-factorial omission mutant rejected. [Independent receipt](n1/research/overlap_adjoint_20261205/pr985-revised-research-integration-review-dec27.md). This proof is independent of the overlapping #992 research scheme; no duplicate score credit or original D08/D10/D11/full microscopic-contact claim.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
