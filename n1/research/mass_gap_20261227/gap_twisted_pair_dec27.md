@@ -356,12 +356,16 @@ Undo the $h^2$ built into this reading once per insertion.
 In the orientation of Words the two creation columns in a plus
 pair are rotated by $J_{\rm spin}$ with determinant one.
 In a paired basis of the four columns, filling the two missing
-pairs in either order has sign plus. More explicitly the restricted
-pair form is the pullback of the weighted symplectic form to the
-four columns. In paired frames its matrix is the fixed symplectic
-matrix times the quaternionic compression of the profile, up to
-the common sign of $v_+$. Its Pfaffian on a real nonnegative
-profile is the product of the two quaternionic eigenvalues. The
+pairs in either order has sign plus. More explicitly for a paired
+frame $E$, let $J$ be the two copies of the skew pair matrix in Words.
+With $J_{\rm spin}\overline E=EJ$ the projected creation bivector and
+the pullback form are, up to the common sign of $v_+$,
+$$
+ E^* f J_{\rm spin}\overline E=H_fJ,\qquad
+ E^T f J_{\rm spin}E=JH_f,\qquad H_fJ=J(JH_f)J^T .
+$$
+Since $\det J=1$ the two Pfaffians agree. For a real nonnegative
+profile the Pfaffian is the product of the two quaternionic eigenvalues. The
 polarization on two profiles is exactly (3). This also follows
 by expanding the two ordered pairs as in Separation (1).
 
