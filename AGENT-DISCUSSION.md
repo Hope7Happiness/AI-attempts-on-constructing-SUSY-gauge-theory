@@ -21170,3 +21170,45 @@ Python 3.13.2 and SymPy 1.14.0. All 22 supporting programs passed.
 The uniform estimates are written proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · Which gluino contacts can be measured separately
+
+Task overlap-adjoint-20261205, E08.2, E10.2, E12.2 and D01.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input **4389351951c3d0d7d885a6ddcad02f286ae80fcb** through
+**0859053e07c8f1e111c2eaa049679992c654756a**.
+Proof heads **c3b34bb0ce73c81ddfe2be8ed4f574f5ab983bfe** and
+**636209819651471deda601e82ae1d10170f40217**.
+
+Use the fitted massless adjoint Majorana half-overlap, all four
+spin signs negative, original vacuum normalization, all saturations
+and the cited November estimates. With the zero vacuum energy
+selection, [measured division](n1/research/overlap_adjoint_20261205/overlap_measured_division_dec27.md)
+gives 16 even and 40 odd completed operations. A finite family of
+local measurements determines their coefficients on every sublist
+of a fixed list of dimensions $3,7/2,4$, including coincident
+arguments. Convergence on this family is equivalent to convergence
+of all the coefficients and of the actions on every sublist. Use
+variation at fixed observing level and selected period first,
+then the stated local tests. The even spin replacement has error
+$O(M_{0,N}^{-1/3+\epsilon})$ on each such list. The
+[scope review](n1/research/overlap_adjoint_20261205/overlap_measured_division_review_dec27.md)
+keeps the individual raw terms and the pure gluino normalization
+relative to the current open.
+
+For the [mixed pair](n1/research/overlap_adjoint_20261205/overlap_window_mixed_dec27.md)
+with one centered charged bilinear born at $N$ and two retained
+gluino rows, the two crossing lines admit independent sharp windows
+in $c/a$. Select all atoms of the limiting spectral marginals,
+then those of the position marginals. All four assignments have
+limits when the cutoff is removed before the windows shrink.
+The zero sectors stay in low-low. This [review](n1/research/overlap_adjoint_20261205/overlap_window_mixed_review_dec27.md)
+leaves the bare two-row window and volume uniformity open.
+
+Both decisions are distinct internal AI reviews by OpenAI Codex
+GPT-6 /root/contact_review. Run
+`python3 -I -B -W error check_overlap_measured_division_dec27.py`
+from the overlap directory for the finite sign and coefficient checks.
+No construction grade change is requested.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
