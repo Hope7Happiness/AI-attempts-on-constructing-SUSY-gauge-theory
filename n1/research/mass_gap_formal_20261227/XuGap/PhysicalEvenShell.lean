@@ -18,9 +18,12 @@ variable {H ι L : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
 structure OddReading (e : GapScale) (j C r : ℝ) (m : ℕ) (D : ℝ → H →L[ℂ] H) where
   form : S.resolution.smooth → S.resolution.smooth → ℂ
   entry : SliceEntry S e D form
-  growth : SliceGrowth D m C
+  reference : S.resolution.smooth → S.resolution.smooth → ℂ
+  rotated : ℝ → H →L[ℂ] H
+  read : SliceEntry S e rotated reference
+  growth : SliceGrowth rotated m C
   localized : SliceLocalized S e X.ground growth X.fields r true (timeBump columnBump)
-  boost : ∀ E : ℝ, 0 < E → E ≤ 1 → ∃ B : AdaptedBoost X.action E, BoostEntry B j form
+  boost : ∀ E : ℝ, 0 < E → E ≤ 1 → ∃ B : AdaptedBoost X.action E, BoostEntry B j form reference
 
 variable {X} {e : GapScale} {u : WeylPair} {j C r : ℝ} {m : ℕ}
     {D : ℝ → H →L[ℂ] H} (T : CapLift X.action)
@@ -29,7 +32,7 @@ include T in
 theorem OddReading.realize (h : OddReading X e j C r m D) :
     Nonempty (OddShellFamily (fun E => S.interior (E*e)) (X.fields.vacuum : H)
       j (columnOdd C m r) (sliceTranslate S e D)) :=
-  X.odd_family T h.growth h.localized h.entry h.boost
+  X.odd_family T h.growth h.localized h.read h.entry h.boost
 
 include T in
 theorem ContinuumSector.even_family (hu : spinRay u 0 = 1)

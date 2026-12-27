@@ -46,19 +46,19 @@ theorem AdaptedBoost.interior_down (he : 0 < E) (X : H →L[ℂ] H)
     ← ContinuousLinearMap.mul_apply,S.interior_in,B.push_event e he,
     LinearIsometryEquiv.apply_symm_apply]
 
-variable {e} {D : ℝ → H →L[ℂ] H}
-    {P : S.resolution.smooth → S.resolution.smooth → ℂ} {j : ℝ}
+variable {e} {D Y : ℝ → H →L[ℂ] H}
+    {P R : S.resolution.smooth → S.resolution.smooth → ℂ} {j : ℝ}
 
 theorem AdaptedBoost.vacuum (he : 0 < E) (hh : E ≤ 1)
-    (h : SliceEntry S e D P) (k : BoostEntry B j P)
+    (h : SliceEntry S e D P) (a' : SliceEntry S e Y R) (k : BoostEntry B j P R)
     (Ω : H) (hv : S.cut 0 Ω = Ω) (hw : (A.motion B.g).W Ω = Ω) :
     (A.motion B.g).W (S.interior (E*e) (sliceTranslate S e D E 0 Ω)) =
       (↑((Real.exp (Real.log (1/E)*j))⁻¹) : ℂ) •
-        (S.rescale e).spatialSpec.P (boostedInterior E) (D 1 Ω) := by
-  have a := h.compress 1 one_pos
+        (S.rescale e).spatialSpec.P (boostedInterior E) (Y 1 Ω) := by
+  have a := a'.compress 1 one_pos
   rw [one_mul] at a
   rw [sliceTranslate,JointSpectrum.moving,smul_zero,S.transport_zero,h.compress E he,
-    B.recover he hh h k,a,ContinuousLinearMap.smul_apply,map_smul,map_smul,
+    B.recover he hh h a' k,a,ContinuousLinearMap.smul_apply,map_smul,map_smul,
     B.interior_down e he _ Ω hv hw]
 
 #print axioms XuGap.AdaptedBoost.push_event
