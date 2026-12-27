@@ -392,6 +392,7 @@ class Products(unittest.TestCase):
             if j+b == 0:
                 continue
             top = 8-j-2*b
+            self.assertEqual(top, 7*j+6*b-8*(j+b-1))
             allowed = [(w, k) for w in (6, 7, 8) for k in range(4)
                        if w % 2 == j % 2 and w+2*k <= top]
             if allowed:
@@ -582,6 +583,16 @@ class Products(unittest.TestCase):
         self.assertFalse(restored_packing(2, supplied[:1], []))
 
     def test_event_components_and_tags(self):
+        # A missing endpoint deletes an event. An internal event has no
+        # surviving crossing. Test independently of the composition law.
+        self.assertEqual(event(3, (3, 4)), 0)
+        self.assertEqual(event(7, (1, 2)), 0)
+        for blocks in partitions(31):
+            owners = {j: i for i, block in enumerate(blocks) for j in bits(block)}
+            for e in range(1, 32):
+                incident = {owners[j] for j in bits(e)}
+                expected = sum(2**i for i in incident) if len(incident) > 1 else 0
+                self.assertEqual(event(e, blocks), expected)
         rng = Random(472)
         for n in range(2, 8):
             mask = (1 << n)-1
