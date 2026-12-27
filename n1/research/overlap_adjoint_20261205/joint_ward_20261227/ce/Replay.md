@@ -6,6 +6,8 @@ The environment used x86-64 Linux, CPython 3.10.12, Lean 4.19.0 (`6caaee842e94`,
 
 All 6,091 modules compiled. The driver matched 21,158 requested axiom reports. This count includes supporting lemmas and repeated checks. The final reports for `ceDirect`, `ceSinglets` and `ceOriginal` list only `propext`. Those for `ceWordExact`, `ceWordQ` and `ceWordC` list only `propext`, `Classical.choice` and `Quot.sound`. The proof stage took 412.763 seconds elapsed, with 27,642.9 summed CPU seconds and a largest single-process peak of 4,403,752 KiB.
 
+An independent fresh output directory for the same source revision also passed the public driver, using `run.py` with `--mode fields --jobs 128` and the pinned parent table. The proof stage took 417.859 seconds. Both runs give the digests and counts below.
+
 The SHA-256 of `proofs/inputs.json` is `a7a552bd97cd3dea41f7037a0985257fbb100ac9aaad400e9d082f6ae5524762`. This pins the generated statements, sources and import graph. The execution record includes timings and completion order. The following comparison instead uses the source and log digests and report counts, and requires every declared module exactly once. Run it from the output directory after a field build.
 
 ```sh

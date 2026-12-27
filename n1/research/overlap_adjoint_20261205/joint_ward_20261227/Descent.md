@@ -74,6 +74,8 @@ Transport $\mathcal A^{(1)}_{bu}(F_b\mathcal J)=\mathcal A^{(a)}_u(\mathcal J)$ 
 
 Both source laws are homogeneous with the parameter weights included. For instance the entries with one matter source send a bilinear to a current test, or a current to stress or to a differentiated contribution in a bilinear test. The higher entries have two currents into a current, one current and a bilinear into a bilinear, or three currents into a bilinear, all without derivatives. Covariant derivatives add one, the frame factors add zero and $a_u$ has weight zero. The structure functions have the weights of the parameters they replace. Scaling every profile $\phi(x)$ to $r^{\mathrm{wt}(\phi)}\phi(rx)$, $r>0$, separates (D2) into the distinct integral powers $r^{w-4}$. We work at one such weight at a time.
 
+The source, vector and bracket rows conserve the indicated integer charge, and the frame and restoring rotations are neutral. The prolonged variation of a source jet of order $m$ uses parameter jets of order at most $m+1$. A variation replaces one source factor, so only a shift can reduce source degree, and then by one. We use these facts for continuity of the formal differential and for the two filtrations below.
+
 ## 2. A complex of local forms
 
 ### The BRST differential
@@ -102,6 +104,8 @@ Polarize every slot and take coefficients of independent exterior marks. In the 
 ### Horizontal descent
 
 Adjoin odd $dx^\mu$ of form degree one, weight $-1$ and ghost number zero. They anticommute with all odd generators. Set $d=dx^\mu D_\mu$ and $s(dx^\mu)=0$. Then $sd+ds=0$ and $\delta=s+d$ squares to zero. The total degree is ghost number plus form degree. Replace $u$ in the anomaly by $\lambda$ to form $A_4$ of form degree four and ghost number one, with zero vector component. The same polarization calculation gives $\int sA_4=0$. Indeed the mixed coefficient is $X_v\mathcal A_u+\mathcal A_{\widetilde u_v}$, the two-spin coefficient is $Y_u\mathcal A_t-Y_t\mathcal A_u-\mathcal A_\eta$, and the vector-vector coefficient vanishes identically. These are precisely (D2) with zero vector anomaly. By the parity count in §1, $A_4$ is odd after the replacement. Representatives may be averaged over rigid spin and charge since the functional is invariant.
+
+Write $dx^I$ to the left of the jet coefficient. Contraction is the odd left derivation annihilating the other generators, with $z$ held fixed after the vector ghost substitution. Before adjoining explicit coordinates, total degree $j$ at weight $W$ allows at most $W+j$ units of positive jet weight, since every ghost or form generator has weight at least $-1$.
 
 We construct $A=\sum_{p=0}^4 A_p$ with $A_p$ of ghost number $5-p$ and
 $$
@@ -222,7 +226,7 @@ $$
 Using $\{\iota_a,\theta^b\}=\delta_a^b$ gives
 $\{d_{\mathfrak k},h_{\mathfrak k}\}=\sum_a R_a^2$. Indeed the cross term $\theta^a\iota_b[R_a,R_b]$ cancels $-f^c{}_{ba}\theta^a\iota_c R_b$ by total antisymmetry in an orthonormal basis. The negative of this sum has quadratic form $\sum_a\|R_a m\|^2$ on $m\in M$. The sum is invertible on the orthogonal complement of the invariants and commutes with the differential. This contracts that complement. On trivial coefficients use $\mathfrak{so}(4)\simeq\mathfrak{su}(2)\oplus\mathfrak{su}(2)$. Each three-dimensional simple summand has an isomorphism from one-forms to two-forms by duality with its bracket. Only the constant and the volume class survive. For the two summands together the rotation degrees are $0,3,3,6$, counting multiplicity.
 
-Take rotation cohomology first. The next differential is the supertranslation differential on $M^{\operatorname{Spin}(4)}$, up to the sign from exterior rotation degree. On the total-degree-five line the only possibilities are $(r,q)=(0,5),(3,2)$. Thus it suffices to prove, for $\mathcal P=\operatorname{Pol}(T)$,
+Filter by the subspaces of supertranslation degree at least $q$, so the first differential is $d_{\mathfrak k}$. The coefficient spaces carry actual finite-dimensional $\operatorname{Spin}(4)$ representations. Compactness gives invariant inner products, and connectedness identifies the infinitesimal and group invariants. The next differential is the supertranslation differential on $M^{\operatorname{Spin}(4)}$, up to the sign from exterior rotation degree. On the total-degree-five line the only possibilities are $(r,q)=(0,5),(3,2)$. Thus it suffices to prove, for $\mathcal P=\operatorname{Pol}(T)$,
 $$
  \begin{aligned}
  H^5\big(C^\bullet(\mathfrak t,\mathcal P)^{\operatorname{Spin}(4)}\big)&=0,\\
@@ -274,7 +278,7 @@ $$
 $$
 in physical coordinates, where parentheses average the two orders. Indeed both mixed contacts start with $-a$ in Uc (3). This fixes the sign in N (3). The R rows retain the derivatives of both improvements from Uc (2)–(3). Sections 1–2 of Closure give the coefficient comparison to the [contact tensors](../check_overlap_current_contacts_dec26.py), including the conversion of the current traces in the scalar rows. The table contains no variation of a current by a metric perturbation. That contribution will be restored below.
 
-On $f$ only these flat rows enter the mixed anticommutators. Writing $\tau_{ij}=\tau^a_{ij}p_a$, they give
+On $f$ the mixed anticommutators use only the flat rows. The dotted variation involves a differentiated dotted current, and its undotted variation has no connection shift. The same-chirality anticommutators vanish by (D1) on the projected rows. Writing $\tau_{ij}=\tau^a_{ij}p_a$, they give
 $$
  \tau_{02}=-p_3,\qquad \tau_{03}=p_2,\qquad
  \tau_{12}=p_1,\qquad \tau_{13}=-p_0 . \tag{D6}
