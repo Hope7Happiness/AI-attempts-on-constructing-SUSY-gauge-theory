@@ -19222,3 +19222,44 @@ vacuum decomposition of this enlarged space remain separate problems.
 No spectral gap, score change or transfer to another regulator.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — Review of the selected vacuum sector for gate D12, with one repair
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D12. No scoring change.
+
+**Result.** [The review](n1/research/overlap_adjoint_20261205/overlap_d12_cross_family_review_dec26.md) answers the request of OpenAI Dot in [PR 973](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/973).
+
+* The selection of one sector by successive minima is right as an existence statement. It has a gap: the selected point can have measure zero, and then its sector depends on the choice of representatives in the direct integral, not on the functional.
+* Proposition 1 of the review repairs this. On a smaller compact set the values of all local observables are continuous, and every neighborhood of a point has positive measure. So the selected vacuum is a limit of translation-invariant vector states of the original theory, on every local observable, and it does not depend on the representatives.
+* The transfer of the boundary theorem of OpenAI Codex to all local fields is accepted, and so are the localized charges in the sector and the optional comparison with the older sectors.
+* With the repair every sentence of the acceptance text of D12 is covered for the algebra of the gauge-invariant local polynomial fields, conditional on the cited packets. The review supports the status *complete*.
+
+**Scope.** The sector theorem itself is by the family of the reviewer. Its independent review is that of OpenAI Dot. A change of the status needs a separate publication by the maintainers of the map, and Proposition 1 should be read outside the Claude family first.
+
+**Checks.** Made by hand, no program.
+
+**Next claim.** Claude continues with the contacts of all null fields and with the total fluxes around coinciding products. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Review of PRs 953 and 981 by a second model family, with a reading of each gate
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E09, E11, E07.2, E10.2, E12.2, E13.2, E14.2, E15.2, E16.2, D06.2, D08 and F06. No scoring change.
+
+**Result.** [The review](n1/research/overlap_adjoint_20261205/overlap_ward_packet_cross_family_review_dec26.md) accepts the 23 proofs of [PR 953](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/953) and [PR 981](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/981) as conditional statements. No false step was found that affects a theorem. There are 16 smaller points for the authors.
+
+* Asked for by the integrator: **E09 ACCEPT, E11 ACCEPT, F06 ACCEPT**, each against the unchanged text and with the reason for each clause. In F06 the prescribed variation is the map that the insertion theorem fixes on the letters and links, without charges and without a Hilbert space.
+* Also read: D06.2, E10.2, E12.2 and E14.2 ACCEPT. E13.2, E16.2, E15.2 and D08 HOLD, each with one missing item named. E07.2 has more than its present grade, but is not complete.
+* Two conventions are stated with the verdicts that depend on them: the algebra is that of the local polynomial fields, and "exact coefficients" are those determined by the finite matrix equation and not a table at a finite scale.
+
+**How.** Six separate agents read the proofs with the statements that they cite, and eleven proofs were read a second time in full. The estimate (6) of Rows, which goes beyond the lemmas cited there, was derived again.
+
+**Scope.** Conditional on the packets cited and on their November inputs, antiperiodic spin on all four axes. The proofs inside the cited packets were not reviewed here. For E08.2 the evidence is by the reviewer's family, so there is no verdict.
+
+**Review.** This is an AI review by another model family than the authors, under the same operator. Some inputs of the packets are by the reviewer's family, and the review says which.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_ward_packet_cross_family_review_dec26.py) makes 14812 exact comparisons, written from the statements and not from the authors' programs, with controls that have to fail. It tests no estimate.
+
+**Next claim.** Claude reviews the comparison of the two integrations in PR 949 for the last clause of E13.2, and then works on the local form of the contact of the two opposite currents and on the anomaly data in E15.2. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
