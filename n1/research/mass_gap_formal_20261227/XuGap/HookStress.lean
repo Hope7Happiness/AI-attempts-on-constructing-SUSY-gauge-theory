@@ -1,59 +1,61 @@
-import XuGap.HookLocality
-import XuGap.HookStrip
+import XuGap.HookPhases
 
 /-!
-# Conservation and the residual vector test
-
-Both indices of T are raised. Locality permits the spatial cutoff
-to be moved inside a derivative of any strip-supported test. Applying
-conservation to χ times the residual then gives zero.
+# Only one symmetric stress identity is required
 -/
 noncomputable section
-open Filter Topology Set
-open scoped ContDiff ENat
+open MeasureTheory Real Filter Topology
+open scoped ComplexConjugate SchwartzMap FourierTransform ContDiff ENat InnerProductSpace
 namespace XuGap
 
-variable {M : Type*} [AddCommGroup M] [Module ℝ M] {K : Set Momentum}
+variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+    {D : Submodule ℂ H} {G : Superalgebra D}
+    {V τ : Type*} [AddCommGroup V] [Module ℂ V] {F : PointMultiplet G V τ}
+    {L : V →ₛₗ[starRingEnd ℂ] V} {U : SpinStress V} {κ : ℝ}
+    (h : FieldDagger F L) (ht : ∀ x y, L (U x y) = U x.swap y.swap)
 
-structure RaisedStress (M : Type*) [AddCommGroup M] [Module ℝ M] (K : Set Momentum) where
-  T : HookIdx → HookIdx → HookFn →ₗ[ℝ] M
-  conserve : ∀ j (f : HookFn), HasCompactSupport f.val → ∑ k, T j k (hookD k f) = 0
-  locality : ∀ j k, BoundaryLocal K (T j k)
+include h in
+theorem FieldDagger.polar_pair (b i : Fin 2) (z : WeylPair) :
+    L (F.rightHook.pair b i (conj z)) = F.leftHook.pair b i z := by
+  simp only [HookFrame.pair,HookFrame.q,HookFrame.j,spinEval,
+    PointMultiplet.rightHook,PointMultiplet.leftHook,LinearMap.add_apply,LinearMap.smul_apply,
+    map_add,map_smul,map_smulₛₗ,h.pair]
+  simp
 
-variable (B : RaisedStress M K) {R : ℝ}
+include h in
+theorem FieldDagger.polar_derivative (b i : Fin 2) (z : WeylPair) :
+    L (F.rightHook.p b (conj z) (F.rightHook.j i (conj z))) =
+      F.leftHook.p b z (F.leftHook.j i z) := by
+  simp only [HookFrame.p,HookFrame.j,spinEval,
+    PointMultiplet.rightHook,PointMultiplet.leftHook,LinearMap.add_apply,LinearMap.smul_apply,
+    map_add,map_smul,map_smulₛₗ,h.derivative,h.current]
+  simp
 
-theorem RaisedStress.residual_zero (hr : 0 < R) (hs : apart (hookShell R) K)
-    (a : HookIdx → ℝ) (j : HookIdx) :
-    ∑ k, B.T j k (hookChi R * hookD k (hookResidual R a j)) = 0 := by
-  have hf := hook_strip_residual hr a j
-  have hc := B.conserve j _ (hookChi_compact hr hf)
-  have e (k : HookIdx) := (B.locality j k).parts hr hs hf k
-  simpa only [e] using hc
+include ht in
+theorem stressEval_conj (i b : Fin 2) (z : WeylPair) :
+    L (stressEval U i b (conj z)) = stressEval (fun x y => U x.swap y.swap) i b z := by
+  simp [stressEval,spinEval,map_smulₛₗ,ht]
 
-theorem hookD_theta_away (R : ℝ) {i : HookIdx} (hi : i ≠ 0) :
-    hookD i (hookTheta R) = 0 := by
-  ext x
-  rw [hookD_theta,if_neg hi]
-  rfl
+include h ht in
+theorem FieldDagger.both (hk : κ ≠ 0)
+    (ha : F.rightHook.StressIdentity U (Complex.I*κ)) : StressPair F U κ := by
+  refine ⟨hk,ha,?_⟩
+  intro b i z
+  have a := congrArg L (ha b i (conj z))
+  simp only [map_add,h.polar_pair,h.polar_derivative,map_smulₛₗ,
+    stressEval_conj ht,map_mul,map_ofNat,Complex.conj_I,Complex.conj_ofReal,neg_mul] at a
+  exact a
 
-theorem RaisedStress.ordinary (hr : 0 < R) (hs : apart (hookShell R) K)
-    (a : HookIdx → ℝ) (j : HookIdx) :
-    (∑ k, B.T j k (hookChi R * hookD k (hookGrad.w (hookPotential R a) j))) =
-      a j • B.T j 0 (hookChi R * hookD 0 (hookTheta R)) := by
-  have h := B.residual_zero hr hs a j
-  simp only [hookResidual,map_sub,map_smul,mul_sub,Finset.sum_sub_distrib] at h
-  rw [sub_eq_zero.mp h,Finset.sum_eq_single (0 : HookIdx)]
-  · let L : HookFn →ₗ[ℝ] HookFn := Algebra.lmul ℝ HookFn (hookChi R)
-    change B.T j 0 (L (a j • hookD 0 (hookTheta R))) = _
-    rw [map_smul,map_smul]
-    rfl
-  · intro k _ hk
-    rw [hookD_theta_away R hk,show a j • (0 : HookFn) = 0 by ext x; exact mul_zero _,
-      mul_zero,map_zero]
-  · simp
+include h ht in
+theorem FieldDagger.tensor {l : ℂ} (hl : l = Complex.I ∨ l = -Complex.I)
+    (κ : ℝ) (μ ν ρ : Fin 4) :
+    L (cartesian (F.tensor U κ l) μ ν ρ) = cartesian (F.tensor U κ l) μ ν ρ :=
+  cartesian_real L _ (F.real_tensor U κ hl L h.derivative h.current ht) μ ν ρ
 
-#print axioms XuGap.RaisedStress.residual_zero
-#print axioms XuGap.hookD_theta_away
-#print axioms XuGap.RaisedStress.ordinary
+#print axioms XuGap.FieldDagger.polar_pair
+#print axioms XuGap.FieldDagger.polar_derivative
+#print axioms XuGap.stressEval_conj
+#print axioms XuGap.FieldDagger.both
+#print axioms XuGap.FieldDagger.tensor
 
 end XuGap

@@ -22,7 +22,7 @@ theorem hook_strip_C (i j k : HookIdx) :
 include hr in
 theorem hook_strip_residual (j : HookIdx) : InStrip R (hookResidual R a j) := by
   intro x hx
-  change hookEval x (hookGrad.w (hookPotential R a) j) - a j * hookStep R (timePart x) = 0
+  change hookAtPoint x (hookGrad.w (hookPotential R a) j) - a j * hookStep R (timePart x) = 0
   rw [hook_tail_w hr hx,flat_w,map_smul,map_one,smul_eq_mul,smul_eq_mul,
     mul_one,mul_comm,sub_self]
 

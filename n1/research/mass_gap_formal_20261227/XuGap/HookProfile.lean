@@ -33,7 +33,7 @@ theorem hookTest_compact {R : ℝ} (hr : 0 < R) (a : HookIdx → ℝ) (i j k : H
 theorem hookQuad_scale (R : ℝ) : hookScale R hookQuad = (R⁻¹)^2 • hookQuad := by
   have h (i : HookIdx) : hookScale R (hookX i) = R⁻¹ • hookX i := rfl
   ext x
-  change hookEval x (hookScale R hookQuad) = hookEval x ((R⁻¹)^2 • hookQuad)
+  change hookAtPoint x (hookScale R hookQuad) = hookAtPoint x ((R⁻¹)^2 • hookQuad)
   simp only [hookQuad,map_smul,map_sum,map_mul,h,smul_eq_mul,Finset.mul_sum]
   refine Finset.sum_congr rfl (fun i _ => ?_)
   ring
@@ -46,7 +46,7 @@ theorem hookPotential_scale {R : ℝ} (hr : 0 < R) (a : HookIdx → ℝ) :
     simp [hookStep]
   funext i
   ext x
-  change hookEval x (hookPotential R a i) = hookEval x (R^2 • hookScale R (hookPotential 1 a i))
+  change hookAtPoint x (hookPotential R a i) = hookAtPoint x (R^2 • hookScale R (hookPotential 1 a i))
   simp only [hookPotential,flatPotential,map_mul,map_smul,ht,hookQuad_scale,smul_eq_mul]
   field_simp
 
