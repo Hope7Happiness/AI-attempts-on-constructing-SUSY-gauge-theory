@@ -11,6 +11,11 @@
       "file": "formal_spectral_review_dec27.md",
       "blob": "c4eaca4b1ce5b492d9e75f71b43cbf3582fbb2f9",
       "input": "ff20bd237c3ffebfff16614fb226c6fdb0dec04b"
+    },
+    "transfer": {
+      "file": "formal_transfer_review_dec27.md",
+      "blob": "94b4709e77bce9007c10e9fe431f647645419c47",
+      "input": "37aebd14a0eda5bfbdc0e8a462e07e93fb002eac"
     }
   },
   "modules": {
@@ -19,7 +24,13 @@
     "XuGap.RealBand": "e1dde2d93d5d1dbd60a250018f6752df28ed46ab",
     "XuGap.Spectrum": "4f004d6e9504a9b55d1a61b38561b44ba788de7e",
     "XuGap.Ward": "824d5ae044fa807a7696812e912d266d378ff785",
-    "XuGap.LastStep": "eceb530c48d8b4be91af031a79d70181aeb6a2a5"
+    "XuGap.LastStep": "eceb530c48d8b4be91af031a79d70181aeb6a2a5",
+    "XuGap.Transfer": "28de01d976d233050ee7e85d8e7b9b18de15d43f",
+    "XuGap.Intermediate": "58b282f9b00a9f661982393014029bb1f0304f13",
+    "XuGap.PointLimit": "4d4cb0cb37cf1ee117928cebf4423fe2d4b54b2d",
+    "XuGap.Shrinking": "51d9e0ff19bbfd2456b4bbe3b0af84b7c91b0828",
+    "XuGap.FixedTransfer": "42b1155ce1822ab01bc0081a4184920117de31a2",
+    "XuGap.Resolution": "214107737bef19f6d39923f6195ffd586e9e8f33"
   },
   "evidence": {
     "B1": [
@@ -36,6 +47,52 @@
       "foundation",
       "ChiralRootDescent.two_color_displacement"
     ],
+    "E2": [
+      "transfer",
+      "XuGap.smear_bound",
+      "XuGap.ChargeBlock.low",
+      "XuGap.commutator_norm",
+      "XuGap.low_intermediate"
+    ],
+    "E3": [
+      "transfer",
+      "XuGap.block_norm",
+      "XuGap.translated_compression",
+      "XuGap.separated_block",
+      "XuGap.smear_ibp",
+      "XuGap.timeAction_norm",
+      "XuGap.transfer",
+      "XuGap.transfer_sum",
+      "XuGap.ChargeBlock.high"
+    ],
+    "E4": [
+      "transfer",
+      "XuGap.cancel_growth",
+      "XuGap.high_intermediate",
+      "XuGap.Mollifier.test_bound",
+      "XuGap.Mollifier.point",
+      "XuGap.Intermediate.convergence",
+      "XuGap.half_sum",
+      "XuGap.sum_by_vectors",
+      "XuGap.smeared_by_vectors",
+      "XuGap.point_commutator",
+      "XuGap.range_separation",
+      "XuGap.radius_gap",
+      "XuGap.radius_fourth",
+      "XuGap.radius_decay",
+      "XuGap.shrinking_tail",
+      "XuGap.quadratic_component",
+      "XuGap.quadratic_bound",
+      "XuGap.estimates_of_smeared"
+    ],
+    "E5": [
+      "transfer",
+      "XuGap.fixed_growth",
+      "XuGap.fixed_block",
+      "XuGap.norm_of_exhaustion",
+      "XuGap.fixed_transfer",
+      "XuGap.gap_of_resolutions"
+    ],
     "F2": [
       "foundation",
       "MassGapBootstrap.exponents_exist",
@@ -45,11 +102,6 @@
     "F3": [
       "foundation",
       "MassGapBootstrap.vanishes"
-    ],
-    "G1": [
-      "foundation",
-      "MassGapBootstrap.compression_vanishes",
-      "MassGapBootstrap.mass_gap"
     ],
     "F4": [
       "spectral",
@@ -68,6 +120,11 @@
       "XuGap.magnitude_mono",
       "XuGap.magnitude_zero",
       "XuGap.BandEstimates.zero_compression"
+    ],
+    "G1": [
+      "foundation",
+      "MassGapBootstrap.compression_vanishes",
+      "MassGapBootstrap.mass_gap"
     ],
     "G2": [
       "spectral",

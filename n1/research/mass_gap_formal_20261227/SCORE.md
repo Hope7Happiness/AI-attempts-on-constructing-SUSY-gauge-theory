@@ -1,6 +1,6 @@
 # Xu conditional mass-gap formalization
 
-Rubric 1.0 · **19/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)
+Rubric 1.0 · **29/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)
 
 This measures verified steps of the conditional deduction. The lattice construction has a separate ledger.
 See [scope and assumptions](README.md) and [proof pins](evidence.json).
@@ -32,10 +32,10 @@ See [scope and assumptions](README.md) and [proof pins](evidence.json).
 | D5 | 3 | D.3 | Open | Prove the local bounded approximation, spectral cutoff estimates and uniform separation argument. |
 | D6 | 3 | D.3 | Open | Apply the lift with all scales controlled to prove strict smallness of the compressed field. |
 | E1 | 3 | E.1 | Open | Construct the hook tests and derive their local Ward identity, including the axial boundary term. |
-| E2 | 2 | §7, E.2 | Open | Derive the quadratic low-intermediate-energy commutator estimate from the smeared operators. |
-| E3 | 3 | E.2 | Open | Prove the required Schwartz high-transfer estimates with their dilation factors. |
-| E4 | 3 | E.2 | Open | Sum the intermediate bands, justify the point limit and derive the uniform high-energy error at shrinking cutoffs. |
-| E5 | 2 | E.2 | Open | Prove the fixed positive-transfer tails for the charge and its adjoint on the lower band. |
+| E2 | 2 | §7, E.2 | [Checked](formal_transfer_review_dec27.md) | Derive the quadratic low-intermediate-energy commutator estimate from the smeared operators. |
+| E3 | 3 | E.2 | [Checked](formal_transfer_review_dec27.md) | Prove the required Schwartz high-transfer estimates with their dilation factors. |
+| E4 | 3 | E.2 | [Checked](formal_transfer_review_dec27.md) | Sum the intermediate bands, justify the point limit and derive the uniform high-energy error at shrinking cutoffs. |
+| E5 | 2 | E.2 | [Checked](formal_transfer_review_dec27.md) | Prove the fixed positive-transfer tails for the charge and its adjoint on the lower band. |
 | F1 | 2 | (7.5) | Open | Derive dyadic low-high interpolation from the shell estimate and inverse derivative multipliers. |
 | F2 | 2 | E.2 | [Checked](../mass_gap_20261227/pr1046-mass-gap-comparison-independent-audit-dec27.md) | Choose the integer exponents and close the scalar induction through all shrinking bands. |
 | F3 | 1 | E.2 | [Checked](../mass_gap_20261227/pr1046-mass-gap-comparison-independent-audit-dec27.md) | Derive exact scalar vanishing from the geometric bound and the lower comparison. |
