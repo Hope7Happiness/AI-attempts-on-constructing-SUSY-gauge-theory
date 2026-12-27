@@ -6,7 +6,7 @@ grade is changed here.
 
 Pins, as blob hashes:
 
-- Expansion `overlap_schedule_expansion_dec27.md`, in the same pull request, EXPANSION_BLOB
+- Expansion `overlap_schedule_expansion_dec27.md`, in the same pull request, d30933e9051322c756825cefb24e514532ac7276
 - Curl `overlap_curl_identity_dec27.md` f37f07a161c5b09b9a96e44e9a544a7c2a681d17, in [PR 1049](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1049)
 - Symmetry `overlap_schedule_symmetry_dec26.md` 3d37f7dc1b91786a7556e9a66f32785911267f97
 - Columns `overlap_schedule_columns_dec26.md` 0af3494e8e99bbc22130965f8848da43fbe0af50

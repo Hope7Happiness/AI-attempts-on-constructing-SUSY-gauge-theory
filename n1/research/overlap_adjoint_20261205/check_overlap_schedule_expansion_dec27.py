@@ -228,7 +228,7 @@ def collected(regular, exceptional, collect=True):
                         todo.append(n)
             if len(reached) < len(group):
                 continue
-            if not collect and len(group) > 1:
+            if not collect and len(group) > 1 and any(not g[3][0] for g in members):
                 continue
             total = {(NONE, NONE): Fr(1)}
             for g in group:
@@ -269,7 +269,7 @@ def test_packings():
                 factor = exp(right, 4)
                 check(left == forget_tau(mul(factor, packing_sum(new, flags))), "Lemma 2")
                 failed += left != forget_tau(mul(factor, packing_sum(wrong, flags)))
-    check(failed > 20, "control: entries that meet a core have to be collected")
+    check(failed > 10, "control: unmarked entries that meet a core have to be collected")
 
 
 # --- odd labels ---------------------------------------------------------------------------------------------------
@@ -440,7 +440,7 @@ def test_hierarchical():
     one = padd(hermite(2), hermite(4), Fr(2, 3))
     two = padd(hermite(2), hermite(3), Fr(-1, 5))
     pair = pmul(one, two)
-    for order in range(0, 8):
+    for order in range(0, 7):
         d = in_hermite(pair)[:order + 1]
         field = [Fr(0)]
         for n, c in enumerate(d):
@@ -564,41 +564,33 @@ def test_chains():
 # --- powers -----------------------------------------------------------------------------------------------------
 
 def test_powers():
-    """Exponents of r (or of a_n) with r = a_q, M_{0,q} = 1/a_q and without the small losses, except epsilon"""
-    eps = Fr(1, 100)
-    for k, dims in ((1, (4,)), (2, (3, 3)), (2, (Fr(7, 2), 3)), (3, (3, Fr(7, 2), 4)), (4, (5, 3, 3, Fr(9, 2)))):
-        dims = [Fr(x) for x in dims]
-        sigma = sum(dims)
-        labels = -4 * k - (sigma - 4 * k)                       # r^(-4) and M^(w - 4) for each label
-        check(labels == -sigma, "coefficients of the labels")
-        for n in range(4, 40):
-            order = Fr(n, 2)
-            if (2 * order) % 2 != (2 * sigma) % 2:
-                continue
+    """Arithmetic of exponents of r (or of a_n), with r = a_q, M_{0,q} = 1/a_q and small losses eps and e1.
+    Returns the number of inequalities. They are counted apart, since they are elementary."""
+    eps, e1, number = Fr(1, 100), Fr(1, 1000), 0
+
+    def need(ok, what):
+        nonlocal number
+        number += 1
+        if not ok:
+            raise SystemExit("FAIL: " + what)
+
+    for dims in ((4,), (3, 3), (Fr(7, 2), 3), (3, Fr(7, 2), 4), (5, 3, 3, Fr(9, 2))):
+        sigma = sum(map(Fr, dims))
+        low = 3 if (2 * sigma) % 2 == 0 else Fr(7, 2)
+        for n in range(20):
+            order = low - 1 + n
             theta = order + 1 - eps
-            first = labels + theta - eps / 2
-            check(first >= order + 1 - sigma - 2 * eps, "(20)")
-            low = 3 if (2 * sigma) % 2 == 0 else Fr(7, 2)
-            weights = [low + j for j in range(20) if low + j <= order]
-            for u in weights:
-                check(labels + 4 + (u - 4) == u - sigma, "weights in (20)")
-                check(order + 1 - u - 2 * eps > 0, "the sum in (23) is dominated by its first term")
-                check((order + 1 - u - 2 * eps) + u == order + 1 - 2 * eps, "(23)")
-            check(first + 1 > order + 1 - sigma, "Theorem 1 from the next order")
-            # Theorem 3: exponents of (r, 1/h); the next order, then the part of weight order + 1 is dropped
-            r_power, h_power = labels + theta + 1 - eps / 2, theta + 1 - eps / 2
-            check(h_power - (r_power + sigma) == 0 and h_power > order + 1, "(28) and (4)")
-            for u in weights + [order + 1]:
-                step = order + 2 - 2 * eps - u
-                check(step > 0 and (u - sigma) + step == (order + 2 - 2 * eps) - sigma, "the sum for Theorem 3")
-            half = (order + 1) / 2 - sigma
-            check((order < 2 * sigma) or half >= Fr(1, 2), "(D.6) for h = sqrt(r)")
-        for w in dims:
-            theta1 = w + 2 + 1 - eps
-            check(w - theta1 + Fr(1, 2) < -1, "(25)")
-            check((w + 2) - theta1 + Fr(1, 2) < -Fr(1, 4), "convergence at fixed r")
-    # two bilinears: the old condition gives order five, the product needs order six
-    check(max(w for w in range(3, 12) if w + 1 <= 3 + 3) == 5, "condition (13) of Generation for two bilinears")
+            # Theorem 1: the order varpi + 1, then (23), then the part of weight varpi + 1 is dropped
+            need(theta + 1 - eps / 2 - sigma - e1 > order + 1 - sigma, "Theorem 1 from the next order")
+            for u in [low + j for j in range(n + 1)]:
+                need(order + 2 - u - 2 * eps - e1 > 0, "the sums over n in (23) and in the proof of Theorem 3")
+                need(u - sigma - e1 + (order + 2 - u - 2 * eps - e1) > order + 1 - sigma, "(23) at the next order")
+            need(order < 2 * sigma or (order + 1) / 2 - sigma - Fr(1, 2) >= 0, "(D.6) for h = sqrt(r)")
+        for w in map(Fr, dims):
+            theta1 = w + 3 - eps
+            need(w + 2 * e1 - theta1 + Fr(1, 2) < -1 + 2 * e1, "(25)")
+            need((w + 2) + e1 - theta1 + Fr(1, 2) < -Fr(1, 4), "convergence at fixed r")
+    return number
 
 
 def main():
@@ -609,8 +601,8 @@ def main():
     test_hierarchical()
     test_null_fields()
     test_chains()
-    test_powers()
-    print(f"PASS: {COUNT} exact comparisons")
+    powers = test_powers()
+    print(f"PASS: {COUNT} exact comparisons, and {powers} inequalities between exponents")
 
 
 if __name__ == "__main__":

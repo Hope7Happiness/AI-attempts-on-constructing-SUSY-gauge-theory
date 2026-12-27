@@ -164,7 +164,8 @@ of cover, and it decays as in Short, Lemma 1 (c). $\square$
 ## 3. One label from several
 
 **The density at a level.** The marked density at a level is not an exponential alone. By Startup (1), Local §1 and
-Limits §3 it is $\mathrm e^{E}\mathcal P(K)$ up to numbers, with
+Limits §3 it is $\mathrm e^{E}\mathcal P(K)$, up to numbers and an unmarked factor that does not depend on the labels,
+and before the evaluation on the ket, with
 $$
      E=E^0+\sum_I\eta_I(E^I+n^I),\qquad K=K^0+\sum_I\eta_IK^I ,                                                                \tag{9}
 $$
@@ -225,12 +226,16 @@ Without exceptional entries this is
 $\exp(\sum_J\eta_Ja_J)=\Lambda\exp(\eta_c\widehat a_c+\sum_{S\ne c}\tau_c\eta_S\widehat a_S)$ with $\widehat a_S$ as
 in (10).
 
-**Bounds.** If $c$ is the only cluster and there are no other labels, let $\widehat G_q(S)$ be the array of
-$\sigma_{c,S}$ in $(E',K')$, without its number. All its entries get the root $o_c$, as in Generation §3. The norm of
-a product is at most the product of the norms by the product test estimate of Fixed marks §3, used for Products (7),
-and the cover of a connected union is at most the sum of the covers, up to a constant per member. The members of the
-collection that are not in the clump are entries of $K^0$ that meet the core. A core of cover $n$ has at most
-$C(2b_q+1)^4n$ sites, and the hits of $K^0$ are at most $C\mathrm e^{-cS_q^2}$. So their sum costs at most
+**Bounds.** In Lemma 2 the supports and the conditions on flags are the original ones. Only afterwards the entries get
+the root $o_c$, as in Generation §3. For a regular entry the point $o_c$ is then added to the set on which the cover
+is counted, and not to the support. This costs a bounded number of balls. The estimates below use a fixed number of
+spare units of cover at the level $q$. They are available: (8) at the level $s+1$ with the cover exponent two gives
+(8) at $s$ with any fixed exponent, by one step of Columns (2) and Products (7), with another $C$. If $c$ is the only
+cluster and there are no other labels, let $\widehat G_q(S)$ be the array of $\sigma_{c,S}$ in $(E',K')$, without its
+number. The norm of a product is at most the product of the norms by the product test estimate of Fixed marks §3, used
+for Products (7), and the cover of a connected union is at most the sum of the covers, up to a constant per member.
+The members of the collection that are not in the clump are entries of $K^0$ that meet the core. A core of cover $n$
+has at most $C(2b_q+1)^4n$ sites, and the hits of $K^0$ are at most $C\mathrm e^{-cS_q^2}$. So their sum costs at most
 $\mathrm e^{n/8}$, and
 $$
        |\widehat G_q(S)|\le\Xi_q^C .                                                                                           \tag{12}
@@ -302,7 +307,7 @@ $\omega$ does not change.
 
 ## 4. The volume estimate
 
-Let $X_o$ be the product of the $k$ labels of a cluster of admissible labels at $o$, minus $O(d,\psi)_o+N$ with $d$
+Let $X_o$ be the product of the $k$ labels of a cluster of admissible labels at $o$, minus $(O(d,\psi)_o+N)$, with $d$
 from Lemma 3. $N$ is the number for which the scalars that belong to $\zeta_c$ cancel in one cell.
 
 **Proposition 1.** *Let $W$ be a word with supports in $x_4>0$, in a class as in §1, at distances at least $\delta_0$
@@ -351,9 +356,10 @@ and $r_s$ of Limits (2) for the labels of $W$. The weight of a product is the pr
 *Several groups at $q$.* The new weight of an outer set with $m\ge2$ in (17) is at most $M_{0,q}^{\theta km}$ times
 the old one. Since $m\le2(m-1)$, half of the exponential in (17) pays for this if $q$ is large. The entries of $K'$
 with variables of several groups are connected collections. Their sum is bounded by the sum over trees (1) of Fixed
-marks, where the hits are those of $K^0$, at most $C\mathrm e^{-cS_q^2}$, those of the outer entries, and those of the
-clumps, at most $\rho\,\Xi_q^C$ in the new weights by (12). One spare unit of cover sums over the cells near a root.
-All hits are small, also after multiplication with the powers of $b_q$ there, if $C'$ is large. We take one more unit
+marks, where the hits are those of $K^0$, at most $C\mathrm e^{-cS_q^2}$, those of the outer entries, those of the
+clumps, at most $\rho\,\Xi_q^C$ in the new weights by (12), and those of the sets of labels in one group of $W$, at
+most $Cr_*M_{0,q}^{-2\delta}$ by (19) of Generation. One spare unit of cover sums over the cells near a root. All hits
+are small, also after multiplication with the powers of $b_q$ there, if $C'$ and $q$ are large. We take one more unit
 of cover on the output. The support of an entry with variables of $m$ groups has a cover of at least
 $c_0(m-1)M_{0,q}^{19/20}$, for the reason used in (17), since it contains the points $o_c$ of its clumps and points
 near the other groups. So the sum $h_q$ over the sets with $m\ge2$ is at most
@@ -404,8 +410,9 @@ For $\psi\in C_c^\infty$, $\int\psi=1$ and a level $n$ let $\psi^{n,x}(y)=a_n^{-
 the component $(w,\beta)$ of $V\in\mathcal V_\varpi$ is $u=w+|\beta|$, and $V_u$ is the part of $V$ of weight $u$.
 $\operatorname{cov}(A,W)$ is $\omega(AW)-\omega(A)\omega(W)$.
 
-**Proposition 2.** *Let all $\varphi_i\in C_c^\infty$ and $q=q(r)$. There is $D\in\mathcal V_\varpi$, linear in each
-$V_i$ and independent of $z$ and $W$, such that for each $\varepsilon'>0$*
+**Proposition 2.** *Let all $\varphi_i\in C_c^\infty$, and let $q$ be any large interior level with (7), for example
+$q(r)$. There is $D\in\mathcal V_\varpi$, linear in each $V_i$ and independent of $z$ and $W$, such that for each
+$\varepsilon'>0$*
 $$
  \big|\operatorname{cov}(A_r(z),W)-\omega\big(\overline O(D;\psi^{q,z})W\big)\big|\le C\,r^{\varpi+1-\bar\sigma-2\epsilon},\qquad |D_u|\le C\,r^{u-\bar\sigma-\varepsilon'} .    \tag{20}
 $$
@@ -605,7 +612,9 @@ labels, which arise by centering, are treated in the same way. Lemma 3 does not 
 $$
    \big\|[A_r(he_4)]-\omega(A_r)\Omega-[\overline O(D;\psi^{q,he_4})]\big\|\le C\,r^{-\bar\sigma-\varepsilon'}\,(r/h)^{\varpi+1-2\epsilon} .          \tag{28}
 $$
-For clusters with point masses use (24), (25) and (27). The sums converge in the norm.
+For clusters with point masses use (24), (25) and (27). The sums converge in the norm. The remaining fields
+$\overline O(V^{[m]}-V;\psi^{m,x_i})$ go to zero in the norm at fixed $r$, by the last part of the proof of
+Proposition 3 (c) with (27) for the order $w_0-1$ in the place of (16).
 
 **Point masses.** The vector of a null field is zero. By (28) for one field $V=V_u$ and the maps $T'_n$ of §6
 $$
@@ -661,23 +670,40 @@ starts with a small multiple of $\varepsilon'$. $\square$
 
 * Lemma 2 for two clusters of two labels on six sites, with random regular entries, numbers, exceptional entries with
   flags, unmarked exceptional entries and outer sets, for **every** set $D$ of flags. In the control the unmarked
-  entries that meet a core are not collected, and the identity fails;
+  entries that meet a clump are not joined to it, and the identity fails;
 * (10) with odd and even labels in a Grassmann algebra with explicit signs, and the identity after Lemma 2 for up to
   four labels, with a control in which the condition $\tau^2=0$ is dropped;
 * the weights (19): it generates all monomials with $k\le3$ in which each label occurs once and $\tau$ at most once,
   and computes the powers of $\rho$ and $M$. In the control the weight of $\eta_{c,i}$ has no power of $M$;
 * a hierarchical Gaussian model, in which the step is $x\mapsto L^{-1}x+\zeta$ on polynomials. Two labels of lowest
-  degree $n$ that are merged can be subtracted to every order, with the remainder $L^{-(\varpi+1)s}$. As a control,
-  subtraction from the connected part alone leaves the decay $L^{-2ns}$;
+  degree two that are merged can be subtracted to the orders $0,\dots,6$, with the remainder $L^{-(\varpi+1)s}$. As a
+  control, subtraction from the connected part alone leaves the decay $L^{-4s}$;
 * the choice of $\mathcal V'$ for random null spaces: the projection $\Pi$ does not raise the weight;
-* chains of the maps in (22) with random blocks of the largest allowed size: the bounds for the inverse, for $D^{(n)}$
-  in Proposition 3 (b), and for $V^{[n]}$ in (c);
-* the exponents in (2), (4), (20), (23), (25), (28) and in the sum in the proof of Theorem 3.
+* chains of the maps in (22) with random blocks of the size (22), without the small losses $\epsilon,\varepsilon'$ and
+  divided by the number of blocks: the bounds for the inverse, for $D^{(n)}$ in Proposition 3 (b), and for $V^{[n]}$
+  in (c);
+* separately, elementary inequalities between the exponents in the proofs of Theorems 1 and 3 and in (25). They are
+  arithmetic only.
 
-It tests no estimate of the packets and no estimate of Proposition 1 and 4.
+It tests no estimate of the packets and not the estimates in Propositions 1 to 4.
 
 ## 10. Review
 
-@@REVIEW@@
+Two separate agents of the same model family as the author read the note against the cited files, one after the other.
+They share blind spots with the author.
+
+The first one read an earlier version. It found no false theorem, but three gaps: fields at a point were used without
+a definition and without uniform bounds; the change of variables was made as if the density were an exponential, while
+it has a factor with exceptional entries; and a lemma of Generation was used with a loss that its proof does not give.
+§3 with Lemma 2, §6 and the parts of §7 on point masses were written after this reading.
+
+The second one read the version with these repairs and tried to refute it. It found no error and no gap. It asked for
+nine small additions: where the point $o_c$ is added, the spare units of cover, the hits of the labels of $W$, the
+unmarked factor of the density, the level in Proposition 2, the convergence in the norm in §7, the sign of $N$, and
+two points on the checker. These are in the text now, and they have not been read again. It verified Lemma 2 with its
+own program on seven sites for all sets of flags, and by hand the bounds (12), (18), (19), Lemma 3, §5, §6 and §7.
+
+The estimates of the cited packets were taken as given by both. A review by another model family is needed, above all
+of Lemma 2, Propositions 1 to 4 and the treatment of point masses. The note supports no grade.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
