@@ -1005,6 +1005,72 @@ identity supplies the same primitive and the high point derivatives.
 Deriving these data simultaneously for all samples and tests from
 the continuum hypotheses belongs to A1, A2 and H1.
 
+### 2.14. Two real circles through both poles
+
+Input **bf98aac1b5c48fb2550342c34fd0ada62658018c**,
+proof **73218fa6f98f6e8c76782025a3400ad8f9e506af**.
+[Distinct internal AI review](formal_gradient_review_dec27.md), C7.
+Xu §6, lines 1044–1069 and Appendix C.3, lines 1849–1889.
+
+For every nonzero transfer $k$, [PolePair](XuGap/PolePair.lean)
+chooses an orthogonal spin frame $u,v$ with both
+$k(u,\bar u)$ and $k(v,\bar v)$ nonzero. The rays of
+$u,v,u\pm t v$ lie on one real circle and the rays of
+$u,v,u\pm itv$ lie on another. [PolarCover](XuGap/PolarCover.lean)
+chooses $t>0$ small enough that all six pairings are nonzero on
+one open neighborhood of $k$. This also works when $k$ has rank
+one. Normalize each real direction to time component one by
+[RayScale](XuGap/RayScale.lean).
+
+The [inverse of the two-site coefficient](XuGap/FixedInverse.lean)
+is taken on physical frequencies. It agrees with the reciprocal
+on the ball of radius $1/2$, containing all transfers of norm at
+most $4E$ when $0<E\le1/8$. The nested Fourier integrals give
+the product of the multipliers by [NestedShell](XuGap/NestedShell.lean).
+By [RootRemoval](XuGap/RootRemoval.lean) this fixed inverse preserves
+both the uniform shell estimate and the strict timelike vacuum limit.
+
+Pass to the [quotient](XuGap/ShellQuotient.lean) by the families
+satisfying those two estimates with powers $(7/2,1/2)$. For the
+bidegree $(1,2)$ field $A$ of Appendix C.3 the equation
+$A(u,z)=k(u,z)Y_w(z)$ on each circle determines both values of
+the linear primitive $Y_w$ in the dotted frame from the two shared
+poles. Thus the same primitive can be subtracted on both circles.
+This is a statement on smooth tests. The pole divisions act on the
+test before evaluation, as in [CircleGradient](XuGap/CircleGradient.lean).
+
+In the chosen frame, after subtraction and removal of the two
+pure coefficients, write the remaining polynomial as
+$$
+ A((x,y),(f,g))=yf^2 A_{100}+xfg(A_{001}+A_{010})
+                +xg^2 A_{011}+yfg(A_{101}+A_{110}).
+$$
+At $(x,f)=(1,1)$ set $(y,g)=(\pm t,\pm t)$ and
+$(\pm it,\mp it)$. The odd and even parts give
+$$
+ A_{100}\pm(A_{001}+A_{010})=0,\qquad
+ A_{011}\pm(A_{101}+A_{110})=0 .
+$$
+[TwoCircles](XuGap/TwoCircles.lean) proves this for every complex
+module. [PolarCurl](XuGap/PolarCurl.lean) cancels the common
+gradient and sums a finite smooth subdivision of the test support.
+No bound on the primitive and no division by $k^2$ occurs.
+
+For fixed compact smooth transfer test away from zero, relative
+transfer $0<s=\tau/E\le S$ and one fixed polarization $z$,
+[CurlBound](XuGap/CurlBound.lean) gives the norm bounds
+$$
+ \|P_E C(z)_\tau P_E\|\le C_1 E^{9/2}s^{3/2},\qquad
+ \|P_E(Q_\beta C(z))_\tau P_E\|\le C_2 E^5s^{3/2}.
+$$
+Here $C_1,C_2$ are independent of $E,s$. At fixed $s$, applying
+the timelike projection to the image of the vacuum and dividing
+by the corresponding energy power gives a limit of zero in both
+cases. [CircleMotion](XuGap/CircleMotion.lean) uses one linear
+primitive per circle before choosing the test. Obtaining the
+simultaneous realizations and the adjoint data in a common continuum
+theory is a separate obligation.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix

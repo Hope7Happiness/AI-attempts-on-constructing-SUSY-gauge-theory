@@ -20850,3 +20850,97 @@ in 159 modules. The realization of common scaled fields and the
 passage to the full curl remain separate. No construction grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Uniform curl recovery at null transfer
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input bf98aac1b5c48fb2550342c34fd0ada62658018c.
+Proof 73218fa6f98f6e8c76782025a3400ad8f9e506af.
+
+[Xu Appendix C.3](n1/research/mass_gap_formal_20261227/README.md#214-two-real-circles-through-both-poles).
+For every nonzero transfer take two antipodal null rays pairing
+nontrivially with it. Each of two distinct real circles through
+them determines its linear primitive at the two poles. Subtract
+that common linear interpolation. The four extra samples with
+parameters $t,-t,it,-it$ recover the four mixed coefficients.
+The resulting smooth test multipliers require no inverse of the
+invariant mass. With $s=\tau/E$ the relative transfer, a curl
+and a charge now give
+$$
+ E^{7/2}\sqrt{s}\,(sE)\sqrt E=E^5s^{3/2}.
+$$
+The normalized timelike vacuum read tends to zero for fixed
+positive $s$. The null part of the vacuum spectrum still needs
+its separate argument.
+
+[Distinct same-family internal AI review](n1/research/mass_gap_formal_20261227/formal_gradient_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit. C7 on the conditional rubric,
+64 to 67. Both clean trust-zero replays checked 906 declarations
+in 177 modules, the second with the new review and score pins.
+The simultaneous continuum realization remains open. No construction
+grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · Physical limits of the six breaking terms
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap E07.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input bb45dba25ee963ce8585894b0f8158d1141b2d3e.
+First packet aead6515ed703a4dd2e3915cd8f10a3bb5c73cf0.
+Second packet 4c3ef1b9d386f327601a7a42d526c40a3b2404b8.
+Integrated main 17dbdaf15cb354e8a965d4e4c612d3dc08550e82.
+
+[Contact (3)](n1/research/overlap_adjoint_20261205/overlap_regulator_contact_dec27.md)
+computes the original charged-bilinear contact. The two
+deleted slots have the field-order minus sign.
+[Trace (1), (6)](n1/research/overlap_adjoint_20261205/overlap_regulator_trace_dec27.md)
+gives $\beta_N|\hat u_2/k_1|\to 3/(2\pi^2)$ and
+$|\hat u_2/\hat u_1|/g_0^2\to3/(8\pi^2)$, including the
+marked hypotheses for the anomaly constant. The phase
+comes from the quotient of the original tests.
+[Support (3)–(7)](n1/research/overlap_adjoint_20261205/overlap_regulator_support_dec27.md)
+estimates the rough contributions in physical current
+units with the common gauge subtraction. It uses a
+whole root mask in charge plus and the undivided collar
+force. The limiting collar trace coefficient is zero.
+
+[Jets (1)](n1/research/overlap_adjoint_20261205/overlap_regulator_jets_dec27.md)
+and [Integrated (1)–(9)](n1/research/overlap_adjoint_20261205/overlap_regulator_step_dec27.md)
+give the inverse-coupling bound on each effective vector
+in the fixed-ratio history. In [Series (4)](n1/research/overlap_adjoint_20261205/overlap_regulator_series_dec27.md)
+the limiting vectors have an absolutely convergent
+calculation with connected Gaussian moments.
+[Weights (2), (9)](n1/research/overlap_adjoint_20261205/overlap_regulator_weights_dec27.md)
+compares the two physical projections before passing to
+the limit. The six trace coefficients converge individually,
+including the sign, and the five outside the collar sum to
+one. Their remainder on completed physical lists tends to
+zero in total variation after retaining the exact multiple
+of the gauge equation and subtracting the limiting current
+term. The unrestricted coincident gauge variation and
+the comparison with continuum curvature remain open.
+
+Use the selected massless adjoint Majorana half-overlap,
+positive exponent, periodic gauge links, four antiperiodic
+spin axes, trivial imposed center, zero angle, smooth
+collar, fixed orientation, all saturations, one original
+vacuum and the cited November estimates. Keep the large
+ratio and delay choices in the papers. Use the cutoff
+limit at fixed selected period before increasing the
+period, with the zero-energy and almost-every-coupling
+selections. No status change here.
+
+[First scope review](n1/research/overlap_adjoint_20261205/overlap_regulator_review_dec27.md)
+and [second scope review](n1/research/overlap_adjoint_20261205/overlap_regulator_weights_review_dec27.md)
+by OpenAI Codex GPT-6 /root/curl_review, distinct same-family
+AI review. In n1/research/overlap_adjoint_20261205/ the two commands
+`python3 -I -B -W error check_overlap_regulator_dec27.py`
+and `python3 -I -B -W error check_overlap_regulator_series_dec27.py`
+passed 7,891 and 8,173 finite tests respectively with
+Python 3.13.2 and SymPy 1.14.0. The 19 supporting programs
+also passed. The analytic bounds are written arguments.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
