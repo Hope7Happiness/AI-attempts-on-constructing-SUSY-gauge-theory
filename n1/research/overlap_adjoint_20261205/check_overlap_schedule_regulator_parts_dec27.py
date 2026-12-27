@@ -105,6 +105,7 @@ def dual(F):
 
 # ---------------------------------------------------------------- (9)
 TCOEF = None
+ACTS = {}                                         # geometric half (1 + s *)/2 -> chirality of the spinors on which it acts
 for _ in range(20):
     F = {p: random.randint(-9, 9) for p in PLANES}
     gF = gam_f(F)
@@ -141,6 +142,7 @@ for _ in range(20):
         ok(len(acts) <= 1, "a dual half acts on one chirality")
         # S_mu on minus letters contains the half that acts on plus spinors only
         if acts:
+            ok(ACTS.setdefault(s, acts[0]) == acts[0] == -s, "the selfdual half acts on minus spinors")
             hit = any(mm(mm(gam_f(half), GAM[m]), PROJ[-1]) != ZERO for m in range(4))
             ok(hit == (acts[0] == 1), "S contains the half that acts on plus spinors")
             ok((mm(gam_f(half), PROJ[-1]) != ZERO) == (acts[0] == -1), "gamma(F)X contains the other half")
@@ -176,10 +178,11 @@ def ip(u, v):
 ok(ip(CH[1], CH[1]) == 1 and ip(CH[-1], CH[-1]) == 1, "dual halves irreducible")
 ok(ip(CH[1], CH[-1]) == 0, "dual halves inequivalent")
 ok(ip(CH[1], [1] * 192) == 0 and ip(CH[-1], [1] * 192) == 0, "no invariant two-form")
-# End S_h = 1 + (the half that acts on S_h): multiplicity of S_- in (half) x S_-
+# End S_- = 1 + (the half that acts on S_-): multiplicity of S_- in (half) x S_-
+minus = next(s for s in ACTS if ACTS[s] == -1)
 for h in (1, -1):
-    end = [1 + c for c in CH[-1]]
-    ok(ip(CH[h], end) == (1 if h == -1 else 0), "(10) multiplicity of S_- in the two halves")
+    end = [1 + c for c in CH[minus]]
+    ok(ip(CH[h], end) == (1 if ACTS[h] == -1 else 0), "(10) multiplicity of S_- in the two halves")
 tr = set()
 for sg in itertools.product((1, -1), repeat=4):
     g = ((1, 0, 3, 2), sg)

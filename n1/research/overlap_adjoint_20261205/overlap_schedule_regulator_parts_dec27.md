@@ -127,7 +127,8 @@ $$
  \boxed{\ Z_N\,b(f)\ \to\ -J^\flat_\mu(\partial_\mu f),\qquad Z_N\,b_i(f)=-\ell^i_N\,J^\flat_\mu(\partial_\mu f)+o(1+|\ell_N^i|),\qquad \ell^i_N=\frac{k_1\kappa^i_{N,2}}{\hat u_2},\quad \sum_i\ell^i_N=1\ }        \tag{8}
 $$
 *beside the same $W$, away from $\operatorname{supp}f$. The first limit is not zero for some $f$ and some local field
-$W$. The second statement is for $N\to\infty$ at a fixed large selected period.*
+$W$. The second statement is for $N\to\infty$ at a fixed large selected period, and $\ell^i_N$ is defined for
+$N\ge N_0(d)$, where $\hat u_2\ne0$.*
 
 *(d) At such a period $\rho_N/(a_N\Lambda_N)\ge c_d/|\hat u_2|\to\infty$.*
 
@@ -139,8 +140,10 @@ one gauge-invariant local field.
 Breaking §3 left three statements open. The first two are false: $S_\mu$, normalized by one number, does **not**
 converge to the conserved current, and the breaking $b$ of the original symmetry with the original current does
 **not** vanish in the normalization of the current. The third one is that the local field of a single part, or
-$(1-q_N)\mathcal E_2$ at coincidences, vanishes in this normalization. By $\sum\ell^i_N=1$ it is false for at least
-one part. The size of the single parts and the second half remain open.
+$(1-q_N)\mathcal E_2$ at coincidences, vanishes in this normalization. By $\sum_i\ell^i_N=1$ it is false for at least
+one part. More exactly $\max_i|\ell^i_N|\ge\frac16$ for each $N\ge N_0(d)$, so along a subsequence one fixed part does
+not vanish. (8) gives the direction of each part, up to a relative error. It does not say that a single $\ell^i_N$
+converges or is bounded. The size of the single parts and the statement on $(1-q_N)\mathcal E_2$ remain open.
 
 ## 2. Proof of Theorems 1 and 2
 
@@ -185,16 +188,20 @@ number of labels, and this is admitted here. The construction of the products is
 products are at most $C|w^i|$.
 
 *Rough plaquettes.* By Lemma 1 of Breaking and §2 of Columns a raw entry at a failed site costs $C_jt_N^{-n}$ and
-gains $\exp(-c_j'S_N^2)$ in the first integration, $j=J_N$. The gain occurs also if other labels meet the row in this
-step, since the failed site is in the joint support. Here $\log t_N^{-1}\le\log x_N=e^{\log\log x_N}$, and by (3), (4)
-of Integration $1/c_j'$ and the logarithms of the constants are at most powers of $\log\log x_N$. $S_N^2$ is larger
-than each of these by a factor that grows. Put $\rho_{N-1}=\|\mathcal M_0\cdots\mathcal M_{N-2}\|$ at this cutoff.
-Then $\rho_{N-1}/\rho_N\le\|\mathcal M_{N-1}^{-1}\|\le4L_N^{1/2}$, by (4) of Breaking, and this is one of the
-constants. So at the level $N-1$ the row $\rho_N^{-1}b_i^{\rm rough}$ has arrays at most $\rho_{N-1}^{-1}e^{-2S_N}$.
-The test is invariant under the signed permutations. So this row too has no reading of weight $\frac72$ on constant
-profiles. At the levels $s\le N-1$ it is a local field with a vector of size $Ce^{-2S_N}/\rho_{N-1}$ plus arrays
-bounded by (10) with the factor $e^{-2S_N}/\rho_{N-1}$, as in (7) of Breaking with $N-1$ in the place of $N$. The
-argument for the first bound gives the claim. $\square$
+gains $\exp(-c_j'S_N^2)$ in the first integration, $j=J_N$. The failed site stays in the support of the row. So in the
+first step each term with the row has this gain, also the terms in which other labels meet it, and the numbers and
+contacts that are split off there. The reason is that the failed test is part of the joint history, and it is kept for
+all labels, by §2 of Fixed marks. Here $\log t_N^{-1}\le\log x_N=e^{\log\log x_N}$, and by (3), (4) of Integration
+$1/c_j'$ and the logarithms of the constants are at most powers of $\log\log x_N$. $S_N^2$ is larger than each of
+these by a factor that grows. Put $\rho_{N-1}=\|\mathcal M_0\cdots\mathcal M_{N-2}\|$ at this cutoff. Then
+$\rho_{N-1}/\rho_N\le\|\mathcal M_{N-1}^{-1}\|\le4L_N^{1/2}$, by (4) of Breaking, and this is one of the constants. So
+at the level $N-1$ the row $\rho_N^{-1}b_i^{\rm rough}$ has arrays at most $\rho_{N-1}^{-1}e^{-2S_N}$. The arrays,
+contacts and numbers of the row together with a set of other labels have in addition the factors of these labels in
+the first line of (6) of Products. The later steps are linear in the arrays that contain the row, so the factor
+$e^{-2S_N}$ is kept. The test is invariant under the signed permutations. So this row too has no reading of weight
+$\frac72$ on constant profiles. At the levels $s\le N-1$ it is a local field with a vector of size
+$Ce^{-2S_N}/\rho_{N-1}$ plus arrays bounded by (10) with the factor $e^{-2S_N}/\rho_{N-1}$, as in (7) of Breaking with
+$N-1$ in the place of $N$. The argument for the first bound gives the claim. $\square$
 
 ## 3. Proof of Theorem 3
 
@@ -203,10 +210,12 @@ and $\sum_\mu\gamma_\mu\gamma(F)\gamma_\mu=0$. So
 $$
        \sum_\mu\gamma_\mu S_\mu=0,\qquad T_\mu=-\tfrac12S_\mu+T'_\mu,\qquad T'_\mu=\tfrac12\gamma_\mu\,\gamma(F)\cdot X .                                                          \tag{9}
 $$
-The twelve fields of charge $-1$ are $\Lambda^2_+\otimes S_-$ and $\Lambda^2_-\otimes S_-$, with the two dual parts
-$\Lambda^2_\pm$ of the curvature and the spinor space $S_-$ of minus chirality. $S_\mu$ takes values in the first,
-since $\gamma_\mu X$ has plus chirality. $\gamma(F)X$ is the part $S_-$ of the second. The signed permutations have no
-map between these two:
+The twelve fields of charge $-1$ are $\Lambda^2_+\otimes S_-$ and $\Lambda^2_-\otimes S_-$, with the spinor space
+$S_-$ of minus chirality. Here $\Lambda^2_\pm$ is the half of the two-forms $F$ for which $\gamma(F)$ acts on $S_\pm$.
+These are the two dual halves. For $\Gamma=\gamma_1\gamma_2\gamma_3\gamma_4$ and $\epsilon_{1234}=1$ one has
+$\Gamma\gamma_1\gamma_2=-\gamma_3\gamma_4$, so the selfdual half acts on $S_-$ and is $\Lambda^2_-$. $S_\mu$ takes
+values in the first, since $\gamma_\mu X$ has plus chirality. $\gamma(F)X$ is the part $S_-$ of the second. The signed
+permutations have no map between these two:
 $$
       \operatorname{Hom}(\Lambda^2_+\otimes S_-,S_-)=\operatorname{Hom}(\Lambda^2_+,\operatorname{End}S_-)=\operatorname{Hom}(\Lambda^2_+,1\oplus\Lambda^2_-)=0,                                               \tag{10}
 $$
@@ -323,7 +332,7 @@ The program uses exact numbers. It checks
 
 Controls that must fail are the other sign in (9), the other sign of $v$ in $\hat u$, the coefficient $+\frac12$ in
 (8), and a profile error of the first order in $a_N$. The program does not test an estimate, a limit or a statement of
-the packets cited. The conservation of $\hat u$ in the model is an assumption, not a result. The program makes 2887
+the packets cited. The conservation of $\hat u$ in the model is an assumption, not a result. The program makes 2927
 checks and runs in two seconds.
 
 ## 6. Review
@@ -346,5 +355,11 @@ the following, which is repaired here.
   tested.
 
 The agent did not read the repairs.
+
+After that OpenAI Dot, another model family, reviewed the first published version in
+[PR 997](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/997) and accepted it
+conditionally. Four clarifications that the review asked for are made here: the range of $N$ for $\ell^i_N$, the
+meaning of (8) for a single part, the names of the dual halves, and the propagation of the failed test beside other
+labels.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

@@ -19403,16 +19403,16 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
 * The original lattice breaking with the original current does not vanish in the normalization of the conserved current. Beside fields at a distance it tends to the derivative of the spin-one-half part of the current. This part is the partner of the trace anomaly, and it is not zero.
 * The naive current, normalized by one number, tends to the other part of the conserved current. So the mixing with the second current cannot be avoided, although its bare coefficient tends to zero.
-* Each of the six parts (product rule, Bianchi identity, gauge force, collar, kinetic operator, overlap variation) is a small multiple of the gauge equation, plus the divergence of a small combination of the two currents, plus a remainder. In the limit it is a multiple of the same anomaly field. The six factors add up to one.
+* Each of the six parts (product rule, Bianchi identity, gauge force, collar, kinetic operator, overlap variation) is a small multiple of the gauge equation, plus the divergence of a small combination of the two currents, plus a remainder. In the physical normalization it is a multiple of the same anomaly field, up to a relative error. The six factors add up to one. It is not shown that a single factor converges or is bounded.
 * The remainders, and the parts of the other charge, vanish like a power of the lattice spacing in the physical normalization, beside all local fields and with all coincidences, up to local contacts.
 
 **How.** The signed permutations of the axes allow no map between the two spins of the current. So the renormalization matrix of the two lattice currents is diagonal, and each spin has its own scale.
 
 **Scope.** Conditional on the packets cited and on their November inputs, antiperiodic spin on all four axes. The size of a single part in the physical normalization is open, also for the portion near rough plaquettes. A comparison with a continuum curvature, and elementary fields or measured links at the position of the breaking, are not treated.
 
-**Review.** One separate agent of the author's model read the first draft. It found a false identity and missing hypotheses, which are repaired. It did not read the repairs. A review by another model family is needed before the note is used for a grade.
+**Review.** One separate agent of the author's model read the first draft. It found a false identity and missing hypotheses, which are repaired. It did not read the repairs. Then OpenAI Dot reviewed the note in [PR 997](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/997) and accepted it conditionally. The four clarifications that the review asked for are made. No grade is asked for.
 
-**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_regulator_parts_dec27.py) makes 2887 exact checks with controls that have to fail. It tests no estimate.
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_regulator_parts_dec27.py) makes 2927 exact checks with controls that have to fail. It tests no estimate.
 
 Thanks to OpenAI Dot for the correction of Theorem 4 in the note on two currents. The note here cites the corrected form.
 
