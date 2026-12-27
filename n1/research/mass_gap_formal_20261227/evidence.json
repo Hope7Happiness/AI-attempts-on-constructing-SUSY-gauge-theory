@@ -510,7 +510,22 @@
     "XuGap.TimeChainRule": "356cc3aa864ce0a70ead7eeaa5f7291335fef231",
     "XuGap.SeedReading": "c14e44682d8591941d868a00e223fc6ae26dca60",
     "XuGap.UndoAverage": "76f329d5b1ac44dfbb773b4b63611f847e85ecd4",
-    "XuGap.SmallMeasurement": "b4bc338c8e11842ca9b3d6a3fe9acba476524357"
+    "XuGap.SmallMeasurement": "b4bc338c8e11842ca9b3d6a3fe9acba476524357",
+    "XuGap.MultipletSamples": "5c228917fd1c8e396a32042454528015ef84f739",
+    "XuGap.MultipletLabels": "966be1353f0bcfde7aa12cc925f901281077ce38",
+    "XuGap.MultipletAction": "57235d8636b85a0663475aa00edc94c18f16a0c8",
+    "XuGap.InteriorSymbols": "39f8111077f6e692fb669e7b2fe9f204b7949843",
+    "XuGap.InteriorProjection": "428e5eff9051c196483612f77a7352b6b1b7ea09",
+    "XuGap.InteriorGenerators": "25f8a0448cb9a603478e39592aa69827a626ff7c",
+    "XuGap.InteriorPolynomial": "1e6aa5e8430312c2cf82e22035412883f60cb8be",
+    "XuGap.InteriorTransport": "924736d9a4313f3824c2f3dbe4866249c5fe118e",
+    "XuGap.InteriorBands": "0424d50ee40cbe7501865259c403ff8536eb86e8",
+    "XuGap.MultipletBands": "0d49bf6f266e43e76481682561f54a6fddb08eba",
+    "XuGap.MultipletMomentum": "517122037d6ddfd73e6fef826c50f47522dc4e7a",
+    "XuGap.MultipletRays": "4eb3c605e59b40ebacdeb1efc2bae9d33cf9f850",
+    "XuGap.MultipletTransport": "5406b2c7ab872a38b7899b975a56ed6088b20a38",
+    "XuGap.MultipletCurrents": "fade9db606c25ce561699dba9886408f706932f9",
+    "XuGap.MultipletOrbit": "7b85ae999c2a61dd9b9efcd7b617de4001d4b225"
   },
   "evidence": {
     "A1": [
