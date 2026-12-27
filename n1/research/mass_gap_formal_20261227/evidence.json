@@ -709,7 +709,22 @@
     "XuGap.PhysicalOddFamily": "08dd5c7b50e80cf068b36f2877809b994bf97cb1",
     "XuGap.PhysicalEvenFamily": "4ddc206b930efbf0c18f54103d6cde7bfa5ebe08",
     "XuGap.VacuumCoordinate": "ff7c3fe91ecd2e0abe7cc0c1e4075cff6a413257",
-    "XuGap.GapFromCircles": "eb14955e53b83e68fe068ff4ff4bb7e4c9b64332"
+    "XuGap.GapFromCircles": "eb14955e53b83e68fe068ff4ff4bb7e4c9b64332",
+    "XuGap.RegionWords": "676e47070edfb1036ada433e3e776e0107e9a10b",
+    "XuGap.RegionPair": "d6a6fbb49214756838defc29f6f8bd2bfb00c6c8",
+    "XuGap.LocalColumns": "cbeb59609cea05efb963ffae223e5423daf69757",
+    "XuGap.LocalOddFrame": "ed2ec4f230f8093456215204519574ad78138bd0",
+    "XuGap.ScaledLorentz": "3da5222840f396a586abb46942c1eff6bc0d4840",
+    "XuGap.ScaledInterior": "b7a75952e63e7c1bcab63c9fd205b6ae5ebb4103",
+    "XuGap.LocalOddInterior": "83d6478807be8664ca9a19ca80278bcfce0a641a",
+    "XuGap.LocalBoost": "c53dc98b919546a66a8158b4b22f1dd1e48fce71",
+    "XuGap.LocalOddFamily": "1508eb1a4c6b248d87502b7d5bdac3ff3899c5e1",
+    "XuGap.ScaledPolar": "913e325941627f161d59f3660582dcc5f15f9023",
+    "XuGap.ScaledVariation": "1424f983b26da8cbe48f94f0080e9c938b06aedd",
+    "XuGap.LocalEvenFamily": "d8ec65171b5860b682f3319b52070cb13b6c1473",
+    "XuGap.RadialRead": "3a20362b1de195cbfcedb8ec2f5c07ce6dacf6cc",
+    "XuGap.LocalEndpoint": "06b1211795e8c9c954c94fbae6c153073ce76f0e",
+    "XuGap.LocalRadial": "4820a5a76906fb3c6d93dd5cb8c58c7f0ed5ed65"
   },
   "evidence": {
     "A3": [
