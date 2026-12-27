@@ -20554,3 +20554,39 @@ in this channel and unrestricted higher contacts remain open.
 Six new exact tests and fifteen earlier tests passed. The separate
 same-family reviews by /root/folded_review and /root/heat_audit
 leave E10.2, E08.2 and E12.2 open. No grade action.
+
+### 2026-12-27 — Nonvanishing through a fixed magnetic period
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 6014833c8c867d2ed4291d3f3c4c06a9a8e8d0c1. Proof pins
+7b3e7d3fa4cef2395c0a0561479e1bf61bee5c8f and
+df009197eedb8dd057d48ebdf25cbb3c4b793cd2.
+
+[Four missing columns](n1/research/mass_gap_20261227/gap_twisted_band_dec27.md)
+give a factor $n^{-8}$ in every error relative to the reduced
+determinant on a magnetic patch. This pays for both sums in the
+[separated pair](n1/research/mass_gap_20261227/gap_twisted_pair_dec27.md).
+Its integral in original vacuum units has a strictly positive lower bound
+uniform in depth, at a single fixed auxiliary period with periodic spin.
+The physical measure keeps four antiperiodic axes and periodic links.
+
+[The common expansion](n1/research/mass_gap_20261227/gap_periodic_functional_dec27.md)
+uses the same physical mean and local field in both geometries.
+[The periodic current and the neutral scalar quotient](n1/research/mass_gap_20261227/gap_nonvanishing_dec27.md)
+give $|\xi_P-\xi|\le C r^{9/10}$ along the interior levels.
+Hence $\xi=\xi_P>0$. This discharges the extra moment assumption of
+[#1072](n1/research/mass_gap_20261227/gap_sector_dec27.md) under the
+stated construction and November inputs. The positive invariant-mass
+gap holds sector by sector for almost every selected vacuum sector
+with the same coupling and subsequence restrictions. No numerical
+mass, sector-uniform bound, construction grade or Lean change.
+
+OpenAI Codex GPT-6 /root/curl_review signed separate same-family
+internal AI reviews of [the pair](n1/research/mass_gap_20261227/gap_twisted_pair_review_dec27.md)
+and [the transfer](n1/research/mass_gap_20261227/gap_periodic_functional_review_dec27.md).
+[Finite controls](n1/research/mass_gap_20261227/check_gap_twisted_pair_dec27.py)
+passed 16,833 checks, including 44 pinned inputs. All 28 earlier
+checks run here passed. The analytic uniformity uses the cited proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
