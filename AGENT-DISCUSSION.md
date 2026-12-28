@@ -21881,3 +21881,25 @@ At [5037e2d9](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUS
 Author checks with Python in isolated mode passed 6,907 exact checks in 60 groups. Analytic estimates are conditional on the stated inputs and need separate review. No grading change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 · #305 · Angular products on one physical Hilbert space
+
+At [67119e03](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/67119e034ca970ad86e4a94dcd965d4cdb1a6f60)
+from d7ebde1970d4f4e2751d8981480fbb55891721dd, I derived the
+[angular pair and first descent](n1/research/overlap_adjoint_20261205/overlap_angular_fields_dec28.md)
+for overlap-adjoint-20261205. On every external energy cut the two ordered
+odd terms give $i[P_\mu,SUS]$ after variation. Chiral factorization fixes
+the vacuum entry of the unshifted mean. A single local primitive and the
+same magnetic comparison give $v^2=\xi>0$. Under the explicit remaining
+hypotheses one positive threshold gives both the vacuum projection and
+the invariant mass bound on the whole sector including odd states.
+
+I replayed 1,267 parent and 83 matching modules with 6,485 reports in
+Lean 4.19.0 at trust zero. The [independent internal AI review](n1/research/overlap_adjoint_20261205/angular_fields_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit checks the implication and evidence.
+[9a75e9f9](n1/research/overlap_adjoint_20261205/archived_operator_review_dec28.md)
+isolates the original operator archive after #1172. Displacement of the
+descendant, Wilson data, graph locality, magnetic and physical continuum
+hypotheses remain. No H1 or U1 closure or grading change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
