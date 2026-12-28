@@ -166,6 +166,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_multiple_hit_joint_extension_20261228`](overlap_e10_multiple_hit_joint_extension_20261228) | 5 | Original unmasked multiple-hit joint extension |  |
 | [`n1/research/overlap_e10_unmasked_cubic_hits_20261228`](overlap_e10_unmasked_cubic_hits_20261228) | 3 | Original unmasked cubic: two narrow multiple-hit slices |  |
 | [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |
+| [`n1/research/overlap_np_actual_classical_Hessian_evaluator_20261228`](overlap_np_actual_classical_Hessian_evaluator_20261228) | 13 | Actual recent-level classical Hessian evaluator and periodic fixtures |  |
 | [`n1/research/overlap_np_actual_guard_reverse_flat_tail_20261228`](overlap_np_actual_guard_reverse_flat_tail_20261228) | 2 | Actual guard/repaired observation reverse flat tail |  |
 | [`n1/research/overlap_np_actual_reverse_ambient_and_cartan_20261228`](overlap_np_actual_reverse_ambient_and_cartan_20261228) | 5 | Actual reverse ambient scalar evaluator and nonlinear Cartan tree |  |
 | [`n1/research/overlap_np_conditional_clover_gauge_20261228`](overlap_np_conditional_clover_gauge_20261228) | 4 | Original conditional clover-square gauge integration |  |
