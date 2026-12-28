@@ -342,6 +342,11 @@
       "file": "formal_ambient_locality_review_dec28.md",
       "blob": "14e3498188ac8ac6f4d670ca4e952b20bb202c98",
       "input": "abd2fd99a9dcac95a9319d391e8c762b8edcf13d"
+    },
+    "spin_rates": {
+      "file": "formal_spin_rates_review_dec28.md",
+      "blob": "752d0c4e9ca3b35f53ee10ee20de3397e00af700",
+      "input": "69e8d0e0eabe937e95214520d7721e4291d2a8e2"
     }
   },
   "modules": {
@@ -1640,7 +1645,20 @@
     "XuGap.AmbientSmear": "141a607369e9ce638b4d3df00850b24249e5b9bd",
     "XuGap.AmbientTwist": "1c2f55a97fff98f226e4c41906c9788f6345ee0e",
     "XuGap.AmbientCausality": "e0fbbb6b8372e511e60508072ef55c373d6b6857",
-    "XuGap.AmbientGap": "54e548a69ce6d7957839f141d999f0a729344d59"
+    "XuGap.AmbientGap": "54e548a69ce6d7957839f141d999f0a729344d59",
+    "XuGap.LeftSlope": "77a2906bb9aefbf223dd4ffdbe5e0a203feff02a",
+    "XuGap.SlopeRules": "1834c99fd1f11545017fb233c0e03e3b7ab8f8dd",
+    "XuGap.SpinPaths": "ee12f6bbd88e63c72bb9c736b9b061c7da05a68f",
+    "XuGap.SpinPowers": "244adf3baec77b4375ecd37f6456ca768ceed86f",
+    "XuGap.SpinLadder": "67b29944217496e4926c003957c9c88c6aed7cb5",
+    "XuGap.SlotAngularMomentum": "a08eb85e1dcdcf515ecc9586d583b36dc2bd0822",
+    "XuGap.SpinDifferential": "bc401e13d549a05d3d9889f64b1e9e8df6f0b559",
+    "XuGap.SpinSteps": "c00eef401d96e7ff5f660a8a573e1146be94da82",
+    "XuGap.TensorRate": "075e769bb312bb466b71544530aa9daa34f5a359",
+    "XuGap.TensorBasis": "60a19e5d3164838bdd323b2b21ff8d76b6754b44",
+    "XuGap.TensorAxes": "7c089514d8aa9261ac485ca52245491efee0475a",
+    "XuGap.TensorDiagonal": "6bbe30c2d8dffddb3b8b59d8bd0a0b8c557ebd4e",
+    "XuGap.TensorLaw": "cba908ad545643fdae50a14d52bc665ae33b7418"
   },
   "evidence": {
     "A3": [
