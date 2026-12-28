@@ -18,9 +18,38 @@ The threshold applies to every component at once. None of the labels needs to be
 $$
   \left\|P_{e_i n}\,\operatorname{smear}(a_j,f_i)\,P_{e_i n}\right\|\le A_f(1+n).
 $$
-The threshold in $i$ may depend on $f$, the label and $n$. The same $A_f$ works for every $n$ at a given label. This bound is a separate physical input. Polynomial growth of the point field alone gives no such step in this argument.
+The threshold in $i$ may depend on $f$, the label and $n$. The same $A_f$ works for every $n$ at a given label. One can supply this bound directly or derive it by the annular argument below. Polynomial growth of the point field alone gives no such step in this argument.
 
 [`square_tensor`](SquareTensor.lean#L46) also accepts a weaker selection condition. For each strictly increasing sequence of dyadic indices one may choose a single ultrafilter containing the tails of the index set. It must work for all the tests and integers for this label. The displayed bound then need only hold on a member of that ultrafilter, which may vary with $f,n$. [`regular_tensor`](RegularTensor.lean#L33) remains available with a direct bound on the two native rows.
+
+### Deriving the two bounds from annular tests
+
+[`ring_tensor`](RingTensor.lean#L40) gives the same conclusion from Ward locality, conjugate vacuum decay and [`FieldRings`](RingTensor.lean#L19) for the original fields. It derives both the fifth-power bound and the equal-cutoff bound. Here are the precise annular hypotheses, including the condition at transfer zero.
+
+Fix a label and let $n=4^p$ with $p$ a nonnegative integer. Use [the orbit](MovingRings.lean#L15) of the original square $e_i^{-5} A_j(e_i n)$ under translations by $x/e_i$. Write $R_i(g,s)$ for its [transfer measurement](../mass_gap_formal_20261227/XuGap/BoostPatch.lean#L31) with symbol $g(k/s)$, suppressing $n$ in the notation. Take the [smooth cutoff](../mass_gap_formal_20261227/XuGap/TransferBand.lean#L18) $L$ equal to one through radius four and zero from radius eight. Set
+$$
+    G(k)=L(k)-L(4k),\qquad
+    D(k)=G(k)\bigg/\sum_{\mu=0}^3 k_\mu^6 .
+$$
+The quotient extends by zero around the origin. Only these three fixed profiles enter the following estimates.
+
+1. [Sharp bounds](RingBounds.lean#L16). One $C\ge0$ works for every $n$. For each fixed scale and $n$ the corresponding bound holds for all sufficiently large $i$.
+$$
+\begin{aligned}
+  \|R_i(G,r^2)\| &\le C(1+n)r &&(0<r\le1),\\
+  \|R_i(D,s)\| &\le C(1+n)s^5 &&(s\ge1).
+\end{aligned}
+$$
+2. [Control at the center](CenterDecay.lean#L20). For each $n$ there is $B_n\ge0$ such that, for all sufficiently large $i$, one has both
+$$
+   \lim_{k\to\infty} R_i(L,4^{-k})=0,\qquad
+   \|R_i(G,4^{-k})\|\le B_n 2^{-3k}\quad(k\ge0).
+$$
+Here the threshold for $i$ works for every $k$. No uniform growth bound on $B_n$ is imposed. The limit is in operator norm at each such $i$.
+
+The low cutoffs telescope and cost at most $(8/7)B_n 2^{-3k}$. At $n=1$ the outer cutoff is already one on the transfer region. [`coarse_origin`](CoarseOrigin.lean#L41) obtains the fifth-power bound using just this case and nesting of the energy bands.
+
+For a fixed test, [six integrations by parts](SixthTest.lean#L15) convert the second sharp bound into an estimate proportional to $C(1+n)/s$ for the tested annulus. The terms at $s=4^k$ are summable. The first sharp bound gives the summable factor $2^{-k}$ in the other direction. For each $n$, choose the inner cutoff by the center estimate and the outer cutoff by transfer support. The [finite sum](RingSum.lean#L16) only intersects finitely many eventual estimates, so the sharp bounds need no common threshold over scales. [Rounding the energy up](CofinalRings.lean#L21) costs a factor at most four in $1+n$. [`ring_orders`](RingTensor.lean#L22) then identifies the original physical smear. Verifying the annular estimates and the disappearance of the central part in the intended theory remains open.
 
 ### From one square to both rows
 
