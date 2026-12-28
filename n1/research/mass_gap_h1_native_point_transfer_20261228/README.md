@@ -4,6 +4,21 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## The rotation chart from spin kinematics
+
+[SpinMeasurementGap](SpinMeasurementGap.lean) supplies the cap lift
+internally. The [measurable difference argument](MeasuredDifferences.lean)
+covers the range of the observation by countably many open sets.
+One preimage has positive Haar measure. On its difference set a
+continuous pairing stays close to its value at the identity.
+
+[Apply this to the spin columns](SpinContinuity.lean) and the inverse
+action on a fixed spinor. This gives continuity of each orbit.
+[PhysicalCap](PhysicalCap.lean) recovers the four real momentum
+coordinates from the dual spin symbol, then uses the existing rotation
+chart for the same action. The measurable spin action, its dual
+identity and the topological group hypotheses remain in force.
+
 ## One fixed charge profile on vacuum words
 
 [WeakChargeGap](WeakChargeGap.lean) uses one fixed time bump and one

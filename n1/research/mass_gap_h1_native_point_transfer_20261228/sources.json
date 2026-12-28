@@ -712,6 +712,14 @@
     "prints": 1,
     "sha256": "c1522a1a786fdaa5615d91794ec9a2214952be0037b34e841589eced2dced7fb"
   },
+  "D4Bridge.MeasuredDifferences": {
+    "imports": [
+      "D4Bridge.PhysicalStress"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/MeasuredDifferences.lean",
+    "prints": 1,
+    "sha256": "dbf669b978a6c97c20c70ec3618c04164343a9a4c2e52bddf028ea4504f15df5"
+  },
   "D4Bridge.MeasuredSplit": {
     "imports": [
       "D4Bridge.RealIndices",
@@ -850,6 +858,16 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PhaseGain.lean",
     "prints": 5,
     "sha256": "56540b35a4695a2faf4b48c22d25ba780de481a99d9627a7e71543d7bd74f33e"
+  },
+  "D4Bridge.PhysicalCap": {
+    "imports": [
+      "D4Bridge.SpinContinuity",
+      "XuGap.RotationChoice",
+      "XuGap.VacuumContinuity"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PhysicalCap.lean",
+    "prints": 3,
+    "sha256": "34f9a3a306f042e3e521b383ad6346b1e99086e335b8a30f059cf0a996b49927"
   },
   "D4Bridge.PhysicalDecay": {
     "imports": [
@@ -1511,6 +1529,23 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SliceMean.lean",
     "prints": 3,
     "sha256": "9bf6622a678928513ff07eb58844f0c5a980776f45d1f86b540b36a172597cd4"
+  },
+  "D4Bridge.SpinContinuity": {
+    "imports": [
+      "D4Bridge.MeasuredDifferences"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SpinContinuity.lean",
+    "prints": 3,
+    "sha256": "c5e19ff174942aa765dd63b42d6aaf8dbb2ca2ae26f0ac2c86121cab72e13e17"
+  },
+  "D4Bridge.SpinMeasurementGap": {
+    "imports": [
+      "D4Bridge.WeakChargeGap",
+      "D4Bridge.PhysicalCap"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SpinMeasurementGap.lean",
+    "prints": 2,
+    "sha256": "c56afda3603d2e402743be966f8c1d62b0d7a12cd838382e617e9dbe7d2759d2"
   },
   "D4Bridge.SpinRows": {
     "imports": [
