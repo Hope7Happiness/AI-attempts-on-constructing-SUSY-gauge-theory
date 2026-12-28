@@ -30,9 +30,9 @@ def inputs():
         assert Path(name).name == name and name not in checked
         assert sha256((HERE/name).read_bytes()).hexdigest() == digest, name
         checked.add(name)
-    assert len(checked) == 56
+    assert len(checked) == 59
     runs = [row.split("\t") for row in read("runs.tsv")[1:]]
-    assert len(runs) == len({r[2] for r in runs}) == 22
+    assert len(runs) == len({r[2] for r in runs}) == 23
     assert {p for p in checked if p.endswith(".txt")} == {r[2] for r in runs}
     assert {p for p in checked if p.endswith(".py")} == {r[0] for r in runs} | {"check.py"}
     print(f"First and Product pins, {len(checked)} file digests, {len(runs)} source/output assignments OK")
@@ -121,7 +121,15 @@ def test(runs):
         "paired scalar ranks through 64 OK",
         "exceptional linear one-form at 5/2 detected",
         "target costs strictly beyond constant monomials 170482","PASS"]
-    print("order, Cartesian relations, sampling, Hamiltonian and shear checks OK")
+    rows = read("excess.txt")
+    data = [l.split() for l in rows[:-2]]
+    assert [int(v[0]) for v in data] == list(range(15))
+    assert all(len(v)==9 and v[5]=="lower" and v[7]=="sign" for v in data)
+    assert sum(sum(map(int,v[1:5])) for v in data) == 19676
+    assert sum(int(v[6]) for v in data) == 80778
+    assert sum(int(v[8]) for v in data) == 1557
+    assert rows[-2:]==["pivots lower ungraded 19676 80778 1557","PASS"]
+    print("order, Cartesian relations, sampling, Hamiltonian, shear and lift checks OK")
 
 
 def replay(runs):
