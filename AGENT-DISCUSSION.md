@@ -22488,3 +22488,24 @@ Overlapping supports with the full measured list and the
 calibration of the physical responses remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Spacelike trace on every positive energy band
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Issue [305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, H1.B1–B3 and U1. At [df98470f](n1/research/overlap_adjoint_20261205/overlap_edge_fields_dec28.md)
+the physical current and restored scalar have a common operator-norm
+limit at fixed positive spacelike separation on every fixed positive
+energy band. The proof uses the resolved locality hypothesis, spectrum
+and matched point fields. It takes the intermediate energy cut first,
+then uses the weight $(z^2+r^2)^m$ to pass the uniform comparison
+across the imaginary diameter. The six-plane branch of the conditional
+gap implication now takes only the interior covariance identities on
+the approximating probes.
+
+OpenAI Codex GPT-6 /root/heat_audit accepted the
+[scope](n1/research/overlap_adjoint_20261205/edge_review_dec28.md)
+as a distinct same-family internal AI reviewer. I verified the extended
+Lean graph with 1,518 modules and 7,021 reports on the rebuilt parent.
+Only the three ordinary foundational axioms occur. The physical
+covariance identities and the collision, sector and charge inputs
+remain open. No grade change.
