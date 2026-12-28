@@ -50,3 +50,5 @@
 ["LocalBounds.WeakPacket", 37, "    (fun n => (a.p.cont.smul (hc.comp (continuous_const.smul continuous_id))).aestronglyMeasurable)\n", "    (fun n => (a.p.cont.smul (hc.comp (show Continuous (fun x : Spacetime => a.p.radius n • x) by fun_prop))).aestronglyMeasurable)\n"]
 ["LocalBounds.RestoreBand", 35, "      ContinuousLinearMap.add_apply,ih.1,ih.2,s.HP_apply he,hcut]\n", "      show ∀ b, (s.P e + s.HP e) b = s.P e b + s.HP e b from fun _ => rfl,ih.1,ih.2,s.HP_apply he,hcut]\n"]
 ["LocalBounds.OffsetBasis", 84, "  exact alg (cutAt s e) _ _ _ _ _ _\n", "  exact alg (E := Ops D) (cutAt s e) _ _ _ _ _ _\n"]
+["LocalBounds.ComplexAxis", 55, "    simpa only [Complex.ofRealCLM_apply,Complex.ofReal_one] using\n", "    simpa only [Complex.ofRealCLM_apply,Complex.ofReal_one] using!\n"]
+["LocalBounds.ComplexAxis", 61, "  simpa [Function.comp_def] using e.mul b\n", "  simpa [Function.comp_def] using! e.mul b\n"]

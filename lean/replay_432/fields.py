@@ -24,10 +24,10 @@ import time
 
 HERE = Path(__file__).resolve().parent
 FIELDS = HERE.parents[1] / "n1/research/mass_gap_formal_20261227/PhysicalFields"
-RAW = "6e8d72d4a004ed885cf75c47c980156d046b83986bfb391d0e6064933c74f645"
-SUPPLEMENT = "287f29e82c304b7a0bb610f6428e6c8e6765e421c25a1a977269b1df6d57fc00"
-PUBLIC = "f2d8fde8ffa1e8de55b721476a03fbe0b739243438e500e3ec482c57e810b0bc"
-EXTENDED = "6c8c41135ac710694943d34e16e6649d35cde23e3b321acf5df578f97b838d91"
+RAW = "cabd868c6db29e9dd21fd699ef16362ff08463c9e56b409ea675a106d3f20dcf"
+SUPPLEMENT = "95dc6e3cba3c7db30eddf7e6a20e6ce164397bbd1961cc10b77121fd991bff7e"
+PUBLIC = "36ad7034a9cc91ed9a03889de723c5fe95c45e24f3e5c51a4d7ab19c725c9623"
+EXTENDED = "9230b1866cf6687907032cd50dc2afa74b782d3c4c82ca4ac205207cddef85e9"
 PINS = {
     HERE / "Audit.in": "df3ce7d962ca8a8c2d44933f776012e6a925636958c5518f69920f62b706c136",
     HERE / "Audit419.in": "41de99f9ee13520b14f2f004551233a62764919af33aea6bfa82ef6d12142882",
@@ -36,7 +36,7 @@ PINS = {
     HERE / "region_client.py": "1c2f60280c449468b86406f9b3c2a78fd21ac6fbd320a1bcc98efda733d653cf",
     HERE / "regions.py": "7e110cfe95be7cb7fe2e07b63ffb96713eccf3f62ed2dc0f78cfc793babec7b9",
     HERE / "replay.py": "a0311b3e8aa1c2c28ac08659eef8e07cec4c4dafce00b5d228ec58dc17495d2a",
-    FIELDS / "verify_fields.py": "98356034a5382d27751a630d1a185d81b2873134af273ba15c88f59bd4c55c0d",
+    FIELDS / "verify_fields.py": "9e7d8de8398989b701b12e8b2600c6344ddcd5721f660fcceb3a7b17bba73290",
 }
 
 
@@ -72,7 +72,7 @@ def field_parent(base, client, info, banner, mode):
         require(sorted(row["reports"]) == prior[k]["names"], k)
         require(all(public[n] == ax for n, ax in row["reports"].items()), k)
         old[k] = row["olean"]
-    require(len(adapted) == 430 and old.keys() == prior.keys(), "incomplete parent")
+    require(len(adapted) == 447 and old.keys() == prior.keys(), "incomplete parent")
     del old["AllPhysicalFields"]
     require(all(prior[k] == info[k] for k in old), "retained module changed")
     return old, public
@@ -86,7 +86,7 @@ def modifications(mode, allowed, supplement):
         pin = "b6a7a1118e191b41db7c7b2926d7b1a29ba686d88b5e304051ded2bccde88f5d"
     else:
         file = HERE / "field_edits.jsonl"
-        pin = "284aff8ba23b80c8a40e80c58a3542136ff3919a4d74dc8c81a11f5701a2385e"
+        pin = "5be085414f6cbc42d483acba7fd36bb1bd5c399e93a8ae6255ffc2b0a8642c2d"
     require(sha(file) == pin, "compatibility changes")
     edits = {}
     for k, n, before, after in map(json.loads, file.read_text().splitlines()):
@@ -115,12 +115,12 @@ def run(args):
     base = args.base.resolve()
     if args.supplement:
         old, public = field_parent(base, client, info, banner, args.mode)
-        count, extra, target = 787, 116, 4715
+        count, extra, target = 804, 116, 4790
         parent, exported, parent_names = RAW, EXTENDED, PUBLIC
     else:
         old, public = client["read_base"](base, args.mode, banner)
         del old["AllBounds"]
-        count, extra, target = 358, 430, 4076
+        count, extra, target = 358, 447, 4151
         parent, exported, parent_names = client["INPUTS"][args.mode], PUBLIC, client["PUBLIC"]
     require(old.keys() <= info.keys() and len(old) == count, "parent modules")
     require({n for k in old for n in info[k]["names"]} == public.keys(), "parent names")
@@ -207,7 +207,7 @@ def run(args):
                 print(json.dumps(row, sort_keys=True), file=fd, flush=True)
                 print(len(done), k, row["seconds"], flush=True)
     require(not pending and not errors, (errors, sorted(pending)))
-    require(len(public) == target and "XuGap.Compose.gap_from_matrix_elements" in public, "missing public names")
+    require(len(public) == target and "XuGap.Compose.gap_from_compact_reference" in public, "missing public names")
     write(out / "public.json", public)
     require(sha(out / "public.json") == exported, "public declarations and their axiom sets")
     if args.mode == "419":
