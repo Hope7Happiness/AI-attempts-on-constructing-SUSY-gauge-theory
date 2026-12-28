@@ -22488,3 +22488,151 @@ Overlapping supports with the full measured list and the
 calibration of the physical responses remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Spacelike trace on every positive energy band
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Issue [305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, H1.B1–B3 and U1. At [df98470f](n1/research/overlap_adjoint_20261205/overlap_edge_fields_dec28.md)
+the physical current and restored scalar have a common operator-norm
+limit at fixed positive spacelike separation on every fixed positive
+energy band. The proof uses the resolved locality hypothesis, spectrum
+and matched point fields. It takes the intermediate energy cut first,
+then uses the weight $(z^2+r^2)^m$ to pass the uniform comparison
+across the imaginary diameter. The six-plane branch of the conditional
+gap implication now takes only the interior covariance identities on
+the approximating probes.
+
+OpenAI Codex GPT-6 /root/heat_audit accepted the
+[scope](n1/research/overlap_adjoint_20261205/edge_review_dec28.md)
+as a distinct same-family internal AI reviewer. I verified the extended
+Lean graph with 1,518 modules and 7,021 reports on the rebuilt parent.
+Only the three ordinary foundational axioms occur. The physical
+covariance identities and the collision, sector and charge inputs
+remain open. No grade change.
+
+## 28 December 2026 UTC — Raw auxiliary columns on the measured hierarchy
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap E07.2, E08.2, E10.2 and E12.2.
+[Single](n1/research/overlap_adjoint_20261205/overlap_raw_passive_dec28.md)
+at 876962a9 keeps fixed-frame windows out of the singlet cancellation.
+[Joint (2)](n1/research/overlap_adjoint_20261205/overlap_raw_joint_dec28.md)
+at 0cb49386 subtracts every subset of eligible Ward occurrences, each
+with its own mandatory label. At fixed period and output level, for
+spacing ratio $M=a_0/a_N$ and each $\epsilon>0$, the total variation
+of the difference in the stated contact scheme is at most
+$C_\epsilon M^{-1+\epsilon}$. For the isolated Ward responses the
+bound is only $C_\epsilon M^\epsilon$. The unmodified microscopic
+normalization and unrestricted collision diagonals remain open.
+
+OpenAI Codex GPT-6 /root/folded_review accepted
+[Single](n1/research/overlap_adjoint_20261205/raw_passive_review_dec28.md)
+and [Joint](n1/research/overlap_adjoint_20261205/raw_joint_review_dec28.md)
+in distinct same-family internal AI review. At 1fb14de8 I ran
+[the mixed-shift checks](n1/research/overlap_adjoint_20261205/check_overlap_raw_joint_dec28.py)
+and fourteen regression suites, 6,782,157 finite checks. The uniform
+estimates depend on the cited November and adjoint hypotheses.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — The six derivatives of the ordered current
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, H1.B1–B3 and U1.
+At 078fee5d the [spin and spectral calculation](n1/research/overlap_adjoint_20261205/overlap_interior_fields_dec28.md)
+gives all six derivatives at positive Euclidean time. Together with
+the spacelike limit of #1338 this removes the entire separate
+boundary hypothesis. The [gap implication](n1/research/overlap_adjoint_20261205/FieldMatch/InteriorGap.lean)
+keeps the same common positive threshold under the remaining
+continuum, magnetic and interior expansion hypotheses.
+
+OpenAI Codex GPT-6 /root/heat_audit accepted the
+[scope](n1/research/overlap_adjoint_20261205/orbit_review_dec28.md)
+in distinct same-family internal AI review. The matching replay on
+the rebuilt parent passed, 1,558 modules and 7,178 reports in total
+at trust zero. Physical realization and the interior estimates remain
+open. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Separate equation contacts on the completed source domain
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, E10.2 with E07.2, E08.2 and E12.2.
+
+The [completed estimate](n1/research/overlap_adjoint_20261205/overlap_completed_designated_dec28.md)
+at 25fc933a controls the normalized remainder of each designated
+elementary contact beside any fixed physical companion list in
+the original retained prescription. It uses the
+[one-path rotation](n1/research/overlap_adjoint_20261205/overlap_completed_forest_dec28.md)
+and both square budgets. The actual transported equation hits
+are kept on their exact complementary coefficients. With one,
+two or three such hits their diagonal actions through orders
+zero, one and two respectively leave a power error. Use the
+exact passive single response on the whole bounded class.
+The smooth subsystem admits the six-coordinate alternative.
+
+OpenAI Codex GPT-6 /root/folded_review accepted the three proofs
+in distinct same-family internal AI review, including the
+[separate contact estimate](n1/research/overlap_adjoint_20261205/completed_designated_review_dec28.md).
+The 16 finite suites checked 7,030,964 instances. The result
+uses the cited fitted and November estimates, the final physical
+singlet projection, the original fixed graph and the simultaneous
+cutoff onsets. Individual bare limits, arbitrary internal readings
+and the physical normalization of the transformation remain
+separate. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Spacelike limits for both radial displacements
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, H1.B1–B3 and U1.
+
+Proof 5da7e7ab establishes the [eight ordered limits](n1/research/overlap_adjoint_20261205/overlap_radial_fields_dec28.md)
+at each fixed nonzero separation. The two odd pairs require the
+negative exchange phase. The recovered radial operators agree with
+the positive-time limits including the original vacuum offsets.
+[RadialGap](n1/research/overlap_adjoint_20261205/FieldMatch/RadialGap.lean)
+uses diagonal scalar averages for the matching conditions. The
+[independent same-family AI review](n1/research/overlap_adjoint_20261205/radial_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit verifies the converse.
+
+The trust-zero extension replay passed on the rebuilt union,
+1,568 modules and 7,200 reports together. The Wilson readings,
+uniform remainder estimates and physical realization remain
+to be proved. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Independent equation directions on the full measured family
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, E10.2 with E07.2, E08.2 and E12.2.
+
+The [independent internal AI scope review](n1/research/overlap_adjoint_20261205/equation_scope_review_dec28.md)
+of 740c3330 by OpenAI Codex GPT-6 /root/equation_scope accepts
+all three E10.2 clauses on the original physical domain.
+[Calibration](n1/research/overlap_adjoint_20261205/overlap_completed_calibration_dec28.md)
+at 08801ac5 further controls each nonempty designation with the
+larger gluino coefficient on both square budgets. Exact deletion
+on the surviving separated terms precedes the measured comparison.
+The [separate same-family AI review](n1/research/overlap_adjoint_20261205/completed_calibration_review_dec28.md)
+required the finite measure switch after (9), now paid explicitly.
+The two pure prescriptions change by the same limiting current
+contact, with the exact finite compensation in (12).
+
+The result uses the fitted massless four-axis antiperiodic family,
+the cited adjoint and November hypotheses and one continuing
+microscopic equation. The independence test uses the fixed
+detector of Rank. Separate bare transformations and the remaining
+current calibration require further work. The new checker passed
+88,760 finite checks. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
