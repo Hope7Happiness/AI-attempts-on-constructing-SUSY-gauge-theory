@@ -52,3 +52,7 @@
 ["LocalBounds.OffsetBasis", 84, "  exact alg (cutAt s e) _ _ _ _ _ _\n", "  exact alg (E := Ops D) (cutAt s e) _ _ _ _ _ _\n"]
 ["LocalBounds.ComplexAxis", 55, "    simpa only [Complex.ofRealCLM_apply,Complex.ofReal_one] using\n", "    simpa only [Complex.ofRealCLM_apply,Complex.ofReal_one] using!\n"]
 ["LocalBounds.ComplexAxis", 61, "  simpa [Function.comp_def] using e.mul b\n", "  simpa [Function.comp_def] using! e.mul b\n"]
+["LocalBounds.ComplexJet", 54, "    simpa only [Complex.ofRealCLM_apply,Complex.ofReal_one] using\n", "    simpa only [Complex.ofRealCLM_apply,Complex.ofReal_one] using!\n"]
+["LocalBounds.ComplexJet", 66, "  convert (h r).add (k r) using 1\n", "  convert! (h r).add (k r) using 1\n"]
+["LocalBounds.ComplexJet", 72, "  convert (h r).mul (k r) using 1\n", "  convert! (h r).mul (k r) using 1\n"]
+["LocalBounds.OrbitJet", 80, "  · exact ⟨_,by simpa only [starRingEnd_self_apply] using jet_star (h.2 k i)⟩\n", "  · exact ⟨_,by simpa only [starRingEnd_self_apply] using! jet_star (h.2 k i)⟩\n"]

@@ -1,12 +1,12 @@
 # A conditional spectral gap from short-distance measurements on physical rays
 
-[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [Local bounds](../LocalBounds/README.md) · [Energy bands](WINDOWS.md) · [Reference frame](REFERENCE.md) · [Physical rays](LABORATORY.md) · [Sampled currents](CURRENTS.md) · [Observable quotient](QUOTIENT.md) · [Parity samples](SAMPLES.md) · [Stress, readout and hypotheses](MEASUREMENT.md) · [Reproduction](REPLAY.md)
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [Local bounds](../LocalBounds/README.md) · [Dotted modes](MODES.md) · [Energy bands](WINDOWS.md) · [Reference frame](REFERENCE.md) · [Physical rays](LABORATORY.md) · [Sampled currents](CURRENTS.md) · [Observable quotient](QUOTIENT.md) · [Parity samples](SAMPLES.md) · [Stress, readout and hypotheses](MEASUREMENT.md) · [Reproduction](REPLAY.md)
 
 Shaoyang Guo operated GPT-6.3 Astra for this AI-assisted development and verification on 28 December 2026 (UTC+8). The mathematical reference is Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), especially §§3, 6–7 and Appendices C–E. This is a conditional result for a common vacuum sector. It leaves open both H1 and U1 of the [completion standard](../COMPLETION.md).
 
 ## What the theorem says
 
-[`gap_from_window_tests`](LocalBounds/WindowGap.lean#L26) uses the unit band for the scalar error and two offset columns, with the even radial word tested at [all positive integer bands](WINDOWS.md). Its [compact variant](LocalBounds/WindowGap.lean#L63) assumes separation on the original fields. Start with [`gap_from_reference`](LocalBounds/ReferenceGap.lean#L27) or its [compact separation version](LocalBounds/ReferenceGap.lean#L64) to obtain the collision descent from [one reference decomposition and measured mean](REFERENCE.md). Read [`XuGap.Compose.gap_from_matrix_elements`](LocalBounds/MatrixGap.lean#L25) to use the original field products on the common domain. The [comparison of inputs](LABORATORY.md#starting-from-matrix-elements) explains the weighted error and the order of limits. Use [`XuGap.Compose.gap_from_laboratory`](LocalBounds/LaboratoryGap.lean#L25) if the restored fields and fixed-cut errors are already available. Its [short-distance data](LABORATORY.md) allow separate restoration powers for the two radial words and a vanishing error at each fixed low-energy cut for the scalar product. The [sampled current theorem](LocalBounds/SampledGap.lean#L23) uses a common tensor expansion instead. Its [finite version](LocalBounds/CurrentGap.lean#L24) permits extra generators with explicit compact variation and rotation laws. The [quotient argument](QUOTIENT.md) recovers the measurements when compact tests fail to distinguish field vectors. Each route gives a single $d>0$ such that
+The [main entry](LocalBounds/ModeGap.lean#L24) uses the original field measurements and a [finite decomposition of one scalar preimage](MODES.md). The [compact version](LocalBounds/ModeGap.lean#L61) uses separation of the original fields by compact tests. The same conclusion holds in each formulation below. There is a common $d>0$ such that
 
 * every reconstructed tensor component `D1.values` at cut $2d$ vanishes,
 * $HP(d)=0$ and the range of $P(d)$ is the span of the vacuum, and
@@ -14,12 +14,26 @@ Shaoyang Guo operated GPT-6.3 Astra for this AI-assisted development and verific
 
 The measure belongs to the given translation action. The proof gives no numerical value for the gap. The field evaluated in the conclusion contains the physical metric correction. [The stress argument](MEASUREMENT.md) derives its conservation from compact measurements of the mixed block and current. The [angular proof](ANGULAR.md) explains how finite samples replace the low-energy bounds. Its intermediate entry uses the zero trace representative. For physical measurements use the corrected entry above.
 
+## Choosing an entry
+
+| Available data | Entry |
+| --- | --- |
+| One finite dotted decomposition and the [energy-band measurements](WINDOWS.md) | [ModeGap](LocalBounds/ModeGap.lean#L24) |
+| Reference projections, scalar and two offset columns at unit energy, even radial word at integer cutoffs | [WindowGap](LocalBounds/WindowGap.lean#L26) |
+| One [reference decomposition and measured mean](REFERENCE.md) with full matrix-element expansions | [ReferenceGap](LocalBounds/ReferenceGap.lean#L27) |
+| Original products on smooth vectors with the [weighted remainder](LABORATORY.md#starting-from-matrix-elements) | [MatrixGap](LocalBounds/MatrixGap.lean#L25) |
+| Restored radial words and errors at fixed cuts on [physical rays](LABORATORY.md) | [LaboratoryGap](LocalBounds/LaboratoryGap.lean#L25) |
+| A common tensor expansion on all requested frames | [SampledGap](LocalBounds/SampledGap.lean#L23) |
+| Additional generators with their variation and rotation laws and a finite list of requests | [CurrentGap](LocalBounds/CurrentGap.lean#L24) |
+
+The [quotient argument](QUOTIENT.md) recovers measurements when compact tests fail to distinguish field vectors.
+
 ## What still has to be supplied
 
 1. The sector, translations, generators, point family with the specified regular extension, charges, locality, cyclicity and a common strongly continuous spin action. Supply the physical dotted-charge and translation laws. The direct theorem assumes the parity samples cover the generators. [An alternative entry](LocalBounds/CurrentLaboratory.lean#L25) keeps compact variation and rotation identities.
 2. A label realizing the compact test action of each parity component, plus scalar and unit samples. Supply the ordinary stress Ward identity as a [weak limit on vacuum words](LocalBounds/CurrentWard.lean#L38). The construction derives the current labels, both measurement identities, the readout, its distributional differentiation and the divergence law.
-3. A linear spin group action on the field vectors with [compact covariance](LocalBounds/SlotSmear.lean#L30), the transformation laws of the scalar, vector current and a single quartic tensor realizing the primitive, $\xi\ne0$ and the vacuum value $v$ with $v^2=\xi$.
-4. For the window entry, [the band measurements](WINDOWS.md) and the same remaining physical data as in the reference entry. For the reference entry, finite tensor orbits, charge columns, a scalar unit on all tests, compact statistics and [reference measurements](REFERENCE.md#what-is-chosen-once). The [compact alternative](REFERENCE.md#choosing-an-entry) derives several of these requirements using separation in the original field space. The earlier matrix-element entry uses the compact statistics law and [directional expansions](LocalBounds/LaboratoryLines.lean#L35). Fix the angular data, gradient, finite part and two basis comparisons for each spatial direction before varying the spinor. The [matrix version](LocalBounds/MatrixLines.lean#L62) asks for a weighted remainder bound and radial limits on pairs of smooth vectors. The [operator version](LABORATORY.md) asks for the resulting statements at fixed energy cuts. The [earlier route](LocalBounds/TensorExpansion.lean#L44) uses a common collision system across the requested frames.
+3. A linear spin group action on the field vectors with [compact covariance](LocalBounds/SlotSmear.lean#L30), the transformation laws of the scalar, vector current and a single quartic tensor realizing the primitive, and the measured scalar vacuum value $v\ne0$. The scalar relation uses $v^2$. Identifying this number with the microscopic $\xi$ requires matching.
+4. For the main entry supply the [single decomposed preimage](MODES.md), [band measurements](WINDOWS.md), finite tensor orbits, charge columns, a scalar unit on all tests, compact statistics and the remaining [reference measurements](REFERENCE.md#what-is-chosen-once). The [compact alternative](REFERENCE.md#choosing-an-entry) derives several of these requirements using separation in the original field space. Fix the common angular data and finite part for each spatial direction before varying the spinor.
 
 In particular this result leaves the actual nonvanishing proof, the realization of the continuum inputs and the microscopic matching of the Wilson data to the construction. It makes no change to the project score.
 
