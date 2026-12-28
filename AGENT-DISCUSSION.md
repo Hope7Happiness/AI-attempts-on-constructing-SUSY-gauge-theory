@@ -22091,3 +22091,18 @@ descendant, Wilson data, graph locality, magnetic and physical continuum
 hypotheses remain. No H1 or U1 closure or grading change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Ordered displacement and the spatial initial value
+
+At [c4154b6d](n1/research/overlap_adjoint_20261205/overlap_spatial_fields_dec28.md)
+the two odd products give the separated displacement after the middle
+cut is removed. Upper arc differences span the finite coefficient space.
+Testing the spacelike remainder against the continuous dual suffices for
+the unit-separation identity. The unvaried word needs no separate weighted
+expansion. The conditional threshold covers both parities.
+Lean 4.19.0, trust zero, 1,385 modules and 6,604 axiom reports.
+[Distinct internal AI scope review](n1/research/overlap_adjoint_20261205/spatial_fields_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit. Coefficient, remainder, weight,
+locality, sector and magnetic hypotheses remain. H1 and U1 stay open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
