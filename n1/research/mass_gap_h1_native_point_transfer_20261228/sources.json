@@ -528,6 +528,14 @@
     "prints": 2,
     "sha256": "848f14a8c4f390ea2493fa99123bdb079dbd9323a88b30018d0cd468738752bf"
   },
+  "D4Bridge.CurlPartners": {
+    "imports": [
+      "D4Bridge.TwoScaleFlux"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/CurlPartners.lean",
+    "prints": 4,
+    "sha256": "6b195b83d46001360529f803b83869013a4783d90954ec012c56ab72e186837f"
+  },
   "D4Bridge.CurrentBalance": {
     "imports": [
       "D4Bridge.CurrentColumns"
@@ -998,6 +1006,14 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FluxExact.lean",
     "prints": 1,
     "sha256": "5d2a04abe06cc1245f6f73aef8afa3100f712881d4da26345234ffb0fe4f163a"
+  },
+  "D4Bridge.FluxPartners": {
+    "imports": [
+      "D4Bridge.TwoScaleFlux"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FluxPartners.lean",
+    "prints": 8,
+    "sha256": "7eec53e7734a37a393b98dc494a684b9c8835a5640f10faa0d91527c186bcf5c"
   },
   "D4Bridge.FluxParts": {
     "imports": [
@@ -1526,6 +1542,100 @@
     "prints": 2,
     "sha256": "8f16d79517d9bfe8c4ac56c54a3cb01a89350a861176e362e6ed2a9fe9e76715"
   },
+  "D4Bridge.PartnerEstimate": {
+    "imports": [
+      "D4Bridge.PartnerTest"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PartnerEstimate.lean",
+    "prints": 1,
+    "sha256": "271dacd00b2a84a24b8aee405655b1bc98bc5d101c377dffee1cae939a2ed94f"
+  },
+  "D4Bridge.PartnerFlux": {
+    "imports": [
+      "D4Bridge.FluxPartners",
+      "D4Bridge.CurlPartners"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PartnerFlux.lean",
+    "prints": 5,
+    "sha256": "6baf1f75dff3660f0388b32d6f478665993c94a780c2990b704ee2a42d6945a9"
+  },
+  "D4Bridge.PartnerGap": {
+    "imports": [
+      "D4Bridge.AnnularGap",
+      "D4Bridge.PhysicalAnnulus"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PartnerGap.lean",
+    "prints": 1,
+    "sha256": "ca87cd2e4fe8ccdb685c8d36c5adc5d769eecf0b9f710f8649a8afc20995527a"
+  },
+  "D4Bridge.PartnerGerms": {
+    "imports": [
+      "D4Bridge.PartnerIdentity",
+      "D4Bridge.AnnularMeasurement"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PartnerGerms.lean",
+    "prints": 6,
+    "sha256": "c67c6752865d74bf03777fb4c57009f4aeadf99ee7f9c86b677a00365e65e037"
+  },
+  "D4Bridge.PartnerIdentity": {
+    "imports": [
+      "D4Bridge.PartnerRows",
+      "D4Bridge.PartnerTurns"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PartnerIdentity.lean",
+    "prints": 2,
+    "sha256": "4569fc078d4aea0f476dcab7ea1df2594fb1d93eb50cfaee9a65ea23e273716d"
+  },
+  "D4Bridge.PartnerParts": {
+    "imports": [
+      "D4Bridge.PartnerGerms"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PartnerParts.lean",
+    "prints": 4,
+    "sha256": "c2fcda2671fbd350ec8edfd06e0566b6d3196ac3aaef7c8974466acb795ff9d8"
+  },
+  "D4Bridge.PartnerReduction": {
+    "imports": [
+      "D4Bridge.PartnerEstimate",
+      "D4Bridge.PartnerSites"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PartnerReduction.lean",
+    "prints": 2,
+    "sha256": "79adac10ee40703ec81847807fd8df5d631adc50f31ab38acb520261d1c81506"
+  },
+  "D4Bridge.PartnerRows": {
+    "imports": [
+      "D4Bridge.PartnerFlux"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PartnerRows.lean",
+    "prints": 1,
+    "sha256": "1c41f0b9ad8101db6b81f57fae1fd6cac9c8f53cc473f8776a23554b89994847"
+  },
+  "D4Bridge.PartnerSites": {
+    "imports": [
+      "D4Bridge.PartnerTest",
+      "D4Bridge.AnnularReduction"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PartnerSites.lean",
+    "prints": 3,
+    "sha256": "e276ffed55fe5996499fb2eb37d95e4323e89b6d43704288860316abcf11cd86"
+  },
+  "D4Bridge.PartnerTest": {
+    "imports": [
+      "D4Bridge.PartnerParts"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PartnerTest.lean",
+    "prints": 2,
+    "sha256": "fa7567eb672e1685b04e9eea0930e4e39a769108fca6730b70f6161fb6d5cf22"
+  },
+  "D4Bridge.PartnerTurns": {
+    "imports": [
+      "D4Bridge.PartnerFlux"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PartnerTurns.lean",
+    "prints": 1,
+    "sha256": "85b78262a8bf74ed68be11ec11fde186fde2f915e7c49d93ad586773cf499ef7"
+  },
   "D4Bridge.PhaseGain": {
     "imports": [
       "D4Bridge.WavedTest"
@@ -1533,6 +1643,15 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PhaseGain.lean",
     "prints": 5,
     "sha256": "56540b35a4695a2faf4b48c22d25ba780de481a99d9627a7e71543d7bd74f33e"
+  },
+  "D4Bridge.PhysicalAnnulus": {
+    "imports": [
+      "D4Bridge.PhysicalRotationFlux",
+      "D4Bridge.PartnerReduction"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PhysicalAnnulus.lean",
+    "prints": 2,
+    "sha256": "67a28db315c9841843b76804ff42a0378f36e644b98a6b9b2618cfce83367c31"
   },
   "D4Bridge.PhysicalCap": {
     "imports": [
@@ -1587,6 +1706,14 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PhysicalRead.lean",
     "prints": 2,
     "sha256": "896c0b8d4ef60372576e1bca2127cb4580d98966b72e5f44a0c078473dea3fc4"
+  },
+  "D4Bridge.PhysicalRotationFlux": {
+    "imports": [
+      "D4Bridge.SpinNormalization"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PhysicalRotationFlux.lean",
+    "prints": 4,
+    "sha256": "6d755c6eee313c29f4ae9b048bbcf200aa3e5c400aa05ca90448d6f5cb18c37d"
   },
   "D4Bridge.PhysicalSquares": {
     "imports": [
@@ -2554,6 +2681,15 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SpinMeasurementGap.lean",
     "prints": 2,
     "sha256": "c56afda3603d2e402743be966f8c1d62b0d7a12cd838382e617e9dbe7d2759d2"
+  },
+  "D4Bridge.SpinNormalization": {
+    "imports": [
+      "D4Bridge.CurrentStress",
+      "D4Bridge.PartnerFlux"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SpinNormalization.lean",
+    "prints": 6,
+    "sha256": "6c0aaa6c1cb83e63d37dd81c8c8b3539df4efa758f8d2fd06dfc33c4d676c582"
   },
   "D4Bridge.SpinPivot": {
     "imports": [
