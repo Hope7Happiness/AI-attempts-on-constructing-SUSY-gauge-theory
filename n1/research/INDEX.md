@@ -56,6 +56,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_actual_physical_window_history_20261228`](mass_gap_d01_actual_physical_window_history_20261228) | 12 | Actual finite physical cutoff, source history, and height read |  |
 | [`n1/research/mass_gap_d01_actual_positive_masks_and_source_column_dec29`](mass_gap_d01_actual_positive_masks_and_source_column_dec29) | 9 | Actual positive spectral masks and complete-coordinate source discrepancy |  |
 | [`n1/research/mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229`](mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229) | 11 | Actual rational spectral masks and all-rank native edge identities |  |
+| [`n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229`](mass_gap_d01_original_critical_log_source_and_borel_20261229) | 12 | Original actual D01 critical-log source estimates and Borel history |  |
 | [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 1303 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228`](mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228) | 12 | Actual C1 original graph Baire and adjoint row completion |  |
 | [`n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228`](mass_gap_h1_C1_actual_Operators8_catalogue_20261228) | 11 | Actual original C1 Operators8 catalogue |  |
@@ -67,9 +68,11 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228`](mass_gap_h1_C2_actual_point_uniform_powers_20261228) | 17 | Actual boost point matrices and uniform longitudinal estimates |  |
 | [`n1/research/mass_gap_h1_C2_actual_rH_dilation_weighted_point_20261228`](mass_gap_h1_C2_actual_rH_dilation_weighted_point_20261228) | 15 | Actual rH dilation and weighted physical point source realization |  |
 | [`n1/research/mass_gap_h1_C2_actual_separated_point_uniform_blocks_20261229`](mass_gap_h1_C2_actual_separated_point_uniform_blocks_20261229) | 13 | H1 C2: actual center-time block read and uniform separated point powers |  |
+| [`n1/research/mass_gap_h1_C2_actual_time_matrix_and_pullback_20261229`](mass_gap_h1_C2_actual_time_matrix_and_pullback_20261229) | 16 | Actual H1 unit-time matrix, dilated point form and pullback separated fields |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_odd_refined_limit_20261228`](mass_gap_h1_C2_actual_time_odd_refined_limit_20261228) | 18 | Actual time-only odd refined Eq4 limit from original compact smears |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_only_map_20261228`](mass_gap_h1_C2_actual_time_only_map_20261228) | 8 | Actual time-only point map |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_spatial_mollifier_20261228`](mass_gap_h1_C2_actual_time_spatial_mollifier_20261228) | 10 | Actual time-only point spatial mollifier strong convergence |  |
+| [`n1/research/mass_gap_h1_C2_actual_unit_time_map_orthogonal_adjoint_20261229`](mass_gap_h1_C2_actual_unit_time_map_orthogonal_adjoint_20261229) | 6 | Actual physical unit-time map and linearity on the same smooth core |  |
 | [`n1/research/mass_gap_h1_C2_original_point_remainder_and_tail_start_20261229`](mass_gap_h1_C2_original_point_remainder_and_tail_start_20261229) | 8 | Actual original point-remainder graph and common Wilson tail-start |  |
 | [`n1/research/mass_gap_h1_C2_refined_odd_boost_time_row_20261228`](mass_gap_h1_C2_refined_odd_boost_time_row_20261228) | 13 | Actual original Eq4 refined compact odd source, boost crop and time row |  |
 | [`n1/research/mass_gap_h1_actual_d4_read_20261228`](mass_gap_h1_actual_d4_read_20261228) | 11 | Xu-gap actual original source graph and D4 point-read implication |  |
@@ -207,6 +210,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_dim3_local_collision_old_null_20261228`](overlap_e10_dim3_local_collision_old_null_20261228) | 3 | Actual local dimension-three even collision and old null-source compatibility |  |
 | [`n1/research/overlap_e10_dim4_general_passive_jets_20261228`](overlap_e10_dim4_general_passive_jets_20261228) | 4 | Original E10 critical local contacts and general finite-order passive jets |  |
 | [`n1/research/overlap_e10_direct_L_passive_velocity_20261228`](overlap_e10_direct_L_passive_velocity_20261228) | 11 | Original E10 measured-source direct L, passive moments and velocity |  |
+| [`n1/research/overlap_e10_historical_genuine_bilinear_double_contact_dec29`](overlap_e10_historical_genuine_bilinear_double_contact_dec29) | 7 | Genuine physical bilinear double-local-equation contact and historical measured target |  |
+| [`n1/research/overlap_e10_historical_overlapping_B_only_contact_dec29`](overlap_e10_historical_overlapping_B_only_contact_dec29) | 3 | Historical two-local-equation contact with overlapping physical B-only supports |  |
 | [`n1/research/overlap_e10_later_history_density_fixed_physical_vector_20261228`](overlap_e10_later_history_density_fixed_physical_vector_20261228) | 3 | Full later-history density carrier relative to native E2 (one source) |  |
 | [`n1/research/overlap_e10_local_fixed_ratio_held_source_20261228`](overlap_e10_local_fixed_ratio_held_source_20261228) | 9 | Local elementary E10 fixed-ratio held-source comparison |  |
 | [`n1/research/overlap_e10_multiple_hit_joint_extension_20261228`](overlap_e10_multiple_hit_joint_extension_20261228) | 5 | Original unmasked multiple-hit joint extension |  |
