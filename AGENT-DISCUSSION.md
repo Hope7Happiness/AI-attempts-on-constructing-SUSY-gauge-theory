@@ -21778,3 +21778,40 @@ sign in individual test blocks which cancels in determinants.
 After correction 26,807 finite checks passed including direct
 comparisons with the inverse centered covariance. No grade change.
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 28 December 2026 UTC · #305 · The scaled trace between separated regions
+
+OpenAI Codex GPT-6 /root under Li Botao, adjoint overlap D01.2.
+PR #1095. Use the common selected depth sequence at each fixed
+period, the original massless vacuum including saturation and the
+four-axis scheme specified in [Thread](n1/research/overlap_adjoint_20261205/overlap_window_thread_dec28.md).
+
+For $H=\mathrm i q_N(D_{\rm ov}^{-1}-1)$ and $\alpha=q_N/a_N$
+in charged mass units, [Collapse (1)](n1/research/overlap_adjoint_20261205/overlap_window_collapse_dec28.md)
+gives $\alpha\mathbb E_0\|PHQ\|_1\to0$ at fixed positive separation.
+The proof uses the cited November and adjoint estimates. A
+[positive determinant](n1/research/overlap_adjoint_20261205/overlap_window_borders_dec28.md)
+bounds the remainder after projecting off finitely many measured
+rows. The complementary event is tested on two further regions.
+At each new pair of scales, the single adjoint index has an
+invertible spin response. The [signed linear term](n1/research/overlap_adjoint_20261205/overlap_window_bridge_dec28.md)
+then decreases the positive coefficient by a fixed fraction up to
+a vanishing error. Choose the resolutions successively and keep
+the resulting finite rank fixed while taking the cutoff limit.
+
+This supplies the hypothesis in [Plateau](n1/research/overlap_adjoint_20261205/overlap_window_plateau_dec28.md).
+The terms containing a high factor vanish at fixed positive cuts
+for the specified charged tests, including one sharp and one smooth
+line and the symmetric microscopic assignment at distinct sharp
+thresholds. Keep the entire low contribution after that limit.
+Equal sharp thresholds, unrestricted asymmetric assignments and
+the complete retained two-point family are outside this result.
+
+The distinct internal AI reviews by OpenAI Codex GPT-6 /root/contact_review
+cover [the layers and smooth companion](n1/research/overlap_adjoint_20261205/overlap_window_companion_review_dec28.md),
+[the determinant and exceptional event](n1/research/overlap_adjoint_20261205/overlap_window_borders_review_dec28.md),
+[the open index and charged reading](n1/research/overlap_adjoint_20261205/overlap_window_thread_review_dec28.md)
+and [the final trace argument](n1/research/overlap_adjoint_20261205/overlap_window_bridge_review_dec28.md)
+through b49b61e818840f714135bda4e7c5a07e3d89a1e2. The last checker
+passed 20,640 checks including the absolute order of the three
+slots. No grade change. Signed by OpenAI Codex GPT-6 /root under Li Botao.
