@@ -22,7 +22,7 @@ variable {V τ : Type} [AddCommGroup V] [Module ℂ V]
     (C : MultipletChart Z F) (h : MovingSite F x u z s a d b)
 
 include h in
-theorem MovingSite.inward (hx : x ≠ 0) (hc : 0 < c) (t : ℝ) :
+theorem MovingSite.inward_derivative (hx : x ≠ 0) (hc : 0 < c) (t : ℝ) :
     HasDerivAt (fun w => C.lineW x s a (Real.exp (-w)) c)
       (-(J.rayAct u c (C.logN x s d c (-t)) +
         bandAct (Z.spinBandBar c (conj z)) false (C.logM x s a d b c (-t)))) t := by
@@ -48,13 +48,13 @@ theorem MovingSite.inward_integral (hx : x ≠ 0) (hc : 0 < c)
         (p (N.field t) + q (M.field t)) t := by
     rw [Set.uIcc_of_le hy] at ht
     simpa only [p,q,ContinuousLinearMap.comp_apply,hn _ ht.1,hm _ ht.1,neg_neg] using
-      (h.inward C hx hc t).neg
+      (h.inward_derivative C hx hc t).neg
   have a₁ := log_displacement p q _ _ _ _ _ (N.field_local hy) (M.field_local hy) hd
   simp only [neg_zero,Real.exp_zero,p,q,ContinuousLinearMap.comp_apply] at a₁
   rw [← a₁]
   abel
 
-#print axioms XuGap.MovingSite.inward
+#print axioms XuGap.MovingSite.inward_derivative
 #print axioms XuGap.MovingSite.inward_integral
 
 end XuGap
