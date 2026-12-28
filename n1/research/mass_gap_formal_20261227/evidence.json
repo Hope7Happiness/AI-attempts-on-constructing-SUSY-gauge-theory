@@ -1123,7 +1123,26 @@
     "XuGap.MeanTensor": "61a5a047202a06a82daf6b8a140c7fd0b7ba73f3",
     "XuGap.CommonCollision": "7aafd3ef18ee94a955e10314b9b015fec5bdd062",
     "XuGap.TensorCollisionRay": "5024b6242ddc6a74139563ca9ddcbad9e8902cd3",
-    "XuGap.GapFromCollisionTensors": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
+    "XuGap.GapFromCollisionTensors": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1",
+    "XuGap.KernelTrace": "285166ad0869d269251f19e0d4f87e17e0fa4cca",
+    "XuGap.KernelPairing": "3dc63ea7d217805a57c804e1825b995621e627a8",
+    "XuGap.KernelFloor": "c291e61bbe76d6257f7edbde2c83286d455892a4",
+    "XuGap.CompressedPair": "4b693605758925f1f8b02f1d793523dddca9c0d2",
+    "XuGap.KernelProfile": "23f8b0026f32aabbaa41f6f9f7d40a619070bfba",
+    "XuGap.KernelSection": "4ce0e29134bdd3264408e01c2852ef7d2f54a26b",
+    "XuGap.PairedProfiles": "e480a670f13c747651df37e0b4a399adea1b1143",
+    "XuGap.MagneticScales": "05b6251ec743c867ea15c80122354838489f0024",
+    "XuGap.MagneticPatch": "29c2f6e7325baa40248a565c7e883839fcc84a86",
+    "XuGap.MagneticLimit": "e88b99c98949cd161f9dd73c648112c01e069267",
+    "XuGap.FiniteProbes": "8555f8c540716a6eb6d406cb30e1ab96cc447860",
+    "XuGap.MovingProbes": "362bb33987757c0ed8b37edc052367c213151ee6",
+    "XuGap.PeriodicShell": "c1d26b521cd788f3db4e3ca0d515b0e29b7074cb",
+    "XuGap.NeutralOrbit": "a1808841b7eeb7e0ebc7181c87f4d99d1194bb1e",
+    "XuGap.PeriodicComparison": "164f54a81947cd96869ec509701251e8c6753c29",
+    "XuGap.SeparatedChart": "3aa686527e520f575bb851c9992ab9c7a6e83e53",
+    "XuGap.SeparatedSmear": "af0e4b38ae858402de1f614bf01b0180ef512b86",
+    "XuGap.ProductShell": "ff01fa11091128f15a882007d035379d11482dab",
+    "XuGap.MagneticComparison": "e4ba225897dbd0e0f758ea301c9487ab4981b56a"
   },
   "evidence": {
     "A3": [
