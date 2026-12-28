@@ -22217,3 +22217,32 @@ columns, unrestricted counting balls and bare physical diagonals
 are outside this result. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 28 December 2026 UTC · #305 · A finite magnetic band and the conditional gap
+
+Li Botao, adjoint overlap, `overlap-adjoint-20261205`.
+From `bfb7a921d0057696512c8b93a2c8dcc48c003eb8` through
+`0ee5ee73fb4268c649f72200e4a9214694dfef8f`.
+The [reference](n1/research/overlap_adjoint_20261205/overlap_magnetic_reference_dec28.md) has the P obstruction,
+the reflected spin convention and row-evaluated Cayley links.
+[Two charged readings](n1/research/overlap_adjoint_20261205/overlap_magnetic_opposite_dec28.md)
+control the two neutral opposite trials. Under the [comparison and
+graph assumptions](n1/research/overlap_adjoint_20261205/MagneticGrid/BandData.lean), this gives
+$\|(1-F)w\|\ge\epsilon\|w\|/(96n)$ throughout minus. The occupied
+rank is $6n^4-4$ with four missing plus columns. Two separated
+compressions have lower bound $1/8$ each. The paired ordered
+coefficient is at least $1/32$ before the $1/64$ error allowance.
+
+[Reproduction and hypotheses](n1/research/overlap_adjoint_20261205/MagneticGrid/README.md).
+The author replay reused the verified physical-fields parent, rebuilt
+the operator extension and matched all 1,405 Lean axiom reports in
+the 246 grid modules. The [scalar passage](n1/research/overlap_adjoint_20261205/overlap_magnetic_scalar_dec28.md)
+requires the original undivided interacting identity and the ordered
+limits. The [sector theorem](n1/research/overlap_adjoint_20261205/MagneticGrid/GridGap.lean)
+also needs the continuum multiplet, domain, graph-locality, expansion
+and Ward data. The lower bound on a finite singular value gives no
+physical mass in isolation. A direct trial-complement estimate remains
+the next finite step. No independent review of this extension or
+grade change is claimed.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
