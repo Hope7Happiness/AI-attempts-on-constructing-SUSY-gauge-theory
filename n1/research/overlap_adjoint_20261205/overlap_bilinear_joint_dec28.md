@@ -293,8 +293,9 @@ every deterministic weight and spin matrix in place. The
 resulting error in (5) is bounded by $Cy^{-1/60}$. Indeed the
 site error of Table §4 multiplies a bounded matrix and has
 bounded total counting weight. Telescope the finitely many
-bounded factors. For converging Riemann sums of their deterministic
-profiles, the local numerical entries have the corresponding
+bounded factors. For fixed or convergent reference vectors and convergent
+Riemann sums of the deterministic profiles with their spin
+transitions, the local numerical entries have the corresponding
 integral limits with this same $G_{ij}$.
 
 For fixed nested cells the transported limit is Bilinear (11)
@@ -310,9 +311,11 @@ by Bilinear (3), (10). Here $C$ inside a matrix expression
 is the charge matrix and $P_\sigma$ is the chiral projector.
 This is a statement on the contact coefficients. It does not
 multiply the error in (2) or (5) by $\beta_N$. For fixed
-measurements the finite products in (1) and (5) then have
-limits whenever the corresponding measured factors and physical
-marginals converge in variation. This follows by telescoping
+measurements, convergent reference vectors and the preceding
+local limits, the finite products in (1) and (5) have limits
+whenever the joint measured pushforward in each summand
+(including all shared connectors and the small means) and the
+corresponding physical marginal converge in variation. This follows by telescoping
 in variation with the uniform bounds. No rate for those
 marginal limits is asserted.
 
