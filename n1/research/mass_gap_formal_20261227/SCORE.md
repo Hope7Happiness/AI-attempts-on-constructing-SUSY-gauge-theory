@@ -4,7 +4,7 @@ Rubric 2.0 · **79/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720
 
 **Unconditional mass gap open.** Conditional steps 79/92. Conditional composition H1 open.
 
-Only a complete proof for the constructed theory can earn 100. H1 is required and carries zero points. The last eight points require a separately reviewed discharge of every physical input.
+Only a complete proof for the constructed theory can earn 100. H1 is required and carries zero points. The last eight points require a distinct trust-zero theorem of the pinned unconditional target and a separately reviewed discharge of every physical input.
 See the [completion standard](COMPLETION.md), [scope](README.md) and [proof pins](evidence.json).
 
 | Gate | Points | Source | Decision | Required proof |

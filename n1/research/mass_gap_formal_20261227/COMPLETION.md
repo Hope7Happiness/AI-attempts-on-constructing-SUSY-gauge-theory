@@ -70,8 +70,11 @@ supply a missing limit or operator statement.
 The proof must be readable and reproducible at the standard of a
 mathematical research paper. Supply a proof in writing with definitions,
 exact citations, estimates, domains, limit arguments and a complete
-dependency list. Formal proofs may supply individual derivations with
-a precise explanation of what they prove. Reviewers must examine the
+dependency list. At 100 points the construction, every required physical
+input, and the full mass-gap application must also be formalized in a
+single distinct final Lean theorem, replayed at trust zero. The written
+proof is a scientific review dossier for that theorem, not a substitute
+for any missing formal proof term. Reviewers must examine the
 mathematical content, including identification with the physical model.
 Identify the author, operator, independent reviewer, date, scope and
 any AI assistance. Label AI review explicitly. A repository decision
@@ -85,22 +88,55 @@ cannot establish external peer review or acceptance by the community.
    lines. Its entry in `evidence` is the review key
    followed by that single theorem name. H1 carries zero points.
 2. U1 earns **all eight points together** only after an independent
-   review of the complete proof above. Record any remaining physical
+   review of the complete formalized proof above, including a distinct
+   U1 declaration actually replayed at trust zero. H1, a theorem already
+   credited in A1–G6, or a Markdown-only dossier cannot stand for U1.
+   Record any remaining physical
    assumption as open and leave `completion` equal to `null`.
    An existing review of a conditional step cannot award U1.
 3. On acceptance, supply a `completion` object in [evidence.json](evidence.json)
-   with exactly `theorem`, `review` and `proofs`. Use the H1 name and
-   a new key in `reviews`. Pin the review file, its Git blob and the
+   with exactly `h1_theorem`, `theorem`, `target`, `review`, `signature`,
+   `premises` and `proofs`. The fixed target is
+   `XuGap.ActualLatticeMassGapStatement : Prop`, defined in the pinned
+   module `XuGap.ActualLatticeMassGapStatement`; this is the actual
+   lattice-to-gap statement, not a generic conditional H1 type. Use the checked H1 name in `h1_theorem`
+   and the distinct checked unconditional declaration in `theorem`,
+   with a new key in `reviews`. The replay must also typecheck
+   `example : Prop := XuGap.ActualLatticeMassGapStatement` and
+   `example : XuGap.ActualLatticeMassGapStatement := <U1 theorem>`
+   at trust zero with the actual pinned oleans. A distinct name for a
+   conditional H1 alias cannot meet this typed test. Pin the review file, its Git blob and the
    full 40-character proof input commit as for other reviews. For
    each of the nine keys in the table, supply a Markdown `file`
    relative to this directory, its Git `blob`, and one unique
    `heading` including the leading hashes. The section must give
    the proof or trace its full dependencies at that revision. Give
-   each key a distinct section. Related sections may refer to a common
-   derivation and explain its use for that key.
+   each key a distinct section, and a nonempty duplicate-free
+   `suppliers` list of actual replayed theorem names, excluding U1
+   itself. Related sections may refer to a common derivation and
+   explain its use for that key. The separate `signature` entry uses
+   the file/blob/heading format and points to another distinct section.
+   Include the actual fully elaborated U1 declaration signature and
+   the exact definition of the pinned target proposition. The
+   `premises` entry is a nonempty mapping from stable premise IDs
+   (letters, digits, underscores, periods or hyphens) to individual
+   file/blob/heading/suppliers records, each a distinct section and
+   with a nonempty checked theorem supplier list. Recursively inventory
+   every parameter, typeclass assumption, structure field, proposition
+   and any opaque definition used to instantiate the physical
+   construction and H1. Match each to its defining source and
+   replayed proof or explicit construction. The
+   scientific reviewer must check that no free physical assumption
+   remains, including one hidden inside a record, existential input,
+   instance or definition. The checker pins these sections and the
+   actual theorem and checks the type using Lean; it does not infer
+   unconditionality from strings. The scientific review must verify
+   completeness of the premise inventory and that the target type
+   actually expresses the full constructed physical theorem.
 4. The separate, signed scientific review must explain why each
    obligation is met and record the following lines, with one
-   obligation line per key. Each of the two review commits must
+   obligation line per key, one premise line per inventoried premise,
+   and one supplier line per theorem named for each obligation or premise. Each of the two review commits must
    contain all Lean module pins being replayed. The U1 input must also
    contain the cited proof sections. In each review, reserve lines
    starting with the gate name for these records. Conflicting, missing
@@ -109,15 +145,22 @@ cannot establish external peer review or acceptance by the community.
 ~~~text
 U1 decision ACCEPT
 U1 input <full proof commit>
-U1 theorem <H1 theorem>
+U1 H1 <H1 theorem>
+U1 theorem <distinct unconditional theorem>
+U1 target XuGap.ActualLatticeMassGapStatement <target module blob>
+U1 signature <signature section blob> <exact heading>
 U1 <proof key> <proof blob> <exact heading>
+U1 supplier <proof key> <checked supplier theorem>
+U1 premise:<id> <premise row blob> <exact heading>
+U1 supplier premise:<id> <checked supplier theorem>
 ~~~
 
 Run `python3 -I -B -W error test_rubric.py` for scoring regressions
 and `python3 -I -B -W error verify.py` for the pinned Lean replay and
 [score page](SCORE.md). The verifier checks source identity, proof
 terms, declaration reports, predecessor gates and review references.
-Scientific review must establish the validity, independence and scope
+Scientific review must establish the actual unconditional statement,
+complete formal premise discharge, validity, independence and scope
 of the arguments. Mechanical checks alone certify none of those.
 
 ## Version history
