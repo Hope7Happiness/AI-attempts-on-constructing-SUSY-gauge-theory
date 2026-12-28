@@ -22828,3 +22828,23 @@ run. All 214 modules, 1,246 axiom reports and the joint import
 passed at trust zero. No new independent review or grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC · #305 · One energy cut in the radial expansion
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205,
+Xu H1.B1–B3 and U1. On the continuum hypotheses of the
+[sharp cut proof](n1/research/overlap_adjoint_20261205/overlap_sharp_fields_dec29.md),
+one vacuum distance on a growing band per radius gives a power
+bound on every two-sided operator block, with a possible increase
+of the energy weight. The converse chooses a smaller growth rate.
+The two odd basis rays and the even word still require the physical
+estimates. The implication retains the other sector and angular
+hypotheses. No unconditional gap or score change.
+
+[Internal AI scope review](n1/research/overlap_adjoint_20261205/window_fields_review_dec29.md)
+by OpenAI Codex GPT-6 /root/reflected_audit on f1cf7141.
+Lean 4.19.0 at trust zero passed 328 modules and 1,060 reports
+over the rebuilt 1,267-module parent. Next seek a direct
+derivation of the distances from the local field estimates.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
