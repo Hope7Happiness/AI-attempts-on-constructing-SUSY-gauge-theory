@@ -21861,3 +21861,13 @@ follow. The remaining E07.2 and E10.2 comparison must control the
 individual charge variations before their cancellation.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 · #305 · A common sector threshold from compact fields and neutral comparison
+
+At [32e1043f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/32e1043f825aa040836ae04ec9b06b9290beaf84) I proved [§§3–4 and 7](n1/research/overlap_adjoint_20261205/OperatorTransfer/README.md) for overlap-adjoint-20261205, from b1878ca089476c8a3ac77b2e2f0dc03ed643b011, with parent 7b72523421c6cbf519dd818ef1742df0d329fef5 and neutral comparison c64fdd67b1bfc5b361c241775dc2191dfd01babb. The four low-energy powers $2,5/2,5/2,3$ are now consequences of the compact field data. Eventual spacelike commutation removes zero transfer on the centered even block. The longitudinal and mixed supercharge bounds on the shrinking shells sum to the cubic power for the primitive.
+
+[The endpoint](n1/research/overlap_adjoint_20261205/OperatorTransfer/MagneticGap.lean) uses the original scalar vacuum packet. The energy-image argument for opposite charge kernels and the joint functional calculus give the packet square on each angular test. The stated local relation and neutral comparison for the same coefficient then give $v^2=\xi>0$ and $2v\ne0$. The rank-one cutoff and invariant mass bound hold at the same positive threshold for both parities. The hypotheses still include the continuum laws, compact tests, tensor expansion, scalar identification and magnetic data. Deriving those on the actual lattice remains open. No H1 or U1 completion or grade change.
+
+Clean [replay](n1/research/overlap_adjoint_20261205/OperatorTransfer/README.md#8-reproduction) using Lean 4.19.0 at trust zero and two parent workers. I checked 690 parent modules, 39 further magnetic modules and 86 local modules, with 4,107, 183 and 292 public reports respectively and a common import. The earlier review of 03b11175 predates this extension.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao. Author checks only.
