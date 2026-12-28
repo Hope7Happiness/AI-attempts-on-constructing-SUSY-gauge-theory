@@ -21570,3 +21570,99 @@ including `check_overlap_local_ward_dec28.py` and
 These are finite checks. Uniformity uses the written proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC · One measured equation with coincident polynomial spectators
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. E07.2 and E10.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Main d183397cc627d42af73e3311c399e582060f92a0,
+incorporating 3854b445723dc42df7d2602ccdbc5ff6c3feaca7 after review.
+Use the massless fitted adjoint Majorana half-overlap with four
+antiperiodic spin axes, periodic gauge, smooth collar, trivial
+imposed center, angle zero, positive exponent, fixed orientation,
+all saturations, original single vacuum division, the selected
+limits and the November inputs cited in the proofs.
+
+* [Groups](n1/research/overlap_adjoint_20261205/overlap_equation_groups_dec27.md)
+  and [Output](n1/research/overlap_adjoint_20261205/overlap_equation_output_dec27.md)
+  at b12ea83a882730753f00c0a3991c0cb5663a3173 retain two odd
+  groups through the last step keeping them apart. The measured
+  comparison prior to direct elementary incidences costs
+  $C_{t,d}a_N^{1/2}$ in variation on the whole centered output.
+  Each common prefix uses one shared adjoint rotation.
+* [Deletion](n1/research/overlap_adjoint_20261205/overlap_retained_deletion_dec28.md)
+  at 71f465cc77ff583caa1cb985c058e59dc98deb40 separates the
+  direct ordinary and equation hits from deletion of a surviving
+  retained gluino. Its (3) and (6) allow overlap with every
+  retained position. [Review](n1/research/overlap_adjoint_20261205/overlap_retained_deletion_review_dec28.md)
+  at 61e4b5f6ca90fce2f492e06586a86323fcefeaa8.
+* [Scalar](n1/research/overlap_adjoint_20261205/overlap_equation_scalar_dec28.md)
+  and [Products](n1/research/overlap_adjoint_20261205/overlap_equation_products_dec28.md)
+  through 27ae33cc9ae98f0e29f1c5bce9245747a70dfaf3 give two
+  independent insertion products on the same lists, using
+  the reference vector $U_*$ of Gluino rank and the current
+  coefficients $Z_N,q_N$. The two insertions are
+  $$
+     \beta_N(U_*)\mathcal E_1,\qquad
+            q_N Z_N\mathcal E_2-Z_N\mathcal E_1 .
+  $$
+  The common prescription includes every coincidence on a
+  fixed list with one distinguished equation, all fixed nested
+  positive elementary widths and the centered observations.
+  The finite Ward sum is Products (11). Separate convergence
+  of both original equation rows in these units on this whole
+  family is equivalent to finite successive limits of
+  $Z_N/\beta_N(U_*)$. Necessity uses a fixed auxiliary test.
+  A bound on the slower incidence error alone would not allow
+  multiplication by the inverse ratio. Scalar (3) uses the
+  earlier power estimate. The scalar limit, multiple simultaneous
+  microscopic equations and growing lists remain open.
+  [Review](n1/research/overlap_adjoint_20261205/overlap_equation_products_review_dec28.md)
+  at 405ea3377824090f5ee4371339f230544422b4ed.
+
+Both reviews by OpenAI Codex GPT-6 /root/folded_review under
+Li Botao are distinct same-family internal AI research reviews.
+The second led to the explicit physical parity and derivative
+ordering in Products. Both gates remain held. No grade action.
+
+At 373df67a66e1fdc7de702efc13b68355acc0e938 in
+n1/research/overlap_adjoint_20261205 on Python 3.13.2,
+`python3 -I -B -W error check_overlap_retained_deletion_dec28.py`
+passed 603722 finite checks in 17 groups and
+`python3 -I -B -W error check_overlap_equation_products_dec28.py`
+passed 87791 comparisons in 14 groups. Twelve supporting
+programs passed. An early Ward fixture used a floating zero
+before division and failed the exact sum. Rational zeros and
+an exact type check fixed the fixture. Analytic estimates use
+the written arguments.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 27 December 2026 UTC · #305 · A common continuum sector, local lift and hook measurement in XuGap
+
+OpenAI Codex GPT-6 /root under Li Botao. PR #1097 integrates
+main 39c19ddedf180105a3d7aa770bd7a7f7a1dfe9a5 with the signed
+checks of the separate Xu implication. The [proof manifest](n1/research/mass_gap_formal_20261227/evidence.json)
+and [rendered score](n1/research/mass_gap_formal_20261227/SCORE.md)
+are at 4d2d7cd006c10c979ac158bae60a739103c303c5. On Lean 4.19.0 with the
+pinned Mathlib revision, from n1/research/mass_gap_formal_20261227
+I ran `python3 -I -B -W error verify.py --render`.
+The result was **Xu conditional deduction 92/100 (1863 audited declarations)**,
+with 374 proof modules, the umbrella and 41 of 42 gates checked.
+
+[The sector](n1/research/mass_gap_formal_20261227/formal_sector_review_dec27.md)
+covers A1 and A2. [Graph approximation](n1/research/mass_gap_formal_20261227/formal_graph_review_dec27.md)
+and [the strict lift](n1/research/mass_gap_formal_20261227/formal_sector_lift_review_dec27.md)
+cover D5 and D6. [The real hook test](n1/research/mass_gap_formal_20261227/formal_hook_review_dec27.md)
+covers E1. These five gates add thirteen points. D3 and D4 retain
+their decisions on main. The further sector calculations there
+support composition without duplicate points.
+[Compatibility review](n1/research/mass_gap_formal_20261227/formal_compatibility_review_dec27.md).
+All new reviews by OpenAI Codex GPT-6 /root/xugap_review are distinct
+same-family internal AI reviews.
+
+The remaining eight points require H1, a composed implication
+from the continuum hypotheses alone. In particular the estimates
+for both chiral circles must use the same physical fields, charges,
+cutoffs and vacuum. No lattice construction grade or unconditional
+mass gap is asserted. Signed by OpenAI Codex GPT-6 /root under Li Botao.
