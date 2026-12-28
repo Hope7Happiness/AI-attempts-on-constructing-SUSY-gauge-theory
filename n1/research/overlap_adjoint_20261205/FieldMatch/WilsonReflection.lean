@@ -67,23 +67,27 @@ theorem wilson_space (same : q.physical = Z.fields.susy) (split : splitTests C e
   exact U.sum_mem fun i _ => U.smul_mem _ (Submodule.subset_span (Set.mem_range_self i))
 
 include D in
-theorem wilson_reflection (same : q.physical = Z.fields.susy)
+theorem wilson_reflected_control (same : q.physical = Z.fields.susy)
     (split : splitTests C encode) (loc : (resolved P).Local g q.positive hookTests)
     (cyclic : ((resolved P).build g q.positive hookTests loc).HilbertCyclic)
-    (hx : wilsonGrowth X) (hm : wilsonMeasurable X)
+    (hx : wilsonGrowth X)
     (field : ∀ t, 0 ≤ t → heatField (resolved P) q p ((1/2) * Real.exp (-t)) (X t))
     (O : Fin n → V) (ho : ∀ i, SingleParity F p (O i)) (c : Fin n → ℝ → ℂ)
-    (h : ∀ i t, 0 ≤ t → IntervalIntegrable (c i) volume 0 t)
     (test : shortTest J s.Ω X (wilsonTerms c (wilsonLabels C O))) :
-    ∀ᶠ b : ℕ in atTop, ∃ W : WilsonWord (H →L[ℂ] H),
-      (∀ t, W.field t = heatOperator J X b t) ∧
-      (∀ t, 0 ≤ t → ∀ d, 0 < d → weightedCut J (b+1) d (W.field t) = X t d) ∧
-      (∀ d, 0 < d → ∀ t, weightedCut J (b+1) d (∑ i, W.c i t • W.O i) =
-        wilsonTerms c (wilsonLabels C O) t d) ∧
-      (∀ fp, W.localPart fp = ∑ i, fp.value (c i) • wilsonLift J b (C.full (O i))) := by
+    heatCompatible J X ∧
+    (∀ i, heatCompatible J (fun _ => wilsonLabels C O i)) ∧
+    (∀ i, ∀ᶠ b : ℕ in atTop, ∀ d, 0 < d →
+      weightedCut J (b+1) d (wilsonLift J b (C.full (O i))) = C.full (O i) d) ∧
+    heatCompatible J (X - wilsonTerms c (wilsonLabels C O)) ∧
+    ∃ δ : ℝ, 0 < δ ∧ ∃ m : ℕ, heatControl J (X - wilsonTerms c (wilsonLabels C O)) δ m := by
   obtain ⟨cut,hg,time⟩ := heat_shared P q same
   have bands := fun d (hd : 0 < d) => cut d hd.le
   have net := heat_measured_net D same split loc cyclic
+  have comp (i) : heatCompatible J (fun _ => C.full (O i)) := by
+    apply heat_field_compatible (P := resolved P) (q := q) (p := p) (c := 0) bands
+    intro t _
+    rw [zero_mul]
+    exact heat_from_label D same split (ho i) le_rfl
   let Y := wilsonTerms c (wilsonLabels C O)
   have diff (t : ℝ) (ht : 0 ≤ t) :
       heatField (resolved P) q p ((1/2) * Real.exp (-t)) ((X-Y) t) := by
@@ -104,16 +108,29 @@ theorem wilson_reflection (same : q.physical = Z.fields.susy)
   obtain ⟨j,ej⟩ := exists_nat_gt (4*(N+r/2))
   have ctrl : heatControl J (X-Y) (r/2) (k+j) :=
     heat_ope hc net small (by norm_num) ht (half_lt_self hr) (half_pos hr) price ej
-  refine wilson_assemble c (wilsonLabels C O) h (heat_field_compatible bands field) hx hm ?_
-    hc (half_pos hr) ctrl
-  intro i
-  have ha := heat_from_label D same split (ho i) le_rfl
-  have hO (t : ℝ) (_ : 0 ≤ t) :
-      heatField (resolved P) q p (0*Real.exp (-t)) (C.full (O i)) := by
-    rw [zero_mul]
-    exact ha
-  exact wilson_lift _ (heat_field_compatible (V := fun _ => C.full (O i)) bands hO) (short_bound ha)
+  refine ⟨heat_field_compatible bands field,comp,?_,hc,r/2,half_pos hr,k+j,ctrl⟩
+  exact fun i => wilson_lift _ (comp i) (short_bound (heat_from_label D same split (ho i) le_rfl))
 
+include D in
+theorem wilson_reflection (same : q.physical = Z.fields.susy)
+    (split : splitTests C encode) (loc : (resolved P).Local g q.positive hookTests)
+    (cyclic : ((resolved P).build g q.positive hookTests loc).HilbertCyclic)
+    (hx : wilsonGrowth X) (hm : wilsonMeasurable X)
+    (field : ∀ t, 0 ≤ t → heatField (resolved P) q p ((1/2) * Real.exp (-t)) (X t))
+    (O : Fin n → V) (ho : ∀ i, SingleParity F p (O i)) (c : Fin n → ℝ → ℂ)
+    (h : ∀ i t, 0 ≤ t → IntervalIntegrable (c i) volume 0 t)
+    (test : shortTest J s.Ω X (wilsonTerms c (wilsonLabels C O))) :
+    ∀ᶠ b : ℕ in atTop, ∃ W : WilsonWord (H →L[ℂ] H),
+      (∀ t, W.field t = heatOperator J X b t) ∧
+      (∀ t, 0 ≤ t → ∀ d, 0 < d → weightedCut J (b+1) d (W.field t) = X t d) ∧
+      (∀ d, 0 < d → ∀ t, weightedCut J (b+1) d (∑ i, W.c i t • W.O i) =
+        wilsonTerms c (wilsonLabels C O) t d) ∧
+      (∀ fp, W.localPart fp = ∑ i, fp.value (c i) • wilsonLift J b (C.full (O i))) := by
+  obtain ⟨orig,_,coeff,hc,δ,hd,m,ctrl⟩ :=
+    wilson_reflected_control D same split loc cyclic hx field O ho c test
+  exact wilson_assemble c (wilsonLabels C O) h orig hx hm coeff hc hd ctrl
+
+#print axioms XuGap.EnergyUnits.wilson_reflected_control
 #print axioms XuGap.EnergyUnits.wilson_parity
 #print axioms XuGap.EnergyUnits.wilson_space
 #print axioms XuGap.EnergyUnits.wilson_reflection
