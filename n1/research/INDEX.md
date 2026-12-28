@@ -84,6 +84,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_path_defect_20261228`](mass_gap_native_path_defect_20261228) | 6 | Actual lifted signed path and adjoint curvature-defect bounds |  |
 | [`n1/research/mass_gap_native_sign_series_20261228`](mass_gap_native_sign_series_20261228) | 6 | Native magnetic finite weighted matrix sign-series identity |  |
 | [`n1/research/mass_gap_native_smooth_band_gradient_20261228`](mass_gap_native_smooth_band_gradient_20261228) | 10 | Actual centered smooth occupied M-band conical symbol and finite free gradient |  |
+| [`n1/research/mass_gap_native_smooth_band_origin_20261228`](mass_gap_native_smooth_band_origin_20261228) | 9 | Actual filled smooth occupied Band symbol and exact origin slope |  |
 | [`n1/research/mass_gap_native_strip_convolution_20261228`](mass_gap_native_strip_convolution_20261228) | 5 | Actual lifted transported convolution and strip moments |  |
 | [`n1/research/mass_gap_native_sup_pair_20261228`](mass_gap_native_sup_pair_20261228) | 9 | Native Band pointwise bound, supported kernel and two-root Pair replacement |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
