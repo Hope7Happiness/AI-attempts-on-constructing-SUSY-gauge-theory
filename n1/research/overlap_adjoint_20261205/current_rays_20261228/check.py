@@ -30,9 +30,9 @@ def inputs():
         assert Path(name).name == name and name not in checked
         assert sha256((HERE/name).read_bytes()).hexdigest() == digest, name
         checked.add(name)
-    assert len(checked) == 59
+    assert len(checked) == 62
     runs = [row.split("\t") for row in read("runs.tsv")[1:]]
-    assert len(runs) == len({r[2] for r in runs}) == 23
+    assert len(runs) == len({r[2] for r in runs}) == 24
     assert {p for p in checked if p.endswith(".txt")} == {r[2] for r in runs}
     assert {p for p in checked if p.endswith(".py")} == {r[0] for r in runs} | {"check.py"}
     print(f"First and Product pins, {len(checked)} file digests, {len(runs)} source/output assignments OK")
@@ -129,7 +129,12 @@ def test(runs):
     assert sum(int(v[6]) for v in data) == 80778
     assert sum(int(v[8]) for v in data) == 1557
     assert rows[-2:]==["pivots lower ungraded 19676 80778 1557","PASS"]
-    print("order, Cartesian relations, sampling, Hamiltonian, shear and lift checks OK")
+    assert read("cubic.txt")==[
+        "signed cofactor comparisons and unsigned errors 19964 354",
+        "pairs exceptional opposite 661650 9801 4852",
+        "triangular lifts and larger terms 2558 16463",
+        "singular false pivot caught 14","PASS"]
+    print("order, Cartesian relations, sampling, Hamiltonian, shear, lift and equality checks OK")
 
 
 def replay(runs):

@@ -75,9 +75,15 @@ The proof in [Minimum](Minimum.md) uses the one-ray result and the general local
 
     python3 -I -B -W error excess.py
 
+## Equality in the cubic bound
+
+[The equality proof](Cubic.md) uses complementary minors and ordered vacancy assignments. The [control](cubic.py) expands the first-order terms of the signed minors independently, checks the exceptional row and tests the final rearrangement. See [the integer output](cubic.txt).
+
+    python3 -I -B -W error cubic.py
+
 ## Integrity and replay
 
-[The run list](runs.tsv) records the scripts, arguments and raw standard outputs of twenty-three successful single-CPU runs using Python 3.10.12. The dash in the argument field means an empty list. The files are identical to the respective executed source and output bytes. [The manifest](FILES.sha256) contains the SHA-256 digest of every other file in this directory. The local checks test both source pins, manifest, arithmetic summaries and agreement of independent outputs.
+[The run list](runs.tsv) records the scripts, arguments and raw standard outputs of twenty-four successful single-CPU runs using Python 3.10.12. The dash in the argument field means an empty list. The files are identical to the respective executed source and output bytes. [The manifest](FILES.sha256) contains the SHA-256 digest of every other file in this directory. The local checks test both source pins, manifest, arithmetic summaries and agreement of independent outputs.
 
     python3 -I -B -W error check.py
 
