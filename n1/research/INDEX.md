@@ -59,6 +59,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_balanced_neutral_occupancy_bridge_dec29`](mass_gap_d01_balanced_neutral_occupancy_bridge_dec29) | 5 | Balanced-neutral all-rank common spectral occupancy error bridge |  |
 | [`n1/research/mass_gap_d01_global_observer_joint_low_review_dec29`](mass_gap_d01_global_observer_joint_low_review_dec29) | 7 | Actual global observer compression and full fixed-degree grouped low error |  |
 | [`n1/research/mass_gap_d01_local_integer_charge_bare_startup_dec29`](mass_gap_d01_local_integer_charge_bare_startup_dec29) | 4 | Actual integer-charge projection and strong bare failed-action mark |  |
+| [`n1/research/mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29`](mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29) | 4 | Conditional original mixed distinct-probe recursion |  |
 | [`n1/research/mass_gap_d01_original_annealed_observer_gram_dec29`](mass_gap_d01_original_annealed_observer_gram_dec29) | 6 | Original history annealed observer Gram |  |
 | [`n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229`](mass_gap_d01_original_critical_log_source_and_borel_20261229) | 13 | Original actual D01 critical-log source estimates and Borel history |  |
 | [`n1/research/mass_gap_d01_raw_reference_neutral_paid_charge_dec29`](mass_gap_d01_raw_reference_neutral_paid_charge_dec29) | 5 | Raw-restorable neutral-or-paid noise charge and proof-reference lift |  |
@@ -194,6 +195,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_smooth_band_gradient_20261228`](mass_gap_native_smooth_band_gradient_20261228) | 10 | Actual centered smooth occupied M-band conical symbol and finite free gradient |  |
 | [`n1/research/mass_gap_native_smooth_band_origin_20261228`](mass_gap_native_smooth_band_origin_20261228) | 9 | Actual filled smooth occupied Band symbol and exact origin slope |  |
 | [`n1/research/mass_gap_native_spin_color_norm_20261228`](mass_gap_native_spin_color_norm_20261228) | 7 | Native spin and color matrix lifts |  |
+| [`n1/research/mass_gap_native_stationary_sameF_source_drafts_dec29`](mass_gap_native_stationary_sameF_source_drafts_dec29) | 7 | Source-only exact stationary/same-F and third-difference drafts |  |
 | [`n1/research/mass_gap_native_strip_convolution_20261228`](mass_gap_native_strip_convolution_20261228) | 5 | Actual lifted transported convolution and strip moments |  |
 | [`n1/research/mass_gap_native_sup_pair_20261228`](mass_gap_native_sup_pair_20261228) | 9 | Native Band pointwise bound, supported kernel and two-root Pair replacement |  |
 | [`n1/research/mass_gap_u01_admitted_spectral_20261228`](mass_gap_u01_admitted_spectral_20261228) | 19 | Actual admitted spectral half-overlap and finite original source integrability |  |
@@ -238,6 +240,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_dim3_local_collision_old_null_20261228`](overlap_e10_dim3_local_collision_old_null_20261228) | 3 | Actual local dimension-three even collision and old null-source compatibility |  |
 | [`n1/research/overlap_e10_dim4_general_passive_jets_20261228`](overlap_e10_dim4_general_passive_jets_20261228) | 4 | Original E10 critical local contacts and general finite-order passive jets |  |
 | [`n1/research/overlap_e10_direct_L_passive_velocity_20261228`](overlap_e10_direct_L_passive_velocity_20261228) | 11 | Original E10 measured-source direct L, passive moments and velocity |  |
+| [`n1/research/overlap_e10_final_physical_reader_short_connector_dec29`](overlap_e10_final_physical_reader_short_connector_dec29) | 5 | Actual final physical singlet contact reader and short relative connector |  |
 | [`n1/research/overlap_e10_fixed_multi_local_raw_canonical_dec29`](overlap_e10_fixed_multi_local_raw_canonical_dec29) | 3 | Fixed multi-local raw canonical passive-contact recursion |  |
 | [`n1/research/overlap_e10_general_local_retained_original_inverse_dec29`](overlap_e10_general_local_retained_original_inverse_dec29) | 5 | Original general-local retained and current contact resolution |  |
 | [`n1/research/overlap_e10_historical_genuine_bilinear_double_contact_dec29`](overlap_e10_historical_genuine_bilinear_double_contact_dec29) | 7 | Genuine physical bilinear double-local-equation contact and historical measured target |  |

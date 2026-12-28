@@ -1,0 +1,3 @@
+# Final physical singlet reader and short relative connector
+
+Three exact independently accepted narrow direct-equation contact branches on the original final physical functional. Genuine retained singlet reader after complete unused auxiliary integration permits the true local root Haar projection even when retained, provided the fixed observer is genuinely decoupled; same endpoint or true short relative connector is retained. Fixed-grid distinct ancestor roots use exact ordered path compatibility. The full mixed complete row, arbitrary open auxiliary exterior, extra reference pins, and unresolved relative path geometries are not supplied. No E10.2 grade.
