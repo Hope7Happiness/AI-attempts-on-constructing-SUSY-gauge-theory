@@ -166,6 +166,11 @@
       "file": "formal_pair_fields_review_dec27.md",
       "blob": "d1266bea65083be3a115da9750d2d6f7d470f28b",
       "input": "542e3c950650c22ba28af780adbd838af4314e7f"
+    },
+    "physical_displacement": {
+      "file": "formal_physical_displacement_review_dec28.md",
+      "blob": "4e6261b2c4e07f8f23f310271d46a14b244f5d27",
+      "input": "b0a1a5c9a66d56f9a6bdee01422afd4fc78c5fc7"
     }
   },
   "modules": {
@@ -697,7 +702,40 @@
     "XuGap.PlacedLocal": "87b086a9feb689ae8c0d0ea19446fd1fec40e93d",
     "XuGap.PairedApprox": "841e5c19762b85b7edbea5fc895b40c8bcc4fe7f",
     "XuGap.CornerCoherence": "4ed208c031c45599d60989ff210aea7ec28cd7f2",
-    "XuGap.RegularSlice": "7354d95c2fc98ac35a2e285c6d650e1460e72b04"
+    "XuGap.RegularSlice": "7354d95c2fc98ac35a2e285c6d650e1460e72b04",
+    "XuGap.BandFamily": "b6e4aa5e961ba68d4b903418ac99ec64a754c975",
+    "XuGap.VectorSymbol": "865c3eb31e53b0acfc714eaabc3f696b00ee4621",
+    "XuGap.ChargeFamily": "2538660ce5d9c37b156c2d4e19360811bb02178e",
+    "XuGap.IntervalCharge": "b655da5d85cdfdbd902f5bb1e182bdb3c5f16973",
+    "XuGap.MatrixCharge": "f22f01b069b7b74526c4c3dc3f878673563f917a",
+    "XuGap.PairCharge": "06d16e4c4136cb10e10d48ffed9cda045087b5dd",
+    "XuGap.TrialCharge": "a53bc002efb6d0a7c64e070c3971de4588ecdd23",
+    "XuGap.TrialLimit": "b94fe7b7ed3074c54ee0dbfa1efffe00b1bb63cc",
+    "XuGap.MatrixMotion": "43ff71b9b24738f18e9e7e8bbed64400851d0090",
+    "XuGap.TrialMotion": "a4c69471c5faee215229785bf9528e4fe60af293",
+    "XuGap.PairMotion": "6a25fd962d2a15de326dc57e18c75068933fcf5a",
+    "XuGap.LowBilinear": "a76929021dffb3c1dd2e2fd6d039e01f2e0eaf3a",
+    "XuGap.SummablePair": "9160b1e543dbbf62626e464dcf0728bd99f2cfa0",
+    "XuGap.PairScalar": "2b047565f8b6b1fd102ab6819f6c9bd4e683e5a0",
+    "XuGap.SitePairing": "71e8c1d24ae886a021b37711b0f4518ecca27cc7",
+    "XuGap.ChartPair": "d7244f62cef042c2fd7851164e9fd48142d848bb",
+    "XuGap.ChartDirection": "f6239acec9b1d535c912ff1b8c802fc751773158",
+    "XuGap.ChartLeibniz": "c9d559b8b1517c310ffb613b05c1745fbae2a7cf",
+    "XuGap.PlacedUnit": "e408af7c145eba392d4f1712ba6ea732f960d0dc",
+    "XuGap.PairUnit": "bdb4031b4c5e51f72ff22f0ed25ec3d124c712f5",
+    "XuGap.SingleParity": "da75316202fcea599cfb8fa1324e04b9acd219fb",
+    "XuGap.ChartMotion": "4e08de947e8d6f321080630119bde58e3a6e9cc2",
+    "XuGap.SiteDescent": "0971a49cf3830bd51f88510ca2f48af21003c6d3",
+    "XuGap.PolarCharge": "ef3ff728134d87b27270b67700f0e781af955ef6",
+    "XuGap.PairRules": "8e228692263571959efac6efd6a9bf93f0936db2",
+    "XuGap.MovingSite": "fc53e7678797ce0686226eb648552d0ff4340cb5",
+    "XuGap.LineWords": "ad7dcfdb4ffe47398db6e214ccafc5e97fc2faa7",
+    "XuGap.LineVariation": "60294a61dea95d9c64bed1befdbbaec7acdf1803",
+    "XuGap.LogMotion": "7bcffd488c81566a8e7605a331af04aab864ce0a",
+    "XuGap.LogPrimitive": "de3da0e5bc8398a96e2d259854d96f35b9c53225",
+    "XuGap.ChartUnit": "922a87bfdb7f910ab8892aa05b2404cb6238d494",
+    "XuGap.ChartSplit": "7b0d2af87092beb67051afaa62a3e2e8715e641c",
+    "XuGap.PhysicalDisplacement": "1f5969cd1c5317fbc60768de38b5b0cc3dd8271d"
   },
   "evidence": {
     "A3": [

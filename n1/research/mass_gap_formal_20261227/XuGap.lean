@@ -23,3 +23,4 @@ import XuGap.HookWord
 import XuGap.KinematicGap
 import XuGap.PhysicalEvenShell
 import XuGap.RegularSlice
+import XuGap.PhysicalDisplacement
