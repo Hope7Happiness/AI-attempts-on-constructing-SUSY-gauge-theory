@@ -65,3 +65,4 @@ import XuGap.ExteriorGap
 import XuGap.CartesianGap
 import XuGap.RealAngularGap
 import XuGap.EuclideanSpectators
+import XuGap.EuclideanGap

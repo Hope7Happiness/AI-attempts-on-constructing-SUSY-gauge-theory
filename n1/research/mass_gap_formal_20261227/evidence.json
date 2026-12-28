@@ -327,6 +327,11 @@
       "file": "formal_euclidean_words_review_dec28.md",
       "blob": "b268a5da36d9958123528537cbc653aa63e1d528",
       "input": "8e715d86aac439c339a39bc19887075242ef2c1e"
+    },
+    "fixed_pole": {
+      "file": "formal_fixed_pole_review_dec28.md",
+      "blob": "49715769f6cc4955d63e3637044460bbeccd614a",
+      "input": "162e4a21d9930fc40491adf70272b8c43f1c0bba"
     }
   },
   "modules": {
@@ -1606,7 +1611,17 @@
     "XuGap.EuclideanTranslate": "7bf2b974a4fa09c669787383c529ae1d61a0125d",
     "XuGap.EuclideanSmear": "c559c139dd4d95dd4943db50d9d571dac1a6c918",
     "XuGap.EuclideanTotal": "ed5a89cd356f0fa3ce3a5d97ab66e6f7ab09fffa",
-    "XuGap.EuclideanSpectators": "192ded2cc0f81bb0229b73577c4270653d9226e2"
+    "XuGap.EuclideanSpectators": "192ded2cc0f81bb0229b73577c4270653d9226e2",
+    "XuGap.OrbitSamples": "15287a57e6bbf859eed705d7d74c823660010ccf",
+    "XuGap.PowerTuple": "225194c922b2ce17b83c74e0090bdf58cd58d78c",
+    "XuGap.PairedOrbit": "fe352fc3c365d69fece243448c20fcd6bfa55ba4",
+    "XuGap.OrbitControl": "9a870dc697e107b753877898e5eb60c9cc221fcd",
+    "XuGap.PoleDifference": "c283eb01207e853afd1b9ce59ae492c3b6247d95",
+    "XuGap.ExteriorSpace": "20981d5dd02ef91dd7f881183fa84972cc90051d",
+    "XuGap.PoleOrbit": "46abc5eeb6599043cd24f532700e1902725ebff6",
+    "XuGap.PolePower": "6ebeb006c8b95ca504d3cbeef67fec8be49dca3a",
+    "XuGap.PoleEstimate": "54256e336da234f49c004424a61a64120cdd931e",
+    "XuGap.EuclideanGap": "da391f08741203c3ee8fe9b25523b0431a571658"
   },
   "evidence": {
     "A3": [
