@@ -4,6 +4,14 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Conservation on the original smooth domain
+
+[The current calculation](CurrentBalance.lean) uses the ordered and conjugate FZ constraints, the mixed anticommutator and commuting derivatives. The divergence of the symmetric block is the gradient of its spin trace. [Restoring the metric term](CurrentConserved.lean) cancels that gradient. [Changing to real indices](CurrentCartesian.lean) gives the signed divergence. This part adapts the common-domain FZ calculation in #1185 to the native Pauli conventions. The proof imports the fixed native modules directly and has no dependency on the other PR.
+
+For a real compact test, define its reading by [adding the two parity samples](ChartDensity.lean). On every finite band [the translation derivative](FieldAxis.lean) follows from the original motion. [Integration by parts](FieldParts.lean) moves it to the compact test. [Equality on the common domain](CornerDetection.lean) follows by removing the output cutoff first, then using the domain adjoint to remove the input cutoff. There is no assertion of a bounded extension of the unsmeared field.
+
+The [measured stress](TestedConservation.lean) raises both real indices. Its divergence on compact tests vanishes. [Locality](ChartLocality.lean) follows for each even component even when its label was assigned the other parity, since the corresponding test operator must then vanish. [The residual integral](MeasuredStress.lean) reduces to a single ordinary charge profile. The value of that ordinary charge still requires a normalization law.
+
 ## Constructing the measured FZ tensor
 
 [The FZ version](FZTensors.lean) constructs the stress tensor, its hook labels, the matching equality and the real readings in the original multiplet. The two entry points keep the choice between Ward locality and generation by compact chart samples. They use the same physical scalar and [the same collision data](PhysicalTensors.lean).
