@@ -4,6 +4,16 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## The odd estimate from Ward locality
+
+[The estimate for the original physical circles](WardCircles.lean) needs only `WardLocality` for the local approximation step. [The operator estimate](RatioOdd.lean) derives `fineOdd`. In particular the proof no longer takes `OperatorLocality`, a uniform bound on the two enlarged input columns, or a sharp annular estimate as an additional assumption.
+
+Fix a support radius $R>0$, the localization radius, the growth degree and its coefficient. Choose the time bump and the leading constant now. For any scale $e$ and $0<s\leq1$, take $1+n\geq1/s$. The [cone estimate](RatioCrop.lean) sends the original energy band $Ee$ into $(1+n)e$ under the adapted boost at $\tau=sE$. The [longitudinal bound](RatioTime.lean) controls the time frequency of the pushed test independently of $s$ and $e$. This justifies the same inverse time average for every choice.
+
+The [box estimate](RatioPrice.lean) combines a spatial volume proportional to $e^{-3}$ with a Fourier volume proportional to $(\tau e)^3/\tau$. The square root costs one power of $\tau$. The [return to the original shell](RatioShell.lean) contributes $\tau^{5/2}$, giving a bound $B(sE)^{7/2}$. The threshold for $E$ may depend on the chosen enlargement and the field. The leading constant $B$ is fixed before either is chosen.
+
+The resulting gap theorem still assumes physical circles, the field and stress identities, a nonzero root and the stated kinematic, label and ordinary-charge hypotheses.
+
 ## A uniform constant for the two input columns
 
 [The crop estimate](JointBox.lean#L27) applies to any odd slice that admits simultaneous local polynomial approximations and satisfies a polynomial energy bound. The two smoothed columns act on inputs up to $(1+n)e$. Their outputs need no cutoff. For every fixed nonnegative integer $n$, the estimate holds for all sufficiently narrow transverse rectangles. It has the **same leading constant for every $n$**. The width threshold may depend on $n$ and the slice.
