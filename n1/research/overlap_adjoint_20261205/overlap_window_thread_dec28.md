@@ -15,6 +15,10 @@ half-overlap, periodic fundamental links, angle zero,
 trivial imposed center, original vacuum and all saturations.
 Take the cutoff limit at fixed selected period first.
 
+* [Four-axis running §§1–4](overlap_order_running_dec26.md)
+  **ba6bc61899545c7db2ba84f64bdcf0d81f561da5**.
+* [Fixed order §1](overlap_order_limits_dec26.md)
+  **3d5c89f9b1486d69f80da15a82b4fbf4979b3406**.
 * [Borders (1)–(5)](overlap_window_borders_dec28.md)
   **abb3dd6279f794bf8fe8bf97120597322d28b53f**.
 * [Birth §§1–2](overlap_division_birth_dec25.md)
@@ -60,8 +64,13 @@ We need the term **linear** in one of the weights in Borders (1).
 We give a bound for its middle interval. No charged or neutral
 observable is normalized by a conditional expectation. Use the
 actual unmarked step of Integrand, with the four centered boxes,
-its fitted wave and the original compensated gauge action. Keep
-the choices and delay of Linear, Tree and Match. Let
+its fitted wave and the original compensated gauge action. Use the fixed order $D=5$, $m=4$, $J\ge6$ of Fixed order §1,
+with the six-derivative, two-moment comparison of Four-axis
+running §§2–3 and its diagonal antiperiodic wave. Throughout
+use Linear, Tree, Loop, Match and the unmarked remainders in
+that precise version, including Four-axis running (3)–(4).
+Keep the finite reserves for the charged comparisons before
+the choices of $L,h$, delay and minimum side. Let
 $x_j=x+j\ell$. Here a scale polynomial $p_j$ can change by a
 fixed power of $1+b(x_{j+1})+S_{x_{j+1}}$ as in Components.
 It is $o(x_j^\delta)$ for every $\delta>0$.

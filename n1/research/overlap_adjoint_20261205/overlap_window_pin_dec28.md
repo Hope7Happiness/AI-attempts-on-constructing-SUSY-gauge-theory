@@ -15,8 +15,12 @@ half-overlap, periodic fundamental links, angle zero,
 trivial imposed center, original vacuum and all saturations.
 Take the cutoff limit at fixed selected period first.
 
+* [Four-axis running §§1–4](overlap_order_running_dec26.md)
+  **ba6bc61899545c7db2ba84f64bdcf0d81f561da5**.
+* [Fixed order §1](overlap_order_limits_dec26.md)
+  **3d5c89f9b1486d69f80da15a82b4fbf4979b3406**.
 * [Thread (1)–(5)](overlap_window_thread_dec28.md)
-  **180bd1ca94389cff73d4c4c69f17c3ea0458814b**.
+  **5600e611a4a8d3063099f7139f73c985a1344ea5**.
 * [Borders (1)](overlap_window_borders_dec28.md)
   **abb3dd6279f794bf8fe8bf97120597322d28b53f**.
 * [Four §1](overlap_window_four_dec28.md)
@@ -81,12 +85,17 @@ of Match through order two have integer charge zero. Its
 redistributions use the same charge projections, symmetry
 averages and indicator identities as in that proof.
 The two eigenvalues of every $M_j$ are positive, with common
-eigenvectors $(1,\pm1)$ by Scalar. For the signed eigenvalue
-apply Match §5 to this Inverse construction as the first
-of the two normalized representations there. The same
-uniform tangent and the two mode test give the bounded
-ratio on every interval. Log §§1–2 give the comparison with
-$\beta_t/\beta_j$. The ratio of the eigenvalues of the
+eigenvectors $(1,\pm1)$ by Scalar. As in Thread use $D=5$, $m=4$, $J\ge6$ of Fixed order §1
+and the four-axis comparisons throughout. For the signed
+eigenvalue use Match §5 in the version of Four-axis running
+§§2–4, with this Inverse construction as the first normalized
+representation. Its test at level $i$ uses the two opposite
+modes $\pm\pi(1,1,1,1)/n_i$ of the actual spin character.
+Both readings have error $O(n_i^{-1}+p_i x_i^{-1/2})$ by
+the first moment and short-tail comparison of Four-axis
+running (5). Dividing at both ends gives the bounded ratio
+on every interval. Four-axis running (1) gives the comparison
+with $\beta_t/\beta_j$. The ratio of the eigenvalues of the
 product differs from one by at most $C_b x_j^{-b}$ by
 Transport (4), which gives (1).
 
