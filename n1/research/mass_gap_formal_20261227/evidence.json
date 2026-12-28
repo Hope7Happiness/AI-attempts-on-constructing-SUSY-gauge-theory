@@ -307,6 +307,11 @@
       "file": "formal_finite_separation_review_dec28.md",
       "blob": "7647f6cd00f0093659d4a572349ba05f9bb3d675",
       "input": "3d3302507e7b89a98b104ffb2625355cdc4d8532"
+    },
+    "exterior": {
+      "file": "formal_exterior_review_dec28.md",
+      "blob": "0eac666e96629b8cf48ae24a8879b741ca08d110",
+      "input": "97040593f3621f78978996336b0d471eb478a7ec"
     }
   },
   "modules": {
@@ -1520,7 +1525,27 @@
     "XuGap.SiteSum": "acea6e113dbac7e8ed4fd1f98a296b4b3be4aae4",
     "XuGap.SiteWard": "3f0cff754102499279dbe7badccb87a2e6c80830",
     "XuGap.SeparatedTests": "822403579ad1cce4a8e4a6730eafee46456eb3b7",
-    "XuGap.SeparatedGap": "9146d0c1c9ad66480357ba0b9d6b11bc90bca041"
+    "XuGap.SeparatedGap": "9146d0c1c9ad66480357ba0b9d6b11bc90bca041",
+    "XuGap.AngularMonomial": "65559a351bcb49a371c1446859c5db9bf288a572",
+    "XuGap.BufferSymbol": "2feb879f385946efb8834c2fe41c93448eeae2da",
+    "XuGap.AngularError": "900ce854990a8e64abc953b5f5b6ee36482d14d6",
+    "XuGap.BufferBound": "0f2971e8a5085efd22861c570f706cf68f0fee14",
+    "XuGap.ModeDegree": "921363610fd320e08c0fd547e961ab9d7ade9a65",
+    "XuGap.SmallMoments": "5b2b6317c5951c0ac976b4c21a20ae7f1b4ea821",
+    "XuGap.BufferedState": "593143365140eb995d4e7cfc9606c17ffba12a34",
+    "XuGap.DisplacedDegree": "f649d11c0a17375d560908d64c463c821583c996",
+    "XuGap.DenseProbe": "50444b3b282d7e25681f9eb049d1dc008120ce10",
+    "XuGap.EuclideanError": "3525f83d807007fd5aa18ca3aa0fab020bb0ecc3",
+    "XuGap.DetectSmear": "15e0607b5a3951b06d97d4af91fb16f5b40ac8a9",
+    "XuGap.IntegratedError": "ca3b15922b6be2f32b1a6b99713695305fa17e1c",
+    "XuGap.CollisionList": "b84d453669584065297ab1cfcf789070b446a37b",
+    "XuGap.DetectParity": "1f8e880f49b794e27151823d097712b1fe6d4222",
+    "XuGap.MomentExpansion": "3022a740a72e4d8f91b78603359be1a467834466",
+    "XuGap.ProbeSpan": "1286a4abf16af68f71ffd002126f98daeaaf4b57",
+    "XuGap.ExteriorStates": "37d366da5c04d82c9e7ccd92fd09287abce870db",
+    "XuGap.MomentGap": "f97c0ebd407534283adbed5a0e464ca138523506",
+    "XuGap.IntegralGap": "36e35b977e7781a27b453b136fe7369bbbef636a",
+    "XuGap.ExteriorGap": "bb78042157094cebbf604911431520f6655c4eb6"
   },
   "evidence": {
     "A3": [
