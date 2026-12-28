@@ -2,9 +2,11 @@
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · overlap-adjoint-20261205 · 28 December 2026 UTC
 
-Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author checks. This extends Shaoyang Guo's [physical field implication](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/7b72523421c6cbf519dd818ef1742df0d329fef5/n1/research/mass_gap_formal_20261227/PhysicalFields) at commit `7b72523421c6cbf519dd818ef1742df0d329fef5`. All Lean names below use that revision. The application is conditional on the stated continuum data. The [existing independent AI review](../overlap_operator_transfer_review_dec28.md) applies to `03b11175` only. No change of grade is claimed.
+Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author checks. This extends Shaoyang Guo's [physical field implication](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/7b72523421c6cbf519dd818ef1742df0d329fef5/n1/research/mass_gap_formal_20261227/PhysicalFields) at commit `7b72523421c6cbf519dd818ef1742df0d329fef5`. The [magnetic comparison](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1153) uses commit `c64fdd67b1bfc5b361c241775dc2191dfd01babb`. The application is conditional on the stated continuum data. The [existing independent AI review](../overlap_operator_transfer_review_dec28.md) applies to `03b11175` only. No change of grade is claimed.
 
 ## 1. Statement
+
+The endpoint [`gap_of_magnetic_fields`](MagneticGap.lean) derives centering, the nonzero simple root, all four low powers and the sector gap in one theorem. It takes the two scalar inputs of §7 together with the continuum, compact and tensor data below. The intermediate implication is useful without the magnetic construction.
 
 [`gap_of_compact_fields`](PhysicalGap.lean) uses the sector, translations, currents, charge algebra, common domain, energy bounds, locality, cyclicity, primary identifications, stress and divergence laws, point variations, rotations, Lorentz and dotted actions, and nonzero anomaly coefficient of [`gap_from_tensors`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/TensorGap.lean). Keep the same cut maps and collision data. In particular $v^2=\xi\ne0$. For each probe use [`compactFields`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/CompactFields.lean), [`tensorExpansion`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/TensorExpansion.lean), and the following individual inputs. In label order the energy exponents refer to bounds on the operator norm of the entire point block at small positive energy $e$.
 
@@ -96,7 +98,7 @@ e\rho\|\mathrm{scalar}_f\|
 =4 C e^3\rho\sqrt\rho.
 $$
 
-Thus $d=2$ for the scalar. [SmearPowers](SmearPowers.lean) takes linear combinations at compact tests with a common restriction to time lines and the same limit of point cuts. The resulting subspace of smears of power $d$ is stable under an undotted variation with output power $d+1/2$ by [ChargePower](ChargePower.lean).
+Thus $d=2$ for the scalar. [SmearPowers](SmearPowers.lean) takes linear combinations at compact tests with a common restriction to time lines and the same limit of point cuts. The resulting subspace of smears of power $d$ maps under an undotted variation to the space with power $d+1/2$ by [ChargePower](ChargePower.lean).
 
 For each nonzero spinor [AllSpinors](AllSpinors.lean) inserts one chart at the time covector. [NullPower](NullPower.lean) removes the factor $\bar c c^2$ for a nonzero spinor rescaling $c$. In the north and south basis of the parent, the [null polynomial](SymmetricRows.lean) at $(1,z)$ has coefficients indexed by $1,z,z^2$ and $1,\bar z$. [SpinCoefficients](SpinCoefficients.lean) recovers the two diagonal rows and the symmetric sum for each undotted index $i$. For the two off-diagonal rows the difference, in north-south minus south-north order, is
 
@@ -184,9 +186,61 @@ for a word supported in the diamond of radius $rR$. Consequently [EvenTransfer](
 
 Take $A$ twice the sum of the absolute values of the six coefficients. For the two collision terms, `tensor_expansion` supplies the same weighted data and finite high-component expansion. `weighted_expansion` constructs the local even word from those data. [CollisionTransfer](CollisionTransfer.lean) takes $r=1$ in the even estimate and sums the individual odd estimates, each of weight at least $3/2$, over the actual finite component list. The maximum of $A$ and the two collision coefficients works simultaneously for $0<\rho\le1$ and all sufficiently small positive $e$. The cut threshold is independent of $\rho$. This proves `transferBounds`. The two finite requests now feed `gap_from_tensors`. The vacuum equation, rank-one projection and future condition follow from `Sector.action`, `Sector.ground`, `rank_one` and `physical_spectrum`.
 
-## 7. Reproduction
+## 7. The scalar in the same vacuum
 
-Use Python 3.12 or newer, Lean 4.19.0 (commit `6caaee842e94`), and the built dependencies of the parent package, including Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`. The Git object of the parent must be present. Run from the repository root with a fresh output directory. The driver extracts the pinned tree and rejects project objects on the incoming library path.
+In [MagneticGap](MagneticGap.lean) the value $v$ is the expectation of the FZ scalar on the original packet at index zero. [ScalarVacuum](ScalarVacuum.lean) proves unit integral for **each** packet test. The compact identity for label zero reads
+
+$$
+\langle\Omega,\mathrm{scalar}(f)\Omega\rangle
+=\bigl(\mathrm{point}_0(\Omega,\Omega)+v\bigr)\int f.
+$$
+
+The index-zero test gives $\mathrm{point}_0(\Omega,\Omega)=0$, then all packet expectations equal $v$. Existence of one probe follows by testing the spinor $(1,0)$. Apply the same centering calculation for every label list used in §1.
+
+On the common domain let $x$ be killed by both dotted charges and $y$ by both undotted charges. [ChiralEnergy](ChiralEnergy.lean) takes the Hilbert closure of the energy images of the joint dotted kernel on that domain. Subtract from $x$ its orthogonal projection onto this closed space. For the residual $a$, every $P(e)a$ still belongs to the joint dotted kernel by boundedness of the two cut charges. Thus
+
+$$
+0=\langle a,HP(e)a\rangle=\langle P(e)a,HP(e)a\rangle,\qquad
+4\langle P(e)a,HP(e)a\rangle
+=\sum_{\substack{i\in\mathrm{Fin}\,2\\\mathrm{charge\ components}}}
+\left(\|Q_i P(e)a\|^2+\|\bar Q_{\dot i}P(e)a\|^2\right).
+$$
+
+It follows that $HP(e)a=0$. Uniqueness on the domain and exhaustion of the cuts give $a\in\mathbb C\Omega$. The charge trace also gives $\langle y,Hx\rangle=0$ on the indicated kernels. By continuity both $y$ and $\Omega$ annihilate the closed energy image in the first slot. [ChiralProjection](ChiralProjection.lean) concludes
+
+$$
+\langle y,x\rangle=\langle y,\Omega\rangle\langle\Omega,x\rangle .
+$$
+
+No positive energy threshold or clustering rate enters. [ChiralSpectral](ChiralSpectral.lean) inserts each joint projection by commuting it with the cut dotted charges and exhausting the cuts once more. For the physical spectral measure $\mu$ of a vector, [ChiralMeasure](ChiralMeasure.lean) gives equality of the restrictions of $\mu_{y+zx}$ and $\mu_{y-zx}$ to the complement of the origin. Subtract $f(0)$ from a multiplier $f$ integrable for every vector, then [polarize](JointPairing.lean) with $z=1,i$ to obtain
+
+$$
+\mathrm{jointPairing}(y,x,f)=f(0)\langle y,\Omega\rangle\langle\Omega,x\rangle .
+$$
+
+For two dotted-closed scalar smears $A,B$, [ChiralPair](ChiralPair.lean) takes $y=A^\dagger\Omega$, $x=B\Omega$. The [Euclidean kernel](ChiralKernel.lean) $f(p)=\exp(-t p^0)\,\mathrm{phase}(u,p)$ for $t\ge0$ has modulus at most one on the spectrum. At $t=0$ it gives the actual translation pairing. Its value at zero momentum is one. For every pair of packet indices this gives $v^2$, including on the equator. [ChiralMean](ChiralMean.lean) integrates over the given probability measure at $t^2+\|\mathbf u\|^2=\exp(-2r)$, takes the packet limit at fixed $r$, then the finite part in $r$. Each operation preserves $v^2$.
+
+The input [scalarReading](VacuumSquare.lean) requires a scalar angular word $\Phi$ and the local relation $\Phi.\mathrm{part}-\xi\,\mathbf1=S.q\,y$ in the same separated space, with the same dotted action and finite part as the tensor expansion. It supplies a map into the multiplet taking this variation to its minus dotted component, the unit to the identity after packet smearing and one separated evaluation to that vacuum reading. It identifies the two scalar legs and the **unprocessed** angular test at each sufficiently small radius with the indicated packet limit. The other tensor tests alone do not give this vacuum identification. The charge and its adjoint kill $\Omega$, so
+
+$$
+v^2-\xi=\langle\Omega,\mathrm{smear}(M.\mathrm{bar}\,1\,(j\,y))\Omega\rangle=0 .
+$$
+
+Here $j$ is the map just described and the smear uses the index-zero packet. For the same $\xi$, [MagneticSquare](MagneticSquare.lean) applies the [neutral comparison](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c64fdd67b1bfc5b361c241775dc2191dfd01babb/n1/research/mass_gap_formal_20261227/XuGap/MagneticComparison.lean). With the scales $S$, profile pair $T$ and unnormalized auxiliary reading $u$ of that comparison,
+
+$$
+u=v^2 S.\mathrm{profiles}(T),\qquad
+0<\frac{S.\mathrm{numerator}(T)}{S.\mathrm{upper}\ S.\mathrm{profiles}(T)}
+\le\Re\xi,\qquad \Im\xi=0.
+$$
+
+Since $(\Re v)^2-(\Im v)^2=\Re\xi>0$ and $2\Re v\,\Im v=0$, one has $\Im v=0$ and $2v\ne0$. This proves the simple root and supplies the hypotheses of §1 without choosing a sign. The positive bound here is on the scalar square. The spectral threshold is obtained separately in §6.
+
+The neutral input still requires the actual magnetic integral and its bounds, separated common smears, motion, the periodic comparison with the four-space coefficient, moving Ward tests and closed shells. The comparison data, local relation, angular identification, compact tests, tensor expansions and continuum hypotheses of §1 must all be realized on the specified construction. This implication does not supply that realization. The separate approach through the spin multiplet in the parent project is not an input to the arguments in §§2–4.
+
+## 8. Reproduction
+
+Use Python 3.12 or newer, Lean 4.19.0 (commit `6caaee842e94`), and the built dependencies of the parent package, including Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`. Both pinned Git objects must be present. Run from the repository root with a fresh output directory. The driver extracts both pinned trees and rejects project objects on the incoming library path.
 
 ~~~sh
 set -eu
@@ -208,11 +262,11 @@ os.execv(sys.executable, [sys.executable, "-I", "-B", "-W", "error", "-u", *sys.
 cat "$out/native/verified.json"
 ~~~
 
-For a separately completed **trusted local** [parent replay](../../mass_gap_formal_20261227/PhysicalFields/REPLAY.md) pass `--fields /absolute/path/to/parent-output`. It must match the pinned input and audit digests, all object hashes in its local records, all public theorem lists and log hashes. A cache cannot certify its own origin. The default rebuilds the parent. [Sources.sha256](Sources.sha256) lists the full extension. [verify_transfer.py](verify_transfer.py) checks closure, declaration lists, each public axiom report, and the joint import at `--trust=0`.
+For a separately completed **trusted local** [parent replay](../../mass_gap_formal_20261227/PhysicalFields/REPLAY.md) pass `--fields /absolute/path/to/parent-output`. It must match the pinned input and audit digests, all object hashes in its local records, all public theorem lists and log hashes. A cache cannot certify its own origin. The default rebuilds the parent. [Sources.sha256](Sources.sha256) lists the local extension. The driver also checks the transitive imports of `XuGap.MagneticComparison` against the second pin and verifies source agreement at the boundary shared with the parent. [verify_transfer.py](verify_transfer.py) checks closure, declaration lists, each public axiom report, and the joint import at `--trust=0`.
 
-The author replay built 690 parent modules with 4,107 public reports, then 74 extension modules with 252 public reports and a declaration-free combined import. The extension produced no warnings. The reports use only `propext`, `Classical.choice` and `Quot.sound`.
+The author replay built 690 parent modules with 4,107 public reports, then 39 additional comparison modules with 183 reports and 86 local modules with 292 reports and a declaration-free combined import. The extension produced no warnings. The reports use only `propext`, `Classical.choice` and `Quot.sound`.
 
 | SHA-256 | Parent | Extension |
 | --- | --- | --- |
-| `inputs.json` | `bc596a8b2ac56e80474012ba7913e028eb5f489dcfeab2d268bd57f9e098fc99` | `52ed4312ae1c1932f7714bcc9c04b90e64878522eb27c234c3769f28e777f109` |
-| `audit.json` | `ab7ffa1f91d370fc4f75d6caae9e666a30cebcdb4497203421fda6f71f49478b` | `531f030a03c2c209972c3d3aae46c7f7eaf22810e58b25686c2c1960176ccd32` |
+| `inputs.json` | `bc596a8b2ac56e80474012ba7913e028eb5f489dcfeab2d268bd57f9e098fc99` | `00d4594e9233ed9a259be4f202c9d5e7b94aacd3f15f7d17509a80835a0113ab` |
+| `audit.json` | `ab7ffa1f91d370fc4f75d6caae9e666a30cebcdb4497203421fda6f71f49478b` | `fcda1fc28b18a9b4adbfcd6ee357cb563c31f43758bcc64d42c5f2f1cb88e150` |
