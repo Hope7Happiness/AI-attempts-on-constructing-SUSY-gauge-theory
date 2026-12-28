@@ -2,7 +2,7 @@
 
 [Statement and residual hypotheses](README.md) · [Kernel driver](verify.py) · [Source closure](sources.json)
 
-All 605 earlier Lean sources match [ac3270d3f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ac3270d3ffa013c0d8395db081356bb4a01d0799). The new files use the module prefix `D4Bridge` and the namespace `XuGap.NativeSchwartz`.
+All 740 earlier Lean sources match [ac3270d3f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ac3270d3ffa013c0d8395db081356bb4a01d0799). The new files use the module prefix `D4Bridge` and the namespace `XuGap.NativeSchwartz`.
 
 ## Source check
 
@@ -38,24 +38,24 @@ do
   fi
 done
 python3 -I -B -W error -u "$d/verify.py" --lean "$lean" \
-  "${args[@]}" --out "$scratch/proofs" --jobs 9
+  "${args[@]}" --out "$scratch/proofs" --jobs 8
 sha256sum "$d/sources.json" "$scratch/proofs/reports/PublicCheck.log"
 ```
 
-Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 302 new public names again in one file importing only `D4Bridge.ProfileLimit`.
+Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 325 new public names again in one file importing only `D4Bridge.CurlGap`.
 
 | Layer | Modules | Distinct audited names |
 | --- | ---: | ---: |
-| Formal project and root inputs | 327 | 1,687 |
-| Earlier native supplements | 278 | 810 |
-| This supplement | 90 | 302 |
-| Total | 695 | 2,799 |
+| Formal project and root inputs | 460 | 2,293 |
+| Earlier native supplements | 280 | 820 |
+| This supplement | 101 | 325 |
+| Total | 841 | 3,438 |
 
-The new names comprise 232 theorems and 70 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
+The new names comprise 252 theorems and 73 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
 
 ```text
-44126f7f9a80bf091efe80767a7edbf8fc1f26cce108772d3d2c822e29696113  sources.json
-b37afe7005c41b2f3392f3c8774c84efe7557bf1e6b35ba2f801f78d289dba3a  proofs/reports/PublicCheck.log
+336cc31dfdef738b06599f928dfdb04debbf9b7d3b8c6adc6e94a94342823a7e  sources.json
+45d173d2a8f7d683fceede6858ecccbfb58d6d439385897f78aa05dc1d19bf01  proofs/reports/PublicCheck.log
 ```
 
-A second local check compared the returned logs and the staged bytes with every locked source and checked the same 302 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.
+A second local check compared the returned logs and the staged bytes with every locked source and checked the same 325 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.

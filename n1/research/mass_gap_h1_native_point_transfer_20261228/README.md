@@ -4,6 +4,25 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## The two current curls
+
+For each chirality and each fixed spinor $z$, let $X$ be the current curl in the original multiplet chart. Write $R_G(E,t)$ for its transfer measurement with the single ring $G$ defined below, at energy $E$ and relative radius $0<t\le 1$. The [curl criterion](CurlCore.lean#L31) proves
+
+$$
+\|X(E)\|=o(E^{9/2})
+\quad\Longleftrightarrow\quad
+\exists K\ge0,\ \forall t\in(0,1],\
+\limsup_{E\downarrow0}\frac{\|R_G(E,t)\|}{E^{9/2}}\le Kt^{7/2}.
+$$
+
+The chart has axial covariance. The sector satisfies Ward locality. The two rooted gradient identities use a nonzero root and its reflected partner. Under these assumptions the proof supplies the coarse bound with $t^{3/2}$, the vanishing central piece and vacuum decay. The constant in the display may depend on $z$ and the chirality.
+
+1. [The shell calculation](OddComponent.lean) uses the rooted identities on the original and reflected circles. [The vacuum estimate](ShellVacuum.lean) first controls just the timelike projection. The chart's local spectrum puts the curl vacuum column inside that projection. [Transfer reversal](ForwardProfile.lean) permits the use of this forward column.
+2. [The criterion on a countable space](CurlCriterion.lean) uses the local spectrum and the vanishing low-frequency tail. Passing through a small word core preserves both physical columns and labels. This removes the countability condition on the original space.
+3. An extra factor $\sqrt E$ from a supercharge gives [order-five decay of each Cartesian component](FifthCurl.lean#L60). The maximum is over a finite set. [The gap theorem](CurlGap.lean#L54) combines this decay with the existing outer tail and stress argument. It concludes $HP(e)=0$, a one-dimensional vacuum band, and $p=0$ or $p_0^2-\|\mathbf p\|^2\ge e^2$ on the joint support, for a common $e>0$.
+
+The final implication uses the displayed sharp bound on both curls, the chart and gradient hypotheses, the dagger and stress identities, field matching, self-conjugate labels and the ordinary stress system. This step does not construct an instance of those physical data.
+
 ## A single annular profile in the original energy units
 
 For $\frac32\le d\le6$, [`profile_iff`](ProfileLimit.lean#L38) proves a necessary and sufficient condition for $\|A(E)\|=o(E^d)$. Here $A(E)$ denotes one original point field compressed at energy $E$. The assumptions are Ward locality, $\|A(E)^*\Omega\|=o(E^d)$, and the two coarse bounds below. These hypotheses matter for the forward implication from a sharp annular bound to decay of the full operator.
