@@ -31,7 +31,7 @@ theorem JointSpectrum.spatial_energy (S : JointSpectrum H) :
   by_cases h : p.1 ≤ 1 <;> simp [spectralEvent,energySymbol,h]
 
 omit [CompleteSpace H] in
-theorem JointSpectrum.spatial_subset (S : JointSpectrum H) (s : Set FourMomentum)
+theorem JointSpectrum.spatial_subset_apply (S : JointSpectrum H) (s : Set FourMomentum)
     (hs : MeasurableSet s) (he : s ⊆ {p | p.1 ≤ 1}) (x : H) :
     (S.spatialAt 1).P s ((S.spatialAt 1).P {p | p.1 ≤ 1} x) = (S.spatialAt 1).P s x := by
   rw [S.spatial_energy,S.spatial_event,← ContinuousLinearMap.mul_apply,
@@ -63,7 +63,7 @@ theorem ContinuumSector.spatial_smear (X : ContinuumSector S L ι) (i : ι)
 
 #print axioms XuGap.JointSpectrum.spatial_event
 #print axioms XuGap.JointSpectrum.spatial_energy
-#print axioms XuGap.JointSpectrum.spatial_subset
+#print axioms XuGap.JointSpectrum.spatial_subset_apply
 #print axioms XuGap.ContinuumSector.spatial_smear
 
 end XuGap

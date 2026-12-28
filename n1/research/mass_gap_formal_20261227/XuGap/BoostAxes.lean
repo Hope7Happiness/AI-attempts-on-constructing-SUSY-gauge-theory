@@ -13,7 +13,7 @@ variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
     {L : Type*} [Group L] [TopologicalSpace L] {S : JointSpectrum H}
     {A : LorentzAction S L} {E j : ℝ} (R : Spatial ≃ₗᵢ[ℝ] Spatial)
 
-theorem split_square (p : FourMomentum) :
+theorem jointVector_square (p : FourMomentum) :
     ‖jointVector p‖^2 = ‖p.1‖^2 + ‖p.2‖^2 := by
   rw [PiLp.norm_sq_eq_of_L2,Fin.sum_univ_succ,PiLp.norm_sq_eq_of_L2]
   rfl
@@ -45,9 +45,9 @@ def spatialAxes : Momentum ≃ₗᵢ[ℝ] Momentum where
   norm_map' k := by
     change ‖jointVector (spatialTurn R (splitPosition k))‖ = ‖k‖
     apply (sq_eq_sq₀ (norm_nonneg _) (norm_nonneg _)).mp
-    have h := split_square (splitPosition k)
+    have h := jointVector_square (splitPosition k)
     rw [jointVector_split] at h
-    rw [split_square,h,spatialTurn,LinearIsometryEquiv.norm_map]
+    rw [jointVector_square,h,spatialTurn,LinearIsometryEquiv.norm_map]
 
 theorem spatialAxes_joint (p : FourMomentum) :
     spatialAxes R (jointVector p) = jointVector (spatialTurn R p) := by
@@ -81,7 +81,7 @@ theorem forward_rapidity (E : ℝ) (p : FourMomentum) :
     rw [show pole 2 = 1 by simp [pole]]
     ring
 
-#print axioms XuGap.split_square
+#print axioms XuGap.jointVector_square
 #print axioms XuGap.spatialAxes_joint
 #print axioms XuGap.spatialAxes_time
 #print axioms XuGap.spatialAxes_interior

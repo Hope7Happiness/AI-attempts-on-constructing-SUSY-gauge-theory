@@ -45,7 +45,7 @@ theorem columnRegion_apart {x y : Spatial} (h : 24 < ‖y-x‖) (e : GapScale) :
     apart (columnRegion e x) (columnRegion e y) := by
   simpa only [zero_add] using apart_translates (inv_pos.mpr e.property.1) 0 h
 
-theorem ContinuumSector.column_bound (X : ContinuumSector S L ι)
+theorem ContinuumSector.odd_columnAt_bound (X : ContinuumSector S L ι)
     (w : LiftGrowth (S.cut e) Y m C) (f : ContDiffBump (0:ℝ)) (x : Spatial) :
     ‖X.columnAt w f x‖ ≤ 2 * liftCost C m (timeBump f) :=
   (S.transport_bound _ _).trans (((S.oddCuts X.ground e).transfer w).norm _ _)
@@ -58,11 +58,11 @@ def LocalColumns.band (a : LocalColumns X w f) :
   B := X.columnAt (w.starred (S.cut_star _)) f
   contA v := (S.transport_cont _ v).comp (oddPlace_cont e)
   contB v := (S.transport_cont _ v).comp (oddPlace_cont e)
-  boundA := X.column_bound w f
-  boundB := X.column_bound _ f
+  boundA := X.odd_columnAt_bound w f
+  boundB := X.odd_columnAt_bound _ f
   locality x y h v := (a.input x v).exchange (columnRegion_apart h e) (a.input y v)
 
 #print axioms XuGap.columnRegion_apart
-#print axioms XuGap.ContinuumSector.column_bound
+#print axioms XuGap.ContinuumSector.odd_columnAt_bound
 
 end XuGap

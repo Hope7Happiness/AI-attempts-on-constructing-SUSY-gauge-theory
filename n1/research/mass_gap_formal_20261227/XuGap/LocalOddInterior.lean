@@ -77,7 +77,7 @@ def LocalColumns.interior (a : LocalColumns X w f)
   f := f
   short := hf
   smear := X.column_vacuum w f
-  subset := (S.rescale e).spatial_subset
+  subset := (S.rescale e).spatial_subset_apply
   comm s hs t x := by
     rw [(S.rescale e).spatial_event,← ContinuousLinearMap.mul_apply,
       ← ContinuousLinearMap.mul_apply]

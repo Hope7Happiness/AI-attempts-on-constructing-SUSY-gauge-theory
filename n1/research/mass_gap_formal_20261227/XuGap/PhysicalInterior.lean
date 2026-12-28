@@ -31,7 +31,7 @@ def ContinuumSector.oddInterior (hi : X.fields.parity i = true)
   f := f
   short := hf
   smear := X.spatial_smear i f
-  subset := S.spatial_subset
+  subset := S.spatial_subset_apply
   comm s hs t x := by
     rw [S.spatial_event,← ContinuousLinearMap.mul_apply,← ContinuousLinearMap.mul_apply]
     exact congrArg (fun D : H →L[ℂ] H => D x)
