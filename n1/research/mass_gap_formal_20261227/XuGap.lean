@@ -37,3 +37,4 @@ import XuGap.SpacelikeGap
 import XuGap.AngleMatch
 import XuGap.OrbitalFixed
 import XuGap.WilsonGap
+import XuGap.SurfaceGap

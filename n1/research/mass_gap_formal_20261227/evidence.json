@@ -237,6 +237,11 @@
       "file": "formal_wilson_gap_review_dec28.md",
       "blob": "747c3803e3179636dcd18b9b75c6a26c14f70d70",
       "input": "0c2761a2c07c3b248668ff091739ea95c6c37934"
+    },
+    "surface_gap": {
+      "file": "formal_surface_gap_review_dec28.md",
+      "blob": "bf1b3389f508bd1f8793728063a4202130f78c9f",
+      "input": "9d1e486c5c796349a19a43101a30fae069e5096f"
     }
   },
   "modules": {
@@ -1083,7 +1088,19 @@
     "XuGap.WilsonWeight": "124bb545705d2a7a7226221ca244eec7ce887578",
     "XuGap.WilsonStabilizer": "d9c3d1a6c01c678a36b6bad4e82380faeefb5a1f",
     "XuGap.WilsonSheet": "99902251e053dc89b930ef8d9f64fa00790d4568",
-    "XuGap.WilsonGap": "fab0107aab4ef2c71623a6df9e263717245e832a"
+    "XuGap.WilsonGap": "fab0107aab4ef2c71623a6df9e263717245e832a",
+    "XuGap.LocalDamping": "ac482b983fef2a5a246362094d543516e49ea57c",
+    "XuGap.OperatorCluster": "b4c3772b326bdbd503ff868b260db050b3c687ae",
+    "XuGap.ClusterFunctional": "20a98da1b5f778a5844971b904e5b1547ec3d82e",
+    "XuGap.ClusterOperator": "5915056763c898e9d80442b8de322370b424fb20",
+    "XuGap.UniformDamping": "d9fc24b7f9a4129e55d2725b6b58a947c4380489",
+    "XuGap.CutRemainder": "63635a957ddf3f9ae79ceb640c79aa1e2490834a",
+    "XuGap.WindowExpansion": "645452237efc436fa53efbbc89ac40dd2652b98f",
+    "XuGap.RadialTable": "9273c850bfb6c81ff0a43c3fb338bc64776e3edf",
+    "XuGap.SurfaceRemainders": "201e1384d4e97753158023b5db13d509e4417079",
+    "XuGap.SurfaceTrace": "975ed17e9cc60f9a2602b8d46e06bb48bbc8d7c1",
+    "XuGap.SurfaceCurl": "c6701b2c5ab0bcd0db6faf6936f7a4e397cf5dea",
+    "XuGap.SurfaceGap": "58c9cea006334cb9308cafeace61c3671163d889"
   },
   "evidence": {
     "A3": [
