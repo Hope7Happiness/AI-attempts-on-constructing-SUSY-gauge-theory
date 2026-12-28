@@ -57,6 +57,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_actual_positive_masks_and_source_column_dec29`](mass_gap_d01_actual_positive_masks_and_source_column_dec29) | 9 | Actual positive spectral masks and complete-coordinate source discrepancy |  |
 | [`n1/research/mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229`](mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229) | 11 | Actual rational spectral masks and all-rank native edge identities |  |
 | [`n1/research/mass_gap_d01_global_observer_joint_low_review_dec29`](mass_gap_d01_global_observer_joint_low_review_dec29) | 7 | Actual global observer compression and full fixed-degree grouped low error |  |
+| [`n1/research/mass_gap_d01_local_integer_charge_bare_startup_dec29`](mass_gap_d01_local_integer_charge_bare_startup_dec29) | 4 | Actual integer-charge projection and strong bare failed-action mark |  |
 | [`n1/research/mass_gap_d01_original_annealed_observer_gram_dec29`](mass_gap_d01_original_annealed_observer_gram_dec29) | 6 | Original history annealed observer Gram |  |
 | [`n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229`](mass_gap_d01_original_critical_log_source_and_borel_20261229) | 13 | Original actual D01 critical-log source estimates and Borel history |  |
 | [`n1/research/mass_gap_d01_ultrasoft_inverse_observer_scope_dec29`](mass_gap_d01_ultrasoft_inverse_observer_scope_dec29) | 11 | Original ultrasoft row and adaptive observer scope |  |
@@ -73,6 +74,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_C2_actual_rH_dilation_weighted_point_20261228`](mass_gap_h1_C2_actual_rH_dilation_weighted_point_20261228) | 15 | Actual rH dilation and weighted physical point source realization |  |
 | [`n1/research/mass_gap_h1_C2_actual_separated_point_uniform_blocks_20261229`](mass_gap_h1_C2_actual_separated_point_uniform_blocks_20261229) | 13 | H1 C2: actual center-time block read and uniform separated point powers |  |
 | [`n1/research/mass_gap_h1_C2_actual_shape_average_dec29`](mass_gap_h1_C2_actual_shape_average_dec29) | 7 | Actual shape-average point read, uniform bound and adjoint |  |
+| [`n1/research/mass_gap_h1_C2_actual_smooth_shape_graph_dec29`](mass_gap_h1_C2_actual_smooth_shape_graph_dec29) | 6 | Actual smooth shape graph approximation |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_matrix_and_pullback_20261229`](mass_gap_h1_C2_actual_time_matrix_and_pullback_20261229) | 16 | Actual H1 unit-time matrix, dilated point form and pullback separated fields |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_odd_refined_limit_20261228`](mass_gap_h1_C2_actual_time_odd_refined_limit_20261228) | 18 | Actual time-only odd refined Eq4 limit from original compact smears |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_only_map_20261228`](mass_gap_h1_C2_actual_time_only_map_20261228) | 8 | Actual time-only point map |  |
@@ -232,6 +234,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_joint_weak_transpose_dec29`](overlap_e10_joint_weak_transpose_dec29) | 4 | Exact joint corrected weak transpose for original E10 fixed source roster |  |
 | [`n1/research/overlap_e10_later_history_density_fixed_physical_vector_20261228`](overlap_e10_later_history_density_fixed_physical_vector_20261228) | 3 | Full later-history density carrier relative to native E2 (one source) |  |
 | [`n1/research/overlap_e10_local_fixed_ratio_held_source_20261228`](overlap_e10_local_fixed_ratio_held_source_20261228) | 9 | Local elementary E10 fixed-ratio held-source comparison |  |
+| [`n1/research/overlap_e10_mixed_equation_ordinary_original_inverse_dec29`](overlap_e10_mixed_equation_ordinary_original_inverse_dec29) | 5 | Original mixed local elementary historical inverse and raw auxiliary specialization |  |
 | [`n1/research/overlap_e10_multiple_hit_joint_extension_20261228`](overlap_e10_multiple_hit_joint_extension_20261228) | 5 | Original unmasked multiple-hit joint extension |  |
 | [`n1/research/overlap_e10_one_U_two_local_active_W_only_dec29`](overlap_e10_one_U_two_local_active_W_only_dec29) | 3 | Original fixed rectilinear W-only gauge derivative, one U and two local equations |  |
 | [`n1/research/overlap_e10_original_current_raw_baseline_dec29`](overlap_e10_original_current_raw_baseline_dec29) | 4 | Actual one-local current-row and original weight-four mixed baseline |  |
