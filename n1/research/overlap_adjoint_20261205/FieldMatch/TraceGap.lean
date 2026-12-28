@@ -6,7 +6,8 @@ import TraceProbe
 Only after obtaining the two finite probe lists do we need one system
 of angular and radial primitives for their union. The reflected
 comparison and the angular trace can be chosen separately at each probe.
-The reflected case derives growth for the actual subtraction. No uniform
+The reflected case derives growth for the actual subtraction. A single
+fixed reflected integral may be used with no decay rate. No uniform
 constant over all possible finite sphere covers is required.
 -/
 noncomputable section
