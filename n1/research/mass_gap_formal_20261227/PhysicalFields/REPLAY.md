@@ -41,6 +41,18 @@ git archive "$ext" -- lean "$d" | tar -x -C "$tmp/extra"
 git archive HEAD -- "$r" "$d/LocalBounds" "$f" | tar -x -C "$tmp/extra"
 python3 -I -B -W error "$tmp/extra/$f/verify_fields.py" \
   "$tmp/extended-sources" --sources-only
+(
+  cd "$d"
+  lake env python3 -I -B -c '
+import os, sys
+from pathlib import Path
+here = Path(".lake/build/lib/lean").resolve()
+entries = os.environ["LEAN_PATH"].split(os.pathsep)
+os.environ["LEAN_PATH"] = os.pathsep.join(
+    p for p in entries if p and Path(p).resolve() != here)
+os.execv(sys.executable, [sys.executable, "-I", "-B", "-W", "error", "-u", *sys.argv[1:]])
+' "$tmp/extra/$f/verify_fields.py" "$tmp/extended-native" --jobs 4 --threads 2
+)
 ```
 
 ## Incremental replay with the environment audit
@@ -69,6 +81,8 @@ The main graph reused the 358 audited modules, compiled 217 more with zero warni
 | Theorems including internal ones | 8,782 | 10,152 |
 | Public axiom reports | 3,468 | 4,107 |
 | `audit.jsonl` | `c10cae0cd3d0eaaa7a454d530bed663d7ec5c5932a45fdc6bf60ee102deb9cdf` | `cd4a3889cecc87853e49a947db480a4a16cb94f7fa81edbf2f43561c0198e0f9` |
+
+We also ran the extended `verify_fields.py` from a fresh output directory using only the pinned Mathlib and Lean dependencies. It built all 690 modules from source with no warnings. Its `audit.json` has SHA-256 `ab7ffa1f91d370fc4f75d6caae9e666a30cebcdb4497203421fda6f71f49478b`. The 1,863 upstream, 1,544 earlier and 700 new theorem reports agree name by name and axiom by axiom with both extended environment scans. The clean run checks the public declarations. The separate environment scans also count internal declarations.
 
 The table counts the whole import graph. In particular the extra 639 statements already belong to the extended input. The count of new public theorems in the 216 sources is the same for both graphs.
 
