@@ -1,12 +1,12 @@
-# A conditional spectral gap from sampled currents of a covariant multiplet
+# A conditional spectral gap from short-distance measurements on physical rays
 
-[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [Local bounds](../LocalBounds/README.md) · [Sampled currents](CURRENTS.md) · [Observable quotient](QUOTIENT.md) · [Parity samples](SAMPLES.md) · [Stress, readout and hypotheses](MEASUREMENT.md) · [Reproduction](REPLAY.md)
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [Local bounds](../LocalBounds/README.md) · [Physical rays](LABORATORY.md) · [Sampled currents](CURRENTS.md) · [Observable quotient](QUOTIENT.md) · [Parity samples](SAMPLES.md) · [Stress, readout and hypotheses](MEASUREMENT.md) · [Reproduction](REPLAY.md)
 
 Shaoyang Guo operated GPT-6.3 Astra for this AI-assisted development and verification on 28 December 2026 (UTC+8). The mathematical reference is Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), especially §§3, 6–7 and Appendices C–E. This is a conditional result for a common vacuum sector. It leaves open both H1 and U1 of the [completion standard](../COMPLETION.md).
 
 ## What the theorem says
 
-Read [`XuGap.Compose.gap_from_sampled_currents`](LocalBounds/SampledGap.lean#L23) for the direct statement with expansion data on all orthogonal frames and parity samples covering the generators. The [finite version](LocalBounds/CurrentGap.lean#L24) drops coverage, retains compact variations and rotations and needs only a finite set of frames. The [quotient argument](QUOTIENT.md) explains how the original measurements are recovered, including when compact tests fail to distinguish field vectors. Both give a single $d>0$ such that
+Read [`XuGap.Compose.gap_from_laboratory`](LocalBounds/LaboratoryGap.lean#L25) for the direct statement. Its [short-distance data](LABORATORY.md) allow separate restoration powers for the two radial words and a vanishing error at each fixed low-energy cut for the scalar product. The [sampled current theorem](LocalBounds/SampledGap.lean#L23) uses a common tensor expansion instead. Its [finite version](LocalBounds/CurrentGap.lean#L24) permits extra generators with explicit compact variation and rotation laws. The [quotient argument](QUOTIENT.md) recovers the measurements when compact tests fail to distinguish field vectors. Each route gives a single $d>0$ such that
 
 * every reconstructed tensor component `D1.values` at cut $2d$ vanishes,
 * $HP(d)=0$ and the range of $P(d)$ is the span of the vacuum, and
@@ -16,10 +16,10 @@ The measure belongs to the given translation action. The proof gives no numerica
 
 ## What still has to be supplied
 
-1. The sector, translations, generators, point family with the specified regular extension, charges, locality, cyclicity and a common strongly continuous spin action. Supply the physical dotted-charge and translation laws. The finite version uses variation and rotation identities on compact tests.
+1. The sector, translations, generators, point family with the specified regular extension, charges, locality, cyclicity and a common strongly continuous spin action. Supply the physical dotted-charge and translation laws. The direct theorem assumes the parity samples cover the generators. [An alternative entry](LocalBounds/CurrentLaboratory.lean#L25) keeps compact variation and rotation identities.
 2. A label realizing the compact test action of each parity component, plus scalar and unit samples. Supply the ordinary stress Ward identity as a [weak limit on vacuum words](LocalBounds/CurrentWard.lean#L38). The construction derives the current labels, both measurement identities, the readout, its distributional differentiation and the divergence law.
 3. A linear spin group action on the field vectors with [compact covariance](LocalBounds/SlotSmear.lean#L30), the transformation laws of the scalar, vector current and a single quartic tensor realizing the primitive, $\xi\ne0$ and the vacuum value $v$ with $v^2=\xi$.
-4. One collision system with a common finite part, cut maps and outputs across the requested frames. The [tensor expansion](LocalBounds/TensorExpansion.lean#L44) includes the positive-cut reading of the inward $M(t)$ and identification of the point terms and high-spin tensors. [The requests](LocalBounds/MeasuredRequests.lean) specify the dependence on each frame.
+4. The compact statistics law and [directional expansions](LocalBounds/LaboratoryLines.lean#L35). Fix the angular data, gradient, finite part and two basis comparisons for each spatial direction before varying the spinor. Match the scalar and radial fields as specified in [the comparison table](LABORATORY.md). The [earlier route](LocalBounds/TensorExpansion.lean#L44) uses a common collision system across the requested frames.
 
 In particular this result leaves the actual nonvanishing proof, the realization of the continuum inputs and the microscopic matching of the Wilson data to the construction. It makes no change to the project score.
 
