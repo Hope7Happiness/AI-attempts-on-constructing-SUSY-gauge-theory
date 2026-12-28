@@ -34,12 +34,20 @@ class RubricTest(unittest.TestCase):
         self.root = Path(d.name).resolve()
         self.here = self.root / "n1" / "research" / "test"
         self.here.mkdir(parents=True)
-        self.enterContext(patch.dict(score.__globals__, {"HERE": self.here}))
+        self.enterContext(patch.dict(score.__globals__, {"HERE": self.here, "BASE": self.root / "lean"}))
         self.git("init", "-q", str(self.root))
+        source = self.here / "XuGap" / "Fixture.lean"
+        source.parent.mkdir()
+        source.write_text("-- data fixture only\n")
+        self.data["modules"] = {"XuGap.Fixture": self.git("hash-object", str(source))}
+        self.git("add", ".")
+        self.git("-c", "user.name=Test", "-c", "user.email=test@example.invalid",
+                 "commit", "--no-gpg-sign", "-qm", "Local scoring fixture")
+        revision = self.git("rev-parse", "HEAD")
         page = self.here / "composition.md"
-        page.write_text("H1 ACCEPT test.H1\n")
+        page.write_text(f"H1 input {revision}\nH1 ACCEPT test.H1\n")
         self.data["reviews"]["composition"] = {
-            "file": page.name, "blob": self.git("hash-object", page.name),
+            "file": page.name, "input": revision, "blob": self.git("hash-object", page.name),
         }
         self.data["evidence"]["H1"] = ["composition", "test.H1"]
         self.checked.add("test.H1")
@@ -49,10 +57,6 @@ class RubricTest(unittest.TestCase):
 
     def dossier(self):
         self.compose()
-        source = self.here / "XuGap" / "Fixture.lean"
-        source.parent.mkdir()
-        source.write_text("-- data fixture only\n")
-        self.data["modules"] = {"XuGap.Fixture": self.git("hash-object", str(source))}
         article = self.here / "fixture.md"
         article.write_text("".join(f"## {key}\n" for key in VERIFY["OBLIGATIONS"]))
         pin = self.git("hash-object", article.name)
@@ -157,25 +161,61 @@ class RubricTest(unittest.TestCase):
         self.dossier()
         self.review.write_text(self.review.read_text() + "U1 decision HOLD\n")
         self.data["reviews"]["application"]["blob"] = self.git("hash-object", self.review.name)
-        with self.assertRaisesRegex(ValueError, "missing unconditional U1 decision"):
+        with self.assertRaisesRegex(ValueError, "inconsistent U1 review"):
             self.result()
 
     def test_scope_mismatch(self):
         self.dossier()
         self.data["completion"]["proofs"]["chiral"]["heading"] = "## limits"
-        with self.assertRaisesRegex(ValueError, "unreviewed chiral"):
+        with self.assertRaisesRegex(ValueError, "repeated proof location chiral"):
             self.result()
 
     def test_edited_source_pin(self):
         self.dossier()
         self.data["modules"]["XuGap.Fixture"] = "0" * 40
-        with self.assertRaisesRegex(ValueError, "U1 source"):
+        with self.assertRaisesRegex(ValueError, "H1 source"):
             self.result()
 
     def test_edited_proof(self):
         self.dossier()
         (self.here / "fixture.md").write_text("## unrelated\n")
         with self.assertRaisesRegex(ValueError, "changed evidence"):
+            self.result()
+
+    def test_conflicting_composition(self):
+        self.dossier()
+        page = self.here / "composition.md"
+        page.write_text(page.read_text() + "H1 HOLD test.H1\n")
+        self.data["reviews"]["composition"]["blob"] = self.git("hash-object", page.name)
+        with self.assertRaisesRegex(ValueError, "inconsistent H1 review"):
+            self.result()
+
+    def test_extra_application_records(self):
+        self.dossier()
+        base = self.review.read_text()
+        for line in ["U1 input other", "U1 theorem other", "U1 chiral wrong",
+                     "U1 decision ACCEPT", " u1 decision hold", "U1 HOLD"]:
+            with self.subTest(line=line):
+                self.review.write_text(base + line + "\n")
+                self.data["reviews"]["application"]["blob"] = self.git("hash-object", self.review.name)
+                with self.assertRaisesRegex(ValueError, "inconsistent U1 review"):
+                    self.result()
+
+    def test_application_input_changed_the_lean_suite(self):
+        self.dossier()
+        src = self.here / "XuGap" / "Fixture.lean"
+        src.write_text("-- different fixture\n")
+        self.git("add", ".")
+        self.git("-c", "user.name=Test", "-c", "user.email=test@example.invalid",
+                 "commit", "--no-gpg-sign", "-qm", "Different source fixture")
+        self.data["reviews"]["application"]["input"] = self.git("rev-parse", "HEAD")
+        with self.assertRaisesRegex(ValueError, "U1 source"):
+            self.result()
+
+    def test_stale_composition_input(self):
+        self.dossier()
+        self.data["reviews"]["composition"]["input"] = self.git("rev-parse", "HEAD")
+        with self.assertRaisesRegex(ValueError, "inconsistent H1 review"):
             self.result()
 
 

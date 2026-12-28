@@ -80,8 +80,9 @@ cannot establish external peer review or acceptance by the community.
 1. A1–G6 keep their existing requirements for pinned, reviewed and
    replayed Lean declarations. H1 composes all the intermediate claims
    into one theorem from the stated continuum hypotheses alone. Its
-   distinct scope review must identify the checked name on a line
-   `H1 ACCEPT <theorem>`. Its entry in `evidence` is the review key
+   distinct scope review must include exactly the two reserved lines
+   `H1 input <full proof commit>` and `H1 ACCEPT <theorem>` on separate
+   lines. Its entry in `evidence` is the review key
    followed by that single theorem name. H1 carries zero points.
 2. U1 earns **all eight points together** only after an independent
    review of the complete proof above. Record any remaining physical
@@ -94,11 +95,16 @@ cannot establish external peer review or acceptance by the community.
    each of the nine keys in the table, supply a Markdown `file`
    relative to this directory, its Git `blob`, and one unique
    `heading` including the leading hashes. The section must give
-   the proof or trace its full dependencies at that revision.
+   the proof or trace its full dependencies at that revision. Give
+   each key a distinct section. Related sections may refer to a common
+   derivation and explain its use for that key.
 4. The separate, signed scientific review must explain why each
    obligation is met and record the following lines, with one
-   obligation line per key. The revision must contain the same Lean
-   modules and proof sections checked in the working tree.
+   obligation line per key. Each of the two review commits must
+   contain all Lean module pins being replayed. The U1 input must also
+   contain the cited proof sections. In each review, reserve lines
+   starting with the gate name for these records. Conflicting, missing
+   or repeated records invalidate the award.
 
 ~~~text
 U1 decision ACCEPT

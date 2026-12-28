@@ -78,6 +78,34 @@ def reviewed_file(relative, pin):
     return path
 
 
+def proof_revision(data, review, gate):
+    """Check the entire replayed proof suite at the revision seen by a reviewer."""
+    revision = review["input"]
+    require(re.fullmatch("[0-9a-f]{40}", revision) is not None, f"{gate} revision")
+    require(run("git", "rev-parse", "--verify", revision + "^{commit}") == revision, f"{gate} input")
+    root = HERE.parents[2]
+    dirs = [str((HERE / "XuGap").relative_to(root)), str(BASE.relative_to(root))]
+    tree = run("git", "-C", str(root), "ls-tree", "-rz", "--full-tree", revision, "--", *dirs)
+    pins = {}
+    for line in tree.split("\0"):
+        if line:
+            meta, path = line.split("\t", 1)
+            pins[path] = meta.split()[2]
+    require(data["modules"], f"missing {gate} proof modules")
+    for tag, pin in data["modules"].items():
+        folder = HERE if tag.startswith("XuGap.") else BASE
+        source = (folder / Path(*tag.split(".")).with_suffix(".lean")).relative_to(root)
+        require(pins.get(str(source)) == pin, f"{gate} source {tag}")
+    return revision
+
+
+def exact_review(review, gate, expected):
+    page = reviewed_file(review["file"], review["blob"])
+    reserved = re.compile(rf"^{gate}\b", re.IGNORECASE)
+    found = [s.strip() for s in page.read_text().splitlines() if reserved.match(s.strip())]
+    require(sorted(found) == sorted(expected), f"inconsistent {gate} review")
+
+
 def completion_review(data):
     """Bind the final mathematical assessment to the exact application of H1."""
     entry = data["completion"]
@@ -89,20 +117,9 @@ def completion_review(data):
     require(all(review["blob"] != data["reviews"][record[0]]["blob"]
                 for record in data["evidence"].values()), "U1 needs a separate review")
     require(entry["theorem"] == data["evidence"]["H1"][1], "different H1 theorem")
-    revision = review["input"]
-    require(re.fullmatch("[0-9a-f]{40}", revision) is not None, "U1 revision")
-    require(run("git", "rev-parse", "--verify", revision + "^{commit}") == revision, "U1 input")
-    root = HERE.parents[2]
-    # The application must use the same Lean sources that replay() audits.
-    for tag, pin in data["modules"].items():
-        folder = HERE if tag.startswith("XuGap.") else BASE
-        source = (folder / Path(*tag.split(".")).with_suffix(".lean")).relative_to(root)
-        require(run("git", "rev-parse", f"{revision}:{source}") == pin, f"U1 source {tag}")
-    lines = reviewed_file(review["file"], review["blob"]).read_text().splitlines()
-    require([s for s in lines if s.startswith("U1 decision ")] == ["U1 decision ACCEPT"],
-            "missing unconditional U1 decision")
-    require(f"U1 input {revision}" in lines and f"U1 theorem {entry['theorem']}" in lines,
-            "U1 review scope")
+    revision = proof_revision(data, review, "U1")
+    expected = ["U1 decision ACCEPT", f"U1 input {revision}", f"U1 theorem {entry['theorem']}"]
+    locations = set()
     proofs = entry["proofs"]
     require(set(proofs) == set(OBLIGATIONS), "incomplete U1 obligations")
     for name in OBLIGATIONS:
@@ -110,12 +127,16 @@ def completion_review(data):
         require(set(item) == {"file", "blob", "heading"}, f"{name} proof fields")
         page = reviewed_file(item["file"], item["blob"])
         require(item["blob"] != review["blob"] and page.suffix == ".md", f"{name} proof")
-        rel = page.relative_to(root)
+        rel = page.relative_to(HERE.parents[2])
         require(run("git", "rev-parse", f"{revision}:{rel}") == item["blob"], f"{name} input")
         heading = item["heading"]
         require(re.fullmatch(r"#{1,6} \S.*", heading) is not None
                 and page.read_text().splitlines().count(heading) == 1, f"{name} location")
-        require(f"U1 {name} {item['blob']} {heading}" in lines, f"unreviewed {name}")
+        location = item["blob"], heading
+        require(location not in locations, f"repeated proof location {name}")
+        locations.add(location)
+        expected.append(f"U1 {name} {item['blob']} {heading}")
+    exact_review(review, "U1", expected)
     return review
 
 
@@ -204,8 +225,8 @@ def score(rows, data, checked):
         h = data["reviews"][key]
         require(all(h["blob"] != data["reviews"][record[0]]["blob"]
                     for gate, record in data["evidence"].items() if gate != "H1"), "H1 scope review")
-        lines = reviewed_file(h["file"], h["blob"]).read_text().splitlines()
-        require(f"H1 ACCEPT {name}" in lines, "H1 theorem review")
+        revision = proof_revision(data, h, "H1")
+        exact_review(h, "H1", [f"H1 input {revision}", f"H1 ACCEPT {name}"])
     if completion_review(data) is not None:
         earned.add("U1")
     return sum(int(r["weight"]) for r in rows if r["id"] in earned)
