@@ -155,6 +155,22 @@
     "prints": 2,
     "sha256": "848f14a8c4f390ea2493fa99123bdb079dbd9323a88b30018d0cd468738752bf"
   },
+  "D4Bridge.CurrentReality": {
+    "imports": [
+      "D4Bridge.CurrentStress"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/CurrentReality.lean",
+    "prints": 4,
+    "sha256": "c9e26de30c5277810ce370c01086d0d14a4be5da132c211966132d6d54f25e0a"
+  },
+  "D4Bridge.CurrentStress": {
+    "imports": [
+      "XuGap.HookStress"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/CurrentStress.lean",
+    "prints": 6,
+    "sha256": "da159a7c58c18f5e80a97e3e599312adfa3c89ef7eb62a20939be21a9e283429"
+  },
   "D4Bridge.DecayPrice": {
     "imports": [
       "D4Bridge.RawBlocks"
@@ -239,6 +255,15 @@
     "prints": 2,
     "sha256": "87cfac42499be99e57cace65f08679171b5506b8f89fa895f06ddc631c34b535"
   },
+  "D4Bridge.EvenStress": {
+    "imports": [
+      "D4Bridge.CurrentStress",
+      "XuGap.ChartAssembly"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/EvenStress.lean",
+    "prints": 5,
+    "sha256": "59ea9b3bef6b9cdf023b9b847caf71c630b65530cedc1f2ef96880db3321f7b2"
+  },
   "D4Bridge.ExcessIntegral": {
     "imports": [
       "D4Bridge.PositiveExcess"
@@ -246,6 +271,16 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ExcessIntegral.lean",
     "prints": 2,
     "sha256": "3d86b04a85516ed82d225b3b7bbf2ccb9fc6499069905000ca1da3b63255f83a"
+  },
+  "D4Bridge.FZTensors": {
+    "imports": [
+      "D4Bridge.GeneratedTensors",
+      "D4Bridge.PhysicalTensors",
+      "D4Bridge.StressLabels"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FZTensors.lean",
+    "prints": 2,
+    "sha256": "1296a5bd90d22e852a3eca8328edb758b676380386fbdc2c2a84f27be40d0094"
   },
   "D4Bridge.FieldPair": {
     "imports": [
@@ -514,6 +549,24 @@
     "prints": 3,
     "sha256": "4f59ef6bf889a13b187866186817b73c882e2238bf3774591a441f32fad2d343"
   },
+  "D4Bridge.MeasuredCircles": {
+    "imports": [
+      "D4Bridge.WardCircles",
+      "D4Bridge.MeasuredSplit"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/MeasuredCircles.lean",
+    "prints": 1,
+    "sha256": "c1522a1a786fdaa5615d91794ec9a2214952be0037b34e841589eced2dced7fb"
+  },
+  "D4Bridge.MeasuredSplit": {
+    "imports": [
+      "D4Bridge.RealIndices",
+      "XuGap.PhysicalQuadratic"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/MeasuredSplit.lean",
+    "prints": 2,
+    "sha256": "fe2a43f311032b92fca8e2c523266b09f7da1594be21deaabfecd5b980ceb219"
+  },
   "D4Bridge.MirrorTest": {
     "imports": [
       "D4Bridge.RawBlocks"
@@ -652,6 +705,14 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PhysicalSquares.lean",
     "prints": 2,
     "sha256": "dd95e01cd280891487ada997b8b981d50f9ce876f96110dc11101d0023a94b43"
+  },
+  "D4Bridge.PhysicalTensors": {
+    "imports": [
+      "D4Bridge.WardTensors"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PhysicalTensors.lean",
+    "prints": 1,
+    "sha256": "4b4f1791b7db49fd9db44d314ba934bb3fc8a50e7144e7fc15df93a28a50db97"
   },
   "D4Bridge.PointZero": {
     "imports": [
@@ -916,6 +977,24 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RawPair.lean",
     "prints": 3,
     "sha256": "54fb588331cb2a7d9e6091db8fbe4a1f13a72bbbd91bfd0f5f2e11d6d5663abf"
+  },
+  "D4Bridge.RealIndices": {
+    "imports": [
+      "D4Bridge.RealRead"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RealIndices.lean",
+    "prints": 8,
+    "sha256": "1e03a2e394f87eed13db8efdf5fe2d70bc4a8b8529ca03125b2da49ef930b430"
+  },
+  "D4Bridge.RealRead": {
+    "imports": [
+      "XuGap.TestReality",
+      "XuGap.ChartAssembly",
+      "XuGap.HookStress"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RealRead.lean",
+    "prints": 4,
+    "sha256": "060758df0d3b52b98f766653528be04b25aad11240694d5478bb57e9905e6c86"
   },
   "D4Bridge.RectangleTime": {
     "imports": [
@@ -1243,6 +1322,16 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SquareTensor.lean",
     "prints": 6,
     "sha256": "573bbad86529c2ae30ba7b6bc823b727d46f7d905340b3c4c65f625f7786c42a"
+  },
+  "D4Bridge.StressLabels": {
+    "imports": [
+      "D4Bridge.EvenStress",
+      "D4Bridge.CurrentReality",
+      "D4Bridge.MeasuredCircles"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/StressLabels.lean",
+    "prints": 4,
+    "sha256": "d5270ade0465c1f9f810b6a22103809f4b4a1af08274731b1b70287e263ab6ab"
   },
   "D4Bridge.TableConvergence": {
     "imports": [

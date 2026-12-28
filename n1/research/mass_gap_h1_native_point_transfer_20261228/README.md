@@ -4,6 +4,19 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Constructing the measured FZ tensor
+
+[The FZ version](FZTensors.lean) constructs the stress tensor, its hook labels, the matching equality and the real readings in the original multiplet. The two entry points keep the choice between Ward locality and generation by compact chart samples. They use the same physical scalar and [the same collision data](PhysicalTensors.lean).
+
+For $x=(a,b)$ and $y=(c,d)$ let $P(x,y)=Q_c\bar Q_d J_{ab}-\partial_{cd}J_{ab}$. Write
+$$
+S(x,y)=\frac{P(x,y)+P(y,x)}{2i\kappa},\qquad
+\chi=-[S(00,11)-S(01,10)-S(10,01)+S(11,00)] .
+$$
+[The physical stress](CurrentStress.lean) is $S+g\chi$. The mixed block alone would omit its metric correction. [Conjugation](CurrentReality.lean) gives a minus sign on $P$, which cancels the sign on the imaginary coefficient. [Evenness](EvenStress.lean) identifies the appropriate parity sample. [The resulting hook component](StressLabels.lean) is independent of the allowed choice of imaginary phase.
+
+A symmetric field reading need not have a literally fixed conjugate index. [Compact real tests](RealRead.lean) detect symmetry at the origin. [The new involution](RealIndices.lean) fixes just these real readings, retains the other partners and preserves all words and cyclicity. [The change of indices](MeasuredSplit.lean) takes place after obtaining the transfer split, so no collision or locality hypothesis is silently moved to a new labelling. The physical stress-system laws for the resulting stress label are still inputs to these two statements.
+
 ## From the collision tensors to Ward locality
 
 The [collision-tensor theorem](WardTensors.lean) takes the inputs of `SpinMultiplet.gap_of_collision_tensors` except for `OperatorLocality`. Its route through [the laboratory rays](WardLaboratory.lean) and [the original physical circles](WardCircles.lean) keeps the two basis measurements on each ray and uses the same original Hilbert space throughout.
