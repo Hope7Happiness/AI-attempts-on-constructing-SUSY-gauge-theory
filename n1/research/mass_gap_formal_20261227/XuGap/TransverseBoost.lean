@@ -61,6 +61,8 @@ theorem LorentzAction.position_read (X : LorentzAction J Λ) (g : Λ) (j : Fin 4
 
 #print axioms XuGap.RestAxes.return_momentum
 #print axioms XuGap.RestAxes.return_fixed
+#print axioms XuGap.euclidAxis_read
+#print axioms XuGap.euclidAxis_eq
 #print axioms XuGap.LorentzAction.position_read
 
 end XuGap
