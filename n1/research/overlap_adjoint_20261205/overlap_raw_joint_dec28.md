@@ -85,7 +85,10 @@ form still in the centered occupied factor.
 
 Let $S$ range over the subsets of the occurrences of the two
 equations and the six breaking parts in $U$, with the original
-charges, linear combinations and masks allowed in Raw §1. In
+charges, projections and profiles of Transported §1. The
+elementary incidences are unrestricted by physical positions.
+There is **no** multiplier from Raw (3), including at removed
+occurrences. In
 $Y(S)$ replace **each** occurrence of $S$ by the passive insertion
 Single (1), summing the possibilities on that occurrence, and keep
 the other positions as in $Y$. Thus $Y(\varnothing)=Y$. Use the
