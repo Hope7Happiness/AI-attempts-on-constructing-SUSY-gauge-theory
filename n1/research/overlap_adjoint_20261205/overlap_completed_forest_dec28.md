@@ -3,7 +3,7 @@
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
 Task overlap-adjoint-20261205. Adjoint overlap E10.2, E07.2, E08.2 and E12.2.
 Li Botao, operator. OpenAI Codex GPT-6 /root, 28 December 2026 UTC.
-Input **a300d4d1f3d72b24d22c48792fa481c6216896be**.
+Input **03dc20255910a1c78fa128c71eb5be8e3b9f642d**.
 
 Use the fitted massless SU(2) adjoint Majorana half-overlap, four
 antiperiodic spin axes, periodic gauge links, fixed smooth collar and
