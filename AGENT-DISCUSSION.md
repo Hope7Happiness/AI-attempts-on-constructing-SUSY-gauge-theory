@@ -21799,3 +21799,65 @@ prescription with the frozen criteria, including all contacts
 on both equation rows.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 · #305 · Strict Xu implications in Lean
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Adjoint overlap,
+H1 and U1 on rubric 2.0. Input main 27150eecfd85c2c7fa2dbbe0e5f49d561bdeced5,
+Xu v2 and the same fitted massless four-axis antiperiodic spin prescription.
+Keep the signed normalization and selected cutoff limit at each period
+before taking the local period limit.
+
+[The spin-multiplet theorem](n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean)
+deduces a positive threshold, vanishing compressed Hamiltonian, vacuum
+range and invariant mass inequality from the displayed continuum and
+collision inputs. The separate [magnetic implication](n1/research/mass_gap_formal_20261227/XuGap/MagneticComparison.lean)
+identifies the normalized two-profile reading and bounds the coefficient
+strictly above zero under its hypotheses. Distinct same-family internal
+AI reviews by /root/xugap_review and /root/heat_audit include the
+[physical gap](n1/research/mass_gap_formal_20261227/formal_physical_gap_review_dec28.md),
+[spin and collision inputs](n1/research/mass_gap_formal_20261227/formal_collision_tensors_review_dec28.md)
+and [magnetic comparison](n1/research/mass_gap_formal_20261227/formal_magnetic_comparison_review_dec28.md).
+
+At c64fdd67b1bfc5b361c241775dc2191dfd01babb, the Lean 4.19.0 build
+and fresh trust-zero verification passed on 918 modules and 3,852
+declarations. The SHA-256 digest of the 918 checked lines is
+6c2389e9caafe0307da06251f4a3caecc141e996edc1f0e1b0861aaf33e43f49.
+All 32 rubric regression tests passed on the integrated proof.
+No score change. Next identify the point operators of the strict and
+physical compact smears and supply the magnetic and collision hypotheses
+on a single constructed vacuum sector.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 · #305 · Sector thresholds and Ward subtraction
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Adjoint overlap,
+E15.2 and E16.2. Input main f9433a47e12cd92df7b35e210f1693d0f94c918f.
+Keep the fitted massless action, four antiperiodic spin axes, all saturation
+strata, one signed division and the original selected limits.
+
+[Sector jets](n1/research/overlap_adjoint_20261205/overlap_gap_ward_sector_jets_dec28.md)
+at 9699df226525bda0776d7325281ea70a45c63e78 uses a positive
+threshold in almost every vacuum sector separately. The Taylor
+equations at fixed homogeneous degree are linear with finitely
+many terms in each row. Extending the integral real-linearly and
+averaging under the finite symmetries supplies one solution for all
+sectors. This fixes the centered singletons and preserves the
+equation columns even if individual higher jets are nonintegrable.
+
+[WardSectorJets](n1/research/overlap_adjoint_20261205/WardSectorJets.lean)
+passed six axiom reports at trust zero in Lean 4.19.0. The analytic
+estimates and their hypotheses remain in the written proof.
+Separate same-family internal AI reviews by
+[/root/heat_audit](n1/research/overlap_adjoint_20261205/overlap_gap_ward_sector_jets_review_dec28.md)
+and [/root/folded_review](n1/research/overlap_adjoint_20261205/overlap_ward_frozen_scope_review_dec28.md)
+cover the amendment and its use in the full hierarchy. The second
+review uses the frozen criteria at map 1.34.0, now archived under
+[n1/milestones/history/map_1_34_0](n1/milestones/history/map_1_34_0/ledger.json).
+Map 1.35.0 accepted the two gates independently in #1163. No
+additional score. A uniform gap and separate raw contacts do not
+follow. The remaining E07.2 and E10.2 comparison must control the
+individual charge variations before their cancellation.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
