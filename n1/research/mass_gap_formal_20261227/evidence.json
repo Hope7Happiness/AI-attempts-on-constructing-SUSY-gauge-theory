@@ -206,6 +206,11 @@
       "file": "formal_physical_circle_review_dec28.md",
       "blob": "325a00a5079485659034b049034859a4b65c63b0",
       "input": "c2c12477704320839c0f7dd40eb19747abd5b601"
+    },
+    "collision_circle": {
+      "file": "formal_collision_circle_review_dec28.md",
+      "blob": "ac12693283728ffcccf41984e720a1a7302d5e92",
+      "input": "51c707b788e1e785c81f5dadf2b29691e159c8e1"
     }
   },
   "modules": {
