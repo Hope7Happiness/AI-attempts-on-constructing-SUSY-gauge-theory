@@ -91,7 +91,9 @@ There is **no** multiplier from Raw (3), including at removed
 occurrences. In
 $Y(S)$ replace **each** occurrence of $S$ by the passive insertion
 Single (1), summing the possibilities on that occurrence, and keep
-the other positions as in $Y$. Thus $Y(\varnothing)=Y$. Use the
+the other positions as in $Y$. Every chosen occurrence is mandatory and carries its own label.
+Thus $[Y(S)]_I=0$ unless $S$ is contained in the Ward labels in $I$,
+and $Y(\varnothing)=Y$. Use the
 positions, source signs and ordered stencils of the original
 coefficient. In a cubic the single signs are $+,-,+$ before the
 permutation of the removed odd sources, by Equation §2. The
@@ -157,8 +159,24 @@ Record all the scalar pairs with a path, every use of an unpaired
 path, and every hit at an occurrence reached by such a path.
 At a bilinear also record all direct elementary hits as in Hits.
 Keep every actual scalar gauge entry, the ordinary fine half
-form and the observation. At the fixed sites a raw multiplication
-is an assigned output column in an independent copy. Each remaining
+form and the observation. For each assigned end in either
+primed species keep its specified fine argument as a window of
+the signed comparison in Single §3. Carry its color through the
+short rotations there. Keep its independent slot in the same
+conditional integration, without a free root or a Wick partner.
+For these prescribed slots the window stays at the fine end.
+Only after all signed replacements take the column sum of
+Retained (7) at $s=N$ per slot, including **both** slots of
+$v^TC^{-1}u$. In a mixed meeting with a window kept in a
+fixed frame use the marked estimate of Single §3. Equivalently
+for the small-radius comparison one can mark each specified
+external entry with its own window, use that polynomial step
+bound without singlet cancellation through the deletion
+estimate, and restore the radii last. The pure increments
+released at a success contain none of these window labels.
+The adjoints on the extreme left of the occupied list still
+multiply the sum of its two species. They do not implement
+a prescribed primed multiplication. Each remaining
 letter at a recorded multiple hit is an additional prescribed
 centered coordinate. The local complement is Single (2), with
 the isolated raw hits still in the signed integration. Unhit
