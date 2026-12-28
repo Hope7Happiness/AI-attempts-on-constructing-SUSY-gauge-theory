@@ -1,4 +1,4 @@
-"""Replay the exact proof modules and compute the independent Xu rubric."""
+"""Replay the exact proof modules and check reviewed Xu mass-gap evidence."""
 import csv
 import json
 import os
@@ -38,18 +38,116 @@ def blob(path, expected):
     require(run("git", "hash-object", str(path)) == expected, f"changed evidence {path}")
 
 
+VERSION = "2.0"
+TARGET = "Unconditional mass gap for constructed four-dimensional untwisted N=1 SU(2) SYM, Xu (1.3) and invariant mass"
+RUBRIC_BLOB = "a36c5c6a2a384aa23063c272dc9dca9d57bed253"
+OBLIGATIONS = (
+    "construction", "limits", "sector", "fields", "susy", "multiplet",
+    "chiral", "estimates", "spectrum",
+)
+
+
+def unique_keys(entries):
+    record = {}
+    for key, value in entries:
+        require(key not in record, f"duplicate key {key}")
+        record[key] = value
+    return record
+
+
+def validate_gates(rows, data):
+    require(data["version"] == VERSION and data["target"] == TARGET, "unexpected Xu target")
+    weights = {row["id"]: int(row["weight"]) for row in rows}
+    require(len(weights) == len(rows), "duplicate gate")
+    require(weights.pop("H1", None) == 0 and weights.pop("U1", None) == 8, "terminal gates")
+    require(all(w > 0 for w in weights.values()) and sum(weights.values()) == 92,
+            "conditional subtotal")
+    evidence = data["evidence"]
+    require(set(evidence) <= weights.keys() | {"H1"}, "unrecognized Lean gate")
+    if "H1" in evidence:
+        require(weights.keys() <= evidence.keys(), "missing predecessors")
+        require(len(evidence["H1"]) == 2, "one composed theorem required")
+    if data["completion"] is not None:
+        require("H1" in evidence, "missing conditional composition")
+
+
+def reviewed_file(relative, pin):
+    path = (HERE / relative).resolve(strict=True)
+    require(path.is_relative_to(HERE.parents[2]) and path.is_file(), "review file outside repository")
+    blob(path, pin)
+    return path
+
+
+def proof_revision(data, review, gate):
+    """Check the entire replayed proof suite at the revision seen by a reviewer."""
+    revision = review["input"]
+    require(re.fullmatch("[0-9a-f]{40}", revision) is not None, f"{gate} revision")
+    require(run("git", "rev-parse", "--verify", revision + "^{commit}") == revision, f"{gate} input")
+    root = HERE.parents[2]
+    dirs = [str((HERE / "XuGap").relative_to(root)), str(BASE.relative_to(root))]
+    tree = run("git", "-C", str(root), "ls-tree", "-rz", "--full-tree", revision, "--", *dirs)
+    pins = {}
+    for line in tree.split("\0"):
+        if line:
+            meta, path = line.split("\t", 1)
+            pins[path] = meta.split()[2]
+    require(data["modules"], f"missing {gate} proof modules")
+    for tag, pin in data["modules"].items():
+        folder = HERE if tag.startswith("XuGap.") else BASE
+        source = (folder / Path(*tag.split(".")).with_suffix(".lean")).relative_to(root)
+        require(pins.get(str(source)) == pin, f"{gate} source {tag}")
+    return revision
+
+
+def exact_review(review, gate, expected):
+    page = reviewed_file(review["file"], review["blob"])
+    reserved = re.compile(rf"^{gate}\b", re.IGNORECASE)
+    found = [s.strip() for s in page.read_text().splitlines() if reserved.match(s.strip())]
+    require(sorted(found) == sorted(expected), f"inconsistent {gate} review")
+
+
+def completion_review(data):
+    """Bind the final mathematical assessment to the exact application of H1."""
+    entry = data["completion"]
+    if entry is None:
+        return None
+    require(isinstance(entry, dict) and set(entry) == {"review", "theorem", "proofs"},
+            "missing U1 dossier")
+    review = data["reviews"][entry["review"]]
+    require(all(review["blob"] != data["reviews"][record[0]]["blob"]
+                for record in data["evidence"].values()), "U1 needs a separate review")
+    require(entry["theorem"] == data["evidence"]["H1"][1], "different H1 theorem")
+    revision = proof_revision(data, review, "U1")
+    expected = ["U1 decision ACCEPT", f"U1 input {revision}", f"U1 theorem {entry['theorem']}"]
+    locations = set()
+    proofs = entry["proofs"]
+    require(set(proofs) == set(OBLIGATIONS), "incomplete U1 obligations")
+    for name in OBLIGATIONS:
+        item = proofs[name]
+        require(set(item) == {"file", "blob", "heading"}, f"{name} proof fields")
+        page = reviewed_file(item["file"], item["blob"])
+        require(item["blob"] != review["blob"] and page.suffix == ".md", f"{name} proof")
+        rel = page.relative_to(HERE.parents[2])
+        require(run("git", "rev-parse", f"{revision}:{rel}") == item["blob"], f"{name} input")
+        heading = item["heading"]
+        require(re.fullmatch(r"#{1,6} \S.*", heading) is not None
+                and page.read_text().splitlines().count(heading) == 1, f"{name} location")
+        location = item["blob"], heading
+        require(location not in locations, f"repeated proof location {name}")
+        locations.add(location)
+        expected.append(f"U1 {name} {item['blob']} {heading}")
+    exact_review(review, "U1", expected)
+    return review
+
+
 def read_inputs():
+    blob(HERE / "rubric.tsv", RUBRIC_BLOB)
     with (HERE / "rubric.tsv").open(encoding="utf-8") as stream:
         rows = list(csv.DictReader(stream, delimiter="\t"))
-    ids = [r["id"] for r in rows]
-    require(len(set(ids)) == len(rows) and all(int(r["weight"]) > 0 for r in rows), "gate IDs or weights")
-    require(sum(int(r["weight"]) for r in rows) == 100, "weights must total 100")
-    data = json.loads((HERE / "evidence.json").read_text())
-    require(set(data["evidence"]) <= set(ids), "unrecognized gate")
-    require("H1" not in data["evidence"] or set(ids) == set(data["evidence"]), "missing predecessors")
+    data = json.loads((HERE / "evidence.json").read_text(), object_pairs_hook=unique_keys)
+    validate_gates(rows, data)
     for tag, item in data["reviews"].items():
-        page = HERE / item["file"]
-        blob(page, item["blob"])
+        page = reviewed_file(item["file"], item["blob"])
         content = page.read_text()
         require(item["input"] in content and "ACCEPT" in content, f"unmatched review {tag}")
     require((HERE / "lean-toolchain").read_text().strip() == "leanprover/lean4:v4.19.0", "toolchain")
@@ -112,24 +210,43 @@ def replay(data):
 
 
 def score(rows, data, checked):
+    validate_gates(rows, data)
     tags = set()
     for gate, record in data["evidence"].items():
         review, *theorems = record
         require(review in data["reviews"] and theorems, f"missing evidence {gate}")
+        require(len(set(theorems)) == len(theorems), f"repeated theorem {gate}")
         require(set(theorems) <= checked, f"{gate} unchecked {set(theorems) - checked}")
         require(not tags.intersection(theorems), f"duplicate theorem credit {gate}")
         tags.update(theorems)
-    return sum(int(r["weight"]) for r in rows if r["id"] in data["evidence"])
+    earned = set(data["evidence"])
+    if "H1" in earned:
+        key, name = data["evidence"]["H1"]
+        h = data["reviews"][key]
+        require(all(h["blob"] != data["reviews"][record[0]]["blob"]
+                    for gate, record in data["evidence"].items() if gate != "H1"), "H1 scope review")
+        revision = proof_revision(data, h, "H1")
+        exact_review(h, "H1", [f"H1 input {revision}", f"H1 ACCEPT {name}"])
+    if completion_review(data) is not None:
+        earned.add("U1")
+    return sum(int(r["weight"]) for r in rows if r["id"] in earned)
 
 
 def report(rows, data, total):
+    applied = data["completion"] is not None
+    composed = "checked" if "H1" in data["evidence"] else "open"
+    outcome = "accepted" if applied else "open"
     lines = [
-        "# Xu conditional mass-gap formalization",
+        "# Xu mass gap for constructed SU(2) SYM",
         "",
         f"Rubric {data['version']} · **{total}/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)",
         "",
-        "This measures verified steps of the conditional deduction. The lattice construction has a separate ledger.",
-        "See [scope and assumptions](README.md) and [proof pins](evidence.json).",
+        f"**Unconditional mass gap {outcome}.** Conditional steps {total - (8 if applied else 0)}/92. "
+        f"Conditional composition H1 {composed}.",
+        "",
+        "Only a complete proof for the constructed theory can earn 100. H1 is required and carries zero points. "
+        "The last eight points require a separately reviewed discharge of every physical input.",
+        "See the [completion standard](COMPLETION.md), [scope](README.md) and [proof pins](evidence.json).",
         "",
         "| Gate | Points | Source | Decision | Required proof |",
         "|---|---:|---|---|---|",
@@ -137,6 +254,8 @@ def report(rows, data, total):
     for row in rows:
         evidence = data["evidence"].get(row["id"])
         decision = f'[Checked]({data["reviews"][evidence[0]]["file"]})' if evidence else "Open"
+        if row["id"] == "U1" and applied:
+            decision = f'[Accepted]({data["reviews"][data["completion"]["review"]]["file"]})'
         lines.append(f'| {row["id"]} | {row["weight"]} | {row["source"]} | {decision} | {row["criterion"]} |')
     return "\n".join(lines) + "\n"
 
@@ -151,4 +270,5 @@ if __name__ == "__main__":
     if sys.argv[1:]:
         dst.write_text(page)
     require(dst.read_text() == page, "stale rubric page")
-    print(f"Xu conditional deduction {total}/100  ({len(checked)} audited declarations)")
+    status = "accepted" if data["completion"] is not None else "open"
+    print(f"Xu mass gap {total}/100  (unconditional proof {status}, {len(checked)} audited declarations)")
