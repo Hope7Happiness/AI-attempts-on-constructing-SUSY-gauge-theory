@@ -77,7 +77,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_native_field_energy_20261228`](mass_gap_h1_native_field_energy_20261228) | 27 | Actual native field core, rapid domain and spectral linear-energy graph |  |
 | [`n1/research/mass_gap_h1_native_orbit_integral_20261228`](mass_gap_h1_native_orbit_integral_20261228) | 14 | Xu-gap D3 actual native square averages and formal adjoints |  |
 | [`n1/research/mass_gap_h1_native_plateau_20261228`](mass_gap_h1_native_plateau_20261228) | 15 | Xu-gap D3 native spectral PowerCore, plateau products and locality |  |
-| [`n1/research/mass_gap_h1_native_point_transfer_20261228`](mass_gap_h1_native_point_transfer_20261228) | 51 | Native short-test approximation and decay of the original point compression |  |
+| [`n1/research/mass_gap_h1_native_point_transfer_20261228`](mass_gap_h1_native_point_transfer_20261228) | 64 | Native short-test approximation and decay of the original point compression |  |
 | [`n1/research/mass_gap_h1_native_test_propagation_20261228`](mass_gap_h1_native_test_propagation_20261228) | 9 | Native temporal cutoff convergence and all-direction scalar analytic propagation |  |
 | [`n1/research/mass_gap_h1_native_test_ucp_20261228`](mass_gap_h1_native_test_ucp_20261228) | 21 | Native Schwartz tests: translation, spectral-cut transfer and temporal Fourier localization |  |
 | [`n1/research/mass_gap_h1_native_time_20261228`](mass_gap_h1_native_time_20261228) | 10 | Xu-gap D3 actual native time derivatives and graph cutoff tails |  |
@@ -91,7 +91,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_rooted_supplement_20261228`](mass_gap_h1_rooted_supplement_20261228) | 10 | XuGap H1 shared finite-part and rooted-gradient interfaces in Lean |  |
 | [`n1/research/mass_gap_h1_same_core_locality_20261228`](mass_gap_h1_same_core_locality_20261228) | 13 | Actual same-core local Ward and MeasurementOrbit connector |  |
 | [`n1/research/mass_gap_h1_true_cut_effect_20261228`](mass_gap_h1_true_cut_effect_20261228) | 10 | Xu-gap D3 actual true-cut spatial effect bounds and shifted LocalCore roster |  |
-| [`n1/research/mass_gap_h1_u1_progress_20261228`](mass_gap_h1_u1_progress_20261228) | 10 | Independent Xu-gap H1 and U1 proof-progress scorecards |  |
+| [`n1/research/mass_gap_h1_u1_progress_20261228`](mass_gap_h1_u1_progress_20261228) | 9 | Independent Xu-gap H1 and U1 proof-progress scorecards |  |
 | [`n1/research/mass_gap_magnetic_formal_20261228`](mass_gap_magnetic_formal_20261228) | 8 | Magnetic reference algebra and separated pair positivity in Lean |  |
 | [`n1/research/mass_gap_magnetic_four_dimensional_20261228`](mass_gap_magnetic_four_dimensional_20261228) | 38 | Actual smooth four-dimensional magnetic reference Dirac floor |  |
 | [`n1/research/mass_gap_magnetic_grid_mollification_20261228`](mass_gap_magnetic_grid_mollification_20261228) | 15 | Actual native periodic grid interpolation and smooth mollification |  |
