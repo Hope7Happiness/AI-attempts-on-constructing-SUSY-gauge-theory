@@ -20,7 +20,7 @@ Take the cutoff limit at fixed selected period first.
 * [Fixed order §1](overlap_order_limits_dec26.md)
   **3d5c89f9b1486d69f80da15a82b4fbf4979b3406**.
 * [Thread (1)–(5)](overlap_window_thread_dec28.md)
-  **5600e611a4a8d3063099f7139f73c985a1344ea5**.
+  **9dd6cd74c44df61fbc8a841018c1d9833b64a798**.
 * [Borders (1)](overlap_window_borders_dec28.md)
   **abb3dd6279f794bf8fe8bf97120597322d28b53f**.
 * [Four §1](overlap_window_four_dec28.md)
@@ -412,6 +412,9 @@ charged coefficient $J_s$ of either of the following forms.
    $Y_s$ of (6), contracting the free adjoint index, with
    bounded spin coefficients respecting the paired frames.
 
+Both the number in item 1 and the spin coefficients in
+item 2 are chosen from the deterministic data before
+sampling any links or tags, as in Thread §2.
 Use $D^2_{s,j} J_s$ to include the raw attachment in the
 **first** step. Let $v_s$ be the ordered constant pair
 reading in the flat rule. For the second form take it by

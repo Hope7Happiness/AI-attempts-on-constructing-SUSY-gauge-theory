@@ -138,7 +138,11 @@ background.
 We detail the procedure also for later use at the ends of (1).
 At an input carrying one mark let a prescribed extra factor
 use boundedly many raw $X$ slots on its left, paths, indicators
-of good neighborhoods and bounded spin matrices. The extra
+of good neighborhoods and bounded spin matrices. Fix the
+spin matrices and any scalar multipliers before evaluating
+a draw. They may use the levels and deterministic transfer
+arrays. The link dependence is in the indicated paths and
+tested operations. The extra
 factor is attached to the **coefficient** of the mark. A
 previously extracted constant, when present, is a separate
 summand multiplying the unmarked density. At this summand use
