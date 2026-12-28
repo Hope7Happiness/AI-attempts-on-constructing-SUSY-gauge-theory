@@ -498,6 +498,14 @@
     "prints": 1,
     "sha256": "0694702a431696166d6fea124279ed36f3761a5910eb8803291a78651da97e51"
   },
+  "D4Bridge.FixedNormalization": {
+    "imports": [
+      "D4Bridge.WeakNormalization"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FixedNormalization.lean",
+    "prints": 3,
+    "sha256": "f3ac8d8d6191020dd1b8b03f9cba36ba57efa2c4d2b7697d18d4ed67e7300a6f"
+  },
   "D4Bridge.FixedProfile": {
     "imports": [
       "D4Bridge.FixedCurl"
@@ -563,6 +571,14 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/GeneratedTensors.lean",
     "prints": 1,
     "sha256": "c85ded8d50cac6ba01be44bbc6861d948f82c9c673216ef1755827e35231be2d"
+  },
+  "D4Bridge.GeneratorPair": {
+    "imports": [
+      "D4Bridge.PhysicalStress"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/GeneratorPair.lean",
+    "prints": 5,
+    "sha256": "c07736509b1e0b7b09c9879b1a4c220d6fe16d33311b77df9ec1b403014bb3c7"
   },
   "D4Bridge.GradientGap": {
     "imports": [
@@ -667,6 +683,14 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/LocalRows.lean",
     "prints": 3,
     "sha256": "03e0f8ce70e0296213d30d84ae12630e21bd533aabacf913ba71c5c3a0b7b3d7"
+  },
+  "D4Bridge.LocalStressTest": {
+    "imports": [
+      "D4Bridge.PhysicalStress"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/LocalStressTest.lean",
+    "prints": 5,
+    "sha256": "d1dddbd7c2c8749d73a72d6cc65dc2641ddff3c4455f6fc51700d8e24323a53b"
   },
   "D4Bridge.MeanCompression": {
     "imports": [
@@ -803,6 +827,22 @@
     "prints": 2,
     "sha256": "d9659403dd0b8df1c3abb694ff8ff95ba7e2805e33ca568494501405c5f333a7"
   },
+  "D4Bridge.OrdinaryStable": {
+    "imports": [
+      "D4Bridge.OrdinaryWindow"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/OrdinaryStable.lean",
+    "prints": 2,
+    "sha256": "59e8ef3dc1af76c43ca3bed0a068f93b726d0987d3264faa02c0d4d84135c38c"
+  },
+  "D4Bridge.OrdinaryWindow": {
+    "imports": [
+      "D4Bridge.LocalStressTest"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/OrdinaryWindow.lean",
+    "prints": 10,
+    "sha256": "46edc3af51380a6566552977b699a7d6a3fbb6e3a256bcf2587650766dd5b3dd"
+  },
   "D4Bridge.PhaseGain": {
     "imports": [
       "D4Bridge.WavedTest"
@@ -927,6 +967,15 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PositiveExcess.lean",
     "prints": 3,
     "sha256": "65b1e04d65cb9ca102c6e14e66247e03c9b6d89e83a95c375d071553ce93fe79"
+  },
+  "D4Bridge.ProbePair": {
+    "imports": [
+      "D4Bridge.WordMatrix",
+      "D4Bridge.OrdinaryStable"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ProbePair.lean",
+    "prints": 4,
+    "sha256": "6ef09a4d974aa18f197aaa4c6a127914aefd0704821f93913b29ef4079d8e143"
   },
   "D4Bridge.ProfileCircle": {
     "imports": [
@@ -1640,6 +1689,32 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/WavedTest.lean",
     "prints": 6,
     "sha256": "720a17a9c2d2ceec997c824673db43618e1b9279126c9ce87581a53545f1fb4d"
+  },
+  "D4Bridge.WeakChargeGap": {
+    "imports": [
+      "D4Bridge.OrdinaryGap",
+      "D4Bridge.FixedNormalization"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/WeakChargeGap.lean",
+    "prints": 2,
+    "sha256": "4c335c7713fc01a86b347cf1137891e922d15d21dd967fe2a396d83dad8d77f9"
+  },
+  "D4Bridge.WeakNormalization": {
+    "imports": [
+      "D4Bridge.GeneratorPair",
+      "D4Bridge.ProbePair"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/WeakNormalization.lean",
+    "prints": 4,
+    "sha256": "ed24e295ebf41d7f84684b0d729d3cface58143dd1189f14b834c34ec474c21d"
+  },
+  "D4Bridge.WordMatrix": {
+    "imports": [
+      "D4Bridge.PhysicalStress"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/WordMatrix.lean",
+    "prints": 3,
+    "sha256": "57fd07dec8e59dc4720ae796c076714d8bbfef37fdf90e37b03751cc9beb2304"
   },
   "LocalBounds.Cartesian": {
     "imports": [

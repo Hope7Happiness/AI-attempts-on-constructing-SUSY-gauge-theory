@@ -4,6 +4,28 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## One fixed charge profile on vacuum words
+
+[WeakChargeGap](WeakChargeGap.lean) uses one fixed time bump and one
+family of spatial cutoffs. For a compact generator \(A\), direction \(j\)
+and two finite vacuum words, [weakNormalization](WeakNormalization.lean)
+asks for arbitrarily large radii at which the matrix element of
+\(i[T^{j0}(\chi_R h),A]\) is arbitrarily close to the corresponding
+matrix element of \(i[P^j,A]\). The radius may depend on the pair and
+tolerance. An ordinary weak limit suffices.
+
+[Localizing the generator](LocalStressTest.lean) and
+[changing the window](OrdinaryWindow.lean) give
+[eventual constancy](OrdinaryStable.lean) by compact conservation and
+locality, before identifying the constant. The
+[common-domain pairing for momentum](GeneratorPair.lean) comes from the
+mixed supercharge relation. [Vacuum words](WordMatrix.lean) detect
+equality by cyclicity and the two domain adjoints, also for
+[the commutators](ProbePair.lean). This identifies the constant and
+gives [equivalence to the full normalization](FixedNormalization.lean)
+under `testParity C`. The value of that constant still needs physical
+input.
+
 ## Building the stress system from its normalization
 
 [OrdinaryGap](OrdinaryGap.lean) replaces the supplied stress system in
