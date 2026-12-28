@@ -222,6 +222,16 @@
       "file": "formal_angular_displacement_review_dec28.md",
       "blob": "a1a4c4dc4d703cc42ddb42f24176bb71372955ac",
       "input": "31bb31f3dfe408231f544cb0b75358857152e3a9"
+    },
+    "orbital_fixed": {
+      "file": "formal_orbital_fixed_review_dec28.md",
+      "blob": "9dd101d67be88d2c21daad1fee704ccf9c72f747",
+      "input": "e34c578c4a1548d4a70a44249b53be38af33f773"
+    },
+    "orbital_weighted": {
+      "file": "formal_orbital_weighted_review_dec28.md",
+      "blob": "362b9df62d59dbcfc58915fadcdcc7316ab39a36",
+      "input": "ac1651a505dc44b38ac92f57623b9e3e871f871f"
     }
   },
   "modules": {
@@ -1037,7 +1047,25 @@
     "XuGap.PairVariation": "b5b3fcc7081f6cb485b11066919d3c5b32c52198",
     "XuGap.DisplacementTests": "43835a78c5495ce58c7fe5bad78f628f9ceb2fe4",
     "XuGap.ProbeDisplacement": "e8959622c9ed3a19f901ceab395b480b91cd24a3",
-    "XuGap.AngleMatch": "0ee44416bbec488e295d9f52ac8abe4a92c7f9ad"
+    "XuGap.AngleMatch": "0ee44416bbec488e295d9f52ac8abe4a92c7f9ad",
+    "XuGap.HarmonicTest": "8fa7116ab7f7acfc206c868e24502ac0892b05a7",
+    "XuGap.ProbeSeries": "5f2ba0fa963ab54bbea9444b574dfc81a19765a7",
+    "XuGap.WilsonTable": "197bf3702bfa5f84268c9f9bf37152ee3b4ccc5d",
+    "XuGap.WeakPair": "239341f3c3df5f10d27c4062e220ad42dc445799",
+    "XuGap.WilsonMean": "4dc6046b59cc18227aad6ddb4b5063085bd92554",
+    "XuGap.WilsonDrift": "de2420e2edc7f44c0c47f090ebe318e1c1e0f7ef",
+    "XuGap.Bilateral": "e5472c189ef13ef79966b485bdb9f888a55a931f",
+    "XuGap.OrderedOPE": "1010d03c921a318ac8165057fe278e038a0db9e6",
+    "XuGap.OrderedCurl": "8866beda89dfcb88eceeee8f2d4edd126ff645d1",
+    "XuGap.HarmonicTurn": "a34c701808b70791ee235f36f0e336516509b737",
+    "XuGap.TurnMoment": "bedd620e16d89078973669fc432e15f7f467752b",
+    "XuGap.AngularCoupling": "d7e259a501a2f609f8b85aad12d18733efad9d4a",
+    "XuGap.CartesianTurn": "4e2a16c78b21228cc504286a23b246b774930ffb",
+    "XuGap.HarmonicPath": "162ae948475e60fa1cb57436f25372eca7c69693",
+    "XuGap.ReturningBoost": "a2677362da85a265cbc163f52983f3c640613b8c",
+    "XuGap.TransverseBoost": "f72e619820b6a6170d1ae981d2469e8a9746ca7d",
+    "XuGap.OrbitalLift": "0eafa104eedd143f225c206862151741cf555e10",
+    "XuGap.OrbitalFixed": "8b9cff216d454dff2fef4c0e2a91273aa5b82f10"
   },
   "evidence": {
     "A3": [
