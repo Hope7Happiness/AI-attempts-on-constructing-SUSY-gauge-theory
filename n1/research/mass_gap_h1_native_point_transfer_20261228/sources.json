@@ -89,6 +89,16 @@
     "prints": 3,
     "sha256": "b861c6f057da846787015b9e6a4aac407fc323239afcf50ab8c7ed60aa90a0ff"
   },
+  "D4Bridge.ChartOrigin": {
+    "imports": [
+      "D4Bridge.ChartParity",
+      "XuGap.PointEvaluation",
+      "XuGap.TwistedJacobi"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ChartOrigin.lean",
+    "prints": 3,
+    "sha256": "06ba8e9152f7879028875b58c87b564505fe55a9bfebddbb5bed2dc513e19844"
+  },
   "D4Bridge.ChartParity": {
     "imports": [
       "D4Bridge.ChartBracket",
@@ -837,6 +847,14 @@
     "prints": 4,
     "sha256": "59dd44c824b34f904cbafc6d7b732f676741a11edb8294d4f19d84cf5c9771d5"
   },
+  "D4Bridge.ObservedSpin": {
+    "imports": [
+      "D4Bridge.PointCenter"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ObservedSpin.lean",
+    "prints": 4,
+    "sha256": "93f317862dc35964d083062cc515b1eca2fe2e22bfa65e7121e5ffc78a7c452b"
+  },
   "D4Bridge.OddComponent": {
     "imports": [
       "D4Bridge.ForwardProfile",
@@ -999,6 +1017,68 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PhysicalTensors.lean",
     "prints": 1,
     "sha256": "4b4f1791b7db49fd9db44d314ba934bb3fc8a50e7144e7fc15df93a28a50db97"
+  },
+  "D4Bridge.PointAction": {
+    "imports": [
+      "D4Bridge.PointLabels"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PointAction.lean",
+    "prints": 4,
+    "sha256": "92ceb24152916b2515e46465ac7a0228e972aa69827e76c3e2994bb70ac6a757"
+  },
+  "D4Bridge.PointBrackets": {
+    "imports": [
+      "D4Bridge.ChartOrigin",
+      "XuGap.OriginBar"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PointBrackets.lean",
+    "prints": 1,
+    "sha256": "86241479a47b74c934f7a38fc9729f57c0b46002dcf158bc8a1b964ad260ab96"
+  },
+  "D4Bridge.PointCenter": {
+    "imports": [
+      "D4Bridge.PointCharges",
+      "XuGap.DottedOddBound"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PointCenter.lean",
+    "prints": 4,
+    "sha256": "1fdbb0421e6397504c1a2889596d75d8b6b151c982ec85e431db8938adc72496"
+  },
+  "D4Bridge.PointCharges": {
+    "imports": [
+      "D4Bridge.SpinEntries",
+      "D4Bridge.PointAction"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PointCharges.lean",
+    "prints": 2,
+    "sha256": "3cc493942fde1dbced5637b71efc8209fe50eb384a4f9875c205a82ac8eea9bb"
+  },
+  "D4Bridge.PointDetect": {
+    "imports": [
+      "D4Bridge.ChartOrigin"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PointDetect.lean",
+    "prints": 3,
+    "sha256": "2c7521a4e28fbb0308d31619e9cd47ad83a3d76d4f959c14bda04b6ea5839a95"
+  },
+  "D4Bridge.PointLabelGap": {
+    "imports": [
+      "D4Bridge.CurrentMeasurementGap",
+      "D4Bridge.ScalarOrbit"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PointLabelGap.lean",
+    "prints": 1,
+    "sha256": "af5db534d9af5c29903f4f86dffcad0f82d9bd6dd993d0f1ff05ab0222fee2d9"
+  },
+  "D4Bridge.PointLabels": {
+    "imports": [
+      "D4Bridge.PointDetect",
+      "D4Bridge.TestCoverage",
+      "XuGap.LorentzCoreMap"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PointLabels.lean",
+    "prints": 5,
+    "sha256": "a396ad2b876900e8fd00ce030568309ce929e22860e7d8dde331a257826d7aa2"
   },
   "D4Bridge.PointZero": {
     "imports": [
@@ -1492,6 +1572,14 @@
     "prints": 2,
     "sha256": "126b456830e2f752b48c99e90131644e35157164e9431aca80299815f3a6b3b5"
   },
+  "D4Bridge.ScalarOrbit": {
+    "imports": [
+      "D4Bridge.ObservedSpin"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ScalarOrbit.lean",
+    "prints": 5,
+    "sha256": "ed126d5e371fc7ccc016672ae14822a3fcf1a7d4c42a3a0f2090cfa98bcacbd9"
+  },
   "D4Bridge.ScaledClock": {
     "imports": [
       "D4Bridge.RegularTensor",
@@ -1600,6 +1688,15 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SpinContinuity.lean",
     "prints": 3,
     "sha256": "c5e19ff174942aa765dd63b42d6aaf8dbb2ca2ae26f0ac2c86121cab72e13e17"
+  },
+  "D4Bridge.SpinEntries": {
+    "imports": [
+      "D4Bridge.PointBrackets",
+      "XuGap.ChargeFrame"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SpinEntries.lean",
+    "prints": 4,
+    "sha256": "67cb56301191a45451ff8d6bed48a55f945efe79e0e5deda3f559deebb1f50c6"
   },
   "D4Bridge.SpinMeasurementGap": {
     "imports": [

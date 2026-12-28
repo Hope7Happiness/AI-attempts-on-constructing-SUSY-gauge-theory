@@ -4,6 +4,40 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Constructing the spin multiplet on the measured field space
+
+[PointLabelGap](PointLabelGap.lean) is a specialization with explicit
+coverage and separation conditions. It uses the following properties.
+
+* The compact test slots have their indicated grading.
+  For each parity, vanishing on all compact tests forces vanishing
+  of that slot on all the original real tests
+  ([slotDetection](ChartOrigin.lean)).
+* Every field label at the origin is represented by the sum of
+  the two point slots of some field in $V$
+  ([pointLabels](PointLabels.lean)).
+  The Lorentz transformations of the point fields have finite
+  polynomial expansions in the spin matrix entries and their
+  conjugates, tested by scalar matrix elements.
+* The central element acts by the physical grading. The current,
+  reference tensor, scalar and physical supercharges obey the
+  stated transformation laws.
+
+[Detection](PointDetect.lean) gives uniqueness, and the finite
+mixing already in the sector supplies existence of the transformed
+field. [PointAction](PointAction.lean) turns this into an action.
+The same coverage yields compact generator coverage, including the
+support condition. [PointBrackets](PointBrackets.lean),
+[SpinEntries](SpinEntries.lean) and [PointCharges](PointCharges.lean)
+transport both charges from the Hilbert space through the compact
+smears. [PointCenter](PointCenter.lean) recovers parity.
+[ScalarOrbit](ScalarOrbit.lean) lifts polynomial coefficients using
+a left inverse of the injective point evaluation.
+[ObservedSpin](ObservedSpin.lean) assembles the multiplet.
+
+These hypotheses need separate justification for a given sector.
+The earlier versions remain available without this specialization.
+
 ## Adjoint identities on the measured currents
 
 [CurrentMeasurementGap](CurrentMeasurementGap.lean) needs no dagger
