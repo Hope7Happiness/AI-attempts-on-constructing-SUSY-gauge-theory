@@ -17,9 +17,9 @@ blob **693327be07b624cd7c98344da10f6c6bab533fbb**, §§7–16 and
 118–120, in particular Proposition 118.6 and Lemma 118.7, pp. 954–955.
 
 * [Registry (1)–(5)](overlap_collision_registry_dec28.md)
-  **ff24516a86bf0b734c496eb61a6db1ed2cbdf39f**.
+  **83d1e2117f7a077d4a060be1e04f6446dfe6a533**.
 * [Costs (1)–(3)](overlap_collision_costs_dec28.md)
-  **d03b543dbe271cf72d2c7a5d5d18ae5248693cc1**.
+  **67612a1688c5ef9ef4ceeae9ade6bdd9af2f9c33**.
 * [Pairs (2) and §§4–5](overlap_local_pairs_dec28.md)
   **5ef2d39173643b9b93c1ed3a5336e2309d5cf2f3**.
 * [Equation §§1–3](overlap_local_equation_rows_dec28.md)
@@ -40,6 +40,8 @@ blob **693327be07b624cd7c98344da10f6c6bab533fbb**, §§7–16 and
   **32e97655c97bc49a0555b92dac3c522842375112**.
 * [Audit §§2–3](../overlap_e10_historical_genuine_bilinear_double_contact_dec29/E10-2-local-bilinear-two-equation-contact-old-Products-historical-prescription-compatibility-audit-dec28.md)
   **3894542e8d9af49462639fbfe5d9df9d501465b2**.
+* [Translations §§2–3](overlap_schedule_translations_dec26.md)
+  **5f988c639db34254db83b538ce41e709b3d2a66e**.
 
 ## 1. The numerical logarithm
 
@@ -262,9 +264,12 @@ as the full choice $P+K_{\rm mix}$. On $Y$
 the additional $d_\alpha$ in Registry (5)
 likewise has the bound (3): apply Products
 (6)–(8) to the $k+1$ bilinears with weight
-$3-k$ and the bounded physical coordinates of
-Amplitudes and Triples. Its order $l$ sum is
-bounded by $C_\epsilon\sum_s m_s^{3-k-l+\epsilon}$
+$3-k$ and the subpower bound on the coordinates of
+Amplitudes and Triples, absorbing this factor in
+the final loss. The normalized placement average
+of Translations (5) preserves both the order of
+the derivatives and this estimate. Its order $l$ sum is
+bounded by $C_\epsilon M^\epsilon\sum_s m_s^{3-k-l+\epsilon}$
 with the same treatment of a level count.
 All mixed corrections with $k\ge1$ in this
 local version are supported at a physical

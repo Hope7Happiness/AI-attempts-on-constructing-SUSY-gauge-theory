@@ -17,7 +17,7 @@ blob **693327be07b624cd7c98344da10f6c6bab533fbb**, §§7–16 and
 118–120, in particular Proposition 118.6 and Lemma 118.7, pp. 954–955.
 
 * [Registry §§1–3](overlap_collision_registry_dec28.md)
-  **ff24516a86bf0b734c496eb61a6db1ed2cbdf39f**.
+  **83d1e2117f7a077d4a060be1e04f6446dfe6a533**.
 * [Pairs (2), (4)–(7)](overlap_local_pairs_dec28.md)
   **5ef2d39173643b9b93c1ed3a5336e2309d5cf2f3**.
 * [Graph §§1–2](overlap_local_pair_graph_dec28.md)
@@ -110,6 +110,8 @@ $$
 $$
 allowing the fixed physical coordinate factors.
 For a difference use Mixed (4) and drop its gain.
+For $O(V_N)$ in Expansion (3) use Products (6)
+at $9/2$ with the same physical sublist.
 For a projected current use dimension $7/2$ on
 the already differentiated profile. At scale $s$
 the difference on the input profile can cost

@@ -46,6 +46,10 @@ blob **693327be07b624cd7c98344da10f6c6bab533fbb**, §§7–16 and
   **3894542e8d9af49462639fbfe5d9df9d501465b2**.
 * [Overlapping double contact](../overlap_e10_historical_overlapping_B_only_contact_dec29/E10-2-overlapping-B-only-two-local-equation-historical-contact-component-candidate-dec28.md)
   **1068cbd1b08942073a9cb5138a24fb7a3840fce2**.
+* [Matching §1](overlap_current_comparison_matching_dec26.md)
+  **9c23f465cfcad44dbf2c060a7dcee0ae5415b5a1**.
+* [Translations §§1–3](overlap_schedule_translations_dec26.md)
+  **5f988c639db34254db83b538ce41e709b3d2a66e**.
 
 ## 1. Two distinct questions
 
@@ -105,22 +109,34 @@ constructing the product, with the current on the positive
 profile difference. The finite single position is the original
 row. At the bare end the only additional field term possible
 is a $\rho u_i$ term of weight $7/2$ on the diagonal.
-Indeed the dimension on the difference with $k$ bilinears
+Indeed the dimension on the difference or the physical $O(V_N)$ of Expansion (3)
+with $k$ bilinears
 is $9/2-k$, and on a current after transferring its profile
 difference it is $7/2-k$. The minimum odd reading is $7/2$.
 Thus only the first dimension with $k=1$ among the nonsingletons
 permits a field. It has no profile derivative and is a curvature
 times one spinor. Denote this signed compact term by $L_i$,
-including its profiles and its sources. Use precisely the
-bare coefficient of Mixed (2)–(3). Its raw price per root is
-at most $C_\epsilon M^{-1/2+\epsilon}$ for every $\epsilon>0$
-by Mixed (4). No odd physical scalar occurs.
+including its profiles and its sources. Use the full
+linear combination in Expansion (3). Include the bare
+coefficient of Mixed (2)–(3) for each difference and
+of Products (4)–(5) for $O(V_N)$, also when this
+latter term occurs through the gluino equation in
+another row. The small outer multiplier does not
+justify dropping this compact term.
+The raw price per root of the sum is at most
+$C_\epsilon M^{-1/2+\epsilon}$ for every $\epsilon>0$
+by Mixed (4), Products (6) and Expansion (5). No odd physical scalar occurs.
 
 The $B$ sublists with at least two positions have weight
 $4-k\le2$, hence no nonconstant starting correction. Write
 $-d_B$ for their entire original numerical exponent, with
-the sign chosen so that the factor is $e^{-d_B}$. The
-singletons have zero number. This is the compact roster of
+the sign chosen so that the factor is $e^{-d_B}$. Use the
+translation-corrected exponent of Translations (5)
+throughout, also on the extended list in §2.
+The raw singleton has zero vacuum at each site and
+the full averaged singleton subtraction vanishes by
+Matching §1. Individual coarser scalar placements
+need not vanish. This is the compact roster of
 Velocity §1 and Joint raw §1. In using that roster one
 must specify the numerical coordinate on the allowed
 curvature-spinor field. If comparing to a presentation with
