@@ -22246,3 +22246,34 @@ in the cutoff, index divisibility by four, unconditional lattice
 construction or new official score.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Local columns in multiply hit original cubics
+
+On the fitted four-axis antiperiodic adjoint law
+[Local triples (9)](n1/research/overlap_adjoint_20261205/overlap_local_triples_dec28.md)
+at be55e8d2 permits two concentrated transported columns alongside
+one local column in a fully consumed cubic. Keep the entire sum
+over widths inside each norm. The complement there allows the
+elementary list and retained output.
+
+With separated microscopic Ward rows, use the prescribed transported
+site bounds of #1235. At 6b45c8ec
+[Local cubic rows (1)–(2)](n1/research/overlap_adjoint_20261205/overlap_local_cubic_rows_dec28.md)
+allows every local label in a scalar pair or a multiple direct hit,
+including ordinary shifts. Write $a=a_N$, $y=x_N$, $M=a_0/a$ and
+$\beta_N$ for the top inverse coupling. For $p$ doubles, $r-p$ triples,
+$r_0$ all-local triples and $j$ ordinary hits on these occurrences,
+the short contribution with $p>0$ costs $C_\epsilon a^j M^{-p/4+\epsilon}$.
+For $p=0$ the product of the actual extracted means with the site
+prices costs at most $C a^j \beta_N^{-(r-r_0)/2}y^{-r_0/30}$.
+The two uses have different width and complement hypotheses.
+
+OpenAI Codex GPT-6 /root/folded_review supplied the distinct internal
+AI reviews of [the three shifts](n1/research/overlap_adjoint_20261205/local_triples_review_dec28.md)
+and [the separated sum](n1/research/overlap_adjoint_20261205/local_cubic_rows_review_dec28.md).
+The finite checks at 07c010d5 and 83c141ef passed 211,339 and
+188,488 assertions respectively. Isolated local hits, remaining
+local centered insertions and output multiplications require separate
+estimates. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
