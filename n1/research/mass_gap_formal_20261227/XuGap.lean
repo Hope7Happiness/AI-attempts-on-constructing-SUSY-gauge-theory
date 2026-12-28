@@ -72,3 +72,4 @@ import XuGap.TensorLaw
 import XuGap.ShellCasimir
 import XuGap.WindowAction
 import XuGap.EuclideanRows
+import XuGap.WindowPowers

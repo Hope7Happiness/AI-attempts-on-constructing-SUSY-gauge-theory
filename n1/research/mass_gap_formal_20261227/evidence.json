@@ -362,6 +362,11 @@
       "file": "formal_euclidean_rows_review_dec28.md",
       "blob": "4cda801a6e7f365f43253ea6595ebebb3e39ac3a",
       "input": "82d24c58d1ff4eb6f3152366c8fb302391ef7c5e"
+    },
+    "compact_turns": {
+      "file": "formal_compact_turns_review_dec28.md",
+      "blob": "6f21a40b3cb181bdd2a9a0280e8d12207addcfe7",
+      "input": "0f4ef6a93880c2ee96af67829f524dd99ea33be7"
     }
   },
   "modules": {
@@ -1697,7 +1702,20 @@
     "XuGap.WickProduct": "5a2f9bf5eefa1d73c25cd73f6e6ffec72aec1715",
     "XuGap.WickField": "447385b651a83a93b24e6b7fb706b5263a795a55",
     "XuGap.WindowCurve": "02bf527e3b2cdf315bdca2f05160670fb1bbbaf2",
-    "XuGap.EuclideanRows": "5664c9fea140e0a35707ff590d79abe458db34ea"
+    "XuGap.EuclideanRows": "5664c9fea140e0a35707ff590d79abe458db34ea",
+    "XuGap.CollisionSpace": "6fcf3b7b1a4be011cd72460b5bf01c6480e02ef4",
+    "XuGap.OrbitLinear": "1cbe3155b556737e7cc9e8a9ed8cbdddefef964b",
+    "XuGap.PoleAction": "11c2620042b83b99a3cc1619e50dba8126b9e852",
+    "XuGap.PoleDirections": "6421ff2cbfc5e77cdfaa935502f9ade0a9ad6a2c",
+    "XuGap.WindowChoice": "f020332f3b4901bc02bdff9ce963e9cfc1c56814",
+    "XuGap.CollisionPolarization": "86e3ec9bcae37a72c72b7109d4b38587ccb8034c",
+    "XuGap.OrbitFamilies": "d0aac9ec8d3a5302baf5a4ea4faba3b09d51e77f",
+    "XuGap.PoleFrame": "5b7e74d2d1caf5699910cf890b436e047319f193",
+    "XuGap.CollisionWindow": "2c4ad6a850b5327cc0d83ebf36e06ff418d6e867",
+    "XuGap.TensorOrbit": "468c30697945142d23cfe128d4338e5852d0bd0e",
+    "XuGap.PoleSpin": "c30341a061a0971b9845d1d45d88a4bd2b76057b",
+    "XuGap.ExteriorTurns": "eb514969ebd6d6c61aaaf251197d7dc51f26590c",
+    "XuGap.WindowPowers": "74b3101a0bfafbef883b29836505346915202878"
   },
   "evidence": {
     "A3": [
