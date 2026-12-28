@@ -15,19 +15,20 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/cliff40_20261126/03`](cliff40_20261126/03) | 6 | Cliff40-03: an admitted curved-history fluctuation domain | #156 |
 | [`n1/research/cliff40_20261126/04`](cliff40_20261126/04) | 8 | Cliff40 04: Effective inverse locality and supported analytic jets |  |
 | [`n1/research/cliff40_20261126/05`](cliff40_20261126/05) | 7 | Cliff40 05: Covariant interacting Dirac reference and irrelevant bilinear contraction | #177 |
-| [`n1/research/cliff40_20261126/06`](cliff40_20261126/06) | 5 | Cliff40-06: determinant curvature comparison and an exact missing-jet obstruction | #158 |
+| [`n1/research/cliff40_20261126/06`](cliff40_20261126/06) | 12 | Cliff40-06: determinant curvature comparison and an exact missing-jet obstruction | #158 |
 | [`n1/research/cliff40_20261126/07`](cliff40_20261126/07) | 15 | Cliff40 07: Body `Rep` Regular Activities from the Full Fermionic Logarithm |  |
-| [`n1/research/cliff40_20261126/08`](cliff40_20261126/08) | 6 | Cliff40 08: interacting local response and forced invoices | #156 |
-| [`n1/research/cliff40_20261126/10`](cliff40_20261126/10) | 23 | Marked connected responses of the actual conditional law | #156, #160, #164 |
-| [`n1/research/cliff40_20261126/11`](cliff40_20261126/11) | 9 | Cliff40 11 -- Full Source-Radius Transport, Repeated-Insertion Contact Preservation, and Division-Free Saturat |  |
+| [`n1/research/cliff40_20261126/08`](cliff40_20261126/08) | 18 | Cliff40 08: interacting local response and forced invoices | #156 |
+| [`n1/research/cliff40_20261126/09`](cliff40_20261126/09) | 10 | Separate marked Pfaffian: exact two-step transport and a contact diagnostic | #208 |
+| [`n1/research/cliff40_20261126/10`](cliff40_20261126/10) | 42 | Marked connected responses of the actual conditional law | #156, #160, #164 |
+| [`n1/research/cliff40_20261126/11`](cliff40_20261126/11) | 69 | Cliff40 11 -- Full Source-Radius Transport, Repeated-Insertion Contact Preservation, and Division-Free Saturat |  |
 | [`n1/research/cliff40_20261126/12`](cliff40_20261126/12) | 34 | Handoff: complete coefficient conditioning | #167 |
 | [`n1/research/cliff40_20261126/13`](cliff40_20261126/13) | 6 | Cliff40-13: the coupled physical Ward response | #158 |
-| [`n1/research/cliff40_20261126/14`](cliff40_20261126/14) | 24 | Continuation: pay coarse misalignment in the same complete physical law | #167 |
-| [`n1/research/cliff40_20261126/15`](cliff40_20261126/15) | 210 | Supersymmetry estimates for the complete physical blocking step | #165, #166, #206, #207, #209, #210, #211, #212, #213, #214, #215, #216, #217, #218, #219, #220, #221, #222, #223, #224, #225, #226, #227, #228, #229, #230, #231, #232, #233, #234, #236 |
-| [`n1/research/cliff40_20261126/16`](cliff40_20261126/16) | 44 | B08: actual body, mass and Ward-response suppliers | #173, #179 |
+| [`n1/research/cliff40_20261126/14`](cliff40_20261126/14) | 25 | Continuation: pay coarse misalignment in the same complete physical law | #167 |
+| [`n1/research/cliff40_20261126/15`](cliff40_20261126/15) | 273 | Supersymmetry estimates for the complete physical blocking step | #165, #166, #206, #207, #209, #210, #211, #212, #213, #214, #215, #216, #217, #218, #219, #220, #221, #222, #223, #224, #225, #226, #227, #228, #229, #230, #231, #232, #233, #234, #236 |
+| [`n1/research/cliff40_20261126/16`](cliff40_20261126/16) | 84 | B08: actual body, mass and Ward-response suppliers | #173, #179 |
 | [`n1/research/cliff40_20261126/17`](cliff40_20261126/17) | 6 | Cliff40 17: All-depth calendar induction and summability in physical units |  |
 | [`n1/research/cliff40_20261126/18`](cliff40_20261126/18) | 9 | Cliff40 18: signed terminal normalization on an admitted interacting class | #157 |
-| [`n1/research/cliff40_20261126/19`](cliff40_20261126/19) | 6 | Cliff40 19: Complete Normalized Physical-Source Integrability (`C14` / `C18` Conditional Bridge) |  |
+| [`n1/research/cliff40_20261126/19`](cliff40_20261126/19) | 19 | Cliff40 19: Complete Normalized Physical-Source Integrability (`C14` / `C18` Conditional Bridge) |  |
 | [`n1/research/cliff40_20261126/20`](cliff40_20261126/20) | 6 | Cliff40 20: Same-Witness Descriptor and Provenance Audit with Historical Lean Evidence |  |
 | [`n1/research/cliff40_20261126/review`](cliff40_20261126/review) | 3 | Integration review against the unchanged physical criteria | #156 |
 | [`n1/research/cliff40_20261126/symmetry_curvature_mass`](cliff40_20261126/symmetry_curvature_mass) | 6 | Cliff40 tasks 02, 06 and 13: reviewed research handoff | #158 |
@@ -45,6 +46,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
 | [`n1/research/mass_gap_auxiliary_matching_20261228`](mass_gap_auxiliary_matching_20261228) | 9 | Actual auxiliary A/P matching and positive coefficient implications |  |
+| [`n1/research/mass_gap_d01_actual_low_height_variation_20261228`](mass_gap_d01_actual_low_height_variation_20261228) | 20 | D01.2 actual native low-height physical spectral variation |  |
 | [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 1303 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228`](mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228) | 12 | Actual C1 original graph Baire and adjoint row completion |  |
 | [`n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228`](mass_gap_h1_C1_actual_Operators8_catalogue_20261228) | 11 | Actual original C1 Operators8 catalogue |  |
@@ -180,6 +182,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 5199 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
+| [`n1/research/overlap_e10_all_finite_local_passive_extension_20261228`](overlap_e10_all_finite_local_passive_extension_20261228) | 3 | All fixed finite local physical polynomial collision lists |  |
 | [`n1/research/overlap_e10_bad_density_cross_passive_subtraction_20261228`](overlap_e10_bad_density_cross_passive_subtraction_20261228) | 4 | Actual raw-column joint hard-predictor jump and unshifted bad-density carrier |  |
 | [`n1/research/overlap_e10_dim3_local_collision_old_null_20261228`](overlap_e10_dim3_local_collision_old_null_20261228) | 3 | Actual local dimension-three even collision and old null-source compatibility |  |
 | [`n1/research/overlap_e10_dim4_general_passive_jets_20261228`](overlap_e10_dim4_general_passive_jets_20261228) | 4 | Original E10 critical local contacts and general finite-order passive jets |  |
@@ -213,6 +216,10 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_np_unexpanded_scalar_wave_20261228`](overlap_np_unexpanded_scalar_wave_20261228) | 2 | Original unexpanded scalar and wave fit |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
+| [`n1/research/shaoyang_b08_correlated_histories_p03_20261201`](shaoyang_b08_correlated_histories_p03_20261201) | 27 | B08 P03: shared-exterior covariance and actual two-history inverse tails |  |
+| [`n1/research/shaoyang_b08_denominator_20261201`](shaoyang_b08_denominator_20261201) | 16 | B08 denominator: correlated-history correction and inverse-tail boundary |  |
+| [`n1/research/shaoyang_b08_endpoints_20261201`](shaoyang_b08_endpoints_20261201) | 21 | B08 endpoints: the signed transverse gap and a physical essential-supremum obstruction |  |
+| [`n1/research/shaoyang_susy_pro_p02_20261201`](shaoyang_susy_pro_p02_20261201) | 65 | P02 — signed conditional reduction at the original B08 positive endpoint |  |
 | [`n1/research/stage30_20261124`](stage30_20261124) | 63 | From the 25-point assessment to a coherent 30-point route |  |
 | [`n1/research/stage35_20261124`](stage35_20261124) | 47 | Research toward 35: two closures and the actual blocking obstructions |  |
 | [`n1/research/stage35_followup_20261124`](stage35_followup_20261124) | 65 | Wilson construction: 32 + 1 + 2 = 35 |  |
@@ -257,7 +264,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/stage45_wilson_weak_pin_radius_20261128`](stage45_wilson_weak_pin_radius_20261128) | 11 | Wilson–Majorana: invariant one-step unit-pin source radius | #205 |
 | [`n1/research/team_20261124/b08`](team_20261124/b08) | 7 | B08, Wilson–Majorana: a Ward-functional condition for zero soft gluino mass | #75 |
 | [`n1/research/team_20261124/c14`](team_20261124/c14) | 158 | C14: canonical sources, signed normalization and finite Ward certificates | #80, #161 |
-| [`n1/research/team_20261124/e07`](team_20261124/e07) | 9 | E07 Wilson: term-by-term inventory of the defect in the finite Ward identity |  |
+| [`n1/research/team_20261124/e07`](team_20261124/e07) | 22 | E07 Wilson: term-by-term inventory of the defect in the finite Ward identity |  |
 | [`n1/research/team_20261124/reproduce`](team_20261124/reproduce) | 1 | Replay receipt: finite Wilson non-Abelian fillings | #24 |
 | [`n1/research/transport_bounds_20261216`](transport_bounds_20261216) | 86 | Overlap contact bounds at every fixed order and Wilson sources at the one-loop edge |  |
 | [`n1/research/two_cut_massive`](two_cut_massive) | 4 | Two local cuts in a uniformly massive Majorana integral | #40 |
