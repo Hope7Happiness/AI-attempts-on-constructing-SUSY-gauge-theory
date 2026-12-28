@@ -40,3 +40,4 @@ import XuGap.WilsonGap
 import XuGap.SurfaceGap
 import XuGap.PhysicalStress
 import XuGap.StressContraction
+import XuGap.NormalizedStressGap

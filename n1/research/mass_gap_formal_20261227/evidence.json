@@ -247,6 +247,11 @@
       "file": "formal_stress_pair_review_dec28.md",
       "blob": "0da37910af61d2ff277419c8f6892d90f7c84c39",
       "input": "6d5f292407262aa4009a6f87e48ca0fd9917fb75"
+    },
+    "normalized_stress": {
+      "file": "formal_normalized_stress_review_dec28.md",
+      "blob": "1bfb37d43ab31daf18ec5ab3261498b4f6e1748b",
+      "input": "6747ad9c67219d6d69b2f861710d0ade54ea0312"
     }
   },
   "modules": {
@@ -1131,7 +1136,20 @@
     "XuGap.StressSum": "c70ab837714361ea17f11bdc7e58515406134cdc",
     "XuGap.StressEntry": "955d44797c8edee3a7534e165c5549e97456bd72",
     "XuGap.PhysicalStress": "2681cbd74d8d285766f3e3aed61cfefdb9e615e2",
-    "XuGap.StressContraction": "f2b2c49cee9e036305e7ca90319cb48404c2fb1a"
+    "XuGap.StressContraction": "f2b2c49cee9e036305e7ca90319cb48404c2fb1a",
+    "XuGap.TimePrimitive": "aad416cd725d5ab86869a8ee5f560f17bd2dfd87",
+    "XuGap.WallConservation": "dab47b98140fa8ea98918c1d3fe06b40ba229f56",
+    "XuGap.WardAdjoint": "fb7080904adb6c66f986aa9148f80963895ec2e8",
+    "XuGap.TimeLift": "3796b8ba47585a683160dcf531738316ddfaa02f",
+    "XuGap.ProfileChange": "ac2ec982c3c66965b57b1c4a20a611025c115a5b",
+    "XuGap.ProfileWall": "76c630be688c3a9c83556dfc228468ba1764f034",
+    "XuGap.FixedProfile": "9c3ddac64a0fdaf237f5032bae363479361319b0",
+    "XuGap.FixedWall": "f9c3aadadb08feafbbc01f6a67a07351ddc91c0f",
+    "XuGap.TranslationLimit": "26e41e9ad2762e93e5cf81040bde860991f34f9c",
+    "XuGap.TranslationStable": "66aa71828bcbadc703ed838b9236108edcb1cb70",
+    "XuGap.TranslationProfiles": "e12a2eb584f1958000ff1086f395f6181d49a83c",
+    "XuGap.StressRealization": "e31d13f40c2e4ab536a5709d83a49267eb298d04",
+    "XuGap.NormalizedStressGap": "5c8b3c57b25efacc9823c63008eb8b4c37c51c6f"
   },
   "evidence": {
     "A3": [
