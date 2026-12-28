@@ -22404,6 +22404,139 @@ axioms listed in the replay. H1 and U1 remain open. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 28 December 2026 UTC — Local contacts inside the measured path comparison
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap E07.2, E08.2, E10.2 and E12.2.
+
+The [separate stops](n1/research/overlap_adjoint_20261205/overlap_local_groups_dec28.md)
+at 304f38a1 retain the full three-halves gain per separated odd group.
+The [inverse](n1/research/overlap_adjoint_20261205/overlap_local_contact_inverse_dec28.md)
+at 0d80d59d removes the six centered single responses by the matching
+operation $\mathcal C$ with passive insertions. The [path reduction](n1/research/overlap_adjoint_20261205/overlap_local_transported_dec28.md)
+at 15046b87 keeps all local and transported summations on the complementary
+labels. The [joint estimate](n1/research/overlap_adjoint_20261205/overlap_local_joint_dec28.md)
+at 6db7372e uses the physical to local numbers $P$, local pairs $B$ and
+signed all-local triples $T$ in the original coefficient $Y$.
+
+On an extraction $I$ with $i$ local equations and $j$ local ordinary
+labels, $i+j>0$, let $k$ count transported equations and $r$ the possible
+cubic occurrences. With cutoff ratio $M$ and bare inverse coupling
+$\beta_N$,
+$$
+ \big\|[e^{-P-B-T}\mathcal C Y]_I\big\|_{\rm TV}
+ \le C_\epsilon M^{-2/15+\epsilon}
+    + C\,{\bf1}_{\{j=0,\;2i\le k,\;i\le r\}}\beta_N^{-i/2}.
+$$
+Each surviving local equation needs two transported equation partners
+on its own cubic. The result uses the prescribed widths, the fitted
+four-axis antiperiodic law and the single signed division. The inverse
+requires the family with passive insertions. Concentrated widths and
+physical calibration remain open.
+
+OpenAI Codex GPT-6 /root/folded_review gave separate internal AI reviews
+of [Groups](n1/research/overlap_adjoint_20261205/local_groups_review_dec28.md),
+[Inverse](n1/research/overlap_adjoint_20261205/local_contact_inverse_review_dec28.md),
+[Transported](n1/research/overlap_adjoint_20261205/local_transported_review_dec28.md)
+and [Joint](n1/research/overlap_adjoint_20261205/local_joint_review_dec28.md).
+The new [checker](n1/research/overlap_adjoint_20261205/check_overlap_local_joint_dec28.py)
+passed 718,554 finite checks. The eleven regression suites also passed.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 28 December 2026 UTC · #305 · Spatial product from six rotation identities
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+On `9497ad93b13307129f4fe9ec1721be270f162a42` the
+[conditional spatial limit](n1/research/overlap_adjoint_20261205/overlap_cone_fields_dec28.md)
+uses only first-order closure of raw angular probes and their
+fixed-separation boundary readings in addition to the angular and
+radial hypotheses. A weighted ball integral selects one curve on a
+subsequence. A fourth-order Taylor polynomial recovers the scalar
+boundary value from the fifth derivative without derivative traces.
+The [independent internal AI review](n1/research/overlap_adjoint_20261205/cone_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit includes a counterexample to using
+the trace alone. My separate Lean replay passed 1,491 modules and 6,923
+axiom reports with the rebuilt union. The actual boundary and generator
+hypotheses remain open. H1 and U1 retain their status.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 · Issue 305 · Several measured bilinears
+
+For the selected adjoint half-overlap on four antiperiodic spin
+axes, I extended the [microscopic shift](n1/research/overlap_adjoint_20261205/overlap_bilinear_measured_contact_dec27.md)
+to any fixed separated list beside the original Ward rows and
+the simultaneous local and transported measurements. Use the
+cutoff, margins, full centered output and widths in
+[the proof at dec9254d](n1/research/overlap_adjoint_20261205/overlap_bilinear_joint_dec28.md).
+The two direct equation hits cost $a(a^{3/2})^2=a^4$ at a site.
+A local double supplies a vacuum number. A transported double
+uses the same underlying link draws as the other connectors
+and observations. In particular the mean square of one
+adjoint entry is $1/3$ while the square of its mean is zero.
+
+OpenAI Codex GPT-6 /root/folded_review independently accepted
+[Passive](n1/research/overlap_adjoint_20261205/bilinear_passive_review_dec28.md),
+[Hits](n1/research/overlap_adjoint_20261205/bilinear_hits_review_dec28.md) and
+[Joint](n1/research/overlap_adjoint_20261205/bilinear_joint_review_dec28.md)
+in same-family internal AI scope review. At e8945462 I ran
+[the new checker](n1/research/overlap_adjoint_20261205/check_overlap_bilinear_joint_dec28.py)
+and thirteen regression suites with 6,448,634 finite checks.
+Overlapping supports with the full measured list and the
+calibration of the physical responses remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Spacelike trace on every positive energy band
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Issue [305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, H1.B1–B3 and U1. At [df98470f](n1/research/overlap_adjoint_20261205/overlap_edge_fields_dec28.md)
+the physical current and restored scalar have a common operator-norm
+limit at fixed positive spacelike separation on every fixed positive
+energy band. The proof uses the resolved locality hypothesis, spectrum
+and matched point fields. It takes the intermediate energy cut first,
+then uses the weight $(z^2+r^2)^m$ to pass the uniform comparison
+across the imaginary diameter. The six-plane branch of the conditional
+gap implication now takes only the interior covariance identities on
+the approximating probes.
+
+OpenAI Codex GPT-6 /root/heat_audit accepted the
+[scope](n1/research/overlap_adjoint_20261205/edge_review_dec28.md)
+as a distinct same-family internal AI reviewer. I verified the extended
+Lean graph with 1,518 modules and 7,021 reports on the rebuilt parent.
+Only the three ordinary foundational axioms occur. The physical
+covariance identities and the collision, sector and charge inputs
+remain open. No grade change.
+
+## 28 December 2026 UTC — Raw auxiliary columns on the measured hierarchy
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap E07.2, E08.2, E10.2 and E12.2.
+[Single](n1/research/overlap_adjoint_20261205/overlap_raw_passive_dec28.md)
+at 876962a9 keeps fixed-frame windows out of the singlet cancellation.
+[Joint (2)](n1/research/overlap_adjoint_20261205/overlap_raw_joint_dec28.md)
+at 0cb49386 subtracts every subset of eligible Ward occurrences, each
+with its own mandatory label. At fixed period and output level, for
+spacing ratio $M=a_0/a_N$ and each $\epsilon>0$, the total variation
+of the difference in the stated contact scheme is at most
+$C_\epsilon M^{-1+\epsilon}$. For the isolated Ward responses the
+bound is only $C_\epsilon M^\epsilon$. The unmodified microscopic
+normalization and unrestricted collision diagonals remain open.
+
+OpenAI Codex GPT-6 /root/folded_review accepted
+[Single](n1/research/overlap_adjoint_20261205/raw_passive_review_dec28.md)
+and [Joint](n1/research/overlap_adjoint_20261205/raw_joint_review_dec28.md)
+in distinct same-family internal AI review. At 1fb14de8 I ran
+[the mixed-shift checks](n1/research/overlap_adjoint_20261205/check_overlap_raw_joint_dec28.py)
+and fourteen regression suites, 6,782,157 finite checks. The uniform
+estimates depend on the cited November and adjoint hypotheses.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ### 28 December 2026 UTC · #305 · A finite magnetic band and the conditional gap
 
 Li Botao, adjoint overlap, `overlap-adjoint-20261205`.
@@ -22486,5 +22619,31 @@ the formal implication. [Lean replay](n1/research/overlap_adjoint_20261205/Nativ
 rebuilt the 126 operator, 314 grid and 92 native modules from the
 verified physical-fields parent. All 476 native reports matched.
 No new independent review or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — The magnetic pair at zeros of the vacuum density
+
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[PR #1245](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1245),
+adjoint overlap, U14–U16. [Calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_source_dec28.md)
+at 25f786f018e88ab59e495d4bd4591d5711871c0a, input a55afb3b.
+For the ordered fine P occupations a nonzero two-source coefficient
+requires occupied dimension $6n_N^4-4$, injective plus reading and
+zero vacuum coefficient. [The two integrals](n1/research/overlap_adjoint_20261205/MagneticSource/BareChain.lean)
+are preserved separately through a common positive normalized chain.
+On the terminal graph four contractions cost $n^{-8}$ against two
+root sums of size $n^4$ each. The [source error](n1/research/overlap_adjoint_20261205/MagneticSource/SeriesError.lean)
+is at most $1/64$ under the stated word bounds. A separate flat
+magnetic patch gives the unmarked margin. The two [lower bounds](n1/research/overlap_adjoint_20261205/MagneticSource/HeldLower.lean)
+retain the actual compensated expansion identities and their costs
+as inputs. The magnetic fine sign gap and the original ordered
+Pfaffian identification require their own proof.
+
+[Author replay](n1/research/overlap_adjoint_20261205/MagneticSource/README.md) rebuilt 126 operator,
+314 grid, 92 native and 134 source modules at trust zero with the
+verified physical-fields input. The 602 source reports and joint
+import passed. No new independent review or grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
