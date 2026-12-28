@@ -357,6 +357,11 @@
       "file": "formal_tensor_content_review_dec28.md",
       "blob": "123fb0bbf6a10061365d902989b4b2df2ff7e545",
       "input": "a75dd56f8084e080d31516743e5eed67c83d584f"
+    },
+    "euclidean_rows": {
+      "file": "formal_euclidean_rows_review_dec28.md",
+      "blob": "4cda801a6e7f365f43253ea6595ebebb3e39ac3a",
+      "input": "82d24c58d1ff4eb6f3152366c8fb302391ef7c5e"
     }
   },
   "modules": {
@@ -1682,7 +1687,17 @@
     "XuGap.ColumnLaw": "687610b717dc42c380e9c6b81ed62d52e62e8148",
     "XuGap.ColumnSum": "b9290eafd491384a8901f4c5b2c3474d4ed51980",
     "XuGap.TensorContent": "e88d0f02e08c2789030e93c2c2582315dfc7dbb5",
-    "XuGap.WindowAction": "b6f0049909fc6a3d6150932382365d0b01d8c176"
+    "XuGap.WindowAction": "b6f0049909fc6a3d6150932382365d0b01d8c176",
+    "XuGap.SpatialSpin": "b98f75ff75f774a845169dc0afbdf15d5f9d2384",
+    "XuGap.SpinExponential": "2ecc51db8f3aef3da75172e7bfeef0d47d58a796",
+    "XuGap.TimeStabilizer": "bc90112916279b578ba22a50f555b99b2a734c35",
+    "XuGap.SpinCircle": "a0295717e55cabe5a2d78135a3dd3febf7203e67",
+    "XuGap.UnitRapidity": "95493271cd84f800a6e4f8ec714672d6f0389d1e",
+    "XuGap.BoostFactorization": "627f9f99e6d90e5364219e568e9c770f425cd800",
+    "XuGap.WickProduct": "5a2f9bf5eefa1d73c25cd73f6e6ffec72aec1715",
+    "XuGap.WickField": "447385b651a83a93b24e6b7fb706b5263a795a55",
+    "XuGap.WindowCurve": "02bf527e3b2cdf315bdca2f05160670fb1bbbaf2",
+    "XuGap.EuclideanRows": "5664c9fea140e0a35707ff590d79abe458db34ea"
   },
   "evidence": {
     "A3": [
