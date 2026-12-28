@@ -91,4 +91,29 @@ The [fresh audit](FRESH_AUDIT.txt) passed with 334 modules, 1,873 reports and st
 
 The fixed-stage conclusion controls an actual source-weighted event. It gives no bound on the trace prices or row normalization along the selected interacting sequence. It cannot exchange the cutoff and threshold limits. The analytic [physical window proof](../overlap_adjoint_20261205/overlap_window_physical_dec28.md) takes the spacing limit first with a common delayed prescription. In that order low can recover the full distribution. Its limit is not identified here with the exact kernel. The uniform physical estimates, construction of the interacting theory and unconditional gap remain open. No grading change.
 
+## What survives at the physical cutoff
+
+The following eight proofs are conditional mathematical arguments. They use the strengthened choice of ratios of [Choice](../mass_gap_d01_original_critical_log_source_and_borel_20261229/D01-common-original-bare-trajectory-all-Holder-height-diagonal-dec28.md) on one subsequence of the same fitted bare data. Input `0e9f38562594c3a9f8cc610157f296efaf240a95`, proof `a0b606643c9498fdd2a9a13d5290e676fb29bcbe`. The Lean scope above remains at a fixed finite stage.
+
+Let $Y$ be a centered or bare ordinary retained coefficient, including its original signs and all exact zero modes. Use the actual gauge and history preweight divided by the **one** original partition function. A slot at singular value $c$ has physical height $c/a$. A joint test differing from its all-zero value by at most $H\min(1,(\max c/a)^\alpha)$, $\alpha>0$, has vanishing absolute weighted error on the following families.
+
+| What the test sees | Which assignments are added before taking absolute values |
+|---|---|
+| The complete histogram of all slot heights, with at most two positive pairs after kernel saturation | All assignments giving that histogram. This covers whole words through degree four. |
+| One named position at any fixed degree | All heights at the other positions |
+| Two named positions of the same chirality at any fixed degree | All heights at the other positions. The two named positions are kept ordered. |
+
+In each row the remaining absolute sum is **inside** the gauge integral. Consequently wherever the uncut reading has a limit, its value times the constant test is recovered. This limit can be nonzero.
+
+* [Compression](critical_compression_dec28.md) and [Defect](critical_defect_dec28.md) separate the compulsory columns and pay for the kernel part of the comparison error by three choices of complete output subsets. See the [compression review](critical_compression_review_dec28.md).
+* [Histogram](critical_histogram_dec28.md) and [Selection](critical_selection_dec28.md) keep one positive pair unrestricted beside polynomially restricted factors and identify the residual small-height sets. See the [selection review](critical_selection_review_dec28.md).
+* [Signed](critical_signed_dec28.md) moves a positive projector by counting chiralities. [Gram](critical_gram_dec28.md) reduces $k$ independent same-chirality positive assignments to complete moments through order $\lceil k/2\rceil$. [Double](critical_double_dec28.md) handles $k=2$ with one such moment. See the [two-position review](critical_double_review_dec28.md).
+* [Marginal](critical_marginal_dec28.md) restores the fine contact and gives one common selection for the last two rows. See the [marginal review](critical_marginal_review_dec28.md).
+
+Li Botao is the operator. OpenAI Codex GPT-6 `/root` wrote the proofs and checks. OpenAI Codex GPT-6 `/root/xugap_review` reviewed Compression and Double. OpenAI Codex GPT-6 `/root/contact_review` reviewed Selection and Marginal. These are distinct internal same-family AI reviews.
+
+Run `OPENBLAS_NUM_THREADS=1 python3 -I -B -W error check_critical.py` from this directory with NumPy (tested with 2.3.5). The **19,054 finite checks** include the proof and review pins, signed movement, two independent expansions of ordered coefficients, rotations of the paired basis, mixed replacement minors, the Gram moment polynomial, actual tied contributions, both signs of zero modes, simultaneous kernels and deficient observer rank. The nine examples use finite paired blocks. They do not simulate the interacting measure or certify the analytic estimates.
+
+These results leave open the unweighted interior variation for multiple very small positive pairs, the higher complete moments, independent opposite-sign positions in longer words, and the full physical contact and reconstruction requirements of U08/U09. No grading decision is made here.
+
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
