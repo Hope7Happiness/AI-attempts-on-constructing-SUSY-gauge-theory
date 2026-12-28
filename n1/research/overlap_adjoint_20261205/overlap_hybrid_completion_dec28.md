@@ -87,7 +87,16 @@ following designated positions.
 All positions may have independent spin
 components and test arguments. Use the same
 product changes on every physical sublist,
-before point splitting. These apply to the
+before point splitting. Require the **entire**
+one-label operation to be the identity on
+the designated slots and their replacement
+columns, including attached masses, in the
+chosen basis. In particular use no additional
+single-label numerical term there. Otherwise
+even a constant added on an attached mass
+could spoil the exact cancellation in §4.
+All ordinary spectator changes still carry
+their prescribed numbers. The product changes apply to the
 physical fields in §2, including the mass
 fields. Derivatives in those changes act
 on the entire specified test. We do not
@@ -397,8 +406,8 @@ even mass. This proves compatibility on
 sublists. For the physical part use the
 initial changes with the restriction
 property of Prescription, in particular
-identity on the reserved singleton
-branches. A separate prescribed single
+identity on the full designated singleton
+operations of §1. A separate prescribed single
 basis change is interpreted in those
 basis coordinates throughout.
 
