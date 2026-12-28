@@ -20819,3 +20819,651 @@ passed six tests with Python 3.13.2 and 3.14.3. Seven supporting
 suites passed with Python 3.13.2.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Logarithmic displacement of the centered pair
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 0dbd0f4fea2ca8d642bbb20ab43e0678c9dd2626.
+Proof 147577e08dff5f307da064a0a770777c718b4b4d.
+
+[Xu §6](n1/research/mass_gap_formal_20261227/README.md#213-displacement-integral-and-endpoints).
+For energy cutoff $0<E\le1$, relative transfer $s=\tau/E>0$
+and logarithmic separation $t=\log r$, the two terms of the
+displacement with one two-form and a centered scalar have
+the same power as both ordered odd products. At boost weight two,
+$$
+ r^{-4}(rE)^3\sqrt s=E^3e^{-t}\sqrt s,\qquad
+ \int_0^{\log E^{-1}} e^{-t}\,dt=1-E .
+$$
+The divided norm on timelike states from the vacuum tends to
+zero by dominated convergence at fixed $s$. At the far endpoint
+the bound is $C E^{9/2}s^{3/2}$. The two-site coefficient times the
+current component minus the derivative of the common linear
+primitive thus has norm at most $C E^{7/2}\sqrt s$, with strict
+decay after timelike vacuum projection and division by $E^{7/2}$.
+
+[Distinct same-family internal AI review](n1/research/mass_gap_formal_20261227/formal_displacement_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit. C6 on the conditional
+rubric, 62 to 64. Two clean Lean replays checked 823 declarations
+in 159 modules. The realization of common scaled fields and the
+passage to the full curl remain separate. No construction grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Uniform curl recovery at null transfer
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input bf98aac1b5c48fb2550342c34fd0ada62658018c.
+Proof 73218fa6f98f6e8c76782025a3400ad8f9e506af.
+
+[Xu Appendix C.3](n1/research/mass_gap_formal_20261227/README.md#214-two-real-circles-through-both-poles).
+For every nonzero transfer take two antipodal null rays pairing
+nontrivially with it. Each of two distinct real circles through
+them determines its linear primitive at the two poles. Subtract
+that common linear interpolation. The four extra samples with
+parameters $t,-t,it,-it$ recover the four mixed coefficients.
+The resulting smooth test multipliers require no inverse of the
+invariant mass. With $s=\tau/E$ the relative transfer, a curl
+and a charge now give
+$$
+ E^{7/2}\sqrt{s}\,(sE)\sqrt E=E^5s^{3/2}.
+$$
+The normalized timelike vacuum read tends to zero for fixed
+positive $s$. The null part of the vacuum spectrum still needs
+its separate argument.
+
+[Distinct same-family internal AI review](n1/research/mass_gap_formal_20261227/formal_gradient_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit. C7 on the conditional rubric,
+64 to 67. Both clean trust-zero replays checked 906 declarations
+in 177 modules, the second with the new review and score pins.
+The simultaneous continuum realization remains open. No construction
+grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · Physical limits of the six breaking terms
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap E07.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input bb45dba25ee963ce8585894b0f8158d1141b2d3e.
+First packet aead6515ed703a4dd2e3915cd8f10a3bb5c73cf0.
+Second packet 4c3ef1b9d386f327601a7a42d526c40a3b2404b8.
+Integrated main 17dbdaf15cb354e8a965d4e4c612d3dc08550e82.
+
+[Contact (3)](n1/research/overlap_adjoint_20261205/overlap_regulator_contact_dec27.md)
+computes the original charged-bilinear contact. The two
+deleted slots have the field-order minus sign.
+[Trace (1), (6)](n1/research/overlap_adjoint_20261205/overlap_regulator_trace_dec27.md)
+gives $\beta_N|\hat u_2/k_1|\to 3/(2\pi^2)$ and
+$|\hat u_2/\hat u_1|/g_0^2\to3/(8\pi^2)$, including the
+marked hypotheses for the anomaly constant. The phase
+comes from the quotient of the original tests.
+[Support (3)–(7)](n1/research/overlap_adjoint_20261205/overlap_regulator_support_dec27.md)
+estimates the rough contributions in physical current
+units with the common gauge subtraction. It uses a
+whole root mask in charge plus and the undivided collar
+force. The limiting collar trace coefficient is zero.
+
+[Jets (1)](n1/research/overlap_adjoint_20261205/overlap_regulator_jets_dec27.md)
+and [Integrated (1)–(9)](n1/research/overlap_adjoint_20261205/overlap_regulator_step_dec27.md)
+give the inverse-coupling bound on each effective vector
+in the fixed-ratio history. In [Series (4)](n1/research/overlap_adjoint_20261205/overlap_regulator_series_dec27.md)
+the limiting vectors have an absolutely convergent
+calculation with connected Gaussian moments.
+[Weights (2), (9)](n1/research/overlap_adjoint_20261205/overlap_regulator_weights_dec27.md)
+compares the two physical projections before passing to
+the limit. The six trace coefficients converge individually,
+including the sign, and the five outside the collar sum to
+one. Their remainder on completed physical lists tends to
+zero in total variation after retaining the exact multiple
+of the gauge equation and subtracting the limiting current
+term. The unrestricted coincident gauge variation and
+the comparison with continuum curvature remain open.
+
+Use the selected massless adjoint Majorana half-overlap,
+positive exponent, periodic gauge links, four antiperiodic
+spin axes, trivial imposed center, zero angle, smooth
+collar, fixed orientation, all saturations, one original
+vacuum and the cited November estimates. Keep the large
+ratio and delay choices in the papers. Use the cutoff
+limit at fixed selected period before increasing the
+period, with the zero-energy and almost-every-coupling
+selections. No status change here.
+
+[First scope review](n1/research/overlap_adjoint_20261205/overlap_regulator_review_dec27.md)
+and [second scope review](n1/research/overlap_adjoint_20261205/overlap_regulator_weights_review_dec27.md)
+by OpenAI Codex GPT-6 /root/curl_review, distinct same-family
+AI review. In n1/research/overlap_adjoint_20261205/ the two commands
+`python3 -I -B -W error check_overlap_regulator_dec27.py`
+and `python3 -I -B -W error check_overlap_regulator_series_dec27.py`
+passed 7,891 and 8,173 finite tests respectively with
+Python 3.13.2 and SymPy 1.14.0. The 19 supporting programs
+also passed. The analytic bounds are written arguments.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · One selected theory and its mass threshold
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, after D08, D09 and F05.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Main input 4ffdc6654be6dd5a322e5f9e842ac3e6d8c8425d,
+proofs and finite controls through 3837aae205afe6e6c0c2971fbfa9f1fe04bae51d.
+
+[Application (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md)
+checks the application questions in
+[issue 1085](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1085).
+For almost every coupling in the stated interval one selection
+has zero vacuum energy density, the common four-space limit
+and the strictly positive separated chiral two-point constant.
+The auxiliary magnetic period stays fixed, with the actual
+bare data of the growing physical boxes. Graded Jacobi with
+the same support gives all four translation commutators on
+the common smooth domain for local polynomial smears of
+every dimension. The threshold in Uniform (1) precedes the
+almost-every-sector quantifier.
+
+[Edge (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_gap_edge_dec27.md)
+identifies the least nonzero supported invariant mass with
+the least positive supported energy. The two parities have
+the same joint support off zero. Each positive energy measure
+class is Lebesgue on the half-line from the threshold.
+Equation (4) gives the exact mass by a supremum of reflected
+quotients of odd words of the six bilinears and conserved
+supercurrents in any fixed positive-time ball. A finite span
+gives an upper bound. Equation (6) identifies the endpoint
+of the interval on which all the compressed stress tensor
+derivatives of Sector (4) vanish. In particular $m\ge e/2$
+for the single iteration energy $e$ in Uniform §4.
+
+Keep the selected massless adjoint Majorana half-overlap,
+periodic SU(2) links, four antiperiodic spin axes, prescribed
+smooth collar, zero angle, trivial imposed center, original
+orientation, positive exponent, all saturations and one
+physical vacuum denominator. Retain the cited construction
+and November hypotheses. Take the cutoff limit at fixed
+physical period before the selected period limit. No
+coupling-uniform lower bound, numerical first mass, unique
+selection, formalization decision or grade action.
+
+[Application review](n1/research/overlap_adjoint_20261205/overlap_gap_application_review_dec27.md)
+and [Edge review](n1/research/overlap_adjoint_20261205/overlap_gap_edge_review_dec27.md)
+by OpenAI Codex GPT-6 /root/curl_review, distinct same-family
+internal AI reviewer. In n1/research/overlap_adjoint_20261205/ the command
+`python3 -I -B -W error check_overlap_gap_edge_dec27.py` passed
+2,578 finite checks in 31 groups including 28 input blobs
+with Python 3.13.2 and SymPy 1.14.0. All 18 supporting
+programs passed. The analytic arguments are written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — The real tensor with both oriented shell estimates
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 4ffdc6654be6dd5a322e5f9e842ac3e6d8c8425d.
+Proof ef4a25619eebb4b343223a1d2b95ae9b4dd46fe2.
+
+[Xu Appendix D.1](n1/research/mass_gap_formal_20261227/README.md#215-the-real-tensor-and-its-two-chiral-components).
+The alternating contraction of the exterior derivative contributes
+twice the axial derivative. With $\kappa$ the real stress coefficient
+and $\lambda_*=\pm i$ the tested Hodge eigenvalue, the two phased
+charge variations require
+$$
+ 2i\kappa c\lambda_*=\tfrac32,\qquad c=\frac{3}{4i\kappa\lambda_*}.
+$$
+The conjugate stress equation follows on the same multiplet. The
+two polarized cubics recover the entire real projection. The norm
+on the energy band $E$ at transfer $sE$ is bounded by $CE^5s^{3/2}$.
+The timelike vacuum vector divided by $E^5$ tends to zero at fixed
+positive $s$. The light cone remains separate at this step.
+
+[Distinct same-family internal AI review](n1/research/mass_gap_formal_20261227/formal_tensor_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit. Both fresh trust-zero replays
+checked 1,001 declarations in 200 modules. Conditional D1 takes
+67 to 70. The simultaneous realization of the compressed fields,
+translations and the two circle families remains open. No construction
+grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · The rough region in units of the conserved current
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input 8650434429aefe368c251089f4e588d76568c45c,
+proofs and finite checks through 9f14d6e7b10e05c6d9b0e6ca6ab0e3c761ea589c.
+
+[Regular (1)](n1/research/overlap_adjoint_20261205/overlap_channel_regular_dec27.md)
+keeps the inverse coupling gain through the wave and gauge resets.
+[Stretch (3)](n1/research/overlap_adjoint_20261205/overlap_channel_jets_dec27.md)
+and [One step (1)](n1/research/overlap_adjoint_20261205/overlap_channel_step_dec27.md)
+retain all five readings with a local error bounded by
+$S_s^{1/8}/x_s$ at reference inverse coupling $x_s$, where
+$S_s=\exp((\log\log x_s)^2)$. The unread part contracts.
+[Transport (1)–(2)](n1/research/overlap_adjoint_20261205/overlap_channel_transport_dec27.md)
+uses every subinterval on the same columns. With $\rho_N$ the
+five-coordinate norm and $a_N\Lambda_N$ the conserved current scale,
+$$
+ c_d\beta_N\le\rho_N/(a_N\Lambda_N)\le C\exp(C S_N^{1/2})
+$$
+for actual bare-end inverse coupling $\beta_N$ at large selected
+period $d$ beyond its cutoff threshold.
+
+[Rough (1)–(5)](n1/research/overlap_adjoint_20261205/overlap_channel_rough_dec27.md)
+fixes one local completion of the equation on all incident lists.
+For $0<\epsilon<1$ the full failed part of each of the six terms,
+including its gauge contribution, has total variation at fixed
+observation level and period bounded by
+$C_{s,d,I,\epsilon}\exp(-S_N^{2-\epsilon})$ in physical current
+units. Use the same root test on both charge parts of the whole
+equations, keeping every spin slot, contact, number and the
+specified measured graph. The charge-minus estimate also allows
+the individual failed chains. Arbitrary fixed polynomial lists
+$I$ can meet the output and the insertion. This does not
+remove the gauge term on the successful region or identify
+the full curvature replacement.
+
+Use the selected massless SU(2) adjoint Majorana half-overlap,
+periodic links, four antiperiodic axes, fixed smooth collar,
+positive exponent, orientation, all saturations, original single
+denominator, zero angle and trivial imposed center, under the
+cited adjoint and November hypotheses. Take the cutoff limit at
+fixed period first. No grade action.
+
+[Regular review](n1/research/overlap_adjoint_20261205/overlap_channel_regular_review_dec27.md),
+[step review](n1/research/overlap_adjoint_20261205/overlap_channel_step_review_dec27.md)
+and [transport review](n1/research/overlap_adjoint_20261205/overlap_channel_transport_review_dec27.md)
+by OpenAI Codex GPT-6 /root/curl_review, distinct same-family
+internal AI reviewer. In n1/research/overlap_adjoint_20261205/
+`python3 -I -B -W error check_overlap_channel_dec27.py` passed
+32,498 exact finite checks in 38 groups including 39 pins with
+Python 3.13.2 and SymPy 1.14.0. All 16 supporting programs
+passed. The scale-independent estimates are written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Null rotations and the strict vacuum estimate
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 8050f2740bc2237c508c00f275188c3d2c42de19.
+Proof ec101b730e82ddf05a762b4f4280586d24b979c0.
+
+[Xu D2](n1/research/mass_gap_formal_20261227/README.md#216-the-null-cone-and-the-innermost-transfer).
+Covariance of the positive spectral measures implies projective
+invariance at almost every momentum under its whole stabilizer.
+Two complex shear directions annihilate both axial curls. The
+two graded charges and the D1 cubics then kill the null part of
+every Cartesian entry. For fixed $0<E\le1/8$, the derivative
+removes the constant at zero transfer. Summing the shells gives
+$$
+ B(E)\le\tfrac87 CE^5,\qquad
+ \lim_{E\downarrow0}\|P_ED_I\Omega\|/E^5=0.
+$$
+The [distinct internal AI review](n1/research/mass_gap_formal_20261227/formal_cone_review_dec27.md)
+accepts this step of the conditional deduction. Realization of
+the spectral data, the operator estimate and composition remain
+open. No change to the construction assessment.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · The gauge equation and the physical curvature force
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Scientific input 3f68a075aa5dadeddbc50ca90ef3c5e46a4ee26c,
+proofs and checks 3a5b714c1e29d343da8c63f81782b7d391e83335.
+
+[Coefficients (2)](n1/research/overlap_adjoint_20261205/overlap_equation_coefficients_dec27.md)
+bounds all five readings of each breaking part by
+$C S_N^{1/4}/\beta_N$ at reference inverse coupling $x_N$,
+$S_N=\exp((\log\log x_N)^2)$ and actual inverse coupling $\beta_N$.
+For the spacing ratio $M_{0,N}=a_0/a_N$,
+[Window (2)–(6)](n1/research/overlap_adjoint_20261205/overlap_equation_window_dec27.md)
+uses the last integrations down to a mesh at most $a_0 M_{0,N}^{-2/3}$
+on the fitted law, with physical coefficient replacement error
+$C_{s,d,I} M_{0,N}^{-1/5}$ at fixed observing level $s$, period $d$
+and polynomial list $I$.
+
+[Contact (6)–(12)](n1/research/overlap_adjoint_20261205/overlap_equation_contacts_dec27.md)
+subtracts a single full gluino deletion, on both the polynomial
+and the measured slots, with its incident terms. The gauge
+coefficient cancels before taking the norm. This preserves the
+link variation. In the conserved current units each part tends
+to its negative weighted trace projection on the profile derivative.
+The collar has weight zero and the six weights sum to one.
+All joint polynomial coincidences, growing support sums, both
+charges and the prescribed centered output and graph are included.
+
+[Curvature (1)–(13)](n1/research/overlap_adjoint_20261205/overlap_equation_curvature_dec27.md)
+compares the actual Wilson and full weighted forces to the
+renormalized curvature divergence contracted with the gluino,
+using four mixing directions and all incident terms. Two
+shrinking clovers give the same distribution. The simultaneous
+retained comparison in current units has error
+$C_{s,d,I} M_{0,N}^{-1/40}$ on the centered history.
+For the additional elementary sources (13) puts loops at a slow
+retained start and the microscopic derivative in the polynomial
+marginal. Direct multiplication by these sources at the finest
+scale and an absolute estimate of the isolated gluino primary
+are outside these bounds.
+
+Use the selected massless SU(2) adjoint Majorana half-overlap,
+periodic links, four antiperiodic spin axes, fixed smooth collar,
+positive exponent, orientation, all saturations, original single
+denominator, trivial imposed center and zero angle, under the
+cited adjoint and November hypotheses. Take the cutoff limit
+first. No grade action.
+
+[Coefficient review](n1/research/overlap_adjoint_20261205/overlap_equation_coefficients_review_dec27.md),
+[window and contact review](n1/research/overlap_adjoint_20261205/overlap_equation_contacts_review_dec27.md)
+and [curvature review](n1/research/overlap_adjoint_20261205/overlap_equation_curvature_review_dec27.md)
+by OpenAI Codex GPT-6 /root/curl_review, distinct same-family
+internal AI reviewer. In n1/research/overlap_adjoint_20261205/
+`python3 -I -B -W error check_overlap_equation_dec27.py` passed
+69,472 exact finite checks in 55 groups including 46 input blobs,
+Python 3.13.2 and SymPy 1.14.0. All 22 supporting programs passed.
+The uniform estimates are written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Uniform local measurements in Xu Appendix D.2
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 0859053e07c8f1e111c2eaa049679992c654756a.
+Proof f9563938122313144a0cd47b49a599660fc49bbb.
+
+For $N=1+H$ in radius-one units and $S=i\Gamma[Q_0,A]$,
+[weighted density](n1/research/mass_gap_formal_20261227/XuGap/GraphDense.lean)
+of $N^m(t+S)\mathcal D_\infty$ at sufficiently large $t$ gives
+graph preservation by the resolvent $R_t$. The energy order $m$
+can depend on the field. Iterating $R_u=R_t+(t-u)R_tR_u$ on both
+graph coordinates with $(t-u)\|R_t\|<1$ gives one common $u>0$
+for all generators and the adjoint. This proves commutation of
+the first variation with remote even smears, hence the odd
+anticommutator. The odd box uses the full column.
+
+At energy $E$ and radius $r$, the centered shells cost
+$L Er\,2^{-j}$ at transfer $Er\,4^{-j}$ in the scaled units,
+with $L$ the fixed sum of patch costs. Centering, removal of
+the time average and the two Hermitian parts give
+[the bound](n1/research/mass_gap_formal_20261227/XuGap/BallSmall.lean)
+$$
+ \|P_E(X-\langle\Omega,X\Omega\rangle\,1)P_E\|\le8L Er
+ \qquad(0<Er\le1)
+$$
+for every even local contraction under EvenLocalBand.
+[Distinct internal AI review](n1/research/mass_gap_formal_20261227/formal_local_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit, same family.
+Lean 4.19.0, lake build XuGap and two clean trust-zero replays
+including python3 -I -B -W error verify.py --render agreed on
+1,164 declarations in 244 modules. D3 moves the separate
+[conditional deduction](n1/research/mass_gap_formal_20261227/SCORE.md)
+from 72 to 76. The uniform lift and common continuum realization
+remain open. No construction grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Short time smears on the whole output
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 51a7771af59b0ac58b00a91508f44b005a9c5887.
+Proof b861ff272878c7f5121363e73bce8288b78eccd2.
+
+[Xu D4](n1/research/mass_gap_formal_20261227/XuGap/LiftShort.lean)
+proves simultaneous approximation for all energy units by one test
+of arbitrarily short time support. The one-sided transfer condition
+allows upper half-plane continuation of the whole column in the
+supremum norm. Its first derivative is summable up to the boundary.
+The adjoint vacuum limit uses the full output of the adjoint field.
+The short support is chosen after the uniform column bound.
+[Independent same-family internal AI review](n1/research/mass_gap_formal_20261227/formal_lift_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit. The uniform approximation
+replaces the auxiliary density argument in four variables.
+
+Lean 4.19.0, lake build XuGap and two fresh trust-zero replays,
+including python3 -I -B -W error verify.py --render, agreed on
+1,224 declarations in 259 modules. The [conditional rubric](n1/research/mass_gap_formal_20261227/SCORE.md)
+moves from 76 to 79. The local approximation and its application
+to the common continuum tensor remain separate. No construction credit.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · Ward insertions on measured cells
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input 3d8c32204ee840a776acbda52310da3ed6335503.
+Proofs and finite checks 515cf95e6232121ce01905110a59be310cdc96d9.
+
+Use the selected massless SU(2) adjoint Majorana half-overlap,
+periodic links, four antiperiodic spin axes, fixed smooth collar,
+positive exponent, orientation, all saturations, original single
+denominator, trivial imposed center and zero angle, under the
+cited adjoint and November hypotheses. Remove the cutoff first
+at fixed selected period. Retain the coupling and energy selections.
+
+The new estimates put the distinguished equation, breaking term
+or action derivative at the microscopic level in the very same
+integral as the measured graph. At finitely many positive nested
+widths they include ordinary, noisy and corrected equation slots,
+open color coefficients, shared paths and Borel tests.
+
+* [Probes](n1/research/overlap_adjoint_20261205/overlap_equation_probes_dec27.md), [Suffix](n1/research/overlap_adjoint_20261205/overlap_equation_suffix_dec27.md) and [Cells](n1/research/overlap_adjoint_20261205/overlap_equation_cells_dec27.md)
+  separate a linear insertion on the entire retained output.
+  At fixed retained level and period, with $y=x_N$ the reference
+  inverse coupling, the variation error is at most
+  $C\exp(-c y^{1/5}\log y)$.
+  [Measured force](n1/research/overlap_adjoint_20261205/overlap_equation_measured_force_dec27.md) compares the microscopic force,
+  with four mixing directions, to the curvature divergence.
+* [Odd coordinates](n1/research/overlap_adjoint_20261205/overlap_equation_odd_dec27.md) and [Triple incidence](n1/research/overlap_adjoint_20261205/overlap_equation_hits_dec27.md)
+  isolate the three shifts by equation sources in the cubic.
+  [Surface](n1/research/overlap_adjoint_20261205/overlap_equation_surface_dec27.md) and [Gauge equation](n1/research/overlap_adjoint_20261205/overlap_equation_gauge_dec27.md) cancel the
+  derivative of the sharp failed mask before estimating the
+  gauge equation, including observations of the measured paths.
+* [Application (1)–(13)](n1/research/overlap_adjoint_20261205/overlap_equation_application_dec27.md) gives the six terms with
+  their gluino deletion, the cubic incidence removed from both
+  the sixth term and the variation, and the same link velocity.
+  On separated tests with polynomial spectators the additional
+  error is bounded by $C M_{0,N}^{-1/20}$ for spacing ratio
+  $M_{0,N}=a_0/a_N$. The collision prescription keeps the central
+  difference of the cutoff multiplier. The limiting sum is the
+  negative gamma trace projection on the profile derivative.
+  The failed part vanishes including its raw triple incidence.
+
+This does not take a separate limit of the successful triple
+incidence, include arbitrary observations of the intervening
+history or cover all elementary source families. No grade action.
+
+[Probes review](n1/research/overlap_adjoint_20261205/overlap_equation_probes_review_dec27.md),
+[Suffix review](n1/research/overlap_adjoint_20261205/overlap_equation_suffix_review_dec27.md),
+[Cells review](n1/research/overlap_adjoint_20261205/overlap_equation_cells_review_dec27.md),
+[Measured force review](n1/research/overlap_adjoint_20261205/overlap_equation_measured_force_review_dec27.md),
+[Odd coordinates review](n1/research/overlap_adjoint_20261205/overlap_equation_odd_review_dec27.md),
+[Triple incidence review](n1/research/overlap_adjoint_20261205/overlap_equation_hits_review_dec27.md),
+[Surface review](n1/research/overlap_adjoint_20261205/overlap_equation_surface_review_dec27.md),
+[Gauge equation review](n1/research/overlap_adjoint_20261205/overlap_equation_gauge_review_dec27.md),
+[Application review](n1/research/overlap_adjoint_20261205/overlap_equation_application_review_dec27.md).
+Distinct same-family internal AI review by OpenAI Codex GPT-6
+/root/curl_review, including the extra tag on a discarded collar.
+In n1/research/overlap_adjoint_20261205/ `python3 -I -B -W error check_overlap_equation_cells_dec27.py`
+passed 250,425 exact finite checks in 65 groups including 82 blob pins
+on Python 3.13.2 with SymPy 1.14.0. All 24 supporting programs passed.
+The uniform estimates are written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · Absolute current from opposite fluxes
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input b08e9fc95c559b3cebf4e21390c6cc5df74c95af.
+Proofs and checks b79a80ebacebc44c85440cc121228af8f278c7ca.
+
+Use the selected massless SU(2) adjoint Majorana half-overlap,
+periodic links, four antiperiodic spin axes, fixed smooth collar,
+positive exponent and orientation, zero angle, trivial imposed center,
+all saturations and one original denominator. Keep the adjoint and
+November hypotheses, coupling and energy selections and cutoff
+first at fixed selected period. The bare modulus question was
+also raised in #1042. This argument uses just one fitted history.
+
+* [Affine](n1/research/overlap_adjoint_20261205/overlap_absolute_affine_dec27.md) cancels the first moments of the
+  two-curl covariance, using a complete cell and actual rooted rows.
+  [Vectors](n1/research/overlap_adjoint_20261205/overlap_absolute_vectors_dec27.md) uses four lattice relations
+  in mesh units before transport. [Enclosure](n1/research/overlap_adjoint_20261205/overlap_absolute_enclosure_dec27.md)
+  gives coefficient two on the surviving mass derivative.
+* [Modulus (1)–(3)](n1/research/overlap_adjoint_20261205/overlap_absolute_modulus_dec27.md) uses the two enclosing surfaces,
+  with the nonzero separated test chosen before division. For the
+  bare multiplier $Z_N$, spacing $a_N$, slot and link units $h_N,t_N$
+  and top inverse coupling $\beta_N$ before the collar shift, the
+  physical conversion of Line (5) and Pair Theorem 4 gives
+  $$
+    \lim_d\lim_N \frac{|\kappa|}{\sqrt a}
+       \frac{\sqrt{a_N}Z_N}{h_Nt_N\sqrt{\beta_N}}=\frac14 .
+  $$
+  Here $a$ is the older translation coefficient and $\kappa$ the
+  multiplier taking the reflected current to the transported older one.
+* [Incidence](n1/research/overlap_adjoint_20261205/overlap_absolute_incidence_dec27.md) bounds the actual triple incidence
+  in total variation by $C_{t,d}\beta_N^{-1/2}$ at fixed retained level
+  and period. [Ward](n1/research/overlap_adjoint_20261205/overlap_absolute_ward_dec27.md) restores the six original
+  terms and the unmodified variation on the measured graph with
+  arbitrary open colors and any fixed finite positive cells of #1101.
+  No extra gluino or triple subtraction remains. At physical collisions
+  use (7) there, keeping the centered products. The finite sum (9)
+  and the failed-root estimate hold with that operation.
+
+The graph limits use fixed marginals. Other measured families and
+unrestricted simultaneous microscopic starts require further work.
+No grade action.
+
+[Affine review](n1/research/overlap_adjoint_20261205/overlap_absolute_affine_review_dec27.md),
+[Enclosure and modulus review](n1/research/overlap_adjoint_20261205/overlap_absolute_enclosure_review_dec27.md),
+[Measured Ward review](n1/research/overlap_adjoint_20261205/overlap_absolute_ward_review_dec27.md).
+Distinct same-family internal AI review by OpenAI Codex GPT-6
+/root/curl_review. In n1/research/overlap_adjoint_20261205/
+`python3 -I -B -W error check_overlap_absolute_dec27.py` passed
+4,986 exact finite checks in 51 groups including 59 input blobs
+on Python 3.13.2 with SymPy 1.14.0. All 28 supporting programs
+passed. The estimates use the written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · Reconstruction with flags and gauge averages
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input 39c19ddedf180105a3d7aa770bd7a7f7a1dfe9a5.
+Proofs and program 5a4119cf4f08744eb5b5ba0904605c5e698439c7.
+
+Use the original fitted massless SU(2) adjoint Majorana half-overlap
+under the November and adjoint hypotheses, periodic gauge, all
+four antiperiodic spin signs, trivial imposed center, zero angle,
+smooth collar, positive exponent, fixed orientation, one denominator,
+all saturations. Fix period and output level before the cutoff limit.
+
+* [Block (1)–(6)](n1/research/overlap_adjoint_20261205/overlap_reconstruction_tied_dec27.md)
+  handles a whole varying auxiliary word. The defining column in
+  Words (1) kills the right reference. Its adjoint kills the bra.
+  [Flags (1)–(6)](n1/research/overlap_adjoint_20261205/overlap_reconstruction_flags_dec27.md)
+  charges each failed level once on the same history.
+  [Mixed (1)–(4)](n1/research/overlap_adjoint_20261205/overlap_reconstruction_windows_dec27.md)
+  keeps the microscopic coordinates and the ordered contacts.
+* [Release (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_reconstruction_release_dec27.md)
+  sums all microscopic roots with the same ancestor before the first
+  clean test. For an original Ward row $U$ including the cubic case,
+  a fixed finite list $I$ of local singlets of total parity $p$
+  within the stated bounds, $M=a_0/a_N$ and $y=x_N$,
+  $$
+   \|\nu(U;I)\|_{\rm TV}
+       \le C_\delta e^{C_\delta y^\delta}M^{p/2}
+       \qquad(\delta>0).
+  $$
+  This permits polynomial radii in $y$ and all separations.
+* [Gauge (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_reconstruction_gauge_dec27.md)
+  gives a weighted absolute deviation with the increasing auxiliary
+  list. [Averages (1)](n1/research/overlap_adjoint_20261205/overlap_reconstruction_averages_dec27.md)
+  gives the comparison on the full measured output for all allowed
+  shrinking gauge widths and comparison multipliers. Its error is
+  at most $C_{t,d}\exp(-c y^{1/40})$. A repeated edge has one
+  shared Haar variable. The measured fermion coefficients still
+  require their own comparison. No change of grade.
+
+Distinct internal AI reviews by OpenAI Codex GPT-6 /root/curl_review
+under Li Botao, same family.
+[Block](n1/research/overlap_adjoint_20261205/overlap_reconstruction_tied_review_dec27.md),
+[Flags](n1/research/overlap_adjoint_20261205/overlap_reconstruction_flags_review_dec27.md),
+[Mixed](n1/research/overlap_adjoint_20261205/overlap_reconstruction_windows_review_dec27.md),
+[Release](n1/research/overlap_adjoint_20261205/overlap_reconstruction_release_review_dec27.md),
+[Gauge](n1/research/overlap_adjoint_20261205/overlap_reconstruction_gauge_review_dec27.md),
+[Averages](n1/research/overlap_adjoint_20261205/overlap_reconstruction_averages_review_dec27.md).
+The reviewer accepted the checker at cf3afba619b6a00f13e3db754a68a070bf58e644
+after correcting the zero-cost rational and the weighted example.
+In n1/research/overlap_adjoint_20261205/
+`python3 -I -B -W error check_overlap_reconstruction_dec27.py`
+passed 156,363 finite checks in 42 groups including 117 pin checks
+on Python 3.13.2. All 24 supporting programs passed.
+Uniformity uses the written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 · #305 · Original measured breaking on shrinking grids and rays
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input d183397cc627d42af73e3311c399e582060f92a0.
+Proofs and program e9e90dec2593eea20c43b652fe283c5e997a6767.
+Reviews 05f4edbadf14f422058b99ac5aed6222045a99fb.
+
+Use the massless adjoint half-overlap and hypotheses of
+[Limits (1)–(9)](n1/research/overlap_adjoint_20261205/overlap_measured_limits_dec28.md).
+Keep the fixed period $d$, retained level $t$, physical list
+$I$, cutoff ratio $M=a_0/a_N$, running parameter $y=x_N$ and
+top inverse coupling $\beta_N$ there. For G1, G2, G3, G5,
+nested cells and both extra grids, the variation error of
+each of the six original rows and the original variation
+against its own current on separated physical supports is
+$$
+  \le C_{t,d,I}\left(e^{-c y^{1/40}}+M^{-1/20}
+        +\mathbf1_{\{\mathrm{overlap\ or\ variation}\}}
+                                      \beta_N^{-1/2}\right).
+$$
+[Networks (1)](n1/research/overlap_adjoint_20261205/overlap_measured_networks_dec27.md)
+and [Endpoints (2)](n1/research/overlap_adjoint_20261205/overlap_measured_endpoints_dec27.md)
+keep the shared intervals and projected physical reading.
+[Nested (1)](n1/research/overlap_adjoint_20261205/overlap_measured_nested_dec27.md) leaves
+the two-equation incidence with a centered letter.
+[Rays](n1/research/overlap_adjoint_20261205/overlap_measured_rays_dec27.md),
+[Multipliers (1)](n1/research/overlap_adjoint_20261205/overlap_measured_multipliers_dec27.md)
+and [Contacts (1)](n1/research/overlap_adjoint_20261205/overlap_measured_contacts_dec27.md)
+bound this incidence with its scalar factors. The
+[Equation (2)](n1/research/overlap_adjoint_20261205/overlap_measured_equation_dec27.md)
+argument retains the derivative of the failed mask.
+Limits (5)–(9) include failed roots, curvature with both
+shrinking loops, and the same physical contact prescription.
+The local elementary columns and the completion in counting
+norm still require comparison. No change of grade.
+
+Distinct internal AI review by OpenAI Codex GPT-6 /root/curl_review
+under Li Botao, same family.
+[Networks](n1/research/overlap_adjoint_20261205/overlap_measured_networks_review_dec27.md),
+[Endpoints](n1/research/overlap_adjoint_20261205/overlap_measured_endpoints_review_dec27.md),
+[Nested](n1/research/overlap_adjoint_20261205/overlap_measured_nested_review_dec27.md),
+[Rays](n1/research/overlap_adjoint_20261205/overlap_measured_rays_review_dec27.md),
+[Multipliers](n1/research/overlap_adjoint_20261205/overlap_measured_multipliers_review_dec27.md),
+[Contacts](n1/research/overlap_adjoint_20261205/overlap_measured_contacts_review_dec27.md),
+[Equation](n1/research/overlap_adjoint_20261205/overlap_measured_equation_review_dec27.md),
+[Limits and checker](n1/research/overlap_adjoint_20261205/overlap_measured_limits_review_dec28.md).
+In n1/research/overlap_adjoint_20261205/
+`python3 -I -B -W error check_overlap_measured_paths_dec28.py`
+passed 520,705 finite checks in 50 groups including 192 pin checks
+on Python 3.13.2. All 25 supporting programs passed.
+Uniformity uses the written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

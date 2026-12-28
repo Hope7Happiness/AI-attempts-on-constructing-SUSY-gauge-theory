@@ -11,3 +11,9 @@ import XuGap.CompactProduct
 import XuGap.CenteredBoost
 import XuGap.SpinWeight
 import XuGap.TimelikeCover
+import XuGap.RootedBound
+import XuGap.CurlBound
+import XuGap.HookMetric
+import XuGap.ConeStrict
+import XuGap.BallSmall
+import XuGap.LiftShort

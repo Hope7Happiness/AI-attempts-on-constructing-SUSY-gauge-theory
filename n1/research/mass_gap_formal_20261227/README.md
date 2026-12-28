@@ -913,6 +913,409 @@ uniform strict rate here as $s$ tends to zero. The common realization
 of the domains, joint spectral calculus and covariant field orbits
 belongs to A1, A2 and H1.
 
+### 2.13. Displacement integral and endpoints
+
+Proof **147577e08dff5f307da064a0a770777c718b4b4d**.
+[Independent AI review](formal_displacement_review_dec27.md), C6.
+Xu §6, lines 957–1069, with the two-site identity of §2.8.
+
+For the cutoff $0<E\le1$, fix an upper bound on $s=\tau/E>0$.
+All reads below use a fixed smooth compact transfer test supported
+where the pairing of transfer with the retained direction $n$ is nonzero.
+Write $P(E)$ for the timelike projection of §2.12.
+[ShellEstimate](XuGap/ShellEstimate.lean) retains both inequalities
+for each compressed read $A$ with exponents $a,b$,
+$$
+ \|A\|\le C E^a s^b,\qquad
+ \lim_{E\downarrow0}\frac{\|P(E)A\Omega\|}{E^a}=0
+ \quad(s\ \text{fixed}).
+$$
+[ShellCharges](XuGap/ShellCharges.lean) uses commutation with
+$P(E)$ and annihilation of $\Omega$. The two charges of either chirality
+raise $a$ by $1/2$.
+
+For the centered field $\sigma=S-v$, use $\partial_n\sigma=q a_n$.
+[ScalarBound](XuGap/ScalarBound.lean) moves the derivative to the
+divided test of §2.11. At boost weight $3/2$,
+$$
+ \tau\|\sigma_\tau\|\le 4\sqrt E\,C E^{5/2}s^{3/2},
+ \qquad \|\sigma_\tau\|\le 4 C E^2\sqrt s .
+$$
+A finite angular subdivision and the centered summation of §2.11
+give $\|\sigma(0)\|\le C' E^2$ after compression. The shrinking
+central term tends to zero.
+
+In [PairScaling](XuGap/PairScaling.lean) multiply the individual
+$\sigma,a,b$ by $r^2,r^{5/2},r^3$ in the ordered products of §2.8.
+With the velocities $\pm r/2$ along $w$, and $t=\log r$,
+$$
+ \begin{aligned}
+  \tfrac12 r^3r^2&=\tfrac12 r^{5/2}r^{5/2}=r^4\tfrac r2,\\
+  r^{5/2}r^2&=r^{9/2}.
+ \end{aligned}
+$$
+[ScaledMotion](XuGap/ScaledMotion.lean) identifies the limiting
+scaled reads as $r^4(M_r)_\tau$ and $r^{9/2}(W_r)_\tau$.
+For $0<t\le\log E^{-1}$ use energy $rE$ and projection
+$P((rE)/r)$ on the scaled fields. [RadialPower](XuGap/RadialPower.lean)
+uses weight two to obtain
+$$
+ \|(M_r)_\tau\|\le C r^{-4}(rE)^3\sqrt s
+                = C E^3\sqrt s\,e^{-t}.
+$$
+For each fixed $t>0$ the timelike vacuum norm divided by $E^3$
+tends to zero. After extension by zero the same quotient is bounded
+by $C\sqrt s\,\|\Omega\|e^{-t}$ on the positive half-line, where
+$\int_0^\infty e^{-t}\,dt=1$. [RadialIntegral](XuGap/RadialIntegral.lean)
+and [RadialShell](XuGap/RadialShell.lean) pass both estimates to
+the integral. In particular,
+$$
+ \lim_{E\downarrow0}\frac1{E^3}
+ \left\|P(E)\int_1^{E^{-1}}(M_r)_\tau\Omega\,\frac{dr}{r}\right\|=0 .
+$$
+
+At the moving endpoint $R=E^{-1}$ the scaled energy is one.
+[FarEndpoint](XuGap/FarEndpoint.lean) and [UnitTerms](XuGap/UnitTerms.lean)
+give
+$$
+ \|(W_R)_\tau\|\le C E^{9/2}s^{3/2},\quad
+ \|(Z_{w,n})_\tau\|\le C E^3\sqrt s,\quad
+ \|(\partial_n Y_>)_\tau\|\le C E^{7/2}s^{5/2}.
+$$
+For $W_R$ the extra $E$ suffices after division by $E^{7/2}$.
+The high derivative acts on each test before estimation.
+
+[DisplacementKey](XuGap/DisplacementKey.lean) identifies the original
+two translated reads with $L_w a_n$ on the shell.
+[RootedBound](XuGap/RootedBound.lean) proves linearity of the
+integrated primitive in the dotted spinor $z$. For the difference
+$$
+ A=\left(L_w a_n-\partial_n\left(K_w+
+                \int_1^{E^{-1}}N_r\,\frac{dr}{r}\right)\right)_\tau
+$$
+it proves both estimates with $(a,b)=(7/2,1/2)$. A factor $i\tau$
+and one further variation give $(5,3/2)$. Recovery of the curl
+from the directional estimates belongs to C7.
+
+The input [ScaledPairFrame](XuGap/ScaledPairFrame.lean) specifies
+the common motions, their point limits on the rescaled products,
+a uniform even boost family with fixed-separation timelike inputs,
+and a uniform odd boost frame at the terminal energy. The unit
+identity supplies the same primitive and the high point derivatives.
+Deriving these data simultaneously for all samples and tests from
+the continuum hypotheses belongs to A1, A2 and H1.
+
+### 2.14. Two real circles through both poles
+
+Input **bf98aac1b5c48fb2550342c34fd0ada62658018c**,
+proof **73218fa6f98f6e8c76782025a3400ad8f9e506af**.
+[Distinct internal AI review](formal_gradient_review_dec27.md), C7.
+Xu §6, lines 1044–1069 and Appendix C.3, lines 1849–1889.
+
+For every nonzero transfer $k$, [PolePair](XuGap/PolePair.lean)
+chooses an orthogonal spin frame $u,v$ with both
+$k(u,\bar u)$ and $k(v,\bar v)$ nonzero. The rays of
+$u,v,u\pm t v$ lie on one real circle and the rays of
+$u,v,u\pm itv$ lie on another. [PolarCover](XuGap/PolarCover.lean)
+chooses $t>0$ small enough that all six pairings are nonzero on
+one open neighborhood of $k$. This also works when $k$ has rank
+one. Normalize each real direction to time component one by
+[RayScale](XuGap/RayScale.lean).
+
+The [inverse of the two-site coefficient](XuGap/FixedInverse.lean)
+is taken on physical frequencies. It agrees with the reciprocal
+on the ball of radius $1/2$, containing all transfers of norm at
+most $4E$ when $0<E\le1/8$. The nested Fourier integrals give
+the product of the multipliers by [NestedShell](XuGap/NestedShell.lean).
+By [RootRemoval](XuGap/RootRemoval.lean) this fixed inverse preserves
+both the uniform shell estimate and the strict timelike vacuum limit.
+
+Pass to the [quotient](XuGap/ShellQuotient.lean) by the families
+satisfying those two estimates with powers $(7/2,1/2)$. For the
+bidegree $(1,2)$ field $A$ of Appendix C.3 the equation
+$A(u,z)=k(u,z)Y_w(z)$ on each circle determines both values of
+the linear primitive $Y_w$ in the dotted frame from the two shared
+poles. Thus the same primitive can be subtracted on both circles.
+This is a statement on smooth tests. The pole divisions act on the
+test before evaluation, as in [CircleGradient](XuGap/CircleGradient.lean).
+
+In the chosen frame, after subtraction and removal of the two
+pure coefficients, write the remaining polynomial as
+$$
+ A((x,y),(f,g))=yf^2 A_{100}+xfg(A_{001}+A_{010})
+                +xg^2 A_{011}+yfg(A_{101}+A_{110}).
+$$
+At $(x,f)=(1,1)$ set $(y,g)=(\pm t,\pm t)$ and
+$(\pm it,\mp it)$. The odd and even parts give
+$$
+ A_{100}\pm(A_{001}+A_{010})=0,\qquad
+ A_{011}\pm(A_{101}+A_{110})=0 .
+$$
+[TwoCircles](XuGap/TwoCircles.lean) proves this for every complex
+module. [PolarCurl](XuGap/PolarCurl.lean) cancels the common
+gradient and sums a finite smooth subdivision of the test support.
+No bound on the primitive and no division by $k^2$ occurs.
+
+For fixed compact smooth transfer test away from zero, relative
+transfer $0<s=\tau/E\le S$ and one fixed polarization $z$,
+[CurlBound](XuGap/CurlBound.lean) gives the norm bounds
+$$
+ \|P_E C(z)_\tau P_E\|\le C_1 E^{9/2}s^{3/2},\qquad
+ \|P_E(Q_\beta C(z))_\tau P_E\|\le C_2 E^5s^{3/2}.
+$$
+Here $C_1,C_2$ are independent of $E,s$. At fixed $s$, applying
+the timelike projection to the image of the vacuum and dividing
+by the corresponding energy power gives a limit of zero in both
+cases. [CircleMotion](XuGap/CircleMotion.lean) uses one linear
+primitive per circle before choosing the test. Obtaining the
+simultaneous realizations and the adjoint data in a common continuum
+theory is a separate obligation.
+
+### 2.15. The real tensor and its two chiral components
+
+Input **4ffdc6654be6dd5a322e5f9e842ac3e6d8c8425d**,
+proof **ef4a25619eebb4b343223a1d2b95ae9b4dd46fe2**.
+[Distinct internal AI review](formal_tensor_review_dec27.md), D1.
+Xu §§6–7 and Appendix D.1, lines 1893–1919.
+
+At dotted polarization $z$ write $j_a=J_{az}$ for the axial vector
+and $p_a=-i\partial_{az}$. In physical charges the symmetric
+Ferrara–Zumino input has real stress coefficient $\kappa\ne0$.
+The product of the two descent phases is $i$.
+[HookFrame](XuGap/HookFrame.lean) uses the adjoint anomaly and
+$\bar Q_z^2=0$ to recover the skew part. [HookVariation](XuGap/HookVariation.lean)
+then gives
+$$
+\begin{aligned}
+ Q_b\bar Q_z j_a
+ &=\kappa T_{az,bz}+\tfrac32p_bj_a-\tfrac12 p_aj_b,\\
+ Q_b(p^a\bar Q_z j_a)
+ &=-i\kappa\partial_z^a T_{az,bz}
+     -\tfrac32\partial_{bz}\partial_z^a j_a.
+\end{aligned}
+$$
+
+Let $\Pi$ remove the symmetric first pair, the three-form and the
+metric trace, as in [HookProjection](XuGap/HookProjection.lean).
+For lower spacetime components $\mu,\nu,\rho=0,1,2,3$ put
+$$
+ D_{\mu\nu\rho}
+ =\Pi\big(\partial_\mu T_{\nu\rho}
+          + c\,\partial_\rho(*dJ)_{\mu\nu}\big).
+$$
+[HookMetric](XuGap/HookMetric.lean) checks the Pauli conversion with
+$\eta=\operatorname{diag}(1,-1,-1,-1)$ and $\varepsilon_{0123}=1$.
+The Lorentzian star exchanges the electric and magnetic entries,
+with a minus on the return. For the tested eigenvalue
+$\lambda_*=\pm i$, the alternating contraction $\mathcal R_z$ of
+the first two slots satisfies
+$$
+\begin{aligned}
+ (\mathcal R_zD)_b
+ &=-\partial_z^aT_{az,bz}-2c\lambda_*\partial_{bz}\partial_z^a j_a,\\
+ 2i\kappa c\lambda_*&=\tfrac32,\qquad
+ c=\frac{3}{4i\kappa\lambda_*}\in\mathbb R .
+\end{aligned}
+$$
+The conjugate identity follows from [HookStress](XuGap/HookStress.lean).
+Both $i\kappa$ and $\lambda_*$ reverse sign. For the adjoint test
+at momentum $k$ use $\overline{\chi(-k)}$. Pauli transposition
+separately reflects the second spatial coordinate.
+
+[HookSplit](XuGap/HookSplit.lean) reconstructs the projected tensor
+from the two polarized cubics. Thus §2.14 with the two charge
+actions gives [the real component bounds](XuGap/HookShell.lean).
+For $0<E\le1/8$ and $0<s=\tau/E\le S$,
+$$
+ \|P_E(D_I)_\tau P_E\|\le C E^5s^{3/2},
+ \qquad
+ \lim_{E\downarrow0}E^{-5}\|P(E)(D_I)_{sE}\Omega\|=0
+ \quad\text{for fixed }s.
+$$
+Here $I$ ranges over all 64 Cartesian entries and $P(E)$ is the
+timelike projection. This uses the same compression and translations
+for both chiralities, including the two families of circle inputs.
+The null part of the vacuum vector requires a separate argument.
+
+### 2.16. The null cone and the innermost transfer
+
+Input **8050f2740bc2237c508c00f275188c3d2c42de19**,
+proof **ec101b730e82ddf05a762b4f4280586d24b979c0**.
+[Distinct internal AI review](formal_cone_review_dec27.md), D2.
+Xu Appendix D.1, lines 1920–1942.
+
+Let $s(k,v)$ be the squared axial spectral amplitude at momentum $k$
+on a pair $v$ of Weyl test spinors. With a common sigma-finite
+control measure $\mu$, covariance gives
+$$
+ s(k,v)\,d\mu(k)=s(gk,gv)\,d((g^{-1})_*\mu)(k).
+$$
+[Cross multiplication](XuGap/ConeDensity.lean) for tests $v,w$,
+[Fubini](XuGap/ConeOrbit.lean) and a countable dense family give,
+for almost every $k$ with nonzero form and almost every $g$,
+$s(gk,gv)=c_gs(k,v)$ for all $v$, with $c_g>0$.
+At such a $k$, take any $h$ fixing $k$. Right translation preserves
+Haar null sets. Choose $g$ for which both $g$ and $gh$ work. Then
+[for every stabilizer element](XuGap/ConeStabilizer.lean)
+$$
+ c_gs(k,hv)=s(gk,g(hv))=c_{gh}s(k,v).
+$$
+
+For the Pauli matrix $K$ of $k$ and dotted spinor $w$, put
+$n=(-(Kw)_1,(Kw)_0)^t$ and $Au=(u^tKw)n$.
+[At $\det K=0$](XuGap/ConeSymbol.lean),
+$A^2=A^tK=K\bar A=0$. Hence $1+tA$ stabilizes $k$.
+For the bilinear axial amplitude $J$, a nonunit factor forces $J=0$
+by applying the identity first to $(Au,\bar A z)$, then to
+$(Au,z),(u,\bar A z),(u,z)$. At unit factor, use
+$\|x+y\|^2+\|x-y\|^2=2\|x\|^2+2\|y\|^2$ with the two signs of each
+shear. [The two parameters](XuGap/ConeShear.lean) $t=1,i$ give
+$$
+ J(Au,z)+J(u,\bar A z)=0,\qquad
+ iJ(Au,z)-iJ(u,\bar A z)=0.
+$$
+[Both axial curls vanish](XuGap/ConeDerivative.lean), including
+at $k=0$ by the derivative symbol. The two graded variations commute
+with the timelike projection on vacuum vectors by
+[ConeCharges](XuGap/ConeCharges.lean). The two cubics of §2.15
+therefore [remove the null contribution](XuGap/ConeTensor.lean)
+of every Cartesian component.
+
+For each fixed $0<E\le1/8$ let $U_n$ be the inner cutoff at transfer
+$4^{-n}E$, with $U_0=P_ED_IP_E$. Every component is a sum of
+derivatives, so [the final cutoff tends to zero](XuGap/ConeLow.lean).
+Thus
+$$
+ \|U_n-U_{n+1}\|\le CE^5\,8^{-n},\qquad
+ \|U_n\|\le \tfrac87 CE^5\,8^{-n}.
+$$
+Apply the timelike limit to the finitely many differences up to $n$
+and then send $n$ to infinity. [TensorMotion.strict_vacuum](XuGap/ConeStrict.lean)
+gives
+$$
+ B(E)\le\tfrac87 CE^5,\qquad
+ \lim_{E\downarrow0}\frac{\|P_ED_I\Omega\|}{E^5}=0 .
+$$
+Common spectral amplitudes, spin covariance, band actions and the
+input realization of §2.15 remain necessary for composition. The
+operator limit with the same denominator needs the local estimates
+of D3–D6.
+
+### 2.17. The small-region estimate
+
+Input **0859053e07c8f1e111c2eaa049679992c654756a**,
+proof **f9563938122313144a0cd47b49a599660fc49bbb**.
+[Distinct internal AI review](formal_local_review_dec27.md), D3.
+Xu Appendix D.2, lines 1944–2002.
+
+At energy $E$ and radius $r$, work at radius one with $e=Er$.
+Let $A$ be a time-smoothed even Hermitian contraction, $Q_0$ a
+Hermitian charge and $\Gamma$ the grading. With $H$ in these units,
+put $N=1+H$ and $S=i\Gamma[Q_0,A]$ on the common smooth domain.
+[Time differentiation](XuGap/BallSmooth.lean) gives bounded iterated
+commutators of $A$ with $N$. For every natural $m$ the charge bound gives
+$\|N^mSx\|\le C_m\|N^{m+1}x\|$ and
+$\|[N^m,S]x\|\le K_m\|N^mx\|$.
+If $y$ is orthogonal to $N^m(t+S)\mathcal D_\infty$, skew symmetry
+and $t\ge K_{m+1}+1$ give
+$$
+ \begin{aligned}
+ \|N^{m+1}x\|^2
+ &\le\operatorname{Re}\langle N^m(t+S)x,N^{m+2}x-y\rangle\\
+ &\le(t+C_m)\|N^{m+1}x\|\|N^{m+2}x-y\|.
+ \end{aligned}
+$$
+Take $N^{m+2}x\to y$. Then $N^{m+1}x\to0$.
+Testing against the smooth domain [gives](XuGap/GraphDense.lean) $y=0$.
+
+For a remote generating field of energy order $m$, this density lets
+the inverse $R_t$ of $t+S$ preserve the closed field graph for large $t$.
+For a fixed admissible $u>0$, choose $t\ge u$ separately for each field.
+[Iteration](XuGap/GraphResolvent.lean) of
+$$
+ R_u=R_t+(t-u)R_tR_u,\qquad (t-u)\|R_t\|\le1-u/t<1
+$$
+on both graph coordinates gives a common inverse. The opposite sign
+of $S$ gives its adjoint. Thus $R_u$ commutes with the remote algebra.
+For a remote even smear $B$ the [two graded identities](XuGap/GraphLocality.lean)
+give
+$$
+ [[Q_0,A],B]=0,\qquad
+ \{[Q_0,A],[Q_0,B]\}
+ =[[Q_0^2,A],B]-\{Q_0,[[Q_0,A],B]\}=0 .
+$$
+Only ordinary locality with the generators and their variations,
+and locality of the translation derivative with $B$, enter here.
+
+For coefficients $(1,z)$ and their conjugates on the two chiralities,
+$Q_0^2$ is twice the momentum in direction
+$(1+|z|^2,2\operatorname{Re}z,-2\operatorname{Im}z,1-|z|^2)$.
+The choices $0,1,-1,i$ span the four directions. For $|z|\le1$,
+$\|Q_0P_e\|\le8\sqrt e$. The [full first variation](XuGap/BallColumn.lean)
+enters the odd box before compression. A divided test of box cost $K$
+at transfer $\tau$ contributes at most
+$$
+ \tau^{-1}16\sqrt e\,K\tau^{3/2}=16K e\sqrt{\tau/e}.
+$$
+Write $L$ for the sum of $16K$ over the fixed patches.
+[Centering](XuGap/BallCenter.lean) removes zero transfer.
+At $\tau=e4^{-j}$ the series costs $2Le$. Undoing the average and
+splitting an even contraction $X$ into Hermitian parts gives
+[small_ball](XuGap/BallSmall.lean)
+$$
+ \|P_E(X-\langle\Omega,X\Omega\rangle\,1)P_E\|
+ \le 8L\,Er,\qquad 0<Er\le1 .
+$$
+The separation margin and normalized bump are fixed before $X,E,r$.
+A1, A2 and H1 still require the smooth domain, locality, covariance
+and spectral data of [BallObservation](XuGap/BallObservation.lean) for EvenLocalBand
+on the same net.
+
+### 2.18. Short time smears in the norm of the full column
+
+[Proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b861ff272878c7f5121363e73bce8288b78eccd2).
+[D4 review](formal_lift_review_dec27.md). Xu v2 D.3, lines 2004–2069,
+using the time smears of C.1, lines 1730–1740.
+
+In each choice of units $i$, let $V_i=P_1$ and
+$Y_{ij}=P_{j+1}X_iP_{j+1}$. Put energy one in the first output
+piece $[0,1]$. The remaining pieces are $(j,j+1]$ for integers $j\ge1$.
+The [transfer generator](XuGap/LiftSpectrum.lean) $A_j$ on each
+piece differs from $\mathrm i j$ by at most one in operator norm.
+For a time test $g$, let $u_j(g)$ be the output piece applied to
+the entire input band, taken in the supremum norm over $i$.
+The bound $\|Y_{ij}\|\le C(1+j)^m$ and $m+3$ integrations by parts
+give, with $L(g)$ the test cost in [LiftBand](XuGap/LiftBand.lean),
+$$
+ (1+j)\|u_j(g)\|\le L(g)(1+j)^{-2},\qquad
+ \|\exp(zA_j)\|\le \exp(|z|-j\operatorname{Im}z)
+ \quad(\operatorname{Im}z\ge0).
+$$
+Thus the series and its first derivative converge locally uniformly
+up to the real axis. In the quotient by the closed span of columns
+supported in $[-r,r]$, the translates of a smooth bump of radius
+$\rho<r$ vanish on $|t|<r-\rho$. Their boundary derivative vanishes
+there. [Extension by zero](XuGap/LiftEdge.lean) and uniqueness give
+zero on every real translate. Integrate these translates against
+$g$, interchange the tests and send $\rho$ to zero.
+This [density argument](XuGap/LiftDensity.lean) takes place in the
+required column norm. It bypasses the auxiliary four-dimensional
+Schwartz density assertion.
+
+Fix $g$ of integral one, nonnegative and supported in $[-1/4,1/4]$.
+On the first piece the conjugation error is at most
+$2|t|\|Y_{i0}\|$. For any $r,\epsilon>0$,
+[short_compression](XuGap/LiftShort.lean) gives one smooth $f$
+supported in $[-r,r]$ such that for every $i$,
+$$
+ \|X_i(f)V_i\|\le 2L(g)+\epsilon,\qquad
+ \|Y_{i0}\|\le2\big(\epsilon+\|V_i X_i(f)V_i\|\big).
+$$
+If $\|Y_{ij}^\dagger\Omega\|\to0$ at each fixed $j$, then
+$\|X_i^\dagger(\bar f)\Omega\|\to0$ by the summable bound for
+this fixed test. The [adjoint](XuGap/LiftVacuum.lean) acts before
+output restriction. Its vacuum column includes arbitrarily high energies.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix
