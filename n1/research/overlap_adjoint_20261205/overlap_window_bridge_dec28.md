@@ -14,7 +14,16 @@ massless four-axis antiperiodic SU(2) adjoint Majorana
 half-overlap, periodic fundamental links, angle zero,
 trivial imposed center, original vacuum and all saturations.
 Take the cutoff limit at fixed selected period first.
+All quantifiers on the cutoff $N$ below, including uniform
+bounds and limit superiors, use the selected common depth
+sequence $N=N_j$ after the onset for that period in the
+vacuum estimate. Use that same sequence for every
+auxiliary resolution and every rank budget.
 
+* [Four-axis vacuum §2 (9)](overlap_order_vacuum_dec26.md)
+  **1ef67351493cd6eb3b4f2c9c4fcc570035972204**.
+* [Division (2)–(4)](overlap_division_target_dec24.md)
+  **6936a3f4221a396b3ca9ba879d862c113940fb99**.
 * [Pin (1)–(9)](overlap_window_pin_dec28.md)
   **2086c159a64fd006823f4f9ff6baa161dc4a0755**.
 * [Thread §§1–5](overlap_window_thread_dec28.md)
