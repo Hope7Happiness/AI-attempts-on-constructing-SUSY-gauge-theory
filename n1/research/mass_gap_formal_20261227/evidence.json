@@ -292,6 +292,16 @@
       "file": "formal_cap_review_dec28.md",
       "blob": "ee6f53cedba134843899ef1e851300ea6f0416fd",
       "input": "bbff337a02b5854c29f0ec92b15225cc1f84b84b"
+    },
+    "joint_routes": {
+      "file": "formal_joint_routes_review_dec28.md",
+      "blob": "709a28800bf2416bcacc32bc08c9cb1c0da1605a",
+      "input": "714b73761cf0d26bc0064e09d6cc461003599b4e"
+    },
+    "polynomial_modes": {
+      "file": "formal_polynomial_modes_review_dec28.md",
+      "blob": "1be38ba163ad7f6d49fdee5a505a9c270eb77414",
+      "input": "bb032ef61663c7750846cff62c00527af5b264eb"
     }
   },
   "modules": {
@@ -1461,7 +1471,29 @@
     "XuGap.MomentumContinuity": "f78663fa2f20efd6992513e5e42bc5db369dfe9c",
     "XuGap.LocalRotations": "7b1e2d34849686efb68a976df105407d0172ad0c",
     "XuGap.SpinCap": "f1b9c899c422b871e5122b66ef7e0f85c2546ca1",
-    "XuGap.SpectatorGap": "c37d961a2dda45c2572ab0293337cb4ad48266fc"
+    "XuGap.SpectatorGap": "c37d961a2dda45c2572ab0293337cb4ad48266fc",
+    "XuGap.LongPlane": "289b3309daf4a007325b3f242f2805383603fa07",
+    "XuGap.ModeSamples": "f385717797437e3ad3f90f4de1d9fa0ca2d0121c",
+    "XuGap.WickMatrix": "1bb53dba997924233449d42ecc4c38dd446894ff",
+    "XuGap.LongPosition": "c37ace1aefbdedb9d9932867db13f928b5d566f4",
+    "XuGap.LongTurn": "218d463033e700486629e7193d6f4b51e1eeda8e",
+    "XuGap.SpeedTurn": "9f2537a446c5e43ad6d38e1a5cc69ce626db7ac0",
+    "XuGap.FrameMatrix": "09ed837451fdbbae7493a7188b1e7a443c5dd46a",
+    "XuGap.CoordinateFrame": "5e02e7b6ac000661159a5202af4a04be7977229c",
+    "XuGap.InverseWick": "72679dbf9429b27d99907417f9b975ed3cdca705",
+    "XuGap.WickOrbit": "a4ed6975df4f5c5b9a7466d678e881879b1754e9",
+    "XuGap.ModePolynomial": "2ccac5fdf8090d661401e8094b2aee78b555c320",
+    "XuGap.PlaneTensor": "71b662b6dbcc5407aaeac60ca9618bc0d858a031",
+    "XuGap.RealOrbit": "913b0d7d6550895c6198c85325585950a9b27121",
+    "XuGap.PlaneSpeed": "06b1cf73804b86311f439ee6d9ff2e7928941e42",
+    "XuGap.PolynomialPullback": "df5a4503a6b4b5ada2994d79f89ac1a7ccc24a0e",
+    "XuGap.PolynomialTurn": "6de60c9b6b484f718f76797172b75a7fbdfe4fca",
+    "XuGap.ModeSlope": "c80d76cfb1c16e80abf4fb8bb373224e7307535d",
+    "XuGap.TurnDerivative": "d6d8a52890fe87d6ebfbb83dbf6a2c93a2e9e23a",
+    "XuGap.HarmonicGenerators": "881959cc4b011c30c85754083b0cdd055c7dae66",
+    "XuGap.PolynomialPath": "365c864904cd81fea86c5b020430807a870b9049",
+    "XuGap.PolynomialOrbitLift": "f6c7b41ce96cd038bbf38c497f141a58bac27e98",
+    "XuGap.PolynomialGap": "520e829a0092dbcc67ea98e51be46098d4947bf5"
   },
   "evidence": {
     "A3": [
