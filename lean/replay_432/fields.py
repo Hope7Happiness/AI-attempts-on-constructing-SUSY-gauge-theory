@@ -24,10 +24,10 @@ import time
 
 HERE = Path(__file__).resolve().parent
 FIELDS = HERE.parents[1] / "n1/research/mass_gap_formal_20261227/PhysicalFields"
-RAW = "d14d696343cac1dd9d0426d4bfe95ea08b36cd9b9d324cbd4668f1510810ccbd"
-SUPPLEMENT = "e95c6b42d3fbff239acfa88ef2e0622712e91a204ceadb2c1eb28fd1c038d2e8"
-PUBLIC = "e3acdb6b4dd85a95e9fab01e77dc6d9027d51ec9025f49f7faa83fbba4a221e4"
-EXTENDED = "d379979633af0a0ee1b3fe35c6033f52f12f4f01906b9d6c522a219dc0777b8e"
+RAW = "db3d79d2bbf8863250edc19992619811fa96100fc0d8f4a4ebecae5194ea232e"
+SUPPLEMENT = "05fff6cb87b6d9a438fc2db1f9f5557abee32c051f6ba609ab90059d26001a6a"
+PUBLIC = "3408f4516d2399262db15cf76a574391caf8c702214d483afbc36bb7a3fc5e0c"
+EXTENDED = "6fc559855689bed7e16e455a93dc73d21e72b54a46a89cb8d927b1ca8080df18"
 PINS = {
     HERE / "Audit.in": "df3ce7d962ca8a8c2d44933f776012e6a925636958c5518f69920f62b706c136",
     HERE / "Audit419.in": "41de99f9ee13520b14f2f004551233a62764919af33aea6bfa82ef6d12142882",
@@ -36,7 +36,7 @@ PINS = {
     HERE / "region_client.py": "1c2f60280c449468b86406f9b3c2a78fd21ac6fbd320a1bcc98efda733d653cf",
     HERE / "regions.py": "7e110cfe95be7cb7fe2e07b63ffb96713eccf3f62ed2dc0f78cfc793babec7b9",
     HERE / "replay.py": "a0311b3e8aa1c2c28ac08659eef8e07cec4c4dafce00b5d228ec58dc17495d2a",
-    FIELDS / "verify_fields.py": "195f3e8f726aba21e72d5726e61f2bdb2c8a0f4957d905d8fe2c44fa46e13449",
+    FIELDS / "verify_fields.py": "b02e66a3a58d1af02552c5c8f013fcd516cb9e649571da70d3e61330556a7313",
 }
 
 
@@ -72,7 +72,7 @@ def field_parent(base, client, info, banner, mode):
         require(sorted(row["reports"]) == prior[k]["names"], k)
         require(all(public[n] == ax for n, ax in row["reports"].items()), k)
         old[k] = row["olean"]
-    require(len(adapted) == 547 and old.keys() == prior.keys(), "incomplete parent")
+    require(len(adapted) == 564 and old.keys() == prior.keys(), "incomplete parent")
     del old["AllPhysicalFields"]
     require(all(prior[k] == info[k] for k in old), "retained module changed")
     return old, public
@@ -86,7 +86,7 @@ def modifications(mode, allowed, supplement):
         pin = "b6a7a1118e191b41db7c7b2926d7b1a29ba686d88b5e304051ded2bccde88f5d"
     else:
         file = HERE / "field_edits.jsonl"
-        pin = "3f95be593418ffcfe7ee32eba3852fad23d29ac785fa4b4be05c9cf499995ccb"
+        pin = "59829b17a07a77e12e30f09fa9d83b15988aa86e7957de116af0fe295301ca84"
     require(sha(file) == pin, "compatibility changes")
     edits = {}
     for k, n, before, after in map(json.loads, file.read_text().splitlines()):
@@ -115,12 +115,12 @@ def run(args):
     base = args.base.resolve()
     if args.supplement:
         old, public = field_parent(base, client, info, banner, args.mode)
-        count, extra, target = 904, 116, 5193
+        count, extra, target = 921, 116, 5250
         parent, exported, parent_names = RAW, EXTENDED, PUBLIC
     else:
         old, public = client["read_base"](base, args.mode, banner)
         del old["AllBounds"]
-        count, extra, target = 358, 547, 4554
+        count, extra, target = 358, 564, 4611
         parent, exported, parent_names = client["INPUTS"][args.mode], PUBLIC, client["PUBLIC"]
     require(old.keys() <= info.keys() and len(old) == count, "parent modules")
     require({n for k in old for n in info[k]["names"]} == public.keys(), "parent names")
@@ -145,9 +145,19 @@ def run(args):
         require(sha(source) == info[k]["source"], k)
         raw = source.read_text()
         code = api["apply_edits"](k, raw, edits)
-        # Normalize only this import path for the surface check before
+        # Normalize only these import paths for the surface check before
         # comparing declarations and the two supplement adjustments.
         compared = code
+        if args.mode == "432" and k == 'LocalBounds.WilsonWidth':
+            old_import = 'import Mathlib.Analysis.NormedSpace.HahnBanach.Extension\n'
+            new_import = 'import Mathlib.Analysis.LocallyConvex.HahnBanach\n'
+            require(raw.count(old_import) == 1 and code.count(new_import) == 1, k)
+            compared = code.replace(new_import, old_import)
+        if args.mode == "432" and k == 'LocalBounds.GraphDamping':
+            old_import = 'import Mathlib.Analysis.NormedSpace.OperatorNorm.Completeness\n'
+            new_import = 'import Mathlib.Analysis.Normed.Operator.Extend\n'
+            require(raw.count(old_import) == 1 and code.count(new_import) == 1, k)
+            compared = code.replace(new_import, old_import)
         if args.mode == "432" and k == "LocalBounds.RotationEigen":
             old_import = "import Mathlib.LinearAlgebra.Matrix.Spectrum\n"
             new_import = "import Mathlib.Analysis.Matrix.Spectrum\n"
@@ -212,7 +222,7 @@ def run(args):
                 print(json.dumps(row, sort_keys=True), file=fd, flush=True)
                 print(len(done), k, row["seconds"], flush=True)
     require(not pending and not errors, (errors, sorted(pending)))
-    require(len(public) == target and "XuGap.Compose.gap_from_lifted_measurements" in public, "missing public names")
+    require(len(public) == target and "XuGap.Compose.gap_from_radial_estimates" in public, "missing public names")
     write(out / "public.json", public)
     require(sha(out / "public.json") == exported, "public declarations and their axiom sets")
     if args.mode == "419":
