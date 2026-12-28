@@ -367,6 +367,11 @@
       "file": "formal_compact_turns_review_dec28.md",
       "blob": "6f21a40b3cb181bdd2a9a0280e8d12207addcfe7",
       "input": "0f4ef6a93880c2ee96af67829f524dd99ea33be7"
+    },
+    "continuum": {
+      "file": "formal_continuum_review_dec28.md",
+      "blob": "282bae95a67f9f49482f949fa48ae43123afab9c",
+      "input": "cbc098afbb870a1289703ee5b4f34971494f90f3"
     }
   },
   "modules": {
@@ -3383,6 +3388,10 @@
       "XuGap.hook_translates",
       "XuGap.TranslatesOn.word",
       "XuGap.TranslatesOn.action"
+    ],
+    "H1": [
+      "continuum",
+      "XuGap.MultipletChart.gap_from_continuum"
     ]
   }
 }
