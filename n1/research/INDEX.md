@@ -81,6 +81,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_actual_measurement_20261228`](mass_gap_h1_actual_measurement_20261228) | 12 | Xu-gap actual noncyclic LocalReading, WardCore and MeasurementOrbit |  |
 | [`n1/research/mass_gap_h1_actual_native_d3_20261228`](mass_gap_h1_actual_native_d3_20261228) | 27 | Actual native common D3 superalgebra contract |  |
 | [`n1/research/mass_gap_h1_actual_positive_tail_20261228`](mass_gap_h1_actual_positive_tail_20261228) | 11 | Xu-gap actual positive shell tail and D4 graph-effect field read |  |
+| [`n1/research/mass_gap_h1_actual_translate_shift_lipschitz_20261229`](mass_gap_h1_actual_translate_shift_lipschitz_20261229) | 6 | Actual spectral translation and shifted graph Lipschitz bound |  |
 | [`n1/research/mass_gap_h1_anti_cyclic_noconstant_20261228`](mass_gap_h1_anti_cyclic_noconstant_20261228) | 17 | Actual original anti real/imag, cyclic zero-transfer and seminorm graph supplier |  |
 | [`n1/research/mass_gap_h1_borel_spectral_20261228`](mass_gap_h1_borel_spectral_20261228) | 32 | Actual finite-band Hilbert ultralimit and Borel joint spectrum |  |
 | [`n1/research/mass_gap_h1_compact_smooth_20261228`](mass_gap_h1_compact_smooth_20261228) | 6 | Xu-gap D3 actual compact time-average smooth domain and remote commutation |  |
@@ -220,6 +221,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_later_history_density_fixed_physical_vector_20261228`](overlap_e10_later_history_density_fixed_physical_vector_20261228) | 3 | Full later-history density carrier relative to native E2 (one source) |  |
 | [`n1/research/overlap_e10_local_fixed_ratio_held_source_20261228`](overlap_e10_local_fixed_ratio_held_source_20261228) | 9 | Local elementary E10 fixed-ratio held-source comparison |  |
 | [`n1/research/overlap_e10_multiple_hit_joint_extension_20261228`](overlap_e10_multiple_hit_joint_extension_20261228) | 5 | Original unmasked multiple-hit joint extension |  |
+| [`n1/research/overlap_e10_one_U_two_local_active_W_only_dec29`](overlap_e10_one_U_two_local_active_W_only_dec29) | 3 | Original fixed rectilinear W-only gauge derivative, one U and two local equations |  |
 | [`n1/research/overlap_e10_original_physical_bilinears_source_release_dec29`](overlap_e10_original_physical_bilinears_source_release_dec29) | 9 | Actual original E10 physical six-bilinear source release |  |
 | [`n1/research/overlap_e10_single_local_equation_joint_weak_derivatives_20261228`](overlap_e10_single_local_equation_joint_weak_derivatives_20261228) | 4 | One actual local raw equation: joint weak source/history derivatives |  |
 | [`n1/research/overlap_e10_single_local_velocity_three_arm_canonical_roster_20261228`](overlap_e10_single_local_velocity_three_arm_canonical_roster_20261228) | 7 | One measured local equation and one physical velocity: complete isolated three-arm canonical roster |  |
