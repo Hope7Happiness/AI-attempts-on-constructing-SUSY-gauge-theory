@@ -27,9 +27,9 @@ def inputs():
         assert Path(name).name == name and name not in checked
         assert sha256((HERE/name).read_bytes()).hexdigest() == digest, name
         checked.add(name)
-    assert len(checked) == 44
+    assert len(checked) == 49
     runs = [row.split("\t") for row in read("runs.tsv")[1:]]
-    assert len(runs) == len({r[2] for r in runs}) == 18
+    assert len(runs) == len({r[2] for r in runs}) == 20
     assert {p for p in checked if p.endswith(".txt")} == {r[2] for r in runs}
     assert {p for p in checked if p.endswith(".py")} == {r[0] for r in runs} | {"check.py"}
     print(f"First pin, {len(checked)} file digests, {len(runs)} source/output assignments OK")
@@ -95,7 +95,20 @@ def test(runs):
     assert read("pencil.txt")[-3:] == [
         "rational ranks 154 pivots 16354 off diagonal 25843",
         "broken endpoint control 5 of 6","PASS"]
-    print("order, Cartesian relations and sampling checks OK")
+    m = read("minimum_check.txt")
+    table = [list(map(int,line.split())) for line in m[1:10]]
+    assert [row[0] for row in table] == list(range(1,10))
+    assert [row[5] for row in table] == [0,0,0,3,0,4,5,4,1]
+    assert [row[6] for row in table] == [2,0,3,0,0,0,0,0,0]
+    assert all(row[3]-row[5]-row[6] == row[7] == int(row[0] in (2,5,7))
+               for row in table)
+    assert m[10:] == ["seven -36 -12","nine 36 -144 180","PASS"]
+    top = read("top.txt")
+    assert top[:2] == ["closed quadratic expressions 55 lower 2 seven -6 nine 18",
+                       "lost triangularity 40"]
+    assert sum(int(row.split()[7]) for row in top[2:-2]) == 29416
+    assert top[-2:] == ["total pivots 29416","PASS"]
+    print("order, Cartesian relations, sampling and Hamiltonian checks OK")
 
 
 def replay(runs):
