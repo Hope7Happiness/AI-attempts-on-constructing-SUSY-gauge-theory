@@ -153,7 +153,7 @@ $$
  \frac{R}{\sqrt{\beta_N}}\le C y^{-1/30}.
 $$
 
-The first inequality holds below $2R$ by its first term, and above
+The first inequality holds below $2R$ by its first term and above
 $2R$ by $u\le2(u-R)$. Now use the second moment of Table §4.
 
 For the normalized absolute third moment over sites put
@@ -237,9 +237,12 @@ of which $j$ are ordinary, with at least one local. Write $K$
 for the sum of absolute bounds after the grouping of Triple (3),
 over sites, offsets and all six assignments. Allow any fixed
 moment $(1+|l|+|m|)^s$, $s\ge0$, on the two offsets $l,m$.
-The same estimate holds on any subset of placements. The original
-coefficient keeps its signs. Resolve deterministic superpositions
-in the three columns first.
+The same estimate holds on subsets of the actual three fine sites
+and physical root. Keep the **whole** nested column $v(u)$ inside
+each modulus, including the sum over its roots and widths. A site
+mask does not pick summands of this column. We resolve only the
+bounded number of column types or the absolutely summable outer
+expansion of Schedule §5. The original coefficient keeps its signs.
 
 * With three local columns, at fixed offsets the bound after
   $a^{-j}$ and before the summable kernel factor is at most
