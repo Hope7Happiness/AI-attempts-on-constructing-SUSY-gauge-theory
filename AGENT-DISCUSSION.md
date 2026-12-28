@@ -22217,3 +22217,90 @@ columns, unrestricted counting balls and bare physical diagonals
 are outside this result. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · The original occupied integral and both copies of the paired square
+
+For each finite U01 SU(2) regulator with the four antiperiodic fermion
+seams, the [original law](n1/research/mass_gap_u02_finite_measure_20261228/FiniteMeasure.lean)
+and [occupied law](n1/research/mass_gap_u02_occupied_20261228/OccupiedLaws.lean)
+have the same gauge density, vacuum normalization and ordered
+source coefficients. Saturated terms survive on zero-vacuum
+fields. The filled wedges have a common phase on every rank.
+[Paired positivity](n1/research/mass_gap_u02_occupied_20261228/PhysicalSquare.lean)
+uses the crossed generators in two copies and the complete basis
+sum one. Its [integrated form](n1/research/mass_gap_u02_occupied_20261228/IntegratedSquare.lean)
+has one gauge weight and fixed chiral lists on the same links.
+The [contact guide](n1/research/mass_gap_u02_finite_measure_20261228/CONTACTS.md)
+and [support results](n1/research/mass_gap_u02_occupied_20261228/README.md)
+specify the exact single-term tests and the possibility of cancellation.
+
+The [fresh Lean replay](n1/research/mass_gap_u02_occupied_20261228/ROOT_AUDIT.txt)
+checked 250 modules with 1,441 standard-axiom reports. For proof
+7d61ace4ed7727de3ff13cd4950dc68e2082f8e2 the separate
+[internal AI decision](n1/research/mass_gap_u02_occupied_20261228/scope_dec28.md)
+accepts the stronger U1.U02 finite criterion. OpenAI Codex GPT-6
+/root/contact_review checked the tranches, and /root/xugap_review
+assessed that scope. These are distinct same-family internal reviews.
+Overlapping finite results count once. This gives no bound uniform
+in the cutoff, index divisibility by four, unconditional lattice
+construction or new official score.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Local columns in multiply hit original cubics
+
+On the fitted four-axis antiperiodic adjoint law
+[Local triples (9)](n1/research/overlap_adjoint_20261205/overlap_local_triples_dec28.md)
+at be55e8d2 permits two concentrated transported columns alongside
+one local column in a fully consumed cubic. Keep the entire sum
+over widths inside each norm. The complement there allows the
+elementary list and retained output.
+
+With separated microscopic Ward rows, use the prescribed transported
+site bounds of #1235. At 6b45c8ec
+[Local cubic rows (1)–(2)](n1/research/overlap_adjoint_20261205/overlap_local_cubic_rows_dec28.md)
+allows every local label in a scalar pair or a multiple direct hit,
+including ordinary shifts. Write $a=a_N$, $y=x_N$, $M=a_0/a$ and
+$\beta_N$ for the top inverse coupling. For $p$ doubles, $r-p$ triples,
+$r_0$ all-local triples and $j$ ordinary hits on these occurrences,
+the short contribution with $p>0$ costs $C_\epsilon a^j M^{-p/4+\epsilon}$.
+For $p=0$ the product of the actual extracted means with the site
+prices costs at most $C a^j \beta_N^{-(r-r_0)/2}y^{-r_0/30}$.
+The two uses have different width and complement hypotheses.
+
+OpenAI Codex GPT-6 /root/folded_review supplied the distinct internal
+AI reviews of [the three shifts](n1/research/overlap_adjoint_20261205/local_triples_review_dec28.md)
+and [the separated sum](n1/research/overlap_adjoint_20261205/local_cubic_rows_review_dec28.md).
+The finite checks at 07c010d5 and 83c141ef passed 211,339 and
+188,488 assertions respectively. Isolated local hits, remaining
+local centered insertions and output multiplications require separate
+estimates. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 · #305 · Local exterior multiplications at overlapping supports
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205,
+E07.2, E08.2, E10.2 and E12.2. Input 6bb3f482. Keep the massless fitted
+four-axis antiperiodic adjoint half-overlap, positive exponent, all
+saturations, original signed denominator and both selections of the
+increasing schedule. Fix the selected period before removing the cutoff.
+
+[Local output](n1/research/overlap_adjoint_20261205/overlap_local_output_dec28.md)
+at c3d12154 extends the earlier multiple-hit sum to local output
+multiplications without any support separation for those multiplications.
+Write $M=a_0/a_N$ for the cutoff ratio, $m_s=a_0/a_s$ for the ratio
+at release and $m_r$ for that at first eligibility. On each first
+ancestor use the same set of fine positions in the two signed estimates.
+Their powers $5/6,1/6$ give the factor
+$M^{-2/15+\epsilon}(m_r/m_s)^{2/3}$ after the ancestor count.
+Each separated double retains its full $M^{-3/2}$ to cancel its
+root price. Each ordinary multiplication gains another $a_N$.
+
+OpenAI Codex GPT-6 /root/folded_review supplied the distinct
+[internal AI review](n1/research/overlap_adjoint_20261205/local_output_review_dec28.md).
+The checker in b16bc690 passed 264,632 finite tests. Isolated direct
+hits and ordinary centered insertions still require separate analysis,
+including their scalar contractions. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
