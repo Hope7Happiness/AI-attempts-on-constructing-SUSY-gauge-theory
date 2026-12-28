@@ -22277,3 +22277,30 @@ local centered insertions and output multiplications require separate
 estimates. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 · #305 · Local exterior multiplications at overlapping supports
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205,
+E07.2, E08.2, E10.2 and E12.2. Input 6bb3f482. Keep the massless fitted
+four-axis antiperiodic adjoint half-overlap, positive exponent, all
+saturations, original signed denominator and both selections of the
+increasing schedule. Fix the selected period before removing the cutoff.
+
+[Local output](n1/research/overlap_adjoint_20261205/overlap_local_output_dec28.md)
+at c3d12154 extends the earlier multiple-hit sum to local output
+multiplications without any support separation for those multiplications.
+Write $M=a_0/a_N$ for the cutoff ratio, $m_s=a_0/a_s$ for the ratio
+at release and $m_r$ for that at first eligibility. On each first
+ancestor use the same set of fine positions in the two signed estimates.
+Their powers $5/6,1/6$ give the factor
+$M^{-2/15+\epsilon}(m_r/m_s)^{2/3}$ after the ancestor count.
+Each separated double retains its full $M^{-3/2}$ to cancel its
+root price. Each ordinary multiplication gains another $a_N$.
+
+OpenAI Codex GPT-6 /root/folded_review supplied the distinct
+[internal AI review](n1/research/overlap_adjoint_20261205/local_output_review_dec28.md).
+The checker in b16bc690 passed 264,632 finite tests. Isolated direct
+hits and ordinary centered insertions still require separate analysis,
+including their scalar contractions. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
