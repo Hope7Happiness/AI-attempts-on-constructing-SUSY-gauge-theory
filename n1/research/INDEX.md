@@ -156,6 +156,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_magnetic_two_plane_20261228`](mass_gap_magnetic_two_plane_20261228) | 10 | Actual smooth magnetic two-plane gap (original Haar rectangle) |  |
 | [`n1/research/mass_gap_magnetic_weak_core_20261228`](mass_gap_magnetic_weak_core_20261228) | 7 | Magnetic weak Gaussian kernel and maximal annihilator gap |  |
 | [`n1/research/mass_gap_native_actual_OCCC_patch_rank_and_color_moments_20261228`](mass_gap_native_actual_OCCC_patch_rank_and_color_moments_20261228) | 11 | Native GW actual occupied comparison, patch energy and color moments |  |
+| [`n1/research/mass_gap_native_actual_circle_and_occupied_chronology_audits_20261229`](mass_gap_native_actual_circle_and_occupied_chronology_audits_20261229) | 23 | Original native circle and regular occupied chronology source audits |  |
 | [`n1/research/mass_gap_native_actual_common_cutoff_constructor_dec29`](mass_gap_native_actual_common_cutoff_constructor_dec29) | 9 | Actual original Common cutoff arithmetic |  |
 | [`n1/research/mass_gap_native_actual_donor_chord_patch_triangle_20261228`](mass_gap_native_actual_donor_chord_patch_triangle_20261228) | 6 | Actual fundamental two-link donor chord and patch energy triangle |  |
 | [`n1/research/mass_gap_native_actual_euclidean_color_pair_dec29`](mass_gap_native_actual_euclidean_color_pair_dec29) | 10 | Actual native field Euclidean isometry and local color pair |  |
@@ -243,6 +244,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u1_actual_exterior_radial_chart_20261229`](mass_gap_u1_actual_exterior_radial_chart_20261229) | 6 | Actual U1 exterior and radial source registration |  |
 | [`n1/research/mass_gap_u1_actual_native_pair_marked_source_binding_20261229`](mass_gap_u1_actual_native_pair_marked_source_binding_20261229) | 11 | Actual native H/C0 normalization, A/P marked transfer and finite xi roster binding |  |
 | [`n1/research/mass_gap_u1_actual_native_shift_locality_20261229`](mass_gap_u1_actual_native_shift_locality_20261229) | 12 | Actual native time regularity, raw shift and scaled locality |  |
+| [`n1/research/mass_gap_u1_actual_ward_locality_operators8_20261229`](mass_gap_u1_actual_ward_locality_operators8_20261229) | 5 | Actual Operators8 catalogue yields WardLocality |  |
 | [`n1/research/mass_gap_u1_native_actual_shell_point_decay_20261229`](mass_gap_u1_native_actual_shell_point_decay_20261229) | 7 | Actual native same-source shell measurement and point decay |  |
 | [`n1/research/mass_gap_u1_native_compact_primitive_marginal_20261229`](mass_gap_u1_native_compact_primitive_marginal_20261229) | 6 | Native compact profile antiderivative and parameter marginal |  |
 | [`n1/research/mass_gap_u1_native_d4_rational_local_effect_20261229`](mass_gap_u1_native_d4_rational_local_effect_20261229) | 3 | Native D4 rational local contraction and reuse of existing graph lemmas |  |
