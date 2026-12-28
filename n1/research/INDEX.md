@@ -61,6 +61,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_true_cut_effect_20261228`](mass_gap_h1_true_cut_effect_20261228) | 10 | Xu-gap D3 actual true-cut spatial effect bounds and shifted LocalCore roster |  |
 | [`n1/research/mass_gap_magnetic_formal_20261228`](mass_gap_magnetic_formal_20261228) | 8 | Magnetic reference algebra and separated pair positivity in Lean |  |
 | [`n1/research/mass_gap_magnetic_four_dimensional_20261228`](mass_gap_magnetic_four_dimensional_20261228) | 38 | Actual smooth four-dimensional magnetic reference Dirac floor |  |
+| [`n1/research/mass_gap_magnetic_grid_mollification_20261228`](mass_gap_magnetic_grid_mollification_20261228) | 15 | Actual native periodic grid interpolation and smooth mollification |  |
 | [`n1/research/mass_gap_magnetic_landau_20261228`](mass_gap_magnetic_landau_20261228) | 9 | Smooth magnetic Landau Fourier-mode kernel in Lean |  |
 | [`n1/research/mass_gap_magnetic_native_20261228`](mass_gap_magnetic_native_20261228) | 7 | Native magnetic low-mode comparison and finite exterior algebra in Lean |  |
 | [`n1/research/mass_gap_magnetic_neutral_full_20261228`](mass_gap_magnetic_neutral_full_20261228) | 11 | Actual neutral four-dimensional reference floor and native charged sample rank |  |
