@@ -1054,7 +1054,18 @@
     "XuGap.LaboratoryRay": "8239f576959120ced34558efa3452bfd07b86745",
     "XuGap.DottedColumns": "8f97aa532732723235e9d619036c212ba01fb491",
     "XuGap.LaboratoryCircle": "cc797228cdf78dbdaf1fcfa154f8d72cfcb89907",
-    "XuGap.LaboratoryGap": "e7d3b5b722e3ec9fcd7e1c0c82fef8ebf7cbc4d9"
+    "XuGap.LaboratoryGap": "e7d3b5b722e3ec9fcd7e1c0c82fef8ebf7cbc4d9",
+    "XuGap.PointFirst": "5ec23263e8574865cfbcc64ae7c8cc172be935ba",
+    "XuGap.PointPolar": "cff54593b764f1cd490b47615903922655d49ecd",
+    "XuGap.PointMixed": "0e9c19a97d5691031662c8bd7c59feeae38e7982",
+    "XuGap.PointColumns": "424085b0c7d26a43d09550b1a650867c915b2be4",
+    "XuGap.DirectionRead": "fa8f4976a0d48747f35fcbfc0180d47fb72e29d3",
+    "XuGap.PrimitiveRead": "de79b1675bcd990d43bea5d698cb17f4b1703aa3",
+    "XuGap.PointMotion": "c4a9763fde8c484d60f386ee32fc5ccbaae03c91",
+    "XuGap.MotionSite": "bfd82c9ed812f8feef11ba19edb557f9f643cead",
+    "XuGap.PolarRotation": "5ddb7fa84491b2a9c7e14594bb59cdf09139ffc7",
+    "XuGap.TurnCurl": "2073d2fe6e4b3cd518436b1094d9e84d35317f9d",
+    "XuGap.OneMultiplet": "db07ed231a92066e3339ba99f964506e82085250"
   },
   "evidence": {
     "A3": [
