@@ -113,6 +113,30 @@
     "prints": 2,
     "sha256": "c7a58e6f28cba68849507a00def804793d7dd3c3d5b1c1748a2a84b33f53eeee"
   },
+  "D4Bridge.DiamondComms": {
+    "imports": [
+      "D4Bridge.DiamondPair"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/DiamondComms.lean",
+    "prints": 2,
+    "sha256": "30a805aa6bfaea31e06b73d2d70a6f86048fa7f84ac8198df0bdf89caccf92e9"
+  },
+  "D4Bridge.DiamondOrbit": {
+    "imports": [
+      "D4Bridge.DiamondComms"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/DiamondOrbit.lean",
+    "prints": 1,
+    "sha256": "d59b949eb3633744f5715ebc6b9e42722a824430c4b518c721463bc47f48cbf0"
+  },
+  "D4Bridge.DiamondPair": {
+    "imports": [
+      "D4Bridge.RateIdentify"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/DiamondPair.lean",
+    "prints": 4,
+    "sha256": "d8be0b1809165f2c2c6d87dbe241ffbbb7db753257443b0a8ed3898dac98b20a"
+  },
   "D4Bridge.DualPower": {
     "imports": [
       "D4Bridge.DyadicSector"
@@ -338,6 +362,72 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RapidWave.lean",
     "prints": 3,
     "sha256": "317ac438c37c7b1afd17417584518ce4a089686fd7d34a482cbab500771eca0b"
+  },
+  "D4Bridge.RateAverage": {
+    "imports": [
+      "D4Bridge.RateIdentify"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateAverage.lean",
+    "prints": 2,
+    "sha256": "8638f975a38e563544dce1e205eebf08db63ad79e9d7c8cdc3d24b46f66aa736"
+  },
+  "D4Bridge.RateBlocks": {
+    "imports": [
+      "D4Bridge.RingTensor"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateBlocks.lean",
+    "prints": 5,
+    "sha256": "aa57a1e4feec2669a5660efb4dcf2ea597758c7118e4a21bb02ef6f19f9d661f"
+  },
+  "D4Bridge.RateDecay": {
+    "imports": [
+      "D4Bridge.DiamondOrbit",
+      "D4Bridge.RateAverage"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateDecay.lean",
+    "prints": 1,
+    "sha256": "01456b61a3e8909755ce160d5624360cfed821b0c7e6ca91df308949b37c5e1b"
+  },
+  "D4Bridge.RateGrowth": {
+    "imports": [
+      "D4Bridge.RateSpread"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateGrowth.lean",
+    "prints": 3,
+    "sha256": "2c5a2e68dbe516a83cc5910ec3c92ae61e02d6885f1a1dff3b0b0840e095d995"
+  },
+  "D4Bridge.RateIdentify": {
+    "imports": [
+      "D4Bridge.RateTest"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateIdentify.lean",
+    "prints": 2,
+    "sha256": "a650df7b4cc53cfbed4944f92aab138116620ff4d53ee6153562ceec4f5b3140"
+  },
+  "D4Bridge.RateSpread": {
+    "imports": [
+      "D4Bridge.RateBlocks"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateSpread.lean",
+    "prints": 3,
+    "sha256": "1ebeee31a2b15baa57bfd7b7b3f51fc4d6d210d4598023562b6cc4abf50e4b55"
+  },
+  "D4Bridge.RateTensor": {
+    "imports": [
+      "D4Bridge.RateDecay",
+      "D4Bridge.RateGrowth"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateTensor.lean",
+    "prints": 4,
+    "sha256": "bd9f5a204cf35ab68c827f47c800c322e5cfc2033eab42df1139085867c416af"
+  },
+  "D4Bridge.RateTest": {
+    "imports": [
+      "D4Bridge.RateBlocks"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateTest.lean",
+    "prints": 6,
+    "sha256": "7b9b6e2e40d5db4bdece51e95e18b8bc6f3918440398cd42b9bd18db91ea6ea9"
   },
   "D4Bridge.RawBlocks": {
     "imports": [

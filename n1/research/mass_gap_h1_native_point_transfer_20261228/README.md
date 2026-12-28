@@ -4,6 +4,21 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## A variable normalization exponent
+
+For any fixed real $d\ge 0$, [`rate_tensor`](RateTensor.lean#L56) gives the simultaneous estimate
+$$
+    \max_j \|A_j(E)\|\le\delta E^d
+$$
+for all sufficiently small $E>0$ and each $\delta>0$. It suffices to assume `WardLocality` and the following two conditions for each label.
+
+* [`RateVacuum`](RateAverage.lean#L19) requires $\|A_j(E)^*\Omega\|/E^d\to0$ as $E\downarrow0$.
+* [`RateRings`](RateTensor.lean#L20) uses the three tests and the two groups of annular estimates [below](#deriving-the-two-bounds-from-annular-tests). Use $e_i^{-d}A_j(e_i n)$ in the orbit, retaining the same right hand sides. In particular the large-scale factor is still $s^5$. Its power comes from the six integrations by parts and summability.
+
+The proof [rescales the compact test](RateTest.lean#L16) to $e_i^{4-d}f(e_i x)$. The scalar relating this to the fifth-order test need not be bounded as $i\to\infty$. The argument identifies the [actual smear](RateIdentify.lean) at each scale and applies the [vacuum estimate](RateAverage.lean#L23) with the new normalization. The coarse estimate at height one [controls the low bands](RateGrowth.lean#L39). The original point form controls the high bands. A natural number greater than $d$ absorbs the remaining polynomial growth. Finally, [nesting the compressions](RateSpread.lean) costs at most $2^d$ between consecutive dyadic energies. This proves the [ordinary one-field limit](RateTensor.lean#L41) and gives the maximum bound by finite intersection.
+
+The fifth-order result below also provides alternative entry points when a point bound or a smear bound is already known.
+
 ## From one physical field to ordinary small energies
 
 Take a single `ContinuumSector` $X$ and a nonempty finite family of its field labels $a_j$. Let $A_j(E)$ denote the physical point form at the origin compressed on both sides to the closed energy band $[0,E]$. With the hypotheses below, [`tail_tensor`](SquareTensor.lean#L52) proves that for every $\delta>0$ and every sufficiently small positive $E$,
