@@ -4,6 +4,31 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Countably covered shear orbits
+
+[CountableOrbitGap](CountableOrbitGap.lean) uses two conditions on the
+action reconstructed by the chart. Equal spin matrices act identically,
+and the upper shear orbit of each field lies in a countable union of
+finite-dimensional subspaces. The spaces need not be invariant and can
+depend on the field. [CountableShears](CountableShears.lean) proves the
+equivalence with the original diagonal orbit condition.
+
+There are two uses of the Baire category theorem. First,
+[ActionBound](ActionBound.lean) covers the physical group by closed sets
+on which the energy seminorms have common bounds. On the interior of
+one such set, [graph interpolation](GraphInterpolation.lean) turns
+Hilbert continuity into continuity for each measured field. Translation
+of this neighborhood gives [continuity everywhere](ActionGraph.lean).
+[ShearQuotient](ShearQuotient.lean) then descends the measurement to
+the complex parameter without assuming a continuous choice of lifts.
+
+Second, the image of a finite-dimensional space in the product of
+scalar measurements is closed. [CountableTranslate](CountableTranslate.lean)
+finds an open set of parameters whose images lie in one such space.
+A basis of the local span stays there under all sufficiently small
+translations. Subdivision gives the whole shear orbit, and
+[OrbitPivot](OrbitPivot.lean) gives a finite span for the full action.
+
 ## Finite spans and continuity of the action
 
 [FiniteOrbitGap](FiniteOrbitGap.lean) replaces the polynomial test by
