@@ -1,12 +1,12 @@
 # A conditional spectral gap from short-distance measurements on physical rays
 
-[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [Local bounds](../LocalBounds/README.md) · [Shell measurements](SHELL.md) · [Local relation](RELATION.md) · [Dotted modes](MODES.md) · [Energy bands](WINDOWS.md) · [Reference frame](REFERENCE.md) · [Physical rays](LABORATORY.md) · [Sampled currents](CURRENTS.md) · [Observable quotient](QUOTIENT.md) · [Parity samples](SAMPLES.md) · [Stress, readout and hypotheses](MEASUREMENT.md) · [Reproduction](REPLAY.md)
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [Local bounds](../LocalBounds/README.md) · [Euclidean annuli](EUCLIDEAN.md) · [Shell measurements](SHELL.md) · [Local relation](RELATION.md) · [Dotted modes](MODES.md) · [Energy bands](WINDOWS.md) · [Reference frame](REFERENCE.md) · [Physical rays](LABORATORY.md) · [Sampled currents](CURRENTS.md) · [Observable quotient](QUOTIENT.md) · [Parity samples](SAMPLES.md) · [Stress, readout and hypotheses](MEASUREMENT.md) · [Reproduction](REPLAY.md)
 
 Shaoyang Guo operated GPT-6.3 Astra for this AI-assisted development and verification on 28 December 2026 (UTC+8). The mathematical reference is Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), especially §§3, 6–7 and Appendices C–E. This is a conditional result for a common vacuum sector. It leaves open both H1 and U1 of the [completion standard](../COMPLETION.md).
 
 ## What the theorem says
 
-The [main entry](LocalBounds/ShellGap.lean#L25) constructs the rotation shell from [two-insertion measurements](SHELL.md). It uses the [scalar local relation](RELATION.md) in the original field space. The [compact version](LocalBounds/ShellGap.lean#L64) uses separation by compact tests. The same conclusion holds in each formulation below. There is a common $d>0$ such that
+The [main entry](LocalBounds/EuclideanGap.lean#L24) constructs the rotation tests from [fixed shapes on a Euclidean annulus](EUCLIDEAN.md). It uses the [two-insertion measurements](SHELL.md) and [scalar local relation](RELATION.md) in the same field space. The [compact version](LocalBounds/EuclideanGap.lean#L63) uses separation by compact tests. The same conclusion holds in each formulation below. There is a common $d>0$ such that
 
 * every reconstructed tensor component `D1.values` at cut $2d$ vanishes,
 * $HP(d)=0$ and the range of $P(d)$ is the span of the vacuum, and
@@ -18,6 +18,7 @@ The measure belongs to the given translation action. The proof gives no numerica
 
 | Available data | Entry |
 | --- | --- |
+| Fixed annulus shapes with pointwise Wilson errors and the rotation Ward identity | [EuclideanGap](LocalBounds/EuclideanGap.lean#L24) |
 | Two-insertion shell readings, their Ward identities and pointwise finite expansions | [ShellGap](LocalBounds/ShellGap.lean#L25) |
 | A [scalar local relation](RELATION.md) and the same short-distance measurements | [RelationGap](LocalBounds/RelationGap.lean#L25) |
 | One finite dotted decomposition and the [energy-band measurements](WINDOWS.md) | [ModeGap](LocalBounds/ModeGap.lean#L24) |

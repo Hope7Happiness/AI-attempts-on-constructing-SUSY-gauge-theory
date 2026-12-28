@@ -57,3 +57,7 @@
 ["LocalBounds.ComplexJet", 72, "  convert (h r).mul (k r) using 1\n", "  convert! (h r).mul (k r) using 1\n"]
 ["LocalBounds.OrbitJet", 80, "  · exact ⟨_,by simpa only [starRingEnd_self_apply] using jet_star (h.2 k i)⟩\n", "  · exact ⟨_,by simpa only [starRingEnd_self_apply] using! jet_star (h.2 k i)⟩\n"]
 ["LocalBounds.CartanWords", 65, "  dsimp only\n", "\n"]
+["LocalBounds.EuclideanJet", 37, "    change fderiv ℝ (fun y => f.val y + g.val y) x v = _\n", "    change fderiv ℝ (f.val + g.val) x v = _\n"]
+["LocalBounds.EuclideanJet", 43, "    change fderiv ℝ (fun y => c • f.val y) x v = _\n", "    change fderiv ℝ (c • f.val) x v = _\n"]
+["LocalBounds.EuclideanJet", 54, "  change fderiv ℝ (fun y => f.val y * g.val y) x v =\n", "  change fderiv ℝ (f.val * g.val) x v =\n"]
+["LocalBounds.EuclideanSeries", 31, "      simpa using (Complex.continuous_ofReal.tendsto 0).comp eu_radius_limit\n", "      simpa [Function.comp_def] using (Complex.continuous_ofReal.tendsto 0).comp eu_radius_limit\n"]
