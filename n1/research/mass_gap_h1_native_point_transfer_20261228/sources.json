@@ -77,6 +77,14 @@
     "prints": 3,
     "sha256": "72217b6a76d03c123d800241a9b6e284d054c1952f45348101063526fc156b55"
   },
+  "D4Bridge.CartesianShear": {
+    "imports": [
+      "D4Bridge.ShearVectors"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/CartesianShear.lean",
+    "prints": 4,
+    "sha256": "e541b86ada0bee0fa856ef56b7aaa42645ed4183095049bae8195535ef051f34"
+  },
   "D4Bridge.CenterDecay": {
     "imports": [
       "D4Bridge.RingBounds",
@@ -275,6 +283,14 @@
     "prints": 7,
     "sha256": "693922d9a50b5b13ce9cd3d1c0d38f1d424db1ba46a24440cf42f4758efbc89c"
   },
+  "D4Bridge.ComplexShear": {
+    "imports": [
+      "D4Bridge.CartesianShear"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ComplexShear.lean",
+    "prints": 1,
+    "sha256": "160564cc1dd517cc51762910448c1220211c33c36541b4cb65d1108b2863e4ae"
+  },
   "D4Bridge.CornerDetection": {
     "imports": [
       "XuGap.SliceAlgebra",
@@ -456,6 +472,14 @@
     "prints": 4,
     "sha256": "d8be0b1809165f2c2c6d87dbe241ffbbb7db753257443b0a8ed3898dac98b20a"
   },
+  "D4Bridge.DoublingSpin": {
+    "imports": [
+      "D4Bridge.SpinPivot"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/DoublingSpin.lean",
+    "prints": 3,
+    "sha256": "03cf6e2c0b51556ad1565d24bf21cbb1905639110ade25e084f0ce5a62902d39"
+  },
   "D4Bridge.DualDerivative": {
     "imports": [
       "D4Bridge.ProjectionRead"
@@ -602,6 +626,15 @@
     "prints": 3,
     "sha256": "945b81ea0d736a23ddd85ee579e9226ac5e8f843641a00e66daa5d8ce3719c36"
   },
+  "D4Bridge.FiniteOrbitGap": {
+    "imports": [
+      "D4Bridge.ShearGap",
+      "D4Bridge.FiniteShears"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FiniteOrbitGap.lean",
+    "prints": 1,
+    "sha256": "a066e4ef6ab3d08bc9dd4a23ea57aaea2f12988d56e1c05d5f25b1a0e0f8332e"
+  },
   "D4Bridge.FiniteRead": {
     "imports": [
       "D4Bridge.RapidRows",
@@ -611,6 +644,32 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FiniteRead.lean",
     "prints": 5,
     "sha256": "bc9157fa31e85e4b019b0103bba7fff50d0ab6fe650ed9d4cda0bc97cc087bf1"
+  },
+  "D4Bridge.FiniteRepresentatives": {
+    "imports": [
+      "D4Bridge.ComplexShear",
+      "D4Bridge.DoublingSpin"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FiniteRepresentatives.lean",
+    "prints": 5,
+    "sha256": "30159282fc4dbec2987a6a759efeedef0d6d01c492149289ac18ceb3d6e93dea"
+  },
+  "D4Bridge.FiniteRestriction": {
+    "imports": [
+      "D4Bridge.FiniteRepresentatives"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FiniteRestriction.lean",
+    "prints": 4,
+    "sha256": "fab4b79a04980e5748afcd487e8ed4211d7bbe9f9209fd7ae0a2f6c74728d4ba"
+  },
+  "D4Bridge.FiniteShears": {
+    "imports": [
+      "D4Bridge.FiniteRestriction",
+      "D4Bridge.ShearEquivalence"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FiniteShears.lean",
+    "prints": 4,
+    "sha256": "ee19dfbb9451fc174e9710ba5118f2e3730b18a20a64b001f098350133ba33ee"
   },
   "D4Bridge.FixedCurl": {
     "imports": [
@@ -1859,6 +1918,22 @@
     "prints": 2,
     "sha256": "dfc535cfb584d4a33a1b3162c1448ba8e53f6916a3fdc064085f423718e0105a"
   },
+  "D4Bridge.ShearAverage": {
+    "imports": [
+      "D4Bridge.SpinPolynomials"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ShearAverage.lean",
+    "prints": 3,
+    "sha256": "8bf2faaa7177296e67f0e974d937d2e189092bdc3f1130b3402b4238a4d2376c"
+  },
+  "D4Bridge.ShearDerivative": {
+    "imports": [
+      "D4Bridge.ShearAverage"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ShearDerivative.lean",
+    "prints": 2,
+    "sha256": "885168be88f35a12a1eb366b8bfcc3610ea3764d33c74e8e9766be123a647027"
+  },
   "D4Bridge.ShearEquivalence": {
     "imports": [
       "D4Bridge.ShearRestriction"
@@ -1876,6 +1951,22 @@
     "prints": 1,
     "sha256": "f142d99b72c75504fb2e96326ba46643bf35df1aceb8b9e3350591238a3ad42b"
   },
+  "D4Bridge.ShearNilpotent": {
+    "imports": [
+      "D4Bridge.SpinPolynomials"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ShearNilpotent.lean",
+    "prints": 1,
+    "sha256": "9a0ac4761fb9dc4c9d28c676d1427c7bc9c2dc2b76b50882bda6b392b15bea5b"
+  },
+  "D4Bridge.ShearOneParameter": {
+    "imports": [
+      "D4Bridge.ShearDerivative"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ShearOneParameter.lean",
+    "prints": 1,
+    "sha256": "be4701bf4a8ad00561b2116e1e9e0ebabe70205ecaa234c3cf3660f0c699d6a3"
+  },
   "D4Bridge.ShearRestriction": {
     "imports": [
       "D4Bridge.SpinPolynomials",
@@ -1884,6 +1975,23 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ShearRestriction.lean",
     "prints": 2,
     "sha256": "1f64bb63251626ab0d7d73f1617360811d577c33da48f025d29b73ceeb943d2e"
+  },
+  "D4Bridge.ShearTruncation": {
+    "imports": [
+      "D4Bridge.ShearOneParameter",
+      "D4Bridge.ShearNilpotent"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ShearTruncation.lean",
+    "prints": 2,
+    "sha256": "59de3682075871f7845ca2cdeb5e91ea474f4b1a0514d5efe27569f532a44dc1"
+  },
+  "D4Bridge.ShearVectors": {
+    "imports": [
+      "D4Bridge.ShearTruncation"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ShearVectors.lean",
+    "prints": 4,
+    "sha256": "33f17e4838ec6f349f02d0cd528914be437f577dfaf73db5e5e9a36c48f354aa"
   },
   "D4Bridge.ShellVacuum": {
     "imports": [

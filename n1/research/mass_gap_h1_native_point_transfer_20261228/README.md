@@ -4,6 +4,26 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Finite spans and continuity of the action
+
+[FiniteOrbitGap](FiniteOrbitGap.lean) replaces the polynomial test by
+three conditions on the measured action. The action factors through
+the spin matrices, each field lies in a finite-dimensional
+invariant subspace, and every algebraic linear functional is continuous
+along its upper shear orbit. The subspaces can depend on the field.
+[FiniteRestriction](FiniteRestriction.lean) passes to continuous
+operators on each such subspace. [FiniteShears](FiniteShears.lean)
+proves the equivalence.
+
+For a real one-parameter subgroup, an average on a short interval
+is invertible. Translating the interval gives a derivative from its
+two endpoints. Conjugation by a diagonal matrix doubles the parameter.
+The derivative is therefore conjugate to twice itself. In finite
+dimension its nonzero powers cannot give infinitely many distinct
+eigenvalues for conjugation. The exponential series truncates.
+Combining the real and imaginary shear lines yields the polynomial in
+$z,\bar z$ used by [ShearGap](ShearGap.lean).
+
 ## Polynomial action on one shear
 
 [ShearGap](ShearGap.lean) only tests the orbit expansion on the
