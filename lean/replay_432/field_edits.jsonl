@@ -68,3 +68,8 @@
 ["LocalBounds.WilsonTrace", 36, "    simpa only [map_add,zero_add,Set.mem_setOf] using ha.add hb\n", "    simpa only [map_add,zero_add,Set.mem_setOf] using! ha.add hb\n"]
 ["LocalBounds.WilsonTrace", 40, "    simpa only [map_smul,smul_zero,Set.mem_setOf] using ha.const_smul r\n", "    simpa only [map_smul,smul_zero,Set.mem_setOf] using! ha.const_smul r\n"]
 ["LocalBounds.WilsonModes", 79, "  simpa only [map_sub] using reduce_norm_small M.c (M.field x) l\n", "  simpa only [map_sub] using! reduce_norm_small M.c (M.field x) l\n"]
+["LocalBounds.RotationEigen", 2, "import Mathlib.LinearAlgebra.Matrix.Spectrum\n", "import Mathlib.Analysis.Matrix.Spectrum\n"]
+["LocalBounds.ComplexColumn", 63, "    simpa only [map_sub] using (hf l).sub (hg l)\n", "    simpa only [map_sub] using! (hf l).sub (hg l)\n"]
+["LocalBounds.RotationEigen", 24, "  have unit : Uᴴ * U = 1 := unitary.coe_star_mul_self h.eigenvectorUnitary\n", "  have unit : Uᴴ * U = 1 := h.eigenvectorUnitary.property.1\n"]
+["LocalBounds.RotationEigen", 45, "    smul_zero] using a\n", "    smul_zero] using! a\n"]
+["LocalBounds.CompactAction", 24, "    · simpa only [imagAngle,Complex.ofReal_zero,mul_zero] using\n", "    · simpa only [Pi.mul_apply,imagAngle,Complex.ofReal_zero,mul_zero] using!\n"]

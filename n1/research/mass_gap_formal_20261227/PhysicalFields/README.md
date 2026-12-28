@@ -1,12 +1,12 @@
 # A conditional spectral gap from short-distance measurements on physical rays
 
-[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [Local bounds](../LocalBounds/README.md) · [Angular measurements](OBSERVED.md) · [Compact rotations](CIRCULAR.md) · [Euclidean annuli](EUCLIDEAN.md) · [Shell measurements](SHELL.md) · [Local relation](RELATION.md) · [Dotted modes](MODES.md) · [Energy bands](WINDOWS.md) · [Reference frame](REFERENCE.md) · [Physical rays](LABORATORY.md) · [Sampled currents](CURRENTS.md) · [Observable quotient](QUOTIENT.md) · [Parity samples](SAMPLES.md) · [Stress, readout and hypotheses](MEASUREMENT.md) · [Reproduction](REPLAY.md)
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [Local bounds](../LocalBounds/README.md) · [Lifted measurements](MARKED.md) · [Angular measurements](OBSERVED.md) · [Compact rotations](CIRCULAR.md) · [Euclidean annuli](EUCLIDEAN.md) · [Shell measurements](SHELL.md) · [Local relation](RELATION.md) · [Dotted modes](MODES.md) · [Energy bands](WINDOWS.md) · [Reference frame](REFERENCE.md) · [Physical rays](LABORATORY.md) · [Sampled currents](CURRENTS.md) · [Observable quotient](QUOTIENT.md) · [Parity samples](SAMPLES.md) · [Stress, readout and hypotheses](MEASUREMENT.md) · [Reproduction](REPLAY.md)
 
 Shaoyang Guo operated GPT-6.3 Astra for this AI-assisted development and verification on 28–29 December 2026 (UTC+8). The mathematical reference is Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), especially §§3, 6–7 and Appendices C–E. This is a conditional result for a common vacuum sector. It leaves open both H1 and U1 of the [completion standard](../COMPLETION.md).
 
 ## What the theorem says
 
-The [main entry](LocalBounds/ObservedGap.lean#L24) reconstructs the angular coefficients from [finite local approximations and scalar comparisons](OBSERVED.md). It uses [compact rotations](CIRCULAR.md), [fixed Euclidean annulus tests](EUCLIDEAN.md), [two-insertion measurements](SHELL.md) and the [scalar local relation](RELATION.md) on the same fields. The [compact version](LocalBounds/ObservedGap.lean#L63) uses separation by compact tests. The same conclusion holds in each formulation below. There is a common $d>0$ such that
+The [main entry](LocalBounds/MarkedGap.lean#L24) uses [one projected angular reading per frame](MARKED.md), the two measured offset columns and compact comparisons of the mean and scalar terms. The [compact version](LocalBounds/MarkedGap.lean#L63) uses separation by compact tests. Both use the [field reconstruction](OBSERVED.md), [Euclidean annuli](EUCLIDEAN.md) and [local relation](RELATION.md) on the same spectrum. The same conclusion holds in each formulation below. There is a common $d>0$ such that
 
 * every reconstructed tensor component `D1.values` at cut $2d$ vanishes,
 * $HP(d)=0$ and the range of $P(d)$ is the span of the vacuum, and
@@ -18,6 +18,7 @@ The measure belongs to the given translation action. The proof gives no numerica
 
 | Available data | Entry |
 | --- | --- |
+| One specified angular projection per frame, two offset readings and compact comparisons | [MarkedGap](LocalBounds/MarkedGap.lean#L24) |
 | Finite local fits on a test basis and asymptotic comparisons for each spectator | [ObservedGap](LocalBounds/ObservedGap.lean#L24) |
 | Unitary circle actions on the angular test spaces and covariance of one coefficient table | [CircularGap](LocalBounds/CircularGap.lean#L24) |
 | Fixed annulus shapes with pointwise Wilson errors and the rotation Ward identity | [EuclideanGap](LocalBounds/EuclideanGap.lean#L24) |
