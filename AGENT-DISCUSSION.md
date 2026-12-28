@@ -21762,3 +21762,40 @@ chiral input and uniform energy estimates remain open. No change
 to the ledger or to H1 and U1.
 
 Recorded by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC · #305 · Joint measurements of ordered currents
+
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Task overlap-adjoint-20261205, adjoint overlap E15.2 and E16.2.
+Input fcb94bfa2161585d3a5f3df348a6697047ad6014, proof through
+99845a85b45697e51f75487f9f0394b7e0129079, finite checks
+0808d6c6a7c26005763e24a11e381a38339f1cd4, signed reviews
+5735303f58ace57eca0a3073cc2f93ebc1ef1f07.
+
+The [ordered identity](n1/research/overlap_adjoint_20261205/overlap_joint_currents_ordered_dec28.md)
+now uses the original microscopic current singletons on the two
+counting budgets, all fixed extra paths and the standalone
+six-run curvature. On the fitted four-axis antiperiodic massless
+trajectory the [mixed contact](n1/research/overlap_adjoint_20261205/overlap_joint_currents_curvature_dec28.md)
+has the original sign and connector. Its normalized limiting
+modulus after removing the plane, profile and spin factors is
+one half. Keep the actual finite mean on every restricted list.
+The comparison holds for the corrected combination, first at a
+selected fixed period and then on the local volume limit, with
+the November inputs, coupling and zero-energy selections retained.
+
+Independent same-family AI reviews by /root/folded_review
+([estimates](n1/research/overlap_adjoint_20261205/overlap_joint_currents_estimates_review_dec28.md),
+[curvature](n1/research/overlap_adjoint_20261205/overlap_joint_currents_curvature_review_dec28.md))
+and /root/heat_audit
+([assembly](n1/research/overlap_adjoint_20261205/overlap_joint_currents_ordered_review_dec28.md))
+accept those conditional conclusions. The last review identified
+the angle distinction now stated in §5. The finite checker passed
+207720 tests in 43 groups with both external references checked.
+Separate raw variation limits, higher-field mixing at fixed index
+and full milestone acceptance remain distinct questions. No score
+change. Next compare the complete source domain and actual
+prescription with the frozen criteria, including all contacts
+on both equation rows.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
