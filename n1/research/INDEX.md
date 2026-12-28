@@ -213,7 +213,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_signed_axis_path_20261228`](mass_gap_native_signed_axis_path_20261228) | 9 | Actual finite signed native path and uniform axis average |  |
 | [`n1/research/mass_gap_native_smooth_band_gradient_20261228`](mass_gap_native_smooth_band_gradient_20261228) | 10 | Actual centered smooth occupied M-band conical symbol and finite free gradient |  |
 | [`n1/research/mass_gap_native_smooth_band_origin_20261228`](mass_gap_native_smooth_band_origin_20261228) | 9 | Actual filled smooth occupied Band symbol and exact origin slope |  |
+| [`n1/research/mass_gap_native_source_locality_rank_and_stationary_audit_20261229`](mass_gap_native_source_locality_rank_and_stationary_audit_20261229) | 15 | Exact original native source audits and restricted mathematical estimates |  |
 | [`n1/research/mass_gap_native_spin_color_norm_20261228`](mass_gap_native_spin_color_norm_20261228) | 7 | Native spin and color matrix lifts |  |
+| [`n1/research/mass_gap_native_stationary_mixed_scalar_log_20261229`](mass_gap_native_stationary_mixed_scalar_log_20261229) | 6 | Native mixed tagged scalar covariance and stationary logarithmic coefficient |  |
 | [`n1/research/mass_gap_native_stationary_sameF_source_drafts_dec29`](mass_gap_native_stationary_sameF_source_drafts_dec29) | 7 | Source-only native stationary/same-F/third-difference archive |  |
 | [`n1/research/mass_gap_native_strip_convolution_20261228`](mass_gap_native_strip_convolution_20261228) | 5 | Actual lifted transported convolution and strip moments |  |
 | [`n1/research/mass_gap_native_sup_pair_20261228`](mass_gap_native_sup_pair_20261228) | 9 | Native Band pointwise bound, supported kernel and two-root Pair replacement |  |
@@ -241,6 +243,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u1_native_functional_ordered_budget_20261229`](mass_gap_u1_native_functional_ordered_budget_20261229) | 12 | Native ordered cutoff and period, marked budgets and disjoint ownership |  |
 | [`n1/research/mass_gap_u1_native_odd_curl_time_radius_20261229`](mass_gap_u1_native_odd_curl_time_radius_20261229) | 3 | Native odd curl time and true local radius source map |  |
 | [`n1/research/mass_gap_u1_native_pair_sector_projection_20261229`](mass_gap_u1_native_pair_sector_projection_20261229) | 5 | Native pair identification and conditional common vacuum sector square |  |
+| [`n1/research/mass_gap_u1_native_physical_measurement_time_regular_20261229`](mass_gap_u1_native_physical_measurement_time_regular_20261229) | 13 | Actual native physical same-core locality and original time regularity |  |
 | [`n1/research/mass_gap_u1_native_primary_scope_and_mixed_tag_20261229`](mass_gap_u1_native_primary_scope_and_mixed_tag_20261229) | 12 | Native original primary source scope and fixed-tag Gaussian covariance |  |
 | [`n1/research/mass_gap_u1_native_primary_stationary_and_offdiagonal_20261229`](mass_gap_u1_native_primary_stationary_and_offdiagonal_20261229) | 4 | Original stationary affine-base source and offdiagonal Ward argument |  |
 | [`n1/research/mass_gap_u1_native_xi_conditional_ledger_20261229`](mass_gap_u1_native_xi_conditional_ledger_20261229) | 13 | Conditional native xi supplier ledger, actual Band and P source refinements |  |
