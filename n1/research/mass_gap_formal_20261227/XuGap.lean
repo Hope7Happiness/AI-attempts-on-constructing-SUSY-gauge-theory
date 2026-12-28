@@ -38,3 +38,5 @@ import XuGap.AngleMatch
 import XuGap.OrbitalFixed
 import XuGap.WilsonGap
 import XuGap.SurfaceGap
+import XuGap.PhysicalStress
+import XuGap.StressContraction

@@ -242,6 +242,11 @@
       "file": "formal_surface_gap_review_dec28.md",
       "blob": "bf1b3389f508bd1f8793728063a4202130f78c9f",
       "input": "9d1e486c5c796349a19a43101a30fae069e5096f"
+    },
+    "stress_pair": {
+      "file": "formal_stress_pair_review_dec28.md",
+      "blob": "0da37910af61d2ff277419c8f6892d90f7c84c39",
+      "input": "6d5f292407262aa4009a6f87e48ca0fd9917fb75"
     }
   },
   "modules": {
@@ -1100,7 +1105,33 @@
     "XuGap.SurfaceRemainders": "201e1384d4e97753158023b5db13d509e4417079",
     "XuGap.SurfaceTrace": "975ed17e9cc60f9a2602b8d46e06bb48bbc8d7c1",
     "XuGap.SurfaceCurl": "c6701b2c5ab0bcd0db6faf6936f7a4e397cf5dea",
-    "XuGap.SurfaceGap": "58c9cea006334cb9308cafeace61c3671163d889"
+    "XuGap.SurfaceGap": "58c9cea006334cb9308cafeace61c3671163d889",
+    "XuGap.ChartDensity": "5d8db1812c4f84e6dbe7dfaabc999c2cc09d74f8",
+    "XuGap.CoreCutTest": "7b40f18e7f419d97f48de2df44ad0a3c48b79887",
+    "XuGap.HookWeight": "6013d529236b4f2fdf7c7e08a330bd425e0929ae",
+    "XuGap.PauliTranspose": "c3038ffa947df7030973ac248e52ce2a854ad2dc",
+    "XuGap.RaisedDual": "ea7143fd5255ad6f534ea0f19de073c3dbc43265",
+    "XuGap.CartesianSlots": "33e7482ce3d9132977ff00d6180268a849eaeff5",
+    "XuGap.ChartLocalTest": "c39479000ebc0da8b79a663543b572384b413714",
+    "XuGap.ChartPosition": "32854dfe2a9ed35ef356c0bd10ff1c2007ced1b6",
+    "XuGap.DualDerivative": "c76ddc048e244b6974c5c34317d271c6b2c24569",
+    "XuGap.PauliExterior": "777579a904dcc5c7ad419691f259da9e7ca87483",
+    "XuGap.PauliMetric": "8a2acd663333cbec4aa79b63a6015317f19a394a",
+    "XuGap.DensityLine": "ea9ff3548d27b1d3a5adec16ae84fcdff244c310",
+    "XuGap.HookContraction": "eb5c217882001562ab466189db866a85bd3d2dc7",
+    "XuGap.PauliOrientation": "3b719cc865703259ab8b5ba5f2724570e82beffe",
+    "XuGap.ThreeKernel": "e7e091dee7778a3bced02b260d6d8382f818d589",
+    "XuGap.CyclicPair": "f6cad497c8430f8025367ec9baf5d39257ae8fbe",
+    "XuGap.DensityDerivative": "4dc0e95632897c3b16d259c98a21f2cb550592b4",
+    "XuGap.PhysicalLower": "ef7cb7720b1963f597180adc2a32c2bbeea103ba",
+    "XuGap.TracePair": "a208c1b91a8411bdcc30f655eb7fa7adb4a54375",
+    "XuGap.AxialRaising": "2682c86848b855a5a33b493e36160716210e0390",
+    "XuGap.HookProjectPair": "5df7dd86872d97c161d2e81397308e380217f99c",
+    "XuGap.RawStress": "3a8dffde65130faa5526595f81d08f8ec97289cf",
+    "XuGap.StressSum": "c70ab837714361ea17f11bdc7e58515406134cdc",
+    "XuGap.StressEntry": "955d44797c8edee3a7534e165c5549e97456bd72",
+    "XuGap.PhysicalStress": "2681cbd74d8d285766f3e3aed61cfefdb9e615e2",
+    "XuGap.StressContraction": "f2b2c49cee9e036305e7ca90319cb48404c2fb1a"
   },
   "evidence": {
     "A3": [
