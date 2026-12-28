@@ -87,6 +87,8 @@ python3 -I -B -W error verify.py
 
 The first command checks the exact module set, names, imports and Git blobs. The second checks the six review inventories and includes mutations of the sign, threshold endpoint, count and restriction. The last builds all 250 prior and 84 new modules in a fresh temporary directory at trust zero, checking the expected 1,873 axiom reports. The 432 new reports are a subset of that total.
 
+The [fresh audit](FRESH_AUDIT.txt) passed with 334 modules, 1,873 reports and standard axioms only. All 13 verifier tests passed. The replay used the spectral sources and checker from `0d67578611882c53f3373ab4b7b8a5678f4cd989` and the `--project` option pointing to a separate prepared copy of the formal project. That copy used the same pinned toolchain and dependency manifest. Every line of the log was compared with the checked inventory. The separate scope review preceded completion of this replay.
+
 The fixed-stage conclusion controls an actual source-weighted event. It gives no bound on the trace prices or row normalization along the selected interacting sequence. It cannot exchange the cutoff and threshold limits. The analytic [physical window proof](../overlap_adjoint_20261205/overlap_window_physical_dec28.md) takes the spacing limit first with a common delayed prescription. In that order low can recover the full distribution. Its limit is not identified here with the exact kernel. The uniform physical estimates, construction of the interacting theory and unconditional gap remain open. No grading change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
