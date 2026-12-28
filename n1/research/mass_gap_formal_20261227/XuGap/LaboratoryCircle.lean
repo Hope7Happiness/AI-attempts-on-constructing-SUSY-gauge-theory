@@ -5,8 +5,9 @@ import XuGap.PhysicalGap
 # One scalar and two fixed dotted columns on a circle
 
 The chosen gradient, the energy power and the finite part precede all
-choices of ray. Only the complement of a spinor, the curl component
-and their rotation data can vary with the ray.
+choices of ray. The complementary spinor, curl component, frame,
+rotation and angular witnesses, and the even Wilson word with its
+own exponent may vary from ray to ray.
 -/
 noncomputable section
 open MeasureTheory Filter Topology Set
