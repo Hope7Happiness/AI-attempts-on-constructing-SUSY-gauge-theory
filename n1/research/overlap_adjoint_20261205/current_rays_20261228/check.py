@@ -27,9 +27,9 @@ def inputs():
         assert Path(name).name == name and name not in checked
         assert sha256((HERE/name).read_bytes()).hexdigest() == digest, name
         checked.add(name)
-    assert len(checked) == 49
+    assert len(checked) == 52
     runs = [row.split("\t") for row in read("runs.tsv")[1:]]
-    assert len(runs) == len({r[2] for r in runs}) == 20
+    assert len(runs) == len({r[2] for r in runs}) == 21
     assert {p for p in checked if p.endswith(".txt")} == {r[2] for r in runs}
     assert {p for p in checked if p.endswith(".py")} == {r[0] for r in runs} | {"check.py"}
     print(f"First pin, {len(checked)} file digests, {len(runs)} source/output assignments OK")
@@ -108,7 +108,12 @@ def test(runs):
                        "lost triangularity 40"]
     assert sum(int(row.split()[7]) for row in top[2:-2]) == 29416
     assert top[-2:] == ["total pivots 29416","PASS"]
-    print("order, Cartesian relations, sampling and Hamiltonian checks OK")
+    assert read("shears.txt") == [
+        "Cartan and square 7280 wrong curl factor failures 3640",
+        "color replacements 720 ungraded failures 125",
+        "orders 0..64 scalar 2144 one-form 4290",
+        "omitted cotangent term at order zero 0 of 2","PASS"]
+    print("order, Cartesian relations, sampling, Hamiltonian and shear checks OK")
 
 
 def replay(runs):
