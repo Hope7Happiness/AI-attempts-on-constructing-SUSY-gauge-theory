@@ -59,6 +59,10 @@ PDF blob **693327be07b624cd7c98344da10f6c6bab533fbb**.
   **b32307c546a36d3abd8fbba5aa6858bae6acee8d**.
 * [Cells (1)–(2)](overlap_equation_cells_dec27.md)
   **af4875a1a1c794cbd60fcc41e5de0e926ca04fb3**.
+* [Null Proposition 1](overlap_schedule_null_operators_dec26.md)
+  **bd745e458279910f444eaa5ad59139a968b680b9**.
+* [Packing §4](overlap_dimension_four_packing_dec27.md)
+  **b0c7ae6605ab2910323cfb94ea11509d58cb1a3a**.
 
 ## 1. Two original insertions beside the same retained fields
 
@@ -246,6 +250,17 @@ incident terms.
   $\lambda_N(U_*)\,\mathsf T_N(J_N,I)$ on the original
   central derivative. Apply these operations by
   linearity on the finite reference bases.
+
+In the weight-$9/2$ singleton the profile coordinate
+$f\mapsto O(v;\partial f)$ of Projection §1 acts
+**inside** the earlier family $F^-$ of Batches §1.
+It has weight $7/2+1$. On the level-$l$ profile norm
+one derivative costs $\rho_l^{-1}\le C M_{0,l}$ for the
+length $\rho_l$ of Products. Thus its bound in Products
+(6) has exponent $7/2-4+1+\epsilon=1/2+\epsilon$.
+This is distinct from a block derivative of Packing
+§4, which acts before multiplication. The derivative
+of a surviving singleton acts on the multiplied test.
 
 For a fixed batch, every surviving term has the gap
 of Application §3 to the remaining physical arguments.
