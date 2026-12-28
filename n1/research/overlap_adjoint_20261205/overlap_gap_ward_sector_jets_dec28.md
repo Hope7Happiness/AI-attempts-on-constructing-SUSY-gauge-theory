@@ -252,8 +252,9 @@ complement with all equation columns suppressed.
 
 [WardSectorJets.lean](WardSectorJets.lean) proves the degree
 criterion in (3), the restored band, and (5)–(6) for arbitrary
-index sets, under the explicit row, measurability of singletons
-and equivariance hypotheses. The analytic derivation of (4)
+index sets. Equations (5)–(6) use a probability measure,
+integrable singletons of mean zero, the row identities almost
+everywhere and the stated equivariance. The analytic derivation of (4)
 and the application to the original hierarchy above are written
 arguments. In the built Lean 4.19.0 environment from
 [the Xu package](../mass_gap_formal_20261227/lean-toolchain), run
