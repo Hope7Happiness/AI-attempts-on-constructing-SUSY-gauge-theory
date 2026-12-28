@@ -4,6 +4,21 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## A fixed-radius criterion on the matched fields
+
+The [physical profile theorem](PhysicalProfiles.lean#L35) uses the same chart, hooks, stress labels and vacuum root as the gradient theorem below. For each unit spatial direction the [circle condition](ProfileCircle.lean#L28) supplies one linear primitive, the centered scalar, the physical line frames and the matching identity. On each compact test away from the characteristic hyperplane it adds two bounds on the even fields.
+
+* The local term $B$ has a tested norm bounded by $K E^3s^{5/2}$ for each fixed $0<s\le1$ at sufficiently small energy.
+* For the actual separated term $M$, the [radial bound](FixedIntegral.lean#L18) is
+  $$
+  \|M(E,s,t)\|\le K E^3s^{5/2}\exp(-t)
+  $$
+  at each fixed $0<s\le1$ and $t>0$, for sufficiently small energy. The constant is common to all such pairs. The threshold can depend on both parameters.
+
+The [integral proof](FixedIntegral.lean#L22) takes the positive part of the excess over the target after dividing by $E^3$. At fixed $s$, the coarse estimate already in the line frame gives an integrable majorant independent of $E$. The integrated excess tends to zero, so it eventually costs at most $s^{5/2}$. The [matching argument](FixedMatch.lean#L29) gains the missing $E^{1/2}$ from the charge and [bounds the far endpoint](FixedEndpoint.lean#L22). The [reflection argument](ReverseSharp.lean#L63) gives the second orientation from the same data.
+
+These steps isolate the two sharper estimates on physical fields. The physical profile theorem still assumes both bounds.
+
 ## From gradients to both curls
 
 The [fixed-gradient theorem](GradientGap.lean#L46) derives the sharp annular bounds for the two current curls from estimates on the gradient remainders. For a unit spatial direction $w$, take one linear primitive $K$ on the whole orthogonal spin circle. For each admissible spinor and transfer test, the difference $D(E,s)$ between the rooted shell and the directional gradient must satisfy
