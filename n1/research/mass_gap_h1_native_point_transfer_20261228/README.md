@@ -4,6 +4,33 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Adjoint identities on the measured currents
+
+[CurrentMeasurementGap](CurrentMeasurementGap.lean) needs no dagger
+operation on the whole space of unsmeared fields. It retains
+`C.realTests`, the condition that the imaginary part of a real compact
+test acts by zero. The two versions accept Ward locality or its
+derivation from compact generator coverage.
+
+The [mixed identity](MixedPair.lean) supplies the two relations for
+`StressPair` directly. For the reality of a stress reading, work on
+the original common domain, separately for each real smear.
+[CurrentDomain](CurrentDomain.lean) transports adjoint pairings through
+the derivatives and graded descendants. The reversal sign in the
+mixed current cancels the conjugation of the imaginary stress
+coefficient. [StressDomain](StressDomain.lean) and
+[TensorDomain](TensorDomain.lean) compare the two matrix elements
+through the metric trace correction and both Cartesian changes of
+basis.
+
+[PairReading](PairReading.lean) restricts the pair to the countable
+family and verifies reality on compact tests.
+[PairedRoot](PairedRoot.lean) and [PairedFifth](PairedFifth.lean)
+use these two identities in the gradient argument.
+[CurrentCircles](CurrentCircles.lean) uses the zero auxiliary map
+only in closing the countable family. It makes no assertion that
+the zero map implements adjoints.
+
 ## The rotation chart from spin kinematics
 
 [SpinMeasurementGap](SpinMeasurementGap.lean) supplies the cap lift
