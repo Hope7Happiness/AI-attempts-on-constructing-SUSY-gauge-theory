@@ -108,6 +108,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_p_coercivity_20261228`](mass_gap_native_p_coercivity_20261228) | 7 | Actual magnetic P connection and smooth opposite-sector coercivity |  |
 | [`n1/research/mass_gap_native_p_smooth_floor_20261228`](mass_gap_native_p_smooth_floor_20261228) | 11 | Actual weighted magnetic color Hilbert space and smooth opposite coercivity |  |
 | [`n1/research/mass_gap_native_path_defect_20261228`](mass_gap_native_path_defect_20261228) | 6 | Actual lifted signed path and adjoint curvature-defect bounds |  |
+| [`n1/research/mass_gap_native_q_reality_color_torus_20261228`](mass_gap_native_q_reality_color_torus_20261228) | 10 | Actual occupied Q spin reality, color lift and periodic weight |  |
 | [`n1/research/mass_gap_native_reflected_dirac_band_path_grid_20261228`](mass_gap_native_reflected_dirac_band_path_grid_20261228) | 14 | Actual reflected Dirac, Band and complete path-grid transfer |  |
 | [`n1/research/mass_gap_native_reflected_p_sampling_20261228`](mass_gap_native_reflected_p_sampling_20261228) | 9 | Actual reflected native P sampling and constant reframe |  |
 | [`n1/research/mass_gap_native_sign_series_20261228`](mass_gap_native_sign_series_20261228) | 6 | Native magnetic finite weighted matrix sign-series identity |  |
