@@ -52,6 +52,15 @@
     "prints": 4,
     "sha256": "9dff7be76af536110e9c374d892d6594e9d387473a6c03cead9204d7335ae109"
   },
+  "D4Bridge.CharacterGap": {
+    "imports": [
+      "D4Bridge.DiagonalGap",
+      "D4Bridge.LineTensor"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/CharacterGap.lean",
+    "prints": 1,
+    "sha256": "ca1c1ff321b061f3e3e9dfd8f67d2b8c33e590efee6d09e795dfa131f0df630a"
+  },
   "D4Bridge.ChartBracket": {
     "imports": [
       "XuGap.MultipletChart",
@@ -60,6 +69,22 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ChartBracket.lean",
     "prints": 3,
     "sha256": "0f4143272a6631c787eda13d69a0d53b5f02f3ab01a8caf81e2408e16788eaf9"
+  },
+  "D4Bridge.ChartCoefficients": {
+    "imports": [
+      "XuGap.SpinPolynomial"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ChartCoefficients.lean",
+    "prints": 3,
+    "sha256": "3947b18f7062f0b519d547dbdf67ebdb7cfdc9fbcabe445783d5ea4b341ac5f2"
+  },
+  "D4Bridge.ChartDegree": {
+    "imports": [
+      "D4Bridge.ChartUnique"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ChartDegree.lean",
+    "prints": 3,
+    "sha256": "f7979d2f552d70a3dba9f78f5df67cc9f2a11d11b0167075287160c2d02a08a8"
   },
   "D4Bridge.ChartDensity": {
     "imports": [
@@ -107,6 +132,31 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ChartParity.lean",
     "prints": 3,
     "sha256": "cb55b0f97b0f827824336f6663007003812e15d70b701cf68008a1b413d7edc3"
+  },
+  "D4Bridge.ChartPole": {
+    "imports": [
+      "D4Bridge.SpinCharts"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ChartPole.lean",
+    "prints": 3,
+    "sha256": "18229d97d23408002968ac261c94945c177d2b6009fa5e7d0042ac17e4e850c0"
+  },
+  "D4Bridge.ChartQuartic": {
+    "imports": [
+      "D4Bridge.ChartDegree",
+      "XuGap.DottedQuartic"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ChartQuartic.lean",
+    "prints": 3,
+    "sha256": "b67774e6d11a3e7b20cd086c46864673a8ca1540e0e181561734e60d713b67bf"
+  },
+  "D4Bridge.ChartUnique": {
+    "imports": [
+      "D4Bridge.ChartCoefficients"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ChartUnique.lean",
+    "prints": 2,
+    "sha256": "a1a2b0f5b44739964a2345f40868371bdeabd7d6f0a8899147d63c513716f66e"
   },
   "D4Bridge.ChartWard": {
     "imports": [
@@ -654,6 +704,22 @@
     "prints": 4,
     "sha256": "555e3ee4226803e80d760648fd3b8eb7ab412cae9828d556f89ad62c5d3ec7c6"
   },
+  "D4Bridge.HighestLine": {
+    "imports": [
+      "D4Bridge.ChartPole"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/HighestLine.lean",
+    "prints": 6,
+    "sha256": "2079f276d71a3e40bfe72b9ee122b43d48ccd2b2636b89c521cb3dacce7d71b6"
+  },
+  "D4Bridge.HighestTensor": {
+    "imports": [
+      "D4Bridge.HighestLine"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/HighestTensor.lean",
+    "prints": 3,
+    "sha256": "f47bc2fd5b5ead3c9f8de32ea295e14a8100646084a32d64aefd81f23627fd8e"
+  },
   "D4Bridge.InputTable": {
     "imports": [
       "D4Bridge.RightTails",
@@ -723,6 +789,23 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/JointVacuum.lean",
     "prints": 2,
     "sha256": "4cded2ff9fb2aad886b234624d7db5a9d82f31884dae601b63752d88d95feacb"
+  },
+  "D4Bridge.LineCharacter": {
+    "imports": [
+      "D4Bridge.HighestTensor",
+      "D4Bridge.UniformOrbit"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/LineCharacter.lean",
+    "prints": 4,
+    "sha256": "ea2df86ef3c739be997c8c575e8e8b9d65187c69d9823c3e662359edb885edb4"
+  },
+  "D4Bridge.LineTensor": {
+    "imports": [
+      "D4Bridge.LineCharacter"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/LineTensor.lean",
+    "prints": 3,
+    "sha256": "9f87392ac4665726566e7f9d343be9893d91e56a6480d1f86b46dd18d42bbdd3"
   },
   "D4Bridge.LinearWindows": {
     "imports": [
@@ -1722,6 +1805,15 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SmoothGraph.lean",
     "prints": 6,
     "sha256": "e3d255586629f32ce2030005204ca232f7c66b1ce9268f9e9ecca6d6a2a2cf98"
+  },
+  "D4Bridge.SpinCharts": {
+    "imports": [
+      "D4Bridge.ScalarOrbit",
+      "D4Bridge.ChartQuartic"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SpinCharts.lean",
+    "prints": 7,
+    "sha256": "9800e3a614d41505cac27c418736fe3aff009d985b653ae5ba9fa414142c0ed2"
   },
   "D4Bridge.SpinContinuity": {
     "imports": [

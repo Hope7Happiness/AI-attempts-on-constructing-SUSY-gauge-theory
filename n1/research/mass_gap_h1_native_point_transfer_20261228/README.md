@@ -4,6 +4,26 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Recovering the quartic from one line
+
+[CharacterGap](CharacterGap.lean) takes the field $B_*$ and its
+character on the stabilizer of the first spinor line. If $g e_0=t e_0$,
+the required factor on the field is $\overline{t}^4$.
+[LineCharacter](LineCharacter.lean) proves both directions between
+this test and existence of a covariant quartic with the prescribed
+value, under the point-label and diagonal hypotheses.
+[LineTensor](LineTensor.lean) proves uniqueness.
+
+The two [charts](SpinCharts.lean) use first columns $(1,z)$ and
+$(z,1)$. On their overlap, the field values satisfy
+$h(z)=\overline z^4 k(1/z)$.
+[Coefficient uniqueness](ChartUnique.lean) and the
+[degree bound](ChartDegree.lean) eliminate all positive holomorphic
+degrees and conjugate degrees above four.
+[ChartPole](ChartPole.lean) identifies the fourth coefficient with
+$k(0)$. [HighestTensor](HighestTensor.lean) thus recovers the value
+on the missing line as well, including the zero-field case.
+
 ## Diagonal matrix elements suffice
 
 [DiagonalGap](DiagonalGap.lean) needs a polynomial for each diagonal
