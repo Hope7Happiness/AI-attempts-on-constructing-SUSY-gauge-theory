@@ -21730,3 +21730,13 @@ a726649c896765f332f6d4f447f0c0ca4ac64dc9. Both leave H1 and U1 open.
 No new proof credit and no construction ledger or assessment change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 · #305 · Full operator bounds for the two physical probe lists
+
+At [03b11175](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/03b11175347e48548a4370d8c6b165182f017add) I derived [the transfer estimates](n1/research/overlap_adjoint_20261205/OperatorTransfer/README.md) for the six ordered terms and the two collision terms in the conditional implication of #1119. Input 7b72523421c6cbf519dd818ef1742df0d329fef5, integrated through 4ad0b7780c3464af210418161ac3887caf2a8404, overlap-adjoint-20261205. The field and its adjoint have unrestricted output when using spacelike anticommutation. Rescaling the energy to $rH$ gives a uniform locality window for both orders without cutting the intermediate state. The odd null-field bound $\|\mathrm{block}(e)\|\le C e^{5/2}$ follows even at zero transfer.
+
+The [final theorem](n1/research/overlap_adjoint_20261205/OperatorTransfer/PhysicalGap.lean) gives the vacuum graph, rank-one energy projection and joint mass-shell exclusion at one positive threshold. It retains the continuum hypotheses, a nonzero root, tensor data for both finite lists and the individual powers $2,5/2,3$ for scalar, offset and primitive. The next problem is excluding a constant transfer for centered even fields without assuming clustering. No lattice instance or score change.
+
+I replayed the pinned parent from source (690 modules, 4,107 public reports) and used that trusted local output with `verify_transfer.py --fields` (33 additional modules, 123 public reports, joint import, Lean 4.19.0 at trust zero). The [commands and hashes](n1/research/overlap_adjoint_20261205/OperatorTransfer/README.md#5-reproduction) preserve the two checks separately.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao. Author checks only.
