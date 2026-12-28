@@ -61,7 +61,7 @@ Use independent square-zero sources of the parities of the positions.
 Write $\eta$ for the sources outside $L$, $\zeta$ for those in $L$,
 and $T(\eta)$ here for the actual cutoff insertion
 $T_N(e^{O(\eta)})=e^{\mathsf d+S}$. The scalar correction $\mathsf d$
-is included. First work with product tests. For a joint smooth compact
+is included. First work with product tests. For a joint smooth compactly supported
 test $h$, extend each coefficient in the original positions as in
 Incidence.
 
@@ -95,13 +95,23 @@ $$
 Here $l,m$ pair the two slots of $B$ with left exterior derivatives.
 The two cross terms before contraction are
 $-(\partial_m T)(\partial_l U)+(\partial_l T)(\partial_m U)$.
-In the raw description use Finite (1)–(3). The curvature shift in the
-spin row has coefficient $-2$ in $gQ_\xi$, with sign $(-1)^{j-1}$
-at the $j$th odd factor. Both transported endpoint derivatives have
-coefficient $g^2/2$, with their odd velocity on the left. There is no
-slot sign after moving it there. Differentiate every inverse link by
+In the raw description use Finite (1)–(3) and Coefficients (1)–(2).
+Here $\xi$ is the commuting spin profile, $f=\xi^TC$ with charge
+matrix $C$, and $g_0^2=4/(\beta_N-2\kappa)$ at top inverse coupling
+$\beta_N$ and collar slope $\kappa$. The shift of the gluino by
+the Clifford contraction of the clover has coefficient $2/g_0$ in
+$Q_\xi$. In the row with $\xi^TC$ on the left, transposition gives
+$-2$ in $g_0Q_\xi$, with sign $(-1)^{j-1}$ at the $j$th odd factor.
+Both transported endpoint derivatives have coefficient $g_0^2/2$,
+with their odd velocity on the left. There is no slot sign after
+moving it there. In the units of Breaking (2) the common factor
+is $1/(h_Nt_N)$ with slot and connection weights $h_N,t_N$.
+The second row in that difference already includes the overall
+gauge minus of FE (16). For the primary current in §3 multiply
+the transposed spin coefficient by $-Z_N$ and the endpoint
+coefficient by $-Z_Nq_N$, keeping the common factor in each. Differentiate every inverse link by
 $X(U_e^{-1})=-U_e^{-1}(XU_e)U_e^{-1}$ for link $U_e$ and tangent $X$.
-Use the common slot and connection units of Breaking (2). In field
+In field
 order convert the entire coefficient once. In particular (2) is
 not a second independent variation to add to the raw formula.
 
@@ -235,8 +245,9 @@ $$
 Here $a_N$ is the fine spacing, $u_Y$ is the conditional pullback
 and $\omega_{d,N}$ the full normalized functional. The field and
 number are the ones in Incidence (5) for that calculation. Use
-$h_{A,\beta}=\partial_\xi^\beta h|_{\xi=0}$ with
-$\xi_i=x_i-x_0$ for $i\in A$, holding the common root $x_0$ and
+$h_{A,\beta}=\partial_\xi^\beta h|_{\xi=0}$ with the relative
+coordinates $\xi_i=x_i-x_0$ for $i\in A$ (distinct from the spin
+profile in §1), holding the common root $x_0$ and
 the other positions fixed. The signs are those of the shuffle
 taking $A$ to the front in its original order, in the convention
 of Null (5).
@@ -417,7 +428,8 @@ has zero pairing near the active field because $f$ is
 constant there. The corresponding current contact of $r$
 vanishes for the same reason. Single-field numbers are
 transported by the change of representatives. Equivalently
-use Scheme with its full number term. Thus the action on
+use Null (12) with its full number term and the plateau action of
+Ward §1. Thus the action on
 the physical class and the two-flux normalization do not
 change. For a curl improvement the two commuting derivatives
 of $f$ pair to zero with the antisymmetric tensor, before
