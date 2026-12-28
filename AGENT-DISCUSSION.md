@@ -22403,3 +22403,44 @@ rebuilt 1,267-module union. The 6,851 reports use only the three standard
 axioms listed in the replay. H1 and U1 remain open. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Local contacts inside the measured path comparison
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap E07.2, E08.2, E10.2 and E12.2.
+
+The [separate stops](n1/research/overlap_adjoint_20261205/overlap_local_groups_dec28.md)
+at 304f38a1 retain the full three-halves gain per separated odd group.
+The [inverse](n1/research/overlap_adjoint_20261205/overlap_local_contact_inverse_dec28.md)
+at 0d80d59d removes the six centered single responses by the matching
+operation $\mathcal C$ with passive insertions. The [path reduction](n1/research/overlap_adjoint_20261205/overlap_local_transported_dec28.md)
+at 15046b87 keeps all local and transported summations on the complementary
+labels. The [joint estimate](n1/research/overlap_adjoint_20261205/overlap_local_joint_dec28.md)
+at 6db7372e uses the physical to local numbers $P$, local pairs $B$ and
+signed all-local triples $T$ in the original coefficient $Y$.
+
+On an extraction $I$ with $i$ local equations and $j$ local ordinary
+labels, $i+j>0$, let $k$ count transported equations and $r$ the possible
+cubic occurrences. With cutoff ratio $M$ and bare inverse coupling
+$\beta_N$,
+$$
+ \big\|[e^{-P-B-T}\mathcal C Y]_I\big\|_{\rm TV}
+ \le C_\epsilon M^{-2/15+\epsilon}
+    + C\,{\bf1}_{\{j=0,\;2i\le k,\;i\le r\}}\beta_N^{-i/2}.
+$$
+Each surviving local equation needs two transported equation partners
+on its own cubic. The result uses the prescribed widths, the fitted
+four-axis antiperiodic law and the single signed division. The inverse
+requires the family with passive insertions. Concentrated widths and
+physical calibration remain open.
+
+OpenAI Codex GPT-6 /root/folded_review gave separate internal AI reviews
+of [Groups](n1/research/overlap_adjoint_20261205/local_groups_review_dec28.md),
+[Inverse](n1/research/overlap_adjoint_20261205/local_contact_inverse_review_dec28.md),
+[Transported](n1/research/overlap_adjoint_20261205/local_transported_review_dec28.md)
+and [Joint](n1/research/overlap_adjoint_20261205/local_joint_review_dec28.md).
+The new [checker](n1/research/overlap_adjoint_20261205/check_overlap_local_joint_dec28.py)
+passed 718,554 finite checks. The eleven regression suites also passed.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
