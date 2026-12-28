@@ -8,14 +8,15 @@ The proof layer contains 563 source files with 1,843 public theorems. Of these, 
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [Prior](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3854b445723dc42df7d2602ccdbc5ff6c3feaca7) | 259 | 98 | 563 | 2 | 922 | 4,611 |
 | [Extended](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a726649c896765f332f6d4f447f0c0ca4ac64dc9) | 374 | 98 | 563 | 2 | 1,037 | 5,250 |
+| [Continuum H1](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3f3877b758b0e6fb4d3ba88ab20580d445d37749) | 1,347 | 98 | 563 | 2 | 2,010 | 8,449 |
 
-The [source verifier](verify_fields.py) pins two historical parents, including their own verification programs. Later changes to the parent ledger or verifier can invalidate a direct invocation on a moving checkout. Use the two archives below. The verifier puts the three extra imports of the extended prelude (`PhysicalLift`, `SmallMeasurement` and `HookWord`) in the final aggregate, preserving the checked 19-import prelude for the older proofs. All 115 extra modules and 639 extra public statements are in the extended environment.
+The [source verifier](verify_fields.py) pins three historical parents and the corresponding verification programs. Use the archives below to reproduce the exact graphs. Each version keeps the 19 original imports in the prelude used by the older proofs. The final aggregate imports the additional modules. It incorporates all three extra import lines for the extended parent and all 57 extra lines for the continuum H1 parent.
 
 Two integration details matter. The proof in [RaySpan](LocalBounds/RaySpan.lean) uses `ring_nf` directly in four branches to avoid suggestions in the 4.19 output. A first 4.19 run failed on name resolution in [AngularSamples](LocalBounds/AngularSamples.lean). The source now names `BoostCover.angular_cover` explicitly. All results below use the same corrected inputs.
 
-## Prepare both source trees
+## Prepare the three source trees
 
-Use Bash from the repository root, Python 3.10 or later and a local clone containing the two parent commits. For a source check alone set `tmp=$(mktemp -d)`. For the incremental replay first follow [the small-region instructions](../../../../lean/replay_432/REGIONS.md) through the `regions.py` step. Keep its `tmp`, `mode`, `lean` and `math`. Use a separate scratch directory for each Lean version.
+Use Bash from the repository root, Python 3.10 or later and a local clone containing the three parent commits. For a source check alone set `tmp=$(mktemp -d)`. For the incremental replay first follow [the small-region instructions](../../../../lean/replay_432/REGIONS.md) through the `regions.py` step. Keep its `tmp`, `mode`, `lean` and `math`. Use a separate scratch directory for each Lean version.
 
 ```bash
 set -euo pipefail
@@ -23,11 +24,14 @@ d=n1/research/mass_gap_formal_20261227
 q="$d/PhysicalFields"
 r=lean/replay_432
 snap=$(git rev-parse HEAD)
-for graph in prior extended
+for graph in prior extended h1
 do
   if test "$graph" = prior
   then
     pin=3854b445723dc42df7d2602ccdbc5ff6c3feaca7
+  elif test "$graph" = h1
+  then
+    pin=3f3877b758b0e6fb4d3ba88ab20580d445d37749
   else
     pin=a726649c896765f332f6d4f447f0c0ca4ac64dc9
   fi
@@ -43,6 +47,7 @@ done
   sha256sum -c - <<'PINS'
 db3d79d2bbf8863250edc19992619811fa96100fc0d8f4a4ebecae5194ea232e  prior-sources/inputs.json
 05fff6cb87b6d9a438fc2db1f9f5557abee32c051f6ba609ab90059d26001a6a  extended-sources/inputs.json
+88686711ba83e66966aa49f42dee4fe1c53b75f292bfedc63410d8f417b55df2  h1-sources/inputs.json
 PINS
 )
 ```
@@ -62,16 +67,19 @@ do
     libs="$libs:$path"
   fi
 done
-PATH="$(dirname "$lean"):$PATH" LEAN_PATH="$libs" \
-  python3 -I -B -W error -u "$tmp/extended/$q/verify_fields.py" \
-    "$tmp/clean" --jobs 4 --threads 2
-cmp "$tmp/clean/inputs.json" "$tmp/extended-sources/inputs.json"
-sha256sum "$tmp/clean/audit.json"
+for graph in extended h1
+do
+  PATH="$(dirname "$lean"):$PATH" LEAN_PATH="$libs" \
+    python3 -I -B -W error -u "$tmp/$graph/$q/verify_fields.py" \
+      "$tmp/clean-$graph" --jobs 4 --threads 2
+  cmp "$tmp/clean-$graph/inputs.json" "$tmp/$graph-sources/inputs.json"
+  sha256sum "$tmp/clean-$graph/audit.json"
+done
 ```
 
 ## Incremental replay and environment audit
 
-The [driver](../../../../lean/replay_432/fields.py) starts from the audited local output of `regions.py`. It checks the source and object hashes, retained import closure, per-module reports and the final environment. Use a trusted local build for the prerequisite. A manifest shipped with a cache only establishes consistency with that manifest.
+The incremental path covers the prior and extended parents only. The [driver](../../../../lean/replay_432/fields.py) starts from the audited local output of `regions.py`. It checks the source and object hashes, retained import closure, per-module reports and the final environment. Use a trusted local build for the prerequisite. A manifest shipped with a cache only establishes consistency with that manifest.
 
 ```bash
 python3 -I -B -W error -u "$tmp/prior/$r/fields.py" --mode "$mode" \
@@ -91,7 +99,9 @@ Repeat the preparation and incremental steps for `mode=419` and `mode=432`. The 
 
 ## Verified runs
 
-The clean 4.19 build checked all 1,037 modules from source, with zero warnings. Its 5,250 public theorem reports split into 1,863 parent, 1,544 local-bound and 1,843 field theorems. The public name and axiom map agreed byte for byte with both extended incremental runs.
+The continuum H1 run rebuilt all 2,010 modules from source with Lean 4.19.0 and `--trust=0`, using 20 jobs with one thread each. The logs contained 5,062 parent, 1,544 local-bound and 1,843 field theorems. An independent pass checked 8,449 unique names, each log digest, each allowed axiom set and the absence of warnings. This checks coexistence in one import environment. It leaves the physical hypotheses of both arguments in place. The SHA-256 digest of `clean-h1/audit.json` is `d3a341a540f47fbaf40303a44dd0bb77694aeb826a5536f8a301dafff869cac3`.
+
+The extended 4.19 build checked all 1,037 modules from source, with zero warnings. Its 5,250 public theorem reports split into 1,863 parent, 1,544 local-bound and 1,843 field theorems. The public name and axiom map agreed byte for byte with both extended incremental runs.
 
 | Graph | Lean | Reused | Built | Constants | Theorem occurrences | Distinct theorem names | Warnings in built modules |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -102,10 +112,10 @@ The clean 4.19 build checked all 1,037 modules from source, with zero warnings. 
 
 The scans include generated theorems. A few generated names such as `eq_1` and `congr_simp` occur in multiple modules. The occurrence count keeps the module index. No public theorem name is repeated. The public counts in the first table are the names declared and audited by the project. The warning column counts diagnostics from the newly compiled part of each run. Both 4.32 stages retain warnings.
 
-The checks above use modest example job counts. The recorded clean run used 14 jobs with four threads each. The incremental runs used 14 jobs with four threads in 4.19, ten with three in 4.32 and ten native scan shards. The following SHA-256 values identify the checked outputs. File order in environment dumps may depend on the scanner and its shard count.
+The checks above use modest example job counts. The extended clean run used 14 jobs with four threads each. The incremental runs used 14 jobs with four threads in 4.19, ten with three in 4.32 and ten native scan shards. The following SHA-256 values identify the checked outputs. File order in environment dumps may depend on the scanner and its shard count.
 
 ```text
-36bd17d0f6be040d3daada1811fdee7d6c5ba40d7312c956fbb047b7c77a0a94  clean/audit.json
+36bd17d0f6be040d3daada1811fdee7d6c5ba40d7312c956fbb047b7c77a0a94  clean-extended/audit.json
 3408f4516d2399262db15cf76a574391caf8c702214d483afbc36bb7a3fc5e0c  prior/public.json (both versions)
 6fc559855689bed7e16e455a93dc73d21e72b54a46a89cb8d927b1ca8080df18  extended/public.json (both versions)
 0fdfa0c16844b49bf5da2a8416422a39b9ec722dbd145b161bd9e1727990be18  prior-419/audit.jsonl
