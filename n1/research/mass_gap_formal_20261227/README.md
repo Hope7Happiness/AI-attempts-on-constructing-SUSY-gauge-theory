@@ -1578,8 +1578,11 @@ A1–G6 measure conditional deductions, with a ceiling of 92. H1 requires
 one composed Lean theorem from the stated continuum hypotheses for
 the entire physical vacuum sector. It is compulsory and carries zero
 points. U1 carries the last eight points as a single award. It requires
-a separately reviewed, end-to-end mathematical proof including the
-construction and every assumption in the application of H1. The
+a separate trust-zero checked unconditional Lean theorem of the pinned
+actual lattice-to-gap statement, and an independently reviewed proof of the construction and every
+assumption in the application of H1, with its elaborated signature and
+recursive premise inventory and checked theorem suppliers pinned.
+A Markdown-only dossier cannot earn U1. The
 construction has its own [ledger](../../milestones/README.md).
 
 The weights record proof obligations. They give no estimate of

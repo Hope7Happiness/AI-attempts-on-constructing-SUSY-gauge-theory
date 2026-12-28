@@ -27,8 +27,8 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def run(*cmd, env=None):
-    proc = subprocess.run(cmd, cwd=HERE, env=env, capture_output=True, text=True, timeout=360)
+def run(*cmd, env=None, input=None):
+    proc = subprocess.run(cmd, cwd=HERE, env=env, input=input, capture_output=True, text=True, timeout=360)
     if proc.returncode or proc.stderr.strip():
         raise RuntimeError(f"{cmd} exited {proc.returncode}\n{proc.stdout}\n{proc.stderr}")
     return proc.stdout.strip()
@@ -41,6 +41,10 @@ def blob(path, expected):
 VERSION = "2.0"
 TARGET = "Unconditional mass gap for constructed four-dimensional untwisted N=1 SU(2) SYM, Xu (1.3) and invariant mass"
 RUBRIC_BLOB = "a36c5c6a2a384aa23063c272dc9dca9d57bed253"
+U1_TARGET = "XuGap.ActualLatticeMassGapStatement"
+U1_TARGET_MODULE = "XuGap.ActualLatticeMassGapStatement"
+LEAN_NAME = re.compile(r"[A-Za-z_][A-Za-z0-9_\']*(?:\.[A-Za-z_][A-Za-z0-9_\']*)+")
+PREMISE_ID = re.compile(r"[A-Za-z0-9_.-]+")
 OBLIGATIONS = (
     "construction", "limits", "sector", "fields", "susy", "multiplet",
     "chiral", "estimates", "spectrum",
@@ -106,25 +110,48 @@ def exact_review(review, gate, expected):
     require(sorted(found) == sorted(expected), f"inconsistent {gate} review")
 
 
-def completion_review(data):
-    """Bind the final mathematical assessment to the exact application of H1."""
+def completion_review(data, checked):
+    """Bind the reviewed unconditional Lean theorem and its physical application of H1."""
     entry = data["completion"]
     if entry is None:
         return None
-    require(isinstance(entry, dict) and set(entry) == {"review", "theorem", "proofs"},
+    require(isinstance(entry, dict) and set(entry) == {"review", "h1_theorem", "theorem", "target", "signature", "premises", "proofs"},
             "missing U1 dossier")
     review = data["reviews"][entry["review"]]
     require(all(review["blob"] != data["reviews"][record[0]]["blob"]
                 for record in data["evidence"].values()), "U1 needs a separate review")
-    require(entry["theorem"] == data["evidence"]["H1"][1], "different H1 theorem")
+    require(entry["h1_theorem"] == data["evidence"]["H1"][1], "different H1 theorem")
+    theorem = entry["theorem"]
+    require(isinstance(theorem, str) and theorem != entry["h1_theorem"],
+            "U1 needs a distinct unconditional theorem")
+    require(theorem in checked, "U1 theorem unchecked")
+    require(entry["target"] == U1_TARGET, "U1 target mismatch")
+    require(U1_TARGET_MODULE in data["modules"], "missing U1 target module")
+    require(all(theorem not in record[1:] for record in data["evidence"].values()),
+            "U1 theorem already credited")
     revision = proof_revision(data, review, "U1")
-    expected = ["U1 decision ACCEPT", f"U1 input {revision}", f"U1 theorem {entry['theorem']}"]
+    expected = ["U1 decision ACCEPT", f"U1 input {revision}",
+                f"U1 H1 {entry['h1_theorem']}", f"U1 theorem {theorem}",
+                f"U1 target {U1_TARGET} {data['modules'][U1_TARGET_MODULE]}"]
     locations = set()
     proofs = entry["proofs"]
     require(set(proofs) == set(OBLIGATIONS), "incomplete U1 obligations")
-    for name in OBLIGATIONS:
-        item = proofs[name]
-        require(set(item) == {"file", "blob", "heading"}, f"{name} proof fields")
+    # Each inventoried premise has its own pinned row and explicit checked
+    # supplier names. Review establishes the inventory is semantically complete.
+    premises = entry["premises"]
+    require(isinstance(premises, dict) and premises and all(
+        isinstance(k, str) and PREMISE_ID.fullmatch(k) for k in premises), "missing U1 premise rows")
+    sections = {"signature": entry["signature"], **proofs,
+                **{"premise:" + key: item for key, item in premises.items()}}
+    for name, item in sections.items():
+        fields = {"file", "blob", "heading"} | ({"suppliers"} if name != "signature" else set())
+        require(isinstance(item, dict) and set(item) == fields, f"{name} proof fields")
+        if name != "signature":
+            suppliers = item["suppliers"]
+            require(isinstance(suppliers, list) and suppliers and all(
+                isinstance(s, str) and s in checked and s != theorem and s != U1_TARGET
+                for s in suppliers) and len(set(suppliers)) == len(suppliers), f"{name} unchecked or missing suppliers")
+            expected.extend(f"U1 supplier {name} {s}" for s in suppliers)
         page = reviewed_file(item["file"], item["blob"])
         require(item["blob"] != review["blob"] and page.suffix == ".md", f"{name} proof")
         rel = page.relative_to(HERE.parents[2])
@@ -172,8 +199,28 @@ def audit(text, code, tag):
         names.add(name)
     prefix = tag.split(".")[0] + "."
     public = {prefix + name for name in DECL.findall(code)}
+    if tag == U1_TARGET_MODULE:
+        # Audit the pinned target definition as well, but do not treat it as a theorem supplier.
+        public.add(U1_TARGET)
     require(public == names and names, f"{tag} audit mismatch {public ^ names}")
     return names
+
+
+def check_unconditional_type(data, owners, env):
+    """Use Lean itself against the pinned target, before the replay overlay is removed."""
+    entry = data["completion"]
+    if entry is None:
+        return False
+    name = entry["theorem"]
+    require(entry["target"] == U1_TARGET and U1_TARGET_MODULE in data["modules"], "missing U1 target module")
+    require(isinstance(name, str) and LEAN_NAME.fullmatch(name) and name in owners,
+            "U1 theorem not replayed")
+    module = owners[name]
+    require(LEAN_NAME.fullmatch(module) and module in data["modules"], "U1 theorem module")
+    imports = "\n".join("import " + tag for tag in sorted({U1_TARGET_MODULE, module}))
+    code = imports + f"\nexample : Prop := {U1_TARGET}\nexample : {U1_TARGET} := {name}\n"
+    require(not run("lean", "-j2", "--trust=0", "--stdin", env=env, input=code), "U1 typed target diagnostics")
+    return True
 
 
 def replay(data):
@@ -181,6 +228,7 @@ def replay(data):
     expected = {tag for tag in data["modules"] if tag.startswith("XuGap.")}
     require(expected == {"XuGap." + f.stem for f in (HERE / "XuGap").glob("*.lean")}, "module list")
     checked = set()
+    owners = {}
     with tempfile.TemporaryDirectory(prefix="xu-check-") as scratch:
         out = Path(scratch)
         paths = run("lake", "env", "printenv", "LEAN_PATH").split(os.pathsep)
@@ -199,17 +247,21 @@ def replay(data):
             obj.parent.mkdir(exist_ok=True, parents=True)
             log = run("lean", "-j2", "--trust=0", "-R", str(root), "-o", str(obj), str(src), env=env)
             names = audit(log, code, tag)
+            if tag == U1_TARGET_MODULE:
+                names.remove(U1_TARGET)
             require(not names.intersection(checked), f"duplicate {tag}")
             checked.update(names)
+            owners.update({name: tag for name in names})
             print(f"{tag}  {len(names)} checked", flush=True)
         umbrella = (HERE / "XuGap.lean").read_text().splitlines()
         require(umbrella and all(line.startswith("import ") and line[7:] in expected for line in umbrella),
                 "unexpected umbrella content")
         require(not run("lean", "-j2", "--trust=0", "XuGap.lean", env=env), "umbrella warnings")
-    return checked
+        u1_typed = check_unconditional_type(data, owners, env)
+    return checked, u1_typed
 
 
-def score(rows, data, checked):
+def score(rows, data, checked, u1_typed=False):
     validate_gates(rows, data)
     tags = set()
     for gate, record in data["evidence"].items():
@@ -227,7 +279,8 @@ def score(rows, data, checked):
                     for gate, record in data["evidence"].items() if gate != "H1"), "H1 scope review")
         revision = proof_revision(data, h, "H1")
         exact_review(h, "H1", [f"H1 input {revision}", f"H1 ACCEPT {name}"])
-    if completion_review(data) is not None:
+    if completion_review(data, checked) is not None:
+        require(u1_typed, "U1 theorem target not checked")
         earned.add("U1")
     return sum(int(r["weight"]) for r in rows if r["id"] in earned)
 
@@ -245,7 +298,7 @@ def report(rows, data, total):
         f"Conditional composition H1 {composed}.",
         "",
         "Only a complete proof for the constructed theory can earn 100. H1 is required and carries zero points. "
-        "The last eight points require a separately reviewed discharge of every physical input.",
+        "The last eight points require a distinct trust-zero theorem of the pinned unconditional target and a separately reviewed discharge of every physical input.",
         "See the [completion standard](COMPLETION.md), [scope](README.md) and [proof pins](evidence.json).",
         "",
         "| Gate | Points | Source | Decision | Required proof |",
@@ -263,8 +316,8 @@ def report(rows, data, total):
 if __name__ == "__main__":
     require(sys.argv[1:] in ([], ["--render"]), "usage: verify.py [--render]")
     rows, data = read_inputs()
-    checked = replay(data)
-    total = score(rows, data, checked)
+    checked, u1_typed = replay(data)
+    total = score(rows, data, checked, u1_typed)
     page = report(rows, data, total)
     dst = HERE / "SCORE.md"
     if sys.argv[1:]:
