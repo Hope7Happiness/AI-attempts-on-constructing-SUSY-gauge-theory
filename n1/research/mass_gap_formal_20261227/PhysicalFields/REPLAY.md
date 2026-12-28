@@ -1,13 +1,13 @@
-# Reproducing the compact measurement quotient
+# Reproducing the sampled current reduction
 
-[Statement](README.md) · [Observable quotient](QUOTIENT.md) · [Sample conditions](SAMPLES.md) · [Trace and quantifiers](MEASUREMENT.md) · [Field sources](Sources.sha256) · [Earlier bounds](../LocalBounds/ProofSources.sha256)
+[Statement](README.md) · [Currents](CURRENTS.md) · [Observable quotient](QUOTIENT.md) · [Sample conditions](SAMPLES.md) · [Trace and quantifiers](MEASUREMENT.md) · [Field sources](Sources.sha256) · [Earlier bounds](../LocalBounds/ProofSources.sha256)
 
-The proof layer contains 387 source files with 1,196 public theorems. Of these, 216 files and 700 theorems were present in the [tensor reduction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7b72523421c6cbf519dd818ef1742df0d329fef5/n1/research/mass_gap_formal_20261227/PhysicalFields/REPLAY.md). The angular reduction added 88 files and 268 theorems. The subsequent compact measurements and stress argument add 45 files and 134 theorems. The weak charge and parity-sample reduction adds 16 files and 36 theorems. The field action and quotient add 22 files and 58 theorems. The following counts include the pinned inputs.
+The proof layer contains 398 source files with 1,230 public theorems. Of these, 216 files and 700 theorems were present in the [tensor reduction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7b72523421c6cbf519dd818ef1742df0d329fef5/n1/research/mass_gap_formal_20261227/PhysicalFields/REPLAY.md). The angular reduction added 88 files and 268 theorems. The subsequent compact measurements and stress argument add 45 files and 134 theorems. The weak charge and parity-sample reduction adds 16 files and 36 theorems. The field action and quotient add 22 files and 58 theorems. The construction of the currents adds 11 files and 34 theorems. The following counts include the pinned inputs.
 
 | Graph | Parent modules | Earlier local bounds | Field sources | Import lists | Total modules | Public theorems |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Prior](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3854b445723dc42df7d2602ccdbc5ff6c3feaca7) | 259 | 98 | 387 | 2 | 746 | 3,964 |
-| [Extended](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a726649c896765f332f6d4f447f0c0ca4ac64dc9) | 374 | 98 | 387 | 2 | 861 | 4,603 |
+| [Prior](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3854b445723dc42df7d2602ccdbc5ff6c3feaca7) | 259 | 98 | 398 | 2 | 757 | 3,998 |
+| [Extended](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a726649c896765f332f6d4f447f0c0ca4ac64dc9) | 374 | 98 | 398 | 2 | 872 | 4,637 |
 
 The [source verifier](verify_fields.py) pins two historical parents, including their own verification programs. Later changes to the parent ledger or verifier can invalidate a direct invocation on a moving checkout. Use the two archives below. The verifier puts the three extra imports of the extended prelude (`PhysicalLift`, `SmallMeasurement` and `HookWord`) in the final aggregate, preserving the checked 19-import prelude for the older proofs. All 115 extra modules and 639 extra public statements are in the extended environment.
 
@@ -41,8 +41,8 @@ done
 (
   cd "$tmp"
   sha256sum -c - <<'PINS'
-6bb4cd49f44a41501d4a2b9eebbfffaf60a2362abd9e240aae450f36a6cd3c70  prior-sources/inputs.json
-169a481c93ba7885b9b5ce7ac16bf2f17b3fd58535457eae61642926442a5ac3  extended-sources/inputs.json
+3c29cced3b87d332078de829974a7cfb2ad8eaadc9e09902876fd1d1d6fc42bc  prior-sources/inputs.json
+abde1c454ad55c5cabcebcd0f88540eec8752003b1e84c42a48cfa8ea74a3ce3  extended-sources/inputs.json
 PINS
 )
 ```
@@ -91,27 +91,27 @@ Repeat the preparation and incremental steps for `mode=419` and `mode=432`. The 
 
 ## Verified runs
 
-The clean 4.19 build checked all 861 modules from source, with zero warnings. Its 4,603 public theorem reports split into 1,863 parent, 1,544 local-bound and 1,196 field theorems. The public name and axiom map agreed byte for byte with both extended incremental runs.
+The clean 4.19 build checked all 872 modules from source, with zero warnings. Its 4,637 public theorem reports split into 1,863 parent, 1,544 local-bound and 1,230 field theorems. The public name and axiom map agreed byte for byte with both extended incremental runs.
 
 | Graph | Lean | Reused | Built | Constants | Theorem occurrences | Distinct theorem names | Warnings in built modules |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Prior | 4.19 | 358 | 388 | 14,695 | 9,750 | 9,743 | 0 |
-| Prior | 4.32 | 358 | 388 | 15,496 | 10,310 | 10,291 | 603 |
-| Extended | 4.19 | 745 | 116 | 16,672 | 11,120 | 11,109 | 0 |
-| Extended | 4.32 | 745 | 116 | 17,587 | 11,740 | 11,716 | 88 |
+| Prior | 4.19 | 358 | 399 | 14,768 | 9,813 | 9,806 | 0 |
+| Prior | 4.32 | 358 | 399 | 15,566 | 10,370 | 10,351 | 612 |
+| Extended | 4.19 | 756 | 116 | 16,745 | 11,183 | 11,172 | 0 |
+| Extended | 4.32 | 756 | 116 | 17,657 | 11,800 | 11,776 | 88 |
 
 The scans include generated theorems. A few generated names such as `eq_1` and `congr_simp` occur in multiple modules. The occurrence count keeps the module index. No public theorem name is repeated. The public counts in the first table are the names declared and audited by the project. The warning column counts diagnostics from the newly compiled part of each run. Both 4.32 stages retain warnings.
 
 The checks above use modest example job counts. The recorded clean run used 14 jobs with four threads each. The incremental runs used 14 jobs with four threads in 4.19, ten with three in 4.32 and ten native scan shards. The following SHA-256 values identify the checked outputs. File order in environment dumps may depend on the scanner and its shard count.
 
 ```text
-41318287c9e5d7df5ed6cf0e3de9c7df4d4c64b2568d2bcfc7495f5dde2f1a66  clean/audit.json
-89a629257b63adef294b29a510e697b8b066d5db4943f460c4d0be2e79f5b7cb  prior/public.json (both versions)
-b960b932230e335723ef398262406f0b6fa099cd341cf46893af10a25e5f2f30  extended/public.json (both versions)
-06cce83ca25576bc4583fc62161b8352abcb7d0138baedf45783bdbaa758b13b  prior-419/audit.jsonl
-04253df0b435a153186477b2d310d3de6e8990e614738bba1ff085a3436cb146  prior-432/audit.jsonl
-e9fc60ee4ceab4bdd7dc4a8a56f06a3c2fa69e04d1d4fbbb1d0c6daaaa0a20cb  extended-419/audit.jsonl
-6cf2a904ed325f3845f82c58c1531b400ecf706dfbd48c4c6fdd560507f1c2b2  extended-432/audit.jsonl
+14f14c9bcebfc228d2dc57b0a6f7f63ee2a3b6843657052c393fa198bd657a6d  clean/audit.json
+8645813928c60b18569424eaa5949f6371b3bfbad36c875cb437615e0555e846  prior/public.json (both versions)
+4816d37d1e9dca6bc64dcf5b68fee87b6c9563307be16366a3e8422bddda3b7f  extended/public.json (both versions)
+926110c72e7179a80a29f9ee840b561ff1d4ecf1243b2450d3fde7c9188ff71e  prior-419/audit.jsonl
+3f43ae9ac9efb2f6209dfd2bbe5f99c21f5696b770845342bfdfa4217a3e4820  prior-432/audit.jsonl
+bb23bf6ead836742dcd2f9d10570c10f5a034dff5ba60f1acb14255dfc1cd961  extended-419/audit.jsonl
+b10151881ad6fb568ffc4d8e9db2984fb20d5c85a9715a12abb05839d6c54b14  extended-432/audit.jsonl
 ```
 
 These runs check the Lean implications and their allowed axioms. Verifying the interpretation of the physical inputs requires a separate mathematical review.

@@ -1,12 +1,12 @@
-# A conditional spectral gap from compact measurements of a covariant multiplet
+# A conditional spectral gap from sampled currents of a covariant multiplet
 
-[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [Local bounds](../LocalBounds/README.md) · [Observable quotient](QUOTIENT.md) · [Parity samples](SAMPLES.md) · [Stress, readout and hypotheses](MEASUREMENT.md) · [Reproduction](REPLAY.md)
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [Local bounds](../LocalBounds/README.md) · [Sampled currents](CURRENTS.md) · [Observable quotient](QUOTIENT.md) · [Parity samples](SAMPLES.md) · [Stress, readout and hypotheses](MEASUREMENT.md) · [Reproduction](REPLAY.md)
 
 Shaoyang Guo operated GPT-6.3 Astra for this AI-assisted development and verification on 28 December 2026 (UTC+8). The mathematical reference is Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), especially §§3, 6–7 and Appendices C–E. This is a conditional result for a common vacuum sector. It leaves open both H1 and U1 of the [completion standard](../COMPLETION.md).
 
 ## What the theorem says
 
-Read [`XuGap.Compose.gap_from_covariant_generators`](LocalBounds/GeneratorGap.lean#L24) for the direct statement with expansion data on all orthogonal frames and parity samples covering the generators. The [finite version](LocalBounds/ObservableGap.lean#L27) drops coverage, retains compact variations and rotations and needs only a finite set of frames. The [quotient argument](QUOTIENT.md) explains how the original measurements are recovered, including when compact tests fail to distinguish field vectors. Both give a single $d>0$ such that
+Read [`XuGap.Compose.gap_from_sampled_currents`](LocalBounds/SampledGap.lean#L23) for the direct statement with expansion data on all orthogonal frames and parity samples covering the generators. The [finite version](LocalBounds/CurrentGap.lean#L24) drops coverage, retains compact variations and rotations and needs only a finite set of frames. The [quotient argument](QUOTIENT.md) explains how the original measurements are recovered, including when compact tests fail to distinguish field vectors. Both give a single $d>0$ such that
 
 * every reconstructed tensor component `D1.values` at cut $2d$ vanishes,
 * $HP(d)=0$ and the range of $P(d)$ is the span of the vacuum, and
@@ -17,7 +17,7 @@ The measure belongs to the given translation action. The proof gives no numerica
 ## What still has to be supplied
 
 1. The sector, translations, generators, point family with the specified regular extension, charges, locality, cyclicity and a common strongly continuous spin action. Supply the physical dotted-charge and translation laws. The finite version uses variation and rotation identities on compact tests.
-2. A label realizing the compact test action of each parity component, plus scalar and unit samples. Supply the measured mixed block and axial current, and the ordinary stress Ward identity as a [weak limit on vacuum words](SAMPLES.md). The construction derives the readout, its distributional differentiation and the divergence law.
+2. A label realizing the compact test action of each parity component, plus scalar and unit samples. Supply the ordinary stress Ward identity as a [weak limit on vacuum words](LocalBounds/CurrentWard.lean#L38). The construction derives the current labels, both measurement identities, the readout, its distributional differentiation and the divergence law.
 3. A linear spin group action on the field vectors with [compact covariance](LocalBounds/SlotSmear.lean#L30), the transformation laws of the scalar, vector current and a single quartic tensor realizing the primitive, $\xi\ne0$ and the vacuum value $v$ with $v^2=\xi$.
 4. One collision system with a common finite part, cut maps and outputs across the requested frames. The [tensor expansion](LocalBounds/TensorExpansion.lean#L44) includes the positive-cut reading of the inward $M(t)$ and identification of the point terms and high-spin tensors. [The requests](LocalBounds/MeasuredRequests.lean) specify the dependence on each frame.
 
