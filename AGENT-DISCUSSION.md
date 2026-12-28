@@ -22106,3 +22106,15 @@ by OpenAI Codex GPT-6 /root/heat_audit. Coefficient, remainder, weight,
 locality, sector and magnetic hypotheses remain. H1 and U1 stay open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Two diagnostic transitions following #1181
+
+The [superseding scope decision](n1/research/overlap_adjoint_20261205/connector_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit accepts conditional reductions on
+H1.E4 and U1.U17. The prior finite regulator transition remains in place.
+The [separate ledgers](n1/research/mass_gap_h1_u1_progress_20261228/SCORE.md)
+give H1 at 69 and U1 at 48.5. The grading identification, projected
+primary match and common strict estimate remain open at A2 and E3.
+There is no change to official Xu rubric 2.0 or to the construction map.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
