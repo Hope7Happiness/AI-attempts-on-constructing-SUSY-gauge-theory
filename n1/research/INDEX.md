@@ -65,6 +65,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_raw_restore_group_neutrality_dec29`](mass_gap_d01_raw_restore_group_neutrality_dec29) | 4 | Local raw predictor rank transfer and restored group neutrality |  |
 | [`n1/research/mass_gap_d01_strong_noise_topology_dec29`](mass_gap_d01_strong_noise_topology_dec29) | 5 | Actual auxiliary strong noise and deterministic topology thresholds |  |
 | [`n1/research/mass_gap_d01_ultrasoft_inverse_observer_scope_dec29`](mass_gap_d01_ultrasoft_inverse_observer_scope_dec29) | 11 | Original ultrasoft row and adaptive observer scope |  |
+| [`n1/research/mass_gap_d01_unbalanced_and_single_filtered_tv_dec29`](mass_gap_d01_unbalanced_and_single_filtered_tv_dec29) | 4 | Actual unbalanced occupancy dilation and single-filter whole-word TV |  |
 | [`n1/research/mass_gap_d01_weak_noise_amplification_transgression_dec29`](mass_gap_d01_weak_noise_amplification_transgression_dec29) | 5 | Fixed-stiffness weak noise amplification and compatible local charge transgression |  |
 | [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 1303 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228`](mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228) | 12 | Actual C1 original graph Baire and adjoint row completion |  |
@@ -257,6 +258,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_spatial_frame_vacuum_scalar_centered_P_20261228`](overlap_e10_spatial_frame_vacuum_scalar_centered_P_20261228) | 6 | Actual spatial-frame vacuum scalar contacts and scalar-centered shifted joint P(s) |  |
 | [`n1/research/overlap_e10_square_budget_private_stretch_dec29`](overlap_e10_square_budget_private_stretch_dec29) | 4 | Actual private-stretch direct Eq square-budget contacts |  |
 | [`n1/research/overlap_e10_square_budget_same_root_short_connector_dec29`](overlap_e10_square_budget_same_root_short_connector_dec29) | 4 | Original square-budget direct Eq contact on same or genuinely short connected roots |  |
+| [`n1/research/overlap_e10_square_budget_W_only_root_dec29`](overlap_e10_square_budget_W_only_root_dec29) | 4 | Actual fixed-W common-root contacts at all widths |  |
 | [`n1/research/overlap_e10_unmasked_cubic_hits_20261228`](overlap_e10_unmasked_cubic_hits_20261228) | 3 | Original unmasked cubic: two narrow multiple-hit slices |  |
 | [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |
 | [`n1/research/overlap_np_actual_E_mirror_cubic_quartic_components_20261228`](overlap_np_actual_E_mirror_cubic_quartic_components_20261228) | 22 | Actual E-mirror cubic and quartic structural components |  |
