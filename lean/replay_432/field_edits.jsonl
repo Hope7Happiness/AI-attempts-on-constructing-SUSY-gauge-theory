@@ -61,3 +61,7 @@
 ["LocalBounds.EuclideanJet", 43, "    change fderiv ℝ (fun y => c • f.val y) x v = _\n", "    change fderiv ℝ (c • f.val) x v = _\n"]
 ["LocalBounds.EuclideanJet", 54, "  change fderiv ℝ (fun y => f.val y * g.val y) x v =\n", "  change fderiv ℝ (f.val * g.val) x v =\n"]
 ["LocalBounds.EuclideanSeries", 31, "      simpa using (Complex.continuous_ofReal.tendsto 0).comp eu_radius_limit\n", "      simpa [Function.comp_def] using (Complex.continuous_ofReal.tendsto 0).comp eu_radius_limit\n"]
+["LocalBounds.EntireFields", 29, "  simpa only [map_add] using (a l).add (b l)\n", "  simpa only [map_add] using! (a l).add (b l)\n"]
+["LocalBounds.EntireFields", 34, "  simpa only [map_smul,smul_eq_mul] using a.mul (b l)\n", "  simpa only [map_smul,smul_eq_mul] using! a.mul (b l)\n"]
+["LocalBounds.EntireFields", 56, "    · simpa using ((continuous_const.mul Complex.continuous_ofReal).tendsto\n", "    · simpa using! ((continuous_const.mul Complex.continuous_ofReal).tendsto\n"]
+["LocalBounds.EntireFields", 78, "    simpa only [map_sub] using (h l).sub (k l)\n", "    simpa only [map_sub] using! (h l).sub (k l)\n"]

@@ -1,13 +1,13 @@
-# Reproducing the Euclidean shell construction
+# Reproducing the compact rotation argument
 
-[Statement](README.md) · [Euclidean tests](EUCLIDEAN.md) · [Shell measurements](SHELL.md) · [Scalar relation](RELATION.md) · [Dotted spin](MODES.md) · [Energy bands](WINDOWS.md) · [Reference measurements](REFERENCE.md) · [Physical rays](LABORATORY.md) · [Currents](CURRENTS.md) · [Observable quotient](QUOTIENT.md) · [Sample conditions](SAMPLES.md) · [Trace and quantifiers](MEASUREMENT.md) · [Field sources](Sources.sha256) · [Earlier bounds](../LocalBounds/ProofSources.sha256)
+[Statement](README.md) · [Compact rotations](CIRCULAR.md) · [Euclidean tests](EUCLIDEAN.md) · [Shell measurements](SHELL.md) · [Scalar relation](RELATION.md) · [Dotted spin](MODES.md) · [Energy bands](WINDOWS.md) · [Reference measurements](REFERENCE.md) · [Physical rays](LABORATORY.md) · [Currents](CURRENTS.md) · [Observable quotient](QUOTIENT.md) · [Sample conditions](SAMPLES.md) · [Trace and quantifiers](MEASUREMENT.md) · [Field sources](Sources.sha256) · [Earlier bounds](../LocalBounds/ProofSources.sha256)
 
-The proof layer contains 510 source files with 1,657 public theorems. Of these, 216 files and 700 theorems were present in the [tensor reduction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7b72523421c6cbf519dd818ef1742df0d329fef5/n1/research/mass_gap_formal_20261227/PhysicalFields/REPLAY.md). The angular reduction added 88 files and 268 theorems. The subsequent compact measurements and stress argument add 45 files and 134 theorems. The physical ray argument adds 23 files and 55 theorems. The matrix-element reduction adds 8 files and 23 theorems. The reference-frame reduction adds 17 files and 75 theorems. The energy-band reduction adds 10 files and 28 theorems. The dotted spin reduction adds 10 files and 57 theorems. The weak charge and parity-sample reduction adds 16 files and 36 theorems. The field action and quotient add 22 files and 58 theorems. The construction of the currents adds 11 files and 34 theorems. The scalar relation argument adds 17 files and 75 theorems. The two-insertion shell argument adds 9 files and 28 theorems. The Euclidean shell argument adds 18 files and 86 theorems. The following counts include the pinned inputs.
+The proof layer contains 519 source files with 1,692 public theorems. Of these, 216 files and 700 theorems were present in the [tensor reduction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7b72523421c6cbf519dd818ef1742df0d329fef5/n1/research/mass_gap_formal_20261227/PhysicalFields/REPLAY.md). The angular reduction added 88 files and 268 theorems. The subsequent compact measurements and stress argument add 45 files and 134 theorems. The physical ray argument adds 23 files and 55 theorems. The matrix-element reduction adds 8 files and 23 theorems. The reference-frame reduction adds 17 files and 75 theorems. The energy-band reduction adds 10 files and 28 theorems. The dotted spin reduction adds 10 files and 57 theorems. The weak charge and parity-sample reduction adds 16 files and 36 theorems. The field action and quotient add 22 files and 58 theorems. The construction of the currents adds 11 files and 34 theorems. The scalar relation argument adds 17 files and 75 theorems. The two-insertion shell argument adds 9 files and 28 theorems. The Euclidean shell argument adds 18 files and 86 theorems. The compact stabilizer argument adds 9 files and 35 theorems. The following counts include the pinned inputs.
 
 | Graph | Parent modules | Earlier local bounds | Field sources | Import lists | Total modules | Public theorems |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Prior](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3854b445723dc42df7d2602ccdbc5ff6c3feaca7) | 259 | 98 | 510 | 2 | 869 | 4,425 |
-| [Extended](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a726649c896765f332f6d4f447f0c0ca4ac64dc9) | 374 | 98 | 510 | 2 | 984 | 5,064 |
+| [Prior](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3854b445723dc42df7d2602ccdbc5ff6c3feaca7) | 259 | 98 | 519 | 2 | 878 | 4,460 |
+| [Extended](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a726649c896765f332f6d4f447f0c0ca4ac64dc9) | 374 | 98 | 519 | 2 | 993 | 5,099 |
 
 The [source verifier](verify_fields.py) pins two historical parents, including their own verification programs. Later changes to the parent ledger or verifier can invalidate a direct invocation on a moving checkout. Use the two archives below. The verifier puts the three extra imports of the extended prelude (`PhysicalLift`, `SmallMeasurement` and `HookWord`) in the final aggregate, preserving the checked 19-import prelude for the older proofs. All 115 extra modules and 639 extra public statements are in the extended environment.
 
@@ -41,8 +41,8 @@ done
 (
   cd "$tmp"
   sha256sum -c - <<'PINS'
-bdb0bd5959ee95999a3750607c59829544326fbbc9bb9da84d738746bc7511df  prior-sources/inputs.json
-03c0e149d5f0a515eada1afee6b4c4203aaefed07c3b3909338cbe852ef14b18  extended-sources/inputs.json
+04fb34ccef816102d60ce45c28a67c709280948c211b8bb28d75dddc79725ffe  prior-sources/inputs.json
+6f8a85bc850ebfe8c13b68d0ea307fcf31256bf225439584a04d6d656f1802a7  extended-sources/inputs.json
 PINS
 )
 ```
@@ -87,31 +87,31 @@ do
 done
 ```
 
-Repeat the preparation and incremental steps for `mode=419` and `mode=432`. The latter uses Lean 4.32.0 at `8c9756b28d64dab099da31a4c09229a9e6a2ef35` and Mathlib at `81a5d257c8e410db227a6665ed08f64fea08e997`. It applies [63 field edits in 46 modules](../../../../lean/replay_432/field_edits.jsonl) and [79 supplemental edits in 36 modules](../../../../lean/replay_432/supplement_edits.jsonl) in scratch space, with `-Dbackward.isDefEq.respectTransparency=false`. Two of the field edits use `simpa using!` in [ComplexAxis](LocalBounds/ComplexAxis.lean#L55) for conversion at the complex additive group instance. Four more edits in [ComplexJet](LocalBounds/ComplexJet.lean) and [OrbitJet](LocalBounds/OrbitJet.lean) use `using!` or `convert!` for the same elaboration change. [CartanWords](LocalBounds/CartanWords.lean#L65) omits a redundant simplification in the 4.32 scratch copy. [EuclideanJet](LocalBounds/EuclideanJet.lean) uses pointwise addition, scalar multiplication and multiplication at the function level. [EuclideanSeries](LocalBounds/EuclideanSeries.lean#L31) unfolds function composition. Both versions use `--trust=0`. The driver compares each public name and its reported axioms to the environment scan. Only `propext`, `Classical.choice` and `Quot.sound` are allowed.
+Repeat the preparation and incremental steps for `mode=419` and `mode=432`. The latter uses Lean 4.32.0 at `8c9756b28d64dab099da31a4c09229a9e6a2ef35` and Mathlib at `81a5d257c8e410db227a6665ed08f64fea08e997`. It applies [67 field edits in 47 modules](../../../../lean/replay_432/field_edits.jsonl) and [79 supplemental edits in 36 modules](../../../../lean/replay_432/supplement_edits.jsonl) in scratch space, with `-Dbackward.isDefEq.respectTransparency=false`. Two of the field edits use `simpa using!` in [ComplexAxis](LocalBounds/ComplexAxis.lean#L55) for conversion at the complex additive group instance. Four more edits in [ComplexJet](LocalBounds/ComplexJet.lean) and [OrbitJet](LocalBounds/OrbitJet.lean) use `using!` or `convert!` for the same elaboration change. [CartanWords](LocalBounds/CartanWords.lean#L65) omits a redundant simplification in the 4.32 scratch copy. [EuclideanJet](LocalBounds/EuclideanJet.lean) uses pointwise addition, scalar multiplication and multiplication at the function level. [EuclideanSeries](LocalBounds/EuclideanSeries.lean#L31) unfolds function composition. [EntireFields](LocalBounds/EntireFields.lean) uses `using!` at four conversions involving function spaces. Both versions use `--trust=0`. The driver compares each public name and its reported axioms to the environment scan. Only `propext`, `Classical.choice` and `Quot.sound` are allowed.
 
 ## Verified runs
 
-The clean 4.19 build checked all 984 modules from source, with zero warnings. Its 5,064 public theorem reports split into 1,863 parent, 1,544 local-bound and 1,657 field theorems. The public name and axiom map agreed byte for byte with both extended incremental runs.
+The clean 4.19 build checked all 993 modules from source, with zero warnings. Its 5,099 public theorem reports split into 1,863 parent, 1,544 local-bound and 1,692 field theorems. The public name and axiom map agreed byte for byte with both extended incremental runs.
 
 | Graph | Lean | Reused | Built | Constants | Theorem occurrences | Distinct theorem names | Warnings in built modules |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Prior | 4.19 | 358 | 511 | 15,798 | 10,645 | 10,637 | 0 |
-| Prior | 4.32 | 358 | 511 | 16,615 | 11,217 | 11,193 | 738 |
-| Extended | 4.19 | 868 | 116 | 17,775 | 12,015 | 12,003 | 0 |
-| Extended | 4.32 | 868 | 116 | 18,706 | 12,647 | 12,618 | 88 |
+| Prior | 4.19 | 358 | 520 | 15,862 | 10,701 | 10,693 | 0 |
+| Prior | 4.32 | 358 | 520 | 16,679 | 11,273 | 11,249 | 743 |
+| Extended | 4.19 | 877 | 116 | 17,839 | 12,071 | 12,059 | 0 |
+| Extended | 4.32 | 877 | 116 | 18,770 | 12,703 | 12,674 | 88 |
 
 The scans include generated theorems. A few generated names such as `eq_1` and `congr_simp` occur in multiple modules. The occurrence count keeps the module index. No public theorem name is repeated. The public counts in the first table are the names declared and audited by the project. The warning column counts diagnostics from the newly compiled part of each run. Both 4.32 stages retain warnings.
 
 The checks above use modest example job counts. The recorded clean run used 14 jobs with four threads each. The incremental runs used 14 jobs with four threads in 4.19, ten with three in 4.32 and ten native scan shards. The following SHA-256 values identify the checked outputs. File order in environment dumps may depend on the scanner and its shard count.
 
 ```text
-64596e00c36c41df28fbf46a90089f0461f9323c5359038ad166f03fca452e2a  clean/audit.json
-58cf918764d54da60fe1cc2c50c86a0328c53c02810c20afd0940091bb389272  prior/public.json (both versions)
-105fa39cff60f3dbae0530b1217701e759f3a154c92420d2e0ff04a8c93cd0e3  extended/public.json (both versions)
-1f5d5017ebb4438139096ccb464c128ffe38a23d518e03b7c8598dfd79557963  prior-419/audit.jsonl
-63d4b29888d6020ecceaa0ebb884954a62bf58e533001bcaaba0c76360c16f4c  prior-432/audit.jsonl
-8dd73220dcf334263f33a008b6ab54df55c277ed977ffc68df7f50bdccd419d8  extended-419/audit.jsonl
-86364e1422b8852b5a03fdc1c8a3d3435ff0e8c4d4be144bcc3d7ee60b5a9460  extended-432/audit.jsonl
+7718fb6924027fe0088c9fd9dc22828f251713a2fb0168929f07af64d6521e08  clean/audit.json
+ff681cc9c74dbe89e8952ec9a7777c35159f6ed47e4460a007634c53581c6aa5  prior/public.json (both versions)
+748b6adfefc1d4025a4c2729bf1f1f56c0397d69285c76ec404711d8ae5af54e  extended/public.json (both versions)
+657f4c1574c4fdb4533f23076f51b6936bff64c0ab973686bb1bee78881fedd8  prior-419/audit.jsonl
+622aedac11efa39f27866a188c903decfc37818b7548b6fc30725a516ddf3abe  prior-432/audit.jsonl
+ada8b6eeddef8b0d7a279eae1443e9d2478c69affc72c27edbaa69f4b4863aca  extended-419/audit.jsonl
+30fc01a98a5d6c5f5c92e18c72b71ac61df5a113e3252a0bfc43732f5092b348  extended-432/audit.jsonl
 ```
 
 These runs check the Lean implications and their allowed axioms. Verifying the interpretation of the physical inputs requires a separate mathematical review.

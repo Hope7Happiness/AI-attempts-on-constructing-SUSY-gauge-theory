@@ -75,8 +75,8 @@ def plan(out):
     lib = json.loads((ROOT / "evidence.json").read_bytes())["modules"]
     low = files(LOW / "ProofSources.sha256", LOW, 98)
     require(sha(HERE / "Sources.sha256") ==
-            "758f0fd3ff49a6efcf49a67564c5a724f968a3acbed0c6d05575f4d667208e63", "extension pins")
-    new = files(HERE / "Sources.sha256", HERE / "LocalBounds", 510)
+            "73c3a3016021449d4b7b101bfc951fb092d54cadcbaed0f516c9bcd630c6d21a", "extension pins")
+    new = files(HERE / "Sources.sha256", HERE / "LocalBounds", 519)
     require(not (lib.keys() & (low.keys() | new.keys()) or low.keys() & new.keys()), "module collision")
     require({"XuGap." + f.stem for f in (ROOT / "XuGap").glob("*.lean")} ==
             {k for k in lib if k.startswith("XuGap.")}, "basis module set")
@@ -134,7 +134,7 @@ def plan(out):
         all_names.update(names)
         units[k] = (src, base, code, deps, sorted(names))
     require({"XuGap.Compose.gap_from_weights", "XuGap.Compose.gap_from_tensors",
-             "XuGap.Compose.gap_from_euclidean_shells"} <= all_names,
+             "XuGap.Compose.gap_from_circular_tensors"} <= all_names,
             "missing entry point")
     closure = {"AllPhysicalFields"}
     todo = list(closure)
