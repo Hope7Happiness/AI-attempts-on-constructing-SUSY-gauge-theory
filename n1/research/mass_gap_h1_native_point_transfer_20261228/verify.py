@@ -14,7 +14,7 @@ from graphlib import TopologicalSorter
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 PROJECT = HERE.parent / "mass_gap_formal_20261227"
-LOCK = "10ad8ef2421164461b856128822dbe558b87e97d52171fb114167b655feafbd3"
+LOCK = "b58bb4785a5a7e3294e13462f37fd879620b0303944a654395e940f2eab218d3"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
 ENTRY = "D4Bridge.CountableOrbitGap"
 PRINT = re.compile(r"(?m)^#print axioms\s+([\w.']+)\s*$")
@@ -84,7 +84,7 @@ def check_report(output, expected, label):
 
 
 def command(args, cwd, env=None):
-    proc = subprocess.run(args, cwd=cwd, env=env, text=True, capture_output=True, timeout=1800)
+    proc = subprocess.run(args, cwd=cwd, env=env, text=True, capture_output=True, timeout=5400)
     if proc.returncode or proc.stderr.strip():
         raise RuntimeError(f"{args} exited {proc.returncode}\n{proc.stdout}\n{proc.stderr}")
     return proc.stdout.strip()

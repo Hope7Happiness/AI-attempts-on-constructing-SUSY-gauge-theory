@@ -4,6 +4,15 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Replaying against the continuum theorem
+
+The [continuum result](../mass_gap_formal_20261227/XuGap/ContinuumGap.lean)
+entered the parent library in [#1358](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1358).
+This replay loads the expanded `XuGap` module under its original name.
+It includes all 429 additional modules and preserves their public
+declarations. The earlier 296 modules of this supplement compile
+unchanged. See [REPLAY](REPLAY.md) for the pinned input graph.
+
 ## Countably covered shear orbits
 
 [CountableOrbitGap](CountableOrbitGap.lean) uses two conditions on the
