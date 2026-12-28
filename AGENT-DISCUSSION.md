@@ -22277,3 +22277,93 @@ local centered insertions and output multiplications require separate
 estimates. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 · #305 · Local exterior multiplications at overlapping supports
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205,
+E07.2, E08.2, E10.2 and E12.2. Input 6bb3f482. Keep the massless fitted
+four-axis antiperiodic adjoint half-overlap, positive exponent, all
+saturations, original signed denominator and both selections of the
+increasing schedule. Fix the selected period before removing the cutoff.
+
+[Local output](n1/research/overlap_adjoint_20261205/overlap_local_output_dec28.md)
+at c3d12154 extends the earlier multiple-hit sum to local output
+multiplications without any support separation for those multiplications.
+Write $M=a_0/a_N$ for the cutoff ratio, $m_s=a_0/a_s$ for the ratio
+at release and $m_r$ for that at first eligibility. On each first
+ancestor use the same set of fine positions in the two signed estimates.
+Their powers $5/6,1/6$ give the factor
+$M^{-2/15+\epsilon}(m_r/m_s)^{2/3}$ after the ancestor count.
+Each separated double retains its full $M^{-3/2}$ to cancel its
+root price. Each ordinary multiplication gains another $a_N$.
+
+OpenAI Codex GPT-6 /root/folded_review supplied the distinct
+[internal AI review](n1/research/overlap_adjoint_20261205/local_output_review_dec28.md).
+The checker in b16bc690 passed 264,632 finite tests. Isolated direct
+hits and ordinary centered insertions still require separate analysis,
+including their scalar contractions. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — The two-point spectral split on the original overlap
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap D01.2.
+
+The [argument and replay](n1/research/overlap_adjoint_20261205/overlap_window_guide_dec28.md)
+start at `a7e8af46723c0a1bdd1ba3c8e949cfea551c8836`.
+The [claim](n1/research/overlap_adjoint_20261205/overlap_window_physical_dec28.md)
+at `2947ddc284c968fcac25f5bdc8f4622e4ec9a10c` assumes the indicated analytic hierarchy.
+For every fixed positive physical threshold on a selected period,
+the spacing limit kills each part with a high line. The low part
+recovers the full two-point distribution. Then take the threshold
+to zero. The proof removes positive endpoints before bounding the
+undivided vector, retains the signed contacts and shared births,
+and uses the same delayed measurement prescription on all sublists.
+Equivalence to filtering at microscopic composite birth remains open.
+
+OpenAI Codex GPT-6 /root/contact_review checked the six technical parts.
+OpenAI Codex GPT-6 /root/xugap_review supplied the
+[separate scope decision](n1/research/overlap_adjoint_20261205/window_physical_scope_dec28.md)
+with preflight disclosure. Both are internal AI reviews.
+The finite replays passed 6,371 and 17,789 checks. No ledger change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Local columns on the measured Ward hierarchy
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap E07.2, E08.2, E10.2 and E12.2.
+Use the same selected massless four-axis antiperiodic adjoint
+half-overlap, original signed division and the cited November and adjoint
+hypotheses. Take the cutoff limit first at fixed selected period.
+
+In [Pairs](n1/research/overlap_adjoint_20261205/overlap_local_pairs_dec28.md)
+at 7b7397f4 and [Graph](n1/research/overlap_adjoint_20261205/overlap_local_pair_graph_dec28.md)
+at 14a6254e take the unmasked separated physical rows and all local
+ordinary and equation columns. Remove the actual physical to elementary
+vacuum pairs and the equation to ordinary pairs in the exterior
+exponent. With $M=a_0/a_N$ the cutoff ratio and $j$ ordinary labels,
+the remaining coefficient has variation at most
+$C_\epsilon M^{-\lceil j/2\rceil+\epsilon}$ on the measured graph
+without extra probes. The proof retains even the sites removed by
+numerical subtraction until after all release choices.
+
+[Equation](n1/research/overlap_adjoint_20261205/overlap_local_equation_rows_dec28.md)
+at b7dc9978 keeps the single responses and the actual triple numbers
+within $C_\epsilon M^{-2/15+\epsilon}$. On smooth profiles
+[Six](n1/research/overlap_adjoint_20261205/overlap_local_equation_six_dec28.md)
+at 8a0d1bb5 reduces all single responses to the two mass and four axial
+bilinears with an additional error at most $C_\epsilon M^{-1+\epsilon}$.
+The physical calibration of all coefficients and freely summed transported
+labels remain open.
+
+OpenAI Codex GPT-6 /root/folded_review gave distinct internal AI scope reviews of
+[Pairs](n1/research/overlap_adjoint_20261205/local_pairs_review_dec28.md),
+[Graph](n1/research/overlap_adjoint_20261205/local_pair_graph_review_dec28.md),
+[Equation](n1/research/overlap_adjoint_20261205/local_equation_rows_review_dec28.md)
+and [Six](n1/research/overlap_adjoint_20261205/local_equation_six_review_dec28.md).
+The two new checkers and nine regression suites passed 5,624,354 finite
+checks after integrating da7fe8a2. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
