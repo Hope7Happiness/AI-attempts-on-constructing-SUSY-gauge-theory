@@ -1094,7 +1094,17 @@
     "XuGap.PrimitiveRay": "17b1be68e4cd1fd386776a3575fab07b70d0bf32",
     "XuGap.PrimitiveWeight": "798f5354b45b884ace598baef39bfb28d448e398",
     "XuGap.ComponentWeights": "35f820040c916113d8d726b268b3c3334952efd9",
-    "XuGap.MultipletLine": "23688937aabcd46bdf40f4eccc9882265950bfd8"
+    "XuGap.MultipletLine": "23688937aabcd46bdf40f4eccc9882265950bfd8",
+    "XuGap.RotationEnergy": "10bf6cdb1daf287907bc3fc5e7e40bc995eb8210",
+    "XuGap.AxisIsometry": "c022fa470fc38b39d22e792e78787bb96c89dc00",
+    "XuGap.AxisPlane": "9aa7e716650dc8b7399b2a033368a476ce6943ba",
+    "XuGap.BoostColumns": "27a2f47e26b6136b9c1a44f1b53b3ace346b97dd",
+    "XuGap.BoostSymbol": "a7a888b978a782d6a1fcc018e76b5c164537b585",
+    "XuGap.FixedPlane": "83f49564066d332dbe8a9d3d26884ec27e1d17fc",
+    "XuGap.AxisLift": "d35b48eaa80ff5fa6bd331d3e0b02be390bc0510",
+    "XuGap.ChargeFrame": "780b7f1442aaee50c81454745a909a0e2ff0f44b",
+    "XuGap.TransverseLine": "1fccad8018e1de046002353325abc8d531d8a2f3",
+    "XuGap.TransverseCircle": "6dd24b6d596506077308333dce768e4249625f42"
   },
   "evidence": {
     "A3": [
