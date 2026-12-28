@@ -921,7 +921,14 @@
     "XuGap.ChargeScale": "0dc581bcbe805ed4175f71d748403636f76189eb",
     "XuGap.SpinFrame": "e7e6fe31fc4e876446aaa438920828bbd0f4be35",
     "XuGap.PairInner": "c4cb32359bd0a4ca9bd0181f777a7710a1c7fd14",
-    "XuGap.InnerRadial": "6186de7169c2de743fc7cb149bbd6a083d03597f"
+    "XuGap.InnerRadial": "6186de7169c2de743fc7cb149bbd6a083d03597f",
+    "XuGap.InwardBand": "49b8a3973260fed24c265281ceb45f281ea68c09",
+    "XuGap.UnitWilson": "9e1382941d6eb970f49089c0fbb171501dd2b367",
+    "XuGap.CollisionPoint": "4c1608c0c02b48f7dbc436579d028d92e138ab00",
+    "XuGap.UnitRead": "eadc705b2c43e533ef016629c304dcbc4d6d01aa",
+    "XuGap.IdentitySmear": "74f7a8ae2c7dc75c973ced82c9cf7fa40943c12f",
+    "XuGap.CenteredSite": "4308eceb2e45bfe2c80d934f9cc4bb8dc0fde24b",
+    "XuGap.PhysicalKey": "d1a00e4a98ac9f4c239593a54a9b8d3bd1c36a94"
   },
   "evidence": {
     "A3": [
