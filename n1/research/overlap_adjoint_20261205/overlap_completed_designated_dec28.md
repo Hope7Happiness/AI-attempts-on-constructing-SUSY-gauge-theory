@@ -358,13 +358,17 @@ of any of them causes no exception. There is no restriction
 on a removed triple by any remaining scalar placement.
 
 Every remaining scalar pair with a local label has a path
-partner. There is no such birth. Apply Raw §3 for a grid:
-the exposed-root and free-stretch tests leave polynomially
-many sites and roots with the local $C(1+y)^C a^2$ cost.
-For a ray use the exception of Rays §3, of physical volume
-at most $C(1+y)^C a^{9/4}$. Even the counting square price
+partner. There is no such birth. First use Rays §3 on
+all scalar ray entries. The ordinary fine half form costs
+an extra $a$, equal anchors cancel in the color metric
+with their spin signs retained, and noncancelling ray
+exceptions have physical volume at most $C(1+y)^C a^{9/4}$.
+Even the counting square price
 $a^2(a^{-4}a^{9/4})^{1/2}=a^{9/8}$ suffices. Use Transport
-(1) on the exceptions. With these pairs gone, the remaining
+(1) on the exceptions. Now apply Raw §3 for a grid against
+a local partner. The exposed-root and free-stretch tests
+leave polynomially many sites and roots with the local
+$C(1+y)^C a^2$ cost. With these pairs gone, the remaining
 scalar sector is the paths-only sector of Raw (4), Rays
 (1). Indeed their unpaired terms cost $C a^{1/4}$ and their
 mask has no effect on this sector. If any designated path
