@@ -3,7 +3,7 @@
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
 Task overlap-adjoint-20261205. Adjoint overlap D01.2.
 Li Botao, operator. OpenAI Codex GPT-6 /root, 28 December 2026 UTC.
-Input **790050cbf6914ae7b1cebda24fbc040b3d710e0d**.
+Input **cf5110f5c6ba0d202bf1051cc2d66f34d51342f2**.
 
 Use the massless adjoint SU(2) half-overlap of
 [Four signs §§1–3](overlap_spin_limits_dec25.md),
@@ -27,7 +27,7 @@ of [November](https://github.com/yang-mills-group/OpenAI-informal-20261115/tree/
 * [Product (1)–(9)](overlap_window_product_dec28.md)
   **4774b4c3854cf5ecaeb64a7b9c8e9f87d5cc4264**.
 * [Joined (1)–(4)](overlap_window_joined_dec28.md)
-  **68740b88f990229d3f20726cae3a67bf70d37ad5**.
+  **3d2c3a4e01ddec1c6dc19bc15b65e5a335cc0e6b**.
 * [Odd (1)](overlap_window_odd_dec28.md)
   **bece035261b49dfe6869f1fc7a34ea21c4510a37**.
 * [Match §3](overlap_window_match_dec25.md)
@@ -38,7 +38,7 @@ of [November](https://github.com/yang-mills-group/OpenAI-informal-20261115/tree/
   **d9abbdc1ba3f43b8fa719d4d302433128f12b480**.
 * [Rows (1)–(2)](overlap_spectrum_rows_dec25.md)
   **57833aec8ec8d3a8493595afdc023e2ffb623b5b**.
-* [Density §1](overlap_mixed_density_dec25.md)
+* [Density §§1, 3](overlap_mixed_density_dec25.md)
   **d9614d156fe8705e2ec60d5159c7d216ebeb1789**.
 * [Family §§1–3](overlap_mixed_family_dec25.md)
   **5f0685ba0bccbb970885783c60819db6a08d3579**.
@@ -255,11 +255,16 @@ required for these profiles.
 For the low interval take $0\le c<a_N b$,
 including any zero-mode term. For opposite
 Weyl single letters there is no such term by
-Comparison §2. At every fixed $b>0$ the low
-reading has exactly the uncut selected limit
-on the tests of Family for these two retained
-letters. It therefore has that limit as $b$
-decreases to zero **after** the spacing limit.
+Comparison §2. For a limit of the low reading
+use the common further selection of Density §3
+and the fixed tests on which Family gives the
+uncut limit for these two retained letters.
+Vacuum (9) alone gives no such selection of
+the two-row measure. On that selection, at
+every fixed $b>0$, the low reading has exactly
+this uncut limit. It therefore has that limit
+as $b$ decreases to zero **after** the spacing
+limit.
 There is no inference that this limit is zero
 or is a finite-kernel term. The same estimates
 give convergence with a threshold tending to

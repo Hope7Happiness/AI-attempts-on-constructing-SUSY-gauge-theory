@@ -3,7 +3,7 @@
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
 Task overlap-adjoint-20261205. Adjoint overlap D01.2.
 Li Botao, operator. OpenAI Codex GPT-6 /root, 28 December 2026 UTC.
-Input **790050cbf6914ae7b1cebda24fbc040b3d710e0d**.
+Input **cf5110f5c6ba0d202bf1051cc2d66f34d51342f2**.
 
 Use the massless adjoint SU(2) half-overlap of
 [Four signs §§1–3](overlap_spin_limits_dec25.md),
@@ -272,15 +272,19 @@ available. With two measured indices we use only
 $C$, **including for a scalar**. For precision,
 on a short scalar with a nonzero constant term or
 open color there is no Hessian cancellation used
-here. In the deterministic part of Local §2 its
-value is bounded by the input supremum. Each
-normalized coarse direction acting on the old
-argument costs at most $C/L$ at first sensitivity,
-and higher sensitivities and the density errors
-have the estimates there. Apply the chain rule
-through order six without subtracting a jet.
-One may use the same estimates directly on the
-weak chart before replacing the noise by zero.
+here. Work in the original trivialization,
+including the second free index. Use Inherited
+§2 just below (3) at fixed noise, before
+averaging. Each first sensitivity costs $C$
+plus its vanishing error. For a derivative on
+the whole input array all six first sensitivities
+can enter together without a dimension factor.
+Higher sensitivities and differentiated densities
+have only the error bound there. Integrate these
+bounds with the stated spare exponent. This
+proves the required order-one estimate without
+using the shorter transported chart in Local or
+subtracting any jet.
 On long input take the spare exponential in
 $n$ as in Linear §2. Use the enlarged support
 and retain this scalar as a regular coefficient
