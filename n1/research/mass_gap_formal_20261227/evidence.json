@@ -212,6 +212,11 @@
       "file": "formal_point_projection_review_dec28.md",
       "blob": "78da59c71d6fde6abd88db90afc2089c405d2e46",
       "input": "7dfb0afee5bc19006af385cec799cd8eeb673dbd"
+    },
+    "weighted_ray": {
+      "file": "formal_weighted_ray_review_dec28.md",
+      "blob": "85c4914d65e6618068a630e9140a0a8888b9ecd2",
+      "input": "7e94522377dc80c15a41c4cc319258b14c113102"
     }
   },
   "modules": {
@@ -985,7 +990,32 @@
     "XuGap.AngularRay": "47d8d6a146bcbea02c8dd233834be27f52975f96",
     "XuGap.EuclideanSite": "844760b2dee25854543572734b40d57df9bdc37e",
     "XuGap.EuclideanInputs": "07937083889fab4a2a1f1db097ca8e6d33360741",
-    "XuGap.ChiralGap": "3c3b5c866683fe905133a3cd25161d08dd1484ce"
+    "XuGap.ChiralGap": "3c3b5c866683fe905133a3cd25161d08dd1484ce",
+    "XuGap.DampSymbol": "6821e24e3b8f4c0a8c9a9bdb3c0e90777a9aa676",
+    "XuGap.ProductMargin": "be17c4313259e75a286e628a20c02e741bebdc8f",
+    "XuGap.SpacelikeTrace": "7bbc64b2f286fa317ef928592234d2d3965b89bd",
+    "XuGap.WordMaps": "8b7da2d186b8584c3888503519fb6eb80b669a93",
+    "XuGap.DampPower": "93c27ad9e57f47cba302c982e052145765f70e82",
+    "XuGap.WordAddition": "a92117c549ebb8cd29df06cb53a7bbcbe88b629d",
+    "XuGap.DampKernel": "43b80dff5ad1040b41f7b10b0fc1d42d26ee8764",
+    "XuGap.DampTail": "0eab82147b5a627fab655e26f048e43e258794c7",
+    "XuGap.KernelOrder": "412f25cd233b3e7f32aee3c24b8a4511d22a0ea3",
+    "XuGap.DampLift": "b5327b4bd67bb4884797ba1cab29de323010912e",
+    "XuGap.KernelLimit": "28acacfd7cce6278ec937c2bb8e4f903765e5f36",
+    "XuGap.ShortExpansion": "00159ae2c667e72b8917fd839d4f505764254288",
+    "XuGap.ShortPieces": "db204f0ee6816be571dd5a2d216db4dafdde7fd2",
+    "XuGap.LiftRay": "9dc28fc987a3f0caf37c5c1e1eff3fd9ae5af9af",
+    "XuGap.WeightedRay": "245bffa8126c61176bee7d1c83c7e89a86bee349",
+    "XuGap.RecoveredWord": "4eeb73dcf35cc4555db58c3821bc7c6e250517fb",
+    "XuGap.AnnularSums": "c248ea7bb51378f4831da130d3e2565181aa7d5e",
+    "XuGap.AnnularLine": "b56f4bf479d70533383311eee473542fe550db60",
+    "XuGap.AnnularWords": "198116501e672d42ac9a4e213f5f1204a1f02881",
+    "XuGap.LinearRadial": "bfe7e3c86fa63f802226ac0788258b9570a3af51",
+    "XuGap.ShortRadial": "1f667ada279f9569aca4e72f53e16bb9b950da6d",
+    "XuGap.GradientBasis": "597d3ddc5ea5928e1ff735227eca38d4d6a16f88",
+    "XuGap.AngularColumn": "a9f8d30eb7b44e403e6c2aa1e29f164135ff8002",
+    "XuGap.SpacelikeInputs": "9a05446dbbc80bcd24f301f16fc72f225cd85e67",
+    "XuGap.SpacelikeGap": "542b2edc641c1483d87a53fb5616d7b388bf2d66"
   },
   "evidence": {
     "A3": [
