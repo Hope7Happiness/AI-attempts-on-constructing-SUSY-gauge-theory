@@ -36,3 +36,5 @@ import XuGap.SpinFrame
 import XuGap.PhysicalKey
 import XuGap.PhysicalCircle
 import XuGap.CollisionCircle
+import XuGap.CircleInputs
+import XuGap.PhysicalGap
