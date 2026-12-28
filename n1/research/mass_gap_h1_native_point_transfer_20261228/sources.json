@@ -699,6 +699,54 @@
     "prints": 5,
     "sha256": "306b47d10315842cfbbb2f4ba0f2574b52869401d9e165b2632b1f2149bacb3f"
   },
+  "D4Bridge.RefinedBracket": {
+    "imports": [
+      "XuGap.PhysicalEvenShell",
+      "XuGap.EvenBoost"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RefinedBracket.lean",
+    "prints": 3,
+    "sha256": "3bac5cfb92f376c17acc2019003ea6a7611f8b62a41e23a0f1f08308858c6abc"
+  },
+  "D4Bridge.RefinedGap": {
+    "imports": [
+      "D4Bridge.PhysicalProfiles",
+      "D4Bridge.RefinedRadial",
+      "D4Bridge.RefinedPrimitive"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RefinedGap.lean",
+    "prints": 2,
+    "sha256": "a39873463f951fe9951906fc721e358f0f2618453a7ead16f5ded8710bc562bb"
+  },
+  "D4Bridge.RefinedPrimitive": {
+    "imports": [
+      "D4Bridge.RefinedSlices",
+      "D4Bridge.FixedRadius"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RefinedPrimitive.lean",
+    "prints": 1,
+    "sha256": "11f39a740ae9eb66bbf67634169ff5f02baeb6bb66d72d62181b712544a55ece"
+  },
+  "D4Bridge.RefinedRadial": {
+    "imports": [
+      "D4Bridge.RefinedSlices",
+      "D4Bridge.FixedIntegral",
+      "XuGap.LineFrame"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RefinedRadial.lean",
+    "prints": 2,
+    "sha256": "9076887ac30b6eeb96d3eabe9073990b222f01d708ae9264be79c0c38f3cf89d"
+  },
+  "D4Bridge.RefinedSlices": {
+    "imports": [
+      "D4Bridge.RefinedBracket",
+      "XuGap.FixedPrimitive",
+      "XuGap.EvenWeight"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RefinedSlices.lean",
+    "prints": 4,
+    "sha256": "4893bcca388ffff3ffff086f060ba1977d4f08566e155432863f765e96ef2b22"
+  },
   "D4Bridge.RegularTensor": {
     "imports": [
       "D4Bridge.LocalOrbit"

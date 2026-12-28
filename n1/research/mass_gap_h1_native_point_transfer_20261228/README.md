@@ -4,6 +4,16 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Reduction to an odd field on one energy scale
+
+[The reduction](RefinedGap.lean#L49) starts with the original physical circles and the other hypotheses in the fixed-radius theorem. It replaces both profile estimates by [one odd estimate](RefinedSlices.lean#L21). On a coherent odd slice of boost weight $5/2$ the requested bound is
+$$
+\|\operatorname{shellRead}(d,sE,D_E)\|\le B(sE)^{7/2}.
+$$
+The test $d$, its support bound, the localization radius and the polynomial growth constants determine $B$. For each admissible pair of slices, each energy scale and each fixed $0<s\le1$, the bound need only hold for sufficiently small $E$. The threshold can depend on all of these choices.
+
+The [bracket estimate](RefinedBracket.lean) combines two odd bounds after division on a transfer patch. [The even estimate](RefinedSlices.lean#L51) costs $4B E^3s^{5/2}$ and works on all the physical scales with the same constant. [The endpoint](RefinedPrimitive.lean) uses the unit scale. On a [radial line](RefinedRadial.lean#L37) the energy argument becomes $e^t E$. The fourth power from the field rescaling then leaves the integrable factor $e^{-t}$. The limit is taken at fixed $t$ and $s$ before applying the excess argument below. This reduction still requires the odd estimate.
+
 ## A fixed-radius criterion on the matched fields
 
 The [physical profile theorem](PhysicalProfiles.lean#L35) uses the same chart, hooks, stress labels and vacuum root as the gradient theorem below. For each unit spatial direction the [circle condition](ProfileCircle.lean#L28) supplies one linear primitive, the centered scalar, the physical line frames and the matching identity. On each compact test away from the characteristic hyperplane it adds two bounds on the even fields.
