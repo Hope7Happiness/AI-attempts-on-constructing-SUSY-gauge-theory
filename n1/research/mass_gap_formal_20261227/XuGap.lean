@@ -69,3 +69,4 @@ import XuGap.EuclideanGap
 import XuGap.SmoothPoleGap
 import XuGap.AmbientGap
 import XuGap.TensorLaw
+import XuGap.ShellCasimir

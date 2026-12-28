@@ -347,6 +347,11 @@
       "file": "formal_spin_rates_review_dec28.md",
       "blob": "752d0c4e9ca3b35f53ee10ee20de3397e00af700",
       "input": "69e8d0e0eabe937e95214520d7721e4291d2a8e2"
+    },
+    "physical_weights": {
+      "file": "formal_physical_weights_review_dec28.md",
+      "blob": "9d26f2bb6794379c518a3f55670705d511db41f0",
+      "input": "f4675cb69c93986caed0653df8262b08f6d708d2"
     }
   },
   "modules": {
@@ -1658,7 +1663,15 @@
     "XuGap.TensorBasis": "60a19e5d3164838bdd323b2b21ff8d76b6754b44",
     "XuGap.TensorAxes": "7c089514d8aa9261ac485ca52245491efee0475a",
     "XuGap.TensorDiagonal": "6bbe30c2d8dffddb3b8b59d8bd0a0b8c557ebd4e",
-    "XuGap.TensorLaw": "cba908ad545643fdae50a14d52bc665ae33b7418"
+    "XuGap.TensorLaw": "cba908ad545643fdae50a14d52bc665ae33b7418",
+    "XuGap.SpinLift": "3fd41bc9b694524603f0b8c5e400c2f6c2b99516",
+    "XuGap.SpinStretch": "c34c33883c23890d93a2f53f90b1bd4eec459905",
+    "XuGap.SpinRaySlope": "0b1a32e4fbd46a25f024bd0c9d461bdc34e41c46",
+    "XuGap.TensorSlope": "4e24c57851a70bbb5022ec7693e9e1508efb7b86",
+    "XuGap.TensorWeights": "5b12d8ff4341ff080ef385799e646bb57e2ab786",
+    "XuGap.TensorCharges": "7a20c2bbf05fb210a5bf311abb470d8a813d6ac6",
+    "XuGap.TensorCartan": "0820856ed03b2966b45ec39aa41caade9bf7298a",
+    "XuGap.ShellCasimir": "7a7409adbefd5883a7253a67b39c6194319e05e1"
   },
   "evidence": {
     "A3": [
