@@ -133,4 +133,3 @@ theorem physical_polynomial (W : Type*) [AddCommGroup W] [Module ℂ W]
 #print axioms XuGap.EnergyUnits.physical_polynomial
 end EnergyUnits
 end XuGap
-

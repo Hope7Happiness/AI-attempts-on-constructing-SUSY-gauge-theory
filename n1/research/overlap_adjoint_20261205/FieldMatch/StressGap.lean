@@ -91,4 +91,3 @@ theorem gap_of_conserved_fields (g : Generators m) (Ψ : PointFamily m Λ) (q : 
 #print axioms XuGap.EnergyUnits.gap_of_conserved_fields
 end EnergyUnits
 end XuGap
-
