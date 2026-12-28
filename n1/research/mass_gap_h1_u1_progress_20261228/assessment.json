@@ -4,8 +4,8 @@
   "diagnostic_only": true,
   "systems": {
     "H1": {
-      "graded": 74.0,
-      "graded_exact": "74",
+      "graded": 75.25,
+      "graded_exact": "301/4",
       "closed_atomic_weight": 30,
       "atoms": 19,
       "complete_atoms": 6,
@@ -345,9 +345,9 @@
           "dependencies": [
             "H1.C1"
           ],
-          "grade": "1/2",
-          "basis": "Checked angular boost and spectral components; common integrated source estimates still need assembly.",
-          "remaining": "Discharge all uniform constants and same-field boost-hull bounds.",
+          "grade": "3/4",
+          "basis": "Original same-source point family now has actual compact time-smearing and point-matrix source, longitudinal boost and spectral dual-time transport, odd refined Eq.(5), even refined Eq.(6), and both coarse Eq.(7) estimates after actual SO(3) rotation and finite angular SpinSlots hull. Constants are fixed before the pointwise refined E limit and jointly uniform in admissible coarse variables. Same original B3 Sectors3/Operators6,8 field label and A1/A2 sector; not an independent boost or point form. Root separate trust-zero checked 4/11, 12/22 and final 10/41 exact standard reports on published packets. Dependency omissions on rotation imports explicitly corrected and reviewed without theorem-body changes; all final exact root modules pass. Independent exact criterion reviewer accepts 3/4 only, not full C2. Conditional H1 diagnostic only.",
+          "remaining": "Derive the actual same-source separated fixed-offset group center-time read, graded variation/adjoint, fixed-offset boost covariance and uniform rH source family for Z_{w,n}, r^4 M_r, r^{9/2} W_r. C3 strict vacuum and terminal H1/U1 remain distinct.",
           "evidence": [
             {
               "path": "n1/research/mass_gap_formal_20261227/XuGap/AngularBoost.lean",
@@ -363,6 +363,171 @@
               "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
               "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
               "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_longitudinal_boost_orbit_20261228/ActualBoostDualTime.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "4856f47686f8013188b7a01f66346bb69226af16"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_longitudinal_boost_orbit_20261228/ActualLongitudinalBoostGrid.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "ced1aaaf8b885ae096e155690f12e495ca725563"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_longitudinal_boost_orbit_20261228/ActualLongitudinalBoostOrbit.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "0af2f49afc896690a5079862ccf75d632a61a8dd"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_longitudinal_boost_orbit_20261228/ActualPointTimeShift.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "cdc2a0ef76c60a5c3e4a653391d5a5064e8add4c"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_longitudinal_boost_orbit_20261228/ROOT_AUDIT.txt",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "e527045aa61ee9607d5455929c459e50ee2db3ec"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228/ActualBoostPointTimeCovariance.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "287e19cac6dfce3a36f2b38260d160ecc45f5d72"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228/ActualBoostShellEstimate.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "f6d53ebd0780a2a4748bc4735488b4c10fe6048b"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228/ActualBoostShellIntegral.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "21df23c64c069f2720b57feee7cb2bce4ff6bdb3"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228/ActualBoostTimeBox.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "b8a0f5eb08aa5e3a0efc399ef31d16025546512f"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228/ActualBoostTimeTransport.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "fcfdde4212903154ca18e90b86414d2bb5edb6c2"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228/ActualCompactTestDetection.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "8d1db64ebea7fc1323e7c4053642cae77d39ebe5"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228/ActualEvenPointShell.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "1f70ae688560b5da2cace1ae325ab5f9b31f3e92"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228/ActualOddBoostPowers57.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "16f3953cb812b1f8ed5f19f9861839632a90cbfe"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228/ActualOddBoostUniformPowers.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "660da1a395a2bf7ff927cccb9ed536074af97a6d"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228/ActualPointBandVariation.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "e644abe053a1b907601af2e3ff4077f6f376b762"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228/ActualPointOddVariations.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "f8381800cff02ead2343f871072968ad1405a2e3"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228/ActualTimePointCoreMatrix.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "e53140b0482c8144f73cecd093d5fb3d007c633c"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228/ROOT_AUDIT.txt",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "95986a3d8cf3419275449843ff5361de7b80bb97"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/ActualAllAxisPointPowers.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "5e323d0c510f351f41de5f7aac6360901a3078d5"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/ActualAngularEventual.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "39401e42c7f9ba2ba34f66053a47a549d2f1a695"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/ActualEvenBoostPowers67.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "fff2950b8f04fd124b1bb5d677cbbdbd6623a678"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/ActualHullAngularPowers.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "83f1b5cc8d41ffef88321575e464b89b98c77002"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/ActualHullFieldLinearity.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "7d962b0194edb2c61492a49bc94251820b2b5a64"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/ActualNullChartRotation.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "40e2c26ca54092b4fe0349da55d6f8ebdc7e3787"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/ActualPhysicalShellRotate.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "ab6329bd5d45d034d4176d26e34ce2f155534fc3"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/ActualRotateTransferPatch.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "b0805c7b453bab8c8287b51d434fed6f94b64302"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/ActualSpatialAxisRotation.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "28c656134f4f81d3f038877993e4f78f1f0e96ce"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/ActualTransferRotate.lean",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "c5c6974c114849df2e94ebf133bc3bda66e7ca8e"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/ROOT_AUDIT.txt",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "4fbe6cb2f28a49d515bcd0509ecabf8fec392ee5"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/PR1097-H1-C2-original-B3-angular-boost-label-registration-and-fixed-offset-source-port-dec28.md",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "7b1275b350ad9a7d8fa34b11fd7952663c57723c"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/PR1097-H1-C2-quarter-fraction-three-fourths-point-hull-criterion-scope-945-and-944-dec28.md",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "92e55282eaf03e2f18afcc40ab1b691007d8ce91"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/REVIEW.md",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "950b5a4f014abea4211ea4fe4b9e7b2e6d8966e5"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/PINNED_AUDIT.json",
+              "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
+              "blob_sha": "649f4cf6237664c98c27d46c5db602e87b54426b"
             }
           ],
           "open_dependencies": []
@@ -783,11 +948,11 @@
       }
     },
     "U1": {
-      "graded": 49.75,
-      "graded_exact": "199/4",
-      "closed_atomic_weight": 5,
+      "graded": 51.0,
+      "graded_exact": "51",
+      "closed_atomic_weight": 10,
       "atoms": 19,
-      "complete_atoms": 1,
+      "complete_atoms": 2,
       "terminal_complete": false,
       "rows": {
         "U01": {
@@ -849,9 +1014,9 @@
           "dependencies": [
             "U1.U01"
           ],
-          "grade": "3/4",
-          "basis": "Actual original finite undivided gauge/Pfaffian law now has strict positive real denominator, nonnegative real massless weight and normalized vacuum probability supported on the integer zero-index sector, with the original nonzero source sectors retained. The actual integer/open sectors and axial phase, literal face/site flags and their exact undivided source integral partitions, all-rank ordered source congruence and full saturation, exact reference and auxiliary Pf=1 and local central quadratic contact inverse support are formally checked on the same original law. Exact 17+13 new modules (142+58 root trust-zero public reports) and independent narrow scientific ACCEPT. No new volume-uniform or continuum statement.",
-          "remaining": "Prove full original occupied centered all-rank identity (2) including CAR phase and zero-mode saturation, Square paired-source positivity and exact combined raw contact/saturation/deletion support in the same finite law. Do not infer boundary-null, exceptional ancestry or index divisibility from the finite partition.",
+          "grade": "1",
+          "basis": "ActualU1FiniteRegulator original undivided periodic SU(2) Haar plus massless four-antiperiodic adjoint half-overlap finite law has nonnegative vacuum Pfaffian and strictly positive partition, original sector/flags and same source law. OccupiedLaws.occupied_laws and every_occupied_stage now prove actual full ordered raw/centered identity on all source stages (including singular D source saturation), contact CAR phase and exact matching/deletion/saturation support, arbitrary ordered chiral-line (including repeated labels) crossed-copy Square nonnegative pair expansion and integrated one w/Z law with actual link sectors. The exact original #1268, integrated by #1270 with all 267 non-index paths unchanged, supplies both finite law closures. Author fresh trust-zero 250-module replay/1441 standard reports, original separate signed scope reviewer explicitly accepts U02=1, additional distinct independent 947 actual source/criterion ACCEPT. Root verified both source inventories, whole author replay counts, both 23 regression tests, actual main merge, no altered rubric. No continuum, uniform, divisibility, trajectory or terminal U1 inference. Earlier own alternate proof packets corroborate but receive no duplicate credit.",
+          "remaining": "",
           "evidence": [
             {
               "path": "n1/research/mass_gap_u02_original_denominator_20261228/ActualU2OriginalDenominator.lean",
@@ -912,6 +1077,86 @@
               "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/REVIEW.md",
               "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
               "blob_sha": "610308ec384bbb9ef11ba25540d11507ffd0cc4b"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_finite_measure_20261228/FiniteMeasure.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "07fbb7406adc8963bb998c5149a026dd1a4202a9"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_finite_measure_20261228/ROOT_AUDIT.txt",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "e4c8b9e37cc061fbb822d644984bc19a81809fde"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_finite_measure_20261228/PINNED_AUDIT.json",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "d40eb48d0fe0df56a9e28d5c18bbf07e63f46ceb"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedLaws.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "49c6fa70505ccf7f9f0919d8b5494260ab068527"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedAtLinks.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "cc217b87cc590e9bfb99bae9c4b48d3af088c544"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedCharacteristic.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "3a60bbf89c1655d4ec05e6ec6825342da5b8c2ab"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/PhysicalSquare.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "6eac3c2b8302f9dfe610d298af5ac7fdb54423b7"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/IntegratedSquare.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "140198300b901c8aee97de942f26413f71d22bc0"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/WordSupport.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "ba381673b7717df87b940ea90ec24c8a9007c49b"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/ContactRecursion.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "36f9a5488549f51895cce8bccbf7feca0a88677d"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/EquationDeletions.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "0cbf5e430726ffc3a14d2dc3b91be79038a90614"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/MeasuredDeletion.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "f641dda85a4133d91ba67535c06ca76c9ee3911b"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/MeasuredMatch.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "436bfefe6ce44ba2f2922795b0286b92e43cc4ab"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/ROOT_AUDIT.txt",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "36a9760405831112e1ea084d0e658456c85d7f68"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/PINNED_AUDIT.json",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "e6b942ad953d89d0814ee77536a0735abf3e9979"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/scope_dec28.md",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "e50c5bf54f13c298ae33bb2e4fd1639a440d969f"
             }
           ],
           "open_dependencies": []
@@ -939,9 +1184,7 @@
               "blob_sha": "a153a8402ec12376b1d7a91bffa40a8e2e0154c2"
             }
           ],
-          "open_dependencies": [
-            "U1.U02"
-          ]
+          "open_dependencies": []
         },
         "U04": {
           "id": "U04",
@@ -967,7 +1210,6 @@
             }
           ],
           "open_dependencies": [
-            "U1.U02",
             "U1.U03"
           ]
         },
@@ -1278,7 +1520,6 @@
             }
           ],
           "open_dependencies": [
-            "U1.U02",
             "U1.U14"
           ]
         },
@@ -1447,7 +1688,6 @@
             }
           ],
           "open_dependencies": [
-            "U1.U02",
             "U1.U03",
             "U1.U04",
             "U1.U05",
