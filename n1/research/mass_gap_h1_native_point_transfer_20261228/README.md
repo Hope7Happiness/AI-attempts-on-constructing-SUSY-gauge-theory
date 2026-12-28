@@ -4,6 +4,20 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## From the collision tensors to Ward locality
+
+The [collision-tensor theorem](WardTensors.lean) takes the inputs of `SpinMultiplet.gap_of_collision_tensors` except for `OperatorLocality`. Its route through [the laboratory rays](WardLaboratory.lean) and [the original physical circles](WardCircles.lean) keeps the two basis measurements on each ray and uses the same original Hilbert space throughout.
+
+A [second theorem](GeneratedTensors.lean) derives `WardLocality` under a generation condition. For each compactly supported test $f$ and each physical label, [coverage](TestCoverage.lean) asks that the smeared operator belong to the complex span of chart samples with support inside $\operatorname{tsupp} f$. The coefficients and the contributing tests can depend on the smeared operator. Surjectivity of $(p,v)\mapsto C.\mathrm{label}(p,v)$ suffices. Coverage is an extra condition for this route.
+
+Here is why the support restriction matters. [Tensor statistics](ChartParity.lean) identify the effect of the central spin rotation on each compact sample. Apply the projection
+$$
+X\longmapsto \tfrac12\bigl(X+(-1)^p\Gamma X\Gamma\bigr)
+$$
+to the finite expression before taking the supercharge bracket. It keeps the required parity without enlarging the region. [The chiral calculation](ChartBracket.lean) uses the two original descent laws and their phase to express the real charge action by samples of the opposite parity. [Ward locality](ChartWard.lean) follows by finite linearity. No choice of a dual label for these samples enters this argument.
+
+Both statements remain conditional on the physical stress system and its matching, the scalar data with nonzero vacuum root, the shared collision data and the radial Wilson estimates for each direction.
+
 ## The odd estimate from Ward locality
 
 [The estimate for the original physical circles](WardCircles.lean) needs only `WardLocality` for the local approximation step. [The operator estimate](RatioOdd.lean) derives `fineOdd`. In particular the proof no longer takes `OperatorLocality`, a uniform bound on the two enlarged input columns, or a sharp annular estimate as an additional assumption.
