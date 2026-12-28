@@ -21,7 +21,7 @@ theorem plane_det {u : Spatial} (h : u ≠ 0) :
   rw [Submodule.linearEquiv_det_reflection,Submodule.orthogonal_orthogonal,
     finrank_span_singleton h,pow_one]
 
-theorem capTurn_det (u b : ℝ) : (capTurn u b).toLinearEquiv.det = 1 := by
+theorem capTurn_proper (u b : ℝ) : (capTurn u b).toLinearEquiv.det = 1 := by
   have hp : pole ≠ 0 := norm_ne_zero_iff.mp (by rw [pole_norm]; norm_num)
   change LinearEquiv.det ((Submodule.span ℝ {pole})ᗮ.reflection.toLinearEquiv.trans
     (Submodule.span ℝ {-pole-capAxis u b})ᗮ.reflection.toLinearEquiv) = _
@@ -30,7 +30,7 @@ theorem capTurn_det (u b : ℝ) : (capTurn u b).toLinearEquiv.det = 1 := by
 
 theorem capTurn_symm_det (u b : ℝ) : (capTurn u b).symm.toLinearEquiv.det = 1 := by
   change LinearEquiv.det (capTurn u b).toLinearEquiv.symm = _
-  rw [LinearEquiv.det_symm, map_inv, capTurn_det, inv_one]
+  rw [LinearEquiv.det_symm, map_inv, capTurn_proper, inv_one]
 
 theorem capTurn_symm_zero (p : Spatial) : (capTurn 0 0).symm p = p := by
   apply (capTurn 0 0).injective
@@ -53,7 +53,7 @@ theorem capTurn_symm_cont (p : Spatial) :
 
 #print axioms XuGap.cap_normal_nonzero
 #print axioms XuGap.plane_det
-#print axioms XuGap.capTurn_det
+#print axioms XuGap.capTurn_proper
 #print axioms XuGap.capTurn_symm_det
 #print axioms XuGap.capTurn_symm_zero
 #print axioms XuGap.capTurn_symm_cont

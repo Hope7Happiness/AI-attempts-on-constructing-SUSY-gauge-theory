@@ -34,7 +34,7 @@ structure OrientedSite (C : MultipletChart Z F) (B : SpinKinematics Z.action)
   tensor : special ∈ C.evenTypes 2
   turn : SegmentTurn C x u s (F.rayCurrent u) (F.oneForm (spaceVector x) (conj u))
     (F.velocityB u (oppositeColumn u) special (spaceVector x))
-  aligned : turn.frame.aligned B
+  aligned : turn.frame.spinAligned B
 
 variable (o : OrientedSite C B x s u)
 

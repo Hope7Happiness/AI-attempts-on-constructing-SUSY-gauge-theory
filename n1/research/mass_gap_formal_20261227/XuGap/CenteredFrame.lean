@@ -43,8 +43,8 @@ def SegmentTurn.fluctuation (L : SegmentTurn C x u s a d b)
     D := L.D
     B := L.B
     lab := h
-    axes := ⟨h.scalar,L.current.low h.current L.axes.current,
-      L.velocity.low h.velocity L.axes.velocity,L.primitive.low h.primitive L.axes.primitive⟩
+    axes := ⟨h.scalar,L.current.lowComponent h.current L.axes.current,
+      L.velocity.lowComponent h.velocity L.axes.velocity,L.primitive.lowComponent h.primitive L.axes.primitive⟩
     scalar := w
     current := L.current
     velocity := L.velocity

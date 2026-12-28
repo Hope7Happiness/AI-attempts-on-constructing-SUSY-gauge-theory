@@ -38,7 +38,7 @@ theorem longSpin_dotted {a : ℂ} (h : conj a = a) :
   ext z i
   fin_cases i <;> simp [longSpin,dottedMap,h]
 
-theorem boostFactor_square (h : 0 < E) : boostFactor E (1/2)^2 = (E:ℂ)⁻¹ := by
+theorem boostFactor_half_sq (h : 0 < E) : boostFactor E (1/2)^2 = (E:ℂ)⁻¹ := by
   rw [sq,← boostFactor_add,show (1:ℝ)/2 + 1/2 = 1 by norm_num]
   rw [boostFactor,mul_one,Real.exp_log (by positivity : 0 < 1/E),one_div,Complex.ofReal_inv]
 
@@ -46,6 +46,6 @@ theorem boostFactor_square (h : 0 < E) : boostFactor E (1/2)^2 = (E:ℂ)⁻¹ :=
 #print axioms XuGap.longSpin_cancel
 #print axioms XuGap.longSpin_standard
 #print axioms XuGap.longSpin_dotted
-#print axioms XuGap.boostFactor_square
+#print axioms XuGap.boostFactor_half_sq
 
 end XuGap

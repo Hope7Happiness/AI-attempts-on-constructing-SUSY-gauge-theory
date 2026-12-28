@@ -15,7 +15,7 @@ variable {V τ : Type} [AddCommGroup V] [Module ℂ V]
 variable [MeasurableSpace Λ] {B : SpinKinematics Z.action}
     {g : Λ} {u v : WeylPair} {x k : Momentum} {E : ℝ}
 
-theorem spinUnit_time (i : Fin 2) : spinRay (spinUnit i) 0 = 1 := by
+theorem spinUnit_ray_time (i : Fin 2) : spinRay (spinUnit i) 0 = 1 := by
   fin_cases i <;> simp [spinRay_time,spinUnit,Pi.single_apply]
 
 theorem spinUnit_zero (k : Momentum) :
@@ -64,7 +64,7 @@ theorem RestAxes.time (k : Momentum) : Z.action.onMomenta r.rot k 0 = k 0 := by
   change ⟪k,spinRay (spinAxes u 0)⟫_ℝ + ⟪k,spinRay (spinAxes u 1)⟫_ℝ = _ at e
   linarith
 
-#print axioms XuGap.spinUnit_time
+#print axioms XuGap.spinUnit_ray_time
 #print axioms XuGap.spinUnit_zero
 #print axioms XuGap.spinUnit_one
 #print axioms XuGap.opposite_pair

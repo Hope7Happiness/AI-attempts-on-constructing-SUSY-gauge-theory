@@ -47,7 +47,7 @@ theorem PointLorentz.moving_ray (hb : f = boostFactor E 2 • R.act g b) (t : We
       boostFactor E 2 • R.act g (F.velocityB u (oppositeColumn u) b (spinRay t)) := by
   have m := SpinKinematics.exceptional_factor h k t
   have n := SpinKinematics.mixed_factor h t
-  rw [F.primitive_ray,F.primitive_ray,smul_smul,m,n,hb,R.mixed h,map_add]
+  rw [F.primitive_symmetric_ray,F.primitive_symmetric_ray,smul_smul,m,n,hb,R.mixed h,map_add]
   simp only [map_smul]
   have r : boostFactor E 2 = boostFactor E (1/2)*boostFactor E (3/2) := by
     rw [← boostFactor_add,show (1:ℝ)/2 + 3/2 = 2 by norm_num]

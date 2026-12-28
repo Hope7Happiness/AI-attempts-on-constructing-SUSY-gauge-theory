@@ -58,7 +58,7 @@ theorem SpinFrame.component.reference (h : T.component C j s f)
     T.reference_cut,T.reference_cut,h physicalUnit]
   simp [boostFactor,physicalUnit]
 
-theorem SpinFrame.component.low (h : T.component C j s f)
+theorem SpinFrame.component.lowComponent (h : T.component C j s f)
     {d : ℝ} (a : LowComponent C p s d) (hf : C.HasParity p f) :
     LowComponent C p f d := by
   obtain ⟨K,b⟩ := a.low
@@ -72,6 +72,6 @@ theorem SpinFrame.component.low (h : T.component C j s f)
 #print axioms XuGap.SpinFrame.reference_cut
 #print axioms XuGap.MultipletChart.full_entry
 #print axioms XuGap.SpinFrame.component.reference
-#print axioms XuGap.SpinFrame.component.low
+#print axioms XuGap.SpinFrame.component.lowComponent
 
 end XuGap

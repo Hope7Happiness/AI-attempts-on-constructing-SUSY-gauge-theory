@@ -24,7 +24,7 @@ variable (A : DottedContent D)
 theorem DottedContent.column (s : V) :
     R.act r.rot⁻¹ ((A.spin h).first s) = (A.spin h).fundamental s (conj u) := by
   have e := (A.covariant 1 0 (D.source h s)) r.rot⁻¹ (spinUnit 0)
-  rw [← dottedOne_power,dottedOne_zero,(SpinKinematics.columns r.reverse).1,
+  rw [← dottedOne_power,dottedOne_zero,(SpinKinematics.referenceColumns r.reverse).1,
     ← dottedOne_power] at e
   exact e
 
@@ -34,7 +34,7 @@ def DottedContent.frame :
   rotate := by
     intro s
     change _ = R.act r.rot⁻¹ (F.rightHook.q (spinUnit 1) s)
-    rw [R.right,(SpinKinematics.columns r.reverse).2]
+    rw [R.right,(SpinKinematics.referenceColumns r.reverse).2]
   commute := A.rotate _
   column := A.column r h
 

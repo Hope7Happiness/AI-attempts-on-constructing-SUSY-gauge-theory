@@ -26,7 +26,7 @@ include B in
 theorem SpinKinematics.cap_near_one (U : Set Λ) (hu : U ∈ 𝓝 1) :
     ∀ᶠ z : ℝ × ℝ in 𝓝 0, ∃ g ∈ U, A.momentum g = spatialTurn (capTurn z.1 z.2).symm := by
   letI : CompleteSpace SpaceRotation := properRotations_closed.completeSpace_coe
-  letI : Nonempty SpaceRotation := ⟨toSpaceRotation (capTurn 0 0) (capTurn_det 0 0)⟩
+  letI : Nonempty SpaceRotation := ⟨toSpaceRotation (capTurn 0 0) (capTurn_proper 0 0)⟩
   obtain ⟨R,g,hg,h⟩ := compact_lift_patch B.momentum_cont SpaceRotation.turn_cont
     (fun S => A.rotation S.iso S.iso_det) hu
   have t : Tendsto R.around (𝓝 0) (𝓝 R) := by

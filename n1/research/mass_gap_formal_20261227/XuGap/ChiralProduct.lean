@@ -1,4 +1,4 @@
-import XuGap.MeanTensor
+import XuGap.MeanTensorRead
 
 /-!
 # The two-color local identity at the scalar mean
@@ -40,11 +40,11 @@ structure ChiralProduct (P : PointParity R)
 variable (X : ChiralProduct P W s l Φ L)
 
 include X in
-theorem ChiralProduct.one : PointScalar P l :=
+theorem ChiralProduct.one : InvariantScalar P l :=
   ⟨P.project_label X.src.identity.1,X.unit⟩
 
 include X in
-theorem ChiralProduct.average : PointScalar P (Φ.part L ()) :=
+theorem ChiralProduct.average : InvariantScalar P (Φ.part L ()) :=
   X.mean.fixed ⟨P.project_label X.src.scalar.1,X.scalar⟩ _
 
 def ChiralProduct.root : ScalarRoot C s l L (A.spin h) Φ where

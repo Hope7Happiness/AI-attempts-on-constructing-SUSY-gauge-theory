@@ -44,9 +44,9 @@ def dottedStretch (n : ℕ) (a : ℂ) : Module.End ℂ (SpinSlots 1 (n+1)) where
   map_smul' c v := by ext i; simp; ring
 
 theorem dottedStretch_power (a : ℂ) (n : ℕ) (u : WeylPair) :
-    dottedStretch n a (dottedPower n u) = dottedPower n (longSpin a⁻¹ u) := by
+    dottedStretch n a (dottedMonomial n u) = dottedMonomial n (longSpin a⁻¹ u) := by
   ext i
-  simp [dottedStretch,dottedPower,longSpin,mul_pow]
+  simp [dottedStretch,dottedMonomial,longSpin,mul_pow]
   ring
 
 theorem dottedStretch_slot (a : ℂ) (n : ℕ) (i : Fin (n+1)) :

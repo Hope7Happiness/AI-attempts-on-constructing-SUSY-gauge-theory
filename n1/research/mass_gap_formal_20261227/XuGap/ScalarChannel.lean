@@ -20,18 +20,18 @@ variable {R : PointLorentz C B} (r : RestAxes B u)
 variable {P : PointParity R} {W : PointRotation (F.rightHook.q (spinUnit 1))}
   (h : R.Weights) (D : LeftCasimir P W)
 
-structure PointScalar (P : PointParity R) (s : V) : Prop where
+structure InvariantScalar (P : PointParity R) (s : V) : Prop where
   even : P.sign s = s
   fixed : ∀ g, R.act g s = s
 
-theorem PointScalar.sub (a : PointScalar P s) (b : PointScalar P l) (z : ℂ) :
-    PointScalar P (s-z • l) := by
+theorem InvariantScalar.sub (a : InvariantScalar P s) (b : InvariantScalar P l) (z : ℂ) :
+    InvariantScalar P (s-z • l) := by
   constructor
   · rw [map_sub,map_smul,a.even,b.even]
   intro g
   rw [map_sub,map_smul,a.fixed,b.fixed]
 
-theorem LeftCasimir.fix (e : PointScalar P s) : D.target h s = s := by
+theorem LeftCasimir.fix (e : InvariantScalar P s) : D.target h s = s := by
   have a : D.op s = (0:ℂ) • s := by rw [D.scalar _ e.fixed,zero_smul]
   have b : R.pull 1 s = (Real.exp 0:ℂ) • s := by
     rw [PointLorentz.pull,e.fixed,Real.exp_zero,Complex.ofReal_one,one_smul]
@@ -48,7 +48,7 @@ theorem LeftCasimir.half (s : V) (t : ℝ) :
 theorem LeftCasimir.scalar_source (s : V) : W.act (D.source h s) = 0 :=
   D.trivial _ (D.zero h s)
 
-#print axioms XuGap.PointScalar.sub
+#print axioms XuGap.InvariantScalar.sub
 #print axioms XuGap.LeftCasimir.fix
 #print axioms XuGap.LeftCasimir.half
 #print axioms XuGap.LeftCasimir.scalar_source

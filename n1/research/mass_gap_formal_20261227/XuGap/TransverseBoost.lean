@@ -25,7 +25,7 @@ theorem RestAxes.return_momentum (t : ℝ) (k : Momentum) :
   change Z.action.onMomenta r.rot (Z.action.onMomenta (r.returnBoost t) k) = _
   rw [← Z.action.onMomenta_mul,returnBoost,mul_inv_cancel_left,Z.action.onMomenta_mul]
   exact congrArg jointVector
-    (SpinKinematics.longitudinal (Real.exp_pos t) (B.backward t) (r.isom k))
+    (SpinKinematics.longitudinal_action (Real.exp_pos t) (B.backward t) (r.isom k))
 
 theorem RestAxes.return_fixed (ht : w 0 = 0) (hp : ⟪w,spinRay u⟫_ℝ = 0) (t : ℝ) :
     Z.action.position (r.returnBoost t) w = w := by

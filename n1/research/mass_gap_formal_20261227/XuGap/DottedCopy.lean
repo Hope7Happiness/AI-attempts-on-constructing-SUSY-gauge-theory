@@ -25,7 +25,7 @@ variable {P : PointParity R} {W : PointRotation (F.rightHook.q (spinUnit 1))}
 variable {v₀ : V} {G : SpinSlots 1 (n+1) →ₗ[ℂ] V}
 
 def PureDotted (R : PointLorentz C B) (G : SpinSlots 1 (n+1) →ₗ[ℂ] V) :=
-  ∀ g d, R.act g (G (dottedPower n d)) = G (dottedPower n (dottedMap (B.matrix g) d))
+  ∀ g d, R.act g (G (dottedMonomial n d)) = G (dottedMonomial n (dottedMap (B.matrix g) d))
 
 theorem PureDotted.stable (e : PureDotted R G) (g : Λ) (a : v₀ ∈ LinearMap.range G) :
     R.act g v₀ ∈ LinearMap.range G := by
@@ -34,7 +34,7 @@ theorem PureDotted.stable (e : PureDotted R G) (g : Λ) (a : v₀ ∈ LinearMap.
       (LinearMap.range G).comap ((R.act g).comp G) := by
     apply Submodule.span_le.mpr
     rintro _ ⟨z,_,rfl⟩
-    rw [← dottedPower_line]
+    rw [← dottedMonomial_line]
     exact ⟨_,(e g _).symm⟩
   exact b (show x ∈ Submodule.span ℂ (extremal 1 (n+1) '' univ) from
     (extremal_span 1 (n+1) isOpen_univ univ_nonempty).symm ▸ Submodule.mem_top)

@@ -52,7 +52,7 @@ variable {A}
 include hx in
 theorem RadialInputs.aligned (d : RadialInputs A s) (hn : ‖x‖ = 1/2) :
     Nonempty (RadialOPE A (r.site x) s (spinUnit 0)) :=
-  d _ (r.site_norm.trans hn) _ (spinUnit_time 0) (r.site_perp hx)
+  d _ (r.site_norm.trans hn) _ (spinUnit_ray_time 0) (r.site_perp hx)
 
 #print axioms XuGap.RestAxes.site_image
 #print axioms XuGap.RestAxes.site_norm

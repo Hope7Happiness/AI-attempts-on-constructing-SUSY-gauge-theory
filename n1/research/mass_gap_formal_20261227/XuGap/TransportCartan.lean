@@ -1,4 +1,4 @@
-import XuGap.LocalBoost
+import XuGap.AlignedPointBoost
 
 /-!
 # One left Cartan Ward identity, transported to every orientation

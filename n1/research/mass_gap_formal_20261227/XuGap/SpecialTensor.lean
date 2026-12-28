@@ -23,14 +23,14 @@ variable {R : PointLorentz C B}
 
 structure SpecialTensor (R : PointLorentz C B) where
   table : SpinSlots 1 (4+1) →ₗ[ℂ] V
-  anchor : table (dottedPower 4 (spinUnit 0)) = F.Bstar
+  anchor : table (dottedMonomial 4 (spinUnit 0)) = F.Bstar
   even : ∀ v, C.HasParity false (table v)
-  rotate : ∀ g d, R.act g (table (dottedPower 4 d)) =
-    table (dottedPower 4 (dottedMap (B.matrix g) d))
+  rotate : ∀ g d, R.act g (table (dottedMonomial 4 d)) =
+    table (dottedMonomial 4 (dottedMap (B.matrix g) d))
 
 variable (A : SpecialTensor R)
 
-def SpecialTensor.site (u : WeylPair) : V := A.table (dottedPower 4 (conj u))
+def SpecialTensor.site (u : WeylPair) : V := A.table (dottedMonomial 4 (conj u))
 
 theorem SpecialTensor.tensor : DottedTensor C B false A.table := by
   refine ⟨A.even,fun g d => ?_⟩
@@ -44,7 +44,7 @@ theorem SpecialTensor.curl (h : spinRay u 0 = 1) :
     F.Special (conj u) (oppositeColumn u) (A.site u) := by
   obtain ⟨g,hg⟩ := B.frame_rotation h
   have a := R.special h hg
-  rw [← A.anchor,A.rotate,(SpinKinematics.columns hg).1] at a
+  rw [← A.anchor,A.rotate,(SpinKinematics.referenceColumns hg).1] at a
   exact a
 
 theorem SpecialTensor.moving {E : ℝ} (h : boostFactor E (1/2) • B.matrix g u = v) :

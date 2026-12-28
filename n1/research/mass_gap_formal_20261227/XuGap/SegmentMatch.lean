@@ -41,7 +41,7 @@ def SegmentMatches (C : MultipletChart Z F) (s : V) :=
 
 theorem SegmentMatches.scalar (a : ScalarSource C s l)
     (A : CapLift Z.action) (r : SegmentMatches C s) :
-    LowComponent C false (C.fluctuation s l) 2 := by
+    LowComponent C false (C.scalarFluctuation s l) 2 := by
   refine MultipletChart.scalar_estimate A a.fluctuation_even a.fluctuation_mean ?_
   intro u hu
   obtain ⟨w,hw,ht,k⟩ := spatial_normal u
@@ -55,7 +55,7 @@ theorem SegmentMatches.physical (a : ScalarSource C s l)
   have d := r.scalar a A
   intro w hw ht
   obtain ⟨m⟩ := r w hw ht
-  refine ⟨m.x,m.nonzero,m.vector,s,C.fluctuation s l,a.fluctuation_even.1,
+  refine ⟨m.x,m.nonzero,m.vector,s,C.scalarFluctuation s l,a.fluctuation_even.1,
     a.fluctuation_center,m.K,?_⟩
   intro u hu k
   obtain ⟨z,b,hz,hb,p,⟨L⟩,f⟩ := m.data _ hu k

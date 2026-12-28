@@ -50,7 +50,7 @@ theorem PointLorentz.ray {E : ℝ} (h : boostFactor E (1/2) • B.matrix g u = v
   have e := scaled_column h
   rw [F.ray_polar,F.ray_polar,map_smul,R.right,R.axial,e,HookFrame.q_scale,
     LinearMap.smul_apply]
-  rw [← h,F.axial_scale,map_smul]
+  rw [← h,F.axial_homogeneous,map_smul]
   have k := boostFactor_pow E (1/2) 3
   norm_num at k
   rw [← k]

@@ -23,10 +23,10 @@ variable {C} {p : Bool} {s f : V} {j : ℝ} {u v : WeylPair}
   {T : SpinFrame Z u v} {m n : ℕ}
 variable [MeasurableSpace Λ] {B : SpinKinematics Z.action}
 
-def SpinFrame.aligned (T : SpinFrame Z u v) (B : SpinKinematics Z.action) :=
+def SpinFrame.spinAligned (T : SpinFrame Z u v) (B : SpinKinematics Z.action) :=
   ∀ E : GapScale, boostFactor E (1/2) • B.matrix (T.boost E).g u = v
 
-theorem SpinFrame.aligned.scaled (a : T.aligned B) (c : ℂ) (E : GapScale) :
+theorem SpinFrame.spinAligned.scaled (a : T.spinAligned B) (c : ℂ) (E : GapScale) :
     boostFactor E (1/2) • B.matrix (T.boost E).g (c • u) = c • v := by
   rw [map_smul,smul_comm,a E]
 
@@ -50,7 +50,7 @@ theorem MultipletChart.axialCovariance.scaled (h : C.axialCovariance B)
 
 theorem MultipletChart.axialCovariance.orbit (h : C.axialCovariance B)
     (p : ∀ i k, C.HasParity false (F.J i k))
-    (a : ∀ u, spinRay u 0 = 1 → ∃ v, ∃ T : SpinFrame Z u v, T.aligned B) :
+    (a : ∀ u, spinRay u 0 = 1 → ∃ v, ∃ T : SpinFrame Z u v, T.spinAligned B) :
     C.EvenOrbit 1 F.axialTable := by
   intro z
   let c := (Real.sqrt (nullChart z 0))⁻¹
@@ -61,14 +61,14 @@ theorem MultipletChart.axialCovariance.orbit (h : C.axialCovariance B)
     rfl
   obtain ⟨v,T,hT⟩ := a ((c:ℂ) • spinLine z) (by rw [g,unitNull_time])
   let y := (c:ℂ)⁻¹ • v
-  refine ⟨_,v,T,F.axialState (y,conj y),g,MultipletChart.axial_parity p _,?_⟩
+  refine ⟨_,v,T,F.axialState (y,conj y),g,MultipletChart.axialState_parity p _,?_⟩
   rw [F.axialTable_ray]
   intro E
   have b := hT.scaled (c:ℂ)⁻¹ E
   rw [inv_smul_smul₀ (Complex.ofReal_ne_zero.mpr (by unfold c; positivity : c ≠ 0))] at b
   exact h.scaled b
 
-#print axioms XuGap.SpinFrame.aligned.scaled
+#print axioms XuGap.SpinFrame.spinAligned.scaled
 #print axioms XuGap.MultipletChart.axialCovariance.scaled
 #print axioms XuGap.MultipletChart.axialCovariance.orbit
 

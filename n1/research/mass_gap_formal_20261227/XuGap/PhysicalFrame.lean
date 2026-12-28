@@ -27,13 +27,13 @@ variable (r : RestAxes B u)
 def RestAxes.frame (r : RestAxes B u) (R : PointLorentz C B) :
     SpinFrame Z u (spinUnit 0) where
   lab := r.lab
-  axes := spinUnit_time 0
+  axes := spinUnit_ray_time 0
   boost := r.boost
   spin e := by
     intro x
     rw [← r.left e,Z.core_scale,LinearMap.smul_apply,R.charge]
 
-theorem RestAxes.alignment : (r.frame R).aligned B := r.left
+theorem RestAxes.alignment : (r.frame R).spinAligned B := r.left
 
 theorem RestAxes.same_site (h : ⟪spaceVector x,spinRay u⟫_ℝ = 0) :
     (r.frame R).separation x (spatialPart (r.isom (spaceVector x))) := r.segment h

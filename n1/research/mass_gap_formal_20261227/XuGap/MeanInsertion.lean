@@ -63,8 +63,8 @@ theorem MeanInsertion.fix_sum (L : FinitePart) (T : Module.End ℂ V)
   linear_combination (norm := module) (1/2:ℂ) • g
 
 include M in
-theorem MeanInsertion.fixed (k : PointScalar P s) (L : FinitePart) :
-    PointScalar P (Φ.part L ()) :=
+theorem MeanInsertion.fixed (k : InvariantScalar P s) (L : FinitePart) :
+    InvariantScalar P (Φ.part L ()) :=
   ⟨M.fix_sum L _ k.even M.parity,
     fun g => M.fix_sum L _ (k.fixed g) (M.rotate.mono fun _ h => h g)⟩
 

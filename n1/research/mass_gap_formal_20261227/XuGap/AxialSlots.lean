@@ -35,7 +35,7 @@ theorem PointMultiplet.axialTable_ray (F : PointMultiplet Z.fields.susy V τ) (z
     Fin.sum_univ_two,extremal,PointMultiplet.axialState,PointMultiplet.axialForm,
     spinColumn,spinEval,spinLine,smul_add,smul_smul]
 
-theorem MultipletChart.axial_parity (h : ∀ i j, C.HasParity false (F.J i j))
+theorem MultipletChart.axialState_parity (h : ∀ i j, C.HasParity false (F.J i j))
     (v : WeylPair × WeylPair) : C.HasParity false (F.axialState v) := by
   simp only [PointMultiplet.axialState,PointMultiplet.axialForm,spinColumn,
     LinearMap.coe_mk,AddHom.coe_mk,spinEval,LinearMap.add_apply,
@@ -53,7 +53,7 @@ theorem MultipletChart.axial_slots (p : ∀ i j, C.HasParity false (F.J i j))
 
 #print axioms XuGap.PointMultiplet.axialTable_basis
 #print axioms XuGap.PointMultiplet.axialTable_ray
-#print axioms XuGap.MultipletChart.axial_parity
+#print axioms XuGap.MultipletChart.axialState_parity
 #print axioms XuGap.MultipletChart.axial_slots
 
 end XuGap

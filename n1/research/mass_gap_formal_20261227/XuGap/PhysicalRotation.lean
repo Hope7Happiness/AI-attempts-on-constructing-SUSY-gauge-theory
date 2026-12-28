@@ -26,19 +26,19 @@ theorem SpinKinematics.frame_rotation (B : SpinKinematics Z.action) (h : spinRay
   obtain ⟨g,hg⟩ := B.full _ ha
   exact ⟨g,fun i => by rw [hg,spinColumn_unit]⟩
 
-theorem dottedMap_unit (i : Fin 2) (M : Module.End ℂ WeylPair) :
+theorem dottedMap_basis (i : Fin 2) (M : Module.End ℂ WeylPair) :
     dottedMap M (spinUnit i) = conj (M (spinUnit i)) := by
   have a : conj (spinUnit i) = spinUnit i := by ext k; simp [spinUnit,Pi.single_apply]
   exact (congrArg (dottedMap M) a).symm.trans (dottedMap_conj M _)
 
-theorem SpinKinematics.columns (h : ∀ i, B.matrix g (spinUnit i) = spinAxes u i) :
+theorem SpinKinematics.referenceColumns (h : ∀ i, B.matrix g (spinUnit i) = spinAxes u i) :
     dottedMap (B.matrix g) (spinUnit 0) = conj u ∧
       dottedMap (B.matrix g) (spinUnit 1) = oppositeColumn u := by
-  simp [dottedMap_unit,h,spinAxes]
+  simp [dottedMap_basis,h,spinAxes]
 
 theorem PointLorentz.rotate (h : ∀ i, B.matrix g (spinUnit i) = spinAxes u i) :
     ColumnRotation F u (R.act g) := by
-  have e := (SpinKinematics.columns h).1
+  have e := (SpinKinematics.referenceColumns h).1
   constructor
   · intro i s
     have a := R.translate g s (spinUnit i) (spinUnit 0)
@@ -62,12 +62,12 @@ theorem PointLorentz.special (hu : spinRay u 0 = 1)
   apply (R.rotate h).special hu
   intro s
   have a := R.right g (spinUnit 1) s
-  rw [F.rightHook.q_unit,(SpinKinematics.columns h).2] at a
+  rw [F.rightHook.q_unit,(SpinKinematics.referenceColumns h).2] at a
   exact a
 
 #print axioms XuGap.SpinKinematics.frame_rotation
-#print axioms XuGap.dottedMap_unit
-#print axioms XuGap.SpinKinematics.columns
+#print axioms XuGap.dottedMap_basis
+#print axioms XuGap.SpinKinematics.referenceColumns
 #print axioms XuGap.PointLorentz.rotate
 #print axioms XuGap.PointLorentz.special
 

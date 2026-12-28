@@ -33,7 +33,7 @@ def RestAxes.boost (e : GapScale) : AdaptedBoost Z.action e where
     have a : splitPosition (r.isom k) =
         Z.action.momentum r.rot (splitPosition k) := split_joint _
     rw [Z.action.productMomentum,← a]
-    exact SpinKinematics.longitudinal e.prop.1 (B.long_matrix e) _
+    exact SpinKinematics.longitudinal_action e.prop.1 (B.long_matrix e) _
 
 theorem RestAxes.boost_matrix (e : GapScale) :
     B.matrix (r.boost e).g = longSpin (boostFactor e (1/2)) * B.matrix r.rot := by

@@ -48,11 +48,11 @@ theorem ScalarSource.ray_closed (z : WeylPair) : F.rightHook.q z s = 0 := by
 
 theorem ScalarSource.center_motion {d : V}
     (h : MovingSite F x u z s (F.rayCurrent u) d b) :
-    MovingSite F x u z (C.fluctuation s l) (F.rayCurrent u) d b := by
-  have e (i k : Fin 2) : F.deriv i k (C.fluctuation s l) = F.deriv i k s := by
-    rw [MultipletChart.fluctuation,map_add,map_smul,a.one_deriv,smul_zero,add_zero]
+    MovingSite F x u z (C.scalarFluctuation s l) (F.rayCurrent u) d b := by
+  have e (i k : Fin 2) : F.deriv i k (C.scalarFluctuation s l) = F.deriv i k s := by
+    rw [MultipletChart.scalarFluctuation,map_add,map_smul,a.one_deriv,smul_zero,add_zero]
   refine ⟨a.fluctuation_even.1,h.current,h.velocity,h.primitive,?_,?_,?_,h.curl⟩
-  · simp [MultipletChart.fluctuation,a.ray_closed,HookFrame.q,
+  · simp [MultipletChart.scalarFluctuation,a.ray_closed,HookFrame.q,
       PointMultiplet.rightHook,spinEval,a.one_bar,a.closed]
   · rw [h.first]
     simp only [HookFrame.direction,PointMultiplet.rightHook,e]

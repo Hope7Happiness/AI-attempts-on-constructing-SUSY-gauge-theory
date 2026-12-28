@@ -39,7 +39,7 @@ theorem PureDotted.diagonal {G : SpinSlots 1 (n+1) →ₗ[ℂ] V} (k : PureDotte
   have a : Submodule.span ℂ (extremal 1 (n+1) '' univ) ≤ LinearMap.ker L := by
     apply Submodule.span_le.mpr
     rintro _ ⟨z,_,rfl⟩
-    rw [← dottedPower_line]
+    rw [← dottedMonomial_line]
     apply LinearMap.mem_ker.mpr
     simp only [L,LinearMap.sub_apply,LinearMap.comp_apply,PointLorentz.pull,k _ _,
       B.inverse_forward,longSpin_dotted (by rw [map_inv₀,Complex.conj_ofReal] : conj ((Real.exp (t/2):ℂ)⁻¹) =

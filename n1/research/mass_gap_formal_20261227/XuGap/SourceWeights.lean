@@ -42,7 +42,7 @@ theorem DottedContent.half (s : V) :
   apply R.injective r.rot
   rw [r.apply_local,map_smul,A.return_source,D.half]
 
-theorem DottedContent.fixed (k : PointScalar P s) : (A.frame r h).act s = s :=
+theorem DottedContent.fixed (k : InvariantScalar P s) : (A.frame r h).act s = s :=
   k.fixed _
 
 #print axioms XuGap.DottedContent.return_source

@@ -23,21 +23,21 @@ variable [MeasurableSpace Λ] {A₀ : SpinKinematics Z.action} {u y' : WeylPair}
     {n : ℕ} {D : SpinSlots 1 (n+1) →ₗ[ℂ] V}
 
 def SpinKinematics.alignedRays (A₀ : SpinKinematics Z.action) :=
-  ∀ u, spinRay u 0 = 1 → ∃ v, ∃ T : SpinFrame Z u v, T.aligned A₀
+  ∀ u, spinRay u 0 = 1 → ∃ v, ∃ T : SpinFrame Z u v, T.spinAligned A₀
 
 structure DottedTensor (C : MultipletChart Z F) (A₀ : SpinKinematics Z.action)
     (p : Bool) (D : SpinSlots 1 (n+1) →ₗ[ℂ] V) : Prop where
   parity : ∀ t, C.HasParity p (D t)
-  form : ∀ g d, C.contravariant g (D (dottedPower n d))
-    (D (dottedPower n (dottedMap (A₀.matrix g) d)))
+  form : ∀ g d, C.contravariant g (D (dottedMonomial n d))
+    (D (dottedMonomial n (dottedMap (A₀.matrix g) d)))
 
 variable (h : DottedTensor C A₀ p D)
 
 include h in
 theorem DottedTensor.scaled {E : ℝ} {g : Λ}
     (k : boostFactor E (1/2) • A₀.matrix g u = y') :
-    PointTurn C g (boostFactor E (n/2)) (D (dottedPower n (conj u)))
-      (D (dottedPower n (conj y'))) := by
+    PointTurn C g (boostFactor E (n/2)) (D (dottedMonomial n (conj u)))
+      (D (dottedMonomial n (conj y'))) := by
   intro a b
   rw [dottedPower_scaled n k,map_smul,C.point_scale,← h.form _ _ a b]
 
@@ -54,8 +54,8 @@ theorem DottedTensor.frames (a : A₀.alignedRays) (z : ℂ) :
     rfl
   obtain ⟨v,T,hT⟩ := a ((c:ℂ) • spinLine z) (by rw [g,unitNull_time])
   let y := (c:ℂ)⁻¹ • v
-  refine ⟨_,v,T,D (dottedPower n (conj y)),g,h.parity _,?_⟩
-  rw [← dottedPower_line]
+  refine ⟨_,v,T,D (dottedMonomial n (conj y)),g,h.parity _,?_⟩
+  rw [← dottedMonomial_line]
   intro E
   have b := hT.scaled (c:ℂ)⁻¹ E
   rw [inv_smul_smul₀ (Complex.ofReal_ne_zero.mpr (by unfold c; positivity : c ≠ 0))] at b

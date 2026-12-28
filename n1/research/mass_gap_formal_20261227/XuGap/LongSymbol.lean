@@ -23,7 +23,7 @@ theorem longSpin_pair (h : 0 < E) (k : Momentum) (u z : WeylPair) :
       ((k 0:ℂ)+k 3)/(E:ℂ) := by exact_mod_cast (boost_light E k).1
   have b : (boostTime E k : ℂ) - (boostSpace E k 2 : ℂ) =
       (E:ℂ)*((k 0:ℂ)-k 3) := by exact_mod_cast (boost_light E k).2
-  have c : (E:ℂ) = (boostFactor E (1/2)^2)⁻¹ := by rw [boostFactor_square h,inv_inv]
+  have c : (E:ℂ) = (boostFactor E (1/2)^2)⁻¹ := by rw [boostFactor_half_sq h,inv_inv]
   rw [momentumPair_apply,momentumPair_apply,spinSymbol]
   change u 0 * (((boostTime E k:ℂ)+boostSpace E k 2)*z 0 +
     ((k 1:ℂ)-Complex.I*k 2)*z 1) + u 1 * (((k 1:ℂ)+Complex.I*k 2)*z 0 +
@@ -34,7 +34,7 @@ theorem longSpin_pair (h : 0 < E) (k : Momentum) (u z : WeylPair) :
   field_simp
   ring
 
-theorem SpinKinematics.longitudinal (h : 0 < E) (hg : B.matrix g = longSpin (boostFactor E (1/2)))
+theorem SpinKinematics.longitudinal_action (h : 0 < E) (hg : B.matrix g = longSpin (boostFactor E (1/2)))
     (k : Momentum) : Z.action.momentum g (splitPosition k) = forwardBoost E k := by
   have e : Z.action.onMomenta g k = jointVector (forwardBoost E k) := by
     apply momentumPair_ext
@@ -49,6 +49,6 @@ theorem SpinKinematics.longitudinal (h : 0 < E) (hg : B.matrix g = longSpin (boo
   exact (split_joint _).symm.trans ((congrArg splitPosition e).trans (split_joint _))
 
 #print axioms XuGap.longSpin_pair
-#print axioms XuGap.SpinKinematics.longitudinal
+#print axioms XuGap.SpinKinematics.longitudinal_action
 
 end XuGap

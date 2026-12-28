@@ -17,7 +17,7 @@ variable (C : MultipletChart Z F) (e : GapScale) {x y : Spatial}
 variable {C} {u v z d t : WeylPair}
   {s l a b f : V} {w : Momentum} {g : Λ} {p : Bool} {n : ℕ}
 
-theorem PointMultiplet.axial_scale (F : PointMultiplet Z.fields.susy V τ)
+theorem PointMultiplet.axial_homogeneous (F : PointMultiplet Z.fields.susy V τ)
     (u d : WeylPair) (c a : ℂ) :
     F.axialState (c • u,a • d) = (c*a) • F.axialState (u,d) := by
   simp only [PointMultiplet.axialState,map_smul,LinearMap.smul_apply,smul_smul,mul_comm a c]
@@ -46,7 +46,7 @@ theorem PointMultiplet.velocity_polar (F : PointMultiplet Z.fields.susy V τ)
     F.oneForm (spinRay t) d = F.c₁ • F.rightHook.q d (F.axialState (t,conj t)) := by
   rw [F.velocity_cart,F.cart_axial]
 
-#print axioms XuGap.PointMultiplet.axial_scale
+#print axioms XuGap.PointMultiplet.axial_homogeneous
 #print axioms XuGap.PointMultiplet.ray_polar
 #print axioms XuGap.PointMultiplet.velocity_cart
 #print axioms XuGap.PointMultiplet.cart_axial

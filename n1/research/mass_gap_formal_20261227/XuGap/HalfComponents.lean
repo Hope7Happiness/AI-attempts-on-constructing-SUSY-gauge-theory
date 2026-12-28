@@ -48,9 +48,9 @@ def dottedOne : WeylPair →ₗ[ℂ] SpinSlots 1 (1+1) where
   map_add' := by intros; rfl
   map_smul' := by intros; rfl
 
-theorem dottedOne_power (d : WeylPair) : dottedOne d = dottedPower 1 d := by
+theorem dottedOne_power (d : WeylPair) : dottedOne d = dottedMonomial 1 d := by
   ext ⟨i,j⟩
-  fin_cases j <;> simp [dottedOne,dottedPower]
+  fin_cases j <;> simp [dottedOne,dottedMonomial]
 
 theorem dottedOne_zero : dottedOne (spinUnit 0) = dottedBasis 1 0 := by
   ext ⟨i,j⟩

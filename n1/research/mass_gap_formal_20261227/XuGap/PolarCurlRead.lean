@@ -31,7 +31,7 @@ theorem PointMultiplet.column_eval (F : PointMultiplet Z.fields.susy V τ)
   rw [spinEval_interchange]
   simp only [F.slot_eval]
 
-theorem PointMultiplet.primitive_ray (F : PointMultiplet Z.fields.susy V τ)
+theorem PointMultiplet.primitive_symmetric_ray (F : PointMultiplet Z.fields.susy V τ)
     (u z t : WeylPair) (b : V) :
     F.velocityB u z b (spinRay t) =
       dottedDet (conj t) z • dottedDet u t • b +
@@ -45,6 +45,6 @@ theorem PointMultiplet.primitive_ray (F : PointMultiplet Z.fields.susy V τ)
 
 #print axioms XuGap.spinEval_interchange
 #print axioms XuGap.PointMultiplet.column_eval
-#print axioms XuGap.PointMultiplet.primitive_ray
+#print axioms XuGap.PointMultiplet.primitive_symmetric_ray
 
 end XuGap
