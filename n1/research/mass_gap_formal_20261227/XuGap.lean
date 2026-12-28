@@ -30,3 +30,4 @@ import XuGap.PhysicalCircle
 import XuGap.CircleInputs
 import XuGap.PhysicalGap
 import XuGap.SegmentGap
+import XuGap.SpecialGap

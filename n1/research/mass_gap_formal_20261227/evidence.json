@@ -196,6 +196,11 @@
       "file": "formal_centered_segment_review_dec28.md",
       "blob": "ba774af53f6ac3f0676017e3d241e3cb2730ca38",
       "input": "16d7fe080d9656e00c5280143f30eabb79a7fa71"
+    },
+    "special_input": {
+      "file": "formal_special_input_review_dec28.md",
+      "blob": "8c49ec7b347fc56fb115f1e9c2b835a86277daf9",
+      "input": "bbfee757e83c31600b3e06c70f1bf38f3e6a97f3"
     }
   },
   "modules": {
@@ -888,7 +893,21 @@
     "XuGap.ScalarSource": "1052288cc9341edc939019bda81ec0675e7a5f74",
     "XuGap.ScalarVariation": "0900849732e0f6af01c2fdeb0fc28290eba92caf",
     "XuGap.SegmentMatch": "303a3782a506f64861691d99de4fd78582725d04",
-    "XuGap.SegmentGap": "08596f7aa630942c3aa5a2c4aa4061c162bcf58d"
+    "XuGap.SegmentGap": "08596f7aa630942c3aa5a2c4aa4061c162bcf58d",
+    "XuGap.DottedDeterminant": "3776ad6b8bbbcd254a20c8e27800aa9ed95af2bd",
+    "XuGap.DottedSlot": "1d3f3c6180f60f83cefde828499575de02112850",
+    "XuGap.DottedMotion": "06ddd9bd0abc3fed819a64cbe7787f3ba78d397c",
+    "XuGap.DottedDerivative": "0fdb702cc59da0314644f5ce57295517569a1e8f",
+    "XuGap.PrimitiveTypes": "d8ad566026a34ee4c589f2c314e0fe98a8c3bf8e",
+    "XuGap.SpecialSlot": "159c4cc8537608bbfb81a2729625f2ed8c1fbfb4",
+    "XuGap.VelocityCurl": "0e04e8c7aa88cb8c98c2818ba72ff53db2de904e",
+    "XuGap.PhysicalDescent": "118c66bf3feacbedeb75f37284fb60c0e3f24d13",
+    "XuGap.AxialSlots": "1819ed1465512556d623684bce0e9c8e0c9311c3",
+    "XuGap.AlignedSpin": "e9c014fa8bffb87859c2aeb225a66a1ed4e49e1b",
+    "XuGap.OrientedSite": "129101ebb798ae7088d3400c4579b83b07b45018",
+    "XuGap.OrientedGap": "e99e76712720bdcfc7c7ebe0c5b146ba156ce8f3",
+    "XuGap.SpecialInputs": "f3b8ad43d0edeee93bd5a3e75a228c8cf397dccc",
+    "XuGap.SpecialGap": "e786e783eb92adfdd945fb4f79c41e27c7cea149"
   },
   "evidence": {
     "A3": [
