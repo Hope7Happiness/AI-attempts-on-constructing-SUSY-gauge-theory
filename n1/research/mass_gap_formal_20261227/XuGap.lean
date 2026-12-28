@@ -40,3 +40,4 @@ import XuGap.CircleInputs
 import XuGap.PhysicalGap
 import XuGap.LaboratoryGap
 import XuGap.OneMultiplet
+import XuGap.ScalarPower

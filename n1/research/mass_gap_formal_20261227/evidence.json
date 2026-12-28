@@ -1066,7 +1066,22 @@
     "XuGap.MotionSite": "bfd82c9ed812f8feef11ba19edb557f9f643cead",
     "XuGap.PolarRotation": "5ddb7fa84491b2a9c7e14594bb59cdf09139ffc7",
     "XuGap.TurnCurl": "2073d2fe6e4b3cd518436b1094d9e84d35317f9d",
-    "XuGap.OneMultiplet": "db07ed231a92066e3339ba99f964506e82085250"
+    "XuGap.OneMultiplet": "db07ed231a92066e3339ba99f964506e82085250",
+    "XuGap.ShellSmear": "a64d320bd455e52f19d9bdc26a58292621aa178a",
+    "XuGap.RemoteWords": "2e87808a8b608de9d35a79d8a3a907278a208c52",
+    "XuGap.PointCenter": "a44564de36972a1c28220fb8c7d20c53dca4785d",
+    "XuGap.CenterBand": "8901889204ef7fdc8335dd75569ed5daa518cd18",
+    "XuGap.BandDirections": "9e7c40cc0fecaea7bb9fe281f59cb79ff7e74295",
+    "XuGap.WeightVacuum": "7ce8f380f71c3e18db9bcdccb3658c89fc652013",
+    "XuGap.EvenSpinLaw": "7d1af07cf0c5ab2c5a4eb6a4e2e7b8d053fc31aa",
+    "XuGap.AxialWeight": "a4d535519cd4b03726e673b3cd249bf8dd518014",
+    "XuGap.AxialMatrix": "4f018c20e32c1d02a4a22cc41c7c71ae4e109e79",
+    "XuGap.CurrentUnit": "f99c0056a7911e374578ca663db7860bfdb8ef72",
+    "XuGap.ScalarEnergy": "51d5933895404b7a346974861c885d080d0ef95a",
+    "XuGap.LowLinear": "7b4bc28d263c7b0bc9b0c479ed6c6e5e8ccd3a90",
+    "XuGap.LowDeriv": "202b391c66e655116cbe2191d9041061d8f9c336",
+    "XuGap.LowDisplacement": "bfba61ff54f231b876ffb03efda7c60979699c02",
+    "XuGap.ScalarPower": "d191910a5829ed8ed0e558922711b78f364753ca"
   },
   "evidence": {
     "A3": [
