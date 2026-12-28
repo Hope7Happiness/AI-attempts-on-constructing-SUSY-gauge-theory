@@ -198,14 +198,20 @@ even when $M$ uses operators that could contract with it
 by an anticommutator. This is essential to the transfer
 identity below. The physical torus contains both signed
 test frequencies, and $K_{0,j}$ is invertible there by
-Pole (3) for large enough minimum side. The paired spin
-reality is preserved. Under the antiunitary the two
-frequencies are exchanged, the paired wedges are fixed,
+Pole (3) for large enough minimum side. The test
+intertwines the action on conjugate partner arrays.
+Under the antiunitary the frequencies are exchanged,
+the paired wedges are fixed,
 and both the full pair and the test in the denominator
-use the same right-end action. Thus in the paired
-frames the ratio averaged over the two signs commutes
-with the quaternionic structure on one Weyl block.
-Matrices on the left pass through the test on the left.
+use the same right-end action. Thus for a **paired**
+mark, with a quaternionic raw coefficient and an
+intertwining increment, the ratio
+averaged over the two signs commutes with the
+quaternionic structure on one Weyl block. There is
+no such claim for arbitrary complex coefficients.
+For example $M=\mathrm i X_\sigma$ gives $\mathrm i$ times
+the identity. Matrices on the left pass through the
+test on the left for all inputs.
 
 The following bounds hold with $m_L=\lceil L^{1/3}\rceil$,
 increasing $h$ after $L$ and then the minimum side,
