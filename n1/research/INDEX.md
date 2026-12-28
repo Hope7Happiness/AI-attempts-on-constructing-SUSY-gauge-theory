@@ -56,6 +56,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_actual_physical_window_history_20261228`](mass_gap_d01_actual_physical_window_history_20261228) | 12 | Actual finite physical cutoff, source history, and height read |  |
 | [`n1/research/mass_gap_d01_actual_positive_masks_and_source_column_dec29`](mass_gap_d01_actual_positive_masks_and_source_column_dec29) | 9 | Actual positive spectral masks and complete-coordinate source discrepancy |  |
 | [`n1/research/mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229`](mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229) | 11 | Actual rational spectral masks and all-rank native edge identities |  |
+| [`n1/research/mass_gap_d01_original_annealed_observer_gram_dec29`](mass_gap_d01_original_annealed_observer_gram_dec29) | 6 | Original history annealed observer Gram |  |
 | [`n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229`](mass_gap_d01_original_critical_log_source_and_borel_20261229) | 13 | Original actual D01 critical-log source estimates and Borel history |  |
 | [`n1/research/mass_gap_d01_ultrasoft_inverse_observer_scope_dec29`](mass_gap_d01_ultrasoft_inverse_observer_scope_dec29) | 11 | Original ultrasoft row and adaptive observer scope |  |
 | [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 1765 | From Xu's compressed estimates to a gap in invariant mass |  |
@@ -159,6 +160,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_p_alternative_20261228`](mass_gap_native_p_alternative_20261228) | 10 | A non-Abelian alternative admissible magnetic reference: transition and neutral lift |  |
 | [`n1/research/mass_gap_native_p_coercivity_20261228`](mass_gap_native_p_coercivity_20261228) | 7 | Actual magnetic P connection and smooth opposite-sector coercivity |  |
 | [`n1/research/mass_gap_native_p_smooth_floor_20261228`](mass_gap_native_p_smooth_floor_20261228) | 11 | Actual weighted magnetic color Hilbert space and smooth opposite coercivity |  |
+| [`n1/research/mass_gap_native_pair_scalar_gram_dec29`](mass_gap_native_pair_scalar_gram_dec29) | 4 | Exact four-component scalar Gram trace identities |  |
 | [`n1/research/mass_gap_native_pair_site_and_reduced_projection_20261229`](mass_gap_native_pair_site_and_reduced_projection_20261229) | 7 | Native pair-site algebra, Bessel bound and reduced occupied projection |  |
 | [`n1/research/mass_gap_native_path_defect_20261228`](mass_gap_native_path_defect_20261228) | 6 | Actual lifted signed path and adjoint curvature-defect bounds |  |
 | [`n1/research/mass_gap_native_physical_color_donor_20261228`](mass_gap_native_physical_color_donor_20261228) | 7 | Actual native physical color representation and original word basis |  |
@@ -227,6 +229,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_local_fixed_ratio_held_source_20261228`](overlap_e10_local_fixed_ratio_held_source_20261228) | 9 | Local elementary E10 fixed-ratio held-source comparison |  |
 | [`n1/research/overlap_e10_multiple_hit_joint_extension_20261228`](overlap_e10_multiple_hit_joint_extension_20261228) | 5 | Original unmasked multiple-hit joint extension |  |
 | [`n1/research/overlap_e10_one_U_two_local_active_W_only_dec29`](overlap_e10_one_U_two_local_active_W_only_dec29) | 3 | Original fixed rectilinear W-only gauge derivative, one U and two local equations |  |
+| [`n1/research/overlap_e10_original_current_raw_baseline_dec29`](overlap_e10_original_current_raw_baseline_dec29) | 4 | Actual one-local current-row and original weight-four mixed baseline |  |
 | [`n1/research/overlap_e10_original_physical_bilinears_source_release_dec29`](overlap_e10_original_physical_bilinears_source_release_dec29) | 9 | Actual original E10 physical six-bilinear source release |  |
 | [`n1/research/overlap_e10_single_local_equation_joint_weak_derivatives_20261228`](overlap_e10_single_local_equation_joint_weak_derivatives_20261228) | 4 | One actual local raw equation: joint weak source/history derivatives |  |
 | [`n1/research/overlap_e10_single_local_velocity_three_arm_canonical_roster_20261228`](overlap_e10_single_local_velocity_three_arm_canonical_roster_20261228) | 7 | One measured local equation and one physical velocity: complete isolated three-arm canonical roster |  |
