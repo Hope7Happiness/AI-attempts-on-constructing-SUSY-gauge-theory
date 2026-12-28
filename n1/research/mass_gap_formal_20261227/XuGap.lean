@@ -62,3 +62,4 @@ import XuGap.SpectatorGap
 import XuGap.PolynomialGap
 import XuGap.SeparatedGap
 import XuGap.ExteriorGap
+import XuGap.CartesianGap

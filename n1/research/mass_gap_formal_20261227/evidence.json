@@ -312,6 +312,11 @@
       "file": "formal_exterior_review_dec28.md",
       "blob": "0eac666e96629b8cf48ae24a8879b741ca08d110",
       "input": "97040593f3621f78978996336b0d471eb478a7ec"
+    },
+    "cartesian": {
+      "file": "formal_cartesian_review_dec28.md",
+      "blob": "092104967c05effb699003ee1706b682658146a5",
+      "input": "666c38d2342b64f50e8cb1e26bf5c64681f67fad"
     }
   },
   "modules": {
@@ -1545,7 +1550,27 @@
     "XuGap.ExteriorStates": "37d366da5c04d82c9e7ccd92fd09287abce870db",
     "XuGap.MomentGap": "f97c0ebd407534283adbed5a0e464ca138523506",
     "XuGap.IntegralGap": "36e35b977e7781a27b453b136fe7369bbbef636a",
-    "XuGap.ExteriorGap": "bb78042157094cebbf604911431520f6655c4eb6"
+    "XuGap.ExteriorGap": "bb78042157094cebbf604911431520f6655c4eb6",
+    "XuGap.AngularKernel": "bb2537d56166822aaa99ca1449ca87b1dbb1a7ab",
+    "XuGap.CartesianSpan": "a042ece3d5930b779e6380f5cd5516322bb6e901",
+    "XuGap.CoordinateMove": "352a2c754f2ee21fb2c927c3f1e52c19a6c221ce",
+    "XuGap.AngularCoefficients": "88a027721f68e9aeb09f6d4cc3708cdd035d39c2",
+    "XuGap.CartesianPull": "0aebe98dcedb38f70e22b9ce61cbe996eef99542",
+    "XuGap.CoordinateTurn": "e646948272f9220fa80e2c6733e3e3c9bc3bbd1d",
+    "XuGap.CartesianSlope": "c8703742257f2523abcb64174244c551b0a35322",
+    "XuGap.CartesianStable": "1d9481a0afffc232b51d264ea375d83325843ef1",
+    "XuGap.CoordinateSpeed": "2aedead397aeabca7dacc9fa17aeafa34af0fb2e",
+    "XuGap.GivensStep": "350255b6210056af5a47027ae6fb90e0cb7f4e36",
+    "XuGap.CartesianGenerator": "71f7a098b05b0cdd5220424959ae2dc7972a2d1f",
+    "XuGap.GivensSphere": "21de2ce211f4e1d3e5aa25c4938b9fa2f270b90d",
+    "XuGap.RadialDirection": "34ab0fef88dc5cb0d16d63b7dc23baf37b157b99",
+    "XuGap.UniformAngle": "ca40c73db2a62ee0143959063e616441c800ea1b",
+    "XuGap.AngularSupport": "32717bb0bda54e5a9f89d5bd8302062d3049d30c",
+    "XuGap.CartesianL2": "e447ed8739f78896ec7e4bab6442ed7e0364b8f6",
+    "XuGap.CartesianModes": "e72de8ce58a58c29f621cc3ef5a0178a637dfc99",
+    "XuGap.CartesianTable": "0b02e3ad43b8919b526cefd906f9a8f6ebe4b2ca",
+    "XuGap.CartesianComplete": "7db3c92c58c38b5fb4357e8592893a06ec724539",
+    "XuGap.CartesianGap": "51308577fd74d4d7d773075a546e5fe0df6ca6a1"
   },
   "evidence": {
     "A3": [
