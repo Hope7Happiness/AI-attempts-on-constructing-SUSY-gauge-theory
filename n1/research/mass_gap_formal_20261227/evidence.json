@@ -1045,7 +1045,16 @@
     "XuGap.BackError": "9b661c4df4cb8c3d3d0d190860b8b8b99f21510f",
     "XuGap.BackwardMotion": "859eb81e603786faec4b796fa74ae765e045db76",
     "XuGap.BothCircles": "bc8afdb2b092241be343e929ea6fcf2bbdd1804c",
-    "XuGap.PhysicalGap": "80760367a5d7da2e937abac7f2169bc5ce9de339"
+    "XuGap.PhysicalGap": "80760367a5d7da2e937abac7f2169bc5ce9de339",
+    "XuGap.RotatedKernel": "ff52b5b0117abbbab75bee00d3efc5c4b1e2c8f3",
+    "XuGap.WilsonAxes": "9f076b8652e7e412aa95720da65bc5b9eed97b56",
+    "XuGap.SingleExpansion": "31162a72cf660879f7adcd07876d2f36a9c76a50",
+    "XuGap.ScalarFrame": "565a7a801e9896f1a121109796732fafdc579836",
+    "XuGap.ReferenceLine": "31379e4927ebddaf815ec1586a28d8b5fe8888cd",
+    "XuGap.LaboratoryRay": "8239f576959120ced34558efa3452bfd07b86745",
+    "XuGap.DottedColumns": "8f97aa532732723235e9d619036c212ba01fb491",
+    "XuGap.LaboratoryCircle": "8cc94d7c6d63539b9f64df8c573847e70674a63e",
+    "XuGap.LaboratoryGap": "e7d3b5b722e3ec9fcd7e1c0c82fef8ebf7cbc4d9"
   },
   "evidence": {
     "A3": [

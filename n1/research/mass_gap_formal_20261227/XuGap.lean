@@ -38,3 +38,4 @@ import XuGap.PhysicalCircle
 import XuGap.CollisionCircle
 import XuGap.CircleInputs
 import XuGap.PhysicalGap
+import XuGap.LaboratoryGap
