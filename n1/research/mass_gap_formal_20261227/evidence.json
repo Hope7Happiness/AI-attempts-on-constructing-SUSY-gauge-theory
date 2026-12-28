@@ -317,6 +317,11 @@
       "file": "formal_cartesian_review_dec28.md",
       "blob": "092104967c05effb699003ee1706b682658146a5",
       "input": "666c38d2342b64f50e8cb1e26bf5c64681f67fad"
+    },
+    "realsum": {
+      "file": "formal_realsum_review_dec28.md",
+      "blob": "91e33bac7e74a8a0fcec26668aed3bafcfa26101",
+      "input": "fade87e96713692b2337451d2535607bbd9ba415"
     }
   },
   "modules": {
@@ -1570,7 +1575,22 @@
     "XuGap.CartesianModes": "e72de8ce58a58c29f621cc3ef5a0178a637dfc99",
     "XuGap.CartesianTable": "0b02e3ad43b8919b526cefd906f9a8f6ebe4b2ca",
     "XuGap.CartesianComplete": "7db3c92c58c38b5fb4357e8592893a06ec724539",
-    "XuGap.CartesianGap": "51308577fd74d4d7d773075a546e5fe0df6ca6a1"
+    "XuGap.CartesianGap": "51308577fd74d4d7d773075a546e5fe0df6ca6a1",
+    "XuGap.ExponentCover": "c0d75522f42dcbebacc6f6678e8e9f99fd2d980c",
+    "XuGap.KernelCoordinates": "33c5013bb5139f69047f259a69851ae7b27105c0",
+    "XuGap.KernelUniqueness": "f89f9f569792a98b6f9787e1c9af81e51c393722",
+    "XuGap.RadialBasis": "1cc6941179d6c8bc37cbe321183e0f93fda95848",
+    "XuGap.UniformPowers": "e65070e4f55931e780a1574b39032a5285dcfa52",
+    "XuGap.FixedShape": "47dd641dbbd59152a8fc260b3965fbd42e3bee5a",
+    "XuGap.PolynomialRows": "47c44799d05668934e28be4c1df104e6e80b8afe",
+    "XuGap.OrbitPower": "998ce084b5b5afc67f24682509388ad607d10c16",
+    "XuGap.RotatedRows": "dbe55d51e8133354d8d4fe5721c36c49e36ccffc",
+    "XuGap.AnalyticRows": "c2195da0370e55f193a08bcd69bd6d53e05416d9",
+    "XuGap.SlotVariation": "3a55af2488111767f782b20d562589e1394a2dc0",
+    "XuGap.TensorCurve": "77357f5496fb07e5c9e24d44b7328c2ba986633e",
+    "XuGap.TensorCircle": "7304267b0a37ef0f033a8ed938fae8dcf2b93e80",
+    "XuGap.SpinTransport": "000a0f558f23ec36b51b7aa2fda8fe7382b35d61",
+    "XuGap.RealAngularGap": "46b5b6ca8e101951cc3386c5581b2f6c4d5c4e9a"
   },
   "evidence": {
     "A3": [
