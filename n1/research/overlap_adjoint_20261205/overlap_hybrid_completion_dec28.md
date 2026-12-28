@@ -300,7 +300,19 @@ insertions on its whole complement. In
 particular $Q_i$ multiplies that integrand.
 Perform the sum in the polarized algebra
 and divide once by the original integrated
-vacuum. At fixed resolutions all operations
+vacuum. For clarity compute every pair removal at this
+**same** $t$ on every list and restriction,
+also on the separated experiment in §1.
+In particular use the extraction through $t$
+in Pairs §§4–5 for the ordinary Taylor
+polynomial. Project to $s$ without recomputing
+any Taylor coefficient. With no higher positions
+one can keep a sufficiently large fixed $t$
+or use the common stage choices below. The
+exact identity of §4 is for identical choices.
+With the actual vacuum numbers instead, the
+pair constants already have no dependence on
+the stopping level. At fixed resolutions all operations
 are finite and require no conditional
 normalization.
 
