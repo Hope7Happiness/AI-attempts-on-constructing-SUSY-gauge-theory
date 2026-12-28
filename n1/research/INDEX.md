@@ -114,6 +114,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_p_smooth_floor_20261228`](mass_gap_native_p_smooth_floor_20261228) | 11 | Actual weighted magnetic color Hilbert space and smooth opposite coercivity |  |
 | [`n1/research/mass_gap_native_path_defect_20261228`](mass_gap_native_path_defect_20261228) | 6 | Actual lifted signed path and adjoint curvature-defect bounds |  |
 | [`n1/research/mass_gap_native_physical_color_donor_20261228`](mass_gap_native_physical_color_donor_20261228) | 7 | Actual native physical color representation and original word basis |  |
+| [`n1/research/mass_gap_native_physical_sign_moments_star_twist_20261228`](mass_gap_native_physical_sign_moments_star_twist_20261228) | 9 | Actual physical sign moments, twisted path, adjoint and scalar entries |  |
 | [`n1/research/mass_gap_native_q_reality_color_torus_20261228`](mass_gap_native_q_reality_color_torus_20261228) | 10 | Actual occupied Q spin reality, color lift and periodic weight |  |
 | [`n1/research/mass_gap_native_reflected_deck_backlink_20261228`](mass_gap_native_reflected_deck_backlink_20261228) | 9 | Actual original native deck/frame and reflected finite fundamental edge |  |
 | [`n1/research/mass_gap_native_reflected_dirac_band_path_grid_20261228`](mass_gap_native_reflected_dirac_band_path_grid_20261228) | 14 | Actual reflected Dirac, Band and complete path-grid transfer |  |
