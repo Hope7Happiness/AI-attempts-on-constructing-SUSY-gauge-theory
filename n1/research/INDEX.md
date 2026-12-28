@@ -36,6 +36,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/continuum_20261123`](continuum_20261123) | 28 | The four-dimensional N=1 SU(2) continuum problem | #4 |
 | [`n1/research/continuum_20261124`](continuum_20261124) | 14 | Positive transfer and gauge-background locality |  |
 | [`n1/research/critical_closure_20261125`](critical_closure_20261125) | 22 | Critical Wilson blocking: stronger reference gaps and exact mass precision | #73 |
+| [`n1/research/e10_actual_nonlocal_shared_graph_and_columns_20261228`](e10_actual_nonlocal_shared_graph_and_columns_20261228) | 10 | Actual isolated nonlocal Eq with graph contacts and additional ordinary columns |  |
 | [`n1/research/e10_actual_reference_isolated_tree_eq_20261228`](e10_actual_reference_isolated_tree_eq_20261228) | 6 | E10: actual retained reference and first isolated nonlocal Eq source |  |
 | [`n1/research/e10_local_polynomial_typed_contact_recursion_20261228`](e10_local_polynomial_typed_contact_recursion_20261228) | 9 | E10: canonical one-local equation / physical velocity source recursion |  |
 | [`n1/research/flat_compact_gauge_response`](flat_compact_gauge_response) | 7 | Twenty curvature responses of the whole compact Wilson step at the flat field | #44 |
