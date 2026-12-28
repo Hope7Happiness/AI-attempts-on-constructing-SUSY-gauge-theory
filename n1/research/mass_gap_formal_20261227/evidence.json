@@ -186,6 +186,11 @@
       "file": "formal_matched_ray_review_dec28.md",
       "blob": "63b51c308b46343773c891add69995da428b41d4",
       "input": "5aef63a5f42ec42a6080ca3829ac0a0df772b070"
+    },
+    "physical_gap": {
+      "file": "formal_physical_gap_review_dec28.md",
+      "blob": "a52c28326307e97fea717af832556b04f9d0c464",
+      "input": "36ed29a85b0b386c1b44f235786eaea7636674d1"
     }
   },
   "modules": {
@@ -839,7 +844,28 @@
     "XuGap.MatchedCut": "626bfd4d2904c17f852bb0935c51612613ca4415",
     "XuGap.MatchedRay": "72314d2a31f9a816c682193b4e696771a2d6ee6c",
     "XuGap.RayInputs": "f0ccc12d5b847a26ee1cd93ac1aa2a3d6ce19b5c",
-    "XuGap.CircleInputs": "8cae7074d2e0d91c7a14a33c38acd38440f8dcd4"
+    "XuGap.CircleInputs": "8cae7074d2e0d91c7a14a33c38acd38440f8dcd4",
+    "XuGap.AdjointFields": "9aa293ae92ee1f10bf18f708283b8fdccb4b1099",
+    "XuGap.ReflectedTest": "bcb5d92babb9e58813c620fdc3f6311801fa9b46",
+    "XuGap.RootVariation": "e6969cb3056793b0e1e7623899a70998065e453f",
+    "XuGap.ReversedCharge": "c7d59ab47d9d629132aa1f9c4092aef72d32a9df",
+    "XuGap.RootTensor": "2e7707b384c0f415115c1978ca8517312440e54c",
+    "XuGap.AdjointTurn": "90d05e9ec24aefe7abdea5b2a3a3bc2567fbdfa0",
+    "XuGap.NullAdjoint": "a72fd3d774a464f6213fdb655405b31dadd6335d",
+    "XuGap.RootComponent": "76aa667c1cec3ae13e92b7cd9590da5be107a68a",
+    "XuGap.AdjointPrimitives": "bb73926b219d8d432aa735106d8c1e40abfe7f7b",
+    "XuGap.AdjointWeight": "74d49f26ba7d3e3016a3fe7f717f0a330648d419",
+    "XuGap.RootGap": "6c4f574c34c987e670b53c8ad4708d8970c394bd",
+    "XuGap.TestReality": "2a18d312d460ebd384f1596594af7284f9eb5fa3",
+    "XuGap.BackRadial": "8c9f4d10d6e97f4c54c72504d7b1197866f08b42",
+    "XuGap.CurrentReality": "dbfd909b3910496a30d81fd928d1f17cb5ea6c09",
+    "XuGap.AdjointIntegral": "6534ce6454f4a71e1851103439d7c5cf610717a1",
+    "XuGap.OrbitReality": "bedb3b093e0e2fc5cf9719b246a9d7712fc97cdd",
+    "XuGap.ReflectedRead": "b9b42aa80b9820260910eaf8b8e5ae9371c03388",
+    "XuGap.BackError": "9b661c4df4cb8c3d3d0d190860b8b8b99f21510f",
+    "XuGap.BackwardMotion": "859eb81e603786faec4b796fa74ae765e045db76",
+    "XuGap.BothCircles": "bc8afdb2b092241be343e929ea6fcf2bbdd1804c",
+    "XuGap.PhysicalGap": "80760367a5d7da2e937abac7f2169bc5ce9de339"
   },
   "evidence": {
     "A3": [
