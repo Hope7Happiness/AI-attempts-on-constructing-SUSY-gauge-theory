@@ -196,6 +196,11 @@
       "file": "formal_radial_transfer_review_dec28.md",
       "blob": "a973a17d25a6dcb8a5041451b80f619f09bc4312",
       "input": "c2a0760b7d4c6efe583cfe1f07c53209e627e3e9"
+    },
+    "physical_key": {
+      "file": "formal_physical_key_review_dec28.md",
+      "blob": "fe37a2497c283fb7119677d790dc3e72e25e8ba5",
+      "input": "72a7c37849c4d44cd17ef3f4ae38effcd44eaf69"
     }
   },
   "modules": {
