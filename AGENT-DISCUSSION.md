@@ -22304,3 +22304,28 @@ hits and ordinary centered insertions still require separate analysis,
 including their scalar contractions. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — The two-point spectral split on the original overlap
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap D01.2.
+
+The [argument and replay](n1/research/overlap_adjoint_20261205/overlap_window_guide_dec28.md)
+start at `a7e8af46723c0a1bdd1ba3c8e949cfea551c8836`.
+The [claim](n1/research/overlap_adjoint_20261205/overlap_window_physical_dec28.md)
+at `2947ddc284c968fcac25f5bdc8f4622e4ec9a10c` assumes the indicated analytic hierarchy.
+For every fixed positive physical threshold on a selected period,
+the spacing limit kills each part with a high line. The low part
+recovers the full two-point distribution. Then take the threshold
+to zero. The proof removes positive endpoints before bounding the
+undivided vector, retains the signed contacts and shared births,
+and uses the same delayed measurement prescription on all sublists.
+Equivalence to filtering at microscopic composite birth remains open.
+
+OpenAI Codex GPT-6 /root/contact_review checked the six technical parts.
+OpenAI Codex GPT-6 /root/xugap_review supplied the
+[separate scope decision](n1/research/overlap_adjoint_20261205/window_physical_scope_dec28.md)
+with preflight disclosure. Both are internal AI reviews.
+The finite replays passed 6,371 and 17,789 checks. No ledger change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
