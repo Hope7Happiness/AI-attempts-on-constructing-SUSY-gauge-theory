@@ -5,8 +5,8 @@ import StressProbes
 
 The expansion, field powers, nonzero root and continuum structure
 are inputs. The zero trace correction is used inside the projected observable only.
-No tested product, collision estimate, timelike
-suppression or spectral threshold is an input.
+The tensor expansion includes the Wilson decay and site product identifications.
+No separate six-product bound, timelike suppression or spectral threshold is used.
 -/
 noncomputable section
 open Filter Topology MeasureTheory Asymptotics Set
