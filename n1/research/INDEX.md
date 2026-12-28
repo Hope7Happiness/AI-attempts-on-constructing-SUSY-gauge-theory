@@ -74,6 +74,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_magnetic_weak_core_20261228`](mass_gap_magnetic_weak_core_20261228) | 7 | Magnetic weak Gaussian kernel and maximal annihilator gap |  |
 | [`n1/research/mass_gap_native_band_pair_20261228`](mass_gap_native_band_pair_20261228) | 8 | Native magnetic Band/Pair quantitative helpers |  |
 | [`n1/research/mass_gap_native_free_gradient_20261228`](mass_gap_native_free_gradient_20261228) | 15 | Actual finite native free overlap gradient floor and local transport aids |  |
+| [`n1/research/mass_gap_native_graph_projection_20261228`](mass_gap_native_graph_projection_20261228) | 9 | Actual weighted graph inverse and graph projection |  |
 | [`n1/research/mass_gap_native_path_defect_20261228`](mass_gap_native_path_defect_20261228) | 6 | Actual lifted signed path and adjoint curvature-defect bounds |  |
 | [`n1/research/mass_gap_native_sign_series_20261228`](mass_gap_native_sign_series_20261228) | 6 | Native magnetic finite weighted matrix sign-series identity |  |
 | [`n1/research/mass_gap_native_strip_convolution_20261228`](mass_gap_native_strip_convolution_20261228) | 5 | Actual lifted transported convolution and strip moments |  |
