@@ -42,6 +42,10 @@ blob **693327be07b624cd7c98344da10f6c6bab533fbb**, §§7–16 and
   **64b90e0074fa9b9a9a95203aedb9696c237441f2**.
 * [Bilinear (1) and (9)–(12)](overlap_bilinear_measured_contact_dec27.md)
   **de558f8f22bb2a9fc66af3b17f275a7d124ea5a7**.
+* [Breaking (16a)](overlap_schedule_breaking_dec26.md)
+  **0992360b2935d173f30409d694a615f25f76e188**.
+* [Retained §§3–4](overlap_ward_mass_retained_dec28.md)
+  **0f259f23f73aeeabee22681076625f26198c4c84**.
 
 ## 1. Formula on the original separated supports
 
@@ -148,7 +152,10 @@ the original pairs could not be restored this way.
 For a limit use the sampling, finite measurements,
 fixed graph $W_0$, shrinking families and common
 selection of Schedule §§1–4 within the above
-profile and site bounds. Use the clover components
+profile and site bounds. In particular use fixed
+Lipschitz sampling for the local ordinary profiles
+in this limit. The bounded moving weights allowed
+in (2) need not have Riemann limits. Use the clover components
 in their converging physical coordinates. Write
 $\mathfrak m_d$ for the joint elementary measure
 of Schedule §3. Let $d_*^{(d)}=\lim_N d_N$ in the
@@ -167,6 +174,14 @@ source and use the ordered placements of §1.
 | $Z_N b$ | $-J^\flat(\partial f)$ | $\mathsf O(4 d_*^{(d)}\mathsf Y_d^{-1} I;fb)$ |
 | clover current | corresponding physical field | $0$ |
 
+The middle column is for the full rows of the
+chosen output. For an individual charge piece
+project that column too, as in Expansion (3)
+and Products §5. For example, on plus output
+the untouched charge $+1$ piece is zero in the
+limit by those estimates with Breaking (16a),
+while a cubic hit on it can still have a mass
+reading. On minus output use the reflected rule.
 Here $I$ is the **signed column of the particular
 row and label** in Mass §2. Thus among the six
 parts only the overlap term can have a nonzero
@@ -236,7 +251,10 @@ With no local equation labels the last column
 is absent. With one and no local ordinary labels
 it can give a genuine physical mass correlation,
 even on a separated product, as in the gamma-trace
-example of Mass §2. In particular deleting all
+example of Mass §2 with one gauge equation and
+one local equation. There a separated passive
+mass detector may use a sufficiently large fixed
+retained level by Retained §§3–4. In particular deleting all
 unpaired directions in a neighborhood of the
 rows can change this prescription. We have
 kept the physical separations in (2)–(3).
