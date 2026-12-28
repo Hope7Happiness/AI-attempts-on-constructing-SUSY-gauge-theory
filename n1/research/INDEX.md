@@ -82,6 +82,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_C2_actual_separated_point_uniform_blocks_20261229`](mass_gap_h1_C2_actual_separated_point_uniform_blocks_20261229) | 13 | H1 C2: actual center-time block read and uniform separated point powers |  |
 | [`n1/research/mass_gap_h1_C2_actual_shape_average_dec29`](mass_gap_h1_C2_actual_shape_average_dec29) | 7 | Actual shape-average point read, uniform bound and adjoint |  |
 | [`n1/research/mass_gap_h1_C2_actual_shape_inner_outer_dec29`](mass_gap_h1_C2_actual_shape_inner_outer_dec29) | 8 | Actual normalized shape internal and external graph limits |  |
+| [`n1/research/mass_gap_h1_C2_actual_shape_locality_fubini_dec29`](mass_gap_h1_C2_actual_shape_locality_fubini_dec29) | 7 | Actual shape-local shifted field and time-average Fubini |  |
 | [`n1/research/mass_gap_h1_C2_actual_smooth_shape_graph_dec29`](mass_gap_h1_C2_actual_smooth_shape_graph_dec29) | 6 | Actual smooth shape graph approximation |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_matrix_and_pullback_20261229`](mass_gap_h1_C2_actual_time_matrix_and_pullback_20261229) | 16 | Actual H1 unit-time matrix, dilated point form and pullback separated fields |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_odd_refined_limit_20261228`](mass_gap_h1_C2_actual_time_odd_refined_limit_20261228) | 18 | Actual time-only odd refined Eq4 limit from original compact smears |  |
@@ -165,6 +166,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_donor_spin_bridge_20261228`](mass_gap_native_donor_spin_bridge_20261228) | 6 | Literal donor spin orientation bridge |  |
 | [`n1/research/mass_gap_native_fock_missing_mode_20261228`](mass_gap_native_fock_missing_mode_20261228) | 12 | Exact native Fock missing-mode bound and reduced graph inverses |  |
 | [`n1/research/mass_gap_native_free_gradient_20261228`](mass_gap_native_free_gradient_20261228) | 15 | Actual finite native free overlap gradient floor and local transport aids |  |
+| [`n1/research/mass_gap_native_gamma_field_chirality_quant_sample_dec29`](mass_gap_native_gamma_field_chirality_quant_sample_dec29) | 10 | Actual gamma/chiral field and full quantitative sample span |  |
 | [`n1/research/mass_gap_native_global_haar_20261228`](mass_gap_native_global_haar_20261228) | 22 | Actual native periodic complex Band symbol and its Haar coefficients |  |
 | [`n1/research/mass_gap_native_graph_projection_20261228`](mass_gap_native_graph_projection_20261228) | 9 | Actual weighted graph inverse and graph projection |  |
 | [`n1/research/mass_gap_native_gw_paired_rank_49_dec29`](mass_gap_native_gw_paired_rank_49_dec29) | 17 | Native paired low-rank algebra: exact 49-declaration audit |  |
