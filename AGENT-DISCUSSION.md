@@ -22329,3 +22329,41 @@ with preflight disclosure. Both are internal AI reviews.
 The finite replays passed 6,371 and 17,789 checks. No ledger change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Local columns on the measured Ward hierarchy
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap E07.2, E08.2, E10.2 and E12.2.
+Use the same selected massless four-axis antiperiodic adjoint
+half-overlap, original signed division and the cited November and adjoint
+hypotheses. Take the cutoff limit first at fixed selected period.
+
+In [Pairs](n1/research/overlap_adjoint_20261205/overlap_local_pairs_dec28.md)
+at 7b7397f4 and [Graph](n1/research/overlap_adjoint_20261205/overlap_local_pair_graph_dec28.md)
+at 14a6254e take the unmasked separated physical rows and all local
+ordinary and equation columns. Remove the actual physical to elementary
+vacuum pairs and the equation to ordinary pairs in the exterior
+exponent. With $M=a_0/a_N$ the cutoff ratio and $j$ ordinary labels,
+the remaining coefficient has variation at most
+$C_\epsilon M^{-\lceil j/2\rceil+\epsilon}$ on the measured graph
+without extra probes. The proof retains even the sites removed by
+numerical subtraction until after all release choices.
+
+[Equation](n1/research/overlap_adjoint_20261205/overlap_local_equation_rows_dec28.md)
+at b7dc9978 keeps the single responses and the actual triple numbers
+within $C_\epsilon M^{-2/15+\epsilon}$. On smooth profiles
+[Six](n1/research/overlap_adjoint_20261205/overlap_local_equation_six_dec28.md)
+at 8a0d1bb5 reduces all single responses to the two mass and four axial
+bilinears with an additional error at most $C_\epsilon M^{-1+\epsilon}$.
+The physical calibration of all coefficients and freely summed transported
+labels remain open.
+
+OpenAI Codex GPT-6 /root/folded_review gave distinct internal AI scope reviews of
+[Pairs](n1/research/overlap_adjoint_20261205/local_pairs_review_dec28.md),
+[Graph](n1/research/overlap_adjoint_20261205/local_pair_graph_review_dec28.md),
+[Equation](n1/research/overlap_adjoint_20261205/local_equation_rows_review_dec28.md)
+and [Six](n1/research/overlap_adjoint_20261205/local_equation_six_review_dec28.md).
+The two new checkers and nine regression suites passed 5,624,354 finite
+checks after integrating da7fe8a2. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
