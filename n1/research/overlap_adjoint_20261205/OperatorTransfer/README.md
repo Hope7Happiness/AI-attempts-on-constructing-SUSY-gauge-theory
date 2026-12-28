@@ -2,20 +2,20 @@
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · overlap-adjoint-20261205 · 28 December 2026 UTC
 
-Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author checks. This extends Shaoyang Guo's [physical field implication](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/7b72523421c6cbf519dd818ef1742df0d329fef5/n1/research/mass_gap_formal_20261227/PhysicalFields) at commit `7b72523421c6cbf519dd818ef1742df0d329fef5`. All Lean names below use that revision. The application is conditional on the stated continuum data. No independent review or change of grade is claimed.
+Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author checks. This extends Shaoyang Guo's [physical field implication](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/7b72523421c6cbf519dd818ef1742df0d329fef5/n1/research/mass_gap_formal_20261227/PhysicalFields) at commit `7b72523421c6cbf519dd818ef1742df0d329fef5`. All Lean names below use that revision. The application is conditional on the stated continuum data. The [existing independent AI review](../overlap_operator_transfer_review_dec28.md) applies to `03b11175` only. No change of grade is claimed.
 
 ## 1. Statement
 
-[`gap_of_single_fields`](PhysicalGap.lean) uses the sector, translations, currents, charge algebra, common domain, energy bounds, locality, cyclicity, primary identifications, stress and divergence laws, point variations, rotations, Lorentz and dotted actions, and nonzero anomaly coefficient of [`gap_from_tensors`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/TensorGap.lean). Keep the same cut maps and collision data. In particular $v^2=\xi\ne0$. For each probe use [`compactFields`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/CompactFields.lean), [`tensorExpansion`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/TensorExpansion.lean), and the following individual inputs. In label order the energy exponents refer to bounds on the operator norm of the entire point block at small positive energy $e$.
+[`gap_of_centered_fields`](PhysicalGap.lean) uses the sector, translations, currents, charge algebra, common domain, energy bounds, locality, cyclicity, primary identifications, stress and divergence laws, point variations, rotations, Lorentz and dotted actions, and nonzero anomaly coefficient of [`gap_from_tensors`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/TensorGap.lean). Keep the same cut maps and collision data. In particular $v^2=\xi\ne0$. For each probe use [`compactFields`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/CompactFields.lean), [`tensorExpansion`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/TensorExpansion.lean), and the following individual inputs. In label order the energy exponents refer to bounds on the operator norm of the entire point block at small positive energy $e$.
 
 | Compact field | Parity | Boost weight | Required power | Proved power |
 | --- | --- | ---: | ---: | ---: |
-| Scalar with the constant $v$ subtracted | even | $0$ | $2$ | |
+| Scalar with the constant $v$ subtracted | even | $0$ | | $2$ |
 | Null field | odd | $3/2$ | | $5/2$ |
-| Offset field | odd | $1/2$ | $5/2$ | |
+| Offset field | odd | $1/2$ | | $5/2$ |
 | Offset primitive | even | $2$ | $3$ | |
 
-[`gap_from_single_fields`](SingleGap.lean) only asks for data on the two finite probe lists chosen after the common theory. The [request](SingleRequests.lean) uses the tensor expansion on both lists, including the list where the parent accepted the weaker `expansionAt`. The final statement in [PhysicalGap](PhysicalGap.lean) uses data on all covered probes. In either version all six ordered product bounds and both tested collision bounds are conclusions of [`tensor_transfer`](PhysicalTransfer.lean).
+The scalar with the constant subtracted must have zero vacuum expectation. The previous `gap_of_single_fields` instead accepts the scalar and offset bounds as inputs. Its finite version [`gap_from_single_fields`](SingleGap.lean) only asks for data on the two finite probe lists chosen after the common theory. The [request](SingleRequests.lean) uses the tensor expansion on both lists, including the list where the parent accepted the weaker `expansionAt`. The centered theorem in [PhysicalGap](PhysicalGap.lean) uses data on all covered probes, in particular to recover mixed dotted coefficients. In all versions all six ordered product bounds and both tested collision bounds are conclusions of [`tensor_transfer`](PhysicalTransfer.lean).
 
 For the given sector with Hamiltonian $H$, vacuum $\Omega$ and energy projection $P(d)$ the conclusion includes one $d>0$ with
 
@@ -61,7 +61,54 @@ $$
 \qquad(0<e\le1).
 $$
 
-## 3. Uniform separation and even variation
+## 3. Zero transfer and the other two field powers
+
+For an even compact smear $A$ with $\langle\Omega,A\Omega\rangle=0$, set $A(x)=U(-x)AU(x)$. For a finite word sum $W$, each fixed $x$ and the diverging spatial sequence of [FarWords](FarWords.lean), locality eventually gives
+
+$
+\langle A(y)^\dagger P(e)u,W\Omega\rangle
+=\langle W^\dagger P(e)u,U(-y)A\Omega\rangle,
+\qquad y=\mathrm{coordinates}(\mathrm{spaceRay}(j)+x).
+$
+
+[FarCut](FarCut.lean) uses the vacuum orbit and uniqueness of the invariant vector. A uniform distance bound $M$ from a complex constant $z$ on the left forces $|z|\le M$. For a sequence of word sums with $W_j\Omega\to P(e)v$ the replacement costs at most
+
+$
+\|A^\dagger P(e)\|\ \|u\|\ \|W_j\Omega-P(e)v\|.
+$
+
+There is no graph norm on the last difference. [ClosedCuts](ClosedCuts.lean) passes the exclusion to the norm closure of the centered, eventually commuting cuts. This space contains the [centered point](CenteredPoint.lean) and its tested translates. A norm limit of shrinking low passes is translation invariant by [FixedLimit](FixedLimit.lean), hence zero in this space.
+
+For the shell let $\rho_j=4/(2^j)^2$ and let $U_j$ be the low pass at inverse radius $1/(e\rho_j)$. The initial plateau gives $U_0=\mathrm{block}(e)$. With an annular bound $C e^d\sqrt\rho$, [ShellSum](ShellSum.lean) gives
+
+$
+\|U_j-U_{j+1}\|\le 2 C e^d 2^{-j},\qquad
+\lim_{j\to\infty}U_j=0,\qquad
+\|\mathrm{block}(e)\|\le4 C e^d.
+$
+
+For the centered scalar fix a [finite partition](ShellCover.lean) of the shell. On each patch use its first spinor $z$ and the charge of the companion spinor with determinant one. For the patch test $f$ and the divided test $g$ of [RayDivision](RayDivision.lean), subscripts denote testing at scale $e\rho$. [ScalarCut](ScalarCut.lean) and [ScalarPower](ScalarPower.lean) give
+
+$
+e\rho\|\mathrm{scalar}_f\|
+\le 4\sqrt e\|\mathrm{null}_g\|
+\le 4 C \sqrt e\,e^2\sqrt e\,\rho\sqrt\rho
+=4 C e^3\rho\sqrt\rho.
+$
+
+Thus $d=2$ for the scalar. [SmearPowers](SmearPowers.lean) takes linear combinations at compact tests with a common restriction to time lines and the same limit of point cuts. The resulting subspace of smears of power $d$ is stable under an undotted variation with output power $d+1/2$ by [ChargePower](ChargePower.lean).
+
+For each nonzero spinor [AllSpinors](AllSpinors.lean) inserts one chart at the time covector. [NullPower](NullPower.lean) removes the factor $\bar c c^2$ for a nonzero spinor rescaling $c$. In the north and south basis of the parent, the [null polynomial](SymmetricRows.lean) at $(1,z)$ has coefficients indexed by $1,z,z^2$ and $1,\bar z$. [SpinCoefficients](SpinCoefficients.lean) recovers the two diagonal rows and the symmetric sum for each undotted index $i$. For the two off-diagonal rows the difference, in north-south minus south-north order, is
+
+$
+\mathrm{rowField}(\mathrm{north},i,\mathrm{south})
+-\mathrm{rowField}(\mathrm{south},i,\mathrm{north})
+=\tfrac12\,\mathrm{undotted}_i(\mathrm{scalar}).
+$
+
+The charge kills the integrated constant. The right side therefore has power $2+1/2=5/2$. [OffsetPower](OffsetPower.lean) recovers both rows, hence every offset, at that power. [ThreePowers](ThreePowers.lean) takes the exact point limits. No independent bound for the weight-$1/2$ offset is required.
+
+## 4. Uniform separation and even variation
 
 [SingleGrowth](SingleGrowth.lean) extends an eventual bound $B e^\Delta$ on $(0,a]$ to $(0,1]$ by increasing the coefficient to $\max(C,B,C\,2^n/a^\Delta)$ for point cost $C$ and order $n$. For $0\le\Delta\le3$ this bounds the scaled point $r^\Delta A$ on every scaled cut $u>0$ by the enlarged coefficient times $(1+u)^{3+n}$. This includes arbitrarily large intermediate energies.
 
@@ -88,7 +135,7 @@ $$
 
 for a word supported in the diamond of radius $rR$. Consequently [EvenTransfer](EvenTransfer.lean) gives $\|B\|\le4C u^3\sqrt\rho$.
 
-## 4. Common witnesses and conclusion
+## 5. Common witnesses and conclusion
 
 [SixProducts](SixProducts.lean) uses the label order of §1. Keep the two orders in every pair.
 
@@ -100,7 +147,7 @@ for a word supported in the diamond of radius $rR$. Consequently [EvenTransfer](
 
 Take $A$ twice the sum of the absolute values of the six coefficients. For the two collision terms, `tensor_expansion` supplies the same weighted data and finite high-component expansion. `weighted_expansion` constructs the local even word from those data. [CollisionTransfer](CollisionTransfer.lean) takes $r=1$ in the even estimate and sums the individual odd estimates, each of weight at least $3/2$, over the actual finite component list. The maximum of $A$ and the two collision coefficients works simultaneously for $0<\rho\le1$ and all sufficiently small positive $e$. The cut threshold is independent of $\rho$. This proves `transferBounds`. The two finite requests now feed `gap_from_tensors`. The vacuum equation, rank-one projection and future condition follow from `Sector.action`, `Sector.ground`, `rank_one` and `physical_spectrum`.
 
-## 5. Reproduction
+## 6. Reproduction
 
 Use Python 3.12 or newer, Lean 4.19.0 (commit `6caaee842e94`), and the built dependencies of the parent package, including Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`. The Git object of the parent must be present. Run from the repository root with a fresh output directory. The driver extracts the pinned tree and rejects project objects on the incoming library path.
 
@@ -126,9 +173,9 @@ cat "$out/native/verified.json"
 
 For a separately completed **trusted local** [parent replay](../../mass_gap_formal_20261227/PhysicalFields/REPLAY.md) pass `--fields /absolute/path/to/parent-output`. It must match the pinned input and audit digests, all object hashes in its local records, all public theorem lists and log hashes. A cache cannot certify its own origin. The default rebuilds the parent. [Sources.sha256](Sources.sha256) lists the full extension. [verify_transfer.py](verify_transfer.py) checks closure, declaration lists, each public axiom report, and the joint import at `--trust=0`.
 
-The author replay built 690 parent modules with 4,107 public reports, then 33 extension modules with 123 public reports and a declaration-free combined import. The extension produced no warnings. The reports use only `propext`, `Classical.choice` and `Quot.sound`.
+The author replay built 690 parent modules with 4,107 public reports, then 53 extension modules with 184 public reports and a declaration-free combined import. The extension produced no warnings. The reports use only `propext`, `Classical.choice` and `Quot.sound`.
 
 | SHA-256 | Parent | Extension |
 | --- | --- | --- |
-| `inputs.json` | `bc596a8b2ac56e80474012ba7913e028eb5f489dcfeab2d268bd57f9e098fc99` | `94362b88b11aa835d859ebaecb173d5d79f716aca62956ef2696a95755ddd136` |
-| `audit.json` | `ab7ffa1f91d370fc4f75d6caae9e666a30cebcdb4497203421fda6f71f49478b` | `c896ec86fa2eda77b8e234b18170ee89f9813008ca5711c3c3e1a11248d78bed` |
+| `inputs.json` | `bc596a8b2ac56e80474012ba7913e028eb5f489dcfeab2d268bd57f9e098fc99` | `f5abc9371b7bd82ef8b876126c3280e341777ef05ff014c341014147cbfb6f2d` |
+| `audit.json` | `ab7ffa1f91d370fc4f75d6caae9e666a30cebcdb4497203421fda6f71f49478b` | `dd173ec9a3b8830ec22d680a4be7e46f556928c511066300ab7233a78b22bf6a` |

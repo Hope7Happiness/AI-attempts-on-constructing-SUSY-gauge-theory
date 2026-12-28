@@ -25,7 +25,7 @@ PACKAGE = "n1/research/mass_gap_formal_20261227"
 DRIVER = "a9838f4ee77672847043c9ef5bcb065a8682e1ad5d614d34d6f026b9a55a8b58"
 INPUTS = "bc596a8b2ac56e80474012ba7913e028eb5f489dcfeab2d268bd57f9e098fc99"
 AUDIT = "ab7ffa1f91d370fc4f75d6caae9e666a30cebcdb4497203421fda6f71f49478b"
-PINS = "850c6c9be52b21d3353dfb2dbc6afe4c40885462f74eff55f6753128cf39196d"
+PINS = "57bc464797ab6e2827f1dc8514a4e04961b05268876c063b93fcb49b9ba46485"
 ENDPOINT = "PhysicalGap"
 
 
@@ -89,7 +89,8 @@ def sources(out, tools, v, info):
             seen.add(k)
             todo.extend(graph[k])
     check(seen == graph.keys(), "proof outside endpoint closure")
-    check("XuGap.EnergyUnits.gap_of_single_fields" in names, "missing gap theorem")
+    check({"XuGap.EnergyUnits.gap_of_single_fields", "XuGap.EnergyUnits.gap_of_centered_fields"}
+          <= names, "missing gap theorem")
     tools["write"](out / "inputs.json", pack)
     return list(graphlib.TopologicalSorter(graph).static_order()), code, pack
 
