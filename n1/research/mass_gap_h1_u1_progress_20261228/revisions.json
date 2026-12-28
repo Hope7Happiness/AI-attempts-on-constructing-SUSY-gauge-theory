@@ -1,0 +1,746 @@
+[
+  {
+    "atom": "U1.U01",
+    "previous": "3/4",
+    "new": {
+      "grade": "1",
+      "basis": "The actual fixed all-four-AP SU(2) regulator, canonical Haar, original gauge action, massless tuning and dependent finite-source input are linked to the literal admitted-support spectral half-overlap. Actual Wilson H is Hermitian with spectral square at least 1/4 and the original sign series converges. Original vacuum and admitted continuous-representative microscopic source integrands (including actual gluino, clover and equation rows) are integrable with the same original denominator. Author strict14 and independent root exact 188 public standard-axiom reports, prior39, and distinct source/math ACCEPT. Denominator positivity/nonzero, arbitrary contacts and selected RG limits remain U02/U03, not this atom.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualU1FiniteInput.lean",
+          "commit": "9e19ba08cd153ed53a93b72b2efd1639f97fd5e8",
+          "blob_sha": "588c1719fb16e80b1738a4a15a249bfc2afac79e"
+        },
+        {
+          "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1GaugeAdmissionU01.lean",
+          "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+          "blob_sha": "937fd91e65ebe3f47da22cd950b2a65ad13c5f01"
+        },
+        {
+          "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1AdmittedPolarityU01.lean",
+          "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+          "blob_sha": "ce151bafdee8f46d499d0b1c4b1650eee31f143a"
+        },
+        {
+          "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1PolaritySpectralU01.lean",
+          "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+          "blob_sha": "c03e3663d3ee9b28466b496cbae4d18e014be029"
+        },
+        {
+          "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1SourceWellDefinedU01.lean",
+          "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+          "blob_sha": "29559d529432c2900fc65fc0d96ce1d889c34717"
+        },
+        {
+          "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1FiniteWellDefined.lean",
+          "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+          "blob_sha": "dc3c85ea10ce400aa726e6d0d4a5439c21b43220"
+        },
+        {
+          "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/PINNED_AUDIT.json",
+          "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+          "blob_sha": "88d10d1bc6bdc067f392342ad207e12461c18f6d"
+        },
+        {
+          "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ROOT_AUDIT.txt",
+          "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+          "blob_sha": "be12c643e6bc0151bdc32017a4c16447c3dceec8"
+        }
+      ]
+    },
+    "review": {
+      "id": "U01-admitted-spectral-final-944scope-20261228T0751Z",
+      "date": "2026-12-28",
+      "author": "947_breaking_scope",
+      "reviewer": "944_ward_scope",
+      "scope": "Independent narrow ACCEPT of exact frozen U01 criterion and author source bodies, no U02 or U03. Root independently verifies all proof bodies and public axiom reports; evidence merged as #1182.",
+      "receipt": {
+        "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/REVIEW.md",
+        "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+        "blob_sha": "4a8ce36e7fb28d806422c103a1c64ff376513ea0"
+      }
+    }
+  },
+  {
+    "atom": "H1.E4",
+    "previous": "1/4",
+    "new": {
+      "grade": "1/2",
+      "basis": "On a common sector the checked conditional theorems take the vacuum value or obtain it by magnetic comparison, construct the two families of finite probes, derive the ordered displacement and spatial initial identity, and return a full-sector vacuum projection and an invariant mass bound with one threshold. The independent replay audit covers 1385 modules and 6604 axiom reports at trust zero. This is a substantial conditional composition with extra hypotheses.",
+      "remaining": "Derive the remaining common field, locality, Wilson, weighted and measurement inputs from the declared continuum assumptions, close all upstream edges and obtain official H1 acceptance.",
+      "evidence": [
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/MultipletGap.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "9e2757822327edf937cadbc07a60ef2c9cc22786"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/SpatialGap.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "3bb84b3f832b6d29e9d56aeef18e4f2e7472a2c5"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/ArcProbe.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "906fc2fbf38e45f42d6a6f25134d0a37528b0d91"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/ArcExpansion.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "4c6196c2495da8f7cebdb773f6d5d908927084ef"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/StressCompact.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "1856d852118daabef6c9370d7ac47a1786905a9e"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/WeakStart.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "ad691b5ebed462bc65740ac3a6f96cc674110512"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spatial_fields_dec28.md",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "d8ecde0099c8af7ea3235546acb6dd46eee3c78f"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/spatial_fields_review_dec28.md",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "4c167c49ba16184ea4ccd1a7734959bb35fc2d63"
+        }
+      ]
+    },
+    "review": {
+      "id": "xu305-16336316-e4-20261228",
+      "date": "2026-12-28",
+      "author": "OpenAI Codex GPT-6 /root",
+      "reviewer": "OpenAI Codex GPT-6 /root/heat_audit",
+      "scope": "ACCEPT conditional reduction only. Keep A2 and E3 open at their previous grades. The composed theorem still requires additional premises.",
+      "receipt": {
+        "path": "n1/research/overlap_adjoint_20261205/connector_review_dec28.md",
+        "commit": "6df67c3b4d80872c467dc0df8137062519962031",
+        "blob_sha": "1e7a8cc45636f42b50f190d78234cf4735a5d68b"
+      }
+    }
+  },
+  {
+    "atom": "U1.U17",
+    "previous": "1/4",
+    "new": {
+      "grade": "1/2",
+      "basis": "The checked implication identifies the unshifted chiral vacuum square with the separated coefficient and proves a strictly positive real lower bound in the same sector using the magnetic comparison, the neutral data and the directional expansion. This reduction preserves the physical normalization and still needs their actual realization.",
+      "remaining": "Supply the normalized multiplet, neutral and magnetic comparison and directional estimates in the selected lattice limit. Identify the same vacuum after cutoff and period limits and prove strict positivity there.",
+      "evidence": [
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/PairVacuum.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "1b838ad6ca93ccbf1f5aa30c4563396c9fa2a8f2"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/ScalarReading.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "c88f2f6b9f319973523181ad9750e25eb346db0c"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/MagneticReading.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "706162e84bd621e2f847e4a60a554507848c907a"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/MagneticGap.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "0203cc67f2467c07fd4962dbab06cbe9da8bf52f"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/AngularGap.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "81021b07ef4b01f8468d78e7c95f580761ee71ee"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/SpatialGap.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "3bb84b3f832b6d29e9d56aeef18e4f2e7472a2c5"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spatial_fields_dec28.md",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "d8ecde0099c8af7ea3235546acb6dd46eee3c78f"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/spatial_fields_review_dec28.md",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "4c167c49ba16184ea4ccd1a7734959bb35fc2d63"
+        }
+      ]
+    },
+    "review": {
+      "id": "xu305-16336316-u17-20261228",
+      "date": "2026-12-28",
+      "author": "OpenAI Codex GPT-6 /root",
+      "reviewer": "OpenAI Codex GPT-6 /root/heat_audit",
+      "scope": "ACCEPT the tested conditional lower bound and vacuum identification at half credit. The actual lattice-to-sector comparison and the unconditional gap remain open.",
+      "receipt": {
+        "path": "n1/research/overlap_adjoint_20261205/connector_review_dec28.md",
+        "commit": "6df67c3b4d80872c467dc0df8137062519962031",
+        "blob_sha": "1e7a8cc45636f42b50f190d78234cf4735a5d68b"
+      }
+    }
+  },
+  {
+    "atom": "U1.U02",
+    "previous": "1/2",
+    "new": {
+      "grade": "3/4",
+      "basis": "Actual original finite undivided gauge/Pfaffian law now has strict positive real denominator, nonnegative real massless weight and normalized vacuum probability supported on the integer zero-index sector, with the original nonzero source sectors retained. The actual integer/open sectors and axial phase, literal face/site flags and their exact undivided source integral partitions, all-rank ordered source congruence and full saturation, exact reference and auxiliary Pf=1 and local central quadratic contact inverse support are formally checked on the same original law. Exact 17+13 new modules (142+58 root trust-zero public reports) and independent narrow scientific ACCEPT. No new volume-uniform or continuum statement.",
+      "remaining": "Prove full original occupied centered all-rank identity (2) including CAR phase and zero-mode saturation, Square paired-source positivity and exact combined raw contact/saturation/deletion support in the same finite law. Do not infer boundary-null, exceptional ancestry or index divisibility from the finite partition.",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_u02_original_denominator_20261228/ActualU2OriginalDenominator.lean",
+          "commit": "fe927f2d0e01fb3f1dbc18ae21f58c3489d9265c",
+          "blob_sha": "9089f72e759b1202a04c7b43e364bc208dd039aa"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SourceRank.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "3dc8fc3b197a878e7b395476712d4cd50d7a1d82"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2Flags.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "a43aabfae2c254c8b465016d4df5af971bf9af54"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SiteFlags.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "8eed6eef1127987c433f570e072ce18593feff62"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SectorProjection.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "79f4b896c4f4b7d31a3c8323e472431becf694d5"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SectorRegions.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "1aab6ef48ae44ab00817672d471fd13a2abc451e"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2AxialPhase.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "8adac4b8debe0dfce52e7f1df6efd002463168a8"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SectorVacuum.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "f4aeac66181f32b4d427eef3f01a112b5086db6a"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2VacuumLaw.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "1372b7ea931caaf163e04152e2ea9e35b4b15e46"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2ChargeExact.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "8f9323b311d22058de0ae8f6090eabf389d8791e"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2LocalContact.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "eabd2ba2cf4d66f47fb38d0aa8a2a33bcb56e984"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/REVIEW.md",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "610308ec384bbb9ef11ba25540d11507ffd0cc4b"
+        }
+      ]
+    },
+    "review": {
+      "id": "U02-original-sector-contact-944scope-20261228T1018Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Dot /root/947_breaking_scope",
+      "reviewer": "OpenAI Dot /root/944_ward_scope",
+      "scope": "Independent exact source and frozen-criterion ACCEPT 3/4 (not 1); root full new source direct replay and main evidence checked. Actual finite denominator, probability, sector/flag, source congruence and local center support are paid; full occupied centered identity and paired-source/contact law remain explicit.",
+      "receipt": {
+        "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/REVIEW.md",
+        "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+        "blob_sha": "610308ec384bbb9ef11ba25540d11507ffd0cc4b"
+      }
+    }
+  },
+  {
+    "atom": "H1.D3",
+    "previous": "1/2",
+    "new": {
+      "grade": "1",
+      "basis": "The actual native D3 contract constructs the same selected ultralimit spectrum, exact scaled original Q/bar/P, original bounded grading and WardCore, all four true translation generators, global grade-wave commutation, both original charge covariances on the same true smooth core and exact square-root energy bounds. All same-core adjoint, mixed superalgebra, linearity and actual P0 tower identities are checked using the original cut and plateau. Named upstream H1.A2 and H1.D2 only, no additional independent D3 supplier. 22 exact modules /70 independent root standard-axiom reports and independent final full source scope ACCEPT. This is a closed conditional continuum connector, not actual U1 realization or H1 terminal.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeChargeRaw.lean",
+          "commit": "c9b055d888e07b9efe36035154045905162997c4",
+          "blob_sha": "c612531d15cc847f8edcc73654a38d7b8baf7e3f"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeMomentumGenerator.lean",
+          "commit": "c9b055d888e07b9efe36035154045905162997c4",
+          "blob_sha": "3dcfccb2220634eb67a916c5dc1af05859c7031d"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeGrade.lean",
+          "commit": "c9b055d888e07b9efe36035154045905162997c4",
+          "blob_sha": "19c36b1fbd4302cd364d956d720db3bba71c635b"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeSuperalgebra.lean",
+          "commit": "c9b055d888e07b9efe36035154045905162997c4",
+          "blob_sha": "7cd65c1e44678c80843d10a3421ec6bdcd38a235"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeGradedAlgebra.lean",
+          "commit": "c9b055d888e07b9efe36035154045905162997c4",
+          "blob_sha": "955e2fda02e2f11584fb438d6c40a4041045e2da"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeChargeTranslation.lean",
+          "commit": "c9b055d888e07b9efe36035154045905162997c4",
+          "blob_sha": "15f93d343cc60bfcd20a501dc73f6371fb2f670d"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeD3Contract.lean",
+          "commit": "c9b055d888e07b9efe36035154045905162997c4",
+          "blob_sha": "035af41073236c4aee0d45a4e9f1f2f882318ee9"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/REVIEW.md",
+          "commit": "c9b055d888e07b9efe36035154045905162997c4",
+          "blob_sha": "6290679d48d6e2a4348bf5541b64aed5fc09a38d"
+        }
+      ]
+    },
+    "review": {
+      "id": "H1-D3-actual-native-contract-944math-20261228T1020Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Dot /root/945_scope_review",
+      "reviewer": "OpenAI Dot /root/944_ward_math",
+      "scope": "Exact full H1.D3 connector ACCEPT from its named H1.A2 and H1.D2 upstream contracts only; no additional D3 premise, all original native charges, grading, real translation generators, WardCore and covariance on one spectrum. Root exact source replay complete and evidence merged. A2 remains open as a named dependency, actual U1/D5/H1 terminal not inferred.",
+      "receipt": {
+        "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/REVIEW.md",
+        "commit": "c9b055d888e07b9efe36035154045905162997c4",
+        "blob_sha": "6290679d48d6e2a4348bf5541b64aed5fc09a38d"
+      }
+    }
+  },
+  {
+    "atom": "H1.C1",
+    "previous": "1/2",
+    "new": {
+      "grade": "3/4",
+      "basis": "Original Eq.(2) odd spatial locality and arbitrary spectral subprojection bound and Eq.(3) centered even narrow transverse bound on same original compact smooth source are derived with uniform graph/actual local Ward analysis, original cyclic zero-transfer removal and actual cut Y. The arbitrary complex even source splits through its literal conjugate-field/profile formal adjoint into symmetric rows with the same compressed center, and the finite two-Q, two-barQ, four-P primitive row memberships suffice for all spin variations and their squares. Fixed-scale graph regularity from original PointForm and smooth-core D→D is independently reviewed mathematically using complete spectral seminorm topology and Baire UBP. The 6/19 and 5/16 exact source packets were independently replayed at trust zero and merged; independent criterion-specific same-family review explicitly accepts 3/4 under frozen rubric. No C2/boost/Eq4 or actual U1 credit.",
+      "remaining": "Register the actual same-source compact finite primitive generator variation membership and conjugate formal-adjoint roster from declared H1 original upstream physical fields. Complete the fixed-scale spectral Fréchet topology/Baire graph argument in Lean. These remain explicit obligations; full C1 and terminal H1 are open.",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualUniformSeminorm.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "5978239f6b2780549c5a2e840bef46ff2ff9b2b3"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualPairUniformRegular.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "99811876b86e9ec77be100b8fe2a4fbeffd240ca"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualUniformWardBox.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "cf321e182a1ae6ebcedf2dc13f2414de566ccf93"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualSpatialPairLocal.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "c9277f3ad018d5a82f878b33e00ab36911898830"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualOriginalOddSpatial.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "a0c2572f17c076c19e15badd10286cbbca3da4a6"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualOriginalEvenCentered.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "7cc5d14e11936e85172720e419148ffcc854b104"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualFiniteWardRoster.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "79c773f210b373c547b07c4ce833cc1716faae7a"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualFiniteEvenCentered.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "2db0c68e435041f285abcfee0007e6dd9d28d217"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualEvenRealImag.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "53b57a75f883b9314951a8289cf0c3bfb28bbacd"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualOriginalEvenComplex.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "5bd7404026a9e284c6674a0aa9954febdb0af317"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualCompactAdjointRow.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "832f4ae468bc33566d822754eed4d97e5873ad38"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/PR1097-H1-C1-fixed-scale-primitive-graph-Baire-from-actual-PointForm-dec28.md",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "a5afe63e4f3480396ae0663a5f91d4d2bd489a82"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/PR1097-H1-C1-original-criterion-three-quarter-signed-945-944-dec28.md",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "6cefb0867620c4dfb0c14b056aae159c36eb0adf"
+        }
+      ]
+    },
+    "review": {
+      "id": "H1-C1-original-Eq2-3-complex-Baire-944math-20261228T1156Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Dot /root/945_scope_review",
+      "reviewer": "OpenAI Dot /root/944_ward_math",
+      "scope": "Criterion-specific narrow ACCEPT for grade 3/4 only after actual root separate trust-zero replay of 35 exact new public reports and evidence main merge; most original Eq.(2),(3) analytic/local content paid. Actual finite same-source primitive membership, conjugate source roster and graph topology Lean remain. Conditional diagnostic, not complete C1, C2 or H1/U1.",
+      "receipt": {
+        "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/PR1097-H1-C1-original-criterion-three-quarter-signed-945-944-dec28.md",
+        "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+        "blob_sha": "6cefb0867620c4dfb0c14b056aae159c36eb0adf"
+      }
+    }
+  },
+  {
+    "atom": "H1.C1",
+    "previous": "3/4",
+    "new": {
+      "grade": "1",
+      "basis": "Original odd Eq.(2) and even Eq.(3) narrow-box estimates on the literal compact local row, including same-source adjoint and actual spectral Frechet/Baire graph bound, now follow from actualOriginalOdd_rows and actualOriginalEven_operators8. ActualOperators8Labels is the declared original Sectors Thm3 and Operators Eq8 all homogeneous field vector catalogue under the named A1/A2 common normalized sector; its mixed graded Q/bar variation supplies all four ordinary P rows. No further C1-specific assumption. The actual Baire/adjoint and Operators8 packages were separately replayed by root at trust zero, independently source- and criterion-reviewed and merged. Conditional H1 connector only; no physical U1 or C2/Eq4/terminal H1 inference.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualUniformSeminorm.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "5978239f6b2780549c5a2e840bef46ff2ff9b2b3"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualPairUniformRegular.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "99811876b86e9ec77be100b8fe2a4fbeffd240ca"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualUniformWardBox.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "cf321e182a1ae6ebcedf2dc13f2414de566ccf93"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualSpatialPairLocal.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "c9277f3ad018d5a82f878b33e00ab36911898830"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualOriginalOddSpatial.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "a0c2572f17c076c19e15badd10286cbbca3da4a6"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualOriginalEvenCentered.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "7cc5d14e11936e85172720e419148ffcc854b104"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualFiniteWardRoster.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "79c773f210b373c547b07c4ce833cc1716faae7a"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualFiniteEvenCentered.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "2db0c68e435041f285abcfee0007e6dd9d28d217"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualEvenRealImag.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "53b57a75f883b9314951a8289cf0c3bfb28bbacd"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualOriginalEvenComplex.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "5bd7404026a9e284c6674a0aa9954febdb0af317"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualCompactAdjointRow.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "832f4ae468bc33566d822754eed4d97e5873ad38"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/PR1097-H1-C1-fixed-scale-primitive-graph-Baire-from-actual-PointForm-dec28.md",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "a5afe63e4f3480396ae0663a5f91d4d2bd489a82"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/PR1097-H1-C1-original-criterion-three-quarter-signed-945-944-dec28.md",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "6cefb0867620c4dfb0c14b056aae159c36eb0adf"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228/ActualCompactAdjointSpan.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "e75b0f33e318224ee6a0df14f290804d5b2e3af0"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228/ActualCompactSmearRegular.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "dae5f4e872bf2ca6fa9271906c4d03fa4a1948a4"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228/ActualLocalRowRegular.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "f812b70bc5f84c268c8e4ef0fc889c1c8c908f73"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228/ActualOriginalC1Rows.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "93a618bc0ce9bbc7392c7cf04666f8c8b967aa17"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228/ActualOriginalEvenAdjointWard.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "ba399bcc24f8afa2c52123eef9871517e68f7898"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228/ActualSmoothUniform.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "4cc196470e8d0e83511d18851b4a078df8910f42"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228/ActualSmoothUniformBound.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "7222ac98a4d82cd0c02870263eb80b705d948954"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/ActualCatalogueMomentum.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "3a5714bc8d5baa303b6e964cfaa2aa3b4bb5bc8e"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/ActualCompactWardCatalogue.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "c5814400e5638529f7828bc53e3c80dc0c477930"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/ActualOperators8Catalogue.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "3822091c17c781c38c36668a9215b3154d1c9bd3"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/ActualOriginalC1Operators8.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "55f4cb132654816fa190d9d0aea56201bfd94199"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/ActualPointWardCatalogue.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "d12d3f5c5598c94bc436431aeb5f6bee3c97ca23"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/PR1097-H1-C1-native-Operators8-Sectors-registration-and-mixed-momentum-dec28.md",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "e6519bed8e389466769e2729f9fabf4e477fd713"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/PR1097-H1-C1-original-criterion-full-connector-signed-945-944-dec28.md",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "9f58fa01b0cd7a24887ff6b1b9537850636c77f4"
+        }
+      ]
+    },
+    "review": {
+      "id": "H1-C1-original-Eq2-3-Operators8-complete-944math-20261228T1221Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Dot /root/945_scope_review",
+      "reviewer": "OpenAI Dot /root/944_ward_math",
+      "scope": "Independent exact source and criterion ACCEPT full C1=1 under unchanged diagnostic H1 rubric, named original A1/A2+B3 upstream only. Distinct internal reviewer explicitly accepts this local diagnostic grade; official H1 terminal distinct-model acceptance separate. Actual separate root 15 exact new reports in final packet and 16 Baire/adjoint reports; all standard axioms. No C2/Eq4/U1 or terminal claim.",
+      "receipt": {
+        "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/PR1097-H1-C1-original-criterion-full-connector-signed-945-944-dec28.md",
+        "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+        "blob_sha": "9f58fa01b0cd7a24887ff6b1b9537850636c77f4"
+      }
+    }
+  },
+  {
+    "atom": "U1.U02",
+    "previous": "3/4",
+    "new": {
+      "grade": "1",
+      "basis": "ActualU1FiniteRegulator original undivided periodic SU(2) Haar plus massless four-antiperiodic adjoint half-overlap finite law has nonnegative vacuum Pfaffian and strictly positive partition, original sector/flags and same source law. OccupiedLaws.occupied_laws and every_occupied_stage now prove actual full ordered raw/centered identity on all source stages (including singular D source saturation), contact CAR phase and exact matching/deletion/saturation support, arbitrary ordered chiral-line (including repeated labels) crossed-copy Square nonnegative pair expansion and integrated one w/Z law with actual link sectors. The exact original #1268, integrated by #1270 with all 267 non-index paths unchanged, supplies both finite law closures. Author fresh trust-zero 250-module replay/1441 standard reports, original separate signed scope reviewer explicitly accepts U02=1, additional distinct independent 947 actual source/criterion ACCEPT. Root verified both source inventories, whole author replay counts, both 23 regression tests, actual main merge, no altered rubric. No continuum, uniform, divisibility, trajectory or terminal U1 inference. Earlier own alternate proof packets corroborate but receive no duplicate credit.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_u02_original_denominator_20261228/ActualU2OriginalDenominator.lean",
+          "commit": "fe927f2d0e01fb3f1dbc18ae21f58c3489d9265c",
+          "blob_sha": "9089f72e759b1202a04c7b43e364bc208dd039aa"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SourceRank.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "3dc8fc3b197a878e7b395476712d4cd50d7a1d82"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2Flags.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "a43aabfae2c254c8b465016d4df5af971bf9af54"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SiteFlags.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "8eed6eef1127987c433f570e072ce18593feff62"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SectorProjection.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "79f4b896c4f4b7d31a3c8323e472431becf694d5"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SectorRegions.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "1aab6ef48ae44ab00817672d471fd13a2abc451e"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2AxialPhase.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "8adac4b8debe0dfce52e7f1df6efd002463168a8"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SectorVacuum.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "f4aeac66181f32b4d427eef3f01a112b5086db6a"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2VacuumLaw.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "1372b7ea931caaf163e04152e2ea9e35b4b15e46"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2ChargeExact.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "8f9323b311d22058de0ae8f6090eabf389d8791e"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2LocalContact.lean",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "eabd2ba2cf4d66f47fb38d0aa8a2a33bcb56e984"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/REVIEW.md",
+          "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+          "blob_sha": "610308ec384bbb9ef11ba25540d11507ffd0cc4b"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_finite_measure_20261228/FiniteMeasure.lean",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "07fbb7406adc8963bb998c5149a026dd1a4202a9"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_finite_measure_20261228/ROOT_AUDIT.txt",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "e4c8b9e37cc061fbb822d644984bc19a81809fde"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_finite_measure_20261228/PINNED_AUDIT.json",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "d40eb48d0fe0df56a9e28d5c18bbf07e63f46ceb"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedLaws.lean",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "49c6fa70505ccf7f9f0919d8b5494260ab068527"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedAtLinks.lean",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "cc217b87cc590e9bfb99bae9c4b48d3af088c544"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedCharacteristic.lean",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "3a60bbf89c1655d4ec05e6ec6825342da5b8c2ab"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/PhysicalSquare.lean",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "6eac3c2b8302f9dfe610d298af5ac7fdb54423b7"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/IntegratedSquare.lean",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "140198300b901c8aee97de942f26413f71d22bc0"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/WordSupport.lean",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "ba381673b7717df87b940ea90ec24c8a9007c49b"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/ContactRecursion.lean",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "36f9a5488549f51895cce8bccbf7feca0a88677d"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/EquationDeletions.lean",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "0cbf5e430726ffc3a14d2dc3b91be79038a90614"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/MeasuredDeletion.lean",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "f641dda85a4133d91ba67535c06ca76c9ee3911b"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/MeasuredMatch.lean",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "436bfefe6ce44ba2f2922795b0286b92e43cc4ab"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/ROOT_AUDIT.txt",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "36a9760405831112e1ea084d0e658456c85d7f68"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/PINNED_AUDIT.json",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "e6b942ad953d89d0814ee77536a0735abf3e9979"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/scope_dec28.md",
+          "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+          "blob_sha": "e50c5bf54f13c298ae33bb2e4fd1639a440d969f"
+        }
+      ]
+    },
+    "review": {
+      "id": "U02-original-complete-occupied-crossed-Square-xugap-review-20261228T1219Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Codex GPT-6 /root (PR #1268 proof author)",
+      "reviewer": "OpenAI Codex GPT-6 /root/xugap_review (distinct internal same-family scientific reviewer)",
+      "scope": "Exact immutable criterion-specific ACCEPT by original xugap_review of occupied_laws and every_occupied_stage, U02 3/4 to 1 on same actual finite law; second independent root 947 source-scope acceptance confirms no remaining finite atom obligation. Author actual fresh trust-zero 250 modules/1441 standard reports root verified audit inventory and exact source closure; root reran 23 tests and actual main source checks, not full 250-module compiler replay. No additional grade, official Xu terminal or continuum inference.",
+      "receipt": {
+        "path": "n1/research/mass_gap_u02_occupied_20261228/scope_dec28.md",
+        "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+        "blob_sha": "e50c5bf54f13c298ae33bb2e4fd1639a440d969f"
+      }
+    }
+  }
+]
