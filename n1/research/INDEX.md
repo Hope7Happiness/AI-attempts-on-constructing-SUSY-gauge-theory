@@ -63,6 +63,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228`](mass_gap_h1_C1_actual_Operators8_catalogue_20261228) | 11 | Actual original C1 Operators8 catalogue |  |
 | [`n1/research/mass_gap_h1_C1_complex_finite_roster_20261228`](mass_gap_h1_C1_complex_finite_roster_20261228) | 12 | H1 C1 original complex source and finite Ward roster |  |
 | [`n1/research/mass_gap_h1_C2_actual_common_Wilson_graph_20261229`](mass_gap_h1_C2_actual_common_Wilson_graph_20261229) | 12 | Actual common Wilson corrected graph source |  |
+| [`n1/research/mass_gap_h1_C2_actual_constructed_unit_time_field_dec29`](mass_gap_h1_C2_actual_constructed_unit_time_field_dec29) | 5 | Constructed actual unit-time field and spectral identity |  |
 | [`n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228`](mass_gap_h1_C2_actual_finite_point_angular_hull_20261228) | 17 | Actual same-field finite angular point hull: H1 C2 |  |
 | [`n1/research/mass_gap_h1_C2_actual_fixed_center_graph_estimators_20261228`](mass_gap_h1_C2_actual_fixed_center_graph_estimators_20261228) | 25 | Actual fixed center local graph and source estimates |  |
 | [`n1/research/mass_gap_h1_C2_actual_longitudinal_boost_orbit_20261228`](mass_gap_h1_C2_actual_longitudinal_boost_orbit_20261228) | 9 | Actual longitudinal boost orbit and physical point-time translation |  |
@@ -208,7 +209,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 5348 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 5377 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e10_actual_finite_predictor_frame_trace_dec29`](overlap_e10_actual_finite_predictor_frame_trace_dec29) | 6 | Actual fixed-cutoff predictor directional trace and local frame rank defects |  |
@@ -218,6 +219,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_dim4_general_passive_jets_20261228`](overlap_e10_dim4_general_passive_jets_20261228) | 4 | Original E10 critical local contacts and general finite-order passive jets |  |
 | [`n1/research/overlap_e10_direct_L_passive_velocity_20261228`](overlap_e10_direct_L_passive_velocity_20261228) | 11 | Original E10 measured-source direct L, passive moments and velocity |  |
 | [`n1/research/overlap_e10_historical_genuine_bilinear_double_contact_dec29`](overlap_e10_historical_genuine_bilinear_double_contact_dec29) | 7 | Genuine physical bilinear double-local-equation contact and historical measured target |  |
+| [`n1/research/overlap_e10_historical_mixed_start_mass_reader_dec29`](overlap_e10_historical_mixed_start_mass_reader_dec29) | 4 | Exact original historical retained-contact reader and mixed-start restoration |  |
 | [`n1/research/overlap_e10_historical_one_U_overlapping_B_proper_bridge_dec29`](overlap_e10_historical_one_U_overlapping_B_proper_bridge_dec29) | 4 | Actual historical one-U overlapping B proper scalar bridge and output-only estimate |  |
 | [`n1/research/overlap_e10_historical_one_U_overlapping_B_two_local_20261229`](overlap_e10_historical_one_U_overlapping_B_two_local_20261229) | 3 | Historical two-local-equation overlap with one genuine U and physical B |  |
 | [`n1/research/overlap_e10_historical_overlapping_B_only_contact_dec29`](overlap_e10_historical_overlapping_B_only_contact_dec29) | 3 | Historical two-local-equation contact with overlapping physical B-only supports |  |
