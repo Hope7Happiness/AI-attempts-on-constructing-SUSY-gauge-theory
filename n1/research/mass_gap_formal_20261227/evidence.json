@@ -206,6 +206,11 @@
       "file": "formal_oriented_boost_review_dec28.md",
       "blob": "42498145ede5f2fbc67c43eddff1b6a245ad1883",
       "input": "4fbfe3b45e8ac90c743308acb5f89c8754ffd202"
+    },
+    "point_projection": {
+      "file": "formal_point_projection_review_dec28.md",
+      "blob": "78da59c71d6fde6abd88db90afc2089c405d2e46",
+      "input": "7dfb0afee5bc19006af385cec799cd8eeb673dbd"
     }
   },
   "modules": {
@@ -948,7 +953,38 @@
     "XuGap.FixedSeparation": "427b7da87786f6f5a70265b706a41898806528e6",
     "XuGap.PhysicalFrame": "4f9ab73b2010e1dce90561bff5c9b93d3de9217f",
     "XuGap.OrientedFields": "cecc066407215e98668cb48dec801f92d8e3669b",
-    "XuGap.OrientedBoost": "eba276495c7782f0eaac7d5b64f6c8d39c0930c0"
+    "XuGap.OrientedBoost": "eba276495c7782f0eaac7d5b64f6c8d39c0930c0",
+    "XuGap.RadialDirections": "dff88c5326f281464dcded8d8dd310c340b44184",
+    "XuGap.ReferenceAxes": "cc12fdf18f4bc9ae8d56cf56435a597b8f5b3636",
+    "XuGap.PointParity": "ff44185c11eb8d17e7d1d8b3ad6433fa798594f9",
+    "XuGap.PullBoost": "c15e6877cefc1b7ce63dd226a0eb9135341891f3",
+    "XuGap.LocalWeights": "a57f831e6a8b4d8932f59f70c2be8e902a0a13ad",
+    "XuGap.LocalBoost": "d321c9f0770da50965c5080385f558a2f2bdc594",
+    "XuGap.TransportCartan": "834bd1ae3e6b2ba76b3c0e07b058e2cb1003ccab",
+    "XuGap.TensorSpectrum": "50efb47d048ef43e1e28cf792c098fee7996b014",
+    "XuGap.TensorPart": "f3480a879bcd53ea1bbf3a0af3451643edbe0462",
+    "XuGap.TensorProjection": "c1f4b9d26284a8140eb6d07d0e9e2dfd90b60280",
+    "XuGap.SpectralWeight": "bafa040311476cb40bd8c5417d6800179b11ac7d",
+    "XuGap.PointSplit": "4f0edb4c481a514c9365b8c7584f087ca5f93341",
+    "XuGap.LeftCasimir": "11c5b6a446ce5927e49ea14a01d4b756f7ffb597",
+    "XuGap.ScalarChannel": "e30cb60c3594e2236a64c7a2ae080c9e76e228b9",
+    "XuGap.DottedCopy": "2efe799ffcab39daaffd2b0832c8fe78d0461c6a",
+    "XuGap.DottedContent": "7ba42fd077380727919c156354eee95d380d9b1a",
+    "XuGap.DottedDiagonal": "243d814c2bd1388474bbd4643c921cc317314528",
+    "XuGap.DottedDegree": "db43c3f698018c2843a888a7665d483756b45938",
+    "XuGap.HalfComponents": "0075cf47d87eb2cc273dbf75e2cc71a332e67559",
+    "XuGap.TensorDottedSpin": "6cca2816d573325303df297860bd9870db4c1743",
+    "XuGap.TensorDottedFrame": "43892143076038f65263d7a2b06d096f5bad50e6",
+    "XuGap.SourceWeights": "66530f72e6c88c87d7a41d9baa5229b055fadfa3",
+    "XuGap.CurrentFrame": "f3e036b60ccb02aab193385e8a47464e2e14f144",
+    "XuGap.MeanInsertion": "37b5e3fac076c71e0ac19e23133faed4b65f91d8",
+    "XuGap.MeanTensor": "406e88b2471e56c76fd69a4fb5fdf66fed18c731",
+    "XuGap.ChiralProduct": "6557c45f48bb7be3dd55cc1ca52c761d044f7572",
+    "XuGap.SphereGradient": "ad502a9749453a98c05dd8fb8783b527c5c3ca91",
+    "XuGap.AngularRay": "47d8d6a146bcbea02c8dd233834be27f52975f96",
+    "XuGap.EuclideanSite": "844760b2dee25854543572734b40d57df9bdc37e",
+    "XuGap.EuclideanInputs": "07937083889fab4a2a1f1db097ca8e6d33360741",
+    "XuGap.ChiralGap": "3c3b5c866683fe905133a3cd25161d08dd1484ce"
   },
   "evidence": {
     "A3": [

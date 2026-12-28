@@ -32,3 +32,4 @@ import XuGap.PhysicalGap
 import XuGap.SegmentGap
 import XuGap.SpecialGap
 import XuGap.OrientedBoost
+import XuGap.ChiralGap
