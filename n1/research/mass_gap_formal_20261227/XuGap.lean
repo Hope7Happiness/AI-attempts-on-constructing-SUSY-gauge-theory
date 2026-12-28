@@ -28,3 +28,5 @@ import XuGap.PhysicalEvenFamily
 import XuGap.GapFromCircles
 import XuGap.LocalRadial
 import XuGap.DottedPoints
+import XuGap.PhysicalEvenShell
+import XuGap.RegularSlice
