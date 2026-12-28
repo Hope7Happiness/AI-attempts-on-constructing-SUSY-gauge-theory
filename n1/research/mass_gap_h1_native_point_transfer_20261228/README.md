@@ -2,7 +2,26 @@
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [H1 and U1 diagnostics](../mass_gap_h1_u1_progress_20261228/SCORE.md) · [Verified source list](sources.json) · [Replay](REPLAY.md)
 
-Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
+Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
+
+## A single annular profile in the original energy units
+
+For $\frac32\le d\le6$, [`profile_iff`](ProfileLimit.lean#L38) proves a necessary and sufficient condition for $\|A(E)\|=o(E^d)$. Here $A(E)$ denotes one original point field compressed at energy $E$. The assumptions are Ward locality, $\|A(E)^*\Omega\|=o(E^d)$, and the two coarse bounds below. These hypotheses matter for the forward implication from a sharp annular bound to decay of the full operator.
+
+Write $R(g,b,s)$ for [the transfer measurement](TransferUnits.lean#L16) of the original orbit of $A(b)$ with symbol $g(k/s)$. Let $L$ be the smooth low-frequency cutoff and $G(k)=L(k)-L(4k)$ as [below](#deriving-the-two-bounds-from-annular-tests). The [coarse assumptions](CoarseShift.lean#L16) for $0<b\le 1/8$ and $0<t\le1$ are
+$$
+ \lim_{k\to\infty}R(L,b,4^{-k}b)=0,\qquad
+ \|R(G,b,tb)\|\le C b^d t^{3/2}.
+$$
+The first limit is in operator norm at fixed $b$. A common $C$ bounds all $b,t$. The [sharp condition](RelativeRings.lean#L19) is that one $D\ge0$ works for all $0<t\le1$ in
+$$
+ \limsup_{E\downarrow0}\frac{\|R(G,E,tE)\|}{E^d}\le D t^{d-1}.
+$$
+The limit superior is taken separately at each $t$. The proof [bounds its argument](RelativeRings.lean#L23) first. This is important for the real-valued limsup in Lean.
+
+To recover all required outer energies, set $E=e_i n$ and $t=s/n$. [Rescaling](RelativeScale.lean#L32) gives the bound $K n s^{d-1}$ after division by $e_i^d$ for every fixed $s>0$ and positive integer $n$, eventually in $i$. Values $s/n>1$ follow from the coarse envelope. [Convolution at the same radius](SameRadius.lean#L34) bounds the divided multiplier by a constant times this same reading. At small scales $(r^2)^{d-1}\le r$ for $0<r\le1$. At large scales $s^{d-1}\le s^5$ for $s\ge1$. These are the two endpoints of the stated range of $d$. This [supplies both sharp bounds](OneProfile.lean#L29) for the argument below.
+
+Conversely, the full little-o estimate gives the sharp condition with $D=0$ by the fixed kernel norm bound. The [finite-family result](ProfileLimit.lean#L46) uses the same $d$ and permits the constants to vary by component. Establishing the estimates for the physical theory remains open.
 
 ## A variable normalization exponent
 
