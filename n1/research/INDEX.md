@@ -150,6 +150,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_np_depth_retained_start_20261228`](overlap_np_depth_retained_start_20261228) | 3 | Actual cutoff-depth and retained-start comparison components |  |
 | [`n1/research/overlap_np_fixed_period_hankel_20261228`](overlap_np_fixed_period_hankel_20261228) | 3 | Original fixed-period neutral Hankel certificate (research-only) |  |
 | [`n1/research/overlap_np_fixed_physical_assay_20261228`](overlap_np_fixed_physical_assay_20261228) | 4 | Fixed physical neutral finite-part assays (research-only packet) |  |
+| [`n1/research/overlap_np_forward_observation_short_source_20261228`](overlap_np_forward_observation_short_source_20261228) | 2 | Actual forward observation as one fine short source |  |
 | [`n1/research/overlap_np_held_flat_ap_primitives_20261228`](overlap_np_held_flat_ap_primitives_20261228) | 6 | Original held one-step flat AP primitives |  |
 | [`n1/research/overlap_np_lower_ward_matrix_20261228`](overlap_np_lower_ward_matrix_20261228) | 2 | Lower signed Ward matrix comparator |  |
 | [`n1/research/overlap_np_native_forward_first_jet_20261228`](overlap_np_native_forward_first_jet_20261228) | 4 | Native forward first jet and guarded raw gauge-square read |  |
