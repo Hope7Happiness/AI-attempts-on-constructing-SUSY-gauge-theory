@@ -66,6 +66,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_native_test_propagation_20261228`](mass_gap_h1_native_test_propagation_20261228) | 9 | Native temporal cutoff convergence and all-direction scalar analytic propagation |  |
 | [`n1/research/mass_gap_h1_native_test_ucp_20261228`](mass_gap_h1_native_test_ucp_20261228) | 21 | Native Schwartz tests: translation, spectral-cut transfer and temporal Fourier localization |  |
 | [`n1/research/mass_gap_h1_native_time_20261228`](mass_gap_h1_native_time_20261228) | 10 | Xu-gap D3 actual native time derivatives and graph cutoff tails |  |
+| [`n1/research/mass_gap_h1_native_variation_crop_20261228`](mass_gap_h1_native_variation_crop_20261228) | 11 | Actual native same-source variation and cropped narrow box |  |
 | [`n1/research/mass_gap_h1_native_witness_density_20261228`](mass_gap_h1_native_witness_density_20261228) | 11 | Xu-gap native witness, test-column density and actual D4 contradiction |  |
 | [`n1/research/mass_gap_h1_original_eq15_raw_20261228`](mass_gap_h1_original_eq15_raw_20261228) | 73 | Actual original Eq15 native positive measurement and raw-source interface |  |
 | [`n1/research/mass_gap_h1_original_locality_transport_20261228`](mass_gap_h1_original_locality_transport_20261228) | 9 | Original compact smear transport and native graded locality with actual column tails |  |
@@ -139,6 +140,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_np_depth_retained_start_20261228`](overlap_np_depth_retained_start_20261228) | 3 | Actual cutoff-depth and retained-start comparison components |  |
 | [`n1/research/overlap_np_fixed_period_hankel_20261228`](overlap_np_fixed_period_hankel_20261228) | 3 | Original fixed-period neutral Hankel certificate (research-only) |  |
 | [`n1/research/overlap_np_fixed_physical_assay_20261228`](overlap_np_fixed_physical_assay_20261228) | 4 | Fixed physical neutral finite-part assays (research-only packet) |  |
+| [`n1/research/overlap_np_held_flat_ap_primitives_20261228`](overlap_np_held_flat_ap_primitives_20261228) | 6 | Original held one-step flat AP primitives |  |
 | [`n1/research/overlap_np_lower_ward_matrix_20261228`](overlap_np_lower_ward_matrix_20261228) | 2 | Lower signed Ward matrix comparator |  |
 | [`n1/research/overlap_np_null_free_blocks_20261228`](overlap_np_null_free_blocks_20261228) | 4 | Original fixed-reference null-free O/Y isotypic blocks |  |
 | [`n1/research/overlap_np_opposite_action_20261228`](overlap_np_opposite_action_20261228) | 4 | Opposite-handed physical curvature-square action |  |
@@ -146,6 +148,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_np_raw_dim6_20261228`](overlap_np_raw_dim6_20261228) | 8 | Original bare neutral dimension-six scalar: leading coefficient and subtraction ledger |  |
 | [`n1/research/overlap_np_signed_bridge_20261228`](overlap_np_signed_bridge_20261228) | 13 | Conditional same-physical signed curvature-square action and relative BV first jet |  |
 | [`n1/research/overlap_np_undivided_finite_assay_20261228`](overlap_np_undivided_finite_assay_20261228) | 3 | Original undivided finite lower Ward assay |  |
+| [`n1/research/overlap_np_unexpanded_scalar_wave_20261228`](overlap_np_unexpanded_scalar_wave_20261228) | 2 | Original unexpanded scalar and wave fit |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
 | [`n1/research/stage30_20261124`](stage30_20261124) | 63 | From the 25-point assessment to a coherent 30-point route |  |
