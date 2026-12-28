@@ -60,12 +60,15 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_local_integer_charge_bare_startup_dec29`](mass_gap_d01_local_integer_charge_bare_startup_dec29) | 4 | Actual integer-charge projection and strong bare failed-action mark |  |
 | [`n1/research/mass_gap_d01_original_annealed_observer_gram_dec29`](mass_gap_d01_original_annealed_observer_gram_dec29) | 6 | Original history annealed observer Gram |  |
 | [`n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229`](mass_gap_d01_original_critical_log_source_and_borel_20261229) | 13 | Original actual D01 critical-log source estimates and Borel history |  |
+| [`n1/research/mass_gap_d01_raw_restore_group_neutrality_dec29`](mass_gap_d01_raw_restore_group_neutrality_dec29) | 4 | Local raw predictor rank transfer and restored group neutrality |  |
 | [`n1/research/mass_gap_d01_strong_noise_topology_dec29`](mass_gap_d01_strong_noise_topology_dec29) | 5 | Actual auxiliary strong noise and deterministic topology thresholds |  |
 | [`n1/research/mass_gap_d01_ultrasoft_inverse_observer_scope_dec29`](mass_gap_d01_ultrasoft_inverse_observer_scope_dec29) | 11 | Original ultrasoft row and adaptive observer scope |  |
+| [`n1/research/mass_gap_d01_weak_noise_amplification_transgression_dec29`](mass_gap_d01_weak_noise_amplification_transgression_dec29) | 5 | Fixed-stiffness weak noise amplification and compatible local charge transgression |  |
 | [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 1303 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228`](mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228) | 12 | Actual C1 original graph Baire and adjoint row completion |  |
 | [`n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228`](mass_gap_h1_C1_actual_Operators8_catalogue_20261228) | 11 | Actual original C1 Operators8 catalogue |  |
 | [`n1/research/mass_gap_h1_C1_complex_finite_roster_20261228`](mass_gap_h1_C1_complex_finite_roster_20261228) | 12 | H1 C1 original complex source and finite Ward roster |  |
+| [`n1/research/mass_gap_h1_C2_actual_base_unit_local_dec29`](mass_gap_h1_C2_actual_base_unit_local_dec29) | 8 | Actual base unit time locality and separated fields |  |
 | [`n1/research/mass_gap_h1_C2_actual_common_Wilson_graph_20261229`](mass_gap_h1_C2_actual_common_Wilson_graph_20261229) | 12 | Actual common Wilson corrected graph source |  |
 | [`n1/research/mass_gap_h1_C2_actual_constructed_unit_time_field_dec29`](mass_gap_h1_C2_actual_constructed_unit_time_field_dec29) | 5 | Constructed actual unit-time field and spectral identity |  |
 | [`n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228`](mass_gap_h1_C2_actual_finite_point_angular_hull_20261228) | 17 | Actual same-field finite angular point hull: H1 C2 |  |
@@ -75,6 +78,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_C2_actual_rH_dilation_weighted_point_20261228`](mass_gap_h1_C2_actual_rH_dilation_weighted_point_20261228) | 15 | Actual rH dilation and weighted physical point source realization |  |
 | [`n1/research/mass_gap_h1_C2_actual_separated_point_uniform_blocks_20261229`](mass_gap_h1_C2_actual_separated_point_uniform_blocks_20261229) | 13 | H1 C2: actual center-time block read and uniform separated point powers |  |
 | [`n1/research/mass_gap_h1_C2_actual_shape_average_dec29`](mass_gap_h1_C2_actual_shape_average_dec29) | 7 | Actual shape-average point read, uniform bound and adjoint |  |
+| [`n1/research/mass_gap_h1_C2_actual_shape_inner_outer_dec29`](mass_gap_h1_C2_actual_shape_inner_outer_dec29) | 8 | Actual normalized shape internal and external graph limits |  |
 | [`n1/research/mass_gap_h1_C2_actual_smooth_shape_graph_dec29`](mass_gap_h1_C2_actual_smooth_shape_graph_dec29) | 6 | Actual smooth shape graph approximation |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_matrix_and_pullback_20261229`](mass_gap_h1_C2_actual_time_matrix_and_pullback_20261229) | 16 | Actual H1 unit-time matrix, dilated point form and pullback separated fields |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_odd_refined_limit_20261228`](mass_gap_h1_C2_actual_time_odd_refined_limit_20261228) | 18 | Actual time-only odd refined Eq4 limit from original compact smears |  |
@@ -135,6 +139,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_actual_donor_chord_patch_triangle_20261228`](mass_gap_native_actual_donor_chord_patch_triangle_20261228) | 6 | Actual fundamental two-link donor chord and patch energy triangle |  |
 | [`n1/research/mass_gap_native_actual_euclidean_color_pair_dec29`](mass_gap_native_actual_euclidean_color_pair_dec29) | 10 | Actual native field Euclidean isometry and local color pair |  |
 | [`n1/research/mass_gap_native_actual_field_apply_energy_uniform_threshold_20261228`](mass_gap_native_actual_field_apply_energy_uniform_threshold_20261228) | 10 | Actual native band operator on the raw physical field, energy and uniform threshold |  |
+| [`n1/research/mass_gap_native_actual_gram_and_gamma_scalar_dec29`](mass_gap_native_actual_gram_and_gamma_scalar_dec29) | 7 | Actual site quaternion Gram form and gamma scalar reality |  |
 | [`n1/research/mass_gap_native_actual_half_overlap_stationary_graph_20261228`](mass_gap_native_actual_half_overlap_stationary_graph_20261228) | 11 | Actual native half-overlap and stationary graph bound |  |
 | [`n1/research/mass_gap_native_actual_physical_curvature_raw_flatten_20261228`](mass_gap_native_actual_physical_curvature_raw_flatten_20261228) | 8 | Actual physical finite plaquette chord and raw spin-color flattening |  |
 | [`n1/research/mass_gap_native_actual_physical_spectral_band_20261228`](mass_gap_native_actual_physical_spectral_band_20261228) | 12 | Actual native physical spectral band |  |
@@ -158,6 +163,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_free_gradient_20261228`](mass_gap_native_free_gradient_20261228) | 15 | Actual finite native free overlap gradient floor and local transport aids |  |
 | [`n1/research/mass_gap_native_global_haar_20261228`](mass_gap_native_global_haar_20261228) | 22 | Actual native periodic complex Band symbol and its Haar coefficients |  |
 | [`n1/research/mass_gap_native_graph_projection_20261228`](mass_gap_native_graph_projection_20261228) | 9 | Actual weighted graph inverse and graph projection |  |
+| [`n1/research/mass_gap_native_gw_paired_rank_49_dec29`](mass_gap_native_gw_paired_rank_49_dec29) | 17 | Native paired low-rank algebra: exact 49-declaration audit |  |
 | [`n1/research/mass_gap_native_haar_gw_cutoff_20261228`](mass_gap_native_haar_gw_cutoff_20261228) | 11 | Native Haar matrix involution, GW index, orthant bounds and cutoff jet |  |
 | [`n1/research/mass_gap_native_ims_localization_20261228`](mass_gap_native_ims_localization_20261228) | 8 | Actual native chart partition and covariant gradient localization |  |
 | [`n1/research/mass_gap_native_magnetic_taylor_20261228`](mass_gap_native_magnetic_taylor_20261228) | 8 | Actual periodic Taylor energy and smooth magnetic chart seam reassembly |  |
@@ -222,6 +228,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_actual_finite_predictor_frame_trace_dec29`](overlap_e10_actual_finite_predictor_frame_trace_dec29) | 6 | Actual fixed-cutoff predictor directional trace and local frame rank defects |  |
 | [`n1/research/overlap_e10_all_finite_local_passive_extension_20261228`](overlap_e10_all_finite_local_passive_extension_20261228) | 3 | All fixed finite local physical polynomial collision lists |  |
 | [`n1/research/overlap_e10_bad_density_cross_passive_subtraction_20261228`](overlap_e10_bad_density_cross_passive_subtraction_20261228) | 4 | Actual raw-column joint hard-predictor jump and unshifted bad-density carrier |  |
+| [`n1/research/overlap_e10_designated_near_completed_norm_hold_dec29`](overlap_e10_designated_near_completed_norm_hold_dec29) | 4 | Original designated near-contact finite envelope and frozen gate scope |  |
 | [`n1/research/overlap_e10_dim3_local_collision_old_null_20261228`](overlap_e10_dim3_local_collision_old_null_20261228) | 3 | Actual local dimension-three even collision and old null-source compatibility |  |
 | [`n1/research/overlap_e10_dim4_general_passive_jets_20261228`](overlap_e10_dim4_general_passive_jets_20261228) | 4 | Original E10 critical local contacts and general finite-order passive jets |  |
 | [`n1/research/overlap_e10_direct_L_passive_velocity_20261228`](overlap_e10_direct_L_passive_velocity_20261228) | 11 | Original E10 measured-source direct L, passive moments and velocity |  |
@@ -240,6 +247,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_one_U_two_local_active_W_only_dec29`](overlap_e10_one_U_two_local_active_W_only_dec29) | 3 | Original fixed rectilinear W-only gauge derivative, one U and two local equations |  |
 | [`n1/research/overlap_e10_original_current_raw_baseline_dec29`](overlap_e10_original_current_raw_baseline_dec29) | 4 | Actual one-local current-row and original weight-four mixed baseline |  |
 | [`n1/research/overlap_e10_original_physical_bilinears_source_release_dec29`](overlap_e10_original_physical_bilinears_source_release_dec29) | 9 | Actual original E10 physical six-bilinear source release |  |
+| [`n1/research/overlap_e10_raw_mixed_ordinary_and_current_bridge_dec29`](overlap_e10_raw_mixed_ordinary_and_current_bridge_dec29) | 5 | Original mixed local ordinary/equation six-bilinear and bounded current bridge |  |
 | [`n1/research/overlap_e10_raw_passive_six_b_native_high_dec29`](overlap_e10_raw_passive_six_b_native_high_dec29) | 5 | Original six-bilinear passive high and existing local contact extension |  |
 | [`n1/research/overlap_e10_single_local_equation_joint_weak_derivatives_20261228`](overlap_e10_single_local_equation_joint_weak_derivatives_20261228) | 4 | One actual local raw equation: joint weak source/history derivatives |  |
 | [`n1/research/overlap_e10_single_local_velocity_three_arm_canonical_roster_20261228`](overlap_e10_single_local_velocity_three_arm_canonical_roster_20261228) | 7 | One measured local equation and one physical velocity: complete isolated three-arm canonical roster |  |
