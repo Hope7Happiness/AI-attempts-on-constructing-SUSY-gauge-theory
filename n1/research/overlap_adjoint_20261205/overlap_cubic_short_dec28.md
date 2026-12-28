@@ -19,7 +19,7 @@ blob **693327be07b624cd7c98344da10f6c6bab533fbb**, §§7–16 and
 * [Count (1)–(5)](overlap_cubic_count_dec28.md)
   **754ab821fb82ba63845a55dbcbf29566f809fd5d**.
 * [Projection §§1–6](overlap_cubic_projection_dec28.md)
-  **52e22c24c617868ba2f0f2160800b62a88aa521a**.
+  **4c37fdd332e5340d13ac04b75fa64ee323406e7e**.
 * [Hits §§2–4](overlap_equation_hits_dec27.md)
   **aaa6602a288cf37a07038f4ee8e9718a9e2f71b0**.
 * [Cover (2)–(7)](overlap_coincident_marks_cover_dec26.md)

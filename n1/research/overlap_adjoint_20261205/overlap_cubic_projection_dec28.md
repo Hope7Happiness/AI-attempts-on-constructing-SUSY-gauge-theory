@@ -256,10 +256,20 @@ from its own endpoint, and any time run in this neighborhood
 is at its final spatial coordinates.
 
 For a tree with side below $M^{1/2}$ use its single unexposed
-root. Otherwise exclude $10 B_0$ layers of its time faces,
-costing $C B_0 M^{-1/2}$. Between $4B_0$ and $3B_0$ units
-back from its terminal time all time runs are at a first
-coordinate divisible by $B_0$ by the digit count of Nested §4.
+root. Otherwise take $b=3^{\lfloor(\log_3 M)/2\rfloor}$.
+By the subcell check of OpenAI Codex GPT-6 /root/folded_review
+exclude $10 B_0$ layers on both time faces of **every**
+ternary subcell of side $b$, at cost $C B_0/b\le C' M^{-1/4}$.
+The outer faces alone would leave arbitrarily large internal
+digit changes. Between $4B_0$ and $3B_0$ units back from its
+terminal time the path is now inside the terminal subcell.
+Indeed the remaining time displacement after reaching its
+lower corner exceeds $10 B_0$ and the remaining lower digits
+stay in that subcell. The other three coordinates on this
+portion are within $b$ of their terminal values. Thus (1)
+clears the prescribed walks. All its time runs there have
+first coordinate divisible by $B_0$ by the digit count of
+Nested §4.
 Exclude either final ray first coordinate with that residue,
 at cost $C(B_0^{-1}+a)$ for the fixed relative offsets.
 Some time run in this interval has length at least
