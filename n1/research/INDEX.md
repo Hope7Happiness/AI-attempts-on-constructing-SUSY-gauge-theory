@@ -48,6 +48,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 733 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_h1_borel_spectral_20261228`](mass_gap_h1_borel_spectral_20261228) | 32 | Actual finite-band Hilbert ultralimit and Borel joint spectrum |  |
 | [`n1/research/mass_gap_h1_compact_smooth_20261228`](mass_gap_h1_compact_smooth_20261228) | 6 | Xu-gap D3 actual compact time-average smooth domain and remote commutation |  |
+| [`n1/research/mass_gap_h1_eq18_20261228`](mass_gap_h1_eq18_20261228) | 11 | Xu-gap actual translated field, graded local roster and Eq. (18) |  |
 | [`n1/research/mass_gap_h1_formal_supplement_20261228`](mass_gap_h1_formal_supplement_20261228) | 7 | XuGap H1 actual-sector interface helpers in Lean |  |
 | [`n1/research/mass_gap_h1_graph_remote_20261228`](mass_gap_h1_graph_remote_20261228) | 13 | Xu-gap D3 actual closed graph effect and remote operator stability |  |
 | [`n1/research/mass_gap_h1_local_effect_20261228`](mass_gap_h1_local_effect_20261228) | 8 | Xu-gap D3 shifted graph orbit, local effect approximation and ultrafilter integrals |  |
@@ -57,8 +58,10 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_native_plateau_20261228`](mass_gap_h1_native_plateau_20261228) | 15 | Xu-gap D3 native spectral PowerCore, plateau products and locality |  |
 | [`n1/research/mass_gap_h1_native_time_20261228`](mass_gap_h1_native_time_20261228) | 10 | Xu-gap D3 actual native time derivatives and graph cutoff tails |  |
 | [`n1/research/mass_gap_h1_rooted_supplement_20261228`](mass_gap_h1_rooted_supplement_20261228) | 10 | XuGap H1 shared finite-part and rooted-gradient interfaces in Lean |  |
+| [`n1/research/mass_gap_h1_true_cut_effect_20261228`](mass_gap_h1_true_cut_effect_20261228) | 10 | Xu-gap D3 actual true-cut spatial effect bounds and shifted LocalCore roster |  |
 | [`n1/research/mass_gap_magnetic_formal_20261228`](mass_gap_magnetic_formal_20261228) | 8 | Magnetic reference algebra and separated pair positivity in Lean |  |
 | [`n1/research/mass_gap_magnetic_four_dimensional_20261228`](mass_gap_magnetic_four_dimensional_20261228) | 38 | Actual smooth four-dimensional magnetic reference Dirac floor |  |
+| [`n1/research/mass_gap_magnetic_grid_mollification_20261228`](mass_gap_magnetic_grid_mollification_20261228) | 15 | Actual native periodic grid interpolation and smooth mollification |  |
 | [`n1/research/mass_gap_magnetic_landau_20261228`](mass_gap_magnetic_landau_20261228) | 9 | Smooth magnetic Landau Fourier-mode kernel in Lean |  |
 | [`n1/research/mass_gap_magnetic_native_20261228`](mass_gap_magnetic_native_20261228) | 7 | Native magnetic low-mode comparison and finite exterior algebra in Lean |  |
 | [`n1/research/mass_gap_magnetic_neutral_full_20261228`](mass_gap_magnetic_neutral_full_20261228) | 11 | Actual neutral four-dimensional reference floor and native charged sample rank |  |
@@ -68,6 +71,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_magnetic_two_plane_20261228`](mass_gap_magnetic_two_plane_20261228) | 10 | Actual smooth magnetic two-plane gap (original Haar rectangle) |  |
 | [`n1/research/mass_gap_magnetic_weak_core_20261228`](mass_gap_magnetic_weak_core_20261228) | 7 | Magnetic weak Gaussian kernel and maximal annihilator gap |  |
 | [`n1/research/mass_gap_native_band_pair_20261228`](mass_gap_native_band_pair_20261228) | 8 | Native magnetic Band/Pair quantitative helpers |  |
+| [`n1/research/mass_gap_native_path_defect_20261228`](mass_gap_native_path_defect_20261228) | 6 | Actual lifted signed path and adjoint curvature-defect bounds |  |
+| [`n1/research/mass_gap_native_sign_series_20261228`](mass_gap_native_sign_series_20261228) | 6 | Native magnetic finite weighted matrix sign-series identity |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
 | [`n1/research/november_d05_interaction_witness_20261203`](november_d05_interaction_witness_20261203) | 67 | D05 separated gauge–gluino covariance on finite Wilson lattices |  |
 | [`n1/research/november_d06_rotation_recovery_20261203`](november_d06_rotation_recovery_20261203) | 56 | Wilson D06: Local cubic equation-of-motion rotation contact |  |
