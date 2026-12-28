@@ -22848,3 +22848,31 @@ over the rebuilt 1,267-module parent. Next seek a direct
 derivation of the distances from the local field estimates.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC · #305 · The two variations at one mixed contact
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205,
+E12.2. The [initial review](n1/research/overlap_adjoint_20261205/individual_scope_review_dec29.md)
+at f79c4a62 asked for the separate marked terms.
+[Polynomial products](n1/research/overlap_adjoint_20261205/overlap_marked_action_dec29.md)
+use the original two velocities, shared incident sets and one
+subtraction for the unmarked output. Each
+[transport variation](n1/research/overlap_adjoint_20261205/overlap_marked_transport_dec29.md)
+vanishes separately on the stated fixed-width list. For the
+[mixed terminal pair](n1/research/overlap_adjoint_20261205/overlap_marked_clover_dec29.md)
+both variations survive. With the positive common factor divided
+out, the gluino magnitude exceeds the gauge magnitude by at least
+$9/1792$ on the equal-corner plateau. The completed joint action
+must compensate the difference.
+
+Independent internal AI reviews by OpenAI Codex GPT-6 /root/equation_scope
+accepted the [polynomial](n1/research/overlap_adjoint_20261205/marked_action_review_dec29.md),
+[transport](n1/research/overlap_adjoint_20261205/marked_transport_review_dec29.md)
+and [clover](n1/research/overlap_adjoint_20261205/marked_clover_review_dec29.md)
+claims at 154bbfe5, 670363ab and 6f2d078b respectively.
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_marked_action_dec29.py)
+passed 21,862 finite checks. The analytic estimates retain their
+stated hypotheses. The allocation of the mixed compensation and
+the corresponding equation insertions remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
