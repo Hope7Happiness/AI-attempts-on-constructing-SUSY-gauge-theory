@@ -60,6 +60,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_local_integer_charge_bare_startup_dec29`](mass_gap_d01_local_integer_charge_bare_startup_dec29) | 4 | Actual integer-charge projection and strong bare failed-action mark |  |
 | [`n1/research/mass_gap_d01_original_annealed_observer_gram_dec29`](mass_gap_d01_original_annealed_observer_gram_dec29) | 6 | Original history annealed observer Gram |  |
 | [`n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229`](mass_gap_d01_original_critical_log_source_and_borel_20261229) | 13 | Original actual D01 critical-log source estimates and Borel history |  |
+| [`n1/research/mass_gap_d01_raw_reference_neutral_paid_charge_dec29`](mass_gap_d01_raw_reference_neutral_paid_charge_dec29) | 5 | Raw-restorable neutral-or-paid noise charge and proof-reference lift |  |
 | [`n1/research/mass_gap_d01_raw_restore_group_neutrality_dec29`](mass_gap_d01_raw_restore_group_neutrality_dec29) | 4 | Local raw predictor rank transfer and restored group neutrality |  |
 | [`n1/research/mass_gap_d01_strong_noise_topology_dec29`](mass_gap_d01_strong_noise_topology_dec29) | 5 | Actual auxiliary strong noise and deterministic topology thresholds |  |
 | [`n1/research/mass_gap_d01_ultrasoft_inverse_observer_scope_dec29`](mass_gap_d01_ultrasoft_inverse_observer_scope_dec29) | 11 | Original ultrasoft row and adaptive observer scope |  |
@@ -86,6 +87,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_C2_actual_time_spatial_mollifier_20261228`](mass_gap_h1_C2_actual_time_spatial_mollifier_20261228) | 10 | Actual time-only point spatial mollifier strong convergence |  |
 | [`n1/research/mass_gap_h1_C2_actual_unit_time_field_20261229`](mass_gap_h1_C2_actual_unit_time_field_20261229) | 5 | Actual original unit-time field |  |
 | [`n1/research/mass_gap_h1_C2_actual_unit_time_map_orthogonal_adjoint_20261229`](mass_gap_h1_C2_actual_unit_time_map_orthogonal_adjoint_20261229) | 6 | Actual physical unit-time map and linearity on the same smooth core |  |
+| [`n1/research/mass_gap_h1_C2_canonical_separated_nesting_dec29`](mass_gap_h1_C2_canonical_separated_nesting_dec29) | 7 | Canonical actual separated family and finite-band nesting |  |
 | [`n1/research/mass_gap_h1_C2_original_point_remainder_and_tail_start_20261229`](mass_gap_h1_C2_original_point_remainder_and_tail_start_20261229) | 8 | Actual original point-remainder graph and common Wilson tail-start |  |
 | [`n1/research/mass_gap_h1_C2_refined_odd_boost_time_row_20261228`](mass_gap_h1_C2_refined_odd_boost_time_row_20261228) | 13 | Actual original Eq4 refined compact odd source, boost crop and time row |  |
 | [`n1/research/mass_gap_h1_actual_d4_read_20261228`](mass_gap_h1_actual_d4_read_20261228) | 11 | Xu-gap actual original source graph and D4 point-read implication |  |
@@ -252,6 +254,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_single_local_equation_joint_weak_derivatives_20261228`](overlap_e10_single_local_equation_joint_weak_derivatives_20261228) | 4 | One actual local raw equation: joint weak source/history derivatives |  |
 | [`n1/research/overlap_e10_single_local_velocity_three_arm_canonical_roster_20261228`](overlap_e10_single_local_velocity_three_arm_canonical_roster_20261228) | 7 | One measured local equation and one physical velocity: complete isolated three-arm canonical roster |  |
 | [`n1/research/overlap_e10_spatial_frame_vacuum_scalar_centered_P_20261228`](overlap_e10_spatial_frame_vacuum_scalar_centered_P_20261228) | 6 | Actual spatial-frame vacuum scalar contacts and scalar-centered shifted joint P(s) |  |
+| [`n1/research/overlap_e10_square_budget_same_root_short_connector_dec29`](overlap_e10_square_budget_same_root_short_connector_dec29) | 4 | Original square-budget direct Eq contact on same or genuinely short connected roots |  |
 | [`n1/research/overlap_e10_unmasked_cubic_hits_20261228`](overlap_e10_unmasked_cubic_hits_20261228) | 3 | Original unmasked cubic: two narrow multiple-hit slices |  |
 | [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |
 | [`n1/research/overlap_np_actual_E_mirror_cubic_quartic_components_20261228`](overlap_np_actual_E_mirror_cubic_quartic_components_20261228) | 22 | Actual E-mirror cubic and quartic structural components |  |

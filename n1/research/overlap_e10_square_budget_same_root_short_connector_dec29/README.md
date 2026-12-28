@@ -1,0 +1,3 @@
+# Original square-budget direct Eq contact on same or genuinely short connected roots
+
+Two exact independently accepted uniform estimates in the original square-budget source domain. The direct double/triple contact sum with same physical endpoint and all actual unobserved roots either vanishes by singleton Haar covariance or has a common-root singlet; the second proof retains the genuine relative Wilson connector within the actual Short growing-support bound, not erasing it. Original engineering/odd/gauge minima pay concentrated high error while retaining the exact triple scalar. Observed roots, arbitrary long connector, mixed queues and unrestricted original gate remain open. No E10.2 grade change.
