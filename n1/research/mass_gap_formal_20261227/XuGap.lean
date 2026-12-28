@@ -31,3 +31,5 @@ import XuGap.DottedPoints
 import XuGap.PhysicalEvenShell
 import XuGap.RegularSlice
 import XuGap.PhysicalDisplacement
+import XuGap.InnerRadial
+import XuGap.SpinFrame
