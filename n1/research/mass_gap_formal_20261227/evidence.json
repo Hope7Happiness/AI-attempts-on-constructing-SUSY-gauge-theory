@@ -1104,7 +1104,26 @@
     "XuGap.AxisLift": "d35b48eaa80ff5fa6bd331d3e0b02be390bc0510",
     "XuGap.ChargeFrame": "780b7f1442aaee50c81454745a909a0e2ff0f44b",
     "XuGap.TransverseLine": "1fccad8018e1de046002353325abc8d531d8a2f3",
-    "XuGap.TransverseCircle": "6dd24b6d596506077308333dce768e4249625f42"
+    "XuGap.TransverseCircle": "6dd24b6d596506077308333dce768e4249625f42",
+    "XuGap.PointAxisLift": "e8f504c3073d54f8fa38e33a2f4a97d611c68d43",
+    "XuGap.RealExponentialOrbit": "7f1c8d3cbf9f91d5750d95e0ef4a4916dc3f643b",
+    "XuGap.FiniteSpinOrbit": "c943c32d2a48db675ff325a27b1f82c0e0026678",
+    "XuGap.PointOrbitWeights": "220fd5182427831343d23c6c9d03be43010faa1d",
+    "XuGap.SpinCentral": "3c82ef6596392a8de75d5e83952abe1d795ff2b4",
+    "XuGap.PhysicalPointAxes": "e281b28e8f6f30e202060325f5d2a641fee95c66",
+    "XuGap.DottedSlotWeights": "35e33147c32897054bd48e3f2695c935165edfe6",
+    "XuGap.DottedTensorLaw": "e8e3add62048a388b352306e4275037f7469a9f6",
+    "XuGap.DottedOddBound": "57bbfd134df630f635dbf3e42185c0b5c79821d5",
+    "XuGap.PolarizedCollision": "bd2a3456d4d2b3aaf7d38d71e03a719c9dd771be",
+    "XuGap.PrimitiveMiddle": "c0658b9f35d0c764f995b52433eb04481084d1e0",
+    "XuGap.CartanDerivative": "003b59fb1529fb2c783becb36091092b0168a69e",
+    "XuGap.LeftCartan": "ba9e9ea0d6b848f398cf25c7bef93b482d9b18a7",
+    "XuGap.DottedOrbit": "6c4bb415fad314592dd4e7b359cd43a469ae382e",
+    "XuGap.LeftSpinor": "ff54b27f36b2e7409278f1efd6aebcbf888170ab",
+    "XuGap.MeanTensor": "61a5a047202a06a82daf6b8a140c7fd0b7ba73f3",
+    "XuGap.CommonCollision": "7aafd3ef18ee94a955e10314b9b015fec5bdd062",
+    "XuGap.TensorCollisionRay": "5024b6242ddc6a74139563ca9ddcbad9e8902cd3",
+    "XuGap.GapFromCollisionTensors": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
   },
   "evidence": {
     "A3": [

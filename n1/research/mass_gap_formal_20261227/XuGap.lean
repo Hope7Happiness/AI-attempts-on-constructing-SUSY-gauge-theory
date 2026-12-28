@@ -43,3 +43,4 @@ import XuGap.OneMultiplet
 import XuGap.ScalarPower
 import XuGap.MultipletLine
 import XuGap.TransverseCircle
+import XuGap.GapFromCollisionTensors
