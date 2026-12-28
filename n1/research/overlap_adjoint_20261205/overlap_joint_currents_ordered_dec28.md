@@ -567,9 +567,19 @@ phase also on an allowed centered exterior.
 
 The charge mismatch of the physical replacements
 is divisible by four by Axial Lemma 1 and Lift.
-On the trivial imposed background this preserves
-the periodicity and the two supercharge characters
-$-\mathrm i,\mathrm i$ of Measured §4. With an
+On the trivial imposed background the **limiting
+physical functional** therefore has the periodicity
+and the two supercharge characters $-\mathrm i,\mathrm i$
+of Measured §4. This does not give periodicity of each
+finite transported mixed coefficient. For example
+a single current of charge $-1$ consumed by an
+equation in a mixed triple with no remaining
+centered arguments has $k=\nu=0$. It retains the
+input phase $e^{-\mathrm i\vartheta/4}$, as does
+its negative comparison contact. Their comparison
+error vanishes in the limit, with no exact cancellation
+of the two integrands required at finite cutoff.
+With an
 externally imposed center cochain of periods
 $b_{\mu\nu}$, rotation by $\pi/2$ of the centered
 arguments has the character
