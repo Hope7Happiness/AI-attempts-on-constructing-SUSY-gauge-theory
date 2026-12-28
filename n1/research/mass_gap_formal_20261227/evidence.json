@@ -322,6 +322,11 @@
       "file": "formal_realsum_review_dec28.md",
       "blob": "91e33bac7e74a8a0fcec26668aed3bafcfa26101",
       "input": "fade87e96713692b2337451d2535607bbd9ba415"
+    },
+    "euclidean_words": {
+      "file": "formal_euclidean_words_review_dec28.md",
+      "blob": "b268a5da36d9958123528537cbc653aa63e1d528",
+      "input": "8e715d86aac439c339a39bc19887075242ef2c1e"
     }
   },
   "modules": {
@@ -1590,7 +1595,18 @@
     "XuGap.TensorCurve": "77357f5496fb07e5c9e24d44b7328c2ba986633e",
     "XuGap.TensorCircle": "7304267b0a37ef0f033a8ed938fae8dcf2b93e80",
     "XuGap.SpinTransport": "000a0f558f23ec36b51b7aa2fda8fe7382b35d61",
-    "XuGap.RealAngularGap": "46b5b6ca8e101951cc3386c5581b2f6c4d5c4e9a"
+    "XuGap.RealAngularGap": "46b5b6ca8e101951cc3386c5581b2f6c4d5c4e9a",
+    "XuGap.EuclideanInsert": "54deeaa3615c57c9a86eb11572b6809ef0abdc81",
+    "XuGap.StableSymbol": "7e8953687fe34a74a908c4f28d91d4e7b0a34a9a",
+    "XuGap.BufferPolynomial": "00b199ec89987964c5801931c6381fbd17a76f4a",
+    "XuGap.BufferRamp": "e74d68b37a7681cfacc5ca29ceec96462ea25354",
+    "XuGap.BufferLog": "9a9bb35bddead23127fedfdf6e598c741226e1cf",
+    "XuGap.BufferClock": "126cc05874d268b3ef61f8e43b5f1e4097039c2b",
+    "XuGap.EuclideanWord": "50174cfc7e905e861a77537d067a67f80cd76a87",
+    "XuGap.EuclideanTranslate": "7bf2b974a4fa09c669787383c529ae1d61a0125d",
+    "XuGap.EuclideanSmear": "c559c139dd4d95dd4943db50d9d571dac1a6c918",
+    "XuGap.EuclideanTotal": "ed5a89cd356f0fa3ce3a5d97ab66e6f7ab09fffa",
+    "XuGap.EuclideanSpectators": "192ded2cc0f81bb0229b73577c4270653d9226e2"
   },
   "evidence": {
     "A3": [
