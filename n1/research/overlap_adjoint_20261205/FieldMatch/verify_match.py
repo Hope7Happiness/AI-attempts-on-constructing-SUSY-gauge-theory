@@ -16,11 +16,11 @@ import runpy
 
 HERE = Path(__file__).resolve().parent
 DRIVER = "244b8615bd4b5229ae2c505e8f7a60b2d952d8f9e1bb975406e3c7dbd021d5e7"
-SOURCES = "e85795653b363e9ba13d4611c196f8310235281070779f9f072f27cd982f06f8"
+SOURCES = "d2abdc762dc6101d809ae06fc3ea0b41fe54f93163c17cccb7d3e0aef8f87ea0"
 INPUTS = "9ffe194a6945ec11639c35298f9eae103f8d6d7d9083fcb3dcb373d63b6069e0"
 AUDIT = "45fab8b1b1f62dea831e3387c660b10059b86a992b8bfa1b36474a04cbb44bcf"
-ENDPOINT = "MagneticGap"
-GOAL = "XuGap.EnergyUnits.gap_of_magnetic_fields"
+ENDPOINT = "AngularGap"
+GOAL = "XuGap.EnergyUnits.gap_of_angular_fields"
 
 
 def check(ok, why):
