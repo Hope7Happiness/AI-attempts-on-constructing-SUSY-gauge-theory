@@ -47,3 +47,4 @@
 ["LocalBounds.UnitMotion", 79, "      dif_pos (div_pos hd hr)] using h\n", "      dif_pos (div_pos hd hr)] using! h\n"]
 ["LocalBounds.UnitRegion", 27, "  ho.preimage (continuous_const.smul continuous_id)\n", "  ho.preimage (show Continuous (fun x : Spacetime => r⁻¹ • x) by fun_prop)\n"]
 ["LocalBounds.UnitRegion", 45, "  conv_lhs => rw [← mul_lt_mul_left hr,mul_add,ar,nr]\n", "  conv_lhs => rw [← mul_lt_mul_iff_right₀ hr,mul_add,ar,nr]\n"]
+["LocalBounds.WeakPacket", 37, "    (fun n => (a.p.cont.smul (hc.comp (continuous_const.smul continuous_id))).aestronglyMeasurable)\n", "    (fun n => (a.p.cont.smul (hc.comp (show Continuous (fun x : Spacetime => a.p.radius n • x) by fun_prop))).aestronglyMeasurable)\n"]
