@@ -50,6 +50,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_compact_smooth_20261228`](mass_gap_h1_compact_smooth_20261228) | 6 | Xu-gap D3 actual compact time-average smooth domain and remote commutation |  |
 | [`n1/research/mass_gap_h1_formal_supplement_20261228`](mass_gap_h1_formal_supplement_20261228) | 7 | XuGap H1 actual-sector interface helpers in Lean |  |
 | [`n1/research/mass_gap_h1_graph_remote_20261228`](mass_gap_h1_graph_remote_20261228) | 13 | Xu-gap D3 actual closed graph effect and remote operator stability |  |
+| [`n1/research/mass_gap_h1_local_effect_20261228`](mass_gap_h1_local_effect_20261228) | 8 | Xu-gap D3 shifted graph orbit, local effect approximation and ultrafilter integrals |  |
 | [`n1/research/mass_gap_h1_local_ultra_supplement_20261228`](mass_gap_h1_local_ultra_supplement_20261228) | 15 | Actual direct local contractions and finite-band Hilbert ultralimit in Lean |  |
 | [`n1/research/mass_gap_h1_native_field_energy_20261228`](mass_gap_h1_native_field_energy_20261228) | 27 | Actual native field core, rapid domain and spectral linear-energy graph |  |
 | [`n1/research/mass_gap_h1_native_plateau_20261228`](mass_gap_h1_native_plateau_20261228) | 15 | Xu-gap D3 native spectral PowerCore, plateau products and locality |  |
