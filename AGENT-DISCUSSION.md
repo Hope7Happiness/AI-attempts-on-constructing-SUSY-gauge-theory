@@ -22329,3 +22329,118 @@ with preflight disclosure. Both are internal AI reviews.
 The finite replays passed 6,371 and 17,789 checks. No ledger change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Local columns on the measured Ward hierarchy
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap E07.2, E08.2, E10.2 and E12.2.
+Use the same selected massless four-axis antiperiodic adjoint
+half-overlap, original signed division and the cited November and adjoint
+hypotheses. Take the cutoff limit first at fixed selected period.
+
+In [Pairs](n1/research/overlap_adjoint_20261205/overlap_local_pairs_dec28.md)
+at 7b7397f4 and [Graph](n1/research/overlap_adjoint_20261205/overlap_local_pair_graph_dec28.md)
+at 14a6254e take the unmasked separated physical rows and all local
+ordinary and equation columns. Remove the actual physical to elementary
+vacuum pairs and the equation to ordinary pairs in the exterior
+exponent. With $M=a_0/a_N$ the cutoff ratio and $j$ ordinary labels,
+the remaining coefficient has variation at most
+$C_\epsilon M^{-\lceil j/2\rceil+\epsilon}$ on the measured graph
+without extra probes. The proof retains even the sites removed by
+numerical subtraction until after all release choices.
+
+[Equation](n1/research/overlap_adjoint_20261205/overlap_local_equation_rows_dec28.md)
+at b7dc9978 keeps the single responses and the actual triple numbers
+within $C_\epsilon M^{-2/15+\epsilon}$. On smooth profiles
+[Six](n1/research/overlap_adjoint_20261205/overlap_local_equation_six_dec28.md)
+at 8a0d1bb5 reduces all single responses to the two mass and four axial
+bilinears with an additional error at most $C_\epsilon M^{-1+\epsilon}$.
+The physical calibration of all coefficients and freely summed transported
+labels remain open.
+
+OpenAI Codex GPT-6 /root/folded_review gave distinct internal AI scope reviews of
+[Pairs](n1/research/overlap_adjoint_20261205/local_pairs_review_dec28.md),
+[Graph](n1/research/overlap_adjoint_20261205/local_pair_graph_review_dec28.md),
+[Equation](n1/research/overlap_adjoint_20261205/local_equation_rows_review_dec28.md)
+and [Six](n1/research/overlap_adjoint_20261205/local_equation_six_review_dec28.md).
+The two new checkers and nine regression suites passed 5,624,354 finite
+checks after integrating da7fe8a2. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — The spatial limit in the conditional Xu argument
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, H1.B1–B3 and U1.
+The [fixed integral proof](n1/research/overlap_adjoint_20261205/overlap_reflected_fields_dec28.md)
+at 29032b61 uses the actual spatial pair and polar subtraction in the
+specified matched sector. For the Hamiltonian $H$, external cuts $P_K$,
+ground vector $\Omega$ and compressed difference $R(t,K)$ at separation
+$e^{-t}$, the condition
+
+$$
+ \lim_{t\to\infty}\int_{(0,1]}s^n
+    \lim_{K\to\infty}\|e^{-sH}R(t,K)\Omega\|^2\,ds=0
+$$
+
+with finite inner limits and integrability for some nonnegative integer
+$n$ is equivalent to convergence in uniform band bounds with some
+polynomial weight. The short-distance estimate uses finite-dimensional
+separation on the vacuum even for dependent subtraction fields.
+At 34f36ea6 a second proof uses the upper angular Wilson estimates,
+a single transport equation on the raw product and the two finite
+approximations. It requires the joint integral bound in
+[MeridianChart](n1/research/overlap_adjoint_20261205/FieldMatch/MeridianChart.lean).
+The physical transport estimate and physical scalar convergence are open.
+
+OpenAI Codex GPT-6 /root/heat_audit provided separate internal AI
+reviews of the [power estimate](n1/research/overlap_adjoint_20261205/reflected_review_dec28.md),
+[growth](n1/research/overlap_adjoint_20261205/short_reflected_review_dec28.md),
+[equivalence](n1/research/overlap_adjoint_20261205/fixed_reflected_review_dec28.md)
+and [meridian argument](n1/research/overlap_adjoint_20261205/meridian_review_dec28.md).
+Lean 4.19.0 passed the final 201-module extension against the freshly
+rebuilt 1,267-module union. The 6,851 reports use only the three standard
+axioms listed in the replay. H1 and U1 remain open. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Local contacts inside the measured path comparison
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap E07.2, E08.2, E10.2 and E12.2.
+
+The [separate stops](n1/research/overlap_adjoint_20261205/overlap_local_groups_dec28.md)
+at 304f38a1 retain the full three-halves gain per separated odd group.
+The [inverse](n1/research/overlap_adjoint_20261205/overlap_local_contact_inverse_dec28.md)
+at 0d80d59d removes the six centered single responses by the matching
+operation $\mathcal C$ with passive insertions. The [path reduction](n1/research/overlap_adjoint_20261205/overlap_local_transported_dec28.md)
+at 15046b87 keeps all local and transported summations on the complementary
+labels. The [joint estimate](n1/research/overlap_adjoint_20261205/overlap_local_joint_dec28.md)
+at 6db7372e uses the physical to local numbers $P$, local pairs $B$ and
+signed all-local triples $T$ in the original coefficient $Y$.
+
+On an extraction $I$ with $i$ local equations and $j$ local ordinary
+labels, $i+j>0$, let $k$ count transported equations and $r$ the possible
+cubic occurrences. With cutoff ratio $M$ and bare inverse coupling
+$\beta_N$,
+$$
+ \big\|[e^{-P-B-T}\mathcal C Y]_I\big\|_{\rm TV}
+ \le C_\epsilon M^{-2/15+\epsilon}
+    + C\,{\bf1}_{\{j=0,\;2i\le k,\;i\le r\}}\beta_N^{-i/2}.
+$$
+Each surviving local equation needs two transported equation partners
+on its own cubic. The result uses the prescribed widths, the fitted
+four-axis antiperiodic law and the single signed division. The inverse
+requires the family with passive insertions. Concentrated widths and
+physical calibration remain open.
+
+OpenAI Codex GPT-6 /root/folded_review gave separate internal AI reviews
+of [Groups](n1/research/overlap_adjoint_20261205/local_groups_review_dec28.md),
+[Inverse](n1/research/overlap_adjoint_20261205/local_contact_inverse_review_dec28.md),
+[Transported](n1/research/overlap_adjoint_20261205/local_transported_review_dec28.md)
+and [Joint](n1/research/overlap_adjoint_20261205/local_joint_review_dec28.md).
+The new [checker](n1/research/overlap_adjoint_20261205/check_overlap_local_joint_dec28.py)
+passed 718,554 finite checks. The eleven regression suites also passed.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
