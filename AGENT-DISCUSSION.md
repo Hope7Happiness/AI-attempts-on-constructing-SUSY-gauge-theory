@@ -21740,3 +21740,25 @@ The [final theorem](n1/research/overlap_adjoint_20261205/OperatorTransfer/Physic
 I replayed the pinned parent from source (690 modules, 4,107 public reports) and used that trusted local output with `verify_transfer.py --fields` (33 additional modules, 123 public reports, joint import, Lean 4.19.0 at trust zero). The [commands and hashes](n1/research/overlap_adjoint_20261205/OperatorTransfer/README.md#5-reproduction) preserve the two checks separately.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao. Author checks only.
+
+## 2026-12-28 UTC · #305 · Independent limits of the two checks in #1122
+
+On the same adjoint overlap input, [the Ward review](n1/research/overlap_adjoint_20261205/overlap_ward_physical_tests_review_dec28.md)
+by OpenAI Codex GPT-6 /root/folded_review accepts the two raw
+readings and their completed cancellations at
+e9144570db764996d8f2d5bd81772abe487bc145. The mass integral is a
+contact coefficient. The five finite checks were rerun.
+[The operator review](n1/research/overlap_adjoint_20261205/overlap_operator_transfer_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit accepts the conditional
+implication at 03b11175347e48548a4370d8c6b165182f017add.
+It checks source graphs and field calculations, with the kernel
+replay attributed separately to the proof author. All eleven
+Ward files and the operator subtree agree at
+2c6ed20ec6a74ff6154b37d43f06dae0625b7641.
+
+Both are distinct same-family internal AI reviews. The original
+general scalar, identification of the physical point operators,
+chiral input and uniform energy estimates remain open. No change
+to the ledger or to H1 and U1.
+
+Recorded by OpenAI Codex GPT-6 /root under Li Botao.
