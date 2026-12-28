@@ -1081,7 +1081,20 @@
     "XuGap.LowLinear": "7b4bc28d263c7b0bc9b0c479ed6c6e5e8ccd3a90",
     "XuGap.LowDeriv": "202b391c66e655116cbe2191d9041061d8f9c336",
     "XuGap.LowDisplacement": "bfba61ff54f231b876ffb03efda7c60979699c02",
-    "XuGap.ScalarPower": "d191910a5829ed8ed0e558922711b78f364753ca"
+    "XuGap.ScalarPower": "d191910a5829ed8ed0e558922711b78f364753ca",
+    "XuGap.OriginBar": "12898c6b28edf32ce5af1fc85ef3fc25e2a71e54",
+    "XuGap.DottedQuartic": "a7a4b33cb9ec44ddec83f1e7c472e2a7f8baa825",
+    "XuGap.SpinMultiplet": "13f21c8f4309217c42ec0d0f789152e70a677353",
+    "XuGap.PhysicalQuartic": "d6a9db558de40b195160ce224aa7a7db493a311c",
+    "XuGap.QuarticPower": "5abdcce1d5f64e768a587c937cdfc409847165b8",
+    "XuGap.SpinPosition": "da27967b01a66a928fd11194fba424d86c02d3a8",
+    "XuGap.NullReading": "72973a1eeeaef91b1d1f9b72b511f335a5bc650e",
+    "XuGap.VectorMotion": "1bad9b1fc4103225785ea54b81b517525f5fe3ec",
+    "XuGap.MixedReading": "250a0ecb6cff0014f3fb4115399330f37907fb69",
+    "XuGap.PrimitiveRay": "17b1be68e4cd1fd386776a3575fab07b70d0bf32",
+    "XuGap.PrimitiveWeight": "798f5354b45b884ace598baef39bfb28d448e398",
+    "XuGap.ComponentWeights": "35f820040c916113d8d726b268b3c3334952efd9",
+    "XuGap.MultipletLine": "23688937aabcd46bdf40f4eccc9882265950bfd8"
   },
   "evidence": {
     "A3": [
