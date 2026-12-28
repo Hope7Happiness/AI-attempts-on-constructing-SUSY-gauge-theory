@@ -332,6 +332,11 @@
       "file": "formal_fixed_pole_review_dec28.md",
       "blob": "49715769f6cc4955d63e3637044460bbeccd614a",
       "input": "162e4a21d9930fc40491adf70272b8c43f1c0bba"
+    },
+    "smooth_tests": {
+      "file": "formal_smooth_tests_review_dec28.md",
+      "blob": "633c8cafd16fec734d49116290cc3e75162302b6",
+      "input": "44ab6794cc3817a0662e326fc5b91469d15c2a48"
     }
   },
   "modules": {
@@ -1621,7 +1626,10 @@
     "XuGap.PoleOrbit": "46abc5eeb6599043cd24f532700e1902725ebff6",
     "XuGap.PolePower": "6ebeb006c8b95ca504d3cbeef67fec8be49dca3a",
     "XuGap.PoleEstimate": "54256e336da234f49c004424a61a64120cdd931e",
-    "XuGap.EuclideanGap": "da391f08741203c3ee8fe9b25523b0431a571658"
+    "XuGap.EuclideanGap": "da391f08741203c3ee8fe9b25523b0431a571658",
+    "XuGap.WordBump": "9a4f066fbaae4ddd56a6f5c93b82c2d343c8ca4b",
+    "XuGap.SmoothSpectators": "e60ac5d056e885ef57789ab5070d75a7ada47e94",
+    "XuGap.SmoothPoleGap": "1d716425ff1050cbbc3ee9afeaf17d6245ac7f09"
   },
   "evidence": {
     "A3": [
