@@ -61,6 +61,7 @@ theorem spin_minus (x : PairSlot n) (s : Fin 4) (hs : s = 2 ∨ s = 3) :
 #print axioms XuGap.OriginalMeasure.Occupied.spin_real
 #print axioms XuGap.OriginalMeasure.Occupied.spin_unit
 #print axioms XuGap.OriginalMeasure.Occupied.spin0_J
+#print axioms XuGap.OriginalMeasure.Occupied.row_scalar
 #print axioms XuGap.OriginalMeasure.Occupied.spin_plus
 #print axioms XuGap.OriginalMeasure.Occupied.spin_minus
 
