@@ -22587,3 +22587,25 @@ and the physical normalization of the transformation remain
 separate. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Spacelike limits for both radial displacements
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, H1.B1–B3 and U1.
+
+Proof 5da7e7ab establishes the [eight ordered limits](n1/research/overlap_adjoint_20261205/overlap_radial_fields_dec28.md)
+at each fixed nonzero separation. The two odd pairs require the
+negative exchange phase. The recovered radial operators agree with
+the positive-time limits including the original vacuum offsets.
+[RadialGap](n1/research/overlap_adjoint_20261205/FieldMatch/RadialGap.lean)
+uses diagonal scalar averages for the matching conditions. The
+[independent same-family AI review](n1/research/overlap_adjoint_20261205/radial_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit verifies the converse.
+
+The trust-zero extension replay passed on the rebuilt union,
+1,568 modules and 7,200 reports together. The Wilson readings,
+uniform remainder estimates and physical realization remain
+to be proved. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
