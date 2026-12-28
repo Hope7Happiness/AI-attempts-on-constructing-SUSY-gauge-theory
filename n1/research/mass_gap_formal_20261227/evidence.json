@@ -191,6 +191,11 @@
       "file": "formal_physical_gap_review_dec28.md",
       "blob": "a52c28326307e97fea717af832556b04f9d0c464",
       "input": "36ed29a85b0b386c1b44f235786eaea7636674d1"
+    },
+    "centered_segment": {
+      "file": "formal_centered_segment_review_dec28.md",
+      "blob": "ba774af53f6ac3f0676017e3d241e3cb2730ca38",
+      "input": "16d7fe080d9656e00c5280143f30eabb79a7fa71"
     }
   },
   "modules": {
@@ -865,7 +870,25 @@
     "XuGap.BackError": "9b661c4df4cb8c3d3d0d190860b8b8b99f21510f",
     "XuGap.BackwardMotion": "859eb81e603786faec4b796fa74ae765e045db76",
     "XuGap.BothCircles": "bc8afdb2b092241be343e929ea6fcf2bbdd1804c",
-    "XuGap.PhysicalGap": "80760367a5d7da2e937abac7f2169bc5ce9de339"
+    "XuGap.PhysicalGap": "80760367a5d7da2e937abac7f2169bc5ce9de339",
+    "XuGap.FieldPowers": "1b42e204a4155459430ec4917c7f2996b86b3a9a",
+    "XuGap.SpaceRayTest": "d3b48a58749b394bbe1a2d57a9397dfb15b903a2",
+    "XuGap.TwistedWords": "fdf899a00616d903182d101549b87e5f3d9ee3ea",
+    "XuGap.DistantPreps": "243d19ebe160f798e20161b153f695e52490c664",
+    "XuGap.DistantRay": "e2b1214d3fd8333968f1ebffe169db856adecf9a",
+    "XuGap.SectorCenter": "9ee89a95114aa83becfaf981cf6eeaa06a806e2b",
+    "XuGap.ChartTrajectory": "689d5b24d554557b84ef0a01327e361c01f32273",
+    "XuGap.MeanWeight": "67d15aec8850ce45f6e6ad479b1fb278ba1e0ee7",
+    "XuGap.ReferencePower": "cedeb4406efa645101ffee06729b55690effd504",
+    "XuGap.EvenOrbit": "da7ea465567990524d67e28288dfbb77dc3d5791",
+    "XuGap.ScalarFrames": "340bbd36020d38719543b54c8ea0a2ac0f00fd5e",
+    "XuGap.EvenTypes": "2403d5885b3876df385a80f325285d6eda9561dd",
+    "XuGap.CurrentTypes": "bf06e5ac81141721efd39a1e844e34dfeb0611b0",
+    "XuGap.CenteredFrame": "945913c00d98bb7f80e2f0b5e2d44bf1733008de",
+    "XuGap.ScalarSource": "1052288cc9341edc939019bda81ec0675e7a5f74",
+    "XuGap.ScalarVariation": "0900849732e0f6af01c2fdeb0fc28290eba92caf",
+    "XuGap.SegmentMatch": "303a3782a506f64861691d99de4fd78582725d04",
+    "XuGap.SegmentGap": "08596f7aa630942c3aa5a2c4aa4061c162bcf58d"
   },
   "evidence": {
     "A3": [
