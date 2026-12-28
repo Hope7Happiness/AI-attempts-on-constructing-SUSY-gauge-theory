@@ -5,12 +5,12 @@ Task overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
 Adjoint overlap after D08, D09 and F05. Magnetic reference for U14–U17.
 Input main **bfb7a921d0057696512c8b93a2c8dcc48c003eb8**.
 
-Use [Reference](overlap_magnetic_reference_dec28.md) and only
-[Transfer (1)–(10)](overlap_magnetic_transfer_dec28.md).
-Here $H$ is the unperturbed projection, called $M$ in
-[Band](MagneticGrid/BandData.lean), and $F$ is the perturbed
-graph projection. The two trial spaces are the six plus and
-two minus sample spans. All norms below are counting norms or
+Use [Reference](overlap_magnetic_reference_dec28.md),
+[Transfer (1)–(3)](overlap_magnetic_transfer_dec28.md) and
+[Orbits](overlap_magnetic_orbits_dec28.md).
+Here $W$ is the actual unperturbed ordered word and $F$ is the
+perturbed graph projection of [Band](MagneticGrid/BandData.lean).
+The two trial spaces are the six plus and two minus sample spans. All norms below are counting norms or
 the associated operator norms.
 
 ## 1. The order of choices
@@ -45,22 +45,22 @@ $$
                  12(\epsilon+32t)t\le\epsilon .                       \tag{1}
 $$
 Indeed $12(1+32s)s\le1024(1+s)^2$ for $s=1+DC$.
-Let $B$ bound each of the two transported comparisons and the
-graph correction in units $n^{-2}$ as in Transfer §1. It may
-depend on $L$. The patch costs $D/n^4$ in the transported
-comparison. By Transfer (1) the norm of a difference of band
-Dirac matrices equals the norm of the difference of projections.
-Writing $\eta$ for the upper ratio in Transfer (10), obtain
+Let $B$ bound the transported comparison at $U$ and the graph
+correction in units $n^{-2}$ as in Transfer §1. It may depend
+on $L$. The patch costs $D/n^4$ in the transported comparison.
+Write $\eta$ for the upper norm ratio of $W$ on either trial
+span in [WordTrials](MagneticGrid/WordTrials.lean). Then
 $$
  \begin{aligned}
- \|H-F\|&\le (|B|+|2B+D|)/n^2+DC\epsilon/n,\\
- 2\eta&<\epsilon/(6n),\qquad 2(|B|+|2B+D|)/\epsilon\le n,\\
- n(\|H-F\|+\eta)&\le t .
+ \|D_F-W\|&\le |2B+D|/n^2+DC\epsilon/n,\\
+ 2\eta&<\epsilon/(6n),\qquad 2|2B+D|/\epsilon\le n,\\
+ n(\|D_F-W\|+\eta)&\le t .
  \end{aligned}                                                       \tag{2}
 $$
-The second line is a delay in $n$. In particular $\|H-F\|<1$.
-For every plus trial column $p$, (2) gives $n\|Fp\|\le t\|p\|$.
-These inequalities are [MotionPrice](MagneticGrid/MotionPrice.lean).
+The second line is a delay in $n$. For every plus trial column
+$p$ and minus trial column $v$, (2) gives $n\|Fp\|\le t\|p\|$
+and $n\|(1-F)v\|\le t\|v\|$. See [MotionPrice](MagneticGrid/MotionPrice.lean)
+and [direct_trials](MagneticGrid/BandCount.lean).
 
 ## 2. Two readings on the grid
 
@@ -90,7 +90,7 @@ $$
  \qquad \tfrac12\le\|R_i\|^2,\quad \|R_i\|\le2 .
 $$
 Only the last two bounds use a delay, by the fixed Gram estimates.
-The path expansion in the proof of Transfer (10), now with
+The path expansion in Transfer §3, now with
 the displayed nonzero first derivative, yields
 $$
  n\left\|D_F w_j-\frac{i\sqrt2\epsilon}{2n}V_j\right\|
@@ -120,12 +120,12 @@ zero-mode frame.
 ## 3. The whole minus space
 
 For any minus $w$, project orthogonally onto the minus trials
-to obtain $v$. Put $y=n\|(1-F)w\|$. By Transfer (9) on $w-v$
-and (2),
+to obtain $v$. Put $y=n\|(1-F)w\|$. By [Orbits §5](overlap_magnetic_orbits_dec28.md)
+on $w-v$ and (2),
 $$
  \begin{aligned}
- \|w-v\|&\le6n\|(1-H)(w-v)\|\\
- &\le6\big(y+n\|F-H\|\|w\|+n\eta\|v\|\big)
+ \|w-v\|&\le6n\|(1-F)(w-v)\|\\
+ &\le6\big(y+n\|(1-F)v\|\big)
  \le6(y+t\|w\|).
  \end{aligned}                                                       \tag{5}
 $$
@@ -146,8 +146,8 @@ in [shifted_lower](MagneticGrid/OppositeGap.lean).
 For plus $u$ with $Fu=0$ the same complementary argument using
 its projection $v$ onto the six plus trials gives
 $$
- \|u-v\|\le6n\|H(u-v)\|
- \le6n(\|H-F\|+\eta)\|u\|\le\|u\|/128 .                               \tag{7}
+ \|u-v\|\le6n\|F(u-v)\|=6n\|Fv\|
+ \le6t\|u\|\le\|u\|/128 .                               \tag{7}
 $$
 See [plus_remainder](MagneticGrid/ShiftCapture.lean).
 The two estimates use no continuity of a perturbed spectral

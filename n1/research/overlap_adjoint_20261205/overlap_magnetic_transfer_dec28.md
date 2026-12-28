@@ -24,11 +24,18 @@ The complementary singular values are bounded below by $c/n$.
 Here one may take $c=\epsilon/192>0$ fixed before the spacing ratio $L$ and the
 letter weight $h$, with a delay in $n$ allowed after $L$.
 
-## 1. Two projections
+The [finite orbit proof](overlap_magnetic_orbits_dec28.md)
+now supplies the two complementary estimates in the Lean chain
+using only the sampled band and its graph. The smooth tests in
+§§2–3 are an alternative analytic argument. Section 5 also uses
+the smooth estimates for the optional continuum frame.
+
+## 1. The sampled graph and the unperturbed comparison
 
 Use the smooth comparison $M=L^N$, $j=4$, $\theta_M=1/M$ of
-Bands (1). At the unperturbed sampled connection use its occupied
-projection $H=P_M(U)$. At the perturbed connection, including the
+Bands (1). For the alternative smooth proof at the unperturbed
+sampled connection take its occupied projection $H=P_M(U)$.
+At the perturbed connection, including the
 whole patch, use the orthogonal projection $F$ onto
 $(1+C_0)\operatorname{ran}H$ with the **perturbed** $H$ and
 $C_0=(1-H)G_0H$ of Band (1). Indeed
@@ -314,7 +321,7 @@ $$
 $$
 The middle inequality uses $\sqrt{4\pi}\ge1$ in Reference (1).
 Enlarge $C,C_L$ simultaneously for the two complements. These
-are precisely the two tests in [Band](MagneticGrid/BandData.lean)
+give [smoothTest](MagneticGrid/SmoothTransfer.lean)
 with loss parameters $Cr,C_Lr$. Increase the delay so that
 $Cr\le1$, $(C+C_L)r\le1/2$. It follows that
 $$
@@ -338,45 +345,45 @@ The $\sqrt{n^4}$ cancels this sampling factor. See
 [SampledWord](MagneticGrid/SampledWord.lean) and
 [TrialDelay](MagneticGrid/TrialDelay.lean).
 
-For the perturbation use the fixed choice and the two exact charged
-tests in [Opposite §§1–3](overlap_magnetic_opposite_dec28.md).
-They use (9)–(10) and give
+For the actual count take the *word* at zero perturbation in
+the trial bound (10). The Taylor argument just given applies
+before any projection comparison. By [Orbits §5](overlap_magnetic_orbits_dec28.md)
+the perturbed $D_F$ itself obeys the complementary lower bound
+of (9) and its upper ratio on either trial space is at most
+$t/n$ with $t\le1/1024$. The two charged tests in
+[Opposite §§1–3](overlap_magnetic_opposite_dec28.md) then yield
 $$
- \|H-F\|<1,\qquad
  \|(1-F)w\|\ge\frac{\epsilon}{96n}\|w\|
              \quad(P_- w=w).                                         \tag{11}
 $$
-The first inequality uses the Hilbert operator norm. No estimate
-on an unknown perturbed smooth null space is needed.
 
 ## 4. Counting by two injections
 
-In this paragraph let $c=1/(6n)$ and let the upper bound
-in (10) be $\varepsilon=C_L n^{-2}$. Require $2\varepsilon<c$,
-$\varepsilon\le1/2$. Take $u$ in the unperturbed plus complement
-and $v$ in the minus trial space. If $H(u+v)=0$, then by (1)
-and (9)–(10),
+In this paragraph let $c=1/(6n)$ and $\varepsilon=t/n$.
+Then $2\varepsilon<c$ and $\varepsilon\le1/2$. Take $u$
+in the plus complement of the six trials and $v$ in the minus
+trial space. If $F(u+v)=0$, then by (1) and the bounds above,
 $$
  \begin{aligned}
- c\|u\|&\le\|Hu\|=\|Hv\|\le\|v\|,\\
- \|v\|^2&=\langle(1-H)v,u+v\rangle
+ c\|u\|&\le\|Fu\|=\|Fv\|\le\|v\|,\\
+ \|v\|^2&=\langle(1-F)v,u+v\rangle
            \le\varepsilon\|v\|(\|u\|+\|v\|).
  \end{aligned}
 $$
 The second pairing is real by the equality. If $\|v\|\ne0$,
 it gives $\|v\|\le2\varepsilon\|u\|$. The first inequality
 forces $u=v=0$ in either case. This injects a space of dimension
-$6n^4-6+2$ into $\operatorname{ran}H$.
-Exchange the two chiralities and $H,1-H$ to inject a space
-of dimension $6n^4-2+6$ into $\operatorname{ran}(1-H)$.
-The dimensions sum to $12n^4$. By (11) the two projections
-$H,F$ are injective on each other's ranges. Therefore
+$6n^4-6+2$ into $\operatorname{ran}F$.
+Exchange the two chiralities and $F,1-F$ to inject a space
+of dimension $6n^4-2+6$ into $\operatorname{ran}(1-F)$.
+The dimensions sum to $12n^4$. Therefore
 $$
-             \operatorname{rank}_{\mathbb C}F=6n^4-4 .               \tag{12}
+             \operatorname{rank}_{\mathbb C}F=6n^4-4 .                \tag{12}
 $$
-See [ColumnRank](MagneticGrid/ColumnRank.lean).
+See [ColumnRank](MagneticGrid/ColumnRank.lean) and
+[BandCount](MagneticGrid/BandCount.lean).
 
-Return to the perturbed $F$ and now use $c=\epsilon/(96n)$. For $v\in\operatorname{ran}F$
+Now use $c=\epsilon/(96n)$. For $v\in\operatorname{ran}F$
 write $u=P_+v$, $w=P_-v$. By (11),
 $$
  c\|w\|\le\|(1-F)w\|=\|(1-F)u\|\le\|u\|,\qquad

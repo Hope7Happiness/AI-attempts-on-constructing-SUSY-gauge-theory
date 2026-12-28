@@ -21,7 +21,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 REV = "4dc03cf969ff59c024ca8000c952c71bfa1c7ced"
-MANIFEST = "5aa49c1506f07cf4ce3472932d18819256211e01bef99efc897b66b5f94e2d88"
+MANIFEST = "5792a48a7c1323b188c0e0a0355481cd941644c873b1f5a73cb029e1cb2ec448"
 DRIVER = "c651df47c89532e318f2e0799bd976ce4c95466e43b673e207c63c9c2ceb6d43"
 OPERATOR_INPUTS = "f8d262b6cc44200aa190f1a1ded476dca849ea47be21f8b13080ff24d57df56a"
 OPERATOR_AUDIT = "226c32819addcb9c53fc28608dce8fde074033d836af1f83a5a677f3ea54c622"
@@ -72,7 +72,7 @@ def pinned_sources(out):
     rows = spec["modules"]
     local = {k for k in rows if not k.startswith("XuGap.")}
     check(local == {x.stem for x in HERE.glob("*.lean")}, "local files")
-    check(len(rows) - len(local) == 158 and len(local) == 88, "module counts")
+    check(len(rows) - len(local) == 158 and len(local) == 156, "module counts")
     printouts, graph = {}, {}
     (out / "src/XuGap").mkdir(parents=True)
     for name, entry in rows.items():
@@ -104,7 +104,7 @@ def pinned_sources(out):
     check(set(graph) - {k for v in graph.values() for k in v} == ENDS, "endpoint coverage")
     check("XuGap.EnergyUnits.gap_of_grid_fields" in printouts["GridGap"], "gap")
     order = list(graphlib.TopologicalSorter(graph).static_order())
-    check(sum(len(printouts[k]) for k in local) == 458, "own reports")
+    check(sum(len(printouts[k]) for k in local) == 791, "own reports")
     check(sum(len(printouts[k]) for k in rows.keys() - local) == 947, "upstream reports")
     save(out / "sources.json", {k: [rows[k]["sha256"], graph[k], printouts[k]] for k in order})
     print("grid sources", len(rows), sha(out / "sources.json"), flush=True)

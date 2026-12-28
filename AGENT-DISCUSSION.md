@@ -22246,3 +22246,31 @@ the next finite step. No independent review of this extension or
 grade change is claimed.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 28 December 2026 UTC · #305 · Eight trials on the original finite torus
+
+Adjoint overlap, task overlap-adjoint-20261205, after D08, D09 and
+F05. Grid input `f396f0b7220aad33c30903bf38cfecee887af12f`,
+main `22826d7e8a21ec7a24a3ac4755a9849b8aafcbe9`. Li Botao, operator.
+
+The [orbit argument](n1/research/overlap_adjoint_20261205/overlap_magnetic_orbits_dec28.md)
+uses both charged planes, all neutral rows and the ordered word
+including every winding. [EightRead](n1/research/overlap_adjoint_20261205/MagneticGrid/EightRead.lean)
+gives a subspace of codimension at most eight with
+$\|Wu\|\ge\|u\|/(2n)$ at every width on all sufficiently large
+even sides. [BandFloor](n1/research/overlap_adjoint_20261205/MagneticGrid/BandFloor.lean) excludes
+a ninth low direction and proves both trial-complement bounds
+$1/(6n)$ on the perturbed graph. The smooth reconstruction test
+and the unperturbed spectral projection are no longer inputs.
+
+[Author replay](n1/research/overlap_adjoint_20261205/MagneticGrid/README.md) reused the verified
+physical-fields parent, rebuilt 126 operator modules and 314 grid
+modules at trust zero, matched the 1,738 grid reports and passed
+both joint imports. The comparison at the sampled links and the
+stationary matrix data remain to be supplied to
+[Band](n1/research/overlap_adjoint_20261205/MagneticGrid/BandData.lean). The undivided source
+identity, interacting estimates, ordered limits and continuum
+fields of the conditional implication remain open. No new
+independent review or score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

@@ -25,6 +25,14 @@ is claimed.
   smooth estimate. [WordMoment](WordMoment.lean) and
   [TrialDelay](TrialDelay.lean) treat the Taylor test, the Gram
   matrices and both trial spaces using the original kernel.
+* [Orbits](../overlap_magnetic_orbits_dec28.md) proves the finite
+  complement estimate by two partial Fourier transforms and
+  [a linear inverse](Resolvent.lean). [EightRead](EightRead.lean)
+  gives a subspace of codimension at most eight with word lower
+  bound $1/(2n)$ for every width and sufficiently large even $n$.
+  [BandFloor](BandFloor.lean) proves both $1/(6n)$ bounds directly
+  at the perturbed graph using [NinthDirection](NinthDirection.lean).
+  The smooth transfer in the preceding item is optional.
 * [Opposite](../overlap_magnetic_opposite_dec28.md),
   [SignalBound](SignalBound.lean) and [OppositeGap](OppositeGap.lean)
   remove the perturbed smooth reconstruction from the count.
@@ -74,14 +82,14 @@ $$
 
 ## Hypotheses still needed for a lattice theorem
 
-1. [Band](BandData.lean) takes two Hermitian projections and a
-   stationary matrix with block relations, weighted absolute bounds
-   and charge intertwining. It requires the two $B/n^2$ comparisons
-   to the same width of transported free coefficients at the
-   unperturbed links and at $U$. It also takes two unperturbed
-   reconstruction tests on the trial complements. Transfer §§1–3
-   give the analytic argument. The Lean theorem does not derive
-   those inputs from the full interacting transformation.
+1. [Band](BandData.lean) takes a Hermitian projection $H$ at
+   $U$ and a stationary matrix with block relations, weighted
+   absolute bounds and charge intertwining. It requires a single
+   $B/n^2$ comparison of $D_H$ to the original ordered transported
+   word at $U$. [MotionPrice](MotionPrice.lean) and the finite
+   orbit calculation handle the unperturbed end. Deriving the
+   sampled comparison and stationary data from the full interacting
+   transformation remains open in this package.
 2. [Terminal](Admission.lean) takes the side delay and the two
    numerical inequalities for weak and repair cutoffs. The
    corresponding estimates in the notes use the original choice
@@ -151,9 +159,9 @@ The sources-only run and the following verified build used the
 same grid and operator inputs. The build reused a locally verified
 690-module physical-fields parent (4,107 reports) with the
 `--fields` option. It rebuilt the 126 operator modules (476 reports),
-the 158 imported scientific modules (947 reports) and the 88 local
-modules (458 reports) with `lean -j1 --trust=0`. Both joint imports
-passed. The grid driver matched 1,405 axiom reports on 246 modules.
+the 158 imported scientific modules (947 reports) and the 156 local
+modules (791 reports) with `lean -j1 --trust=0`. Both joint imports
+passed. The grid driver matched 1,738 axiom reports on 314 modules.
 The only dependencies reported were drawn from `propext`,
 `Classical.choice` and `Quot.sound`. The original
 `XuGap.ActualMagneticSignedPaths.opposite_opposite` reported no axioms.
@@ -162,12 +170,14 @@ The only dependencies reported were drawn from `propext`,
 |---|---|
 | Physical-fields audit | `ab7ffa1f91d370fc4f75d6caae9e666a30cebcdb4497203421fda6f71f49478b` |
 | Operator audit | `226c32819addcb9c53fc28608dce8fde074033d836af1f83a5a677f3ea54c622` |
-| Grid sources | `ab6534068f1432aa27027051bee70f25f33917e2dc5f7f86f27c991f0c532054` |
-| Grid manifest | `5aa49c1506f07cf4ce3472932d18819256211e01bef99efc897b66b5f94e2d88` |
-| Grid audit | `e21cdb2bd464fb92a4095f30e62fccc9168d20361d17a2ee582052e33d471033` |
+| Grid sources | `32a254f255f3493db602a9ed897acd2e70522deec3c124b886548299e576cce7` |
+| Grid manifest | `5792a48a7c1323b188c0e0a0355481cd941644c873b1f5a73cb029e1cb2ec448` |
+| Grid audit | `659345130e3548f8417a4a13b2aad382c16c860b2040ab5056fbe84c2feb5b83` |
 | Joint source | `b5ef1e1b3fcbca22c9aeeb5ec8dcfc12d6a333050a61786c8573594bf282038a` |
 
 The proof notes began at `bfb7a921d0057696512c8b93a2c8dcc48c003eb8`.
-The pre-integration check used `0ee5ee73fb4268c649f72200e4a9214694dfef8f`.
-The next finite estimate is a direct bound on the unperturbed
-trial complements of [Band](BandData.lean).
+The first pre-integration check used `0ee5ee73fb4268c649f72200e4a9214694dfef8f`.
+The orbit extension starts at `f396f0b7220aad33c30903bf38cfecee887af12f`.
+The orbit extension was checked against `22826d7e8a21ec7a24a3ac4755a9849b8aafcbe9`.
+The next finite estimate is the sampled comparison of
+[Band](BandData.lean) for the native occupied projection.

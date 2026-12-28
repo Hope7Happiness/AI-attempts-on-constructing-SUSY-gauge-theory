@@ -46,17 +46,18 @@ def responseDelay (s : Selection) (B : ℝ) :=
 
 def ready (s : Selection) (B : ℝ) (n K : ℕ) : Prop :=
   s.J ≤ K ∧ (∃ k : ℕ, n = 4*k*K) ∧
-  s.N ≤ n ∧ responseDelay s B ≤ n ∧ delay B s.ε < n ∧
-  2*(|B|+|2*B+s.D|)/s.ε ≤ n
+  s.N ≤ n ∧ responseDelay s B ≤ n ∧ delay 0 s.ε < n ∧
+  2*|2*B+s.D|/s.ε ≤ n ∧ timeForOrbit n
 
 theorem ready_after (s : Selection) (B : ℝ) :
     ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ (k K : ℕ), n=4*k*K → s.J ≤ K → ready s B n K := by
-  obtain ⟨a,d⟩ := exists_nat_gt (delay B s.ε)
-  obtain ⟨b,e⟩ := exists_nat_gt (2*(|B|+|2*B+s.D|)/s.ε)
-  refine ⟨s.N+responseDelay s B+a+b,?_⟩
+  obtain ⟨a,d⟩ := exists_nat_gt (delay 0 s.ε)
+  obtain ⟨b,e⟩ := exists_nat_gt (2*|2*B+s.D|/s.ε)
+  obtain ⟨c,r⟩ := orbit_time
+  refine ⟨s.N+responseDelay s B+a+b+c,?_⟩
   intro n h k K side j
   exact ⟨j,⟨k,side⟩,by omega,by omega,d.trans_le (Nat.cast_le.mpr (by omega)),
-    e.le.trans (Nat.cast_le.mpr (by omega))⟩
+    e.le.trans (Nat.cast_le.mpr (by omega)),r n (by omega)⟩
 
 theorem original_sizes (s : Selection) (B : ℝ) (j : ℕ) (hj : s.J ≤ ((3^j:ℕ):ℝ)) :
     ∃ L : ℕ, ∀ i l : ℕ, L ≤ l → ready s B (32*3^i*3^l) (3^j) := by

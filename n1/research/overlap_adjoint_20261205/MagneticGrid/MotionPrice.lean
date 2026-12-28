@@ -1,7 +1,9 @@
 import BandData
+import WordTrials
+import BandFloor
 
 /-!
-# Perturb the real occupied projection with one delay in n
+# Compare the occupied graph directly to the unperturbed word
 -/
 noncomputable section
 namespace XuGap.MagneticGrid
@@ -15,35 +17,33 @@ open XuGap.ActualMagneticGraphBound XuGap.ActualMagneticGraphClosure
 variable {n K : ℕ} [NeZero n] {U : Config n} {ε δ B C D t : ℝ}
 
 def distancePrice (B C D ε : ℝ) (n : ℕ) : ℝ :=
-  (|B|+|2*B+D|)*(n:ℝ)⁻¹^2 + D*(C*(ε*(n:ℝ)⁻¹))
+  |2*B+D| *(n:ℝ)⁻¹^2 + D*(C*(ε*(n:ℝ)⁻¹))
 
 theorem occupied_difference (d : Band U B) (hD : 0 ≤ D) (p : pathPrice D)
     (hC : 0 ≤ C) (l : linkPrice C) (he : ε ∈ Set.Icc (0:ℝ) 1)
-    (q : U ∈ patch (reference ε n) ((n:ℝ)⁻¹^4)) (u : Fields n) :
-    ‖onFields d.M u - onFields d.F u‖ ≤ distancePrice B C D ε n*‖u‖ := by
-  have a := d.base u
+    (q : U ∈ patch (reference ε n) ((n:ℝ)⁻¹^4)) :
+    nearWord d.F d.width (distancePrice B C D ε n) := by
+  intro u
   have b := band_moved d hD p q u
   have hp := he.1
   have g := p n (by positivity) (l n ε he) d.width u
-  rw [norm_sub_rev] at b
-  rw [←band_sub]
-  have e := (norm_sub_le_norm_sub_add_norm_sub _ _ _).trans (add_le_add g b)
-  refine ((norm_sub_le_norm_sub_add_norm_sub _ _ _).trans (add_le_add a e)).trans_eq ?_
+  rw [norm_sub_rev] at g
+  refine ((norm_sub_le_norm_sub_add_norm_sub _ _ _).trans (add_le_add b g)).trans_eq ?_
   unfold distancePrice
   ring
 
 theorem settled_price {η : ℝ} (hC : 0 ≤ C) (hD : 0 ≤ D) (he : 0 < ε)
     (tight : 2*η < ε/(6*(n:ℝ)))
-    (large : 2*(|B|+|2*B+D|)/ε ≤ n) :
+    (large : 2*|2*B+D|/ε ≤ n) :
     0 ≤ distancePrice B C D ε n ∧
     (n:ℝ)*(distancePrice B C D ε n + η) ≤ (1+D*C)*ε := by
   have hn : 0 < (n:ℝ) := by exact_mod_cast NeZero.pos n
   have h := (div_le_iff₀ he).mp large
   rw [lt_div_iff₀ (by positivity : 0 < 6*(n:ℝ))] at tight
-  have a : (|B|+|2*B+D|)/(n:ℝ) ≤ ε/2 :=
+  have a : |2*B+D|/(n:ℝ) ≤ ε/2 :=
     (div_le_iff₀ hn).mpr (by linarith only [h])
   have eq : (n:ℝ)*(distancePrice B C D ε n+η) =
-      (|B|+|2*B+D|)/(n:ℝ) + D*C*ε+n*η := by
+      |2*B+D|/(n:ℝ) + D*C*ε+n*η := by
     unfold distancePrice
     field_simp
     ring

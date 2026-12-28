@@ -6,7 +6,7 @@ import WordPrice
 import EdgePrice
 
 /-!
-# The two original comparisons and the occupied graph at U
+# The original comparison and the occupied graph at U
 -/
 noncomputable section
 namespace XuGap.MagneticGrid
@@ -19,10 +19,9 @@ open XuGap.ActualFiniteSU2OverlapU01 (Slot Op Config Site)
 open XuGap.ActualMagneticGraphBound XuGap.ActualMagneticGraphClosure
 variable {n K : ℕ} [NeZero n] {U : Config n} {ε δ B C D t : ℝ}
 
-/-- The two comparisons use one free symbol and the actual seam at U.
-The reconstruction is only at the unperturbed reference. -/
+/-- A single band on the sampled configuration. The unperturbed
+matrix, its rank and both reconstruction tests are absent. -/
 structure Band (U : Config n) (B : ℝ) where
-  M : Op n
   H : Op n
   C₀ : Op n
   w : Slot n → Slot n → ℝ
@@ -30,8 +29,6 @@ structure Band (U : Config n) (B : ℝ) where
   hd : ∀ i, w i i=1
   ht : ∀ i j k, w i k ≤ w i j*w j k
   hs : ∀ i j, w i j=w j i
-  self : Mᴴ=M
-  sq : M*M=M
   hh : H*H=H
   hH : Hᴴ=H
   hc : H*C₀=0
@@ -49,14 +46,7 @@ structure Band (U : Config n) (B : ℝ) where
   transport : ∀ u, onFields (H+C₀) (gridJ physicalJ u) =
     gridJ physicalJ (onFields (H+C₀) u)
   width : ℕ
-  base : transported M width |B|
   comparison : ∀ u, ‖bandDirac H u - word width (seam U) (asSite u)‖ ≤ B*(n:ℝ)⁻¹^2*‖u‖
-  r : ℝ
-  s : ℝ
-  delay : r ≤ 1
-  absorb : r+s ≤ 1/2
-  hp : ∀ u ∈ (trialPlus n)ᗮ ⊓ physicalPlus n, smoothTest n r s ‖u‖ ‖onFields M u‖
-  hm : ∀ u ∈ (trialMinus n)ᗮ ⊓ (physicalPlus n)ᗮ, smoothTest n r s ‖u‖ ‖u - onFields M u‖
 
 def Band.F (d : Band U B) := graphF d.H d.C₀
 

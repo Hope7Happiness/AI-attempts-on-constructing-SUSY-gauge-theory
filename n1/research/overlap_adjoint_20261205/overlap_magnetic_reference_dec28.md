@@ -221,7 +221,9 @@ This gives a smooth opposite estimate for all sufficiently small
 positive $\epsilon$, also obtained for fixed witnesses in
 [physical_coercivity_uniform](../mass_gap_native_p_smooth_floor_20261228/NativeMagneticActualCoercivity947.lean).
 It is optional in the count. [Transfer](overlap_magnetic_transfer_dec28.md)
-uses (1) on the two unperturbed complements. The
+uses (1) for an alternative smooth test. The
+[finite complement proof](overlap_magnetic_orbits_dec28.md)
+uses the discrete orbits directly. The
 [opposite bound](overlap_magnetic_opposite_dec28.md) on the
 perturbed grid follows directly from two charged readings.
 
