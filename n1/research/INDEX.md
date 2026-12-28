@@ -100,6 +100,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_magnetic_two_plane_20261228`](mass_gap_magnetic_two_plane_20261228) | 10 | Actual smooth magnetic two-plane gap (original Haar rectangle) |  |
 | [`n1/research/mass_gap_magnetic_weak_core_20261228`](mass_gap_magnetic_weak_core_20261228) | 7 | Magnetic weak Gaussian kernel and maximal annihilator gap |  |
 | [`n1/research/mass_gap_native_actual_half_overlap_stationary_graph_20261228`](mass_gap_native_actual_half_overlap_stationary_graph_20261228) | 11 | Actual native half-overlap and stationary graph bound |  |
+| [`n1/research/mass_gap_native_actual_physical_curvature_raw_flatten_20261228`](mass_gap_native_actual_physical_curvature_raw_flatten_20261228) | 8 | Actual physical finite plaquette chord and raw spin-color flattening |  |
 | [`n1/research/mass_gap_native_actual_physical_spectral_band_20261228`](mass_gap_native_actual_physical_spectral_band_20261228) | 12 | Actual native physical spectral band |  |
 | [`n1/research/mass_gap_native_actual_quaternionic_occupied_energy_20261228`](mass_gap_native_actual_quaternionic_occupied_energy_20261228) | 12 | Actual native quaternionic stationary occupied comparator and energy |  |
 | [`n1/research/mass_gap_native_actual_reference_plaquette_fundamental_20261228`](mass_gap_native_actual_reference_plaquette_fundamental_20261228) | 21 | Actual signed reference lifted fundamental plaquette curvature |  |
