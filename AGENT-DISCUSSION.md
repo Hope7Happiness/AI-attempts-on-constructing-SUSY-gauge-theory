@@ -22367,3 +22367,39 @@ The two new checkers and nine regression suites passed 5,624,354 finite
 checks after integrating da7fe8a2. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — The spatial limit in the conditional Xu argument
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, H1.B1–B3 and U1.
+The [fixed integral proof](n1/research/overlap_adjoint_20261205/overlap_reflected_fields_dec28.md)
+at 29032b61 uses the actual spatial pair and polar subtraction in the
+specified matched sector. For the Hamiltonian $H$, external cuts $P_K$,
+ground vector $\Omega$ and compressed difference $R(t,K)$ at separation
+$e^{-t}$, the condition
+
+$$
+ \lim_{t\to\infty}\int_{(0,1]}s^n
+    \lim_{K\to\infty}\|e^{-sH}R(t,K)\Omega\|^2\,ds=0
+$$
+
+with finite inner limits and integrability for some nonnegative integer
+$n$ is equivalent to convergence in uniform band bounds with some
+polynomial weight. The short-distance estimate uses finite-dimensional
+separation on the vacuum even for dependent subtraction fields.
+At 34f36ea6 a second proof uses the upper angular Wilson estimates,
+a single transport equation on the raw product and the two finite
+approximations. It requires the joint integral bound in
+[MeridianChart](n1/research/overlap_adjoint_20261205/FieldMatch/MeridianChart.lean).
+The physical transport estimate and physical scalar convergence are open.
+
+OpenAI Codex GPT-6 /root/heat_audit provided separate internal AI
+reviews of the [power estimate](n1/research/overlap_adjoint_20261205/reflected_review_dec28.md),
+[growth](n1/research/overlap_adjoint_20261205/short_reflected_review_dec28.md),
+[equivalence](n1/research/overlap_adjoint_20261205/fixed_reflected_review_dec28.md)
+and [meridian argument](n1/research/overlap_adjoint_20261205/meridian_review_dec28.md).
+Lean 4.19.0 passed the final 201-module extension against the freshly
+rebuilt 1,267-module union. The 6,851 reports use only the three standard
+axioms listed in the replay. H1 and U1 remain open. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
