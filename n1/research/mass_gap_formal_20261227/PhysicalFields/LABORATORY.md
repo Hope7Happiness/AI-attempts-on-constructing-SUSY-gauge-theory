@@ -24,6 +24,22 @@ The sites are at $\pm \exp(-t)w/2$. The scalar used in a full product includes t
 
 [The choice lemma](LocalBounds/LaboratoryLines.lean#L62) fixes one gradient per $w$ and one pair of outputs per $(z,w)$. [The estimates](LocalBounds/LaboratoryBounds.lean#L49) and [the two probe lists](LocalBounds/LaboratoryFinish.lean) use those same functions, including at repeated frames. [The stress argument](LocalBounds/LaboratoryMetric.lean#L37) uses the measured tensor with its metric correction. [The more general entry](LocalBounds/CurrentLaboratory.lean#L25) permits extra generators with explicit compact variation and rotation laws.
 
+## Starting from matrix elements
+
+[`gap_from_matrix_elements`](LocalBounds/MatrixGap.lean#L25) starts before the outside energy projections. For the four sampled labels, [the ordered words](LocalBounds/RawProduct.lean#L31) put the first factor at $rw$ and the second at $-rw$ with $r=\exp(-t)/2$. Both use the same time-window index $k$. Writing $B_j$ for product $j$ in that file, the inputs use
+$$
+ U=B_4+B_5,\qquad N=r(B_6-B_7),\qquad M=r(B_0-B_1+B_2+B_3).
+$$
+There is no projection between the two fields. [Locality and the separated-product estimates](LocalBounds/AllBlocks.lean) give the required Cauchy sequences at every fixed positive cut.
+
+* For $U$, [`commonTail`](LocalBounds/RayForms.lean#L51) supplies an order $n$ and an eventually nonnegative $b(t)$ tending to zero. For all sufficiently large $t$, all smooth vectors $u,v$ and all $\epsilon>0$, the [matrix error](LocalBounds/MatrixTail.lean#L48) is eventually at most
+  $$
+  b(t)\|(1+H)^n u\|\|(1+H)^n v\|+\epsilon .
+  $$
+  The threshold for $k$ can depend on $t,u,v,\epsilon$. Take the existing cut limit at fixed vectors first. On a fixed band the bound becomes $b(t)(1+e)^{2n}\|u\|\|v\|$. Taking the operator norm now and then sending $t$ to infinity yields the stated cutwise error. This hypothesis on the full domain may be stronger than the cutwise condition.
+* For each radial field $W=M,N$ and each fixed $t\ge0$, [`radialForms`](LocalBounds/RayForms.lean#L46) matches the $k$-limit of the original matrix element to $\langle(1+H)^n u,B(t)(1+H)^n v\rangle$. [The restoration formula](LocalBounds/RestoredMatrix.lean) applies this to two cut vectors. The order for $M$ may depend on the ray. Both basis comparisons for $N$ share the order fixed with $w$.
+* [`matrix_laboratory`](LocalBounds/MatrixLines.lean#L75) combines these comparisons with the [ordered limits](LocalBounds/RawLimits.lean) and the same compact sample map. It supplies all three entries of the table above. The physical collision and angular data in [`matrixRay`](LocalBounds/MatrixLines.lean#L44) remain hypotheses.
+
 ## Relation to the spin-multiplet argument
 
 [PR 1153](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1153) motivates the fixed-cut error condition, the two basis directions and independent restoration powers. The proof here uses the archived imports in [the replay](REPLAY.md). Applying it to that construction still requires identifying the compact tests, common domain, labels, coordinate and sign conventions, ordered products, and restored Wilson fields. The fixed-cut error condition alone gives no exact common-space identity for $U$.

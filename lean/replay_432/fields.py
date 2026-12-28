@@ -24,10 +24,10 @@ import time
 
 HERE = Path(__file__).resolve().parent
 FIELDS = HERE.parents[1] / "n1/research/mass_gap_formal_20261227/PhysicalFields"
-RAW = "7b752f2e1fcbc174dda29fb7eb1654214e3f678c51b8644d07c6261096ea42f6"
-SUPPLEMENT = "455e26a7712b4d0a3368c59b290aaa8dcd0792f29bb11bf6ad22dda1cf59b3ae"
-PUBLIC = "449885199077ceed2f8ffff9950ce9c9769cee7adf765f80ab8434876dbb36ba"
-EXTENDED = "d08ba427737e2b0de90538c98f3773d67f38896b0ce2d42998847b5bb3aa8b16"
+RAW = "6e8d72d4a004ed885cf75c47c980156d046b83986bfb391d0e6064933c74f645"
+SUPPLEMENT = "287f29e82c304b7a0bb610f6428e6c8e6765e421c25a1a977269b1df6d57fc00"
+PUBLIC = "f2d8fde8ffa1e8de55b721476a03fbe0b739243438e500e3ec482c57e810b0bc"
+EXTENDED = "6c8c41135ac710694943d34e16e6649d35cde23e3b321acf5df578f97b838d91"
 PINS = {
     HERE / "Audit.in": "df3ce7d962ca8a8c2d44933f776012e6a925636958c5518f69920f62b706c136",
     HERE / "Audit419.in": "41de99f9ee13520b14f2f004551233a62764919af33aea6bfa82ef6d12142882",
@@ -36,7 +36,7 @@ PINS = {
     HERE / "region_client.py": "1c2f60280c449468b86406f9b3c2a78fd21ac6fbd320a1bcc98efda733d653cf",
     HERE / "regions.py": "7e110cfe95be7cb7fe2e07b63ffb96713eccf3f62ed2dc0f78cfc793babec7b9",
     HERE / "replay.py": "a0311b3e8aa1c2c28ac08659eef8e07cec4c4dafce00b5d228ec58dc17495d2a",
-    FIELDS / "verify_fields.py": "9baa5fdb0278b64161c7670e9833c2edf31a6bc498a85c0aca9fc6020893dc7d",
+    FIELDS / "verify_fields.py": "98356034a5382d27751a630d1a185d81b2873134af273ba15c88f59bd4c55c0d",
 }
 
 
@@ -72,7 +72,7 @@ def field_parent(base, client, info, banner, mode):
         require(sorted(row["reports"]) == prior[k]["names"], k)
         require(all(public[n] == ax for n, ax in row["reports"].items()), k)
         old[k] = row["olean"]
-    require(len(adapted) == 422 and old.keys() == prior.keys(), "incomplete parent")
+    require(len(adapted) == 430 and old.keys() == prior.keys(), "incomplete parent")
     del old["AllPhysicalFields"]
     require(all(prior[k] == info[k] for k in old), "retained module changed")
     return old, public
@@ -115,12 +115,12 @@ def run(args):
     base = args.base.resolve()
     if args.supplement:
         old, public = field_parent(base, client, info, banner, args.mode)
-        count, extra, target = 779, 116, 4692
+        count, extra, target = 787, 116, 4715
         parent, exported, parent_names = RAW, EXTENDED, PUBLIC
     else:
         old, public = client["read_base"](base, args.mode, banner)
         del old["AllBounds"]
-        count, extra, target = 358, 422, 4053
+        count, extra, target = 358, 430, 4076
         parent, exported, parent_names = client["INPUTS"][args.mode], PUBLIC, client["PUBLIC"]
     require(old.keys() <= info.keys() and len(old) == count, "parent modules")
     require({n for k in old for n in info[k]["names"]} == public.keys(), "parent names")
@@ -207,7 +207,7 @@ def run(args):
                 print(json.dumps(row, sort_keys=True), file=fd, flush=True)
                 print(len(done), k, row["seconds"], flush=True)
     require(not pending and not errors, (errors, sorted(pending)))
-    require(len(public) == target and "XuGap.Compose.gap_from_laboratory" in public, "missing public names")
+    require(len(public) == target and "XuGap.Compose.gap_from_matrix_elements" in public, "missing public names")
     write(out / "public.json", public)
     require(sha(out / "public.json") == exported, "public declarations and their axiom sets")
     if args.mode == "419":
