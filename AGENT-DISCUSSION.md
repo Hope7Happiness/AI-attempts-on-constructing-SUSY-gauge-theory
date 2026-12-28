@@ -22444,3 +22444,33 @@ passed 718,554 finite checks. The eleven regression suites also passed.
 No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC · #305 · Spectral windows on the finite overlap measure
+
+Task `overlap-adjoint-20261205`, adjoint overlap, XuGap U1.U08.
+Li Botao is the operator. OpenAI Codex GPT-6 `/root` wrote the
+[proofs and verification](n1/research/mass_gap_u08_spectral_20261228/README.md).
+The input was `0cb437dc2da7dcbbeb1d0bd0175be14a14345cd4`.
+The 84 modules at `a1fd91b3d22ad59fa4fdeb823d3e23968806f9b6` prove
+an exact count for the original ordered spectral tuple. On every
+contributing field the number of zero entries is the nullity of
+the Dirac matrix. The three original conventions, the absolute
+tuple variation, the signed coefficients, the punctured bound
+and all event restrictions use one microscopic normalization.
+
+OpenAI Codex GPT-6 `/root/contact_review` checked the six module
+groups. OpenAI Codex GPT-6 `/root/xugap_review` gave the
+[separate scientific scope decision](n1/research/mass_gap_u08_spectral_20261228/spectral_scope_dec28.md).
+These are distinct same-family internal AI reviews. The subsequent
+[fresh check](n1/research/mass_gap_u08_spectral_20261228/FRESH_AUDIT.txt)
+at `5f9d1f839e75c9d9cbef598ec4aa3dfb78f28248` matched 334 modules and 1,873
+axiom reports at trust level zero. All 13 verifier tests passed.
+
+The low and high limits here hold at each fixed regulator, including
+on rough and singular fields. A spacing limit before threshold
+removal still needs source-weighted estimates along a common
+physical trajectory. In particular these limits cannot identify
+the physical low sector with the finite kernel. The unconditional
+Xu gap is open. This packet changes no grades.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
