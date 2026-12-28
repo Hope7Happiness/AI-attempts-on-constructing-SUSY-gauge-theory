@@ -64,15 +64,15 @@ def archive(dest, revision, *paths):
 
 def parent(out):
     path = (HERE.parent / "OperatorTransfer").relative_to(REPO)
-    archive(out / "fixed", TRANSFER, str(path))
-    driver = out / "fixed" / path / "verify_transfer.py"
+    # The frozen verifier runs git archive from its own tree. Give it
+    # local read access to the Git objects, independent of current sources.
+    fixed = out / "fixed"
+    subprocess.run(["git", "clone", "--quiet", "--shared", "--no-checkout",
+                    "--no-tags", "--single-branch", str(REPO), str(fixed)], check=True)
+    archive(fixed, TRANSFER, str(path))
+    driver = fixed / path / "verify_transfer.py"
     check(sha(driver) == DRIVER, "operator driver")
-    # The operator driver uses its own repository root for git archive.
-    # Run the matching checked-in file from this checkout.
-    current = REPO / path
-    check(not current.is_symlink() and
-          sha(current / driver.name) == DRIVER, "operator driver in worktree")
-    return runpy.run_path(str(current / driver.name))
+    return runpy.run_path(str(driver))
 
 
 def checked_code(v, tools, file):
