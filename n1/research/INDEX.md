@@ -147,6 +147,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_np_fixed_physical_assay_20261228`](overlap_np_fixed_physical_assay_20261228) | 4 | Fixed physical neutral finite-part assays (research-only packet) |  |
 | [`n1/research/overlap_np_held_flat_ap_primitives_20261228`](overlap_np_held_flat_ap_primitives_20261228) | 6 | Original held one-step flat AP primitives |  |
 | [`n1/research/overlap_np_lower_ward_matrix_20261228`](overlap_np_lower_ward_matrix_20261228) | 2 | Lower signed Ward matrix comparator |  |
+| [`n1/research/overlap_np_native_forward_first_jet_20261228`](overlap_np_native_forward_first_jet_20261228) | 4 | Native forward first jet and guarded raw gauge-square read |  |
 | [`n1/research/overlap_np_null_free_blocks_20261228`](overlap_np_null_free_blocks_20261228) | 4 | Original fixed-reference null-free O/Y isotypic blocks |  |
 | [`n1/research/overlap_np_opposite_action_20261228`](overlap_np_opposite_action_20261228) | 4 | Opposite-handed physical curvature-square action |  |
 | [`n1/research/overlap_np_original_singleton_fit_20261228`](overlap_np_original_singleton_fit_20261228) | 2 | Original singleton fit and effective selection boundary |  |
