@@ -67,6 +67,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228`](mass_gap_h1_C2_actual_point_uniform_powers_20261228) | 17 | Actual boost point matrices and uniform longitudinal estimates |  |
 | [`n1/research/mass_gap_h1_C2_actual_rH_dilation_weighted_point_20261228`](mass_gap_h1_C2_actual_rH_dilation_weighted_point_20261228) | 15 | Actual rH dilation and weighted physical point source realization |  |
 | [`n1/research/mass_gap_h1_C2_actual_separated_point_uniform_blocks_20261229`](mass_gap_h1_C2_actual_separated_point_uniform_blocks_20261229) | 13 | H1 C2: actual center-time block read and uniform separated point powers |  |
+| [`n1/research/mass_gap_h1_C2_actual_time_matrix_and_pullback_20261229`](mass_gap_h1_C2_actual_time_matrix_and_pullback_20261229) | 16 | Actual H1 unit-time matrix, dilated point form and pullback separated fields |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_odd_refined_limit_20261228`](mass_gap_h1_C2_actual_time_odd_refined_limit_20261228) | 18 | Actual time-only odd refined Eq4 limit from original compact smears |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_only_map_20261228`](mass_gap_h1_C2_actual_time_only_map_20261228) | 8 | Actual time-only point map |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_spatial_mollifier_20261228`](mass_gap_h1_C2_actual_time_spatial_mollifier_20261228) | 10 | Actual time-only point spatial mollifier strong convergence |  |
