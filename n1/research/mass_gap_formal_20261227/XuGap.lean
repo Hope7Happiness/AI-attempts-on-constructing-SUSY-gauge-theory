@@ -30,3 +30,4 @@ import XuGap.LocalRadial
 import XuGap.DottedPoints
 import XuGap.PhysicalEvenShell
 import XuGap.RegularSlice
+import XuGap.PhysicalDisplacement
