@@ -1,5 +1,6 @@
 import WilsonReading
 import ShortControl
+import WindowPrice
 
 /-!
 # Reflected control for a local subtraction of either parity on all bands
@@ -67,13 +68,14 @@ theorem wilson_space (same : q.physical = Z.fields.susy) (split : splitTests C e
   exact U.sum_mem fun i _ => U.smul_mem _ (Submodule.subset_span (Set.mem_range_self i))
 
 include D in
-theorem wilson_reflected_control (same : q.physical = Z.fields.susy)
+theorem wilson_window_control (same : q.physical = Z.fields.susy)
     (split : splitTests C encode) (loc : (resolved P).Local g q.positive hookTests)
     (cyclic : ((resolved P).build g q.positive hookTests loc).HilbertCyclic)
     (hx : wilsonGrowth X)
     (field : ∀ t, 0 ≤ t → heatField (resolved P) q p ((1/2) * Real.exp (-t)) (X t))
     (O : Fin n → V) (ho : ∀ i, SingleParity F p (O i)) (c : Fin n → ℝ → ℂ)
-    (test : shortTest J s.Ω X (wilsonTerms c (wilsonLabels C O))) :
+    {a r B : ℝ} (ha : 0 < a) (hr : 0 < r) (hB : 0 ≤ B)
+    (ht : windowVacuum (s.Ω:H) (X - wilsonTerms c (wilsonLabels C O)) a r B) :
     heatCompatible J X ∧
     (∀ i, heatCompatible J (fun _ => wilsonLabels C O i)) ∧
     (∀ i, ∀ᶠ b : ℕ in atTop, ∀ d, 0 < d →
@@ -98,18 +100,62 @@ theorem wilson_reflected_control (same : q.physical = Z.fields.susy)
     exact heat_subtract (field t ht)
       (heat_from_label D same split (wilson_parity O ho fun i => c i t) (by positivity))
   have hc := heat_field_compatible bands diff
-  obtain ⟨B,r,hB,hr,ht⟩ := short_test_bound hg hc test
   have base : shortPrice X := by
     obtain ⟨C,N,m,hC,hN,k⟩ := hx
     exact ⟨C,N,m,hN,hC,(eventually_ge_atTop 0).mono k⟩
   obtain ⟨U,fd,hs,mem⟩ := wilson_space D same split O ho c
-  obtain ⟨A,N,k,_,price⟩ := short_difference loc hg bands time net hs mem hr hB base hc ht
+  obtain ⟨A,N,k,_,price⟩ := window_price loc hg bands time net hs mem base hc ha hr ht
   have small := heat_short_physical loc hg bands time diff
-  obtain ⟨j,ej⟩ := exists_nat_gt (4*(N+r/2))
-  have ctrl : heatControl J (X-Y) (r/2) (k+j) :=
-    heat_ope hc net small (by norm_num) ht (half_lt_self hr) (half_pos hr) price ej
-  refine ⟨heat_field_compatible bands field,comp,?_,hc,r/2,half_pos hr,k+j,ctrl⟩
+  obtain ⟨j,ctrl⟩ := window_control hc net small (by norm_num) ha hB ht
+    (half_lt_self hr) (half_pos hr) price
+  refine ⟨heat_field_compatible bands field,comp,?_,hc,r/2,half_pos hr,j,ctrl⟩
   exact fun i => wilson_lift _ (comp i) (short_bound (heat_from_label D same split (ho i) le_rfl))
+
+include D in
+theorem wilson_reflected_control (same : q.physical = Z.fields.susy)
+    (split : splitTests C encode) (loc : (resolved P).Local g q.positive hookTests)
+    (cyclic : ((resolved P).build g q.positive hookTests loc).HilbertCyclic)
+    (hx : wilsonGrowth X)
+    (field : ∀ t, 0 ≤ t → heatField (resolved P) q p ((1/2) * Real.exp (-t)) (X t))
+    (O : Fin n → V) (ho : ∀ i, SingleParity F p (O i)) (c : Fin n → ℝ → ℂ)
+    (test : shortTest J s.Ω X (wilsonTerms c (wilsonLabels C O))) :
+    heatCompatible J X ∧
+    (∀ i, heatCompatible J (fun _ => wilsonLabels C O i)) ∧
+    (∀ i, ∀ᶠ b : ℕ in atTop, ∀ d, 0 < d →
+      weightedCut J (b+1) d (wilsonLift J b (C.full (O i))) = C.full (O i) d) ∧
+    heatCompatible J (X - wilsonTerms c (wilsonLabels C O)) ∧
+    ∃ δ : ℝ, 0 < δ ∧ ∃ m : ℕ, heatControl J (X - wilsonTerms c (wilsonLabels C O)) δ m := by
+  obtain ⟨cut,hg,_⟩ := heat_shared P q same
+  have bands := fun d (hd : 0 < d) => cut d hd.le
+  have comp (i) : heatCompatible J (fun _ => C.full (O i)) := by
+    apply heat_field_compatible (P := resolved P) (q := q) (p := p) (c := 0) bands
+    intro t _
+    rw [zero_mul]
+    exact heat_from_label D same split (ho i) le_rfl
+  have hc := wilson_diff_compatible (O := wilsonLabels C O)
+    (heat_field_compatible bands field) comp c
+  obtain ⟨B,r,hB,hr,ht⟩ := short_test_bound hg hc test
+  exact wilson_window_control D same split loc cyclic hx field O ho c
+    (by norm_num : (0:ℝ) < 1/2) hr (mul_nonneg (Real.exp_pos 1).le hB) (window_of_heat hg hc ht)
+
+include D in
+theorem wilson_window_iff (same : q.physical = Z.fields.susy)
+    (split : splitTests C encode) (loc : (resolved P).Local g q.positive hookTests)
+    (cyclic : ((resolved P).build g q.positive hookTests loc).HilbertCyclic)
+    (hx : wilsonGrowth X)
+    (field : ∀ t, 0 ≤ t → heatField (resolved P) q p ((1/2) * Real.exp (-t)) (X t))
+    (O : Fin n → V) (ho : ∀ i, SingleParity F p (O i)) :
+    windowDistance (s.Ω:H) X (wilsonLabels C O) ↔
+      ∃ (c : Fin n → ℝ → ℂ) (δ : ℝ) (m : ℕ), 0 < δ ∧
+        heatControl J (X - wilsonTerms c (wilsonLabels C O)) δ m := by
+  rw [window_fit]
+  constructor
+  · rintro ⟨c,a,r,B,ha,hr,hB,ht⟩
+    obtain ⟨_,_,_,_,δ,hd,m,ctrl⟩ :=
+      wilson_window_control D same split loc cyclic hx field O ho c ha hr hB ht
+    exact ⟨c,δ,m,hd,ctrl⟩
+  rintro ⟨c,δ,m,hd,ctrl⟩
+  exact ⟨c,window_of_control hd ctrl (s.Ω:H)⟩
 
 include D in
 theorem wilson_reflection (same : q.physical = Z.fields.susy)
@@ -130,6 +176,8 @@ theorem wilson_reflection (same : q.physical = Z.fields.susy)
     wilson_reflected_control D same split loc cyclic hx field O ho c test
   exact wilson_assemble c (wilsonLabels C O) h orig hx hm coeff hc hd ctrl
 
+#print axioms XuGap.EnergyUnits.wilson_window_control
+#print axioms XuGap.EnergyUnits.wilson_window_iff
 #print axioms XuGap.EnergyUnits.wilson_reflected_control
 #print axioms XuGap.EnergyUnits.wilson_parity
 #print axioms XuGap.EnergyUnits.wilson_space

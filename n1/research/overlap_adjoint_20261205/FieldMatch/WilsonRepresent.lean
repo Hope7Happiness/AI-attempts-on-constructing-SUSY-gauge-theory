@@ -3,7 +3,7 @@ import WilsonRegular
 import WilsonEmbedding
 
 /-!
-# Recover the radial words from distances to finite local spaces
+# Recover the radial words from one sharp band per radius
 -/
 noncomputable section
 open MeasureTheory Filter Topology Set
@@ -44,7 +44,7 @@ variable [MeasurableSpace L] {B₀ : SpinKinematics Z₀.action}
 def reflectedExpansion (C : MultipletChart Z₀ F) (Ω : H) (p : Bool)
     (U : ℝ → ℝ → Op H) : Prop :=
   ∃ (n : ℕ) (O : Fin n → V), (∀ i, SingleParity F p (O i)) ∧
-    wilsonDistance J Ω U (wilsonLabels C O)
+    windowDistance Ω U (wilsonLabels C O)
 
 def wilsonRepresents (J : JointSpectrum H) (b : ℕ) (U : ℝ → ℝ → Op H)
     (W : WilsonWord (Op H)) : Prop :=
@@ -64,17 +64,9 @@ theorem wilson_represent {p : Bool} {X : ℝ → ℝ → Op H}
     (hx : reflectedExpansion C₀ s.Ω p X) :
     ∀ᶠ b : ℕ in atTop, wilsonRepresents J b X (wilsonRepresentative J b X) := by
   obtain ⟨n,O,ho,dist⟩ := hx
-  obtain ⟨cut,hg,_⟩ := heat_shared P₀ q same
-  have bands := fun d (hd : 0 < d) => cut d hd.le
-  have comp (i) : heatCompatible J (fun _ => C₀.full (O i)) := by
-    apply heat_field_compatible (P := resolved P₀) (q := q) (p := p) (c := 0) bands
-    intro t _
-    rw [zero_mul]
-    exact heat_from_label D same split (ho i) le_rfl
-  obtain ⟨c,test⟩ := (wilson_distance_iff (O := wilsonLabels C₀ O) hg
-    (heat_field_compatible bands data.2.2) comp).mp dist
-  obtain ⟨orig,_,coeff,hc,δ,hd,m,ctrl⟩ := wilson_reflected_control D same split loc cyclic
-    data.1 data.2.2 O ho c test
+  obtain ⟨c,a,r,B,ha,hr,hB,ht⟩ := (window_fit _ _ _).mp dist
+  obtain ⟨orig,_,coeff,hc,δ,hd,m,ctrl⟩ := wilson_window_control D same split loc cyclic
+    data.1 data.2.2 O ho c ha hr hB ht
   filter_upwards [wilson_regularize c (wilsonLabels C₀ O) orig data.1 data.2.1
     coeff hc hd ctrl] with b hb
   obtain ⟨_,W,_,hw,_⟩ := hb
