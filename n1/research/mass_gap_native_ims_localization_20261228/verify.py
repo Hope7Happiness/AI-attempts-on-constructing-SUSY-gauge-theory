@@ -14,6 +14,7 @@ REV = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 MODULES = {'NativeSchurRowCol947.lean': 1, 'ActualNativeLocalization.lean': 4, 'ActualNativeCommutator.lean': 1, 'ActualNativeGradientLocalization.lean': 1, 'ActualNativePatchComparison.lean': 4, 'ActualNativeBandLocalization.lean': 1}
 DEPENDENCIES = {'NativeSchurRowCol947.lean': ('mass_gap_native_free_gradient_20261228', '16c4d22555c56e8a62bf6b73dc71529bd39bc3a0')}
+AUDIT_NAMESPACE = {'ActualNativeBandLocalization.lean': 'XuGap.ActualNativeBandLocalization', 'ActualNativeCommutator.lean': 'XuGap.ActualNativeCommutator', 'ActualNativeGradientLocalization.lean': 'XuGap.ActualNativeGradientLocalization', 'ActualNativeLocalization.lean': 'XuGap.ActualNativeLocalization', 'ActualNativePatchComparison.lean': 'XuGap.ActualNativePatchComparison'}
 AUDIT = re.compile(r"'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])")
 
 def run(project, *args, env=None):
@@ -67,6 +68,11 @@ def replay(project, overlay, namespace, env, root):
         if re.search(r"\b(sorry|admit|axiom|unsafe|partial|native_decide|run_tac|opaque)\b", stripped):
             raise ValueError(f"Forbidden token: {name}")
         expected = set(re.findall(r"(?m)^#print axioms\s+([\w.']+)\s*$", code))
+        if name in AUDIT_NAMESPACE:
+            prefix = AUDIT_NAMESPACE[name]
+            if not re.search(r"(?m)^namespace " + re.escape(prefix) + r"\s*$", code):
+                raise ValueError(f"Changed audit namespace: {name}")
+            expected = {prefix + "." + decl if "." not in decl else decl for decl in expected}
         theorems = {d.rsplit(".", 1)[-1] for d in re.findall(r"(?m)^\s*(?:theorem|lemma)\s+([\w'.]+)\b", stripped)}
         declarations = {d.rsplit(".", 1)[-1] for d in re.findall(r"(?m)^\s*(?:noncomputable\s+)?(?:theorem|lemma|def)\s+([\w'.]+)\b", stripped)}
         expected_suffixes = {d.rsplit(".", 1)[-1] for d in expected}
