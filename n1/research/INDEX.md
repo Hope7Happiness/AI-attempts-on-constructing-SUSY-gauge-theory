@@ -51,6 +51,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_actual_positive_tail_20261228`](mass_gap_h1_actual_positive_tail_20261228) | 11 | Xu-gap actual positive shell tail and D4 graph-effect field read |  |
 | [`n1/research/mass_gap_h1_borel_spectral_20261228`](mass_gap_h1_borel_spectral_20261228) | 32 | Actual finite-band Hilbert ultralimit and Borel joint spectrum |  |
 | [`n1/research/mass_gap_h1_compact_smooth_20261228`](mass_gap_h1_compact_smooth_20261228) | 6 | Xu-gap D3 actual compact time-average smooth domain and remote commutation |  |
+| [`n1/research/mass_gap_h1_complex_uniqueness_20261228`](mass_gap_h1_complex_uniqueness_20261228) | 15 | Xu-gap actual spectral complex semigroup and ordinary analytic uniqueness |  |
 | [`n1/research/mass_gap_h1_eq18_20261228`](mass_gap_h1_eq18_20261228) | 11 | Xu-gap actual translated field, graded local roster and Eq. (18) |  |
 | [`n1/research/mass_gap_h1_formal_supplement_20261228`](mass_gap_h1_formal_supplement_20261228) | 7 | XuGap H1 actual-sector interface helpers in Lean |  |
 | [`n1/research/mass_gap_h1_graph_remote_20261228`](mass_gap_h1_graph_remote_20261228) | 13 | Xu-gap D3 actual closed graph effect and remote operator stability |  |
@@ -59,6 +60,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_native_field_energy_20261228`](mass_gap_h1_native_field_energy_20261228) | 27 | Actual native field core, rapid domain and spectral linear-energy graph |  |
 | [`n1/research/mass_gap_h1_native_orbit_integral_20261228`](mass_gap_h1_native_orbit_integral_20261228) | 14 | Xu-gap D3 actual native square averages and formal adjoints |  |
 | [`n1/research/mass_gap_h1_native_plateau_20261228`](mass_gap_h1_native_plateau_20261228) | 15 | Xu-gap D3 native spectral PowerCore, plateau products and locality |  |
+| [`n1/research/mass_gap_h1_native_test_ucp_20261228`](mass_gap_h1_native_test_ucp_20261228) | 21 | Native Schwartz tests: translation, spectral-cut transfer and temporal Fourier localization |  |
 | [`n1/research/mass_gap_h1_native_time_20261228`](mass_gap_h1_native_time_20261228) | 10 | Xu-gap D3 actual native time derivatives and graph cutoff tails |  |
 | [`n1/research/mass_gap_h1_native_witness_density_20261228`](mass_gap_h1_native_witness_density_20261228) | 11 | Xu-gap native witness, test-column density and actual D4 contradiction |  |
 | [`n1/research/mass_gap_h1_rooted_supplement_20261228`](mass_gap_h1_rooted_supplement_20261228) | 10 | XuGap H1 shared finite-part and rooted-gradient interfaces in Lean |  |
@@ -74,14 +76,20 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_magnetic_theta_20261228`](mass_gap_magnetic_theta_20261228) | 8 | Magnetic theta reconstruction and two-axis relative gap in Lean |  |
 | [`n1/research/mass_gap_magnetic_two_plane_20261228`](mass_gap_magnetic_two_plane_20261228) | 10 | Actual smooth magnetic two-plane gap (original Haar rectangle) |  |
 | [`n1/research/mass_gap_magnetic_weak_core_20261228`](mass_gap_magnetic_weak_core_20261228) | 7 | Magnetic weak Gaussian kernel and maximal annihilator gap |  |
+| [`n1/research/mass_gap_native_ap_torus_moments_20261228`](mass_gap_native_ap_torus_moments_20261228) | 5 | Native A/P torus Fourier first moments and auxiliary scalar budget |  |
+| [`n1/research/mass_gap_native_auxiliary_frame_20261228`](mass_gap_native_auxiliary_frame_20261228) | 9 | Actual native auxiliary common-lift frame, Fourier moments and scalar budget |  |
 | [`n1/research/mass_gap_native_band_pair_20261228`](mass_gap_native_band_pair_20261228) | 8 | Native magnetic Band/Pair quantitative helpers |  |
 | [`n1/research/mass_gap_native_chart_hessian_20261228`](mass_gap_native_chart_hessian_20261228) | 12 | Explicit periodic 16-chart square partition and genuine smoothed Hessian estimate |  |
 | [`n1/research/mass_gap_native_free_gradient_20261228`](mass_gap_native_free_gradient_20261228) | 15 | Actual finite native free overlap gradient floor and local transport aids |  |
 | [`n1/research/mass_gap_native_graph_projection_20261228`](mass_gap_native_graph_projection_20261228) | 9 | Actual weighted graph inverse and graph projection |  |
 | [`n1/research/mass_gap_native_ims_localization_20261228`](mass_gap_native_ims_localization_20261228) | 8 | Actual native chart partition and covariant gradient localization |  |
+| [`n1/research/mass_gap_native_magnetic_taylor_20261228`](mass_gap_native_magnetic_taylor_20261228) | 8 | Actual periodic Taylor energy and smooth magnetic chart seam reassembly |  |
+| [`n1/research/mass_gap_native_p_alternative_20261228`](mass_gap_native_p_alternative_20261228) | 10 | A non-Abelian alternative admissible magnetic reference: transition and neutral lift |  |
+| [`n1/research/mass_gap_native_p_coercivity_20261228`](mass_gap_native_p_coercivity_20261228) | 7 | Actual magnetic P connection and smooth opposite-sector coercivity |  |
 | [`n1/research/mass_gap_native_path_defect_20261228`](mass_gap_native_path_defect_20261228) | 6 | Actual lifted signed path and adjoint curvature-defect bounds |  |
 | [`n1/research/mass_gap_native_sign_series_20261228`](mass_gap_native_sign_series_20261228) | 6 | Native magnetic finite weighted matrix sign-series identity |  |
 | [`n1/research/mass_gap_native_smooth_band_gradient_20261228`](mass_gap_native_smooth_band_gradient_20261228) | 10 | Actual centered smooth occupied M-band conical symbol and finite free gradient |  |
+| [`n1/research/mass_gap_native_smooth_band_origin_20261228`](mass_gap_native_smooth_band_origin_20261228) | 9 | Actual filled smooth occupied Band symbol and exact origin slope |  |
 | [`n1/research/mass_gap_native_strip_convolution_20261228`](mass_gap_native_strip_convolution_20261228) | 5 | Actual lifted transported convolution and strip moments |  |
 | [`n1/research/mass_gap_native_sup_pair_20261228`](mass_gap_native_sup_pair_20261228) | 9 | Native Band pointwise bound, supported kernel and two-root Pair replacement |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
