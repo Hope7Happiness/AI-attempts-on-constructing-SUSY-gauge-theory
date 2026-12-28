@@ -126,9 +126,16 @@ the corresponding observed functional, evaluated on
 the retained test if present. Use products of profiles
 first, then the same derivatives on the distinguished
 argument of a joint test. Fix the initial product
-choice of Products on every list. A common admissible
-change acts on the physical labels first as in Events
-§4, with all resulting numerical terms kept.
+choice of Products on every list. For an initial
+change use the physical parity-preserving changes of
+Null Proposition 1 with ordinary numerical coefficients.
+The degree-one part of the number is then zero on
+every odd singleton, including the distinguished spinor.
+The field change starts at degree two. Apply the change
+on the physical labels first as in Events §4, with all
+resulting numbers kept. A formal extension allowing
+external odd constants must fix the distinguished
+one-field numbers to retain the empty-list equality.
 
 ## 2. Current combination at unrestricted positions
 

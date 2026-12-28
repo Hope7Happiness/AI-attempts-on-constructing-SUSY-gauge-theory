@@ -22,7 +22,7 @@ PINS = {
     "overlap_equation_coefficients_dec27.md": "0a46259bb8712ea3a6703948eb1bdb45b4abc0fb",
     "overlap_equation_contacts_dec27.md": "6cedeb16068724934f00b64d74d5d7a1912d32c1",
     "overlap_equation_output_dec27.md": "4c774a49316f83f6f41c1f94b79fc7882073fef5",
-    "overlap_equation_products_dec28.md": "dbf1899ab85b2175f60030e057c2262271ed2329",
+    "overlap_equation_products_dec28.md": "c4b120b2973f67b1abafc546cf7f96de0f134bde",
     "overlap_equation_scalar_dec28.md": "79e6063d5b4a42716f1f194a244271719432d972",
     "overlap_gluino_rank_dec27.md": "76b427dfbee7982027d47cee8a6b7d04c1da9512",
     "overlap_gluino_window_dec27.md": "143292b31c0dcf22f2c15ca0c69f3e392a8d90aa",
