@@ -141,6 +141,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u01_finite_input_20261228`](mass_gap_u01_finite_input_20261228) | 8 | Canonical finite SU(2) adjoint-overlap regulator and original U1 input |  |
 | [`n1/research/mass_gap_u02_Square_algebra_centered_rows_20261228`](mass_gap_u02_Square_algebra_centered_rows_20261228) | 15 | Actual U02 Square algebra and native original centered rows |  |
 | [`n1/research/mass_gap_u02_actual_occupation_normalized_minors_20261228`](mass_gap_u02_actual_occupation_normalized_minors_20261228) | 18 | Original native occupied Square, normalized selected minors |  |
+| [`n1/research/mass_gap_u02_actual_singleton_word_square_20261228`](mass_gap_u02_actual_singleton_word_square_20261228) | 13 | Actual native centered word to minor and singleton Square |  |
 | [`n1/research/mass_gap_u02_exterior_source_support_20261228`](mass_gap_u02_exterior_source_support_20261228) | 16 | Original exterior Berezin source and all-rank auxiliary support |  |
 | [`n1/research/mass_gap_u02_native_occupied_identity_20261228`](mass_gap_u02_native_occupied_identity_20261228) | 19 | Actual native occupied raw identity and all-rank paired frame |  |
 | [`n1/research/mass_gap_u02_original_denominator_20261228`](mass_gap_u02_original_denominator_20261228) | 22 | Actual original finite massless vacuum denominator |  |
