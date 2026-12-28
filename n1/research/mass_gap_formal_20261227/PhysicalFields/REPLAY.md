@@ -59,6 +59,19 @@ cat "$tmp/fields/verified.json" "$tmp/combined/verified.json"
 
 [The incremental driver](../../../../lean/replay_432/fields.py) checks input hashes, import closure, retained objects, theorem names, per-file reports and the joint environment. Use trusted, locally generated prerequisite builds. A cache and its own manifest are not a signature of origin. The environment audit checks that the axiom sets are contained in `{propext, Classical.choice, Quot.sound}`. This is a check on the formal implication, including its premises. It does not produce witnesses for them.
 
+### Lean 4.19.0 results
+
+The main graph reused the 358 audited modules, compiled 217 more with zero warnings, and checked all 575 together. A second run used the same 574 non-aggregate objects and the 115 extra objects from a build of the extended snapshot. That build had failed on the widened prelude for two older consumers. Only successfully compiled extra modules whose own import graph was unchanged were reused. We verified their source and object hashes, compiled the combined aggregate, and queried the axioms for the 639 extra public theorems and the two entry points `gap_from_weights` and `gap_from_tensors`. We then scanned the full environment again. Both public name lists match their Lean 4.32.0 counterparts byte for byte.
+
+| Quantity or SHA-256 | Main | Extended |
+| --- | --- | --- |
+| Constants checked | 13,298 | 15,275 |
+| Theorems including internal ones | 8,782 | 10,152 |
+| Public axiom reports | 3,468 | 4,107 |
+| `audit.jsonl` | `c10cae0cd3d0eaaa7a454d530bed663d7ec5c5932a45fdc6bf60ee102deb9cdf` | `cd4a3889cecc87853e49a947db480a4a16cb94f7fa81edbf2f43561c0198e0f9` |
+
+The table counts the whole import graph. In particular the extra 639 statements already belong to the extended input. The count of new public theorems in the 216 sources is the same for both graphs.
+
 ### Lean 4.32.0 results
 
 The [field changes](../../../../lean/replay_432/field_edits.jsonl) and [supplemental changes](../../../../lean/replay_432/supplement_edits.jsonl) are exact source replacements in scratch space. They are applied after the base port. The field changes have 31 records across 24 modules. The supplemental changes have 79 records across 36 modules. These include an explicit Mathlib import for continuous linear extensions and the existing `partial432` directional derivative abbreviation in `TimeChainRule`. The command uses `-Dbackward.isDefEq.respectTransparency=false` with `--trust=0`.
