@@ -56,6 +56,12 @@ blob **693327be07b624cd7c98344da10f6c6bab533fbb**, §§7–16 and
   **df53362fe7279b52a66fa69cf61c07840be6d2b4**.
 * [Held §§1–2](../overlap_e10_local_fixed_ratio_held_source_20261228/E10-2-one-held-local-Borel-two-spin-native-firstweak-marked-comparison-dec28.md)
   **4e7387b39ba26e601c48be60da01bae13fd6bc59**.
+* [Ends (1)–(6)](overlap_occupied_ends_dec24.md)
+  **3c27ff60b3809220492baf75556549295d15ff1b**.
+* [Kernels §1](overlap_order_kernels_dec26.md)
+  **2defd13a61842e148cf526e84dd05a93ce149c19**.
+* [Fixed §1](overlap_order_limits_dec26.md)
+  **3d5c89f9b1486d69f80da15a82b4fbf4979b3406**.
 
 ## 1. A calculation on one insertion
 
@@ -202,6 +208,56 @@ component by component, on constant profiles.
    face law, with its rank convention. No estimate
    uniform over arbitrary changing Borel tests is
    being made here.
+
+For the use of Open here specialize its ideal
+calculation to the **original fixed-ratio**
+integration of Common. In particular the smoothing
+power on spin paths is four, whereas the variable
+schedule example in Open §1 starts at five.
+Here is the check of this specialization.
+
+* Use the original fourth power of the centered
+  probability box, with the actual coordinate-order
+  average along the total displacement and the
+  lifted spin transitions at each stage, as in
+  Kernels §1 and Fixed §1 with $D=5,m=4$.
+  For composed ratio $H=L^r$ the flat alias
+  weight is $H^{-1/2}h_H(q_l)^4$, with $q_l=
+  (p+2\pi l)/H$, by the product identity of
+  Ends (1). There are no additional box factors.
+  The principal lower bound is a fixed multiple
+  of $H^{-1/2}$ and the absolute upper bound is
+  $C H^{-1/2}\prod_\mu(1+|l_\mu|)^{-4}$. This
+  is summable on the full four-dimensional
+  alias set. Ends (2)–(6) apply directly, with
+  the pure principal value at $p=0$.
+* In the first variation of the composed spin
+  map keep the transport of each stage. Its
+  path length is at most $C\,4L$ in that
+  stage's fine links. With $J$ fixed and the
+  root restriction of Open §2 the response to
+  a unit plane wave costs at most
+  $C_J\sum_{k=1}^r 4 L^k\le C'_J H$ along
+  the whole path. The positive averaging bound
+  thus gives the same $O(\sqrt H)$ on the
+  variation of the spin map and its adjoint
+  used there. The full child identity and
+  matching of aliases are unchanged. No
+  projected nonprincipal sum is extended to a
+  clipped physical support.
+* The error on the matched alias in Open §3
+  now uses $|k|^{-1}(1+H|k|)^{-4}$. With the
+  other inverse power from the local curl
+  covariance, its radial majorant integrates
+  to at most
+  $C\int_0^\infty u(1+Hu)^{-4}\,du=C/(6H^2)$.
+  Schur uses the gauge smoothing index $J\ge6$,
+  unchanged. Its geometric sums have fixed
+  stage constants. Thus the limit in (4) uses
+  the same bare response. The estimate on
+  the actual marked product in §3 below uses
+  Transfer (4) on intervals, without any
+  increasing-ratio assumption here.
 
 As a check, for the positive gamma-trace extraction
 of Response §1, (3) contains half the $J_N$ of

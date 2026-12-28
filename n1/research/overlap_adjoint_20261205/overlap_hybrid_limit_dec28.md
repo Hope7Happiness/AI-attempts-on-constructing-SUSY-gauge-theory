@@ -23,7 +23,7 @@ blob **693327be07b624cd7c98344da10f6c6bab533fbb**, §§7–16 and
 * [Axial (1)](overlap_hybrid_axial_dec28.md)
   **ce73c945174547116eb1356aa1039c8b01e4567d**.
 * [Mass (1)–(4)](overlap_hybrid_mass_dec28.md)
-  **e660a61be01137257ab2f3e4a5a3c00904678bc7**.
+  **ffedb402005dc50adcc84dae4e2651be13a4ecec**.
 * [Pairs (1) and §5](overlap_local_pairs_dec28.md)
   **5ef2d39173643b9b93c1ed3a5336e2309d5cf2f3**.
 * [Table §§1–4](overlap_joint_schedule_table_dec26.md)
@@ -225,7 +225,8 @@ new profiles are just products on fixed supports,
 with even transitions, and the finitely many
 coefficients have the limits in Mass (2). For
 example after multiplying the gauge equation by
-$|\kappa|/\sqrt A$ as in Mass (2), the field paired
+$|\kappa|/\sqrt{A_{\rm tr}}$ with $A_{\rm tr}$ the
+translation coefficient of Mass (2), the field paired
 with a local equation has reference vector
 $2\mathsf Y^{-1} I$. This assertion only takes
 the scalar or local reads allowed in Volume,
