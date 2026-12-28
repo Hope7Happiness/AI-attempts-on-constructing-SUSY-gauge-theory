@@ -4,6 +4,29 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Diagonal matrix elements suffice
+
+[DiagonalGap](DiagonalGap.lean) needs a polynomial for each diagonal
+matrix element of each field. Its degree and the list of spin entries
+may depend on the vector as well as the field. The number of point
+fields can be infinite.
+
+For fixed $v$, [SpinTables](SpinTables.lean) gives countably many
+possible finite lists, each spanning a closed subspace of the
+function space on the group. The [smooth graph](SmoothGraph.lean)
+records each weighted sequence of energy bands. It is a closed
+subspace of a complete metrizable space, maps onto the physical
+domain and makes the point forms [continuous](GraphContinuity.lean).
+
+By [Baire category](QuadraticCover.lean), one of the lists works
+on an open set. Subtracting twice the value at the center from the
+sum of the values at two opposite displacements recovers a nonzero
+multiple of the diagonal form on any given vector.
+[Polarization](DiagonalSpan.lean) then handles every off-diagonal
+pair, including for a non-Hermitian field.
+[UniformOrbit](UniformOrbit.lean) obtains one finite list per field
+and proves the converse restriction.
+
 ## Constructing the spin multiplet on the measured field space
 
 [PointLabelGap](PointLabelGap.lean) is a specialization with explicit

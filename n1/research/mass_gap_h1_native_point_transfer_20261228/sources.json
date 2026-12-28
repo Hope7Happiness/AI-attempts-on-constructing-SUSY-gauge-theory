@@ -323,6 +323,23 @@
     "prints": 2,
     "sha256": "c7a58e6f28cba68849507a00def804793d7dd3c3d5b1c1748a2a84b33f53eeee"
   },
+  "D4Bridge.DiagonalGap": {
+    "imports": [
+      "D4Bridge.PointLabelGap",
+      "D4Bridge.UniformOrbit"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/DiagonalGap.lean",
+    "prints": 1,
+    "sha256": "8151e164c99df348ff3100eb594eed1818b335365acab3204aecf8ca8b147d77"
+  },
+  "D4Bridge.DiagonalSpan": {
+    "imports": [
+      "D4Bridge.QuadraticCover"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/DiagonalSpan.lean",
+    "prints": 2,
+    "sha256": "617ac512f93e71aefcd8faa87e5dcf23c3936bf04ccf48787d2fe3aed19a1b6d"
+  },
   "D4Bridge.DiamondComms": {
     "imports": [
       "D4Bridge.DiamondPair"
@@ -627,6 +644,15 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/GradientGap.lean",
     "prints": 2,
     "sha256": "ca80f1d6696dad6066c42f6e8fab5126a51d576eecdc9e626f2c3f07c0787a88"
+  },
+  "D4Bridge.GraphContinuity": {
+    "imports": [
+      "D4Bridge.SmoothGraph",
+      "XuGap.PointForm"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/GraphContinuity.lean",
+    "prints": 4,
+    "sha256": "555e3ee4226803e80d760648fd3b8eb7ab412cae9828d556f89ad62c5d3ec7c6"
   },
   "D4Bridge.InputTable": {
     "imports": [
@@ -1165,6 +1191,14 @@
     "prints": 4,
     "sha256": "10ca51ab1841e07faf30de37c0123ce652fcb489bcc306d091948852ff4c02df"
   },
+  "D4Bridge.QuadraticCover": {
+    "imports": [
+      "D4Bridge.GraphContinuity"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/QuadraticCover.lean",
+    "prints": 1,
+    "sha256": "e7eaf29cc934e689b685ed7ec1587c974d528eaeb3d86649f777e21db9a62741"
+  },
   "D4Bridge.RapidRows": {
     "imports": [
       "D4Bridge.TestedBlocks"
@@ -1681,6 +1715,14 @@
     "prints": 3,
     "sha256": "9bf6622a678928513ff07eb58844f0c5a980776f45d1f86b540b36a172597cd4"
   },
+  "D4Bridge.SmoothGraph": {
+    "imports": [
+      "XuGap.SmoothDomain"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SmoothGraph.lean",
+    "prints": 6,
+    "sha256": "e3d255586629f32ce2030005204ca232f7c66b1ce9268f9e9ecca6d6a2a2cf98"
+  },
   "D4Bridge.SpinContinuity": {
     "imports": [
       "D4Bridge.MeasuredDifferences"
@@ -1716,6 +1758,14 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SpinRows.lean",
     "prints": 4,
     "sha256": "856b23856f9336caa2e90ee2f13556f1ec65f22133078805192e30c49da8644e"
+  },
+  "D4Bridge.SpinTables": {
+    "imports": [
+      "D4Bridge.ScalarOrbit"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SpinTables.lean",
+    "prints": 4,
+    "sha256": "a0377964fcf6172f790f109f1b48602d2fb0a7ad1ab445ed4a35fb5048b97971"
   },
   "D4Bridge.SquareGraph": {
     "imports": [
@@ -1865,6 +1915,15 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/TransferUnits.lean",
     "prints": 3,
     "sha256": "c1a8df63efa392a80a126e10d36629ccfe24812d4a031e20cce39d7611b14f20"
+  },
+  "D4Bridge.UniformOrbit": {
+    "imports": [
+      "D4Bridge.DiagonalSpan",
+      "D4Bridge.SpinTables"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/UniformOrbit.lean",
+    "prints": 2,
+    "sha256": "94790a12e8367e50f99a803ecae03b0f5b66f25e7a3175b14d2c1bee4587c005"
   },
   "D4Bridge.WardCircles": {
     "imports": [
