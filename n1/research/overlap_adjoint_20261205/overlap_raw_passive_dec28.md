@@ -224,16 +224,40 @@ internal to $B_t$ is added as a new measured argument.
 
 Run the common search of Graph §3 with the chosen occurrences
 among its physical roots. Use Graph §5 with one primed slot
-on each of these inputs. The small-radius estimates still hold
-on every connected meeting. Indeed an extra slot has additive
-degree and the old moment and cover as in Auxiliary §§2–3.
-For a term with several such slots the linear cost before
-children is at most $C_{J_r}L_r^{-5}$, while with one slot
-it is at most $C_{J_r}L_r^{-4}$. Thus the total-root
-contractions used for the small-radius comparison of Flags
-have at least the old powers. At the bounded number of
-joinings of nonempty source lists use Auxiliary (3). For
-inspection hits the idempotent factors of Graph §5 act on
+on each of these inputs. For an unrestricted singlet the extra
+degree is additive and has the moment and cover of Auxiliary
+§§2–3. For several primed slots its linear cost before children
+is bounded by $C_{J_r}L_r^{-5}$, and for one by
+$C_{J_r}L_r^{-4}$. Thus in this sector the total-root
+contractions of Flags have at least the old powers. At
+joinings of nonempty primed lists use Auxiliary (3).
+
+Separate out **every** term with a window at a fixed embedded
+frame as in Frames §3. On this part of the comparison one
+primed slot with no ordinary slot can have a nonzero constant
+color tensor. Use no curvature or singlet cancellation on
+any term carrying such a mark. For each primed slot use just
+Auxiliary (4), with $L_r^{-5/2}$ in value, and its regular
+derivative and exceptional read bounds before cancellation.
+There are only boundedly many primed slots. Their displacements
+have the same moments and the extra reads the same enlarged
+cover as in §2. The product rule through order six and these
+fixed slot sums therefore enlarge the polynomial in Frames
+(2) by at most another fixed power of $1+y$. On a connected
+meeting distinguish the marked total input and take hits on
+the others, as in item 3 there. A difference in the unrestricted
+part can enter this estimate multiplied by the same polynomial.
+Keep the constant masked terms in the marked sum. They do not
+enter the fit. The total at the small radii is bounded throughout
+by $\exp(-y^P/2+C(1+y)\log(2+y))$ after choosing the radius power
+$P$ of Graph §3 sufficiently large. Propagating a deletion costs
+at most the factor $\exp(C(1+y)\log(2+y))$ on its difference.
+This is absorbed by the spare cover chosen before restoring
+the radii, as in Frames §3. The pure restricted descendants of
+§2 contain no fixed-frame window. This qualification leaves
+(3) unchanged.
+
+For inspection hits the idempotent factors of Graph §5 act on
 the same assigned packing entries, independently of the
 primed indices. One can expand the union failures for this
 comparison as there. Extra reads are in the original end
