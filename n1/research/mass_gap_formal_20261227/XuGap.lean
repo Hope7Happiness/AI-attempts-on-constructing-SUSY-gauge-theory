@@ -73,3 +73,4 @@ import XuGap.ShellCasimir
 import XuGap.WindowAction
 import XuGap.EuclideanRows
 import XuGap.WindowPowers
+import XuGap.ContinuumGap

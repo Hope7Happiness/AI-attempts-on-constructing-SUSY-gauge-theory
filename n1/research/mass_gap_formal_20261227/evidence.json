@@ -1715,7 +1715,8 @@
     "XuGap.TensorOrbit": "468c30697945142d23cfe128d4338e5852d0bd0e",
     "XuGap.PoleSpin": "c30341a061a0971b9845d1d45d88a4bd2b76057b",
     "XuGap.ExteriorTurns": "eb514969ebd6d6c61aaaf251197d7dc51f26590c",
-    "XuGap.WindowPowers": "74b3101a0bfafbef883b29836505346915202878"
+    "XuGap.WindowPowers": "74b3101a0bfafbef883b29836505346915202878",
+    "XuGap.ContinuumGap": "a2aa7eca09ceb1d0545ef43d547dcc7d0499a157"
   },
   "evidence": {
     "A3": [
