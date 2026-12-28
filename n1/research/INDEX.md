@@ -50,6 +50,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228`](mass_gap_h1_C1_actual_Operators8_catalogue_20261228) | 11 | Actual original C1 Operators8 catalogue |  |
 | [`n1/research/mass_gap_h1_C1_complex_finite_roster_20261228`](mass_gap_h1_C1_complex_finite_roster_20261228) | 12 | H1 C1 original complex source and finite Ward roster |  |
 | [`n1/research/mass_gap_h1_C2_actual_longitudinal_boost_orbit_20261228`](mass_gap_h1_C2_actual_longitudinal_boost_orbit_20261228) | 9 | Actual longitudinal boost orbit and physical point-time translation |  |
+| [`n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228`](mass_gap_h1_C2_actual_point_uniform_powers_20261228) | 17 | Actual boost point matrices and uniform longitudinal estimates |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_odd_refined_limit_20261228`](mass_gap_h1_C2_actual_time_odd_refined_limit_20261228) | 18 | Actual time-only odd refined Eq4 limit from original compact smears |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_only_map_20261228`](mass_gap_h1_C2_actual_time_only_map_20261228) | 8 | Actual time-only point map |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_spatial_mollifier_20261228`](mass_gap_h1_C2_actual_time_spatial_mollifier_20261228) | 10 | Actual time-only point spatial mollifier strong convergence |  |
