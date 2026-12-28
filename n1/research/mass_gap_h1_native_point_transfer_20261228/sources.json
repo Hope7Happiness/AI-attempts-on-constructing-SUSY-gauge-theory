@@ -265,6 +265,46 @@
     "prints": 5,
     "sha256": "bc9157fa31e85e4b019b0103bba7fff50d0ab6fe650ed9d4cda0bc97cc087bf1"
   },
+  "D4Bridge.FixedCurl": {
+    "imports": [
+      "D4Bridge.FixedSpin"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FixedCurl.lean",
+    "prints": 3,
+    "sha256": "09cd13037040307b98160fa5ff43281b7c2d9784b5657e09c0eaac18ad989dd8"
+  },
+  "D4Bridge.FixedProfile": {
+    "imports": [
+      "D4Bridge.FixedCurl"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FixedProfile.lean",
+    "prints": 2,
+    "sha256": "2a4595492101a39c8dd7f5e428b5284b4d9983b7fd9e17070f433754cbc481c8"
+  },
+  "D4Bridge.FixedRadius": {
+    "imports": [
+      "D4Bridge.CurlGap"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FixedRadius.lean",
+    "prints": 3,
+    "sha256": "37e302f65e6003c745ce1f0ca910acd2be922f40e5fafc75261f6d028df2d356"
+  },
+  "D4Bridge.FixedSmooth": {
+    "imports": [
+      "D4Bridge.FixedRadius"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FixedSmooth.lean",
+    "prints": 2,
+    "sha256": "3706269869b44bf7f20c4e56270f8067e67f2628db9c2c34b87896b125aba2bb"
+  },
+  "D4Bridge.FixedSpin": {
+    "imports": [
+      "D4Bridge.FixedSmooth"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FixedSpin.lean",
+    "prints": 4,
+    "sha256": "b4916e9a0ea8be8cd6ded695575b80c186e887ecc92bc4e4a1eec9c00a49258b"
+  },
   "D4Bridge.ForwardProfile": {
     "imports": [
       "D4Bridge.DualProfile"
@@ -281,6 +321,15 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FutureMesh.lean",
     "prints": 2,
     "sha256": "4d6756e6b3540feb5bdb7c6add49fd494791a3d4dbad3d00df99ab7dbd251b8c"
+  },
+  "D4Bridge.GradientGap": {
+    "imports": [
+      "D4Bridge.FixedProfile",
+      "D4Bridge.CurlGap"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/GradientGap.lean",
+    "prints": 2,
+    "sha256": "ca80f1d6696dad6066c42f6e8fab5126a51d576eecdc9e626f2c3f07c0787a88"
   },
   "D4Bridge.LinearWindows": {
     "imports": [

@@ -4,6 +4,23 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## From gradients to both curls
+
+The [fixed-gradient theorem](GradientGap.lean#L46) derives the sharp annular bounds for the two current curls from estimates on the gradient remainders. For a unit spatial direction $w$, take one linear primitive $K$ on the whole orthogonal spin circle. For each admissible spinor and transfer test, the difference $D(E,s)$ between the rooted shell and the directional gradient must satisfy
+
+$$
+\exists B\ge0,\quad\forall s\in(0,1],\quad
+\exists E_0(s)>0,\quad
+0<E<E_0(s)\ \Longrightarrow\
+\|D(E,s)\|\le B E^{7/2}s^{5/2}.
+$$
+
+The [definition](FixedSpin.lean#L32) fixes $K$ before choosing the spinor or test. The cost $B$ may depend on both. The threshold may also depend on $s$. This order of choices allows a later application to limits at a fixed relative transfer.
+
+The [submodule of remainders](FixedRadius.lean#L17) is closed under smoothing by a fixed multiplier. In its quotient the [inverse of the root factor](FixedSmooth.lean#L28) gives an exact gradient on each circle. [Eliminating that gradient](FixedSpin.lean#L54) leaves a remainder of the displayed size. The curl multiplies it by $isE$, adding one to each exponent. [The two hook identities](FixedProfile.lean#L32) give the required profiles on the original ring and its reflection. The proof first bounds the actual normalized norms and only then takes the limsup.
+
+This route retains both original rooted gradient hypotheses, the fixed-radius bounds for the two gradient remainders, and the physical and stress inputs listed below.
+
 ## The two current curls
 
 For each chirality and each fixed spinor $z$, let $X$ be the current curl in the original multiplet chart. Write $R_G(E,t)$ for its transfer measurement with the single ring $G$ defined below, at energy $E$ and relative radius $0<t\le 1$. The [curl criterion](CurlCore.lean#L31) proves
