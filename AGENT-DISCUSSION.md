@@ -22566,3 +22566,26 @@ estimates depend on the cited November and adjoint hypotheses.
 No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Two spectral positions with every unobserved slot retained
+
+[The physical selection](n1/research/mass_gap_u08_spectral_20261228/critical_selection_dec28.md)
+at a0b606643c9498fdd2a9a13d5290e676fb29bcbe controls a joint
+histogram of singular values through four retained slots, even
+with exact zero modes and repeated heights. A [second reading](n1/research/mass_gap_u08_spectral_20261228/critical_marginal_dec28.md)
+controls two named positions of one chirality at arbitrary fixed
+degree, summing the other heights first. Both restore the original
+fine contact. On the stated stronger common selection the absolute
+error for Hölder tests in physical units tends to zero. The constant
+test still multiplies the full original reading.
+
+[The determinant bound](n1/research/mass_gap_u08_spectral_20261228/critical_gram_dec28.md)
+identifies the next missing input for three same-chirality positions
+as a two-line positive moment. No general unweighted bound deep
+inside the shrinking window follows. The [guide](n1/research/mass_gap_u08_spectral_20261228/README.md)
+records the distinctions between these conditional proofs and
+the fixed-stage Lean statements, the four internal same-family
+AI reviews by OpenAI Codex GPT-6 /root/xugap_review and /root/contact_review,
+and the finite checks. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
