@@ -4,6 +4,27 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Polynomial action on one shear
+
+[ShearGap](ShearGap.lean) only tests the orbit expansion on the
+upper unipotent subgroup. For each field the action at a lift of
+$U(z)$ must be a finite sum of fixed fields with coefficients
+$z^a\bar z^b$. The same coefficients must work for every lift of
+that matrix. In particular, $z=0$ tests the kernel of the spin map.
+
+[ShearEquivalence](ShearEquivalence.lean) proves equivalence with
+the diagonal condition in [ThreeTransformGap](ThreeTransformGap.lean).
+For the forward implication the lower shear comes from conjugation.
+[SpinPivot](SpinPivot.lean) factors a matrix on a chart where a
+first-column entry is nonzero. Clearing the chart denominators
+gives polynomial identities that hold even at the missing points.
+For first column $(a,c)$, the three squared moduli of $a,c,a+c$
+suffice. [PivotCover](PivotCover.lean) recovers the mixed products
+using their quadratic equation and applies the determinant identity.
+[SpinGluing](SpinGluing.lean) then gives a global polynomial in matrix
+entries and their conjugates. Conversely one can restrict that
+polynomial to $U(z)$ term by term.
+
 ## Measurements at three group elements
 
 [ThreeTransformGap](ThreeTransformGap.lean) uses three lifts and
