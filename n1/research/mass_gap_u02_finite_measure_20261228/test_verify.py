@@ -1,6 +1,7 @@
 """Mutation checks for the finite-measure replay. Run with python3 -I -B."""
 import json
 from pathlib import Path
+import re
 import runpy
 import tempfile
 import unittest
@@ -45,6 +46,22 @@ class OutputTests(unittest.TestCase):
 
 
 class SourceTests(unittest.TestCase):
+    def test_review_partition(self):
+        inventory = json.loads((HERE / "PINNED_AUDIT.json").read_bytes())
+        expected = {r["file"]: (r["blob"], len(r["theorems"])) for r in inventory}
+        found = {}
+        patterns = sorted(HERE.glob("*_review.md"))
+        self.assertEqual(len(patterns), 9)
+        for receipt in patterns:
+            rows = re.findall(r"^\| ([A-Za-z0-9]+) \| ([0-9a-f]{40}) \| ([0-9]+) \|",
+                              receipt.read_text(), re.MULTILINE)
+            self.assertTrue(rows, receipt.name)
+            for stem, blob, count in rows:
+                key = stem + ".lean"
+                self.assertNotIn(key, found)
+                found[key] = blob, int(count)
+        self.assertEqual(found, expected)
+
     def test_positive_control(self):
         inputs = READ()
         self.assertEqual(len(inputs), 115)

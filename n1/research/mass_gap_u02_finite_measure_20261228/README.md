@@ -46,6 +46,8 @@ All U02 Lean files at `07fc010c8d943dfb7f1e99ba4a310193a3e9816e` are listed in b
 
 The separate [original denominator argument](../mass_gap_u02_original_denominator_20261228/) at `3d02145f` on main supplies a cross-check of the shared endpoint. This packet develops its own route from the contact recurrence and does not import that proof. The two treatments of the same denominator count once.
 
+A second packet on main gives the [sector and source calculation](../mass_gap_u02_sector_source_contact_20261228/) at `b13eebdf`. Its [independent review](../mass_gap_u02_sector_source_contact_20261228/REVIEW.md) calls for an additional occupied-state formulation and positivity of paired words. The [internal scientific scope decision](scope_dec28.md) on this packet applied the earlier U02 criterion to the original finite functional. Its suggested transition predates the later diagnostic entry on main. The scope of this packet ends with the original functional. A decision on the stronger centered-source conditions needs separate evidence and review.
+
 ## Reproduction
 
 Run from a full Git checkout. The U01 verifier reads its pinned historical object. Use the repository's Lean 4.19.0 toolchain with the checked-in Lake manifest and the package checkouts at their pinned revisions. With `n1/research/mass_gap_formal_20261227` as the project, ensure the package build contains the U01 imports and `Mathlib.LinearAlgebra.Trace`, `Mathlib.Analysis.Normed.Algebra.MatrixExponential` and `Mathlib.Data.Real.Sign`.
@@ -57,7 +59,9 @@ python3 -I -B -W error "$p/verify.py" --sources-only
 python3 -I -B -W error "$p/verify.py"
 ```
 
-Use `--project` to point to another checkout of the same pinned Lake project with dependencies already built. The checker at `53d1a3be` reads the bytes of all 19 old and 96 new sources, validates the forward import order of the new modules, then writes a fresh overlay containing only those sources and their newly generated object files. Its Lean path adds only the pinned package libraries. It runs `lean -j1 --trust=0` for each module and compares every reported declaration to the fixed inventory. Only `propext`, `Classical.choice` and `Quot.sound` are permitted. The expected counts are 227 prior and 524 new reports. The 12 Python tests include wrong bytes, a changed sign, missing modules, output substitution, duplicate reports and injected axioms. The source-only check cannot stand in for the Lean replay.
+Use `--project` to point to another checkout of the same pinned Lake project with dependencies already built. The checker at `53d1a3be` reads the bytes of all 19 old and 96 new sources, validates the forward import order of the new modules, then writes a fresh overlay containing only those sources and their newly generated object files. Its Lean path adds only the pinned package libraries. It runs `lean -j1 --trust=0` for each module and compares every reported declaration to the fixed inventory. Only `propext`, `Classical.choice` and `Quot.sound` are permitted. The expected counts are 227 prior and 524 new reports. The 13 Python tests include wrong bytes, a changed sign, missing modules, output substitution, duplicate reports injected axioms and exact disjoint review coverage. The source-only check cannot stand in for the Lean replay.
+
+The [full build log](ROOT_AUDIT.txt) records the 28 December 2026 UTC replay of the above sources and checker, code and manifest identical to `109f49619352006c4c2a4f4fd1fb4d70b6f704c1`. The command used the project option `--project /workspace/susy/n1/research/mass_gap_formal_20261227`. The run completed at 10:42 UTC with all 115 fresh modules, 751 declarations and only the standard axioms. The separate direct review, described in [scope_dec28.md](scope_dec28.md), used 85 independent recompilations and an imported axiom check for the first eleven new modules.
 
 ## Boundary of the result
 
