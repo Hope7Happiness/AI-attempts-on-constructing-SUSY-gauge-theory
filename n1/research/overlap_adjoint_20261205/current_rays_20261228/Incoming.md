@@ -23,7 +23,7 @@ commuting with the formal translations $p_i$. Its square is zero by commuting pa
 $$
       \sum_h\dim\big(H^r_h(\delta;N-2h)/I^\rho_{r,h,N-2h}\big).       \tag{I2}
 $$
-One can take dimensions on any opposite-spin isotypic component on both sides. An index-independent value of $\rho$ is unnecessary.
+One can take dimensions on any opposite-spin isotypic component on both sides. An index-independent value of $\rho$ is unnecessary. [The filtered shear argument](Ratios.md) bounds the product part of the quotient uniformly in this constant.
 
 Indeed, [Product §1](../reduced_differential_20261228/Product.md#1-the-shell-transfers-the-curl-lower-bound-before-division) gives exact equalities on the reduced inputs
 $$

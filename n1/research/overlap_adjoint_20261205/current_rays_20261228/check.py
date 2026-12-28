@@ -30,9 +30,9 @@ def inputs():
         assert Path(name).name == name and name not in checked
         assert sha256((HERE/name).read_bytes()).hexdigest() == digest, name
         checked.add(name)
-    assert len(checked) == 53
+    assert len(checked) == 56
     runs = [row.split("\t") for row in read("runs.tsv")[1:]]
-    assert len(runs) == len({r[2] for r in runs}) == 21
+    assert len(runs) == len({r[2] for r in runs}) == 22
     assert {p for p in checked if p.endswith(".txt")} == {r[2] for r in runs}
     assert {p for p in checked if p.endswith(".py")} == {r[0] for r in runs} | {"check.py"}
     print(f"First and Product pins, {len(checked)} file digests, {len(runs)} source/output assignments OK")
@@ -116,6 +116,11 @@ def test(runs):
         "color replacements 720 ungraded failures 125",
         "orders 0..64 scalar 2144 one-form 4290",
         "omitted cotangent term at order zero 0 of 2","PASS"]
+    assert read("ratios.txt") == [
+        "layers 0..32 scalar 6732 curl 67320 gradient 35640",
+        "paired scalar ranks through 64 OK",
+        "exceptional linear one-form at 5/2 detected",
+        "target costs strictly beyond constant monomials 170482","PASS"]
     print("order, Cartesian relations, sampling, Hamiltonian and shear checks OK")
 
 
