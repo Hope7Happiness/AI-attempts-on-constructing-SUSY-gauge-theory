@@ -34,3 +34,4 @@ import XuGap.PhysicalDisplacement
 import XuGap.InnerRadial
 import XuGap.SpinFrame
 import XuGap.PhysicalKey
+import XuGap.PhysicalCircle
