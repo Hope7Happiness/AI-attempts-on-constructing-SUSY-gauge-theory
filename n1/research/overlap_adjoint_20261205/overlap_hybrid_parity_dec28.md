@@ -52,10 +52,11 @@ output multiplications, $b$ the number of physical supports near
 an extra prescribed centered letter, as in Graph. Set
 $a=a_N$, $M=a_0/a$, $m_s=a_0/a_s$, $y=x_N$.
 
-From the extra prescribed centered letters select $p$ groups,
-each of odd cardinality. Each group is at a fixed positive
-physical distance from all other prescribed centered letters
-outside it and all the physical supports. Allow arbitrary
+From the extra prescribed centered letters select $p$ pairwise
+disjoint groups of labeled positions, each of odd cardinality.
+Require a fixed positive physical distance between distinct
+groups, and from each group to every unselected prescribed
+centered letter and all physical supports. Allow arbitrary
 distances within a group, from every local label and from all
 gauge windows and assigned columns. With total variation on
 the observations of Graph and Hilbert norm on the output, each
@@ -190,9 +191,8 @@ Schedule. The product of the pre-ratio constants on any
 subinterval is at most $C_\eta M^\eta$ for every $\eta>0$,
 by Count. A bounded number of new insertion steps can forgo
 the gain with a polynomial loss. Thus on arrival the odd
-cost has gained at least the reciprocal of
-$C_\eta y^C M^\eta (m_{l(G)}/M)^3$ in the sense that its
-upper bound is the original allowance **times** this expression.
+cost is at most the original allowance times
+$C_\eta y^C M^\eta (m_{l(G)}/M)^3$.
 
 More explicitly, at that stop attach to each term of label
 set $A$ the extra norm weight

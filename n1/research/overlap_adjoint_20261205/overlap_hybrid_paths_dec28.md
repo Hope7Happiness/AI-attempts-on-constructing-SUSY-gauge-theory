@@ -17,9 +17,9 @@ blob **693327be07b624cd7c98344da10f6c6bab533fbb**, §§7–16 and
 118–120, in particular Proposition 118.6 and Lemma 118.7, pp. 954–955.
 
 * [Odd (1)](overlap_hybrid_parity_dec28.md)
-  **6303991bd90477a0f75853ff43a567fe24072d10**.
+  **fb9f36e87050ece33002ee288c0dabad15f5d51a**.
 * [Response (1)–(4)](overlap_hybrid_response_dec28.md)
-  **10b780cb1abb0ffb9c64952f7e8ff85dac2323f1**.
+  **8b57df41d9ed14de031c64e4fe8f7bdcdfc5e62b**.
 * [Pairs §§1–5](overlap_local_pairs_dec28.md)
   **5ef2d39173643b9b93c1ed3a5336e2309d5cf2f3**.
 * [Graph §§1–6](overlap_local_pair_graph_dec28.md)

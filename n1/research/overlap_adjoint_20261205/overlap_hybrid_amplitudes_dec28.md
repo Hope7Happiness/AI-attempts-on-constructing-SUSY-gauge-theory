@@ -17,7 +17,7 @@ blob **693327be07b624cd7c98344da10f6c6bab533fbb**, §§7–16 and
 118–120, in particular Proposition 118.6 and Lemma 118.7, pp. 954–955.
 
 * [Paths (1)–(4)](overlap_hybrid_paths_dec28.md)
-  **4a9925f832b436501c30e51b5730250873593cb6**.
+  **f65cf7258c36c1ef206d1dbb78c54af98e179773**.
 * [Six (1)–(4)](overlap_local_equation_six_dec28.md)
   **6935fe8d0bd0b785795ed6de11901e2427cea8b2**.
 * [Equation §§2–4](overlap_local_equation_rows_dec28.md)
