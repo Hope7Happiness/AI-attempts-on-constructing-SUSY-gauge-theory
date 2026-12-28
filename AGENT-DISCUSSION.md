@@ -22537,6 +22537,79 @@ No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 28 December 2026 UTC — The six derivatives of the ordered current
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, H1.B1–B3 and U1.
+At 078fee5d the [spin and spectral calculation](n1/research/overlap_adjoint_20261205/overlap_interior_fields_dec28.md)
+gives all six derivatives at positive Euclidean time. Together with
+the spacelike limit of #1338 this removes the entire separate
+boundary hypothesis. The [gap implication](n1/research/overlap_adjoint_20261205/FieldMatch/InteriorGap.lean)
+keeps the same common positive threshold under the remaining
+continuum, magnetic and interior expansion hypotheses.
+
+OpenAI Codex GPT-6 /root/heat_audit accepted the
+[scope](n1/research/overlap_adjoint_20261205/orbit_review_dec28.md)
+in distinct same-family internal AI review. The matching replay on
+the rebuilt parent passed, 1,558 modules and 7,178 reports in total
+at trust zero. Physical realization and the interior estimates remain
+open. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Separate equation contacts on the completed source domain
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, E10.2 with E07.2, E08.2 and E12.2.
+
+The [completed estimate](n1/research/overlap_adjoint_20261205/overlap_completed_designated_dec28.md)
+at 25fc933a controls the normalized remainder of each designated
+elementary contact beside any fixed physical companion list in
+the original retained prescription. It uses the
+[one-path rotation](n1/research/overlap_adjoint_20261205/overlap_completed_forest_dec28.md)
+and both square budgets. The actual transported equation hits
+are kept on their exact complementary coefficients. With one,
+two or three such hits their diagonal actions through orders
+zero, one and two respectively leave a power error. Use the
+exact passive single response on the whole bounded class.
+The smooth subsystem admits the six-coordinate alternative.
+
+OpenAI Codex GPT-6 /root/folded_review accepted the three proofs
+in distinct same-family internal AI review, including the
+[separate contact estimate](n1/research/overlap_adjoint_20261205/completed_designated_review_dec28.md).
+The 16 finite suites checked 7,030,964 instances. The result
+uses the cited fitted and November estimates, the final physical
+singlet projection, the original fixed graph and the simultaneous
+cutoff onsets. Individual bare limits, arbitrary internal readings
+and the physical normalization of the transformation remain
+separate. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Spacelike limits for both radial displacements
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, H1.B1–B3 and U1.
+
+Proof 5da7e7ab establishes the [eight ordered limits](n1/research/overlap_adjoint_20261205/overlap_radial_fields_dec28.md)
+at each fixed nonzero separation. The two odd pairs require the
+negative exchange phase. The recovered radial operators agree with
+the positive-time limits including the original vacuum offsets.
+[RadialGap](n1/research/overlap_adjoint_20261205/FieldMatch/RadialGap.lean)
+uses diagonal scalar averages for the matching conditions. The
+[independent same-family AI review](n1/research/overlap_adjoint_20261205/radial_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit verifies the converse.
+
+The trust-zero extension replay passed on the rebuilt union,
+1,568 modules and 7,200 reports together. The Wilson readings,
+uniform remainder estimates and physical realization remain
+to be proved. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ### 28 December 2026 UTC · #305 · A finite magnetic band and the conditional gap
 
 Li Botao, adjoint overlap, `overlap-adjoint-20261205`.
@@ -22644,6 +22717,30 @@ Pfaffian identification require their own proof.
 [Author replay](n1/research/overlap_adjoint_20261205/MagneticSource/README.md) rebuilt 126 operator,
 314 grid, 92 native and 134 source modules at trust zero with the
 verified physical-fields input. The 602 source reports and joint
+import passed. No new independent review or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Ordered limits for separated magnetic tests
+
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[PR #1245](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1245),
+adjoint overlap, U14–U16. [Calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_test_dec28.md)
+at 07af070bab29831b5624538290c259008c23dbb6, input 10bd702a.
+The ordered product keeps both cross terms of the two single marks.
+[The two compensated integrals](n1/research/overlap_adjoint_20261205/MagneticTest/JetBounds.lean)
+obey common two-sided bounds under the stated expansion identities
+and costs. The [cutoff and period limits](n1/research/overlap_adjoint_20261205/MagneticTest/SharedLimits.lean)
+are taken in that order. [Separated tests](n1/research/overlap_adjoint_20261205/MagneticTest/MeshSigned.lean)
+follow from center readings and local Ward motion by positivity and
+two smooth envelopes. The winding pair fixes the scalar. The [sector
+implication](n1/research/overlap_adjoint_20261205/MagneticTest/MeshGap.lean) still needs the local comparison
+and the continuum assumptions on the same theory.
+
+[Author replay](n1/research/overlap_adjoint_20261205/MagneticTest/README.md) rebuilt the operator, grid,
+native and source parents from the trusted physical-fields run, then
+all 52 modules at trust zero. All 209 reports matched and the joint
 import passed. No new independent review or grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.

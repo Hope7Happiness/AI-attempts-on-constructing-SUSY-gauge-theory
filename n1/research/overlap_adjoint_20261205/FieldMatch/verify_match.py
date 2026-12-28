@@ -16,11 +16,11 @@ import runpy
 
 HERE = Path(__file__).resolve().parent
 DRIVER = "f7c51ed5d006546d5651757643c521323a9fd13a0a2150269aabda747dba4b82"
-SOURCES = "ab22d24643a2ed9cdbb95713a8848e8acfa93afa2ebaec78ad0dc54c703f5f00"
+SOURCES = "ba632df462a24f7ff6ac7a78fce1bdd54e7ee7aeb9e8a816615d4e3ccbb79ac6"
 INPUTS = "9ffe194a6945ec11639c35298f9eae103f8d6d7d9083fcb3dcb373d63b6069e0"
 AUDIT = "45fab8b1b1f62dea831e3387c660b10059b86a992b8bfa1b36474a04cbb44bcf"
-ENDPOINT = "TraceGap"
-GOAL = "XuGap.EnergyUnits.gap_of_trace_fields"
+ENDPOINT = "RadialGap"
+GOAL = "XuGap.EnergyUnits.gap_of_radial_products"
 
 
 def check(ok, why):
