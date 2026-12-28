@@ -25,8 +25,8 @@ variable {ξ : Momentum → V}
 
 structure Bilateral (A : AngleModes ρ G E) (O : WilsonTable E V)
     (P₀ : Separated I V) (L : I → ℝ → SpherePair V) (ξ : Momentum → V) (v : V) : Prop where
-  first : ∀ j, O.weak A P₀ L (ξ (euclidAxis j)) v
-  last : ∀ j, O.weak A P₀ L v (ξ (euclidAxis j))
+  first : ∀ j, O.weighted A P₀ L (ξ (euclidAxis j)) v
+  last : ∀ j, O.weighted A P₀ L v (ξ (euclidAxis j))
 
 def WilsonTable.front (ξ : Momentum → V) (v : V) :=
   O.term A (fun j => ξ (euclidAxis j)) (fun _ => v)

@@ -28,7 +28,7 @@ def WilsonTable.weak.scalar (e : O.weak A P₀ L s s) : TestExpansion P₀ (ρ.m
   c := O.c
   op _ j := O.op j (1,0) s s
   rem _ k := by
-    have h := e.tested k 1
+    have h := e.tested k 1 (Or.inl rfl)
     rw [A.constant] at h
     exact h
 
@@ -38,7 +38,7 @@ def WilsonTable.weak.insertion (e : O.weak A P₀ L s a) (f : O.weak A P₀ L a 
   c := O.c
   op _ := O.both s a (1,0)
   rem _ k := by
-    have h := e.sum f k 1
+    have h := e.sum f k 1 (Or.inl rfl)
     rw [A.constant] at h
     exact h
 
@@ -48,7 +48,7 @@ def WilsonTable.weak.wave (e : O.weak A P₀ L s a) (f : O.weak A P₀ L a s) :
   c := O.c
   op b := O.both s a (0,b)
   rem b k := by
-    have h := e.sum f k (A.val b)
+    have h := e.sum f k (A.val b) (Or.inr ⟨b,rfl⟩)
     rw [A.direction] at h
     exact h
 

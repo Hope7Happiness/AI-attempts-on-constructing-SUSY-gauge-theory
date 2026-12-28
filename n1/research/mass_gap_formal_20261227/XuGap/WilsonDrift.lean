@@ -32,7 +32,7 @@ def WilsonTable.term (v₀ v₁ : Fin 4 → V) (f : E) (r : Fin O.n) :=
 
 variable {A O}
 
-theorem WilsonTable.drift (e : ∀ j, O.weak A P₀ L (v₀ j) (v₁ j)) (k : I) (f : E) :
+theorem WilsonTable.drift (e : ∀ j, O.weighted A P₀ L (v₀ j) (v₁ j)) (k : I) (f : E) :
     ProbeSeries P₀ k (radialSeries O.c) (A.drift L v₀ v₁ f k) (O.term A v₀ v₁ f) := by
   have h (i : α) := ProbeSeries.total _ _ (fun j => (e j).entry k f i j)
   have g := ProbeSeries.total _ _ h
