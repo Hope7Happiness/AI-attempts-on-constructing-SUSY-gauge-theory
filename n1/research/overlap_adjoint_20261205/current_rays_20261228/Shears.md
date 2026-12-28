@@ -23,7 +23,7 @@ $$
 $$
 In particular the bound vanishes for even $b$ or even $s$. This is a restriction on where to look for an image defect. We do not assert that each allowed scalar occurs.
 
-For the ten-current calculation at $N=28$ the evaluated variations already span the whole 1597-dimensional first cohomology. Indeed at $h=2$ use (S2) and [Minimum](Minimum.md), and at $h=0$ every product in [the spanning set](Character.md) has a positive derivative of $S$. Replace just that factor by a derivative of a $J_i$ in (S1). The other factors are $S$ jets. The one-even-letter space is zero by [Ten plus one](TEN-ONE.md), and higher counts are excluded by cost. This conclusion concerns evaluated polynomial images. A physical use needs a separate comparison of these columns with the actual filtered differential.
+For the ten-current calculation at $N=28$ the evaluated variations already span the whole 1597-dimensional first cohomology. Indeed at $h=2$ use (S2) and [Minimum](Minimum.md), and at $h=0$ every product in [the spanning set](Character.md) has a positive derivative of $S$. Replace just that factor by a derivative of a $J_i$ in (S1). The other factors are $S$ jets. The one-even-letter space is zero by [Ten plus one](TEN-ONE.md), and higher counts are excluded by cost. This conclusion concerns evaluated polynomial images. [Incoming](Incoming.md) gives a separate physical rank argument which allows an arbitrary nonzero curl normalization.
 
 ## 1. A contraction that acts on the color complex
 

@@ -70,7 +70,7 @@ The proof in [Minimum](Minimum.md) uses the one-ray result and the general local
 
 ## Integrity and replay
 
-[The run list](runs.tsv) records the scripts, arguments and raw standard outputs of twenty-one successful single-CPU runs using Python 3.10.12. The dash in the argument field means an empty list. The files are identical to the respective executed source and output bytes. [The manifest](FILES.sha256) contains the SHA-256 digest of every other file in this directory. The local checks test the source pin, manifest, arithmetic summaries and agreement of independent outputs.
+[The run list](runs.tsv) records the scripts, arguments and raw standard outputs of twenty-one successful single-CPU runs using Python 3.10.12. The dash in the argument field means an empty list. The files are identical to the respective executed source and output bytes. [The manifest](FILES.sha256) contains the SHA-256 digest of every other file in this directory. The local checks test both source pins, manifest, arithmetic summaries and agreement of independent outputs.
 
     python3 -I -B -W error check.py
 

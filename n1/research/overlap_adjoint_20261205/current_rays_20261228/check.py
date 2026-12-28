@@ -21,18 +21,21 @@ def inputs():
     t = (HERE.parent/"reduced_differential_20261228"/"First.md").read_bytes()
     assert sha1(b"blob "+str(len(t)).encode()+b"\0"+t).hexdigest() == (
         "7e2782608c928f42c08c2967ecef9a8501b63f94")
+    u = (HERE.parent/"reduced_differential_20261228"/"Product.md").read_bytes()
+    assert sha1(b"blob "+str(len(u)).encode()+b"\0"+u).hexdigest() == (
+        "c149eb433c5be3426445a436f9a94a9a0183cce2")
     checked = set()
     for line in read("FILES.sha256"):
         digest, name = line.split("  ")
         assert Path(name).name == name and name not in checked
         assert sha256((HERE/name).read_bytes()).hexdigest() == digest, name
         checked.add(name)
-    assert len(checked) == 52
+    assert len(checked) == 53
     runs = [row.split("\t") for row in read("runs.tsv")[1:]]
     assert len(runs) == len({r[2] for r in runs}) == 21
     assert {p for p in checked if p.endswith(".txt")} == {r[2] for r in runs}
     assert {p for p in checked if p.endswith(".py")} == {r[0] for r in runs} | {"check.py"}
-    print(f"First pin, {len(checked)} file digests, {len(runs)} source/output assignments OK")
+    print(f"First and Product pins, {len(checked)} file digests, {len(runs)} source/output assignments OK")
     return runs
 
 
