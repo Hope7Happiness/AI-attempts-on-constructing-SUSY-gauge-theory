@@ -126,8 +126,12 @@ def rectangular(m, n):
         (mark.T, rhoc.T, eh.T, rho.T),
     ]:
         left = eh if trans is ep else ep.T
-        direct = trans@p@J@(v.T@right@p).T
-        split = trans@p@J@(v.T@first@p).T + trans@p@J@(v.T@left@second@trans@p).T
+        contractions = v.T@right@p
+        direct = trans@p@J.T@contractions.T
+        # In V x_1 x_2 the ordered sum is l_1 x_2 - l_2 x_1.
+        raw = np.outer(p[:, 1], contractions[:, 0]) - np.outer(p[:, 0], contractions[:, 1])
+        equal("ordered V x1 x2", direct, trans@raw)
+        split = trans@p@J.T@(v.T@first@p).T + trans@p@J.T@(v.T@left@second@trans@p).T
         equal("one plus three-slot comparison", split, direct)
 
 
