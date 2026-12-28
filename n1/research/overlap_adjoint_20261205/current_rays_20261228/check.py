@@ -30,7 +30,7 @@ def inputs():
         assert Path(name).name == name and name not in checked
         assert sha256((HERE/name).read_bytes()).hexdigest() == digest, name
         checked.add(name)
-    assert len(checked) == 62
+    assert len(checked) == 63
     runs = [row.split("\t") for row in read("runs.tsv")[1:]]
     assert len(runs) == len({r[2] for r in runs}) == 24
     assert {p for p in checked if p.endswith(".txt")} == {r[2] for r in runs}

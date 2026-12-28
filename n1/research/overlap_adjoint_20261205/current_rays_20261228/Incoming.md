@@ -31,7 +31,7 @@ $$
    \qquad |\alpha_l|\gtrsim M^{-4\epsilon},\qquad
    \gamma_l/\alpha_l\longrightarrow \rho=-u/v\ne0 .                  \tag{I3}
 $$
-The two constants $u,v$ use the two assigned shell matrices there. We leave their ratio unevaluated. In particular $T_l C^0=0$ eventually by $T_l^2=0$. In contrast First (3) gives $T_l/(-\zeta_l)\to\delta$, with $\alpha_l=o(\zeta_l)$ by Product. Ordinary rank comparison at this larger scale alone cannot see the columns of (I1).
+The two constants $u,v$ use the two assigned shell matrices there. This proof needs only a nonzero ratio. The [two-product test](Scale.md) subsequently determines it. In particular $T_l C^0=0$ eventually by $T_l^2=0$. In contrast First (3) gives $T_l/(-\zeta_l)\to\delta$, with $\alpha_l=o(\zeta_l)$ by Product. Ordinary rank comparison at this larger scale alone cannot see the columns of (I1).
 
 For each finite list $F$ with assigned $N,r$, construct a bounded reduced input $V_l(F)$ of the assigned weight and charge, through its assigned filtration bound. We claim
 $$

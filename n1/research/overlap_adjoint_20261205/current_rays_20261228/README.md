@@ -1,6 +1,8 @@
 # Ten currents and the first possible order for any number of currents
 
-**Physical consequence.** [Incoming boundaries](Incoming.md) proves vanishing on the single physical associated grade at $N=28,r=10$ in every opposite spin, under the field comparison assumptions below. The 1597 classes for the first differential supply the exact number of additional independent incoming boundaries. The proof compares two scales of a single differential and leaves the relative normalization of the curl and current columns free.
+**Relative normalization.** [Two adjacent ranks](Scale.md) force $\gamma_l/\alpha_l\to 2$ in the physical comparison and give scalar vanishing on the single grade $N=8,r=1$. They also bound how many relations between products can acquire independent variations.
+
+**Physical consequence.** [Incoming boundaries](Incoming.md) proves vanishing on the single physical associated grade at $N=28,r=10$ in every opposite spin, under the field comparison assumptions below. The 1597 classes for the first differential supply the exact number of additional independent incoming boundaries. The proof compares two scales of a single differential and works for every nonzero relative normalization of the curl and current columns.
 
 **All lengths.** At the first possible derivative order, common-color restriction is an isomorphism. With $r\ge 1$ odd letters and $h$ even letters, write $r=(d-1)(d+2)/2+s$, $1\le s\le d+1$. The complete answer is $\Lambda^s\operatorname{Sym}^d\mathbb C^2$ when $r+h$ is even and zero otherwise. This includes the version with separately labeled even letters. [Minimum](Minimum.md) proves the upper bound and [Pencil](Pencil.md) gives explicit products of three bilinears. Its formula (P4) counts exactly how many directions are needed in a specified sampling scheme.
 
