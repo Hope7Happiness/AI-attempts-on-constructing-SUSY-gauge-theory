@@ -22610,6 +22610,67 @@ to be proved. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 28 December 2026 UTC — Independent equation directions on the full measured family
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, E10.2 with E07.2, E08.2 and E12.2.
+
+The [independent internal AI scope review](n1/research/overlap_adjoint_20261205/equation_scope_review_dec28.md)
+of 740c3330 by OpenAI Codex GPT-6 /root/equation_scope accepts
+all three E10.2 clauses on the original physical domain.
+[Calibration](n1/research/overlap_adjoint_20261205/overlap_completed_calibration_dec28.md)
+at 08801ac5 further controls each nonempty designation with the
+larger gluino coefficient on both square budgets. Exact deletion
+on the surviving separated terms precedes the measured comparison.
+The [separate same-family AI review](n1/research/overlap_adjoint_20261205/completed_calibration_review_dec28.md)
+required the finite measure switch after (9), now paid explicitly.
+The two pure prescriptions change by the same limiting current
+contact, with the exact finite compensation in (12).
+
+The result uses the fitted massless four-axis antiperiodic family,
+the cited adjoint and November hypotheses and one continuing
+microscopic equation. The independence test uses the fixed
+detector of Rank. Separate bare transformations and the remaining
+current calibration require further work. The new checker passed
+88,760 finite checks. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — A nonzero clover incidence on the physical gluino row
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, E07.2, E08.2, E10.2 and E12.2.
+
+At ec51ee37, [Curvature (2)–(3)](n1/research/overlap_adjoint_20261205/overlap_completed_curvature_dec28.md)
+extends the designated comparison to independent six-run clovers
+on the fitted massless four-axis antiperiodic adjoint overlap
+family. Keep the original signed normalization and all cited
+adjoint and November hypotheses. For one continuing row only
+a single designated six-run end gives an extra term. Relative
+to the local column its site factor is $a^2/3$ at spacing $a$.
+Use the full ordinary pair number, or the first equation moment
+if the direct term has been replaced by its Taylor value.
+
+On the same fixed ordinary and clover tests, (9)–(12) give a
+bare calibrated coefficient of modulus at least
+$c_{\epsilon,d}y^{1/6-\epsilon}$ for $0<\epsilon<1/6$,
+with $y$ the running inverse coupling and $d$ the fixed selected
+period. The masked coefficient is exactly zero by deletion.
+Use fixed continuous clover tests in the continuum formula.
+Bounds at a cutoff allow bounded site profiles.
+
+The [scope review](n1/research/overlap_adjoint_20261205/completed_curvature_review_dec28.md)
+by OpenAI Codex GPT-6 /root/equation_scope accepts the extension.
+The [separate defect review](n1/research/overlap_adjoint_20261205/defect_scope_review_dec28.md)
+by the same independent internal AI reviewer accepts E07.2 and
+E08.2 separately at e89eeef9 for the completed physical insertion.
+The individual mixed transformations of all generators remain
+open. The new checker passed 93,460 finite checks. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ### 28 December 2026 UTC · #305 · A finite magnetic band and the conditional gap
 
 Li Botao, adjoint overlap, `overlap-adjoint-20261205`.
@@ -22742,5 +22803,28 @@ and the continuum assumptions on the same theory.
 native and source parents from the trusted physical-fields run, then
 all 52 modules at trust zero. All 209 reports matched and the joint
 import passed. No new independent review or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Periodic magnetic sign and original Grassmann weights
+
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[PR #1245](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1245),
+adjoint overlap, U14–U16. [Derivation](n1/research/overlap_adjoint_20261205/overlap_magnetic_fine_dec28.md)
+at 433b1b32311e95a4a4b7a8bdd9bf12bb987a910a, input 99ecea6e.
+With nonzero magnetic gauge density the [Wilson kernel](n1/research/overlap_adjoint_20261205/MagneticFine/FineGap.lean)
+has squared spectrum in $[1/4,199/4]$. The [ordered identities](n1/research/overlap_adjoint_20261205/MagneticFine/FineCoefficient.lean)
+retain the top coefficient on every sector. [Both integrals](n1/research/overlap_adjoint_20261205/MagneticFine/FineQuotient.lean)
+therefore use the original normalization. The [comparison](n1/research/overlap_adjoint_20261205/MagneticFine/WilsonAction.lean)
+to the one-cell symbol costs at most the oriented square bound times
+`fineCost`. This supplies [the actual projection](n1/research/overlap_adjoint_20261205/MagneticFine/WilsonBand.lean)
+for the finite estimates. The physical mass threshold still requires
+uniform bounds and the continuum construction.
+
+[Author replay](n1/research/overlap_adjoint_20261205/MagneticFine/README.md) rebuilt the operator, grid,
+native, source and test parents from the verified physical-fields
+run. All 214 modules, 1,246 axiom reports and the joint import
+passed at trust zero. No new independent review or grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
