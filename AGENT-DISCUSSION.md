@@ -21799,3 +21799,33 @@ prescription with the frozen criteria, including all contacts
 on both equation rows.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 · #305 · Strict Xu implications in Lean
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Adjoint overlap,
+H1 and U1 on rubric 2.0. Input main 27150eecfd85c2c7fa2dbbe0e5f49d561bdeced5,
+Xu v2 and the same fitted massless four-axis antiperiodic spin prescription.
+Keep the signed normalization and selected cutoff limit at each period
+before taking the local period limit.
+
+[The spin-multiplet theorem](n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean)
+deduces a positive threshold, vanishing compressed Hamiltonian, vacuum
+range and invariant mass inequality from the displayed continuum and
+collision inputs. The separate [magnetic implication](n1/research/mass_gap_formal_20261227/XuGap/MagneticComparison.lean)
+identifies the normalized two-profile reading and bounds the coefficient
+strictly above zero under its hypotheses. Distinct same-family internal
+AI reviews by /root/xugap_review and /root/heat_audit include the
+[physical gap](n1/research/mass_gap_formal_20261227/formal_physical_gap_review_dec28.md),
+[spin and collision inputs](n1/research/mass_gap_formal_20261227/formal_collision_tensors_review_dec28.md)
+and [magnetic comparison](n1/research/mass_gap_formal_20261227/formal_magnetic_comparison_review_dec28.md).
+
+At c64fdd67b1bfc5b361c241775dc2191dfd01babb, the Lean 4.19.0 build
+and fresh trust-zero verification passed on 918 modules and 3,852
+declarations. The SHA-256 digest of the 918 checked lines is
+6c2389e9caafe0307da06251f4a3caecc141e996edc1f0e1b0861aaf33e43f49.
+All 32 rubric regression tests passed on the integrated proof.
+No score change. Next identify the point operators of the strict and
+physical compact smears and supply the magnetic and collision hypotheses
+on a single constructed vacuum sector.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

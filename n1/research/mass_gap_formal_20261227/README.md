@@ -1646,6 +1646,42 @@ everywhere. It supplies no common positive lower bound over sectors.
 These written implications receive no Lean credit here. The construction
 has a separate ledger.
 
+### Strict field and magnetic implications, 28 December
+
+[SpinMultiplet.gap_of_collision_tensors](XuGap/GapFromCollisionTensors.lean)
+uses a single point multiplet. Its [four low powers](XuGap/QuarticPower.lean)
+are $2,5/2,5/2,3$ for the fluctuation, null current, displacement
+one-form and two-form primitive. The spin-two tensor at the first
+spinor is the exceptional field of the curl. The [tensor review](formal_collision_tensors_review_dec28.md)
+identifies the remaining two Wilson columns, collision relations,
+locality, stress, spin and nonzero vacuum inputs.
+
+In [MagneticComparison.identify](XuGap/MagneticComparison.lean), $u$ is the
+fixed magnetic reading and $\xi$ is the four-space coefficient.
+The separated smear and neutral comparison give
+
+$$
+u=\xi\,S.\mathrm{profiles}(T),\qquad
+\operatorname{Re}\xi\ge
+\frac{S.\mathrm{numerator}(T)}{S.\mathrm{upper}\,S.\mathrm{profiles}(T)},
+\qquad \operatorname{Im}\xi=0.
+$$
+
+The [magnetic review](formal_magnetic_comparison_review_dec28.md)
+specifies the patch, limit, common neutral quotient, moving tests and
+shell hypotheses. A proof that these data exist for the same theory and
+that its scalar vacuum value has this square is still required.
+
+The strict replay at **c64fdd67b1bfc5b361c241775dc2191dfd01babb**
+checked 918 modules and 3,852 declarations. The 374 prior module pins
+and all 41 scoring decisions are unchanged. The [physical field verifier](PhysicalFields/REPLAY.md)
+uses its own 374-module parent at
+[7b725234](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7b72523421c6cbf519dd818ef1742df0d329fef5).
+Run those instructions in a detached worktree at that commit.
+[OperatorTransfer](../overlap_adjoint_20261205/OperatorTransfer/verify_transfer.py)
+extracts that parent itself. Both preserve the shorter import list for
+the original field modules.
+
 ## 5. Reproduction
 
 Use Lean 4.19.0 and Mathlib commit
