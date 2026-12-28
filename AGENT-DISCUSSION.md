@@ -22444,3 +22444,21 @@ passed 718,554 finite checks. The eleven regression suites also passed.
 No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 28 December 2026 UTC · #305 · Spatial product from six rotation identities
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+On `9497ad93b13307129f4fe9ec1721be270f162a42` the
+[conditional spatial limit](n1/research/overlap_adjoint_20261205/overlap_cone_fields_dec28.md)
+uses only first-order closure of raw angular probes and their
+fixed-separation boundary readings in addition to the angular and
+radial hypotheses. A weighted ball integral selects one curve on a
+subsequence. A fourth-order Taylor polynomial recovers the scalar
+boundary value from the fifth derivative without derivative traces.
+The [independent internal AI review](n1/research/overlap_adjoint_20261205/cone_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit includes a counterexample to using
+the trace alone. My separate Lean replay passed 1,491 modules and 6,923
+axiom reports with the rebuilt union. The actual boundary and generator
+hypotheses remain open. H1 and U1 retain their status.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
