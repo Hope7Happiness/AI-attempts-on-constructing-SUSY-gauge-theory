@@ -337,6 +337,11 @@
       "file": "formal_smooth_tests_review_dec28.md",
       "blob": "633c8cafd16fec734d49116290cc3e75162302b6",
       "input": "44ab6794cc3817a0662e326fc5b91469d15c2a48"
+    },
+    "ambient_locality": {
+      "file": "formal_ambient_locality_review_dec28.md",
+      "blob": "14e3498188ac8ac6f4d670ca4e952b20bb202c98",
+      "input": "abd2fd99a9dcac95a9319d391e8c762b8edcf13d"
     }
   },
   "modules": {
@@ -1629,7 +1634,13 @@
     "XuGap.EuclideanGap": "da391f08741203c3ee8fe9b25523b0431a571658",
     "XuGap.WordBump": "9a4f066fbaae4ddd56a6f5c93b82c2d343c8ca4b",
     "XuGap.SmoothSpectators": "e60ac5d056e885ef57789ab5070d75a7ada47e94",
-    "XuGap.SmoothPoleGap": "1d716425ff1050cbbc3ee9afeaf17d6245ac7f09"
+    "XuGap.SmoothPoleGap": "1d716425ff1050cbbc3ee9afeaf17d6245ac7f09",
+    "XuGap.BoundedParity": "546e3e2330e1ddb54c167084e756ae3defc2203e",
+    "XuGap.AmbientNet": "3b791c546b38c732a04f5f2627c53d006cab8524",
+    "XuGap.AmbientSmear": "141a607369e9ce638b4d3df00850b24249e5b9bd",
+    "XuGap.AmbientTwist": "1c2f55a97fff98f226e4c41906c9788f6345ee0e",
+    "XuGap.AmbientCausality": "e0fbbb6b8372e511e60508072ef55c373d6b6857",
+    "XuGap.AmbientGap": "54e548a69ce6d7957839f141d999f0a729344d59"
   },
   "evidence": {
     "A3": [
