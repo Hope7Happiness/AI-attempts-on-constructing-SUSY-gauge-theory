@@ -89,7 +89,7 @@ theorem trace_probe (g : Generators m) (Ψ : PointFamily m Λ) (q : Charges g Ψ
   have pair := trace_site (Ψ := Ψ) (q := q) (x := x) (M := M) (cut := cut)
     (D := D₀) (fp := fp) (K := K) (X := X p.spinor p.w) (Y₁ := Y₁ p.spinor p.w)
     (T := T₀) (W := W) (J := J) M₀ eq scalar k hn T loc p hx
-      (fun W => heat_pair_error fields W eq split loc cyclic p.spatial p.unit hx par.1 par.2.1) data
+      (fun W => short_error fields W eq split loc cyclic p.spatial p.unit hx par.1 par.2.1) data
   have powers := site_data (P := Ψ) (p := p) (v := v) (ℓ := fields.probes φ one v p.spinor p.w)
     M₀ q eq split tensor charge cap scalar k hn (fields.scalar_even invar) rfl spin invar actual
   refine ⟨pair.1,?_⟩

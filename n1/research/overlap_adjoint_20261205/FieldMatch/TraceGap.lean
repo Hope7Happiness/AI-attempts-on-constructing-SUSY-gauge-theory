@@ -5,8 +5,9 @@ import TraceProbe
 
 Only after obtaining the two finite probe lists do we need one system
 of angular and radial primitives for their union. The reflected
-comparison and the angular trace can be chosen separately at each probe. In particular there
-is no uniform constant over all possible finite sphere covers.
+comparison and the angular trace can be chosen separately at each probe.
+The reflected case derives growth for the actual subtraction. No uniform
+constant over all possible finite sphere covers is required.
 -/
 noncomputable section
 open Filter Topology MeasureTheory Asymptotics Set
