@@ -75,8 +75,8 @@ def plan(out):
     lib = json.loads((ROOT / "evidence.json").read_bytes())["modules"]
     low = files(LOW / "ProofSources.sha256", LOW, 98)
     require(sha(HERE / "Sources.sha256") ==
-            "0790b5a47d9a48548c5565dc6b2dd280e137e3d6f4dda726f2ed519d3e8eb01d", "extension pins")
-    new = files(HERE / "Sources.sha256", HERE / "LocalBounds", 216)
+            "8672be7919dbbff21c650358c883859bf7254ad5724034e6bece8f34954afa41", "extension pins")
+    new = files(HERE / "Sources.sha256", HERE / "LocalBounds", 304)
     require(not (lib.keys() & (low.keys() | new.keys()) or low.keys() & new.keys()), "module collision")
     require({"XuGap." + f.stem for f in (ROOT / "XuGap").glob("*.lean")} ==
             {k for k in lib if k.startswith("XuGap.")}, "basis module set")
@@ -133,7 +133,8 @@ def plan(out):
         require(len(names)==len(set(names)) and not set(names) & all_names, f"name collision in {k}")
         all_names.update(names)
         units[k] = (src, base, code, deps, sorted(names))
-    require({"XuGap.Compose.gap_from_weights", "XuGap.Compose.gap_from_tensors"} <= all_names,
+    require({"XuGap.Compose.gap_from_weights", "XuGap.Compose.gap_from_tensors",
+             "XuGap.Compose.gap_from_angular_samples"} <= all_names,
             "missing entry point")
     closure = {"AllPhysicalFields"}
     todo = list(closure)
