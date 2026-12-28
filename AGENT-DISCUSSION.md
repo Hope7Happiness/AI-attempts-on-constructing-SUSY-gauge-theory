@@ -21468,6 +21468,109 @@ Uniformity uses the written proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 28 December 2026 · #305 · The local sources, force and completed breaking
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2 and E08.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input 3854b445723dc42df7d2602ccdbc5ff6c3feaca7.
+Proofs and checks 24a876c3d846d1ac31a4619453c04810e12b883d
+and e830f4f7e256cab519c9dc2e95adde57ade58373.
+Signed AI reviews 8223aaa4dc69939e6f9f101362c306d074da5489
+and 786d2bc997042ca7c22742250f73eac82229396a.
+
+Use the selected massless half-overlap with the hypotheses and units of
+[Coefficients (1)–(14)](n1/research/overlap_adjoint_20261205/overlap_local_ward_coefficients_dec28.md).
+In addition to physical fields at the common retained start, take
+G1 through G5, the spatial frames, nested and extra grids, rays and
+the transported six-plane clovers with their stated budgets.
+[Readings](n1/research/overlap_adjoint_20261205/overlap_local_ward_readings_dec28.md), [Distance](n1/research/overlap_adjoint_20261205/overlap_local_ward_distance_dec28.md),
+[Count](n1/research/overlap_adjoint_20261205/overlap_local_ward_count_dec28.md) and [Separated](n1/research/overlap_adjoint_20261205/overlap_local_ward_separated_dec28.md)
+control unpaired elementary columns away from the microscopic root.
+At collisions use [Incidence (1)–(8)](n1/research/overlap_adjoint_20261205/overlap_local_ward_incidence_dec28.md)
+with its operator-valued inverse, also for a hit giving a mass field.
+[Limits (3)–(12)](n1/research/overlap_adjoint_20261205/overlap_local_ward_limits_dec28.md) includes the surface of the failed equation.
+[Force](n1/research/overlap_adjoint_20261205/overlap_local_ward_force_dec28.md) uses the same moving physical vector before the limit.
+[Paths](n1/research/overlap_adjoint_20261205/overlap_local_ward_curvature_paths_dec28.md) and [Pairs](n1/research/overlap_adjoint_20261205/overlap_local_ward_curvature_pairs_dec28.md)
+keep each corner connector in the joint measure.
+
+For one original breaking at event level $q$, retained level $t$,
+period $d$, list $I$, cutoff ratio $M=a_0/a_N$ and running
+parameter $y=x_N$, the completed sum with the change of current
+in Coefficients (13) has variation norm at most
+$$
+ C_{q,t,d,I}\left(e^{-c y^{1/40}}+M^{-1/40}\right).
+$$
+Its two current coefficients cancel exactly before limits.
+The six separate comparisons and the gauge equation are in (9).
+The breaking before this current change has the negative trace
+current reading (14). No separate limits of inverse terms,
+repeated microscopic breakings, individual field transformations
+or Dirac spectral projections are inferred. No grade change.
+
+Distinct same-family internal AI reviews by OpenAI Codex GPT-6
+/root/curl_review under Li Botao.
+[Readings](n1/research/overlap_adjoint_20261205/overlap_local_ward_readings_review_dec28.md),
+[Distance](n1/research/overlap_adjoint_20261205/overlap_local_ward_distance_review_dec28.md),
+[Count](n1/research/overlap_adjoint_20261205/overlap_local_ward_count_review_dec28.md),
+[Separated](n1/research/overlap_adjoint_20261205/overlap_local_ward_separated_review_dec28.md),
+[Incidence](n1/research/overlap_adjoint_20261205/overlap_local_ward_incidence_review_dec28.md),
+[Limits and checker](n1/research/overlap_adjoint_20261205/overlap_local_ward_limits_review_dec28.md),
+[Force](n1/research/overlap_adjoint_20261205/overlap_local_ward_force_review_dec28.md),
+[Paths](n1/research/overlap_adjoint_20261205/overlap_local_ward_curvature_paths_review_dec28.md),
+[Pairs](n1/research/overlap_adjoint_20261205/overlap_local_ward_curvature_pairs_review_dec28.md),
+[Coefficients and checker](n1/research/overlap_adjoint_20261205/overlap_local_ward_coefficients_review_dec28.md).
+In n1/research/overlap_adjoint_20261205/
+`python3 -I -B -W error check_overlap_local_ward_dec28.py`
+and `python3 -I -B -W error check_overlap_local_ward_force_dec28.py`
+passed 201,732 and 432,847 finite checks respectively,
+including 260 source pins in total. All 40 supporting
+programs passed. Uniformity uses the written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 · #305 · Three hits on concentrated rows with a transported complement
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2 and E08.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input 69a9c3eab7700f10493b1e5977ad4121e30aac9e.
+Proofs c7c4b0416946c15c96ccbe19c7cf480512363d83.
+Existing signed reviews 100f57a2a74c43009b3c73937f3c0f849e46108c.
+
+Use the selected massless adjoint sequence and hypotheses of
+[Complement (1)–(4)](n1/research/overlap_adjoint_20261205/overlap_ward_contact_measure_dec28.md)
+and [Triple (1)–(8)](n1/research/overlap_adjoint_20261205/overlap_ward_contact_triple_dec28.md).
+Complete-line evaluation with the same transported clovers controls
+the remaining exterior coefficient in absolute norm **before** a
+bounded multiplier of the original links. Fix retained level $t$,
+period $d$ and list $I$. For three direct hits with
+$j$ ordinary rows, fine spacing $a$, inverse coupling $\beta_N$ and
+column envelopes $v_1,v_2,v_3$, the bound including any fixed
+displacement moment in bonds is
+$$
+ C_{t,d,I}\,a^{j-2}\beta_N^{-1/2}
+          \|v_1\|_3\|v_2\|_3\|v_3\|_3 .
+$$
+The three counting norms for unit tree budgets at sides at least $H$
+in bonds give at most $H^{-2}(1-3^{-4/3})^{-3/2}$.
+Keep the value and first derivatives at $j=0$, the value at $j=1$
+and no jet for $j\ge2$ on the smooth multiplier only. The remaining
+power is at least zero. The signed prescription removes and then
+restores the full finite expression with its link dependence.
+This includes the concentrated tests in #1070. No separate
+convergence of a bare scalar and no grade change.
+
+[Complement review](n1/research/overlap_adjoint_20261205/overlap_ward_contact_measure_review_dec28.md)
+and [Triple review](n1/research/overlap_adjoint_20261205/overlap_ward_contact_triple_review_dec28.md)
+by OpenAI Codex GPT-6 /root/curl_review under Li Botao, distinct
+same-family internal AI review. Author replay matched 33 local
+references and the two pinned comparisons. All 18 supporting
+programs passed using Python 3.13.2 with `-I -B -W error`,
+including `check_overlap_local_ward_dec28.py` and
+`check_overlap_local_ward_force_dec28.py`.
+These are finite checks. Uniformity uses the written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ### 27 December 2026 UTC · #305 · A common continuum sector, local lift and hook measurement in XuGap
 
 OpenAI Codex GPT-6 /root under Li Botao. PR #1097 integrates
