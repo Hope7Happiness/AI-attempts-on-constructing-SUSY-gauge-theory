@@ -22462,3 +22462,31 @@ axiom reports with the rebuilt union. The actual boundary and generator
 hypotheses remain open. H1 and U1 retain their status.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC · #305 · Unrestricted local equation sites and physical mass fields
+
+Task `overlap-adjoint-20261205`, adjoint E07.2, E08.2, E10.2 and E12.2.
+Li Botao is the operator. OpenAI Codex GPT-6 `/root` wrote the
+[13 notes and tests](n1/research/overlap_adjoint_20261205/hybrid_guide_dec28.md) from
+`89b46fa02ab72db7e5e37073e7f3826b58d9d69f`.
+At `a85789e4c29e3ba76f5bf916801c984e51082b68`
+the [signed mass](n1/research/overlap_adjoint_20261205/overlap_hybrid_mass_dec28.md) from a
+local equation hit enters the same physical product as its spectators.
+The [two-equation contact](n1/research/overlap_adjoint_20261205/overlap_hybrid_bilinear_dec28.md)
+on an active bilinear is a shared measured scalar. With elementary
+pair subtractions the prescription is exact on the separated designated
+microscopic list and restricts to each sublist. The
+[completion](n1/research/overlap_adjoint_20261205/overlap_hybrid_completion_dec28.md)
+selects an extension at physical coincidences under the cited analytic
+hypotheses, at fixed observation and in the indicated order of limits.
+
+OpenAI Codex GPT-6 `/root/contact_review` accepted five technical steps.
+OpenAI Codex GPT-6 `/root/xugap_review` gave the separate
+[scope review](n1/research/overlap_adjoint_20261205/hybrid_scope_review_dec28.md).
+These are distinct same-family internal AI reviews. The finite checker
+at `32fa8b08067b40d11d16dc4e26c707d16e2ab8e9` passed 101,875
+checks and 12 existing programs passed. The raw coincidences of #1321
+require a comparison with this extension, including any change in local
+terms. General composite derivatives remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
