@@ -302,6 +302,11 @@
       "file": "formal_polynomial_modes_review_dec28.md",
       "blob": "1be38ba163ad7f6d49fdee5a505a9c270eb77414",
       "input": "bb032ef61663c7750846cff62c00527af5b264eb"
+    },
+    "finite_separation": {
+      "file": "formal_finite_separation_review_dec28.md",
+      "blob": "7647f6cd00f0093659d4a572349ba05f9bb3d675",
+      "input": "3d3302507e7b89a98b104ffb2625355cdc4d8532"
     }
   },
   "modules": {
@@ -1493,7 +1498,29 @@
     "XuGap.HarmonicGenerators": "881959cc4b011c30c85754083b0cdd055c7dae66",
     "XuGap.PolynomialPath": "365c864904cd81fea86c5b020430807a870b9049",
     "XuGap.PolynomialOrbitLift": "f6c7b41ce96cd038bbf38c497f141a58bac27e98",
-    "XuGap.PolynomialGap": "520e829a0092dbcc67ea98e51be46098d4947bf5"
+    "XuGap.PolynomialGap": "520e829a0092dbcc67ea98e51be46098d4947bf5",
+    "XuGap.AngularDrift": "e50ed6ec69ed6c8716d88e144a1f55369a2b1488",
+    "XuGap.FlowVelocity": "e1b0735a6fa82a0a0f75ccbdf4cff8dc96b1ed15",
+    "XuGap.OrbitMoment": "1a2f9190e9f3b8a2333c9a0f90810bb16d625b3f",
+    "XuGap.ProbeBracket": "eb61789ed29cb1543fec89c71a4c57c3069fab85",
+    "XuGap.ProbeSum": "f8d5ef48ecca1e912f1a9fa984f31e85d6c71e83",
+    "XuGap.TensorSlots": "f40a6721159c54d27d19de9f1ca95804824a367f",
+    "XuGap.EuclideanSites": "b237d5bef54e1a4218e6c9ae53e25d49c63e1b0c",
+    "XuGap.ProbeTranslation": "e14d61effc46f5d1a18f4a57a83ce4f470213337",
+    "XuGap.SlotCovariance": "58d949335d38557f5b5639430061a3daec95e089",
+    "XuGap.SlotTable": "40ae97c489b8bd5350e9f02980494013c8278f94",
+    "XuGap.FourProbes": "28feee7c68438cba44402c775c41cd1ad9499ac8",
+    "XuGap.SeparatedRadius": "1b64f0b177ff4f0b84f5aec88af4b3b1a9367da7",
+    "XuGap.SeparatedVelocity": "f8208c10694500aec54e3a6858e263633ac6ce55",
+    "XuGap.TensorReadout": "0af7f556ca21a721b32374971f66e9f3b00706e2",
+    "XuGap.SiteData": "ee1dc4bc5361aef49a40c57bff52401ea68b659c",
+    "XuGap.SlotAction": "eed1ac1ec3168ea18bcc3286d0823026a0fb84ee",
+    "XuGap.FiniteSlotGap": "2e9ccc302c6b93115e940c0a32dac72d20d864f6",
+    "XuGap.SiteMotion": "811ecb1d95b8a41a7c2f7c63cbc547e1545d6d42",
+    "XuGap.SiteSum": "acea6e113dbac7e8ed4fd1f98a296b4b3be4aae4",
+    "XuGap.SiteWard": "3f0cff754102499279dbe7badccb87a2e6c80830",
+    "XuGap.SeparatedTests": "822403579ad1cce4a8e4a6730eafee46456eb3b7",
+    "XuGap.SeparatedGap": "9146d0c1c9ad66480357ba0b9d6b11bc90bca041"
   },
   "evidence": {
     "A3": [

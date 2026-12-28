@@ -60,3 +60,4 @@ import XuGap.NormalizedStressGap
 import XuGap.LocalFieldsGap
 import XuGap.SpectatorGap
 import XuGap.PolynomialGap
+import XuGap.SeparatedGap
