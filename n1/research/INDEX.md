@@ -61,6 +61,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_magnetic_four_dimensional_20261228`](mass_gap_magnetic_four_dimensional_20261228) | 38 | Actual smooth four-dimensional magnetic reference Dirac floor |  |
 | [`n1/research/mass_gap_magnetic_landau_20261228`](mass_gap_magnetic_landau_20261228) | 9 | Smooth magnetic Landau Fourier-mode kernel in Lean |  |
 | [`n1/research/mass_gap_magnetic_native_20261228`](mass_gap_magnetic_native_20261228) | 7 | Native magnetic low-mode comparison and finite exterior algebra in Lean |  |
+| [`n1/research/mass_gap_magnetic_neutral_full_20261228`](mass_gap_magnetic_neutral_full_20261228) | 11 | Actual neutral four-dimensional reference floor and native charged sample rank |  |
 | [`n1/research/mass_gap_magnetic_reference_20261228`](mass_gap_magnetic_reference_20261228) | 6 | Magnetic reference spin and rectangular Schur algebra in Lean |  |
 | [`n1/research/mass_gap_magnetic_smooth_grid_20261228`](mass_gap_magnetic_smooth_grid_20261228) | 15 | Magnetic smooth ground frame and normalized native sampling grid |  |
 | [`n1/research/mass_gap_magnetic_theta_20261228`](mass_gap_magnetic_theta_20261228) | 8 | Magnetic theta reconstruction and two-axis relative gap in Lean |  |
