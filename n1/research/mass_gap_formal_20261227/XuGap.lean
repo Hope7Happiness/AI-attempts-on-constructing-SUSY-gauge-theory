@@ -42,3 +42,4 @@ import XuGap.PhysicalStress
 import XuGap.StressContraction
 import XuGap.NormalizedStressGap
 import XuGap.LocalFieldsGap
+import XuGap.SpectatorGap

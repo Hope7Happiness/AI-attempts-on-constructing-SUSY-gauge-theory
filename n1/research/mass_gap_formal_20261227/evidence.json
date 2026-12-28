@@ -257,6 +257,11 @@
       "file": "formal_named_gap_review_dec28.md",
       "blob": "233e70a5813bc7736a864a3d49f38a76cf96b9af",
       "input": "048107d7803dcc88df6a291e4ddd53c5316ffab2"
+    },
+    "cap": {
+      "file": "formal_cap_review_dec28.md",
+      "blob": "ee6f53cedba134843899ef1e851300ea6f0416fd",
+      "input": "bbff337a02b5854c29f0ec92b15225cc1f84b84b"
     }
   },
   "modules": {
@@ -1167,7 +1172,20 @@
     "XuGap.BoundedLocality": "b598a045938e39920f15d8558972be1458e04420",
     "XuGap.FixedSector": "102c8d25d42c587c2327c706ae7bf0d7e674cd63",
     "XuGap.NamedGap": "e95ceb587986abd7ba604f909429f6739a6a8f6f",
-    "XuGap.LocalFieldsGap": "9568a81dde9c637edfb98c870da992a74a782cd3"
+    "XuGap.LocalFieldsGap": "9568a81dde9c637edfb98c870da992a74a782cd3",
+    "XuGap.CompactLifts": "70144e9f1a3185f2cbc0e8f2946e47501afd1216",
+    "XuGap.LocalChoice": "6fbc260a63b9ba1ad65f6c3386171d251487debc",
+    "XuGap.MeasurablePatch": "9686af62e17870f0292aa34a1060b3af6b27191d",
+    "XuGap.PositivePatch": "54b533c52d34b48caefe1400e55632224fe575d9",
+    "XuGap.ProperTurn": "0fb5c53c7fab94d90e724132f09179750a10f661",
+    "XuGap.RotationDomain": "43f35218dba31723730d0ea6f6b15986d4a8a3f8",
+    "XuGap.WardSpectators": "d4196ce571164cc9c4be15ec3f085d3c77807faf",
+    "XuGap.ActionContinuity": "4277771e87c36abf38fc806efdb5bd37c97566f9",
+    "XuGap.RotationPatch": "ad9df4a2f7da1517c665665187794b1044fc12a2",
+    "XuGap.MomentumContinuity": "f78663fa2f20efd6992513e5e42bc5db369dfe9c",
+    "XuGap.LocalRotations": "5303db673e3be80cfa08e22a32c89be5503a4ca6",
+    "XuGap.SpinCap": "f1b9c899c422b871e5122b66ef7e0f85c2546ca1",
+    "XuGap.SpectatorGap": "c37d961a2dda45c2572ab0293337cb4ad48266fc"
   },
   "evidence": {
     "A3": [
