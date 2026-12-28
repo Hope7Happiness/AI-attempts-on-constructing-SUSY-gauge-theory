@@ -5,6 +5,16 @@
     "prints": 5,
     "sha256": "fc361dae247bb8a5a57d47c20cc0c9001aff32b733d0059ee4955c970315911f"
   },
+  "D4Bridge.AxialScalarGap": {
+    "imports": [
+      "D4Bridge.CharacterGap",
+      "D4Bridge.LineTensor",
+      "D4Bridge.ScalarMotion"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/AxialScalarGap.lean",
+    "prints": 1,
+    "sha256": "6528dc0eca6f6c01616717753f72d36054035c30bdb63549473870ca4dceb862"
+  },
   "D4Bridge.AxialThree": {
     "imports": [
       "D4Bridge.NativeProjection"
@@ -1689,6 +1699,24 @@
     "prints": 2,
     "sha256": "126b456830e2f752b48c99e90131644e35157164e9431aca80299815f3a6b3b5"
   },
+  "D4Bridge.ScalarColumn": {
+    "imports": [
+      "XuGap.PhysicalQuartic",
+      "XuGap.PointPolar"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ScalarColumn.lean",
+    "prints": 2,
+    "sha256": "16b90b8fab83e812940ed32bd2dee071fe786ebdfaa34438f1df394a39a458bc"
+  },
+  "D4Bridge.ScalarMotion": {
+    "imports": [
+      "D4Bridge.ScalarColumn",
+      "D4Bridge.StationaryZero"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ScalarMotion.lean",
+    "prints": 2,
+    "sha256": "a60316663329ef67697b6f0c9a94644706fd6e36812335669ffbf61fc2a765ab"
+  },
   "D4Bridge.ScalarOrbit": {
     "imports": [
       "D4Bridge.ObservedSpin"
@@ -1898,6 +1926,27 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SquareTensor.lean",
     "prints": 6,
     "sha256": "573bbad86529c2ae30ba7b6bc823b727d46f7d905340b3c4c65f625f7786c42a"
+  },
+  "D4Bridge.StationaryPoint": {
+    "imports": [
+      "XuGap.CenterBand",
+      "XuGap.CenterDistance",
+      "XuGap.ChartDirection",
+      "XuGap.WeightVacuum"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/StationaryPoint.lean",
+    "prints": 2,
+    "sha256": "575804f008ee8bf5057d3f6300a03cbe94774f722c555e3e7235c45f87b065d0"
+  },
+  "D4Bridge.StationaryZero": {
+    "imports": [
+      "D4Bridge.StationaryPoint",
+      "D4Bridge.PointDetect",
+      "D4Bridge.CornerDetection"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/StationaryZero.lean",
+    "prints": 1,
+    "sha256": "825a986ac39149166110e17cbfe485f29db31ea4014f99eafcdefe02d6dcad75"
   },
   "D4Bridge.StressDomain": {
     "imports": [

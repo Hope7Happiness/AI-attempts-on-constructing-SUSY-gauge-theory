@@ -4,6 +4,24 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Scalar invariance from the axial measurements
+
+[AxialScalarGap](AxialScalarGap.lean) derives the scalar law on the
+same chart. [ScalarColumn](ScalarColumn.lean) uses the polar relation
+and determinant one to transport the first descendant.
+Chirality and the mixed bracket then set every derivative of
+$A(g)s-s$ to zero. Grading and the fixed vacuum make this difference
+even and centered.
+
+[StationaryPoint](StationaryPoint.lean) proves that an even,
+centered field with zero derivatives vanishes on every energy
+band. The argument uses the absence of a constant in the translated
+centered field, which follows from locality and cyclicity.
+[StationaryZero](StationaryZero.lean) passes through the actual
+compact tests to the original field space. This proves
+[scalar invariance](ScalarMotion.lean) without assuming a
+separate scalar transformation rule.
+
 ## Recovering the quartic from one line
 
 [CharacterGap](CharacterGap.lean) takes the field $B_*$ and its
