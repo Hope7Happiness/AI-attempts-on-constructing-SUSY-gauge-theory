@@ -59,10 +59,12 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_balanced_neutral_occupancy_bridge_dec29`](mass_gap_d01_balanced_neutral_occupancy_bridge_dec29) | 5 | Balanced-neutral spectral occupancy: distinct probes and singular fields |  |
 | [`n1/research/mass_gap_d01_four_slot_Cuts_pair_mask_error_dec29`](mass_gap_d01_four_slot_Cuts_pair_mask_error_dec29) | 3 | Original four-slot Cuts pair-specific positive-height error |  |
 | [`n1/research/mass_gap_d01_four_slot_original_probe_mask_error_dec29`](mass_gap_d01_four_slot_original_probe_mask_error_dec29) | 4 | Original existing-Probe four-slot independent external row mask error |  |
+| [`n1/research/mass_gap_d01_full_ket_screened_weighted_reconstruction_20261229`](mass_gap_d01_full_ket_screened_weighted_reconstruction_20261229) | 4 | Original screened inverse and weighted raw reconstruction |  |
 | [`n1/research/mass_gap_d01_global_observer_joint_low_review_dec29`](mass_gap_d01_global_observer_joint_low_review_dec29) | 7 | Actual global observer compression and full fixed-degree grouped low error |  |
 | [`n1/research/mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29`](mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29) | 3 | Finite integrability obstruction for isolated low-pair products |  |
 | [`n1/research/mass_gap_d01_local_integer_charge_bare_startup_dec29`](mass_gap_d01_local_integer_charge_bare_startup_dec29) | 4 | Actual integer-charge projection and strong bare failed-action mark |  |
 | [`n1/research/mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29`](mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29) | 4 | Conditional original mixed distinct-probe recursion |  |
+| [`n1/research/mass_gap_d01_opposite_source_supermultiplicativity_20261229`](mass_gap_d01_opposite_source_supermultiplicativity_20261229) | 3 | Original opposite-line positive source supermultiplicativity |  |
 | [`n1/research/mass_gap_d01_original_annealed_observer_gram_dec29`](mass_gap_d01_original_annealed_observer_gram_dec29) | 6 | Original history annealed observer Gram |  |
 | [`n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229`](mass_gap_d01_original_critical_log_source_and_borel_20261229) | 13 | Original actual D01 critical-log source estimates and Borel history |  |
 | [`n1/research/mass_gap_d01_raw_reference_neutral_paid_charge_dec29`](mass_gap_d01_raw_reference_neutral_paid_charge_dec29) | 5 | Raw-restorable neutral-or-paid noise charge and proof-reference lift |  |
@@ -219,6 +221,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u02_partial_occupied_Ward_20261228`](mass_gap_u02_partial_occupied_Ward_20261228) | 33 | Actual partial occupied-Ward and exterior Gaussian normalization |  |
 | [`n1/research/mass_gap_u02_sector_source_contact_20261228`](mass_gap_u02_sector_source_contact_20261228) | 18 | Original finite sector, flags, all-rank source law and contact |  |
 | [`n1/research/mass_gap_u02_weighted_occupation_polynomial_20261228`](mass_gap_u02_weighted_occupation_polynomial_20261228) | 14 | Actual U02 weighted occupation polynomial |  |
+| [`n1/research/mass_gap_u08_spectral_20261228`](mass_gap_u08_spectral_20261228) | 112 | Joint spectral windows in the original finite overlap measure |  |
+| [`n1/research/mass_gap_u1_actual_exterior_radial_chart_20261229`](mass_gap_u1_actual_exterior_radial_chart_20261229) | 6 | Actual U1 exterior and radial source registration |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
 | [`n1/research/november_d05_interaction_witness_20261203`](november_d05_interaction_witness_20261203) | 67 | D05 separated gauge–gluino covariance on finite Wilson lattices |  |
 | [`n1/research/november_d06_rotation_recovery_20261203`](november_d06_rotation_recovery_20261203) | 56 | Wilson D06: Local cubic equation-of-motion rotation contact |  |
@@ -248,6 +252,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_dim3_local_collision_old_null_20261228`](overlap_e10_dim3_local_collision_old_null_20261228) | 3 | Actual local dimension-three even collision and old null-source compatibility |  |
 | [`n1/research/overlap_e10_dim4_general_passive_jets_20261228`](overlap_e10_dim4_general_passive_jets_20261228) | 4 | Original E10 critical local contacts and general finite-order passive jets |  |
 | [`n1/research/overlap_e10_direct_L_passive_velocity_20261228`](overlap_e10_direct_L_passive_velocity_20261228) | 11 | Original E10 measured-source direct L, passive moments and velocity |  |
+| [`n1/research/overlap_e10_direct_centered_complement_nearest_graph_dec29`](overlap_e10_direct_centered_complement_nearest_graph_dec29) | 7 | Original E10 direct-record centered complements and nearest-distance graph bounds |  |
 | [`n1/research/overlap_e10_direct_triple_full_even_erratum_dec29`](overlap_e10_direct_triple_full_even_erratum_dec29) | 3 | E10.2 concentrated triple contact: quantitative erratum |  |
 | [`n1/research/overlap_e10_final_physical_reader_short_connector_dec29`](overlap_e10_final_physical_reader_short_connector_dec29) | 5 | Final physical singlet reader and short relative connector |  |
 | [`n1/research/overlap_e10_fixed_multi_local_raw_canonical_dec29`](overlap_e10_fixed_multi_local_raw_canonical_dec29) | 3 | Fixed multi-local raw canonical passive-contact recursion |  |
@@ -257,6 +262,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_historical_one_U_overlapping_B_proper_bridge_dec29`](overlap_e10_historical_one_U_overlapping_B_proper_bridge_dec29) | 4 | Actual historical one-U overlapping B proper scalar bridge and output-only estimate |  |
 | [`n1/research/overlap_e10_historical_one_U_overlapping_B_two_local_20261229`](overlap_e10_historical_one_U_overlapping_B_two_local_20261229) | 3 | Historical two-local-equation overlap with one genuine U and physical B |  |
 | [`n1/research/overlap_e10_historical_overlapping_B_only_contact_dec29`](overlap_e10_historical_overlapping_B_only_contact_dec29) | 3 | Historical two-local-equation contact with overlapping physical B-only supports |  |
+| [`n1/research/overlap_e10_joint_assigned_nearest_reader_dec29`](overlap_e10_joint_assigned_nearest_reader_dec29) | 4 | Original E10 simultaneous assigned-column and nearest-coordinate positive reading |  |
 | [`n1/research/overlap_e10_joint_weak_transpose_dec29`](overlap_e10_joint_weak_transpose_dec29) | 4 | Exact joint corrected weak transpose for original E10 fixed source roster |  |
 | [`n1/research/overlap_e10_later_history_density_fixed_physical_vector_20261228`](overlap_e10_later_history_density_fixed_physical_vector_20261228) | 3 | Full later-history density carrier relative to native E2 (one source) |  |
 | [`n1/research/overlap_e10_local_fixed_ratio_held_source_20261228`](overlap_e10_local_fixed_ratio_held_source_20261228) | 9 | Local elementary E10 fixed-ratio held-source comparison |  |
