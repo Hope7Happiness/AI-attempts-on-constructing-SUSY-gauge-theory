@@ -10,13 +10,11 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **103 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** proposed. Scoring revision: Cross-family reviewed completion of existing adjoint overlap E15.2 and E16.2, and reviewed E07.2 partial-grade increase; unchanged criteria, weights, routes and scoring rules.
+**Assessment state:** reviewed. Scoring revision: Cross-family reviewed completion of existing adjoint overlap E15.2 and E16.2, and reviewed E07.2 partial-grade increase; unchanged criteria, weights, routes and scoring rules.
 
 [Frozen map 1.34.0](history/map_1_34_0/assessment.json) · [Decision plan](grade_transitions/map_1_35_0.json) · [Signed third-family issue comment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1113#issuecomment-8140527944) · [Signed third-family issue comment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1081#issuecomment-8140527248) · [Signed third-family issue comment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1148#issuecomment-8140526625). E15.2 and E16.2 complete at unchanged original scope; E07.2 advances to 3/4, full completion held.
 
 **Reading refined parents:** Aggregate statuses and parent prose remain frozen; consult atomic leaves for current closure and credit. On adjoint overlap every atomic leaf of D03, D04, D06, D07, D10, E13, E14, E15 and E16 is complete at its stated scope.
-
-**Local candidate, not published.** Independent implementation review is pending.
 
 **Finite volume of Adjoint overlap.** The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with even extents>=2, periodic gauge links, trivial center background in the vacuum and on the trajectory, Majorana field antiperiodic on all four axes, beta>=0, real m>=0. The trajectory and the declared limits use equal physical sides. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 

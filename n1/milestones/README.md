@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.35.0 · assessed 2026-12-28.**
 
-**Map 1.35.0: graded credit; assessment state: proposed.**
+**Map 1.35.0: graded credit; assessment state: reviewed.**
 
 Cross-family reviewed completion of existing adjoint overlap E15.2 and E16.2, and reviewed E07.2 partial-grade increase; unchanged criteria, weights, routes and scoring rules.
 
@@ -29,8 +29,6 @@ The main-only total for each active route equals its own score. [Publication aud
 **Independent mixed review of common local and joint source hierarchy obligations**
 
 [Frozen map 1.34.0](history/map_1_34_0/assessment.json) · [Decision plan](grade_transitions/map_1_35_0.json) · [Signed third-family issue comment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1113#issuecomment-8140527944) · [Signed third-family issue comment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1081#issuecomment-8140527248) · [Signed third-family issue comment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1148#issuecomment-8140526625)
-
-**Local candidate, not published.** Independent implementation review is pending.
 
 Three distinct cross-family signed issue comments support only E15.2 and E16.2 completion and E07.2 partial grade 3/4; original held raw channels and all unrelated gates remain open.
 
