@@ -14,9 +14,9 @@ from graphlib import TopologicalSorter
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 PROJECT = HERE.parent / "mass_gap_formal_20261227"
-LOCK = "b8caac1cb841ef06a0576ee237a63fdd21de456a73b6466bb813f21ecde1006c"
+LOCK = "2479cf00582ee7ea76bf24cd3d725f4b6c156f176de51305d65b5e93e87c8575"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-ENTRY = "D4Bridge.MeasuredStress"
+ENTRY = "D4Bridge.OrdinaryGap"
 PRINT = re.compile(r"(?m)^#print axioms\s+([\w.']+)\s*$")
 AUDIT = re.compile(r"'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])")
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
@@ -111,7 +111,8 @@ def compile_all(args, stage, deps, expected):
     libraries = library_paths(args.lean, args.library)
     ensure(libraries, "supply a Mathlib 4.19 dependency tree")
     for p in libraries:
-        for root in ("XuGap", "LocalBounds", "D4Bridge", "MassGapBootstrap.olean",
+        for root in ("XuGap", "XuGap.olean", "LocalBounds", "LocalBounds.olean",
+                     "D4Bridge", "MassGapBootstrap.olean",
                      "ChiralRootDescent.olean"):
             ensure(not (Path(p) / root).exists(), f"project objects in external library {p}")
     (stage / "lean-toolchain").write_text("leanprover/lean4:v4.19.0\n")

@@ -4,6 +4,33 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Building the stress system from its normalization
+
+[OrdinaryGap](OrdinaryGap.lean) replaces the supplied stress system in
+[the two FZ criteria](FZTensors.lean) by `ordinaryStress C κ`. For each
+compact generator, all sufficiently large radii must give
+\([T^{j0}(\varphi h)-P^j,A]=0\). Here \(h\) has unit integral and vanishes
+outside \([-r,r]\), and the spatial function is one through \(2r\) and zero
+from \(3r\) on. The threshold can depend on the generator.
+
+[PhysicalStress](PhysicalStress.lean) fills in the other fields of the
+structure. [Comparing the projections](NativeProjection.lean) uses skew
+symmetry to reconcile the two trace conventions. The real test tensor
+carries the weight \(-s_i s_j s_k\), with \(s_i\) the metric sign. It
+[remains fixed by projection](SignedTests.lean), so the [transpose
+calculation](ProjectionRead.lean) removes the projection after pairing.
+[The axial three-form](AxialThree.lean) includes the two raised indices
+and both signs from the volume contraction. With the [volume
+identity](DualVolume.lean), [integration by parts](RawIdentity.lean)
+and [the sum over the tests](TestedIdentity.lean), this gives the
+complete hook identity with coefficient `D1.coeff true κ`. The argument
+does not fix the overall translation charge.
+
+This step brings 61 more existing sources into the replay, including
+the declaration-free `XuGap` import file. The file has an empty name list.
+All public declarations in this supplement are checked again through
+the single entry module.
+
 ## Conservation on the original smooth domain
 
 [The current calculation](CurrentBalance.lean) uses the ordered and conjugate FZ constraints, the mixed anticommutator and commuting derivatives. The divergence of the symmetric block is the gradient of its spin trace. [Restoring the metric term](CurrentConserved.lean) cancels that gradient. [Changing to real indices](CurrentCartesian.lean) gives the signed divergence. This part adapts the common-domain FZ calculation in #1185 to the native Pauli conventions. The proof imports the fixed native modules directly and has no dependency on the other PR.

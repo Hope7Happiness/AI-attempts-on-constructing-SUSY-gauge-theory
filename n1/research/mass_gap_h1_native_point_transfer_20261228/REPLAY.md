@@ -2,7 +2,7 @@
 
 [Statement and residual hypotheses](README.md) · [Kernel driver](verify.py) · [Source closure](sources.json)
 
-All 1,202 earlier Lean sources match [fe2fa872c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fe2fa872c9d7454c973aad7b4a07fb72b3c08763). The new files use the module prefix `D4Bridge` and the namespace `XuGap.NativeSchwartz`.
+All 1,263 earlier Lean sources match [fe2fa872c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fe2fa872c9d7454c973aad7b4a07fb72b3c08763). The new files use the module prefix `D4Bridge` and the namespace `XuGap.NativeSchwartz`.
 
 ## Source check
 
@@ -42,20 +42,20 @@ python3 -I -B -W error -u "$d/verify.py" --lean "$lean" \
 sha256sum "$d/sources.json" "$scratch/proofs/reports/PublicCheck.log"
 ```
 
-Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 581 new public names again in one file importing only `D4Bridge.MeasuredStress`.
+Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 621 new public names again in one file importing only `D4Bridge.OrdinaryGap`.
 
 | Layer | Modules | Distinct audited names |
 | --- | ---: | ---: |
-| Formal project and root inputs | 864 | 3,672 |
+| Formal project and root inputs | 925 | 3,998 |
 | Earlier native supplements | 338 | 1,024 |
-| This supplement | 178 | 581 |
-| Total | 1,380 | 5,277 |
+| This supplement | 189 | 621 |
+| Total | 1,452 | 5,643 |
 
-The new names comprise 463 theorems and 118 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
+The new names comprise 496 theorems and 125 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
 
 ```text
-b8caac1cb841ef06a0576ee237a63fdd21de456a73b6466bb813f21ecde1006c  sources.json
-81ac311eff3c30552f7f7f57f0d29840fee95fb2a2942b96e176964f0b00eda9  proofs/reports/PublicCheck.log
+2479cf00582ee7ea76bf24cd3d725f4b6c156f176de51305d65b5e93e87c8575  sources.json
+59785469060ac74fd41b4edec32f627e7e3ee2777d3d9b7c1fe78991a5c05b71  proofs/reports/PublicCheck.log
 ```
 
-A second local check compared the returned logs and the staged bytes with every locked source and checked the same 581 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.
+A second local check compared the returned logs and the staged bytes with every locked source and checked the same 621 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.
