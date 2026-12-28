@@ -4,6 +4,27 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Measurements at three group elements
+
+[ThreeTransformGap](ThreeTransformGap.lean) uses three lifts and
+fourteen field equalities. At all three lifts check the four axial
+entries. At the first two also check the reference field $B_*$.
+Each equality is an identity of matrix elements for all test vectors
+in the core. The three [matrix conditions](AxialGeneration.lean) are
+
+1. $\operatorname{diag}(t,t^{-1})$ with $t=\exp(1+\pi i\sqrt{2})$.
+2. The upper shear with parameter one.
+3. Any determinant-one matrix sending the first basis vector to the second.
+
+[SpinFrequency](SpinFrequency.lean) separates the weights $t^a\bar t^b$
+for all integer pairs. Under the polynomial orbit hypothesis,
+[finite interpolation](WeightInterpolation.lean) recovers the entire
+diagonal law from that one element, with no bound shared by different
+fields. [Conjugating the shear](UpperSpin.lean) gives the upper
+triangular subgroup. The third lift supplies the other matrix chart.
+[ThreeTransforms](ThreeTransforms.lean) proves equivalence with the
+full axial law and the character on the reference line.
+
 ## Scalar invariance from the axial measurements
 
 [AxialScalarGap](AxialScalarGap.lean) derives the scalar law on the
