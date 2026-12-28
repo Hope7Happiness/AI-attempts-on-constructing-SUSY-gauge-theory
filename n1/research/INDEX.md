@@ -114,6 +114,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_reflected_kernel_transport_20261228`](mass_gap_native_reflected_kernel_transport_20261228) | 9 | Actual reflected Haar kernel and full periodized transported Band |  |
 | [`n1/research/mass_gap_native_reflected_p_sampling_20261228`](mass_gap_native_reflected_p_sampling_20261228) | 9 | Actual reflected native P sampling and constant reframe |  |
 | [`n1/research/mass_gap_native_sign_series_20261228`](mass_gap_native_sign_series_20261228) | 6 | Native magnetic finite weighted matrix sign-series identity |  |
+| [`n1/research/mass_gap_native_signed_axis_path_20261228`](mass_gap_native_signed_axis_path_20261228) | 9 | Actual finite signed native path and uniform axis average |  |
 | [`n1/research/mass_gap_native_smooth_band_gradient_20261228`](mass_gap_native_smooth_band_gradient_20261228) | 10 | Actual centered smooth occupied M-band conical symbol and finite free gradient |  |
 | [`n1/research/mass_gap_native_smooth_band_origin_20261228`](mass_gap_native_smooth_band_origin_20261228) | 9 | Actual filled smooth occupied Band symbol and exact origin slope |  |
 | [`n1/research/mass_gap_native_spin_color_norm_20261228`](mass_gap_native_spin_color_norm_20261228) | 7 | Native spin and color matrix lifts |  |
