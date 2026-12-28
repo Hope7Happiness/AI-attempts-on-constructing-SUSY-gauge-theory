@@ -4,6 +4,14 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## A uniform constant for the two input columns
+
+[The crop estimate](JointBox.lean#L27) applies to any odd slice that admits simultaneous local polynomial approximations and satisfies a polynomial energy bound. The two smoothed columns act on inputs up to $(1+n)e$. Their outputs need no cutoff. For every fixed nonnegative integer $n$, the estimate holds for all sufficiently narrow transverse rectangles. It has the **same leading constant for every $n$**. The width threshold may depend on $n$ and the slice.
+
+The [shell table](InputTable.lean) and [simultaneous approximation](JointClosure.lean) keep the original operator and its adjoint together. A local polynomial approximates both columns to error at most one in input operator norm. Its action on the vacuum can therefore be controlled by [the lowest energy band](JointVacuum.lean) independently of the larger input band. The polynomial may depend on that band. The [locality estimate](JointEstimate.lean#L38) absorbs its remaining error by shrinking the transverse width only after the polynomial has been fixed. This step uses the compact generator Ward identity.
+
+For localization radius $r/e$ and time bump $b$, the squared norm is bounded by the constant `inputCost` times the squared input norm, the volume of the spatial ball of radius $6(r+b_{\rm out})/e$ and $\int |g|^2$. The result allows the input band to be chosen after a transfer ratio has been fixed. The transfer test in [the next reduction](RefinedSlices.lean#L21) still requires the boost geometry and removal of the time average.
+
 ## Reduction to an odd field on one energy scale
 
 [The reduction](RefinedGap.lean#L49) starts with the original physical circles and the other hypotheses in the fixed-radius theorem. It replaces both profile estimates by [one odd estimate](RefinedSlices.lean#L21). On a coherent odd slice of boost weight $5/2$ the requested bound is
