@@ -25,7 +25,7 @@ PACKAGE = "n1/research/mass_gap_formal_20261227"
 DRIVER = "a9838f4ee77672847043c9ef5bcb065a8682e1ad5d614d34d6f026b9a55a8b58"
 INPUTS = "bc596a8b2ac56e80474012ba7913e028eb5f489dcfeab2d268bd57f9e098fc99"
 AUDIT = "ab7ffa1f91d370fc4f75d6caae9e666a30cebcdb4497203421fda6f71f49478b"
-PINS = "dbed52b39f83fcd2a4b661ad3f9a91793d80b9417664ce2e7ec7a0d331a20a8b"
+PINS = "be240973821dd260599d52f6ecf6169f21e237a7f962bf1be37f2e75fff3119e"
 COMPARISON = "c64fdd67b1bfc5b361c241775dc2191dfd01babb"
 ENDPOINT = "MagneticGap"
 
@@ -131,7 +131,8 @@ def sources(out, tools, v, info):
             seen.add(k)
             todo.extend(graph[k])
     check(seen == graph.keys(), "proof outside endpoint closure")
-    check({"XuGap.EnergyUnits.gap_of_single_fields", "XuGap.EnergyUnits.gap_of_centered_fields",
+    check({"XuGap.EnergyUnits.from_physical_trace", "XuGap.EnergyUnits.gap_from_single_fields",
+           "XuGap.EnergyUnits.gap_of_single_fields", "XuGap.EnergyUnits.gap_of_centered_fields",
            "XuGap.EnergyUnits.gap_of_compact_fields", "XuGap.EnergyUnits.gap_of_magnetic_fields"}
           <= names, "missing gap theorem")
     tools["write"](out / "inputs.json", pack)

@@ -8,7 +8,19 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author checks. This exte
 
 The endpoint [`gap_of_magnetic_fields`](MagneticGap.lean) derives centering, the nonzero simple root, all four low powers and the sector gap in one theorem. It takes the two scalar inputs of §7 together with the continuum, compact and tensor data below. The intermediate implication is useful without the magnetic construction.
 
-[`gap_of_compact_fields`](PhysicalGap.lean) uses the sector, translations, currents, charge algebra, common domain, energy bounds, locality, cyclicity, primary identifications, stress and divergence laws, point variations, rotations, Lorentz and dotted actions, and nonzero anomaly coefficient of [`gap_from_tensors`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/TensorGap.lean). Keep the same cut maps and collision data. In particular $v^2=\xi\ne0$. For each probe use [`compactFields`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/CompactFields.lean), [`tensorExpansion`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/TensorExpansion.lean), and the following individual inputs. In label order the energy exponents refer to bounds on the operator norm of the entire point block at small positive energy $e$.
+[`gap_of_compact_fields`](PhysicalGap.lean) uses the sector, translations, currents, charge algebra, common domain, energy bounds, graph locality, cyclicity, stress and divergence laws, point variations, rotations, Lorentz and dotted actions, and nonzero anomaly coefficient of [`gap_from_tensors`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/TensorGap.lean). Keep the same cut maps and collision data. In particular $v^2=\xi\ne0$. For each probe use [`compactFields`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/CompactFields.lean), [`tensorExpansion`](../../mass_gap_formal_20261227/PhysicalFields/LocalBounds/TensorExpansion.lean), and the following individual inputs.
+
+[PhysicalTrace](PhysicalTrace.lean) implements the [trace correction requested on the earlier head](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1172#issuecomment-8142060698). For the field $\chi$ of the multiplet the unprojected identification uses $\mathrm{fzTensor}(M,\kappa,\chi)$. In the parent notation the metric $g$ and directional derivative $d$ enter the difference of the two raw three-tensors at arguments $u,v,w$ as
+
+$$
+g(v,w)\,d(M,u,\chi).
+$$
+
+By [trace_independent](../../mass_gap_formal_20261227/LocalBounds/Projection.lean#L1211) its hook projection vanishes. Apply this after [probes](../../mass_gap_formal_20261227/LocalBounds/PhysicalHook.lean#L112), inside [polarization](../../mass_gap_formal_20261227/LocalBounds/Domain.lean#L243), and also inside the projected values in the conclusion. The charge, axial reading, stress Ward law and conservation use the same actual currents. There is no equality of unprojected tensors or separate conservation assumption at $\chi=0$.
+
+**Locality hypothesis.** [PointFamily.Local](../../mass_gap_formal_20261227/LocalBounds/Continuum.lean#L4558) assumes the graded commutation of all sixteen pairs of bounded graph projection corners at spacelike separation. The two Boolean row and column indices on each graph give $2^4$ relations. This supplies strong locality to the polynomial net in [PhysicalTrace](PhysicalTrace.lean). Ordinary graded commutation on the invariant smooth core alone does not supply this step. The original [scaled curl argument](../../mass_gap_20261227/gap_curl_locality_dec27.md#5-local-contractions-in-the-limit) builds local contractions after taking the limit. This Lean implication has the stronger graph premise and does not close that step of H1.
+
+In label order the energy exponents refer to bounds on the operator norm of the entire point block at small positive energy $e$.
 
 | Compact field | Parity | Boost weight | Proved power |
 | --- | --- | ---: | ---: |
@@ -184,7 +196,7 @@ for a word supported in the diamond of radius $rR$. Consequently [EvenTransfer](
 | $(2,1),(1,2)$ | $2$ | $r^5$ | $A u^3\sqrt\rho/2$ |
 | $(1,0),(0,1)$ | $3/2$ | $r^{9/2}$ | $A u^2\sqrt u\,\rho\sqrt\rho/2$ |
 
-Take $A$ twice the sum of the absolute values of the six coefficients. For the two collision terms, `tensor_expansion` supplies the same weighted data and finite high-component expansion. `weighted_expansion` constructs the local even word from those data. [CollisionTransfer](CollisionTransfer.lean) takes $r=1$ in the even estimate and sums the individual odd estimates, each of weight at least $3/2$, over the actual finite component list. The maximum of $A$ and the two collision coefficients works simultaneously for $0<\rho\le1$ and all sufficiently small positive $e$. The cut threshold is independent of $\rho$. This proves `transferBounds`. The two finite requests now feed `gap_from_tensors`. The vacuum equation, rank-one projection and future condition follow from `Sector.action`, `Sector.ground`, `rank_one` and `physical_spectrum`.
+Take $A$ twice the sum of the absolute values of the six coefficients. For the two collision terms, `tensor_expansion` supplies the same weighted data and finite high-component expansion. `weighted_expansion` constructs the local even word from those data. [CollisionTransfer](CollisionTransfer.lean) takes $r=1$ in the even estimate and sums the individual odd estimates, each of weight at least $3/2$, over the actual finite component list. The maximum of $A$ and the two collision coefficients works simultaneously for $0<\rho\le1$ and all sufficiently small positive $e$. The cut threshold is independent of $\rho$. This proves `transferBounds`. The two finite requests feed the same sequence of request lemmas as `gap_from_tensors`, ending with the projected identity of §1. The vacuum equation, rank-one projection and future condition follow from `Sector.action`, `Sector.ground`, `rank_one` and `physical_spectrum`.
 
 ## 7. The scalar in the same vacuum
 
@@ -264,9 +276,9 @@ cat "$out/native/verified.json"
 
 For a separately completed **trusted local** [parent replay](../../mass_gap_formal_20261227/PhysicalFields/REPLAY.md) pass `--fields /absolute/path/to/parent-output`. It must match the pinned input and audit digests, all object hashes in its local records, all public theorem lists and log hashes. A cache cannot certify its own origin. The default rebuilds the parent. [Sources.sha256](Sources.sha256) lists the local extension. The driver also checks the transitive imports of `XuGap.MagneticComparison` against the second pin and verifies source agreement at the boundary shared with the parent. [verify_transfer.py](verify_transfer.py) checks closure, declaration lists, each public axiom report, and the joint import at `--trust=0`.
 
-The author replay built 690 parent modules with 4,107 public reports, then 39 additional comparison modules with 183 reports and 86 local modules with 292 reports and a declaration-free combined import. The extension produced no warnings. The reports use only `propext`, `Classical.choice` and `Quot.sound`.
+The author replay reused the checked output of the clean 690-module parent build with 4,107 public reports. It built 39 additional comparison modules with 183 reports and 87 local modules with 293 reports and a declaration-free combined import. The extension produced no warnings. The reports use only `propext`, `Classical.choice` and `Quot.sound`.
 
 | SHA-256 | Parent | Extension |
 | --- | --- | --- |
-| `inputs.json` | `bc596a8b2ac56e80474012ba7913e028eb5f489dcfeab2d268bd57f9e098fc99` | `00d4594e9233ed9a259be4f202c9d5e7b94aacd3f15f7d17509a80835a0113ab` |
-| `audit.json` | `ab7ffa1f91d370fc4f75d6caae9e666a30cebcdb4497203421fda6f71f49478b` | `fcda1fc28b18a9b4adbfcd6ee357cb563c31f43758bcc64d42c5f2f1cb88e150` |
+| `inputs.json` | `bc596a8b2ac56e80474012ba7913e028eb5f489dcfeab2d268bd57f9e098fc99` | `f8d262b6cc44200aa190f1a1ded476dca849ea47be21f8b13080ff24d57df56a` |
+| `audit.json` | `ab7ffa1f91d370fc4f75d6caae9e666a30cebcdb4497203421fda6f71f49478b` | `226c32819addcb9c53fc28608dce8fde074033d836af1f83a5a677f3ea54c622` |

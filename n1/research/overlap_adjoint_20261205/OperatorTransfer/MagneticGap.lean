@@ -6,7 +6,10 @@ import MagneticSquare
 
 The observed scalar is fixed by the original packet. Its square,
 its nonvanishing and the four low powers are derived in the same
-statement as the spectral conclusions.
+statement as the spectral conclusions. Ψ.Local assumes the sixteen
+graded graph-corner identities. No implication from smooth-core
+locality alone is used. Conservation refers to the physical tensor
+including χ, which disappears only in the hook projection.
 -/
 noncomputable section
 open Filter Topology MeasureTheory Asymptotics Set
@@ -51,7 +54,7 @@ theorem gap_of_magnetic_fields (g : Generators m) (Ψ : PointFamily m Λ) (q : C
     (F : ∀ t, ∀ ht : 0 < t, D1.RealSmears M q.cut ht.le)
     (same : ∀ t, ∀ ht : 0 < t, (F t ht).trans = m.tr t ∧ (F t ht).read = read t)
     (test : ∀ t, ∀ ht : 0 < t, ∀ n, (F t ht).test n = encode (a.probe hookTests n))
-    (raw : PhysicalHook.Primaries M C encode (D1.fzTensor M κ 0))
+    {χ : V} (raw : PhysicalHook.Primaries M C encode (D1.fzTensor M κ χ))
     (stress : C.StressLaw) (div : rawDivergence Ψ g C.stress)
     (cyclic : (Ψ.build g q.positive hookTests loc).HilbertCyclic)
     (variations : rawVariations Ψ q)
@@ -89,7 +92,7 @@ theorem gap_of_magnetic_fields (g : Generators m) (Ψ : PointFamily m Λ) (q : C
     0 < S₁.numerator T₁ / (S₁.upper * S₁.profiles T₁) ∧
     S₁.numerator T₁ / (S₁.upper * S₁.profiles T₁) ≤ v.re^2 ∧
     ∃ d : ℝ, 0 < d ∧ ((s.Ω:H), (0:H)) ∈ s.G.graph ∧
-      (∀ i, D1.values M (D1.fzTensor M κ 0) read o κ i (2*d) = 0) ∧ s.HP d = 0 ∧
+      (∀ i, D1.values M (D1.fzTensor M κ χ) read o κ i (2*d) = 0) ∧ s.HP d = 0 ∧
       (∀ v : H, s.P d v = ⟪(s.Ω:H),v⟫_ℂ • (s.Ω:H)) ∧
       ∀ z ∈ jointSupport (physicalMeasure m),
         z = 0 ∨ (0 ≤ z.1 ∧ d^2 ≤ z.1^2 - ‖z.2‖^2) := by

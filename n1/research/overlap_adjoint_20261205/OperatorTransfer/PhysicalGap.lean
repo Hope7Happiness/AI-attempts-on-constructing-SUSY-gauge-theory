@@ -7,7 +7,8 @@ import PrimitivePower
 
 With scalar centering all four single-field powers, the product and
 collision estimates, timelike suppression and the threshold follow
-from the stated continuum hypotheses.
+from the stated continuum hypotheses. Ψ.Local includes all sixteen
+graded graph-corner identities, beyond smooth-core commutation.
 -/
 noncomputable section
 open Filter Topology MeasureTheory Asymptotics Set
@@ -38,7 +39,7 @@ theorem gap_of_single_fields (g : Generators m) (Ψ : PointFamily m Λ) (q : Cha
     (F : ∀ t, ∀ ht : 0 < t, D1.RealSmears M q.cut ht.le)
     (same : ∀ t, ∀ ht : 0 < t, (F t ht).trans = m.tr t ∧ (F t ht).read = read t)
     (test : ∀ t, ∀ ht : 0 < t, ∀ n, (F t ht).test n = encode (a.probe hookTests n))
-    (raw : PhysicalHook.Primaries M C encode (D1.fzTensor M κ 0))
+    {χ : V} (raw : PhysicalHook.Primaries M C encode (D1.fzTensor M κ χ))
     (stress : C.StressLaw) (div : rawDivergence Ψ g C.stress)
     (cyclic : (Ψ.build g q.positive hookTests loc).HilbertCyclic)
     (variations : rawVariations Ψ q)
@@ -69,7 +70,7 @@ theorem gap_of_single_fields (g : Generators m) (Ψ : PointFamily m Λ) (q : Cha
         Ψ.parity (l 2) = true ∧ Ψ.parity (l 3) = false ∧
         siteWeights T Ψ p l ∧ sitePowers Ψ l) :
     ∃ d : ℝ, 0 < d ∧ ((s.Ω:H), (0:H)) ∈ s.G.graph ∧
-      (∀ i, D1.values M (D1.fzTensor M κ 0) read o κ i (2*d) = 0) ∧ s.HP d = 0 ∧
+      (∀ i, D1.values M (D1.fzTensor M κ χ) read o κ i (2*d) = 0) ∧ s.HP d = 0 ∧
       (∀ v : H, s.P d v = ⟪(s.Ω:H),v⟫_ℂ • (s.Ω:H)) ∧
       ∀ z ∈ jointSupport (physicalMeasure m),
         z = 0 ∨ (0 ≤ z.1 ∧ d^2 ≤ z.1^2 - ‖z.2‖^2) := by
@@ -96,7 +97,7 @@ theorem gap_of_centered_fields (g : Generators m) (Ψ : PointFamily m Λ) (q : C
     (F : ∀ t, ∀ ht : 0 < t, D1.RealSmears M q.cut ht.le)
     (same : ∀ t, ∀ ht : 0 < t, (F t ht).trans = m.tr t ∧ (F t ht).read = read t)
     (test : ∀ t, ∀ ht : 0 < t, ∀ n, (F t ht).test n = encode (a.probe hookTests n))
-    (raw : PhysicalHook.Primaries M C encode (D1.fzTensor M κ 0))
+    {χ : V} (raw : PhysicalHook.Primaries M C encode (D1.fzTensor M κ χ))
     (stress : C.StressLaw) (div : rawDivergence Ψ g C.stress)
     (cyclic : (Ψ.build g q.positive hookTests loc).HilbertCyclic)
     (variations : rawVariations Ψ q)
@@ -128,7 +129,7 @@ theorem gap_of_centered_fields (g : Generators m) (Ψ : PointFamily m Λ) (q : C
         siteWeights T Ψ p l ∧ (Ψ.point (l 0)).form s.Ω s.Ω = 0 ∧
         (Ψ.point (l 3)).block =O[lo] (fun E : ℝ => E^(3:ℝ))) :
     ∃ d : ℝ, 0 < d ∧ ((s.Ω:H), (0:H)) ∈ s.G.graph ∧
-      (∀ i, D1.values M (D1.fzTensor M κ 0) read o κ i (2*d) = 0) ∧ s.HP d = 0 ∧
+      (∀ i, D1.values M (D1.fzTensor M κ χ) read o κ i (2*d) = 0) ∧ s.HP d = 0 ∧
       (∀ v : H, s.P d v = ⟪(s.Ω:H),v⟫_ℂ • (s.Ω:H)) ∧
       ∀ z ∈ jointSupport (physicalMeasure m),
         z = 0 ∨ (0 ≤ z.1 ∧ d^2 ≤ z.1^2 - ‖z.2‖^2) := by
@@ -154,7 +155,7 @@ theorem gap_of_compact_fields (g : Generators m) (Ψ : PointFamily m Λ) (q : Ch
     (F : ∀ t, ∀ ht : 0 < t, D1.RealSmears M q.cut ht.le)
     (same : ∀ t, ∀ ht : 0 < t, (F t ht).trans = m.tr t ∧ (F t ht).read = read t)
     (test : ∀ t, ∀ ht : 0 < t, ∀ n, (F t ht).test n = encode (a.probe hookTests n))
-    (raw : PhysicalHook.Primaries M C encode (D1.fzTensor M κ 0))
+    {χ : V} (raw : PhysicalHook.Primaries M C encode (D1.fzTensor M κ χ))
     (stress : C.StressLaw) (div : rawDivergence Ψ g C.stress)
     (cyclic : (Ψ.build g q.positive hookTests loc).HilbertCyclic)
     (variations : rawVariations Ψ q)
@@ -185,7 +186,7 @@ theorem gap_of_compact_fields (g : Generators m) (Ψ : PointFamily m Λ) (q : Ch
         Ψ.parity (l 2) = true ∧ Ψ.parity (l 3) = false ∧
         siteWeights T Ψ p l ∧ (Ψ.point (l 0)).form s.Ω s.Ω = 0) :
     ∃ d : ℝ, 0 < d ∧ ((s.Ω:H), (0:H)) ∈ s.G.graph ∧
-      (∀ i, D1.values M (D1.fzTensor M κ 0) read o κ i (2*d) = 0) ∧ s.HP d = 0 ∧
+      (∀ i, D1.values M (D1.fzTensor M κ χ) read o κ i (2*d) = 0) ∧ s.HP d = 0 ∧
       (∀ v : H, s.P d v = ⟪(s.Ω:H),v⟫_ℂ • (s.Ω:H)) ∧
       ∀ z ∈ jointSupport (physicalMeasure m),
         z = 0 ∨ (0 ≤ z.1 ∧ d^2 ≤ z.1^2 - ‖z.2‖^2) := by
