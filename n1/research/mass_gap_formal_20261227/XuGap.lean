@@ -70,3 +70,4 @@ import XuGap.SmoothPoleGap
 import XuGap.AmbientGap
 import XuGap.TensorLaw
 import XuGap.ShellCasimir
+import XuGap.WindowAction
