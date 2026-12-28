@@ -72,6 +72,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_original_eq15_raw_20261228`](mass_gap_h1_original_eq15_raw_20261228) | 73 | Actual original Eq15 native positive measurement and raw-source interface |  |
 | [`n1/research/mass_gap_h1_original_locality_transport_20261228`](mass_gap_h1_original_locality_transport_20261228) | 9 | Original compact smear transport and native graded locality with actual column tails |  |
 | [`n1/research/mass_gap_h1_physical_point_global_20261228`](mass_gap_h1_physical_point_global_20261228) | 26 | Native physical point source and global D6 decay |  |
+| [`n1/research/mass_gap_h1_refined_pair_fixed_transfer_20261228`](mass_gap_h1_refined_pair_fixed_transfer_20261228) | 15 | Actual refined odd pair and fixed-transfer compact time undo |  |
 | [`n1/research/mass_gap_h1_rooted_supplement_20261228`](mass_gap_h1_rooted_supplement_20261228) | 10 | XuGap H1 shared finite-part and rooted-gradient interfaces in Lean |  |
 | [`n1/research/mass_gap_h1_same_core_locality_20261228`](mass_gap_h1_same_core_locality_20261228) | 13 | Actual same-core local Ward and MeasurementOrbit connector |  |
 | [`n1/research/mass_gap_h1_true_cut_effect_20261228`](mass_gap_h1_true_cut_effect_20261228) | 10 | Xu-gap D3 actual true-cut spatial effect bounds and shifted LocalCore roster |  |
