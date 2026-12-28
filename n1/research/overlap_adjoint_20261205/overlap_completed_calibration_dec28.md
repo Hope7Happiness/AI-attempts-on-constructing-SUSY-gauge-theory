@@ -26,7 +26,7 @@ blob **693327be07b624cd7c98344da10f6c6bab533fbb**, §§7–16 and
   **6fe99629fe49e47eff333bb7e856a4a6966047c8**.
 * [Near (1)–(5), (8)](overlap_local_ward_incidence_dec28.md)
   **39dcf4cad175eddb0bda9a7dcb317680d38b5183**.
-* [WardLimits (1)–(7), (11)–(12)](overlap_local_ward_limits_dec28.md)
+* [WardLimits (1)–(7), (9)–(12)](overlap_local_ward_limits_dec28.md)
   **09e40adbad22748f243e378db158a8379f133ea9**.
 * [Deletion (1)](overlap_retained_deletion_dec28.md)
   **7ca6b569683ff28e9a5744b371f5eec95c9c5f27**.
@@ -352,8 +352,16 @@ $$
 using (4) with $p=1$. For consumed terms use Sewing (2) and
 Hybrid (1) on the one retained group as in WardLimits §4.
 For the current subtraction use WardLimits (7) in its original
-order. All measured factors here are the same finite comparison
-on the shared graph. Use the joint orders of WardLimits §3
+order. In (9) we still use $\mathfrak m_N$ of WardLimits (7).
+Switch it to the discrete measure of Sewing (2) on the shared
+graph only **after** the physical comparison. The two measures
+differ by at most $C_d y^{-1/60}$ by WardLimits (9), including
+the local site means and intervening gauge widths. The physical
+batch terms on the fixed basis are bounded at fixed $q$ by
+Hybrid and Events. Thus the switch adds at most
+$C_{q,t,d,I,K}y^{-1/60}$, giving the common comparison of
+WardLimits (10). No bare coefficient enters this switch.
+Use the joint orders of WardLimits §3
 increased for the declared derivatives. The additional
 fine-site variables occur in the smooth multipliers. Their
 separate expansion requires no differentiation of a measured
