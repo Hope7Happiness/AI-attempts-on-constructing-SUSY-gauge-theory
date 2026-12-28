@@ -52,6 +52,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_auxiliary_matching_20261228`](mass_gap_auxiliary_matching_20261228) | 9 | Actual auxiliary A/P matching and positive coefficient implications |  |
 | [`n1/research/mass_gap_d01_actual_low_height_variation_20261228`](mass_gap_d01_actual_low_height_variation_20261228) | 20 | D01.2 actual native low-height physical spectral variation |  |
 | [`n1/research/mass_gap_d01_actual_physical_window_history_20261228`](mass_gap_d01_actual_physical_window_history_20261228) | 12 | Actual finite physical cutoff, source history, and height read |  |
+| [`n1/research/mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229`](mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229) | 11 | Actual rational spectral masks and all-rank native edge identities |  |
 | [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 1303 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228`](mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228) | 12 | Actual C1 original graph Baire and adjoint row completion |  |
 | [`n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228`](mass_gap_h1_C1_actual_Operators8_catalogue_20261228) | 11 | Actual original C1 Operators8 catalogue |  |
