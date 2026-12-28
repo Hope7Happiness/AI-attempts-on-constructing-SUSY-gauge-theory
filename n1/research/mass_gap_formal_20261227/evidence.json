@@ -252,6 +252,11 @@
       "file": "formal_normalized_stress_review_dec28.md",
       "blob": "1bfb37d43ab31daf18ec5ab3261498b4f6e1748b",
       "input": "6747ad9c67219d6d69b2f861710d0ade54ea0312"
+    },
+    "named_gap": {
+      "file": "formal_named_gap_review_dec28.md",
+      "blob": "233e70a5813bc7736a864a3d49f38a76cf96b9af",
+      "input": "048107d7803dcc88df6a291e4ddd53c5316ffab2"
     }
   },
   "modules": {
@@ -1149,7 +1154,20 @@
     "XuGap.TranslationStable": "66aa71828bcbadc703ed838b9236108edcb1cb70",
     "XuGap.TranslationProfiles": "e12a2eb584f1958000ff1086f395f6181d49a83c",
     "XuGap.StressRealization": "e31d13f40c2e4ab536a5709d83a49267eb298d04",
-    "XuGap.NormalizedStressGap": "5c8b3c57b25efacc9823c63008eb8b4c37c51c6f"
+    "XuGap.NormalizedStressGap": "5c8b3c57b25efacc9823c63008eb8b4c37c51c6f",
+    "XuGap.AdjointNames": "25650b5be44fb52d63dccaaa3da073eec6a6842c",
+    "XuGap.GraphRows": "ba7bf81152a8922bde2a053d6dbe46b775c33a67",
+    "XuGap.HookNames": "afeb84e22e6568b8cf07cc283d345681be46409a",
+    "XuGap.SurfaceCircles": "ed77182932669f4e6a255711b3ec0b99637b1bf7",
+    "XuGap.WardSpin": "7c97bb915dbcab22430a21445e08e54502cb0627",
+    "XuGap.FieldNames": "62a64d2e698bd51852800f890c5c1b2817ed92b6",
+    "XuGap.FixedWords": "9477eb4ed580bba3cd839de5dfd93f9457996813",
+    "XuGap.GraphObservables": "8dd455743f3a6a5dcc563c8b460a23528f749a6d",
+    "XuGap.RealNames": "d5ec105c01b63ea461155d5f2077a774c4846ee5",
+    "XuGap.BoundedLocality": "b598a045938e39920f15d8558972be1458e04420",
+    "XuGap.FixedSector": "102c8d25d42c587c2327c706ae7bf0d7e674cd63",
+    "XuGap.NamedGap": "e95ceb587986abd7ba604f909429f6739a6a8f6f",
+    "XuGap.LocalFieldsGap": "9568a81dde9c637edfb98c870da992a74a782cd3"
   },
   "evidence": {
     "A3": [
