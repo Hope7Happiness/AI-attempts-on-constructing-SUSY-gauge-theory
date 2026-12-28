@@ -286,9 +286,15 @@ $$
 Here $R_i$ denotes a length. The key order is
 $R_i\gg r_i\gg R_{i+1}$. Use normalized measured rows
 $a_h^{-3/2}B_h$ at levels $q_i,s_i$, respectively,
-including any good masks on their sites. Suppose the row
-pairs come from a bounded number of nearby cells at each
-of these two resolutions about the same physical position.
+with the Birth good mask on both sites of **every**
+majorizing line pair. Require a common physical position
+in $P$ or its fixed small enlargement still separated from
+$I,J$, with the sites of the pair within a bounded number
+of cells of this position in their respective resolutions.
+Keep the neighbor bounds, line multiplicity per site pair
+and comparison constant $C$ of §3 uniform in $q_1,N$.
+Additional masks and norm-one color and spin changes on
+the tested rows can be included using the comparison.
 There are at most $C_{l,d}\min(R_i,r_j)^{-4}$ site pairs
 for $\mathcal A_{ij}$. In fact the finer cell determines a
 bounded number of coarser neighbors. Count the finer cells

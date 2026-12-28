@@ -16,7 +16,7 @@ trivial imposed center, original vacuum and all saturations.
 Take the cutoff limit at fixed selected period first.
 
 * [Borders (1)–(6)](overlap_window_borders_dec28.md)
-  **d749ef9e6720cdf07f7af90e30f5e453974708aa**.
+  **abb3dd6279f794bf8fe8bf97120597322d28b53f**.
 * [Endpoint §1](overlap_window_endpoint_dec25.md)
   **9c8fe481bdc96be0648e7b814fb8fcbeb39fa02f**.
 * [Decay §1](overlap_window_decay_dec27.md)
