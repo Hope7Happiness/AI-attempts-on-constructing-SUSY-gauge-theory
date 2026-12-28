@@ -44,7 +44,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
-| [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 387 | From Xu's compressed estimates to a gap in invariant mass |  |
+| [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 607 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_magnetic_formal_20261228`](mass_gap_magnetic_formal_20261228) | 8 | Magnetic reference algebra and separated pair positivity in Lean |  |
 | [`n1/research/mass_gap_magnetic_native_20261228`](mass_gap_magnetic_native_20261228) | 7 | Native magnetic low-mode comparison and finite exterior algebra in Lean |  |
 | [`n1/research/mass_gap_magnetic_reference_20261228`](mass_gap_magnetic_reference_20261228) | 6 | Magnetic reference spin and rectangular Schur algebra in Lean |  |
@@ -134,4 +134,4 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/wilson_temporal_clover_sources`](wilson_temporal_clover_sources) | 6 | The temporal clover and the full gluino source integral |  |
 | [`n1/research/wilson_thermal_mass_root`](wilson_thermal_mass_root) | 6 | Two inequivalent mass conditions in the finite thermal Wilson integral |  |
 | [`research`](../../research) | 361 | October pure Yang–Mills: reproduction and understanding first | #3, #113, #114, #127 |
-| [`lean`](../../lean) | 60 | Lean verification | #29 |
+| [`lean`](../../lean) | 63 | Lean verification | #29 |

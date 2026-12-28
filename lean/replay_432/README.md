@@ -1,5 +1,7 @@
 # Whole-repository replay on Lean 4.32.0
 
+[The physical-field replay](../../n1/research/mass_gap_formal_20261227/PhysicalFields/REPLAY.md) extends the verified ball and lift build to two larger import graphs.
+
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
 Shaoyang Guo operated this AI-assisted port and verification with GPT-6.3
 Astra on 28 December 2026 (UTC+8). The original proofs retain their authors,

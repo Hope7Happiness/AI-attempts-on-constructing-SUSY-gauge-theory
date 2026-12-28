@@ -13,6 +13,8 @@ A [separate proof on the later ball and lift imports](../../../../lean/replay_43
 constructs the observation required by the small-region theorem, including
 the case of finite polynomial variations. It uses the original cuts
 and bounded algebras.
+[The point-field extension](../PhysicalFields/README.md) now derives the two-column estimates from field data, with explicit transfer and collision hypotheses.
+
 The mathematical reference is Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2),
 §§3, 6–7 and Appendices C–E, with the conventions of the
 [parent development](../README.md).

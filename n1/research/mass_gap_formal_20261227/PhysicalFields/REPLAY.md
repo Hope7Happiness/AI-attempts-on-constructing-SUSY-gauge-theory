@@ -1,0 +1,82 @@
+# Reproducing the field implication
+
+The [statement and remaining hypotheses](README.md) explain the scope of this check. [Sources.sha256](Sources.sha256) fixes 216 new files. The 98 earlier sources are pinned in [ProofSources.sha256](../LocalBounds/ProofSources.sha256). The only files generated in the project namespace are import lists in a separate output directory.
+
+## Two import graphs
+
+| Input | Upstream | Earlier | Here | Import lists | Modules | Public theorems |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [Main snapshot](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3854b445723dc42df7d2602ccdbc5ff6c3feaca7) | 259 | 98 | 216 | 2 | 575 | 3,468 |
+| [Extended snapshot](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a726649c896765f332f6d4f447f0c0ca4ac64dc9) | 374 | 98 | 216 | 2 | 690 | 4,107 |
+
+The extended snapshot adds 115 modules and three final imports to `XuGap.lean`. Importing the larger prelude into old proofs changes name resolution in `Common` and `Domain`. The verifier checks the exact suffix, gives those consumers the original 19 imports, and moves the three new imports (`PhysicalLift`, `SmallMeasurement` and `HookWord`) into `AllPhysicalFields`. It verifies the hash of the shorter prelude. All 115 additional modules are present in the final environment. This keeps the old elaboration context while testing whether all declarations can be imported together. Compiling the old sources against a globally widened prelude is a different test and failed.
+
+## Check sources and run Lean 4.19.0
+
+Run at the repository root. Use fresh output directories. Source checks require Python 3.10 or newer. For a full replay use the locked Lean and built Mathlib dependencies, with no project objects on the library path.
+
+```sh
+set -eu
+d=n1/research/mass_gap_formal_20261227
+f="$d/PhysicalFields"
+r=lean/replay_432
+tmp=$(mktemp -d)
+python3 -I -B -W error "$f/verify_fields.py" "$tmp/sources" --sources-only
+(
+  cd "$d"
+  lake env python3 -I -B -W error -u PhysicalFields/verify_fields.py \
+    "$tmp/native" --jobs 4 --threads 2
+)
+```
+
+The [source verifier](verify_fields.py) checks the module graph, source pins and theorem names and builds each module with `--trust=0`. A full run writes `records.jsonl`, `audit.json` and `verified.json`. The two wrappers have no declarations. Guarded diagnostics in the earlier `Small` source do not enter the public count.
+
+For the extended inputs, set `ext` to the pinned commit, check that the object is present and prepare a separate tree. Use the same relative paths as above under `"$tmp/extra"`. Run from the branch with the physical-field sources.
+
+```sh
+ext=a726649c896765f332f6d4f447f0c0ca4ac64dc9
+git cat-file -e "$ext^{commit}"
+mkdir "$tmp/extra"
+git archive "$ext" -- lean "$d" | tar -x -C "$tmp/extra"
+git archive HEAD -- "$r" "$d/LocalBounds" "$f" | tar -x -C "$tmp/extra"
+python3 -I -B -W error "$tmp/extra/$f/verify_fields.py" \
+  "$tmp/extended-sources" --sources-only
+```
+
+## Incremental replay with the environment audit
+
+Use [the ball and lift instructions](../../../../lean/replay_432/REGIONS.md) through the `regions.py` step for each version. Keep the resulting `"$tmp/inc"`, use the same `mode` (`419` or `432`), `lean` and `math`, and prepare the extended checkout above under that temporary root. The first call reuses 358 objects. The second reuses the 574 identical modules of the first graph. Each call builds a new final aggregate.
+
+```sh
+python3 -I -B -W error -u "$r/fields.py" --mode "$mode" \
+  --lean "$lean" --mathlib "$math" --base "$tmp/inc" \
+  --out "$tmp/fields" --jobs 4 --threads 2 --native-jobs 4
+python3 -I -B -W error -u "$tmp/extra/$r/fields.py" --mode "$mode" \
+  --lean "$lean" --mathlib "$math" --base "$tmp/fields" --supplement \
+  --out "$tmp/combined" --jobs 4 --threads 2 --native-jobs 4
+cat "$tmp/fields/verified.json" "$tmp/combined/verified.json"
+```
+
+[The incremental driver](../../../../lean/replay_432/fields.py) checks input hashes, import closure, retained objects, theorem names, per-file reports and the joint environment. Use trusted, locally generated prerequisite builds. A cache and its own manifest are not a signature of origin. The environment audit checks that the axiom sets are contained in `{propext, Classical.choice, Quot.sound}`. This is a check on the formal implication, including its premises. It does not produce witnesses for them.
+
+### Lean 4.32.0 results
+
+The [field changes](../../../../lean/replay_432/field_edits.jsonl) and [supplemental changes](../../../../lean/replay_432/supplement_edits.jsonl) are exact source replacements in scratch space. They are applied after the base port. The field changes have 31 records across 24 modules. The supplemental changes have 79 records across 36 modules. These include an explicit Mathlib import for continuous linear extensions and the existing `partial432` directional derivative abbreviation in `TimeChainRule`. The command uses `-Dbackward.isDefEq.respectTransparency=false` with `--trust=0`.
+
+| Quantity | Main | Extended |
+| --- | ---: | ---: |
+| Rebuilt in this step | 217 | 116 |
+| Total constants checked | 14,066 | 16,157 |
+| Theorems including internal ones | 9,309 | 10,739 |
+| Public axiom reports | 3,468 | 4,107 |
+| Warnings in the rebuilt sources | 320 | 88 |
+
+There were 210 instance reducibility warnings, 100 deprecations and 10 unused simplification arguments in the first step. The added modules gave 71 deprecations, 16 unused simplification arguments and one simplification suggestion. The incremental and scratch runs of the supplemental sources agreed on all three hashes below. Record order and elapsed times can vary.
+
+| Output | Main SHA-256 | Extended SHA-256 |
+| --- | --- | --- |
+| `inputs.json` | `81bf1b9ead14735e08e39be8327ea15739c363b0869c6958410e1ede58acc65e` | `bc596a8b2ac56e80474012ba7913e028eb5f489dcfeab2d268bd57f9e098fc99` |
+| `public.json` | `efdabc95acf6ca5a88d27174dfb80482f290043243d2c47b9db8ac546b95331a` | `bf28c012da4948dbc346ea9044499a3e868da4c013ca1896386c8f2a27e07ec1` |
+| `audit.jsonl` | `377e66c4daa0c30706aa827f4461bb9974daf075b7548104614cfe2c9fbc65f6` | `5e9b750b2184c7d71553f7bd2d9c3d1234b4ea9914bce858df801410fc39debb` |
+
+The first graph was run before adding the supplemental switch and the two public digest checks. The extended run used the published driver, including the recheck of the first graph.
