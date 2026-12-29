@@ -1,5 +1,5 @@
 import Lean
-import ExactStep
+import OptimalMass
 
 /-! Read-only client. Run after the proof modules have been compiled. -/
 open Lean
@@ -41,8 +41,40 @@ def sameBinders : Expr → Expr → Option Nat
     (`ExactRate, `XuGap.JointSpectrum.flat_below_mass, true),
     (`ExactRate, `XuGap.ContinuumSector.word_iff_mass, true),
     (`ExactStep, `XuGap.ContinuumSector.word_iff_step, true),
-    (`ExactStep, `XuGap.MultipletChart.word_readout_from_continuum, true)]
-  let localNames := [`BufferGap, `SectorDecay, `BandRead, `DenseDecay, `WordGap, `ExactRate, `ExactStep]
+    (`ExactStep, `XuGap.MultipletChart.word_readout_from_continuum, true),
+    (`EdgeSymbol, `XuGap.edgeMultiplier, false),
+    (`EdgeSymbol, `XuGap.edgeLevel, false),
+    (`EdgeSymbol, `XuGap.edgeMultiplier_le, true),
+    (`EdgeSymbol, `XuGap.edge_powers_bounded, true),
+    (`EdgeSymbol, `XuGap.edgeLevel_bounded, true),
+    (`EdgeSymbol, `XuGap.edge_pointwise, true),
+    (`EdgeSymbol, `XuGap.JointSpectrum.edge_read_power, true),
+    (`EdgeSymbol, `XuGap.JointSpectrum.edge_read_limit, true),
+    (`Endpoint, `XuGap.JointSpectrum.read_on_support, true),
+    (`Endpoint, `XuGap.JointSpectrum.edgeMultiplier_eq, true),
+    (`Endpoint, `XuGap.JointSpectrum.edgeLevel_eq, true),
+    (`Endpoint, `XuGap.JointSpectrum.edge_limit, true),
+    (`EdgeReading, `XuGap.JointSpectrum.edgeReading, false),
+    (`EdgeReading, `XuGap.JointSpectrum.edgeReading_square, true),
+    (`EdgeReading, `XuGap.JointSpectrum.edgeReading_limit, true),
+    (`EdgeReading, `XuGap.JointSpectrum.edgeReading_inf, true),
+    (`WordEdge, `XuGap.ContinuumSector.wordEdge, false),
+    (`WordEdge, `XuGap.ContinuumSector.wordEdge_eq, true),
+    (`WordEdge, `XuGap.ContinuumSector.wordEdge_limit, true),
+    (`WordEdge, `XuGap.ContinuumSector.closed_edge_iff, true),
+    (`BoostFibres, `XuGap.three_boosts, true),
+    (`BoostFibres, `XuGap.three_contractions, true),
+    (`OrbitTriple, `XuGap.close_triple, true),
+    (`NoEnergyAtom, `XuGap.LorentzAction.no_positive_energy, true),
+    (`ClosedThreshold, `XuGap.LorentzAction.energy_level_null, true),
+    (`ClosedThreshold, `XuGap.LorentzAction.flat_at_mass, true),
+    (`ClosedThreshold, `XuGap.LorentzAction.strong_at_mass, true),
+    (`ClosedThreshold, `XuGap.ContinuumSector.word_iff_flat, true),
+    (`ClosedThreshold, `XuGap.ContinuumSector.word_iff_limit, true),
+    (`ClosedThreshold, `XuGap.ContinuumSector.step_iff_closed, true),
+    (`OptimalMass, `XuGap.ContinuumSector.admissible_rates, true),
+    (`OptimalMass, `XuGap.ContinuumSector.optimal_mass, true)]
+  let localNames := [`BufferGap, `SectorDecay, `BandRead, `DenseDecay, `WordGap, `ExactRate, `ExactStep, `EdgeSymbol, `Endpoint, `EdgeReading, `WordEdge, `BoostFibres, `OrbitTriple, `NoEnergyAtom, `ClosedThreshold, `OptimalMass]
   let mut thms := 0
   let mut defs := 0
   for (expected, n, kind) in wanted do
@@ -83,7 +115,25 @@ def sameBinders : Expr → Expr → Option Nat
     if n == `XuGap.ContinuumSector.word_iff_mass then
       unless state.visited.contains `XuGap.ContinuumFields.word_dense do
         throwError "missing dependency XuGap.ContinuumFields.word_dense"
-  unless thms == 23 && defs == 2 do throwError "incomplete selection"
+    if n == `XuGap.ContinuumSector.optimal_mass then
+      unless state.visited.contains `XuGap.LorentzAction.no_positive_energy do
+        throwError "missing dependency XuGap.LorentzAction.no_positive_energy"
+    if n == `XuGap.ContinuumSector.optimal_mass then
+      unless state.visited.contains `XuGap.JointSpectrum.strong do
+        throwError "missing dependency XuGap.JointSpectrum.strong"
+    if n == `XuGap.ContinuumSector.word_iff_limit then
+      unless state.visited.contains `XuGap.ContinuumSector.closed_edge_iff do
+        throwError "missing dependency XuGap.ContinuumSector.closed_edge_iff"
+    if n == `XuGap.ContinuumSector.word_iff_limit then
+      unless state.visited.contains `XuGap.LorentzAction.no_positive_energy do
+        throwError "missing dependency XuGap.LorentzAction.no_positive_energy"
+    if n == `XuGap.LorentzAction.no_positive_energy then
+      unless state.visited.contains `XuGap.three_boosts do
+        throwError "missing dependency XuGap.three_boosts"
+    if n == `XuGap.LorentzAction.no_positive_energy then
+      unless state.visited.contains `XuGap.close_triple do
+        throwError "missing dependency XuGap.close_triple"
+  unless thms == 51 && defs == 6 do throwError "incomplete selection"
   let some old := env.find? `XuGap.MultipletChart.gap_from_continuum | throwError "old"
   for n in [`XuGap.MultipletChart.gap_and_euclidean_decay,
       `XuGap.MultipletChart.word_readout_from_continuum] do
