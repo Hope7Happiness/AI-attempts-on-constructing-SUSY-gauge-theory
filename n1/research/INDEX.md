@@ -49,6 +49,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
 | [`n1/research/lean_h1_euclidean_gap_20261230`](lean_h1_euclidean_gap_20261230) | 64 | A Euclidean one-step test for the conditional H1 gap |  |
+| [`n1/research/lean_h1_physical_threshold_20261230`](lean_h1_physical_threshold_20261230) | 26 | Sharp energy threshold for a theory satisfying SYM |  |
+| [`n1/research/lean_h1_physical_threshold_independent_scope_20261230`](lean_h1_physical_threshold_independent_scope_20261230) | 5 | Independent exact source and statement replay for PR #1709 |  |
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
 | [`n1/research/mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230`](mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230) | 13 | Actual flagged shell, mixed-spike and adaptive core cofactor audits |  |
 | [`n1/research/mass_gap_actual_E10_passive_inverse_and_active_cubic_audits_20261229`](mass_gap_actual_E10_passive_inverse_and_active_cubic_audits_20261229) | 14 | Actual local E2 response, historical inverse and transported contact audits |  |
@@ -56,6 +58,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_actual_common_covariance_paired_roster_replay_20261229`](mass_gap_actual_common_covariance_paired_roster_replay_20261229) | 22 | Actual common covariance and same-F paired roster replay |  |
 | [`n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229`](mass_gap_actual_common_fz_chart_measured_stress_sources_20261229) | 59 | Actual common FZ chart and measured stress source audits |  |
 | [`n1/research/mass_gap_actual_common_sector_and_moving_comparison_audits_20261229`](mass_gap_actual_common_sector_and_moving_comparison_audits_20261229) | 5 | Actual common-field sector fidelity and moving comparison source audits |  |
+| [`n1/research/mass_gap_actual_comparative_Reset_physical_cover_positive_mass_reference_20261230`](mass_gap_actual_comparative_Reset_physical_cover_positive_mass_reference_20261230) | 74 | Actual comparative stationary Reset, physical cover reads and positive mass reference |  |
 | [`n1/research/mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229`](mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229) | 8 | Restricted actual cyclic-transition, local tangent and contact moment audits |  |
 | [`n1/research/mass_gap_actual_faithful_common_and_native_paired_replay_20261229`](mass_gap_actual_faithful_common_and_native_paired_replay_20261229) | 13 | Exact faithful common field transport and native paired kernel replay |  |
 | [`n1/research/mass_gap_actual_fz_chart_circle_helpers_replay_20261229`](mass_gap_actual_fz_chart_circle_helpers_replay_20261229) | 21 | Actual faithful FZ chart, circle source helpers and native antiunitary replay |  |
@@ -204,6 +207,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_same_core_locality_20261228`](mass_gap_h1_same_core_locality_20261228) | 13 | Actual same-core local Ward and MeasurementOrbit connector |  |
 | [`n1/research/mass_gap_h1_true_cut_effect_20261228`](mass_gap_h1_true_cut_effect_20261228) | 10 | Xu-gap D3 actual true-cut spatial effect bounds and shifted LocalCore roster |  |
 | [`n1/research/mass_gap_h1_u1_progress_20261228`](mass_gap_h1_u1_progress_20261228) | 9 | Independent Xu-gap H1 and U1 proof-progress scorecards |  |
+| [`n1/research/mass_gap_later_physical_Band_complete_cover_and_positive_receiver_20261230`](mass_gap_later_physical_Band_complete_cover_and_positive_receiver_20261230) | 69 | Later same-A physical observer, complete native cover and critical positive receiver |  |
 | [`n1/research/mass_gap_local_insertions_and_contact_bounds_20261229`](mass_gap_local_insertions_and_contact_bounds_20261229) | 61 | Local insertions and contact bounds at a fixed observing level |  |
 | [`n1/research/mass_gap_magnetic_formal_20261228`](mass_gap_magnetic_formal_20261228) | 8 | Magnetic reference algebra and separated pair positivity in Lean |  |
 | [`n1/research/mass_gap_magnetic_four_dimensional_20261228`](mass_gap_magnetic_four_dimensional_20261228) | 38 | Actual smooth four-dimensional magnetic reference Dirac floor |  |
@@ -325,6 +329,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u03_u10_native_covariance_and_wick_dec29`](mass_gap_u03_u10_native_covariance_and_wick_dec29) | 44 | Actual native comparison and local covariance/Wick source receivers |  |
 | [`n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29`](mass_gap_u03_u10_u13_native_signed_receivers_dec29) | 38 | Actual U03/U10/U13 signed-source receivers: exact archival package |  |
 | [`n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230`](mass_gap_u04_actual_raw_and_primitive_source_20261230) | 128 | Original U04 local source and frozen partial-criterion evidence |  |
+| [`n1/research/mass_gap_u04_complete_sea_20261229`](mass_gap_u04_complete_sea_20261229) | 57 | The complete-line mass expansion and the retained vector on actual links |  |
+| [`n1/research/mass_gap_u04_complete_sea_independent_replay_20261230`](mass_gap_u04_complete_sea_independent_replay_20261230) | 11 | Independent root replay and actual complete-sea source scope for #1681 |  |
 | [`n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229`](mass_gap_u05_actual_common_OS_nonfree_20261229) | 28 | Actual common original word limit, OS completion and two-scale nonfree witness |  |
 | [`n1/research/mass_gap_u05_actual_energy_deficit_selection_20261229`](mass_gap_u05_actual_energy_deficit_selection_20261229) | 47 | Original energy density: exact scalar deficit, adaptive normalization, common coupling |  |
 | [`n1/research/mass_gap_u05_actual_forward_cone_dec29`](mass_gap_u05_actual_forward_cone_dec29) | 69 | Actual forward cone from original Pauli spectral rows |  |
@@ -340,6 +346,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u06_u10_actual_selected_charge_fields_bare_dec29`](mass_gap_u06_u10_actual_selected_charge_fields_bare_dec29) | 42 | Actual selected charge/fields and bare sector on the original carrier |  |
 | [`n1/research/mass_gap_u06_u10_u11_actual_heat_Ward_RN_dec29`](mass_gap_u06_u10_u11_actual_heat_Ward_RN_dec29) | 36 | Original heat, spectral RN construction and physical Ward source |  |
 | [`n1/research/mass_gap_u07_1699_original_moving_observer_independent_review_20261230`](mass_gap_u07_1699_original_moving_observer_independent_review_20261230) | 7 | Independent scope and root exact algebra checks for #1699 MovingObserver |  |
+| [`n1/research/mass_gap_u07_complete_source_rank_20261229`](mass_gap_u07_complete_source_rank_20261229) | 29 | Regular rank under the complete retained source measure |  |
+| [`n1/research/mass_gap_u07_complete_source_rank_independent_replay_20261230`](mass_gap_u07_complete_source_rank_independent_replay_20261230) | 8 | Independent complete-source rank cap audit and original strict replay for #1706 |  |
 | [`n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230`](mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230) | 11 | U07 candidate: uniform low Gram and true kinetic complement with original moving halo observer |  |
 | [`n1/research/mass_gap_u08_spectral_20261228`](mass_gap_u08_spectral_20261228) | 112 | Joint spectral windows in the original finite overlap measure |  |
 | [`n1/research/mass_gap_u10_actual_RN_groundcut_primitive_20261229`](mass_gap_u10_actual_RN_groundcut_primitive_20261229) | 30 | Actual RN primitive and ground spectral cut, odd word variance |  |
@@ -361,6 +369,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u10_original_stationary_tree_completed_gauge_20261229`](mass_gap_u10_original_stationary_tree_completed_gauge_20261229) | 30 |  |  |
 | [`n1/research/mass_gap_u10_original_window_gauge_canonical_20261229`](mass_gap_u10_original_window_gauge_canonical_20261229) | 46 | Literal original Window step (2)–(4) gauge flat pair donor to Short Lemma3 |  |
 | [`n1/research/mass_gap_u11_actual_word_graph_lower_pauli_20261229`](mass_gap_u11_actual_word_graph_lower_pauli_20261229) | 77 | Original U11 actual raw OS word graph, physical charges and lower Pauli source |  |
+| [`n1/research/mass_gap_u12_link_differentiation_20261229`](mass_gap_u12_link_differentiation_20261229) | 58 | A link derivative of the measured gluino equation on the original sea |  |
+| [`n1/research/mass_gap_u12_link_differentiation_independent_replay_20261230`](mass_gap_u12_link_differentiation_independent_replay_20261230) | 11 | Independent exact root replay and signed-index measured link source scope for #1702 |  |
 | [`n1/research/mass_gap_u12_native_measured_ward_20261229`](mass_gap_u12_native_measured_ward_20261229) | 73 | Measured Ward identities and signed spectral windows in Lean |  |
 | [`n1/research/mass_gap_u12_ward_contact_clause_map_20261229`](mass_gap_u12_ward_contact_clause_map_20261229) | 5 | U1.U12, local Ward identities: what the completed E gates now supply |  |
 | [`n1/research/mass_gap_u13_actual_Haar_AE_relative_fixed_terminal_dec29`](mass_gap_u13_actual_Haar_AE_relative_fixed_terminal_dec29) | 25 | Actual AE patch, native graph norm/Gram and fixed terminal common compensated receiver |  |
