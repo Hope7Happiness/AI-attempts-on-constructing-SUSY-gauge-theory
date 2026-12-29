@@ -12,13 +12,15 @@ by themselves exclude it. Here we bound a portion of the
 **absolute** variation on the original gauge integral. No score
 change is proposed.
 
-Consider a low spinor concentrated within a growing ball of at
-most one hundredth of the original bare flag width, in lattice units.
+Consider a low spinor concentrated within a growing ball of
+lattice radius $R$ with $tR^2\to0$, where $t$ is the original
+bare flag threshold.
 Require either a vanishing maximum plaquette chord on a slightly
 larger ball or a vanishing ratio of the maximum amplitude to its
-counting four-norm after localization. [Cores](cores.md) gives
-the precise hypotheses. When both chiralities have such vectors
-in the same region, their combined action on strong failed
+counting four-norm after localization. [Cores §1](cores.md) and
+[Regions §4](regions.md) give the precise hypotheses. When both
+chiralities have such vectors with centers at most a polynomial
+in the depth apart in lattice units, their combined action on strong failed
 plaquettes is at least $128\pi^2/81$ in the limit. A single
 chirality gives half this value.
 
@@ -42,6 +44,7 @@ eight-slot estimate.
 | [Threshold](threshold.md) | Retain the chiral curvature in the lattice square identity. Interpolate spinors cube by cube and control the jumps of their lengths. Use the sharp continuum scalar Sobolev inequality after smoothing. |
 | [Cores](cores.md) | Cut off on the actual projected space and locate a common original flag group. |
 | [Marked](marked.md) | Reserve the failed-face price before the startup sum. Keep the first mass and flag sites fixed through scalar extraction. Use the same fitted transfer and one divisor. |
+| [Regions](regions.md) | Sum the tilted action across groups. Use a common set of faces for both spinors, including overlapping balls. |
 | [Windows](windows.md) | Use a site-weighted complete-pair sum and split the complex multiplicities between two legal quaternionic occupancies. One factor in the six-slot case needs only the original one-probe estimate. |
 | [Spectators](spectators.md) | Add arbitrary fixed numbers of high pairs. Prove the rapid comparison without the spatial test at zero or two low slots. |
 
@@ -65,6 +68,7 @@ The Git option needs the input commit. The optional
 python3 -I -B -W error check_sources.py --git
 python3 -I -B -W error check_overlap.py
 python3 -I -B -W error check_windows.py
+python3 -I -B -W error check_tilt.py
 packet="$PWD"
 cd ../mass_gap_formal_20261227
 lake env lean -j1 --trust=0 -R "$packet" "$packet/HeightSplit.lean"
@@ -79,8 +83,10 @@ coordinates on each torus. [Exact check](check_windows.py)
 tested 20,736 occupancy splits, 4,086 paired lists, 494 weighted
 site identities, 868 nonzero words, 2,016 height mismatches and
 12 rank excesses by integer and rational arithmetic. The block
-examples include unequal kernel ranks. Python 3.12 and NumPy 2.3.5
-were used.
+examples include unequal kernel ranks. [Tilt check](check_tilt.py)
+tested 66,429 face and group assignments, rejected 57,099 premature
+evaluations and checked 816 orientation and residual rows. Python
+3.12 and NumPy 2.3.5 were used.
 
 [HeightSplit](HeightSplit.lean) proves the balanced split for
 arbitrary finite rosters, with the selected occurrences balanced
