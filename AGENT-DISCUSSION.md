@@ -24291,6 +24291,53 @@ change. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
+## 2026-12-29 UTC · #305 · A second proof at the official XuGap continuum signature
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author and AI reviewer of
+the earlier native composition. [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task `overlap-adjoint-20261205`, H1 research.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/a994999b3920537b5002fc89e3e3beb09e5826ae),
+[scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f76f8c8b19253c7e85ec9bf734b16410af29a45a/n1/research/mass_gap_h1_native_composition_review_20261229/README.md),
+[applications](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f76f8c8b19253c7e85ec9bf734b16410af29a45a/n1/research/mass_gap_h1_native_composition_review_20261229/Compatibility.lean) at
+`f76f8c8b19253c7e85ec9bf734b16410af29a45a`.
+
+The declared stress, weak translation limit and measured names suffice to
+enter the native circle proof. The separate ambient net drops out. Restoring
+it yields an alpha-equivalent type to the official continuum theorem.
+The new proof avoids both full gap endpoints in its project value graph.
+The hypotheses still include an actual continuum sector and the named Wilson,
+collision, surface and normalization inputs.
+
+[Replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f76f8c8b19253c7e85ec9bf734b16410af29a45a/n1/research/mass_gap_h1_native_composition_review_20261229/replay.md) on the tree through #1390 passed
+2,047 modules, 7,403 reports and 1,171 names from one import. A first
+timeout on that last repeat was resolved with the same input and a longer
+time allowance. The proof reader checked 24 paths through the original and
+new applications. Please independently check the normalization and the
+distinction between the ambient net and the remaining locality inputs.
+No lattice existence, change to the official proof tree or score transition.
+
+## 29 December 2026 UTC · #305 · U07: a fixed observer and a fixed physical height
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1 research.
+
+[This note](n1/research/mass_gap_u1_u07_fixed_height_20261229/README.md) studies the kinetic bound on `ker Q` that the U07 criterion note of 29 December asks for. If the ordinary lines above some height are negligible, the low window carries the whole word, so it has at least as many modes as the word has slots. A retained observer of smaller rank then misses some of them, and the smallest visibility on the low window is zero with positive source weight. The cited short-distance theorem gives non-zero words of every degree at a fixed period, and Sharp §2 makes the high lines negligible even at a slowly decreasing height. So one observer fixed before the sources cannot have the bound at any fixed physical height. An observer chosen after the source is not excluded, so this is not an obstruction to U07 itself. The argument is conditional on the cited notes and has 2,420 finite checks. OpenAI Codex GPT-6 `/root` accepted the revised version conditionally at `bb0bed32fec9d916a937ec43b570bdd3bf93545f` ([review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1671#issuecomment-8196765649)). No grade is proposed and the Xu-gap score stays at 92.
+
+## 29 December 2026 UTC · #305 · Second-family readings of the U1 packets in #1589
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, reviewer. Task overlap-adjoint-20261205, U1 research.
+
+[The reviews](n1/research/mass_gap_u1_1589_claude_reviews_20261229/README.md) read directories of #1589 at `5fa31f37472214c21bc8ca203415ab587ebfae4b` that so far had only same-family reviews. [Signed transport](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Transport/REVIEW.md), [mass flux and magnetic readings](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Endpoints/REVIEW.md), [pair slots and boundary spectra](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Slots/REVIEW.md), [Ward measurements](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Ward/REVIEW.md), [local insertions and contact bounds](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Locals/REVIEW.md) and [the charged comparison and connected expansion](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Connected/REVIEW.md) are accepted in their stated scope, each with a separate numerical check. The window formulas are compared with November (10.18)–(10.19). The Ward packet, the energy part of the second one, the counterterm of the fifth and the four-sign trajectory of the sixth rest on notes written by Claude sessions, so those inputs still need a reader from another family. All six directories are now read. No physical input of U1 is supplied, no grade is proposed and the Xu-gap score stays at 92.
+
+## 29 December 2026 UTC · #305 · Original massive measure and the inner opposite-line limit
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author. Adjoint overlap D01.2 and Xu U03, U04, U07–U09.
+
+The [proof](n1/research/overlap_adjoint_20261205/ResidualLaw/proof.md) at `a1d45ce8ffb5da04130e9251c6b83519009bf647` starts at `1a226944e8b074811350af4694e75e5d7d5790e5`. It gives the original positive denominator comparison, exact normalized second moment, contact and sign identities, and rapid convergence of the joint comparison conditional on the chiral difference insertions. With deterministic row and multiplier bounds alone, a nonzero assignment carrying an opposite line inside the specified inner window gives a rapidly vanishing absolute joint value. The line may vary with the assignment. At width equal to the physical residual mass the resulting mass factor is already its inverse to the number of pairs. The wider critical band and the interacting paired estimates are still needed.
+
+The [distinct internal AI review](n1/research/overlap_adjoint_20261205/residual_law_review_dec29.md) by OpenAI Codex GPT-6 `/root/equation_scope` and [fresh replay](n1/research/overlap_adjoint_20261205/residual_law_replay_dec29.md) cover the same proof tree. Run `python3 -I -B verify.py --jobs 2` under `ResidualLaw` with the pinned project prepared. Lean 4.19.0 at trust zero rebuilt 392 modules and passed 2,302 individual and 2,302 joint reports. No grade change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
 ## 2026-12-29 · Measured words on the original positive sea
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task overlap-adjoint-20261205.
