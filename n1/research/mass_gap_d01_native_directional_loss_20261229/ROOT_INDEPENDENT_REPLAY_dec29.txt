@@ -1,0 +1,14 @@
+PASS 24 pinned inputs
+paths PASS 15912 exact checks on counts, prefixes, seams and all orders
+geometry PASS 19314 exact checks on the AP torus, alias bounds and high penalty
+examples PASS 90 numerical checks at three ternary widths
+symbol PASS 38 numerical checks in the zero coarse-momentum charged fibers
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Residual 10 checked
+Alias 10 checked
+Orders 10 checked
+Pressure 7 checked
+Penalty 6 checked
+Frame 5 checked
+PublicCheck 48 checked
+PASS 6 modules, 48 public reports repeated
