@@ -28,7 +28,7 @@ def ok(condition, message):
 def pins():
     found = re.findall(r"\]\(([^)#:]+\.md)\)[^\n]*\n?\s*\*\*([0-9a-f]{40})\*\*",
                        NOTE.read_text())
-    ok(len(found) == 7, "number of pinned inputs")
+    ok(len(found) == 8, "number of pinned inputs")
     for name, digest in found:
         data = (HERE / name).read_bytes()
         ok(hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest() == digest,
