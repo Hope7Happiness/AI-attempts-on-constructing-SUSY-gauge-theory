@@ -1,0 +1,3 @@
+'XuGap.actualOriginalSpeedTurn944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalOrbital944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalOrbital_read944' depends on axioms: [propext, Classical.choice, Quot.sound]
