@@ -6,8 +6,11 @@ terminal plateau stop are below $t$. All products below are on
 one draw. We give a common map without using sharp projectors
 to form any test row. It fixes every earlier retained row,
 and gives a quantitative comparison on all other ordinary rows.
-The only inverse used in the construction with a possible small
-eigenvalue is the original Gram normalization.
+Spectral calculus gives $\|A\|\le1$ even
+when $H+h^2$ has small eigenvalues. The compression $QAQ$ on
+$\operatorname{ran}Q$ has the uniform bound below on $\mathcal G$.
+The uncut Gram normalization allows rank loss without a
+uniform lower bound on its positive eigenvalues.
 
 ## 1. A single reading rule
 

@@ -139,8 +139,9 @@ $$
 Indeed the eigenvectors of the Gram with eigenvalue zero are
 killed by $B_{t,N}^\dagger$ and the positive ones give an
 orthonormal input frame after division by the square roots.
-Apply the contraction $R^2\bar B$ to $P_tv$ in (5). With
-$\varepsilon=y^{-\chi/2}$, after increasing the onset,
+For $v=Ev$ use (5) on $v$. By the global contraction (2),
+$\|R^2\bar Bv\|=\|R^2\bar BP_tv\|\le\|P_tv\|$.
+With $\varepsilon=y^{-\chi/2}$, after increasing the onset,
 $$
    (1-\varepsilon)E
      \ \le\ E(R^2\bar B)^\dagger(R^2\bar B)E
