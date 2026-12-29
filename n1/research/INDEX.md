@@ -82,6 +82,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_global_observer_joint_low_review_dec29`](mass_gap_d01_global_observer_joint_low_review_dec29) | 7 | Actual global observer compression and full fixed-degree grouped low error |  |
 | [`n1/research/mass_gap_d01_growing_rank_spatial_tests_20261229`](mass_gap_d01_growing_rank_spatial_tests_20261229) | 19 | Sharp overlap words at growing rank and a critical collision estimate |  |
 | [`n1/research/mass_gap_d01_hot_sites_20261229`](mass_gap_d01_hot_sites_20261229) | 3 | Hot sites need one price per cluster |  |
+| [`n1/research/mass_gap_d01_intermediate_traps_and_filtered_source_20261229`](mass_gap_d01_intermediate_traps_and_filtered_source_20261229) | 5 | Actual intermediate cold traps and filtered positive low-source receivers |  |
 | [`n1/research/mass_gap_d01_intrinsic_mesoscopic_source_classes_dec29`](mass_gap_d01_intrinsic_mesoscopic_source_classes_dec29) | 9 | Actual metric-matching, microscopic action and mesoscopic intrinsic-profile opposite source |  |
 | [`n1/research/mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29`](mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29) | 3 | Finite integrability obstruction for isolated low-pair products |  |
 | [`n1/research/mass_gap_d01_local_integer_charge_bare_startup_dec29`](mass_gap_d01_local_integer_charge_bare_startup_dec29) | 4 | Actual integer-charge projection and strong bare failed-action mark |  |
