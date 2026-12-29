@@ -23897,3 +23897,7 @@ Independent narrow same-family scope review and root 18,376 exact checks archive
 ## 29 December 2026 UTC · Actual distant opposite core source (packets 135–138)
 
 [Source and independent U13 review](n1/research/overlap_d01_actual_distant_core_sources135_138_dec29/PEER_SCOPE.md): first-join positive native disjoint-region tilt with original support and reserve, paired-line and maximal inverse matching. Six-slot a^(1/8) on the named actual distant localized cases. Does not cover one-participating or mixed diffuse/localized, arbitrary sharp composites. No score. D01 and U13 GPT-6 AI authors/reviewers under Li Botao; root exact hashes checked.
+
+## 29 December 2026 UTC · Original Short curved and Window canonical source packets
+
+B1 actual flat/curved compressed rectangular source, 25 strict modules/66 ordinary reports, and U10 actual same rooted Gaussian Window canonical pair, 15 strict terminal modules/23 reports plus 18 prior dependency sources. Root independent exact replays and peer scope in [B1](n1/research/mass_gap_u10_original_short_curved_rectangular_20261229/PEER_SCOPE.md) and [U10](n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/PEER_SCOPE.md). Named original geometric/analytic good source remains; no U10/U1 grade. GPT-6 agents under Li Botao.
