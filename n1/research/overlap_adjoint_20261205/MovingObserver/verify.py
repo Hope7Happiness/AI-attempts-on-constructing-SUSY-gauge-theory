@@ -16,9 +16,20 @@ TREE = "127a69ece5ab1920c99989cee68e51602b76899b"
 PROOF = "d773030182e7375a5b4a6ad6c15dd214901c8e85"
 WRITTEN = "c89a1586bed9ecb136b0304e766b4fbfb15a6313"
 REVIEW = "1126c0f794d408e088c49ca812295c9ef03367d6d80814b244286a341272a2d5"
+CORE = "862bf0d1ddd68dc867373be171450137a034077d"
+CORE_TREE = "c938f278b4aab7a5c8131d076f2bb1264a4c5168"
+CORE_RECEIPT = "2117df59e0040b0ea8bbea2fdbd56e12f7de3157fdf486859a05daee70b80850"
+BOREL = "44cd8ced0b0d14ab706b32b6849f3934cdda0c92"
+BOREL_TREE = "2045aee1a16979d1e7e94597fc3e6f711faaf42e"
+INTEGRATION = "af6c3a31a418c3cb5db46b4435b4d54227b8d883"
+SPECTRAL = RESEARCH / "mass_gap_u08_spectral_20261228"
+ANTECEDENTS = ("ProjectedClosed MeasurableProjection SupportedHeight FiniteSweep "
+               "BorelHeights BorelSweep BorelTotal").split()
 MODULES = ["Moving" + name for name in (
     "Cut Kernel Gram Variance Loss Height Trace Local Tilt Edges Data Probability Stage "
-    "Polar Solve Filter Inverse Rows Source Choice Words").split()]
+    "Polar Solve Filter Inverse Rows Source Choice Words "
+    "Graph Equation Borel Branch Paths Actual Projector Resolvent Sweep Tuple "
+    "Line Fiber Cells Flags Support Joint Root Output Lift Theorem").split()]
 IMPORT = re.compile(r"^import ([\w.]+)$", re.M)
 LINK = re.compile(r"\]\(([^)#]+)")
 THEOREM = re.compile(r"^theorem ([a-zA-Z0-9_]+)\b", re.M)
@@ -50,7 +61,32 @@ def pinned_files(path, revision, tree, expected):
     return result
 
 
+def lean_inputs():
+    key = HERE.relative_to(ROOT).as_posix()
+    for revision, tree, count in ((CORE, CORE_TREE, 21), (BOREL, BOREL_TREE, 41)):
+        if git("rev-parse", revision + ":" + key).decode().strip() != tree:
+            raise ValueError("Formal input tree changed")
+        files = git("ls-tree", "-r", "--name-only", revision, "--", key).decode().splitlines()
+        sources = {ROOT / f for f in files if f.endswith(".lean")}
+        if sources != {HERE / (name + ".lean") for name in MODULES[:count]}:
+            raise ValueError("Formal input roster changed")
+        for source in sources:
+            if source.read_bytes() != from_git(source, revision):
+                raise ValueError("Changed Lean source " + source.name)
+    receipt = HERE / "FORMAL_REVIEW.md"
+    if (sha256(receipt.read_bytes()).hexdigest() != CORE_RECEIPT
+            or receipt.read_bytes() != from_git(receipt, BOREL)):
+        raise ValueError("Changed core scope receipt")
+    for name in ANTECEDENTS:
+        source = SPECTRAL / (name + ".lean")
+        if source.read_bytes() != from_git(source, INTEGRATION):
+            raise ValueError("Changed spectral antecedent " + name)
+    print("PASS exact 21-module core, signed core review, full 41-module Lean revision "
+          "and seven U08 spectral antecedents.", flush=True)
+
+
 def inputs():
+    lean_inputs()
     pinned_files(PRIOR, BASE, TREE, 19)
     written = pinned_files(HERE, PROOF, WRITTEN, 6)
     if sha256((HERE / "REVIEW.md").read_bytes()).hexdigest() != REVIEW:
@@ -89,9 +125,9 @@ def sources():
             raise ValueError("Missing or colliding theorem reports for " + name)
         names.update(reports)
         modules[name] = data, reports
-    if (len(modules), len(names)) != (206, 1250):
+    if (len(modules), len(names)) != (226, 1308):
         raise ValueError("MovingObserver scope mismatch")
-    print("PASS 21 new modules / 91 theorem reports, 206 total / 1250 reports.", flush=True)
+    print("PASS 41 new modules / 149 theorem reports, 226 total / 1308 reports.", flush=True)
     return replay, checker, modules, names
 
 
