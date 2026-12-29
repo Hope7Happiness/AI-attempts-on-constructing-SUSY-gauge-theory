@@ -392,6 +392,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_square_budget_private_stretch_dec29`](overlap_e10_square_budget_private_stretch_dec29) | 4 | Original square-budget private-stretch direct equation contacts |  |
 | [`n1/research/overlap_e10_square_budget_same_root_short_connector_dec29`](overlap_e10_square_budget_same_root_short_connector_dec29) | 4 | Original square-budget direct Eq contact on same or genuinely short connected roots |  |
 | [`n1/research/overlap_e10_unmasked_cubic_hits_20261228`](overlap_e10_unmasked_cubic_hits_20261228) | 3 | Original unmasked cubic: two narrow multiple-hit slices |  |
+| [`n1/research/overlap_e12_conditional_actions_20261229`](overlap_e12_conditional_actions_20261229) | 26 | Separate weak actions on overlap measurements |  |
 | [`n1/research/overlap_e12_individual_fermion_rays_20261229`](overlap_e12_individual_fermion_rays_20261229) | 21 | Individual overlap variations on fixed-anchor fermion rays |  |
 | [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |
 | [`n1/research/overlap_fermion_antifields_20261229`](overlap_fermion_antifields_20261229) | 29 | The quantum gluino equations at every rank |  |
