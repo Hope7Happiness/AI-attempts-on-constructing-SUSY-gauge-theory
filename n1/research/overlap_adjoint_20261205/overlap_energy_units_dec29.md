@@ -12,8 +12,15 @@ one constant along the whole selected sequence (Proposition 2). The published
 window estimates use the unit $a_N$ instead, and $q_N/a_N\to0$ whenever such
 a pair has a nonzero limit (Corollary 3). So the low part is known to be
 small in the unit $q_N$ and the high part in the unit $a_N$. No unit is
-known in which both hold. Section 4 states the missing estimate, and
-section 5 what this means for D01.2. **No grade change is proposed.**
+known in which both hold. For this pair at a fixed retained level the bound
+on the low part alone already justifies splitting the limit in the unit
+$q_N$ (Corollary 4). Section 4 states the estimate that is missing for a
+spectral law, and section 5 what all this means for D01.2. **No grade change
+is proposed.**
+
+**Correction, 29 December.** The first version said that on the renormalized
+reading D01.2 needs the high estimate (6). That was too strong. Corollary 4
+is new, and section 5 now names the two points that are really missing.
 
 Everything is conditional on the cited estimates, including their use of
 [November](https://github.com/yang-mills-group/OpenAI-informal-20261115/tree/6ca21d98b4022263fd7f2a3de5b5913b8495ee02).
@@ -137,7 +144,8 @@ $\delta$. The bound holds for every measurable subdivision of the interval
 and with bounded functions of the whole observed history.
 
 **Proof.** Use Lemma 1 with $u=\delta q_N$, Cauchy–Schwarz for
-$[\,\cdot\,]$ and (4). $\square$
+$[\,\cdot\,]$ and (4). For every $u\le1/2$ the same proof bounds the part at
+$c\le u$ by $C_{d,t}\,u/q_N$. $\square$
 
 There is no kernel term. Two rows of opposite chirality cannot fill a
 nonempty kernel (Physical §4). For large $\delta$, (5) also bounds the
@@ -153,13 +161,35 @@ $$
 $$
 
 **Proof.** By Diagonal (1) the part with $c\ge ba_N$ tends to zero for each
-fixed $b>0$. With (5) this gives the last statement. If $q_N\ge\rho a_N$ on a
+fixed $b>0$. The proof of (5) with $u=\min(\delta q_N,ba_N)$ gives the last statement. If $q_N\ge\rho a_N$ on a
 further subsequence with $\rho>0$, choose $\delta$ with $C\delta<\sigma/2$ and
-$b=\delta\rho$. Then $ba_N\le\delta q_N$, so the whole reading is at most
+$b=\delta\rho$. Then $u=ba_N\le\delta q_N$ and $u\le1/2$ for large $N$. The bound for this $u$
+gives at most $C\delta$ below $ba_N$, so the whole reading is at most
 $C\delta+o(1)<\sigma$, a contradiction. $\square$
 
 This is the running of the mass seen in the spectrum. A fixed threshold in
 $c/a_N$ moves to infinite renormalized energy.
+
+**Corollary 4.** Keep $d$, $t$, $f$, $g$ and a bounded observation $Y$ of
+the history. Let $S_N$ be the uncut reading of Corollary 3 and suppose that
+$S_N\to S$. Let $L_N(\delta)$ be its part with $0<c\le\delta q_N$ and
+$H_N(\delta)=S_N-L_N(\delta)$. Then
+$$
+   \sup_N|L_N(\delta)|\le C_{d,t}\|Y\|_\infty\,\delta,\qquad
+   \limsup_{N\to\infty}|H_N(\delta)-S|\le C_{d,t}\|Y\|_\infty\,\delta ,
+$$
+for the $N$ with $\delta q_N\le1/2$. So the low part tends to zero
+uniformly in $N$, and the high part tends to the whole limit as first
+$N\to\infty$ and then $\delta\to0$.
+
+**Proof.** The first bound is (5). The second follows from
+$H_N(\delta)-S=(S_N-S)-L_N(\delta)$. $\square$
+
+Fixed limit (1) gives $S_N\to S$ for the observations admitted there.
+Estimate (6) below is not used. For the positive form of a single row, the
+proofs of Lemma 1 and (5) also give
+$[p_0\sum_{0<c\le\delta q_N}k_c\|fE_c\|^2]\le C_{d,t}\delta$. This is the
+condition of Infrared §3 for this row, with $c/q_N$ as the energy.
 
 ## 4. What is known in each unit
 
@@ -172,7 +202,8 @@ For the opposite pair, first $N\to\infty$ and then the threshold:
 
 In the unit $a_N$ the inner limit is the same for every threshold. Letting
 the threshold tend to zero then gives no further information. In the unit
-$q_N$ the missing statement is
+$q_N$ the pair can be split (Corollary 4). A limit law for the heights
+$c/q_N$ would also need that nothing escapes to infinity, that is
 $$
  \lim_{\Lambda\to\infty}\ \limsup_{N\to\infty}
    \Big[p_0\sum_{c\ge\Lambda q_N}|A_c(f,g)|\Big]=0 .                   \tag{6}
@@ -213,8 +244,8 @@ sign-off either.
    full low-energy contribution as the physical window shrinks". Infrared §3,
    which the ledger cites for D01, has the low part small uniformly in the
    cutoff. With $c/a_N$ as energy the low part is not small and holds
-   everything. With $c/q_N$ it is small for the pair, but then the high part
-   is (6), which is open. The
+   everything. With $c/q_N$ it is small for the pair, and the high part
+   then follows by subtraction (Corollary 4). The
    [GPT-6 scope review](window_physical_scope_dec28.md) §1 regards the
    condition of Infrared §3 as sufficient, not necessary, and allows a
    surviving low limit.
@@ -222,7 +253,12 @@ sign-off either.
    original sources and Physical §1 use $c/a_N$. On that literal reading the
    notes prove convergence of both parts, but only in the sense that the
    answer does not depend on the threshold. On the renormalized reading
-   D01.2 needs (6) and its version for composites.
+   Corollary 4 settles the retained pair at a fixed level $t$. Two points
+   remain. First, the constant $C_{d,t}$ is not shown to be bounded as
+   $t\to\infty$, which a physical field with a delayed start $t(N)$ needs.
+   Second, for more than two gluino slots a low quartet can be filled
+   completely, and no uniform bound on that term is known. Estimate (6) is
+   not one of the requirements.
 
 I think the second reading is the one that tests the theory. I therefore
 would not mark D01.2 complete on the present evidence, although I disagree
