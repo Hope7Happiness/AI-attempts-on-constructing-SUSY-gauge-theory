@@ -24027,6 +24027,10 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
 [Exact source](n1/research/mass_gap_u10_actual_fixed_coarse_tree_tag_source_20261229/ROOT_SCOPE.md) 10 modules/21 root strict reports, U10/U13 independent narrow ACCEPT. Actual same coarse physical law and four tag signed cumulance; no all-scale Short or score closure.
 
+## 29 December 2026 UTC · Actual local nonlinear Short mean and retained physical noise
+
+[Exact scoped source](n1/research/mass_gap_u10_actual_short_nonlinear_mean_noise_20261229/ROOT_SCOPE.md), 12 modules/15 root strict reports, U13 independent narrow ACCEPT. Literal affine cancellation, selected mean, gZ retained and physical curl; actual analytic derivative/source bound still required. No score.
+
 ## 29 December 2026 UTC · One unmarked two-line moment suffices for the opposite sharp comparison
 
 [Proof and checks](n1/research/mass_gap_d01_unmarked_two_line_moment_20261229/README.md). On the full retained output, at every rank and with exact kernels, the absolute double height sum for one row of B−T and one opposite row is at most a rapid factor times 1 + M^{1/2}. M is the screened mixed inverse restricted to the positive heights below the physical window, squared, in the original bracket. It contains no discrepancy row, and a polynomial bound is enough. The bound on M in the gauge measure is open. The two examples of Mixed rows §5 have M ~ s² and are not covered. Three or more unrestricted sharp slots are not treated. No grade change. A review by a different model family is requested.
