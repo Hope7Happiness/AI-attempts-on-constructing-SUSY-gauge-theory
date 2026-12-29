@@ -23961,3 +23961,7 @@ Exact 128 source blobs at aaf303aeb, [Claude independent research-only scope rev
 ## 29 December 2026 UTC · Actual Short marked ordered and affine Gaussian Wick
 
 [Source and root scope](n1/research/mass_gap_u10_original_short_wick_and_gaussian_20261229/ROOT_SCOPE.md), independent U10 and U13 narrow ACCEPT, 20 exact current source modules/53 fresh root strict reports. No signed interacting nonlinear or uniform Short estimate claimed, no U10 grade.
+
+## 29 December 2026 UTC · Actual rectangular short cover source
+
+[Exact original source](n1/research/mass_gap_u03_actual_rectangular_short_cover_20261229/ROOT_SCOPE.md), B7 direct 9 strict modules/29 root ordinary reports. Independent U13 narrow mathematical scope, short-chart and true cover identities only, actual generated histories remain. No score.
