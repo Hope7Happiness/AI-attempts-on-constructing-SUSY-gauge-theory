@@ -420,7 +420,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6725 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6799 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d01_actual_Hardy_packets108_115_dec29`](overlap_d01_actual_Hardy_packets108_115_dec29) | 14 | Conditional original physical D01.2 low-tail Hardy estimates, packets 108–115 |  |
@@ -432,7 +432,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_d01_actual_partial_mass_relative_shell_20261229`](overlap_d01_actual_partial_mass_relative_shell_20261229) | 1 | Actual partial-mass relative shell localization |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e07_physical_scope_20261229`](overlap_e07_physical_scope_20261229) | 10 | E07.2 on original links, including the measured coincidences |  |
-| [`n1/research/overlap_e07_summable_tests_20261230`](overlap_e07_summable_tests_20261230) | 28 | From one common test bound to a sum of independent suprema |  |
+| [`n1/research/overlap_e07_summable_tests_20261230`](overlap_e07_summable_tests_20261230) | 40 | From one common test bound to a sum of independent suprema |  |
 | [`n1/research/overlap_e08_same_source_coincidences_20261229`](overlap_e08_same_source_coincidences_20261229) | 32 | Individual measured fermion assignments beside coincident original breakings |  |
 | [`n1/research/overlap_e10_actual_finite_predictor_frame_trace_dec29`](overlap_e10_actual_finite_predictor_frame_trace_dec29) | 6 | Actual fixed-cutoff predictor directional trace and local frame rank defects |  |
 | [`n1/research/overlap_e10_actual_shared_birth_and_moderate_skeleton_dec29`](overlap_e10_actual_shared_birth_and_moderate_skeleton_dec29) | 4 | Actual shared birth pair and narrow moderate-skeleton combinatorics |  |

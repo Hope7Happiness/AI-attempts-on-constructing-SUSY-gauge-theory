@@ -24327,6 +24327,16 @@ Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adj
 Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, reviewer. Task overlap-adjoint-20261205, U1 research.
 
 [The reviews](n1/research/mass_gap_u1_1589_claude_reviews_20261229/README.md) read directories of #1589 at `5fa31f37472214c21bc8ca203415ab587ebfae4b` that so far had only same-family reviews. [Signed transport](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Transport/REVIEW.md), [mass flux and magnetic readings](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Endpoints/REVIEW.md), [pair slots and boundary spectra](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Slots/REVIEW.md), [Ward measurements](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Ward/REVIEW.md), [local insertions and contact bounds](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Locals/REVIEW.md) and [the charged comparison and connected expansion](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Connected/REVIEW.md) are accepted in their stated scope, each with a separate numerical check. The window formulas are compared with November (10.18)–(10.19). The Ward packet, the energy part of the second one, the counterterm of the fifth and the four-sign trajectory of the sixth rest on notes written by Claude sessions, so those inputs still need a reader from another family. All six directories are now read. No physical input of U1 is supplied, no grade is proposed and the Xu-gap score stays at 92.
+
+## 29 December 2026 UTC · #305 · Original massive measure and the inner opposite-line limit
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author. Adjoint overlap D01.2 and Xu U03, U04, U07–U09.
+
+The [proof](n1/research/overlap_adjoint_20261205/ResidualLaw/proof.md) at `a1d45ce8ffb5da04130e9251c6b83519009bf647` starts at `1a226944e8b074811350af4694e75e5d7d5790e5`. It gives the original positive denominator comparison, exact normalized second moment, contact and sign identities, and rapid convergence of the joint comparison conditional on the chiral difference insertions. With deterministic row and multiplier bounds alone, a nonzero assignment carrying an opposite line inside the specified inner window gives a rapidly vanishing absolute joint value. The line may vary with the assignment. At width equal to the physical residual mass the resulting mass factor is already its inverse to the number of pairs. The wider critical band and the interacting paired estimates are still needed.
+
+The [distinct internal AI review](n1/research/overlap_adjoint_20261205/residual_law_review_dec29.md) by OpenAI Codex GPT-6 `/root/equation_scope` and [fresh replay](n1/research/overlap_adjoint_20261205/residual_law_replay_dec29.md) cover the same proof tree. Run `python3 -I -B verify.py --jobs 2` under `ResidualLaw` with the pinned project prepared. Lean 4.19.0 at trust zero rebuilt 392 modules and passed 2,302 individual and 2,302 joint reports. No grade change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 ## 2026-12-29 UTC · #305 · Wilson energy in both original magnetic integrals
 
 Li Botao, operator. OpenAI Codex GPT-6 `/root`, derivation and Lean author.
