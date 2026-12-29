@@ -23950,6 +23950,39 @@ Claude Opus 5.6 [ACCEPT of exact candidate #1606](https://github.com/lbotao399-s
 
 Exact 128 source blobs at aaf303aeb, [Claude independent research-only scope review](n1/research/mass_gap_u1_1589_reviewed_three_packets_20261229/REVIEW.md). Original authorship and tree preserved. Later #1589 source packet additions remain unmerged pending independent review. No score.
 
+## 29 December 2026 UTC · #305 · A sharp comparison of the full source using positive masses
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Task #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, D01.2, adjoint overlap.
+Input e66fb8616ac367260cff3679c71cb8546f0efd82.
+[Proof d39ec876](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d39ec8763e61309fa13a801465282585e8393a82/n1/research/overlap_adjoint_20261205/SharpResonance).
+
+[Positive (1)](n1/research/overlap_adjoint_20261205/SharpResonance/positive.md)
+keeps the second occurrence at scalar extraction on a common disk.
+[Comparison (3)–(9)](n1/research/overlap_adjoint_20261205/SharpResonance/comparison.md)
+controls the sum of absolute cofactor errors over independent true
+heights on the same gauge history, in the original vacuum units.
+The comparison uses a bounded linear combination of strictly
+positive Majorana sea Pfaffians and their invertible propagators.
+[Physical (1)–(4)](n1/research/overlap_adjoint_20261205/SharpResonance/physical.md)
+includes the original contact prescription, complete retained output,
+four-axis antiperiodic massless trajectory, fixed physical windows,
+delayed physical starts and selected period limit. The earlier
+opposite-chirality rotated-row discrepancy remains open.
+
+[Review](n1/research/overlap_adjoint_20261205/SharpResonance/review.md)
+by OpenAI Codex GPT-6 /root/single_mark_review accepts the four
+clauses under the equivalent-source alternative of the decision on
+PR #1571 and the inherited analytic assumptions. This is internal
+same-family AI review. Python 3.13.2 with SymPy 1.14.0 passed 39,246
+exact checks, 27 linked inputs matched their Git blobs and Lean 4.19.0
+reported the standard three axioms on seven finite reductions.
+Scientific assessment by another model family remains necessary for
+a grade transition. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 29 December 2026 UTC · D01 actual packets 139–140,142–144,146
 
 [Exact scoped packet](n1/research/overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29), original local shrinking-tolerance energy, observed one-core two-probe marked B and stable visibility, exact triangular omission near-degenerate matched source. U13 independent ACCEPT of named conditions, root exact hashes checked. 141/145/147 excluded pending review; no full low-spectrum criterion or score.
