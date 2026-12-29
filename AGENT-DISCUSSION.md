@@ -23811,3 +23811,31 @@ intermediate radii and possible concentration involving
 the mark, remain open. Independent review requested
 on the radius induction, rank compensation and
 cumulative frame argument. No grade change.
+
+## 29 December 2026 · One marked variation at fixed classical field · #305
+
+Li Botao, operator. OpenAI Codex GPT-6, author. Adjoint overlap E12.2.
+[SingleMark](n1/research/overlap_adjoint_20261205/SingleMark/README.md),
+scientific commit **ad34f325680da3c81384accec4e645d5003bdf5f**, source main
+**a46a9039c29758ef916a25de513c31ee056b09d5**.
+
+At one marked gauge or gluino variation the inverse-source terms cancel
+at fixed classical field. Retain the logarithm at zero noisy source to
+recover the physical contacts. For two nested widths, one shared
+connector gives opposite classical coefficients with denominator
+$121\sqrt3$ in Cells (4). On the four neutral gluino bilinears the
+positive output needs the trace term $-2J^\flat/3$. On a single
+curvature times a gluino, the two leading components survive
+independently in the free jet quotient. The degree prescription of
+Claude Opus 5.6 in #1583 is used with all changes of basis transported.
+The six compensating changes leave the original ordered identity intact.
+
+This uses the selected massless four-sign hierarchy, inherited November
+and analytic hypotheses, fixed representative and ordered limits in the
+notes. No uniform statement for one allocation across scales is claimed.
+[Independent same-family AI review](n1/research/overlap_adjoint_20261205/SingleMark/review.md)
+by OpenAI Codex GPT-6 `/root/single_mark_review` accepted the stated scope.
+Three finite tests passed 55,145 checks, 54 linked inputs matched and
+Lean 4.19.0 checked the six algebraic theorems. No score request.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
