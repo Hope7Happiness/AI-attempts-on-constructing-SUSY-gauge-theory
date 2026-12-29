@@ -1,6 +1,6 @@
 # The remaining classes come from one U(1) multiplet
 
-Status: Theorem A and Propositions B and D are written proofs in the formal theory. The table in §3 is a finite calculation modulo a prime, [check_localized.py](check_localized.py). Nothing here depends on the lattice hypotheses of [physical.md](physical.md), and physical.md does not use this note. No second reading yet.
+Status: Theorem A and Propositions B, D and E are written proofs in the formal theory. The table in §3 is a finite calculation modulo a prime, [check_localized.py](check_localized.py). Nothing here depends on the lattice hypotheses of [physical.md](physical.md), and physical.md does not use this note. No second reading yet.
 
 The calculation in physical.md leaves few classes, and they follow a pattern. This note gives the reason. Where `B = b·b` is invertible, SU(2) is broken to U(1). The tree cohomology becomes the algebra of the jets of one boson `β` and one ghost `γ`, and the one-loop charge becomes a simple bracket. Its cohomology is a short list of lines, on which only the number of letters `b` changes.
 
@@ -58,8 +58,7 @@ All are scalars. The multiplicity is one except at `j_0 = 8`. The rows 7 and 8 w
 
 **Corollary C.** *For each `(r,j)` with `j-2r ≤ 8` and all but finitely many `b`, the one-loop page at `(r,j,b)` has the dimension given by the table. The complete charge `d(h)` has at most these classes. Within the table no two entries differ by a possible higher differential, which goes from `(r,j_0)` to `(r+1,j_0+4)`, `(r+1,j_0+8)`, ….*
 
-**Partners.** The rows are doubled: they consist of pairs that differ by `(r,j) = (3,6)`. For `j_0 = 8` these are two pairs `(4,16),(7,22)` and one pair `(7,22),(10,28)`. For `j_0 = -2` this is the invariant cubic form of `sl_2`, `γ_{11}γ_{12}γ_{22}`. In general the quadratic Hamiltonians act on the complex through the dotted rotations, and the leading part of `D` in the number of differentiated letters is a Lie algebra differential with this reductive subalgebra. So its cohomology is a relative cohomology
-times the cohomology of `sl_2`, in degrees 0 and 3. That the whole cohomology has this form is an observation from the table.
+**Partners.** The rows are doubled: they consist of pairs that differ by `(r,j) = (3,6)`. For `j_0 = 8` these are two pairs `(4,16),(7,22)` and one pair `(7,22),(10,28)`. For `j_0 = -2` this is the invariant cubic form of `sl_2`, `γ_{11}γ_{12}γ_{22}`. §6 proves that the whole cohomology is doubled in this way.
 
 An instanton-type term lowers `N` by 4 and `r` by 3 and raises `b` by 1. So it keeps `j_0`, and it goes exactly from the second member of a pair to the first:
 
@@ -115,11 +114,42 @@ Since `D` is a page differential, `D² = 0`. For rank two or more this is an ide
 
 The coupling matrix `Σ_α α_aα_b log β_α` in `W` is that of a one-loop effective theory in which the charged fields are integrated out. So for every gauge group the one-loop charge on composite operators is, where `b` is regular, an abelian theory with this coupling. For higher rank the spaces at fixed degrees are infinite, because the poles at `β_α = 0` are not bounded, and I did not compute the cohomology.
 
-## 6. What is not shown
+## 6. Why the classes are scalars and come in pairs
+
+Budzik et al. observe that `∂_1J_2 - ∂_2J_1` becomes exact at one loop, so that translations and all Hamiltonian vector fields act trivially on the cohomology, and call this holomorphic confinement. In the present variables this is an explicit formula, and it has further consequences.
+
+For a polynomial `f(x_1,x_2)` let `i_f` be the odd derivation that replaces a ghost by `b`, weighted with `f`: `i_fγ(x) = f(x)β(x)`, `i_fβ = 0`, on all jets. This is the action of the mode `∮ f b·b`. Let `L_f` act on `β` and `γ` as the vector field `{f,·}` on functions.
+
+**Proposition E.** *`{D, i_f} = h L_f`, `{i_f, i_g} = 0`, `[L_f, i_g] = i_{{f,g}}`, where `h` is the number with `Σ_{α>0} α_aα_b = hδ_{ab}`, so `h = 1` for SU(2) in the present units.*
+
+*Proof.* On `γ` the left side is `-fΣα{β_α,γ_α}/β_α + Σα{fβ_α,γ_α}/β_α = Σα{f,γ_α}`, and on `β` it is `-Σα{β_α,fβ_α}/β_α = Σα{f,β_α}`. The other two identities are clear. ∎
+
+For SU(2) `i_f` also acts on the lists, without a denominator: `i_fB = 0`, `i_fJ_i = f∂_iB/2 + f_iB`, `i_fS = f(∂_1J_2-∂_2J_1) + f_1J_2 - f_2J_1`, and there `{D,i_f} = L_f` as well.
+
+**Corollary F.** *Let `X` be `D`-closed, in the localized algebra for any simple `g`, or in the algebra of the lists for SU(2) and any `b`. Then every `L_fX` is exact. In particular `h∂_iX = ±D i_{x_j}X`, and every class is represented by a scalar of the dotted rotations.*
+
+*Proof.* `D i_fX = hL_fX`. The rotations act locally finitely, so completely reducibly, and trivially on the cohomology. So only the invariant part contributes. ∎
+
+That all classes in the tables are scalars is therefore not a numerical accident, and it holds for all `N`.
+
+**The pairs.** Let `f` run through the quadratic polynomials. These are the rotations `sl_2`. In the localized algebra of SU(2) the three elements `θ_{ij} = γ_{ij}/β` satisfy `i_fθ_{ij} = ∂_i∂_jf`. So they are a connection in the sense of Cartan for the action of `sl_2`. Let `H_b` be the cohomology of the basic part, that is of the scalars that are killed by all `i_f` with quadratic `f`. Then there is the exact sequence of a principal bundle with group SU(2),
+
+    … → H_b^{r-4} –c_2→ H_b^r → H^r –Θ→ H_b^{r-3} –c_2→ H_b^{r+1} → … .                                   (4)
+
+`c_2` is the invariant square of the curvature of `θ`, with `(r,j,b) = (4,8,-4)`, and `Θ = i_{11}i_{12}i_{22}` has `(r,j,b) = (-3,-6,3)`. All maps keep `j_0` and `b_0`. For a given `j_0` only few `r` occur. With the table of §3 this gives `H_b`, starting from the lowest and the highest `r`:
+
+| `j_0` | -2 | 0 | 4 | 6 | 8 |
+|---|---|---|---|---|---|
+| `r` of the classes of `H_b` | 2 | 4 | 4 | 5 | 4, 4, 7 |
+
+No two of them differ by four, so `c_2` acts as zero and `H = H_b ⊕ x_3H_b` in all rows. So the pairing of §3 is the sphere `S³` in the group of rotations. `Θ` maps the second member of a pair to the first, at the same `N`: for example `(5,1) → (2,4)` at `N = 10` and `(7,1) → (4,4)` at `N = 16`. This is also why these classes cancel in the index. The instanton-type
+terms go between the same lines and lower `N` by 4.
+
+## 7. What is not shown
 
 * No list of all lines. The calculation stops at `j_0 = 8`.
 * Injectivity of `ρ` for all `N`.
-* No instanton element is computed.
+* No instanton element is computed. In particular I do not show that it is proportional to `Θ`.
 * For higher rank, which classes survive.
 
 **Related work.** That classes can be detected on Cartan components is used by A. Z. Khan, [arXiv:2611.29713](https://arxiv.org/abs/2611.29713), for the holomorphic-topological twist of the pure N=2 theory with SU(2). There the whole perturbative cohomology is found, by a proof that also treats the points where Theorem A does not apply. Something similar might settle the injectivity of `ρ` here. For the N=1 theory Budzik et al., [arXiv:2306.01039](https://arxiv.org/abs/2306.01039), list the SU(2) classes at low order. A short search found neither the lines nor (2) and (3). It was not systematic, and no priority is claimed.
