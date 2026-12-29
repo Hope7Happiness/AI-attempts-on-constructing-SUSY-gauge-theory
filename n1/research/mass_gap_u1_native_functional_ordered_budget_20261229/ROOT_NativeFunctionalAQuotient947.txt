@@ -1,0 +1,5 @@
+'XuGap.NativeFunctionalAQuotient947.raw_FE_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeFunctionalAQuotient947.moving_read_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeFunctionalAQuotient947.actual_ordered_centered_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

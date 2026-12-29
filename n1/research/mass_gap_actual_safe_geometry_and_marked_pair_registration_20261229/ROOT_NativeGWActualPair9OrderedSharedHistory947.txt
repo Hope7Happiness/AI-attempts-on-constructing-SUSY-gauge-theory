@@ -1,0 +1,3 @@
+'XuGap.NativeGWActualPair9OrderedSharedHistory947.actual_ordered_pair9_from_shared_history' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

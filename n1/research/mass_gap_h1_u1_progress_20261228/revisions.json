@@ -1741,5 +1741,399 @@
         "blob_sha": "58af74fb5cfc3949f0024f4f92f4d4e3214a4504"
       }
     }
+  },
+  {
+    "atom": "U1.U15",
+    "previous": "1/2",
+    "new": {
+      "grade": "3/4",
+      "basis": "Original same-F native graph/rank-four/projected sample cap, actual Pair(9) marked cofactor/read and positive fixed Haar patch with literal raw RN; exact companion vacuum source provides its same-compensated lower/upper denominator, and final shared-history wrapper ties marked and vacuum densities to one original base measure and terminal map before ordered limits. Fourteen exact new modules and 22 root trust-zero standard reports in #1426. Independently reviewed original marked and denominator ledger derives Pair(9)/(4) finite arithmetic from original actual Local/Connected/Stationary/FirstBoxes/Band primitive norms. Two independent frozen U15 three-quarter criterion ACCEPTs; no unconditional strict ξ or actual U1 proof.",
+      "remaining": "Discharge the original actual multi-age stationary/marked and unmarked primitive RG estimates in the same selected A→P history and formal cutoff/period registration, native Band/graph/sample and actual complete marked/denominator source inputs; no independent U15-specific finite inequality is left in the conditional source architecture. U03/U04/U14 and actual U16 same-record/limit obligations remain; actual full physical source supplier and end-to-end review required for 1.",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_20261227/gap_twisted_pair_dec27.md",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "0f4334c04f2629329b591f6da73ff810f4751549"
+        },
+        {
+          "path": "n1/research/mass_gap_20261227/gap_twisted_pair_review_dec27.md",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "ea2f9a612ef50cbdb41cbeea8b166a2631961a87"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairPhysicalPatch947.lean",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "bc563bded93b2fb59d8ab2f2d9480cff692255b4"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairFixedMarginPatch947.lean",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "44cc5df81859d5061cdf79ffed99a27276ada00f"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairFloorMarginPatch947.lean",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "31b2e4a71b853dca91daa2927cf5abf41cd987e4"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairRankSourcePatch947.lean",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "0d8a38f9314bfd18a01b3ade4b0828f39254a78e"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairGraphSourcePatch947.lean",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "ba11b5da2d455c4c4d6258fd6dfc039c8a081b54"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualProjectedSampleCap947.lean",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "76802840e4d9c4df19fcab47b8b6e47ab240ac6c"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairAllSourcePatch947.lean",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "5ceb963e3bbb275b1177cd81f6a317dea917ce9f"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairRawHistorySourcePatch947.lean",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "b6fa3565f5b7be70bfccf50684d8c3736dd45032"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9SampleRawHistorySourcePatch947.lean",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "2b3dffdbb21bc62713a2d1446201f3c2d132ab62"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9FloorSampleRawHistorySourcePatch947.lean",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "5c9e8e87aa89aae042e52d4c0f87064f0412e73d"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9OrderedFixedSource947.lean",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "e8bcd0a0970149fdebde9b4361323b078d396652"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePairActualVacuumSource947.lean",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "a5f7c80fe7ae98e5c1683e68ad84421d3c4c5534"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9OrderedVacuumSource947.lean",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "dc836eecad4ca1b82970645c051b51e66a678d52"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9OrderedSharedHistory947.lean",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "731afc92b3c408d7d77aeb87752022d1c50b37bb"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/Native-Pair9-full-two-mark-and-companion-fixed-period-denominator-error-ledger-dec29.md",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "d0d2c4d9b15bdebd4b286a72e05fc81462fbad1d"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/Native-Pair-original-fixed-terminal-Haar-patch-and-raw-RN-source-binding-dec29.md",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "d4c2ff45302aba36c2c9e4a80e7651aaf26d3d46"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/U15-actual-native-strict-source-chain-frozen-three-quarter-600-dec29.md",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "83dcade85cfd349df27650c52af534bf08505f2f"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/U08-U15-frozen-independent-criterion-receipt-947local-dec29.md",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "569ccabd6b89b1b1df99c8be21c2d20170b51bb1"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/ROOT_NativeGWActualPair9OrderedSharedHistory947.txt",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "504eae8e472ae365a18c13fa69faba123ec1b96f"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/ROOT_NativePairActualVacuumSource947.txt",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "0de7e7249640f49276cda6a298e01a52e5cd933f"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/SOURCES.sha256",
+          "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+          "blob_sha": "003179f22be3f05eff57b954554f2320da6af694"
+        }
+      ]
+    },
+    "review": {
+      "id": "U15-actual-same-history-native-terminal-three-quarter-600-947-20261229",
+      "date": "2026-12-29",
+      "author": "OpenAI Dot 944_ward_math, actual native marked and vacuum source; separate root strict replay",
+      "reviewer": "OpenAI Dot 600_remaining_value independent frozen criterion ACCEPT, corroborating 947_breaking_local independent frozen criterion ACCEPT",
+      "scope": "Two independent narrowly scoped ACCEPTs 1/2 to 3/4 only after immutable actual main proof integration #1426: all remaining original physical primitive and same-record typed registration remain named. No completed U15 atom, no U16/U17, official Xu-gap or flagship score credit.",
+      "receipt": {
+        "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/U15-actual-native-strict-source-chain-frozen-three-quarter-600-dec29.md",
+        "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+        "blob_sha": "83dcade85cfd349df27650c52af534bf08505f2f"
+      }
+    }
+  },
+  {
+    "atom": "H1.A2",
+    "previous": "3/4",
+    "new": {
+      "grade": "1",
+      "basis": "Exact final actualTaggedCommonNormalizedChart binds original tagged faithful common E, selected Z and F, physical P/Q/bar/grade common domain, original descentPhase and mixed derivatives, literal compact translated tests, same-field dagger, actual full κ=2 normalized FZ stress including metric trace, conservation/parity and original fixed-profile Application Ward into a single ActualNormalizedChart. No independently given WeakNormalization, hNorm, hEven, dagger or alternate field. Original exact source registration and measured Algebra(17),(18)/Application §2 are the declared conditional H1 A1-sector inputs, not an actual lattice-existence requirement. Root 55 strict reports on 18 modules and 78 exact existing D4 donor reports, independent 944 and 851 frozen full criterion ACCEPTs, author final strict23.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/SpinMultiplet.lean",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "13f21c8f4309217c42ec0d0f789152e70a677353"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/WallStress.lean",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "d3d81f17c43c4516bfea95d4d730d02dd8b010fd"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualEnergyTranslationGenerator.lean",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "9ea3b0fda934d245bb50f7bedb74522f2653fff4"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualMeasuredFZStressBlocks.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "15d669c56765a8cf68e3b2addc12c25677c3f31e"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualFixedOriginalStressProfile.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "fb85253e523419424cfe1f91a42a0e928273b371"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualStressNormalizationFromOriginal.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "243f1de9aae998f38aed4c896eaa21b3a501f0d2"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualCommonMeasuredStressBlocks.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "4b27db3c1329177b90334d7654c529e19b70c2c6"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualCommonMeasuredStressIdentify.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "31dd750567ec7a38ae345aec35669c74625e24d6"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualTaggedChartRepresents.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "a338464db538946d6610fe33f877c220eb1bd38e"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualFZStressOriginalNormalization.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "fe1692f5e8f3275e122fdfe947f90f7f15462570"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualTaggedCommonEquivDerivative.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "c7942040d51b18e5d0cc1e678b2b2a2c98f19ea6"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualFaithfulChartReality.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "88fceae32326b0d2d6f04c5dbbfd600b250181a8"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualFaithfulChartAllTests.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "4fbe237c69ab04cd1f740630505c0f5f087f2b9f"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualNormalizedChart.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "b9c58a492c28bd323a4c87c811a9cce01240b4aa"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualTaggedCommonNormalizedChart.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "d95396c4182a8a7b7f3c21fa12f7975691866d1f"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualSUSYDerivativeAdjoint.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "b1d68cdef684d0754aafededa106650a7684f6d1"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualCommonFieldDagger.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "e7ef768f4235f7e6413180a6a519449723f677ce"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualTaggedCommonEquiv.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "8a49b93236ac79e0f125ac56b782e12c38c1bd0f"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualTaggedCommonEquivWard.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "52c7dc2d1776f1595d0158fbcc4f790de8333b17"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualCommonParityProject.lean",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "8ccee8124a7ebad100e6faa8d2d7e9dda6e52c70"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ROOT_ActualTaggedCommonNormalizedChart.txt",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "eae7296d59f54631f9b6e4d6012c588f07d361a5"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/H1-A2-945-frozen-criterion-final-author-receipt-dec29.md",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "a140ae745418e79efda6a4d7e89b5ccf82e4db8a"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/H1-A2-frozen-criterion-independent-full-connector-review-944math-dec29.md",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "3c6159156c0d9b41003dd2d3e6c6d155eeccc9fa"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/H1-A2-frozen-criterion-independent-851-ACCEPT-dec29.md",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "6a2470bc4a7c4be41ba21e479e7cf5a479416d95"
+        },
+        {
+          "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/SOURCES.sha256",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "f200540b6b74b257d49204f8f383e6e60a9fe450"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ROOT_A2_minimal_existing_native_D4_78.txt",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "6e678aa9fec7c483cf63664a4570c3bc532e51f9"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ROOT_A2_minimal_existing_D4_SOURCES.sha256",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "25919fb579a54aec60047a1bb7cbe7ce2117f69f"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "73c0755ff6ccb44c5aed0196ce2dcff814558b8f"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "5fdc4007b02847b5bae766d53876d553a19fee4e"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md",
+          "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+          "blob_sha": "3d37f7dc1b91786a7556e9a66f32785911267f97"
+        }
+      ]
+    },
+    "review": {
+      "id": "H1-A2-actual-tagged-normalized-chart-944-851-20261229",
+      "date": "2026-12-29",
+      "author": "OpenAI Dot 945_scope_review actual same-tagged normalized chart; root independent strict replay",
+      "reviewer": "OpenAI Dot 944_ward_math independent full conditional frozen criterion; 851_published independent corroboration",
+      "scope": "Two independent exact A2 grade-one ACCEPTs on the unchanged declared H1 A1 abstract sector only. Same original measured source, normalized phase, generator and compact field on the same common domain; does not discharge lattice U1, B/C/D or terminal H1 hypotheses. Source evidence main #1428 exact verified.",
+      "receipt": {
+        "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/H1-A2-frozen-criterion-independent-full-connector-review-944math-dec29.md",
+        "commit": "dc65fa8f274f040cb0566e874df5f055e82c7bda",
+        "blob_sha": "3c6159156c0d9b41003dd2d3e6c6d155eeccc9fa"
+      }
+    }
+  },
+  {
+    "atom": "U1.U16",
+    "previous": "1/2",
+    "new": {
+      "grade": "3/4",
+      "basis": "Original Functional common A/P finite marked typed occurrence comparison, simultaneous merged same A scalar/field and exact first-owner arithmetic, FE(15) actual moving selected A-null on ordered fixed-period cutoff then period, original same compensated P numerator/empty spectator normalization and exact native ordered Submodule.liftQ connector, and lowest weight3 raw Matching physical relation. Three independent root strict standard reports on NativeFunctionalAQuotient947; independently reviewed original source-level complete finite comparison and source transfer, exact two independent frozen U16 three-quarter ACCEPTs after actual #1430 main evidence. No independent new scalar fit or diagonal limit, no U17/nonzero ξ.",
+      "remaining": "Construct and register actual whole common A/P source records, original held/window/negative/support/repair predicates and full primitive long tails at actual same normalization, with U03/U04/U10/U15 and selected physical field inputs. The ordered local separated quotient mathematics and marked transfer are explicit under original primitive contracts; full typed actual source implementation and independent final proof remain required for grade 1.",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_20261227/gap_periodic_functional_dec27.md",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "5b97cfa598c48f5c59d61b9f3732494cbe89a2e7"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "73c0755ff6ccb44c5aed0196ce2dcff814558b8f"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_functional_ordered_budget_20261229/NativeFunctionalAQuotient947.lean",
+          "commit": "9beac74e97794f8b04a176381a9dbb0cf609df7e",
+          "blob_sha": "5b15fa38471c043640d261e990143817bc6069e2"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_functional_ordered_budget_20261229/ROOT_NativeFunctionalAQuotient947.txt",
+          "commit": "9beac74e97794f8b04a176381a9dbb0cf609df7e",
+          "blob_sha": "a436885a8e16047b0918e522c9da116948e108bc"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_functional_ordered_budget_20261229/Native-Functional5-actual-merged-variable-same-A-scalar-ordered-word-ledger-dec30.md",
+          "commit": "9beac74e97794f8b04a176381a9dbb0cf609df7e",
+          "blob_sha": "19a39a1af011a054b46ac876fdfc03ffa5b77a73"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_functional_ordered_budget_20261229/Native-Functional3-actual-common-lift-finite-marked-typed-occurrence-comparison-dec30.md",
+          "commit": "9beac74e97794f8b04a176381a9dbb0cf609df7e",
+          "blob_sha": "46b5bff0795b29dab00448810a5cdc74d7c40041"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_functional_ordered_budget_20261229/Native-Functional7-actual-FE15-moving-A-null-ordered-P-quotient-dec30.md",
+          "commit": "9beac74e97794f8b04a176381a9dbb0cf609df7e",
+          "blob_sha": "5e8a1214eeda147190b1d3af390c598da415f9b5"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_functional_ordered_budget_20261229/Native-Functional8-actual-lowest-bilinear-exact-old-to-common-raw-source-matching-dec30.md",
+          "commit": "9beac74e97794f8b04a176381a9dbb0cf609df7e",
+          "blob_sha": "fd5bf4be19583129937d07a3f9d4a1fdcf1b1fe1"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_functional_ordered_budget_20261229/U16-frozen-independent-three-quarter-944math-dec30.md",
+          "commit": "9beac74e97794f8b04a176381a9dbb0cf609df7e",
+          "blob_sha": "fc52da1337a2498ed4a0b6c8a09d4671ea7f072e"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_functional_ordered_budget_20261229/U16-actual-Functional-typed-source-ordered-quotient-frozen-three-quarter-600-dec30.md",
+          "commit": "9beac74e97794f8b04a176381a9dbb0cf609df7e",
+          "blob_sha": "7362fd3bec819336ab83fb0caaf23d2652eee44e"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_functional_ordered_budget_20261229/U16-frozen-independent-criterion-receipt-947local-dec30.md",
+          "commit": "9beac74e97794f8b04a176381a9dbb0cf609df7e",
+          "blob_sha": "5e4bcbf2e72244d9d55e38928fa54812717f7e16"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_functional_ordered_budget_20261229/SOURCES.sha256",
+          "commit": "9beac74e97794f8b04a176381a9dbb0cf609df7e",
+          "blob_sha": "188a0b8360583ec5223e9c3dec1c4d3447932a11"
+        }
+      ]
+    },
+    "review": {
+      "id": "U16-actual-ordered-A-null-functional-600-947-20261229",
+      "date": "2026-12-29",
+      "author": "OpenAI Dot 944_ward_math source derivation; root independent actual strict quotient replay",
+      "reviewer": "OpenAI Dot 600_remaining_value and 947_breaking_local independent frozen criterion three-quarter ACCEPTs",
+      "scope": "Independent exact U16 1/2→3/4 only after verified actual main source #1430. Most original common-marked scalar/field/quotient mathematics paid; actual same-record physical typed provider and named upstream residual remain. No atom closure, no U17/ξ, no official Xu or flagship grade.",
+      "receipt": {
+        "path": "n1/research/mass_gap_u1_native_functional_ordered_budget_20261229/U16-actual-Functional-typed-source-ordered-quotient-frozen-three-quarter-600-dec30.md",
+        "commit": "9beac74e97794f8b04a176381a9dbb0cf609df7e",
+        "blob_sha": "7362fd3bec819336ab83fb0caaf23d2652eee44e"
+      }
+    }
   }
 ]

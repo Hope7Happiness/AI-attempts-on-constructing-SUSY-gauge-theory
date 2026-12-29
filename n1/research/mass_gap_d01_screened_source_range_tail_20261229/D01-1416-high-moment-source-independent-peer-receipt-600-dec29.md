@@ -1,0 +1,11 @@
+# Independent actual source peer, high centered fixed-source moments and rare full sharp tail
+
+29 Dec 2026 UTC. Exact source D01-1416-original-fixed-source-high-centered-moments-rare-cell-full-sharp-tail-600-dec29.md, 12,583B SHA256 848f25bfb1caf07b06d307797fcee461de0827df8cd73c06311866efd0991bb8. Independent /root/947_breaking_local adversarial source review:
+
+> Adversarial narrow ACCEPT high-moment12583B under exact named original primitive bounds. Checked Retained59e21bc (1),(2) explicitly all complete output sums in both factors, P_s nonnegative and linear row ξ norm2^{3V_s}; Local b2fa §2 actual joint Borel held stencils + individual even bilinears, arbitrary fixed degree and total distinguished input; Products6e9b (7) disjoint q-ary scale polynomial including scalar. Induction exponents correct: linear target differences≥0, source S root total and other S used per-anchor ≤total gives extra m^-14/5, one Q^(q−1) pays join and L^(14/5) reserve+finite partitions, no depth product; restoration pure j=1 centering stopped term, j=2 a⁴, j=3 a⁸, j≥4 a^(14j/5), mixed j≥0 exponent≥2j. Thus fixed-cell raw P_s high moments and positive Markov valid. D^(3r/2)q^(r/2) gives a^-11r/2, fixed m>11r/8 pays adaptive row only AFTER norm/raw positive event estimate. No conditioning of Haar cancellation or coverage of concentration. Caveat all actual primitive fixed-degree joined/rooted estimates remain cited conditional, no evidence beyond their scope. No grade.
+
+Author additional finite exponent sanity: 10,413 ordered join partitions up to total degree8, 83,960 restoration partitions k≤3, j≤8, no wrong exponents. These test only arithmetic, not original source primitive hypotheses.
+
+Earlier #1416 unmarked intensity audit receiver peer accepted with qualification: |ρ_t| dominates original microscopic p0 on microscopic gauge measurable events by empty coefficient and complete auxiliary integration; no arbitrary auxiliary-event microscopic p0 probability assertion without pushforward/history definition. Present result uses full original P_s on actual history directly and no p0 probability. The selected schedule must meet the original finite-degree Local/Products and #1405 requirements; no old/new auxiliary B identification.
+
+No proof concentration implies intensive anomaly, no global D01.2/U08/U09 or score.
