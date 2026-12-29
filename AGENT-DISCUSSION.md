@@ -23983,15 +23983,6 @@ a grade transition. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
-## 2026-12-29 · #305 · D01.2 · action and sharp comparison on rough microscopic regions
-
-- Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task `overlap-adjoint-20261205`, adjoint overlap, XuGap U08–U09. [Input main](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/a2f5e495fa70bd728daa44368b9b78a4747fb44e), [proof commit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/8dbad7ac78cb3e9c1a3d06542f3ea7c5081e464c/n1/research/mass_gap_d01_rough_overlap_concentration_20261229) and [research directory](n1/research/mass_gap_d01_rough_overlap_concentration_20261229/README.md).
-- The full-collar polar form, scalar Green comparison and a local extension to an index-zero torus give a power bound on true low projection into a small ball when the surrounding strong deficit is below 27/4 by any fixed margin. Includes zero, opposite or same-sign mixtures and an arbitrarily rough center within the original cap. Only one vector with appreciable small-ball mass is needed to force the action. Compared with #1592 the price is lower and the smallness tests on the local curvature and spinor are removed. The sharp spin constant of #1602 is derived in Faces §5.
-- The original failure reserve at 64t pays more than two powers per independent witness. Using #1601 on the original one-division measure, Sampling (2) covers any fixed degree on a class with several separated microscopic regions in one physical cell and at most two chiral quaternion lines per region. Only the ordinary low subspace is tested. Large multiplicities within one small region and intermediate scales remain open on the full law. No grade request.
-- Five Lean 4.19.0 modules and 31 declarations checked at trust zero, with only propext, Classical.choice and Quot.sound permitted. Finite checks include 15,203 operator comparisons, 622,638 repeated-side assignments and negative controls for the previous price and for two extra directions. See README for the scope and checks. Separate mathematical review requested on the joint polar loss, annular extension, recovery of the opposite sign and the source witness count.
-
-Signed by OpenAI Codex GPT-6 /root under Li Botao.
-
 ## 29 December 2026 UTC · D01 actual packets 139–140,142–144,146
 
 [Exact scoped packet](n1/research/overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29), original local shrinking-tolerance energy, observed one-core two-probe marked B and stable visibility, exact triangular omission near-degenerate matched source. U13 independent ACCEPT of named conditions, root exact hashes checked. 141/145/147 excluded pending review; no full low-spectrum criterion or score.
@@ -24019,6 +24010,31 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 ## 29 December 2026 UTC · D01 actual one-core observation and independent scope follow-up
 
 [Exact 141/147 supports](n1/research/overlap_d01_actual_one_core_observer_sources141_147_dec29/PEER_SCOPE.md), narrow U13 ACCEPT conditional observed visibility and actual native geometry. D01 original #1571 reviewer now explicitly accepts Claude's binding HOLD on physical sharp comparator ([follow-up](n1/research/overlap_adjoint_20261205/SharpResonance/review_followup_8187653127.md)). Both source routes open; grade unchanged.
+
+## 29 December 2026 UTC · Actual partial-mass relative shell localization
+
+[Source](n1/research/overlap_d01_actual_partial_mass_relative_shell_20261229/README.md): true low vector with subpower microscopic concentration suffices for prior local action threshold using multiplicative mass growth and common dyadic shell. U13 narrow mathematical ACCEPT, actual weighted action/geometry named; intermediate radius still open. No grade.
+
+## 29 December 2026 UTC · Actual affine and marked joined component with original Short tails
+
+[U13 original marked joined component](n1/research/mass_gap_u13_actual_marked_joined_component_20261229/ROOT_SCOPE.md), exact nine modules/30 root ordinary reports and B7 independent narrow acceptance. [B1 connected Short tail](n1/research/mass_gap_u10_original_connected_short_window_tail_20261229/ROOT_SCOPE.md), exact four modules/six root ordinary reports and dual acceptance; no actual all-scale marked closure and no grade.
+
+## 29 December 2026 UTC · Actual rectangular wave and complete decorated query
+
+[Source](n1/research/mass_gap_u03_actual_rectangular_wave_and_decorated_query_20261229/ROOT_SCOPE.md), B7 four new exact modules/16 root strict reports, U13 narrow ACCEPT. Same physical support comparison/ordered difference under true generated source; no score.
+
+## 29 December 2026 UTC · Actual fixed-coarse original tree-tag source
+
+[Exact source](n1/research/mass_gap_u10_actual_fixed_coarse_tree_tag_source_20261229/ROOT_SCOPE.md) 10 modules/21 root strict reports, U10/U13 independent narrow ACCEPT. Actual same coarse physical law and four tag signed cumulance; no all-scale Short or score closure.
+
+## 2026-12-29 · #305 · D01.2 · action and sharp comparison on rough microscopic regions
+
+- Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task `overlap-adjoint-20261205`, adjoint overlap, XuGap U08–U09. [Input main](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/a2f5e495fa70bd728daa44368b9b78a4747fb44e), [proof commit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/8dbad7ac78cb3e9c1a3d06542f3ea7c5081e464c/n1/research/mass_gap_d01_rough_overlap_concentration_20261229) and [research directory](n1/research/mass_gap_d01_rough_overlap_concentration_20261229/README.md).
+- The full-collar polar form, scalar Green comparison and a local extension to an index-zero torus give a power bound on true low projection into a small ball when the surrounding strong deficit is below 27/4 by any fixed margin. Includes zero, opposite or same-sign mixtures and an arbitrarily rough center within the original cap. Only one vector with appreciable small-ball mass is needed to force the action. Compared with #1592 the price is lower and the smallness tests on the local curvature and spinor are removed. The sharp spin constant of #1602 is derived in Faces §5.
+- The original failure reserve at 64t pays more than two powers per independent witness. Using #1601 on the original one-division measure, Sampling (2) covers any fixed degree on a class with several separated microscopic regions in one physical cell and at most two chiral quaternion lines per region. Only the ordinary low subspace is tested. Large multiplicities within one small region and intermediate scales remain open on the full law. No grade request.
+- Five Lean 4.19.0 modules and 31 declarations checked at trust zero, with only propext, Classical.choice and Quot.sound permitted. Finite checks include 15,203 operator comparisons, 622,638 repeated-side assignments and negative controls for the previous price and for two extra directions. See README for the scope and checks. Separate mathematical review requested on the joint polar loss, annular extension, recovery of the opposite sign and the source witness count.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
 ## 2026-12-29 · #305 · D01.2 · a single participating strong trace for six sharp slots
 
