@@ -309,7 +309,7 @@ overlap operator has exactly four zero modes, all of plus chirality, and its oth
 are at least `c/n`. The note proves this for the operator blocked to the terminal scale, which is
 not defined in these files. [MG Twisted band (1), (5)] -/
 def FourModes : Prop :=
-  ∃ (c : ℝ) (n₀ : ℕ), 0 < c ∧ ∀ (n : ℕ) [NeZero n], n₀ ≤ n → Even n →
+  ∃ (c : ℝ) (n₀ : ℕ), 0 < c ∧ ∀ (n : ℕ) [NeZero n], n₀ ≤ n → 4 ∣ n →
     ∃ U₀ : XuGap.ActualFiniteSU2OverlapU01.Config n, ∀ U : XuGap.ActualFiniteSU2OverlapU01.Config n,
       (∀ l i j, ‖XuGap.ActualFiniteSU2OverlapU01.fundamental (U l) i j -
         XuGap.ActualFiniteSU2OverlapU01.fundamental (U₀ l) i j‖ ≤ ((n : ℝ) ^ 4)⁻¹) →

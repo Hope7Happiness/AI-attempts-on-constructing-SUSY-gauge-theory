@@ -24,7 +24,8 @@ THEOREMS = """final_of_existence FinalMassless.final FinalAE.final Final.vacuum 
 expect_rows Trajectory.sites_unbounded Trajectory.not_repeated trajectory_massless renormalization_nonempty labelDim_finite
 bilinear null_strict mean_corr_unique corr_unique excited_of_good not_zero not_limit_zero not_ren_zero""".split()
 MAP = """vacuumNonzero compactness_countable center_inputs base commutant_commutative dim_mono dim_finite dim_top
-LatticeGap.U05.vacuumEnergyZero LatticeGap.U11.charges LatticeGap.U13.stressCharge LatticeGap.U13curl.curlExact""".split()
+LatticeGap.U05.vacuumEnergyZero LatticeGap.U11.charges LatticeGap.U13.stressCharge LatticeGap.U13curl.curlExact
+LatticeGap.U16.periodic_extraction LatticeGap.U17.auxiliaryTransfer""".split()
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 

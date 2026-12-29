@@ -39,7 +39,7 @@ short distance expansion, coefficients in sectors; tube, continuation, Euclidean
 injective field; direct integral, fibre, disintegration. The READMEs of the U03–U06 and U10 packets named above
 were read, not every file.
 
-## 2. U10 (energy zero), U11 to U13
+## 2. U10 (energy zero), U11 to U17
 
 `ValueSquared` (C5) is proved, see `LatticeGap/ValueSquared.lean`. It has no upstream number.
 
@@ -97,10 +97,81 @@ at README level: their physical inputs are explicit hypotheses and none is deriv
 One of our nodes says more than its source: `StressTranslates` is about all local fields, while Stress Theorem 1 (8) is about the fields
 of the current multiplet. The Sector note §2 states the general case, but no note writes its proof.
 
-### U14 to U18
+### U14 to U17
 
-U14 to U17 were compared with the notes so far, not yet with merged Lean theorems (the `Magnetic*` folders and the U14 and U15 packets). `NODES.md` §3 has the parts of `XiNonzero` and the source of each part. U18 is
-the merged `GoT.gapOfTheory`: `final_of_nodes` applies it.
+`MG` = `mass_gap_20261227`. No node here follows from a merged theorem. The notes and the `Magnetic*` files have gluino mass zero;
+for a mass `m > 0` we found no source for `PairSaturation`, on paper or in Lean.
+
+| Node | Status | Upstream theorem | Commit | Application |
+|---|---|---|---|---|
+| FourModes (U14) | different object (read only; the parts for our operator exist) | `XuGap.MagneticGrid.dirac_estimates`, `OA/NativeGrid/DiracKernel.lean`; `centeredFine`, `OA/MagneticSector/WideBand.lean`; `fine_blocks`, `OA/MagneticFine/FinePlus.lean` | `136cd7563`; `501d14c3a`; `433b1b323` | none: 1253 modules (133,000 lines) to compile |
+| PairSaturation (U15) | different object | `held_ratio`, `OA/MagneticSource/HeldLower.lean`; `quotient_interval`, `OA/MagneticTest/JetBounds.lean`; `magnetic_positive`, `OA/MagneticSector/WideOriginal.lean`; `ActualPair9CutoffSource.lower`, `mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9OrderedFixedSource947.lean` | `25f786f01`; `07af070ba`; `501d14c3a`; `1bbacd816` | none: 534 modules for `HeldLower`, 1259 for `WideOriginal`, 297 for `...FixedSource947` |
+| PeriodicFunctional (U16) | **fits with a named hypothesis open**, first step only | `bounded_complex_tests`, `mass_gap_u1_native_functional_ordered_budget_20261229/NativeFunctionalBoundedTests947.lean` | `2b7858abb` | `PeriodicExtraction.lean`, `LatticeGap.U16.periodic_extraction` |
+| AuxiliaryTransfer (U17) | **fits with a named hypothesis open**, last step only | `actual_rotated_scalar_equal`, `mass_gap_u1_native_same_sector_scalar_20261229/NativeWardScalar947.lean` | `958d1cada` | `TransferScalar.lean`, `LatticeGap.U17.auxiliaryTransfer` |
+| PlusField | nothing found | | | |
+| EuclideanSymmetry | nothing found as a whole | One clause, `ChargeFour.exact`, is close to `NeutralShell.exactness`, `OA/CommonRing/NeutralShell.lean`, where the ranks that give exactness are structure fields | `871fd006d` | none |
+| TwoPointIsXi | different object | `flux_square`, `OA/PhysicalSelection/FluxSquare.lean` | `ee745d4f0` | none: 183 modules |
+
+#### Open hypotheses of the two applications
+
+- **PeriodicFunctional.** Proved: if each of countably many words of P is bounded for all large periods and cutoffs, then one choice `q, e` makes all
+  of them converge, and all limits of A are kept. Open: the bound itself; the step from countably many words to all words and tests; `Rules` and
+  `Periodic` for the limit; that the limit depends only on the labels of A; `CommonExpansion`; `PlusInP`. These are the content of the note.
+- **AuxiliaryTransfer.** Proved: `AuxiliaryTransfer` follows from `ShellInput`. This is only the linear algebra at the end of MG Nonvanishing §3. Open in
+  `ShellInput`: the pair in P is a constant `ξP` ((5), (6)); the mean value in P of a `δb 0` variation is zero ((5)); expansion coefficients that are
+  covariant and closed up to an error that tends to zero ((8), (10)); a finite average over rotations and charges (compact groups, no physics).
+  The third clause should follow from `CommonExpansion` and the Ward identities of A. We did not prove that.
+- A better target for the next step: `SeparatedVariation.periodic` (`OA/CommonRing/SeparatedVariation.lean`, `871fd006d`, only 6 modules). It proves "closed" from the
+  Ward identity, but its expansion on varied words is a field. `PeriodicRows.periodic_from_null` (same directory) also proves the zero mean value, from data on null labels.
+
+#### Why it does not fit
+
+- **FourModes.** `dirac_estimates` is about `bandDirac d.F` for any `Band U B`, with `U` in the ball of radius `n^-4` around the reference. `fineBand` and `centeredFine`
+  build such a band from the **microscopic** overlap itself, so the operator is not the obstacle. The seam and the Wilson operator have the same formula as ours
+  (compared by reading). The operators blocked to a terminal scale are in `native_witness` and `patch_result` (`OA/NativeGrid/`, `136cd7563`): `n = 32·3^i·3^l`, all depths, same ball,
+  bounds uniform in the depth. But they take the stationary matrix as a hypothesis (`ConnectedRows`). All of this is near one reference, not the full integral.
+- **PairSaturation.**
+  - `magnetic_positive`: microscopic operator, the full integral, vacuum and pair positive, no analytic hypothesis. But the lower bound `finiteRatio` depends on the cutoff, holds
+    for late cutoffs only, and goes to zero with the spacing.
+  - `held_ratio` and `quotient_interval`: bounds that do not depend on the cutoff, from both sides. But the expansions of the integral are fields of the structures
+    `Held` (`Marked`, `Unmarked`) and `JointTags`. No merged theorem constructs `Held` or `JointTags` for the interacting integral.
+  - `ActualPair9CutoffSource.lower`: a lower bound chosen before cutoff and period, on abstract measure spaces. The pair density formula and its error, the terminal map and
+    the lower bounds of the weights are fields.
+  - `mass_gap_u15_localized_same_P_BPS_reference_20261229` has no Lean, and its review claims no interacting lower bound.
+- **PeriodicFunctional.** `ordered_cutoff_period_selection` (same packet, `2b7858abb`) chooses a different cutoff sequence for each period. Our node needs one, so we used `bounded_complex_tests`
+  twice. `actual_ordered_centered_quotient` (`NativeFunctionalAQuotient947.lean`, `3b47cb135`) and `PeriodicRows.descend` show that null labels of A vanish in P, but from assumed rows. No lattice object occurs.
+- **AuxiliaryTransfer.** Upstream's whole chain is `physical_selected_gap` (`OA/PhysicalSelection/PhysicalSelectedGap.lean`, `ee745d4f0`, 999 modules): `0 < margin ≤ Re ξ` from the structures
+  `MarkedHistory`, `RawPair` and `PhysicalPair`. They contain U15, U16 and the expansion as fields. Upstream compares P with A only from above (`periodic_floor`), which is weaker than our `ν(φφ) = ξ`.
+- **PlusField.** `actualFaithfulScalar_point_label` (`mass_gap_u1_native_same_sector_scalar_20261229/NativeActualChiralScalarPoint947.lean`) assumes that the scalar is the given label (`hLabel`).
+- **EuclideanSymmetry.** No theorem on restored rotations, the charge modulo four, or Ward identities for lattice limits. The `CommonRing` files take them as fields.
+- **TwoPointIsXi.** `flux_square`: the point field applied twice to the vacuum gives `ξ Ω`, without uniqueness of the vacuum. That is the right content. But `ξ` is the number in an
+  expansion on separated words (`RawPair`, a structure), not the number in our `RingAt`, and the fields come as heat families.
+
+#### What is missing for U15
+
+One estimate, MG Twisted pair (4): with `u₀` the subtracted energy, `c ≤ e^(-u₀) Z_P(f,g)` and `c ≤ e^(-u₀) Z_P ≤ C`, with `c, C > 0` that depend neither on the cutoff `N` nor on the period of A.
+In upstream's terms: construct `Held` and `JointTags` for the interacting integral at every cutoff, with one choice of constants. That needs
+- the density left after integrating out all steps, on the magnetic ball (pair) and on the flat ball (vacuum), as `exp` of a sum whose total is at least `-C(1+x)n^4` (`Marked.original`, `prices`, `exponent`);
+- an absolute bound of the same density everywhere, for the upper bound (`JointTags.control`, `original`);
+- the stationary matrix with its decay (`ConnectedRows`, U03).
+
+Equivalent form in Lean: `separated_criterion` (`OA/MagneticSector/PairCriterion.lean`, `501d14c3a`): eventual upper and lower bounds of the normalized pair, and a lower bound of a variance.
+Upstream's notes of 30 December say the same: the crude vacuum bound "does not establish Pair's fixed-period cutoff-independent positive margin"
+(`mass_gap_complete_history_moving_observer_magnetic_chart_sources_20261230/`, note on the massless flat ball).
+
+#### `FourModes`
+
+With `4 ∣ n` the node should follow from the three theorems in the table, with `c = ε/192` and small glue lemmas. This is a reading, not
+compiled. For `n ≡ 2 mod 4` nothing merged decides it, so the node asks `4 ∣ n`.
+
+#### Read and not read
+
+- Statements read: the theorems named above and their structures; the U15, U16 and U17 packets of 29 December; the main `CommonRing` and `PhysicalSelection` files.
+- Notes: Nonvanishing in full; Twisted band, Twisted pair, Periodic functional and the Gap application in part.
+- README only: both U14 packets, `mass_gap_periodic_sign_and_pressure_20261229/18`, `mass_gap_u13_actual_P_winding_and_mixed_hit_20261229`. Of the 30 December packets three U15 notes were read in part.
+- Not read: upstream's proofs, `MagneticScatter`, the U03 and U13 packets that mention U15. "Nothing found" rests on `git grep` over names and statements of all Lean files.
+
+U18 is the merged `GoT.gapOfTheory`: `final_of_nodes` applies it.
 
 ## 3. Does anything need U07, U08 or U09?
 

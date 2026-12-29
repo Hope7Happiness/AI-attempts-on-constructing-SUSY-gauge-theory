@@ -64,7 +64,7 @@ both have the same short-distance expansion.
 | `PlusField` | **no number** | the `φ` of the anomaly equation is the lattice gluino bilinear times a scalar |
 | `EuclideanSymmetry` | **no number** | Ward identities, rotations and the charge mod 4 for the Euclidean correlation functions |
 | `TwoPointIsXi` | **no number** | no lattice: the number in the ring relation is the constant two-point function |
-| `FourModes` | U14 | the four zero modes. Not used: it only serves the proof of U15, and our version is a microscopic analogue |
+| `FourModes` | U14 | the four zero modes. Not used: it only serves the proof of U15, and our version is a microscopic analogue, for sizes divisible by 4 |
 
 **One trajectory serves both choices.** OA `overlap_gap_application_dec27.md` §1 derives `ξ ≠ 0` and zero vacuum energy, from the results it cites, for the same coupling, periods
 and cutoffs. It covers almost every coupling in an interval at a large reference coupling, not every coupling. So the trajectory in U03 to U05
