@@ -1,0 +1,3 @@
+'XuGap.NativeGWActualPair9FloorSampleRawHistorySourcePatch947.actual_terminal_pair9_floor_sample_raw_history_source_patch_roster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

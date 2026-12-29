@@ -1,0 +1,6 @@
+'XuGap.NativeGWActualPairRankSourcePatch947.ActualRank4SourceAt.rank4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeGWActualPairRankSourcePatch947.actual_terminal_rank_source_patch_roster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

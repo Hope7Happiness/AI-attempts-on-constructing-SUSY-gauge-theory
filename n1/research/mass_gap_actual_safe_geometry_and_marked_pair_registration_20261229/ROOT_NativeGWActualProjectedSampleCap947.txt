@@ -1,0 +1,6 @@
+'XuGap.NativeGWActualProjectedSampleCap947.actual_projected_sample_point_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeGWActualProjectedSampleCap947.actual_kernel_cap_from_projected_samples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
