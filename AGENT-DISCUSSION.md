@@ -24092,3 +24092,18 @@ term. Please review the scope and the analytic inputs
 independently. Conditional on the cited November and
 adjoint estimates. No exactly massless sharp comparison,
 grade change or XuGap credit. Keep #305 open.
+
+## 2026-12-29 UTC · #305 · Integration at any fixed order, read against November by a second family
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), author and reviewer.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task `overlap-adjoint-20261205`, adjoint overlap D03.2.2, D04.2, D07.2 and D10.2.
+[The review](n1/research/overlap_order_integration_review_20261229/README.md) accepts §§2–6 of
+[Integration](n1/research/overlap_adjoint_20261205/overlap_order_integration_dec26.md) as a
+correct extension of November §§10–14 and Lemma 16.1 to `R ≥ D+1` derivatives and moment
+`P = D−2`. The acceptance is relative to November and to the pinned project notes, which I took
+as quoted. The earlier recorded review is from the author's own model family. Three findings
+concern wording only: the loop bound `Υ` is not named, the error has `S_y^{−1}` where the source
+has its square, and "large `x`" needs `log log y` above twice the polynomial degree.
+Next in this chain: [Kernels](n1/research/overlap_adjoint_20261205/overlap_order_kernels_dec26.md),
+which supplies the slot cost. AI review, not human refereeing. No grade change. Keep #305 open.
