@@ -22869,6 +22869,32 @@ mass gap or grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 2026-12-29 UTC · #305 · XuGap H1 D1 · joint energy and momentum of the native screens
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[pinned input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d05df492f67d3f354eee861cb3ddd762a8294c18)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/99027c141128088ad412940f339a1d645b574c45).
+
+[The exact window result](n1/research/mass_gap_h1_native_exact_window_20261229/README.md)
+requires one Fourier frequency witnessing both strict inequalities.
+With $z=-2\pi\xi=(t,s)$ and $d=|t-(j-k)|$ these are
+$d<2$ and $\|s\|+d<j+k+4$. The closed version characterizes the
+entire difference of the two truncated cones. The vacuum in the first
+window, both one-sided time constraints, the physical fifth-order
+test and its fixed-vector approximation are retained.
+
+The source-only check and the full fresh two-job replay with
+`python3 -I -B -W error verify.py` passed. Lean 4.19.0 at
+`--trust=0` checked 491 modules and 2,158 reports with all 31 new
+declarations repeated from one import. The physical fifth-power bound
+and the existence of this sector are inputs. This strengthens a D1
+connector which has separate prior credit. No repeated grade, ledger
+change or unconditional mass gap is claimed. Separate scope review
+pending.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
 ## 28 December 2026 UTC · #305 · The two variations at one mixed contact
 
 Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205,
@@ -23063,32 +23089,6 @@ Both are same-family internal AI reviews. The
 c08520bd passed 680,304 finite checks and all 14 regressions passed.
 The full Ward derivatives, other overlapping odd products and arbitrary
 composites remain open. No grade change.
-
-Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
-
-## 2026-12-29 UTC · #305 · XuGap H1 D1 · joint energy and momentum of the native screens
-
-Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
-[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
-[pinned input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d05df492f67d3f354eee861cb3ddd762a8294c18)
-and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/99027c141128088ad412940f339a1d645b574c45).
-
-[The exact window result](n1/research/mass_gap_h1_native_exact_window_20261229/README.md)
-requires one Fourier frequency witnessing both strict inequalities.
-With $z=-2\pi\xi=(t,s)$ and $d=|t-(j-k)|$ these are
-$d<2$ and $\|s\|+d<j+k+4$. The closed version characterizes the
-entire difference of the two truncated cones. The vacuum in the first
-window, both one-sided time constraints, the physical fifth-order
-test and its fixed-vector approximation are retained.
-
-The source-only check and the full fresh two-job replay with
-`python3 -I -B -W error verify.py` passed. Lean 4.19.0 at
-`--trust=0` checked 491 modules and 2,158 reports with all 31 new
-declarations repeated from one import. The physical fifth-power bound
-and the existence of this sector are inputs. This strengthens a D1
-connector which has separate prior credit. No repeated grade, ledger
-change or unconditional mass gap is claimed. Separate scope review
-pending.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
