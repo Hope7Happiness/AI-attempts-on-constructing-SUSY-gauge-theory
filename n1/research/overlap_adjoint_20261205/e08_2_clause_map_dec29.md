@@ -56,8 +56,13 @@ The others are the items named open in the ledger's grade basis.
 
 1. **Uniform in what?** The remainder tends to zero in norm at each fixed period, and
    on a simultaneous sequence whose cutoff grows fast enough with the period. There is
-   no bound uniform in the period at a fixed cutoff. Does "uniformly controlled
-   remainder on the actual trajectory" ask for that?
+   no bound uniform in the period at a fixed cutoff. Beyond a cutoff `N_*(d)`, which
+   depends on the period `d`, the word and the level, the constant can be absorbed:
+   `C_{s,d,L} η_N^{1/2} → 0` at fixed `d`, so the remainder is at most `η_N^{1/2}` for
+   `N ≥ N_*(d)`, with no factor that depends on the period. For all periods at one fixed
+   cutoff the cited estimates give nothing, because they bound the density of the whole
+   output on the torus ([Limits](overlap_schedule_limits_dec26.md) (1)). Does "uniformly
+   controlled remainder on the actual trajectory" ask for that?
 2. **Defined or computed?** The local coefficients are determined by a recursion and
    bounded by dimension. Their values, and limits of single local terms, are not given.
    Relevant ones may grow like `1/a_N`. Does "one common choice of local coefficients"
@@ -83,6 +88,7 @@ are assumed. Nothing here concerns a mass gap or another gate.
 | Local | 29814dc88c1e7a676e44d92c4e6bd7a87d0b7e62 |
 | Several breakings | e601c272cdd860351a63a6103559cb2939bde2b9 |
 | Measured limits | e76167f22358c31f20e99b2385e8594835aa8db6 |
+| Limits | 6cb1cb6755310124994ad9b99596bf95b2c66336 |
 | Force | 5c22572432142aa9d4785edaaae6d5d1390c8807 |
 | Ward limits | 09e40adbad22748f243e378db158a8379f133ea9 |
 
