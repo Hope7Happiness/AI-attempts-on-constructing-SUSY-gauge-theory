@@ -28,7 +28,9 @@ The estimates of that theorem are the work of Shaoyang Guo with GPT-6.3 Astra an
 - The first full run of the public command below is still in progress.
 - The proof uses every clause of `SYM` except `J_dim`, `Θ_dim` and `Θ_conserved`.
 - The intermediate statements were read by separate AI sessions of the same family. The proofs were checked only by Lean.
-  A review by a different model family is still missing.
+- A review by a different model family (Gemini) found no defect in the chain of proof, no hidden conclusion and no contradiction in `SYM`.
+  It broke `verify.py` with hostile sources in three ways. None of them occurs in our files, and the audit above does not depend on that
+  script. The script is being changed to end with a replay through the kernel. Findings and answers: [REVIEW_GEMINI.md](REVIEW_GEMINI.md).
 
 ## Scope
 
@@ -55,7 +57,8 @@ Lean 4.19.0 and the built Lake dependencies of `n1/research/mass_gap_formal_2026
 python3 n1/research/gap_of_theory_20261227/verify.py --jobs 8
 ~~~
 
-It rebuilds every module, ours and upstream's, from source with `--trust=0` and checks the final type and axioms. [BUILD.md](BUILD.md) has the options.
+It rebuilds every module of this repository that the proof uses from source with `--trust=0` and checks the final type and axioms. Mathlib is
+taken as built by Lake. [BUILD.md](BUILD.md) has the options.
 
 [REVIEW.md](REVIEW.md) is an AI review of the two clauses added on 29 December, by the same model family as the author. It read the
 Lean 4.32 text. The 4.19 text differs from it in one notation, one instance and two proof steps, none of which changes a clause.

@@ -67,7 +67,9 @@ Decisions:
    The general case is one paragraph in MG Sector §2. If it is wrong, `SYM` asks too much. Without it `GapOfTheory` is
    expected to be false (SYM ⊗ photon). Asked in #1085, question 1.
 5. *ξ ≠ 0.* Newest note only; six older notes call it open. If it fails, `GapOfTheory` is still meaningful but is never
-   applied. Asked in #1085, question 2.
+   applied. Asked in #1085, question 2. Its range is also narrower than that of the construction: MG Twisted pair, (4), takes the inverse
+   coupling `x` of the first boxes large enough for one fixed pair of profiles, beyond what the construction already needs, and MG
+   Periodic functional adds fixed delays to the schedule and selects a further subsequence. `Existence` must make these same choices.
 6. *Almost every coupling.* Not visible in `SYM`; belongs in `Existence`. (map 11)
 
 **Bridge needed**
@@ -83,8 +85,8 @@ Decisions:
 10. *One family of coefficients* that is covariant, continuous and satisfies the bound: from (20) of Energy norm.
     Compatibility with derivatives and charges is **not** in `ShortDistance`. It has to come from uniqueness of the
     coefficients up to the remainder.
-11. *`rotation_trivial` for the group.* The note has it for the Lie algebra. For a finite-dimensional representation of
-    a connected group these agree.
+11. *`rotation_trivial` and `curl_exact` for the complex group.* The notes work with the compact groups or their Lie algebras. The action on
+    each `dim n` is finite-dimensional and polynomial (`rot_poly`), so the statements extend to `SL(2,ℂ)`.
 12. *`J_star`.* The note derives it in a paragraph from multiplicity one. Reality of `R` itself is not stated in what I
     read, so it is not a clause.
 13. *Clean limits of products.* `remainder` uses shrinking densities. The notes use point fields as forms. Argument:
@@ -101,11 +103,11 @@ Decisions:
     `ς = -1` in this orientation `Θ` is not symmetric, so the sign matters.
 18. Spectral statements use Fourier symbols (`SpectrumIn`) and not a joint spectral measure.
 
-## 2a. Arguments for mismatches 9 and 13
+## 2a. Arguments for mismatches 4, 9 and 13
 
-The reviewer has read the change in the second argument and agrees with it. From a review on [#1529](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1529) (another Claude
-session). Step 3 of the second argument is changed here. Paper arguments, not in Lean. They concern the construction, not the proof of
-`GapOfTheory`.
+The first two are from a review on [#1529](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1529) (another Claude
+session). Step 3 of the second is changed here; the reviewer has read the change and agrees. The third answers a finding of the Gemini
+review. Paper arguments, not in Lean. They concern the construction, not the proof of `GapOfTheory`.
 
 **All directions in one sector (9).** `A(x,y)` is the difference in `expansion`, for points of time zero.
 
@@ -126,6 +128,18 @@ session). Step 3 of the second argument is changed here. Paper arguments, not in
    `|σ| ≤ ρ/2`. Its value at `σ = 0` is the equal-time form.
 5. Time translation is continuous on smooth vectors in every energy norm. So `⟨w, V(f_j) W(g_j) v⟩` tends to the equal-time value for all
    shrinking densities. The larger power of `1 + H` does no harm: `remainder` fixes `v`, `w` and `s > 0` before `j`.
+
+**Any cutoff, and the radius `2ρ + τ` (4).** MG Sector §2 has the commutator for one cutoff `χ(x/R)` and large `R`. Let `f = η ⊗ χ` be any
+`ChargeProfile τ r` with `2ρ + τ < r`, and `h` in the diamond of radius `ρ`.
+
+1. Take a cutoff `χ_R` of the note with `R` large. Two time profiles with integral one differ by `θ'` with `θ` of compact support. By
+   conservation, `θ' ⊗ χ_R` gives only terms with `∂_k χ_R`. They are spacelike to `h` for large `R`, so they commute with the field.
+2. `η ⊗ (χ - χ_R)` lives at `|t| ≤ τ`, `|x| ≥ r`. A point `(s, y)` of the diamond has `|x - y| > r - ρ > ρ + τ > |t - s|`. So this part
+   commutes too, whatever `χ` is outside the ball.
+3. Both steps use only conservation and locality, which hold in the sector. So one sequence `R → ∞`, a basis of labels and a countable
+   dense set of `h` are enough to pass to almost every sector. `field_bound` gives all `h`.
+
+That the note's step holds for *all* fields, and not only for the multiplet, remains an input.
 
 ## 3. Two clauses added on 29 December
 
