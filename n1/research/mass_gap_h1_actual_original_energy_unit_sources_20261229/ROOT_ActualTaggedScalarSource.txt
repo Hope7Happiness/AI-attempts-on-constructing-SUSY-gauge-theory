@@ -1,0 +1,3 @@
+'XuGap.actualTaggedCommonEquiv_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTaggedCommonEquiv_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTaggedScalarSource' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'XuGap.actualSectorsWord_innerZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSectorsWord_innerDetect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSectorsComm_adjointGround' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSectorsComm_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSectorsPure_fromRankOne' depends on axioms: [propext, Classical.choice, Quot.sound]

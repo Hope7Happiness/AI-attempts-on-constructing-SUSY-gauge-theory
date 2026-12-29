@@ -52,15 +52,15 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_actual_E10_passive_inverse_and_active_cubic_audits_20261229`](mass_gap_actual_E10_passive_inverse_and_active_cubic_audits_20261229) | 14 | Actual local E2 response, historical inverse and transported contact audits |  |
 | [`n1/research/mass_gap_actual_binary_smooth_clipping_and_measured_field_audits_20261229`](mass_gap_actual_binary_smooth_clipping_and_measured_field_audits_20261229) | 9 | Actual finite clipping branch null estimates and measured field source audits |  |
 | [`n1/research/mass_gap_actual_common_covariance_paired_roster_replay_20261229`](mass_gap_actual_common_covariance_paired_roster_replay_20261229) | 22 | Actual common covariance and same-F paired roster replay |  |
-| [`n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229`](mass_gap_actual_common_fz_chart_measured_stress_sources_20261229) | 20 | Actual common FZ chart and measured stress source audits |  |
+| [`n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229`](mass_gap_actual_common_fz_chart_measured_stress_sources_20261229) | 59 | Actual common FZ chart and measured stress source audits |  |
 | [`n1/research/mass_gap_actual_common_sector_and_moving_comparison_audits_20261229`](mass_gap_actual_common_sector_and_moving_comparison_audits_20261229) | 5 | Actual common-field sector fidelity and moving comparison source audits |  |
 | [`n1/research/mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229`](mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229) | 8 | Restricted actual cyclic-transition, local tangent and contact moment audits |  |
 | [`n1/research/mass_gap_actual_faithful_common_and_native_paired_replay_20261229`](mass_gap_actual_faithful_common_and_native_paired_replay_20261229) | 13 | Exact faithful common field transport and native paired kernel replay |  |
 | [`n1/research/mass_gap_actual_fz_chart_circle_helpers_replay_20261229`](mass_gap_actual_fz_chart_circle_helpers_replay_20261229) | 21 | Actual faithful FZ chart, circle source helpers and native antiunitary replay |  |
-| [`n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229`](mass_gap_actual_native_presector_graph_and_stone_replay_20261229) | 16 | Native presector spectral graph and Stone-generator replay |  |
-| [`n1/research/mass_gap_actual_original_angular_primitive_unit_20261229`](mass_gap_actual_original_angular_primitive_unit_20261229) | 5 | Actual original angular finite part, radial primitive and unit separation |  |
+| [`n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229`](mass_gap_actual_native_presector_graph_and_stone_replay_20261229) | 33 | Native presector spectral graph and Stone-generator replay |  |
+| [`n1/research/mass_gap_actual_original_angular_primitive_unit_20261229`](mass_gap_actual_original_angular_primitive_unit_20261229) | 21 | Actual original angular finite part, radial primitive and unit separation |  |
 | [`n1/research/mass_gap_actual_original_origin_pair_and_stress_registration_20261229`](mass_gap_actual_original_origin_pair_and_stress_registration_20261229) | 10 | Actual original origin-field, pair and stress source registration |  |
-| [`n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229`](mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229) | 14 | Actual safe-pair integer and physical clearance |  |
+| [`n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229`](mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229) | 64 | Actual safe-pair integer and physical clearance |  |
 | [`n1/research/mass_gap_actual_weak_cap_and_local_contact_third_jet_audits_20261229`](mass_gap_actual_weak_cap_and_local_contact_third_jet_audits_20261229) | 14 | Actual weak-cap source bounds and local contact third-jet audits |  |
 | [`n1/research/mass_gap_actual_weighted_history_high_raw_noise_20261229`](mass_gap_actual_weighted_history_high_raw_noise_20261229) | 7 | Actual original weighted history and normalized raw block noise |  |
 | [`n1/research/mass_gap_auxiliary_matching_20261228`](mass_gap_auxiliary_matching_20261228) | 9 | Actual auxiliary A/P matching and positive coefficient implications |  |
@@ -87,7 +87,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_raw_contact_and_pathwise_metric_20261229`](mass_gap_d01_raw_contact_and_pathwise_metric_20261229) | 5 | Exact raw contact defect, conditional isolated-line pole halving, and active pathwise metric |  |
 | [`n1/research/mass_gap_d01_raw_reference_neutral_paid_charge_dec29`](mass_gap_d01_raw_reference_neutral_paid_charge_dec29) | 5 | Raw-restorable neutral-or-paid noise charge and proof-reference lift |  |
 | [`n1/research/mass_gap_d01_raw_restore_group_neutrality_dec29`](mass_gap_d01_raw_restore_group_neutrality_dec29) | 4 | Local raw predictor rank transfer and restored group neutrality |  |
-| [`n1/research/mass_gap_d01_screened_source_range_tail_20261229`](mass_gap_d01_screened_source_range_tail_20261229) | 4 | Actual screened repeated quaternion line and penalized source-range tail criterion |  |
+| [`n1/research/mass_gap_d01_screened_source_range_tail_20261229`](mass_gap_d01_screened_source_range_tail_20261229) | 52 | Actual screened repeated quaternion line and penalized source-range tail criterion |  |
 | [`n1/research/mass_gap_d01_sharp_lines_20261229`](mass_gap_d01_sharp_lines_20261229) | 15 | Sharp spectral errors with the full retained output |  |
 | [`n1/research/mass_gap_d01_strong_noise_topology_dec29`](mass_gap_d01_strong_noise_topology_dec29) | 5 | Actual auxiliary strong noise and deterministic topology thresholds |  |
 | [`n1/research/mass_gap_d01_ultrasoft_inverse_observer_scope_dec29`](mass_gap_d01_ultrasoft_inverse_observer_scope_dec29) | 11 | Original ultrasoft row and adaptive observer scope |  |
@@ -125,9 +125,11 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_D1_actual_global_temporal_window_20261229`](mass_gap_h1_D1_actual_global_temporal_window_20261229) | 15 | Actual global physical temporal window and column source |  |
 | [`n1/research/mass_gap_h1_D4_D5_native_connector_review_20261229`](mass_gap_h1_D4_D5_native_connector_review_20261229) | 6 | Independent frozen H1.D4 and H1.D5 conditional connector receipts |  |
 | [`n1/research/mass_gap_h1_actual_d4_read_20261228`](mass_gap_h1_actual_d4_read_20261228) | 11 | Xu-gap actual original source graph and D4 point-read implication |  |
+| [`n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229`](mass_gap_h1_actual_literal_old_B7_same_source_20261229) | 68 | Actual original old B7 same-source literal lines, Cartan and free spectator chain |  |
 | [`n1/research/mass_gap_h1_actual_local_pair_graph_spin_20261228`](mass_gap_h1_actual_local_pair_graph_spin_20261228) | 12 | Actual original local pair, spectral graph and real spin charge |  |
 | [`n1/research/mass_gap_h1_actual_measurement_20261228`](mass_gap_h1_actual_measurement_20261228) | 12 | Xu-gap actual noncyclic LocalReading, WardCore and MeasurementOrbit |  |
 | [`n1/research/mass_gap_h1_actual_native_d3_20261228`](mass_gap_h1_actual_native_d3_20261228) | 27 | Actual native common D3 superalgebra contract |  |
+| [`n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229`](mass_gap_h1_actual_original_energy_unit_sources_20261229) | 73 | Actual H1 B1 scalar and full original Energy unit-source connector |  |
 | [`n1/research/mass_gap_h1_actual_positive_tail_20261228`](mass_gap_h1_actual_positive_tail_20261228) | 11 | Xu-gap actual positive shell tail and D4 graph-effect field read |  |
 | [`n1/research/mass_gap_h1_actual_translate_shift_lipschitz_20261229`](mass_gap_h1_actual_translate_shift_lipschitz_20261229) | 6 | Actual spectral translation and shifted graph Lipschitz bound |  |
 | [`n1/research/mass_gap_h1_actual_unit_time_field_spectral_20261229`](mass_gap_h1_actual_unit_time_field_spectral_20261229) | 5 | Actual original physical unit-time spectral identity |  |
@@ -145,7 +147,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_native_field_energy_20261228`](mass_gap_h1_native_field_energy_20261228) | 27 | Actual native field core, rapid domain and spectral linear-energy graph |  |
 | [`n1/research/mass_gap_h1_native_orbit_integral_20261228`](mass_gap_h1_native_orbit_integral_20261228) | 14 | Xu-gap D3 actual native square averages and formal adjoints |  |
 | [`n1/research/mass_gap_h1_native_plateau_20261228`](mass_gap_h1_native_plateau_20261228) | 15 | Xu-gap D3 native spectral PowerCore, plateau products and locality |  |
-| [`n1/research/mass_gap_h1_native_point_transfer_20261228`](mass_gap_h1_native_point_transfer_20261228) | 430 | Native short-test approximation and decay of the original point compression |  |
+| [`n1/research/mass_gap_h1_native_point_transfer_20261228`](mass_gap_h1_native_point_transfer_20261228) | 531 | Native short-test approximation and decay of the original point compression |  |
 | [`n1/research/mass_gap_h1_native_test_propagation_20261228`](mass_gap_h1_native_test_propagation_20261228) | 9 | Native temporal cutoff convergence and all-direction scalar analytic propagation |  |
 | [`n1/research/mass_gap_h1_native_test_ucp_20261228`](mass_gap_h1_native_test_ucp_20261228) | 21 | Native Schwartz tests: translation, spectral-cut transfer and temporal Fourier localization |  |
 | [`n1/research/mass_gap_h1_native_time_20261228`](mass_gap_h1_native_time_20261228) | 10 | Xu-gap D3 actual native time derivatives and graph cutoff tails |  |
@@ -260,19 +262,22 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u1_actual_compact_radial_finitepart_sector_20261229`](mass_gap_u1_actual_compact_radial_finitepart_sector_20261229) | 11 | Actual angular, radial, finite-part and common sector-square formal bridges |  |
 | [`n1/research/mass_gap_u1_actual_exterior_radial_chart_20261229`](mass_gap_u1_actual_exterior_radial_chart_20261229) | 6 | Actual U1 exterior and radial source registration |  |
 | [`n1/research/mass_gap_u1_actual_free_point_ward_dense_labels_20261229`](mass_gap_u1_actual_free_point_ward_dense_labels_20261229) | 5 | Actual original free compact homogeneous label Ward and mixed derivative |  |
+| [`n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229`](mass_gap_u1_actual_full_ring_energy_source_20261229) | 15 | Actual U13 normalized FZ, directional chiral ring and full ordered Energy source |  |
 | [`n1/research/mass_gap_u1_actual_native_pair_marked_source_binding_20261229`](mass_gap_u1_actual_native_pair_marked_source_binding_20261229) | 11 | Actual native H/C0 normalization, A/P marked transfer and finite xi roster binding |  |
 | [`n1/research/mass_gap_u1_actual_native_shift_locality_20261229`](mass_gap_u1_actual_native_shift_locality_20261229) | 12 | Actual native time regularity, raw shift and scaled locality |  |
 | [`n1/research/mass_gap_u1_actual_raw_faithful_point_multiplet_20261229`](mass_gap_u1_actual_raw_faithful_point_multiplet_20261229) | 5 | Actual raw common compact field quotient and faithful point multiplet |  |
+| [`n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229`](mass_gap_u1_actual_same_selected_fiber_purity_20261229) | 68 | Actual U10 same selected physical fiber, opposite spectrum purity, Eq12 rank-one selection |  |
 | [`n1/research/mass_gap_u1_actual_ward_locality_operators8_20261229`](mass_gap_u1_actual_ward_locality_operators8_20261229) | 5 | Actual Operators8 catalogue yields WardLocality |  |
 | [`n1/research/mass_gap_u1_native_actual_shell_point_decay_20261229`](mass_gap_u1_native_actual_shell_point_decay_20261229) | 7 | Actual native same-source shell measurement and point decay |  |
 | [`n1/research/mass_gap_u1_native_compact_primitive_marginal_20261229`](mass_gap_u1_native_compact_primitive_marginal_20261229) | 6 | Native compact profile antiderivative and parameter marginal |  |
 | [`n1/research/mass_gap_u1_native_d4_rational_local_effect_20261229`](mass_gap_u1_native_d4_rational_local_effect_20261229) | 3 | Native D4 rational local contraction and reuse of existing graph lemmas |  |
-| [`n1/research/mass_gap_u1_native_functional_ordered_budget_20261229`](mass_gap_u1_native_functional_ordered_budget_20261229) | 12 | Native ordered cutoff and period, marked budgets and disjoint ownership |  |
+| [`n1/research/mass_gap_u1_native_functional_ordered_budget_20261229`](mass_gap_u1_native_functional_ordered_budget_20261229) | 21 | Native ordered cutoff and period, marked budgets and disjoint ownership |  |
 | [`n1/research/mass_gap_u1_native_odd_curl_time_radius_20261229`](mass_gap_u1_native_odd_curl_time_radius_20261229) | 3 | Native odd curl time and true local radius source map |  |
 | [`n1/research/mass_gap_u1_native_pair_sector_projection_20261229`](mass_gap_u1_native_pair_sector_projection_20261229) | 5 | Native pair identification and conditional common vacuum sector square |  |
 | [`n1/research/mass_gap_u1_native_physical_measurement_time_regular_20261229`](mass_gap_u1_native_physical_measurement_time_regular_20261229) | 13 | Actual native physical same-core locality and original time regularity |  |
 | [`n1/research/mass_gap_u1_native_primary_scope_and_mixed_tag_20261229`](mass_gap_u1_native_primary_scope_and_mixed_tag_20261229) | 12 | Native original primary source scope and fixed-tag Gaussian covariance |  |
 | [`n1/research/mass_gap_u1_native_primary_stationary_and_offdiagonal_20261229`](mass_gap_u1_native_primary_stationary_and_offdiagonal_20261229) | 4 | Original stationary affine-base source and offdiagonal Ward argument |  |
+| [`n1/research/mass_gap_u1_native_same_sector_scalar_20261229`](mass_gap_u1_native_same_sector_scalar_20261229) | 14 | U17 actual same-source normalized chiral scalar and central sector square |  |
 | [`n1/research/mass_gap_u1_native_xi_conditional_ledger_20261229`](mass_gap_u1_native_xi_conditional_ledger_20261229) | 13 | Conditional native xi supplier ledger, actual Band and P source refinements |  |
 | [`n1/research/mass_gap_u1_november_minimal_primary_proof_audits_20261229`](mass_gap_u1_november_minimal_primary_proof_audits_20261229) | 11 | Direct primary November proof-scope audit for minimal physical xi |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
@@ -294,7 +299,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6013 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6065 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e10_actual_finite_predictor_frame_trace_dec29`](overlap_e10_actual_finite_predictor_frame_trace_dec29) | 6 | Actual fixed-cutoff predictor directional trace and local frame rank defects |  |

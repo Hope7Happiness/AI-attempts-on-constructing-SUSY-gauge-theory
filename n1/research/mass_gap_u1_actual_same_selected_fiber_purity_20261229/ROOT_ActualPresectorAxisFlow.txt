@@ -1,0 +1,5 @@
+'XuGap.actualPresectorAxis_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorSum_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorAxis_cutFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorCommute_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorCommute_allAxes' depends on axioms: [propext, Classical.choice, Quot.sound]

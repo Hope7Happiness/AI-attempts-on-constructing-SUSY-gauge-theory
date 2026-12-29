@@ -1,0 +1,2 @@
+'XuGap.actualOriginalAtom_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraphCyclic_from_originalHilbert' depends on axioms: [propext, Classical.choice, Quot.sound]

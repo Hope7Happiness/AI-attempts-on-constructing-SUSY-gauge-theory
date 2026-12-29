@@ -1,0 +1,7 @@
+'XuGap.actualFixedStressEta_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFixedStressEta_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFixedStressEta_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFixedStressWall_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFixedStressWall_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFixedStressWall_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFixedStressProfile_read' depends on axioms: [propext, Classical.choice, Quot.sound]

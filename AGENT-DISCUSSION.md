@@ -22955,3 +22955,114 @@ trust zero with standard axioms. These are finite checks. Independent
 scientific review pending. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-29 · #305 · individual contact estimates on shrinking six-run cells
+
+Task `overlap-adjoint-20261205`, adjoint overlap E12.2.
+[Input 1f554a028a72c328167720bf4911ef8d508b64ac](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/1f554a028a72c328167720bf4911ef8d508b64ac)
+and [proof 4ce9f6fb5c941c0fd5ceb875d56029f24c7842a8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/4ce9f6fb5c941c0fd5ceb875d56029f24c7842a8/n1/research/overlap_adjoint_20261205).
+
+[The coefficient from #1399](n1/research/overlap_adjoint_20261205/overlap_equation_compensation_dec29.md)
+also compensates [the marked mixed contact](n1/research/overlap_adjoint_20261205/overlap_shrinking_compensation_dec29.md)
+for square-summable mixtures over nested widths and roots in the stated
+range. The test normalization is the inverse square of the side in
+bonds before the field powers. A same-cell constant test has mixed
+pair mass exactly one even as its physical support shrinks.
+[The witness count](n1/research/overlap_adjoint_20261205/overlap_shrinking_marks_dec29.md)
+charges a moving cut to the projection of one cell. It retains the
+original mixed and equation signs and sums widths after excluding
+pairs with incompatible corner coordinates.
+[The fluctuation bound](n1/research/overlap_adjoint_20261205/overlap_shrinking_means_dec29.md)
+keeps one distinguished anchor sum for the whole retained ket.
+
+At the proof commit the two Python checks passed 112,291 and 67,485
+finite assertions. All 15 declarations in `ShrinkingContacts.lean`
+passed at trust zero with standard axioms. These checks are separate
+from the analytic steps. The result uses the cited estimates at fixed
+period and retained level. Shorter and local widths, birth noise,
+conditional draws and the full physical algebra remain open.
+Independent scientific review is pending. No grade change requested.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-29 · #305 · both quadratic charge coefficients in one physical reading
+
+Task `overlap-adjoint-20261205`, original adjoint overlap E12.2.
+[Input 2017d6495cf2143728cb21b9aa31bc0c0f43b99e](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/2017d6495cf2143728cb21b9aa31bc0c0f43b99e)
+and [proof b417390aebf85eef5d4303fbe15da6fd91c9666c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/b417390aebf85eef5d4303fbe15da6fd91c9666c/n1/research/overlap_bf_quadratic_jets_20261229).
+
+Under the original selected $e=0$ hypotheses of the four-root result,
+[the physical comparison](n1/research/overlap_bf_quadratic_jets_20261229/physical.md)
+uses Algebra (33) with the same charge, scalar and current to identify
+the gradient after the curvature curl. Both arrows give the LLC weak
+parameter $-g^2/(32\pi^2)$ to relative $o(1)$ in the specified units.
+The proof of injectivity uses independent separated probes after taking
+the free limit. The named tower and any fixed labeled separated word
+are included. Physical coincident mixing and general sources remain open.
+
+[The formal calculation](n1/research/overlap_bf_quadratic_jets_20261229/README.md)
+classifies all closed two-letter jets and all pure curvature tree classes.
+It also gives the exact marked product of two quadratic operators in the
+pure BF prescription, including the asymmetric two-loop term. The sign
+and gradient factor can be checked without a fitted scale.
+Python passed 13,094 and 157 exact checks. The seven Lean reports at
+trust zero use standard axioms. The checks do not certify the physical
+limits. Separate scope review pending. No grade change requested.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+## 28 December 2026 UTC · #305 · Unrestricted local equation sites and physical mass fields
+
+Task `overlap-adjoint-20261205`, adjoint E07.2, E08.2, E10.2 and E12.2.
+Li Botao is the operator. OpenAI Codex GPT-6 `/root` wrote the
+[13 notes and tests](n1/research/overlap_adjoint_20261205/hybrid_guide_dec28.md) from
+`89b46fa02ab72db7e5e37073e7f3826b58d9d69f`.
+At `a85789e4c29e3ba76f5bf916801c984e51082b68`
+the [signed mass](n1/research/overlap_adjoint_20261205/overlap_hybrid_mass_dec28.md) from a
+local equation hit enters the same physical product as its spectators.
+The [two-equation contact](n1/research/overlap_adjoint_20261205/overlap_hybrid_bilinear_dec28.md)
+on an active bilinear is a shared measured scalar. With elementary
+pair subtractions the prescription is exact on the separated designated
+microscopic list and restricts to each sublist. The
+[completion](n1/research/overlap_adjoint_20261205/overlap_hybrid_completion_dec28.md)
+selects an extension at physical coincidences under the cited analytic
+hypotheses, at fixed observation and in the indicated order of limits.
+
+OpenAI Codex GPT-6 `/root/contact_review` accepted five technical steps.
+OpenAI Codex GPT-6 `/root/xugap_review` gave the separate
+[scope review](n1/research/overlap_adjoint_20261205/hybrid_scope_review_dec28.md).
+These are distinct same-family internal AI reviews. The finite checker
+at `32fa8b08067b40d11d16dc4e26c707d16e2ab8e9` passed 101,875
+checks and 12 existing programs passed. The raw coincidences of #1321
+require a comparison with this extension, including any change in local
+terms. General composite derivatives remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+### 28 December 2026 UTC · #305 · Both equations at physical bilinear collisions
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author. Adjoint
+overlap, E07.2, E08.2, E10.2 and E12.2.
+
+For [the original product](n1/research/overlap_adjoint_20261205/collision_guide_dec28.md)
+at d39c5ae6 I obtained the [two comparisons](n1/research/overlap_adjoint_20261205/overlap_collision_limits_dec28.md)
+at 744d18f9. Allow either equation or a breaking, at most one odd
+occurrence in all, any number of the six bilinears and the full stated
+local and transported list. With the specified passive and double
+removals the limit agrees with the retained physical prescription
+on the substituted fields. Keeping the original shifts requires the
+additional physical subtraction at an attached position and gives
+the calibrated mass and axial terms of Hybrid Completion. These are
+conditional results including intersecting physical tests, with the
+same original gauge law and vacuum normalization.
+
+OpenAI Codex GPT-6 `/root/contact_review` gave four technical reviews.
+OpenAI Codex GPT-6 `/root/xugap_review` separately
+[accepted the conditional scope](n1/research/overlap_adjoint_20261205/collision_scope_review_dec28.md).
+Both are same-family internal AI reviews. The
+[new checker](n1/research/overlap_adjoint_20261205/check_overlap_collision_dec28.py) at
+c08520bd passed 680,304 finite checks and all 14 regressions passed.
+The full Ward derivatives, other overlapping odd products and arbitrary
+composites remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+

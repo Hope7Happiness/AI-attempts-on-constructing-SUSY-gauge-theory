@@ -1,0 +1,2 @@
+'XuGap.nativeOriginalB7FromOrdered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalB7FromOrdered_words' depends on axioms: [propext, Classical.choice, Quot.sound]

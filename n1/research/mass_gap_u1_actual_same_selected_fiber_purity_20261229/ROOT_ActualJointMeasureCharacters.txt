@@ -1,0 +1,5 @@
+'XuGap.actualJointMeasure_splitVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualJointChar_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualJointMeasure_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualJointMeasure_mapSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualJointMeasure_ext' depends on axioms: [propext, Classical.choice, Quot.sound]

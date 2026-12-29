@@ -1,0 +1,7 @@
+'XuGap.NativePairActualVacuumSource947.vacuumFloor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairActualVacuumSource947.vacuumFlat_point_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePairActualVacuumSource947.ActualPairVacuumSource.bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'XuGap.actualTaggedCommonEquiv_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTaggedCommonEquiv_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTaggedCommonEquiv_J' depends on axioms: [propext, Classical.choice, Quot.sound]

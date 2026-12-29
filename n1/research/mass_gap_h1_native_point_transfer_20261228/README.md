@@ -4,6 +4,175 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Exterior words at a fixed positive heat time
+
+[ThermalGap](ThermalGap.lean) gives two ways to verify the
+surface estimates on the actual exterior words. The distinction
+is in what is available before testing.
+
+* [ThermalRead](ThermalRead.lean) allows scalar bounds. The bounds
+  must hold for finite complex linear combinations of words on
+  both sides, with the same constants and polynomial weights.
+* [WordEnergy](WordEnergy.lean) starts with one bounded residual
+  operator at each sufficiently late time. Its norm must decay
+  exponentially. Its buffered matrix elements can be identified
+  on **individual** word pairs. The limit in the bump index is
+  taken at fixed positive separation.
+
+[ThermalPair](ThermalPair.lean) uses polynomial growth of the
+whole ordered product and the heat factors to obtain operator
+norm convergence. [ThermalWords](ThermalWords.lean) uses
+cyclicity for density and then undoes the heat factors on each
+finite energy band. [EnergyRows](EnergyRows.lean) connects the
+result back to the common radial expansion.
+
+A physical application still has to match the buffered readings
+and establish the stated bounds. Qualitative convergence on a
+dense family gives no uniform energy estimate by itself.
+
+## Recovering one radial expansion from measurements
+
+[SparseGap](SparseGap.lean) fixes the local shapes and takes the
+measured scalar rows as input. The radial coefficient functions
+are constructed during the proof. Both the fixed prescription
+and the partial prescription are supported.
+
+Write $r=e^{-t}$. [ReadingTiers](ReadingTiers.lean) orders four
+permitted errors. From strongest to weakest they are exponential
+decay, convergence to zero, exponential decay after multiplication
+by $r$, and convergence to zero after multiplication by $r$.
+[ReadingPlan](ReadingPlan.lean) first extends a basis of the most
+precise rows, then adds only independent rows as each weaker
+precision becomes available.
+
+For $n$ shapes, [SparseTests](SparseTests.lean) compares each row
+with representations of its weights by **at most $n$ rows** of
+equal or greater precision. The corresponding scalar discrepancy
+must obey the precision of the target. There may be infinitely many
+targets. The selected basis is common to all of them.
+
+[PhysicalRows](PhysicalRows.lean) proves the criterion equivalent
+to having one locally integrable list of radial coefficients for
+the covariance, measured moments and spacetime estimates together.
+The charge relation and the nonzero mean remain separate inputs.
+
+## Testing the products with spacetime smears
+
+[SpacetimeGap](SpacetimeGap.lean) uses actual products of two
+spacetime smears on the common smooth domain. At positive separation
+[CoreObservation](CoreObservation.lean) applies the two fields in
+order, with one common bump index and no projection between the
+factors. [MovingReadings](MovingReadings.lean) assembles the three
+combinations at the moving sites.
+
+At each fixed separation [MatchedReadings](MatchedReadings.lean)
+compares the limit of the smear readings with that of the energy
+cuts. The proof removes the exterior cuts on the common domain and
+controls the tails by an extra energy weight. The two indices tend
+to infinity independently.
+
+[SurfaceProbes](SurfaceProbes.lean) proves equivalence with the
+earlier surface estimates. For **each** smooth pair there must be
+a positive exponential rate. The starting bump index may depend
+on the pair and the log radius. This reduces what must be checked
+about the short-distance error, while leaving its decay as a
+physical input.
+
+## Testing the surface error on smooth vectors
+
+[SmoothGap](SmoothGap.lean) lets the exponential rate depend on
+the pair of smooth vectors. At each sufficiently large $t$, the
+matrix element must obey the estimate for all sufficiently large
+integer cuts. The cut threshold may depend on $t$ as well as the
+vectors. This applies to all three surface expressions in
+[SurfaceTests](SurfaceTests.lean).
+
+[SmoothEquivalence](SmoothEquivalence.lean) proves equivalence
+with the original uniform estimate for annular cuts. The forward
+implication has two steps.
+
+1. [RapidGraph](RapidGraph.lean) realizes the inverse weights as a
+   closed space of sequences satisfying $D_m u_m=u_0$ for all
+   $m$. Each zeroth coordinate is smooth. For fixed $t$ the
+   residual on two such sequences has a continuous limit by
+   [SmoothRemainder](SmoothRemainder.lean).
+2. [BaireRates](BaireRates.lean) finds a patch with a common
+   constant, rate and starting time. Taking a difference in each
+   vector variable cancels the center. [GraphUniform](GraphUniform.lean)
+   then gives a single damping order and exponential rate for
+   **all** the cuts.
+
+The quantifier over smooth pairs matters. Pointwise convergence
+on a set of spectators alone does not supply these estimates.
+
+## Scalar identity at a prescribed finite part
+
+[PrescribedGap](PrescribedGap.lean) uses the measured angular
+average of the original scalar pair. Write $s$ for the scalar,
+$\ell$ for the normalized unit, and $v$ for the vacuum mean of
+$s$. We still require $v\ne 0$.
+
+* [ObservedScalar](ObservedScalar.lean) identifies the finite part
+  of each measured average with the corresponding evaluation of
+  the collision. In [PhysicalIdentity](PhysicalIdentity.lean)
+  the residual after subtracting $v^2\ell$ must agree on **every**
+  spectator with the charge of one common field.
+* [MeanSensors](MeanSensors.lean) chooses at most $n+1$ spectators
+  separating the span $W$ of the unit and the $n$ scalar outputs.
+  [SiteObstruction](SiteObstruction.lean) tests the measured
+  difference against the annihilator of the image of
+  $W\cap\operatorname{range} Q$ on this panel. This intersection
+  is taken in the original field space before evaluation.
+* [PrescribedExtension](PrescribedExtension.lean) and
+  [ScalarTests](ScalarTests.lean) treat a prescription $c_0$ fixed
+  on a subspace $D$. For a tested combination $f$ and $d\in D$,
+  every ordinary limit $f(t)-d(t)\to z$ must satisfy
+  $c_0(d)+z=0$. This condition is necessary and sufficient for a
+  common extension satisfying the scalar identity, given the
+  measured moment bounds. For $D$ equal to the entire function
+  space the finite part is fixed throughout.
+
+The rank bound in `scalar_tests` gives at most $n+1$ such
+comparisons chosen independently of the values of $c_0$. It
+assumes access to the full space of convergent differences and
+the physical charge range. It does not decide either from
+finitely many samples of the radial variable.
+
+## Collision channels
+
+[CollisionChannelGap](CollisionChannelGap.lean) takes an arbitrary
+finite Wilson table on the original field space and checks its
+covariance only on the simultaneous orbits of the ordered pairs
+used in the measurements. The scalar identity, original moment
+estimates and surface remainders all refer to that same table.
+
+* [PairDomain](PairDomain.lean) forms the span of the tensors of
+  required pairs, allowing a simultaneous Lorentz action and
+  simultaneous parity. The order of the two factors matters.
+  This span can be smaller than the tensor square of the space
+  spanned by the individual fields.
+* [SquareAction](SquareAction.lean), [ParityRetract](ParityRetract.lean)
+  and [SquareRetract](SquareRetract.lean) supply an equivariant
+  projection. [PairPlane](PairPlane.lean) continues the intertwining
+  identity on scalar matrix elements.
+  [PairTurns](PairTurns.lean) expresses the remaining left
+  rotation by a spatial phase and the plane action at $-t/2$.
+* [CollisionRetract](CollisionRetract.lean) and
+  [ProjectedSlots](ProjectedSlots.lean) project **after** restoring
+  both input fields from their common finite window. This gives
+  exact equality on the required pairs. [ProjectedRead](ProjectedRead.lean)
+  and [ProjectedSurface](ProjectedSurface.lean) carry the original
+  tests to the resulting table.
+* [OrbitChannels](OrbitChannels.lean) selects at most $n$ actual
+  scalar comparisons for $n$ radial functions. It uses the span
+  of the defect rows, independently of the values of the radial
+  functions. Each selected comparison controls the **summed**
+  defect with its own exponential rate. The choice uses the
+  full family of rows and need not be computable from a sample.
+
+This proves the conditional reduction with these inputs. It leaves
+their realization on a common physical sector open.
+
 ## Redundant angular tables
 
 [SlotMeasurementGap](SlotMeasurementGap.lean) admits an arbitrary

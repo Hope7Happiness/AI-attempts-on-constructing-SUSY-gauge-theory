@@ -1,0 +1,3 @@
+'XuGap.nativeOriginal_spinPartner_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginal_slotB_curlPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginal_movingPrimitive_velocityB' depends on axioms: [propext, Classical.choice, Quot.sound]

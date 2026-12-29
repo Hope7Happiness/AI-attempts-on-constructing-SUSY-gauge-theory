@@ -1,0 +1,6 @@
+'XuGap.NativeGWActualPairGraphSourcePatch947.ActualOccupiedGraphSourceAt.reality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeGWActualPairGraphSourcePatch947.actual_terminal_graph_rank_source_patch_roster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

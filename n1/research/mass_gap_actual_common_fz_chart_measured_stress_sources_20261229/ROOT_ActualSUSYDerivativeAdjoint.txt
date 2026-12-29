@@ -1,0 +1,2 @@
+'XuGap.actualSUSYBispinor_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSUSYDerivative_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]

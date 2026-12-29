@@ -1,0 +1,1 @@
+'XuGap.NativeOriginalSpectatorSupports947.physical_separated' depends on axioms: [propext, Classical.choice, Quot.sound]

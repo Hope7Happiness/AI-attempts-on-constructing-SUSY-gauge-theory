@@ -1,0 +1,4 @@
+'XuGap.actualOriginalNonzeroOddSmear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalNonzeroPoint_ofSmear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalOddState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalOddState_ofPoint' depends on axioms: [propext, Classical.choice, Quot.sound]

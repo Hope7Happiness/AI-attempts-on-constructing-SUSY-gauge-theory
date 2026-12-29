@@ -1,0 +1,4 @@
+'XuGap.nativeOriginalFirstTensor_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalMeanTensor_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalMeanTensor_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalMeanExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]

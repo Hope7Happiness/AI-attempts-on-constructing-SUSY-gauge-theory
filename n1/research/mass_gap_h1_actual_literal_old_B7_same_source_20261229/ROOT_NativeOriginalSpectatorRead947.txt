@@ -1,0 +1,5 @@
+'XuGap.NativeOriginalSpectatorRead947.moveSeed_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalSpectatorRead947.originalCharge_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalSpectatorRead947.nativeOriginalWordSeparatedTests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

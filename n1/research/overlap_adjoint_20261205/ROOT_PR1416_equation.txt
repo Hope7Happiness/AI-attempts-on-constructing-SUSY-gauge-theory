@@ -1,0 +1,35 @@
+polynomial bounds for G and 2*kappa-G 15907/153600 1850788442656353/36909875200000000
+checked 67485 finite assertions
+  Cauchy: 1
+  active in front: 5167
+  all ranks: 3
+  derivation sign: 41066
+  direct shift: 9
+  finite inverse: 9
+  independent moments: 6
+  input: 26
+  integrate by parts: 9
+  joint square: 3
+  left deletion: 1
+  local link: 42
+  marked chain: 3
+  mean W: 1
+  mean WP: 1
+  mixed current: 72
+  nonzero chain sign: 1
+  nonzero derivative: 1
+  nonzero shared: 1
+  nonzero velocity hit: 1
+  order: 1
+  ordinary shift: 3
+  original: 72
+  partial mark: 288
+  passive pairing: 20533
+  polynomial certificate: 1
+  published fractions: 1
+  revision: 3
+  six parts: 144
+  translated log: 9
+  translation: 3
+  velocity hit: 3
+  zone bound: 1

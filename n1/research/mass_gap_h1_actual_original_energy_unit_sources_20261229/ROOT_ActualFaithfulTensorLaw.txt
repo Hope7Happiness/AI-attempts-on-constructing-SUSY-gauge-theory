@@ -1,0 +1,4 @@
+'XuGap.actualFaithfulTensorBasis_inject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulTensorLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulTensorWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointLorentz_chargeLaw' depends on axioms: [propext, Classical.choice, Quot.sound]

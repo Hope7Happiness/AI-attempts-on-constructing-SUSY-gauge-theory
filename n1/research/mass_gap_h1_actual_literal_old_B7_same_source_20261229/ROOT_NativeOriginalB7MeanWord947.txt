@@ -1,0 +1,3 @@
+'XuGap.nativeOriginal_angularWord_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalMeanExpansion_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalMeanExpansion_words' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'XuGap.NativePairBand7LiteralSampleBinder947.ActualBand7SampleAt.toRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePairBand7LiteralSampleBinder947.actual_pair9_hmarked_from_samples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

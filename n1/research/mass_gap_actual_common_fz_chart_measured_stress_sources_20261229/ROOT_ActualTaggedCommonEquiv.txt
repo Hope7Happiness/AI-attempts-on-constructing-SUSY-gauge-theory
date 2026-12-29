@@ -1,0 +1,6 @@
+'XuGap.actualTaggedCommonMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTaggedCommonMap_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTaggedCommonKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTaggedCommonEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTaggedCommonEquiv_smear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTaggedCommonEquiv_single' depends on axioms: [propext, Classical.choice, Quot.sound]

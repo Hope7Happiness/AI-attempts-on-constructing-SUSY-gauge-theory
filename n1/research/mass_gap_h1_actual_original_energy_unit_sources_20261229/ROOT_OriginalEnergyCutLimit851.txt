@@ -1,0 +1,2 @@
+'XuGap.originalEnergy_read_from_cutLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalEnergy_pair_restore_fromCutLimit' depends on axioms: [propext, Classical.choice, Quot.sound]

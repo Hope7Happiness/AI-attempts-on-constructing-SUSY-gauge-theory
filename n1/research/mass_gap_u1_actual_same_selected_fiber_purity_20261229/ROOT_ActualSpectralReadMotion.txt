@@ -1,0 +1,3 @@
+'XuGap.actualOperator_of_diagonal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpectralRead_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpectralMotion_of_Poincare' depends on axioms: [propext, Classical.choice, Quot.sound]
