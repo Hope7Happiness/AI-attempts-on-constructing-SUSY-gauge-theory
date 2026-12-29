@@ -2,6 +2,7 @@ import Lean
 import MultiplierTests
 import PeriodicAssignment
 import SupportedLimit
+import PointwiseLift
 
 /-! Read-only client. Run after the proof modules have been compiled. -/
 open Lean
@@ -94,8 +95,31 @@ namespace Query
     (`AtlasTransfer, `E07.Review.atlas_bound, true),
     (`SupportedAtlas, `E07.Review.liftCost, false),
     (`SupportedAtlas, `E07.Review.supported_assignment, true),
-    (`SupportedLimit, `E07.Review.supported_limit, true)]
-  let localNames := [`SummableTests, `AssignmentLimit, `DyadicWeights, `SharpTests, `MultiplierTests, `PeriodicModes, `TorusPartial, `JetDecay, `JetModes, `WindowSeries, `PeriodicAssignment, `SmoothWindow, `JetProduct, `SmoothSupport, `SmoothDomain, `BoxTests, `FiniteGlue, `SignedGlue, `CutoffEstimates, `AtlasTransfer, `SupportedAtlas, `SupportedLimit]
+    (`SupportedLimit, `E07.Review.supported_limit, true),
+    (`BorelModes, `E07.Review.borel_coefficient, true),
+    (`DensityAction, `E07.Review.densityAction, false),
+    (`DensityAction, `E07.Review.densityAction_ae, true),
+    (`DensityAction, `E07.Review.densityAction_bound, true),
+    (`PartitionBound, `E07.Review.densityMeasure, false),
+    (`PartitionBound, `E07.Review.densityMeasure_apply, true),
+    (`PartitionBound, `E07.Review.densityMeasure_injective, true),
+    (`PartitionBound, `E07.Review.partition_bound, true),
+    (`SimplePartition, `E07.Review.simple_partition, true),
+    (`VariationNorm, `E07.Review.partitionValues, false),
+    (`VariationNorm, `E07.Review.density_partition_lub, true),
+    (`VariationNorm, `E07.Review.variation_eq_norm, true),
+    (`BorelAssignment, `E07.Review.retainedMode, false),
+    (`BorelAssignment, `E07.Review.retainedMode_bound, true),
+    (`BorelAssignment, `E07.Review.borel_assignment, true),
+    (`BorelReading, `E07.Review.retainedMode_mass, true),
+    (`BorelReading, `E07.Review.readSet, false),
+    (`BorelReading, `E07.Review.retained_series, true),
+    (`MeasuredLift, `E07.Review.measured_lift, true),
+    (`Representatives, `E07.Review.sum_representatives, true),
+    (`Representatives, `E07.Review.series_representatives, true),
+    (`RetainedReading, `E07.Review.retained_reading, true),
+    (`PointwiseLift, `E07.Review.lift_identified, true)]
+  let localNames := [`SummableTests, `AssignmentLimit, `DyadicWeights, `SharpTests, `MultiplierTests, `PeriodicModes, `TorusPartial, `JetDecay, `JetModes, `WindowSeries, `PeriodicAssignment, `SmoothWindow, `JetProduct, `SmoothSupport, `SmoothDomain, `BoxTests, `FiniteGlue, `SignedGlue, `CutoffEstimates, `AtlasTransfer, `SupportedAtlas, `SupportedLimit, `BorelModes, `DensityAction, `PartitionBound, `SimplePartition, `VariationNorm, `BorelAssignment, `BorelReading, `MeasuredLift, `Representatives, `RetainedReading, `PointwiseLift]
   let mut thms := 0
   let mut defs := 0
   for (expected, n, kind) in wanted do
@@ -166,5 +190,38 @@ namespace Query
     if n == `E07.Review.supported_limit then
       unless state.visited.contains `UnitAddTorus.hasSum_mFourier_series_of_summable do
         throwError "missing dependency UnitAddTorus.hasSum_mFourier_series_of_summable"
-  unless thms == 57 && defs == 28 do throwError "incomplete selection"
+    if n == `E07.Review.lift_identified then
+      unless state.visited.contains `E07.Review.retained_reading do
+        throwError "missing dependency E07.Review.retained_reading"
+    if n == `E07.Review.lift_identified then
+      unless state.visited.contains `E07.Review.series_representatives do
+        throwError "missing dependency E07.Review.series_representatives"
+    if n == `E07.Review.lift_identified then
+      unless state.visited.contains `E07.Review.measured_lift do
+        throwError "missing dependency E07.Review.measured_lift"
+    if n == `E07.Review.lift_identified then
+      unless state.visited.contains `E07.Review.partition_bound do
+        throwError "missing dependency E07.Review.partition_bound"
+    if n == `E07.Review.lift_identified then
+      unless state.visited.contains `E07.Review.variation_eq_norm do
+        throwError "missing dependency E07.Review.variation_eq_norm"
+    if n == `E07.Review.lift_identified then
+      unless state.visited.contains `E07.Review.simple_partition do
+        throwError "missing dependency E07.Review.simple_partition"
+    if n == `E07.Review.lift_identified then
+      unless state.visited.contains `E07.Review.borel_assignment do
+        throwError "missing dependency E07.Review.borel_assignment"
+    if n == `E07.Review.lift_identified then
+      unless state.visited.contains `E07.Review.borel_coefficient do
+        throwError "missing dependency E07.Review.borel_coefficient"
+    if n == `E07.Review.lift_identified then
+      unless state.visited.contains `E07.Review.window_series do
+        throwError "missing dependency E07.Review.window_series"
+    if n == `E07.Review.lift_identified then
+      unless state.visited.contains `E07.Review.dyadic_cost do
+        throwError "missing dependency E07.Review.dyadic_cost"
+    if n == `E07.Review.retained_series then
+      unless state.visited.contains `E07.Review.retainedMode_mass do
+        throwError "missing dependency E07.Review.retainedMode_mass"
+  unless thms == 75 && defs == 33 do throwError "incomplete selection"
 end Query
