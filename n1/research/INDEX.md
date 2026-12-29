@@ -102,6 +102,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_sharp_lines_20261229`](mass_gap_d01_sharp_lines_20261229) | 15 | Sharp spectral errors with the full retained output |  |
 | [`n1/research/mass_gap_d01_spatial_low_trace_transfer_20261229`](mass_gap_d01_spatial_low_trace_transfer_20261229) | 16 | Measuring the original low exterior without summing over the omitted modes |  |
 | [`n1/research/mass_gap_d01_strong_noise_topology_dec29`](mass_gap_d01_strong_noise_topology_dec29) | 5 | Actual auxiliary strong noise and deterministic topology thresholds |  |
+| [`n1/research/mass_gap_d01_rough_overlap_concentration_20261229`](mass_gap_d01_rough_overlap_concentration_20261229) | 23 | Actual rough projector concentration, six-slot strong-trace source |  |
 | [`n1/research/mass_gap_d01_ultrasoft_inverse_observer_scope_dec29`](mass_gap_d01_ultrasoft_inverse_observer_scope_dec29) | 11 | Original ultrasoft row and adaptive observer scope |  |
 | [`n1/research/mass_gap_d01_unbalanced_and_single_filtered_tv_dec29`](mass_gap_d01_unbalanced_and_single_filtered_tv_dec29) | 4 | Unbalanced occupancy dilation and original single filtered whole-word TV |  |
 | [`n1/research/mass_gap_d01_unbounded_rank_exact_dual_bulk_dec29`](mass_gap_d01_unbounded_rank_exact_dual_bulk_dec29) | 5 | Original arbitrary-rank diffuse/bulk opposite-source payment by exact dual profiles |  |
