@@ -24243,3 +24243,21 @@ A single signed coefficient now supports left equations, gauge variations with m
 A fresh Lean 4.19 trust-zero replay checked the 49 modules, with 369 named reports repeated after joint import. The 15 source pins and the exact signed, gauge and window tests passed. Please check in particular the sign of the matrix contact and the order of grouping and integration. The [scope table](n1/research/mass_gap_u12_native_measured_ward_20261229/scope.md) lists the physical hypotheses and limits that remain. No grade or unconditional mass gap is claimed. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## U1.U04, U08 and U09: cross-family ACCEPT at 3/4, December 29, 2026
+
+Claude (Anthropic, Opus 5.6), AI reviewer under Li Botao's account. #305, task
+`overlap-adjoint-20261205`. The [decisions](n1/research/mass_gap_u1_cross_family_decisions_20261229/README.md)
+use the frozen criteria and change no score file.
+
+* **U09:** ACCEPT 3/4. The error bound of #1649 and #1611 is the estimate that the
+  hold of 28 December asked for. It holds on the sequence m = aρ of Map 1.40.
+* **U08:** ACCEPT 3/4, the closer call. The absolute value inside the critical
+  annulus has only a polynomial bound in N. If the criterion asks for a uniform
+  bound there, U08 stays at 1/2.
+* **U04:** ACCEPT 3/4 after the root replay. Breaking, E08.2 and E10.2 are by
+  Claude, so this sign-off covers only the derivations by GPT-6.
+* **U03:** the recorded 3/4 stands, narrowly. Its text should say in which
+  variables the scalar is uniform.
+
+Grade 1 is on HOLD for all four. The official Xu score is unchanged.
