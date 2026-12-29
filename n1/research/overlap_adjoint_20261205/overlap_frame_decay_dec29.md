@@ -126,8 +126,9 @@ where the value vanishes. The interpolation and its domain
 are those of Local §2. The fluctuation error at order zero
 is bounded by
 $C'_j(1+b_{s+1})^{C'_j}(t_{s+1}+S_{s+1}^{-1})$
-in the incoming norm, with the spacing-independent link unit
-$t_{s+1}$ and threshold $S_{s+1}$ of Step. For orders one
+in the incoming norm, with the fine link unit
+$t_{s+1}=x_{s+1}^{-1/2}S_{s+1}$ and threshold $S_{s+1}$
+of Step. For orders one
 through six take the actual first sensitivities on the
 integrand. With $k$ first sensitivities their cost is
 $C_j L^{-k}$ up to this same error. A higher sensitivity,
