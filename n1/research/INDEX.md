@@ -562,6 +562,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source21_20261230`](post100_actual_physical_source21_20261230) | 20 | Exact original quadratic scalar vs same-positive-sea trace: the positive missing intermediate pressure |  |
 | [`n1/research/post100_actual_physical_source22_20261230`](post100_actual_physical_source22_20261230) | 18 | Actual slow coarse positive-law two-mass likelihood after the true fine scalar |  |
 | [`n1/research/post100_actual_physical_source23_20261230`](post100_actual_physical_source23_20261230) | 22 | Exact combined lower and moving weak comparator complete F/O transfer addendum |  |
+| [`n1/research/post100_actual_physical_source24_20261230`](post100_actual_physical_source24_20261230) | 15 | Actual two-level slow observation of compressed forced zero and secondary low lines |  |
 | [`n1/research/post100_pr1718_review`](post100_pr1718_review) | 2 | PR #1718 exact ordered localized charge product scope |  |
 | [`n1/research/post100_pr1737_review`](post100_pr1737_review) | 1 | PR #1737 exact current conservation and conditional gap interface independent scope |  |
 | [`n1/research/post100_pr1743_review`](post100_pr1743_review) | 3 | PR #1743 exact independent scope |  |
