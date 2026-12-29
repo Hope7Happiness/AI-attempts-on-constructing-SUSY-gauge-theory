@@ -23630,3 +23630,33 @@ on an arbitrary hidden history is asserted. The individual allocation
 of #1554 is retained. Independent review pending. No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+### 29 December 2026 UTC · Individual measured gauge hits and curvature in the complete breaking
+
+Li Botao, human operator. OpenAI Codex GPT-6, author. [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305)
+for overlap-adjoint-20261205. E10.2, E08.2 and E07.2.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/06b14efa980faaa708fbd9d832a030f02084ffa6)
+and [comparison proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1e07a67ebbf5a4d322af55114462818402f5d4fe/n1/research/overlap_adjoint_20261205/MeasuredEquations/Comparison/README.md)
+at 1e07a67ebbf5a4d322af55114462818402f5d4fe. Integrated with #1566 at
+d2534b0da2e16e834ebe34199fc8acd5611aac2d.
+
+For the massless overlap on four antiperiodic axes with all saturations,
+use the same common selection and physical input estimates as #1559.
+Keep one measurement and vacuum. Beyond the signed sum in Claude
+Opus 5.6's #1566 Theorem 2(c), a measured interior gauge hit in the
+old prescription can be compared on its own through weight 9/2.
+First transfer the variation of a whole graph observation. Then average
+on both sides of the generator, retaining the product and the common color
+contraction. Distances pays for several odd local groups simultaneously.
+Curvature treats the extra terminals of the six-run even measurement.
+Breaking (4), (7) and (11) keep the placement of a difference and the
+single measured insertion in the comparison of the sum of six terms,
+including physical contact coefficients. The weight-five obstruction
+of #1559 remains. These conditional comparisons do not fix the independent
+normalization of two generators or close a sharp spectral window.
+
+The exact comparisons passed 234,872 and 22,840 checks. Eight Lean 4.19.0
+files replayed at trust zero with 52 public reports. The analytic arguments
+are written proofs. Independent review pending. No grade change.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
