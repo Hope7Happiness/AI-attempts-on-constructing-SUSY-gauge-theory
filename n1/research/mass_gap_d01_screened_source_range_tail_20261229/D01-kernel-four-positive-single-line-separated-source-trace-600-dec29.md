@@ -1,0 +1,43 @@
+# Balanced compulsory kernel4: a restricted actual positive double-microscopic low trace from the same four separated physical sources
+
+29 Dec 2026 UTC, /root/600_remaining_value. Source math only, conditional on geometric event; no score or repository write. This is distinct from the regular p0>0 rank-two donor and addresses κ-weighted mixed zero/positive scalar, where p0 vanishes identically. Original #1405 exact head 6990aa27dc92464ec8c819c6e37ab337b6203cfb Mixed c22a173acabe5ce4105ffd4e25899313eece8365, Lines b64c7b4ddf3110781e0f5daa069daf546a54ccb4, and D01-1405-degree-six-selective-Gram-kernel-low-energy-suppliers-600-dec29.md §2 are the precise scalar/trace targets. Positive original four-source normalization as D01-actual-rank-two-four-separated-physical-source-degree-six-restricted-tail-600-dec29.md §1: Common c07cdcd69795530093b3566ba10ce8640ca61923, Births e8ac851cc4f28900c49ad6a8e7790190d3a6fef2, Fine measures c95dc4d0c3ae2887d4650edd39ced0b3a5014bcc, matching raw lowest field 9c23f465cfcad44dbf2c060a7dcee0ae5415b5a1. Same original bare AP, collar, physical period and original one Z. No switch to an index-conditioned measure. The actual source integrals include saturated p0=0 draws and are *not* p0-probability estimates.
+
+## 1. Exact event and original saturated four-source lower bound
+
+Let E_b^0 be the actual balanced exact kernel4 stratum (one compulsory quaternionic line on each chirality), full retained B kernel-column rank, and exactly one positive quaternionic singular line on each side at c=aR<b, with 0<R≤1. All remaining positive heights≥max(b,L_*aR), L_* fixed sufficiently large. E_b^0 requires four fixed separated physical supports as in the regular donor, with paired unit rows u1,u2 and v1,v2, each supported in its corresponding region. The two-by-two quaternionic overlap matrix onto (kernel ⊕ first positive line) on each corresponding chirality has minimum singular ≥σ>0 fixed. All four supports mutually separated, fixed smooth physical majorants ≥1. This event may depend on the actual new auxiliary history through full B kernel rank; its geometric envelope depends only on gauge. It is not assumed to exhaust all balanced kernels. Take b admissible, q_new/b≤P_N, as original Mixed(1).
+
+Write p_tail=√|det' D| at the actual microscopic operator (empty nonzero product as usual), not p0 or a divided mass regulator. Exact saturated Berezin coefficient of the four charge pairs is p_tail times the kernel overlap volume and remaining complementary positive contraction; this follows directly by exterior expansion in an orthonormal basis of kernel and invertible complement, with original sign-positive complete lines. This all-rank method is consistent with original chiral_terminal_zero_modes.md dcb21fd9ecf04cd64ead9cc02f959d619a81972f, which explicitly keeps accidental zero draws and identifies the same nonzero-singular-value factor in exact saturation. Here saturation is mixed, not the pure chiral rank formula.
+
+To bound the mixed coefficient, perform independent quaternionic unitary row changes within the selected two rows of each chirality, solely for evaluation. Choose first row along its kernel projection, so it has kernel coordinate norm ≥σ, and second row annihilates the kernel. Because the overlap matrix to the kernel+low span has min singular ≥σ, the surviving second row has first-positive-line overlap norm ≥σ as well. The two chosen rows per chirality are orthonormal before and after this unitary rotation (their original supports disjoint). Unit row change preserves complex determinant modulus and the complete pair exterior coefficient. It need not preserve individual regional support; we apply it only to the algebra of the originally chosen four-row coefficient, not to the regional sums.
+
+The compulsory kernel fills exactly the first paired row of each chirality; second rows leave one positive quaternionic contraction. The low contribution to its quaternionic scalar norm is ≥σ²√(1−c²)/c. High complement cross norm≤1/(L_*c) by the source row norms; choose fixed L_* large, take aR≤1/2, hence remaining quaternion scalar norm≥C_σ/(aR). The resulting complex two-slot paired determinant modulus is its norm squared. The nonzero kernel overlaps contribute at least σ⁴ from their two complex pairs. Therefore the actual selected four-complete-line coefficient has lower bound
+
+  C_σ p_tail/(aR)².                                      (S)
+
+No inverse on the kernel and no divided limit. Cross-contractions involving first selected rows cannot alter this result because they must saturate the entire corresponding kernel pair (their kernel-free alternatives would leave an unfilled zero coordinate).
+
+As in regular donor, for each fixed region complete local paired-charge sum invariant under internal quaternionic frame extension, and each original complete paired coefficient nonnegative by Square. Fixed actual four separated smooth charged field readings therefore dominate selected adaptive four-line coefficient. Original physical off-diagonal bounded four-source moment in q_old⁴ units (same bare old/new Common trajectory) gives directly
+
+  [1_{E_b^0} p_tail q_old⁴/(aR)²] ≤ C.                    (M0)
+
+This is a source-weighted positive saturated moment under original one vacuum division, not Haar probability on a kernel event. Additional actual auxiliary history restriction only decreases the expectation of positive gauge-only envelope, since these auxiliary kernels have unit conditional mass. All four supports must be fixed separated physical sets; no shrinking supports or adaptive smearing inserted in source law.
+
+## 2. Transfer to the actual κ-weighted low trace
+
+On this full compulsory-kernel4 stratum there are two complex compulsory coordinates per chirality. In the original adapted *retained* H row frames κ is exactly p_tail times determinants of kernel coefficient blocks; ordinary row norm caps ≤√q_new P_N hold under unitary retained splitting. Each 2×2 complex determinant is bounded in modulus by q_new P_N using row Hadamard; hence κ≤p_tail q_new² P_N. This is purely a bound, not equality to the kernel coefficient of old four separated physical rows. The original κ sign is positive by the original complete-line orientation.
+
+The positive centered complementary X has precisely one quaternionic low line in 0<c<b, whose two complex singular values each ≤1/(aR). Thus ||X_low||HS²≤2/(aR)². It follows from (M0) that the exact target selective donor on this event satisfies
+
+ [1_{E_b^0} κ q_new² ||X_low||HS²]
+ ≤ P_N (q_new/q_old)^4 [1_{E_b^0} p_tail q_old⁴/(aR)²]
+ ≤ P_N.                                                  (K0)
+
+Here q_old and q_new on the same bare cutoffs are each ≍a/β up to original polynomial constants. No p0 division, no extra source measure, no assertion old H matches new H. Original high complement and zero components retained.
+
+By previously established exact kernel4 scalar reduction: with all four unfiltered compulsory H output coordinates present, distinct positive-positive marked heights give zero (X height diagonal and all H must fill kernel); mixed c=0,d>0 gives raw coefficient κ|τ H_+ X E_d^T w^T| (g0 = fΠ−τH; τH duplicate term exterior vanishes). The integrated sum of d<b is ≤P_N[1_E κ ||τ|| q_new ||X_low||HS], which is rapid by original defect [κ||τ||²] rapid (or [Λ||τ||²] with κ≤Λ) and Cauchy against (K0). Reversed choice covered by reflected charge statement; d≥b paid by original Mixed(1) and missing zero/diagonal stars by original Mixed(13) or projected analogue. This uses the same fixed projection/coordinate roster across all stars and ranks.
+
+For first compulsory kernel4 output stratum ℓ=4,h_k=0, the degree≤4 detector covers the full comparison scalar (original two-excitation remainder paid); constant projection factor is polynomial as all remaining A singulars≤x^k at fixed output rank. No statement about high output A follows merely from this microscopic event. Purely one-chiral kernels separately have M0=0; no general kernel claim made here.
+
+## 3. Scope
+
+Conditional actual positive trace (K0) on balanced kernel4 plus a single low isolated visible quaternionic line, from fixed physical four-source positivity; not proof of unconditional (K) nor all original U08/U09. Original chiral terminal note explicitly avoids treating accidental kernels as Haar-null; no proof each neutral Wilson-sign connected cell has an invertible overlap witness. The event still misses invisible or shrinking support geometry, more than one low positive line, positive complement without enough isolation, and first high output strata other than h_k=0. No new score.

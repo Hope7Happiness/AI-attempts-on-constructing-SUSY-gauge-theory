@@ -1,0 +1,9 @@
+'XuGap.NativePairActualBasisChange947.actualBasisSlots_orthonormal_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePairActualBasisChange947.actualBasis_readGram_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePairActualBasisChange947.actual_goodPairs_weighted_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,12 @@
+'XuGap.NativePairBand7ActualSampleRead947.actualFieldSlots_euc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePairBand7ActualSampleRead947.actualFieldSlots_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePairBand7ActualSampleRead947.actual_weighted_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePairBand7ActualSampleRead947.actual_band7_sample_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
