@@ -86,6 +86,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29`](mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29) | 3 | Finite integrability obstruction for isolated low-pair products |  |
 | [`n1/research/mass_gap_d01_local_integer_charge_bare_startup_dec29`](mass_gap_d01_local_integer_charge_bare_startup_dec29) | 4 | Actual integer-charge projection and strong bare failed-action mark |  |
 | [`n1/research/mass_gap_d01_localized_overlap_energy_20261229`](mass_gap_d01_localized_overlap_energy_20261229) | 16 | Localized overlap spinors and the six-slot sharp comparison |  |
+| [`n1/research/mass_gap_d01_low_mode_moment_20261229`](mass_gap_d01_low_mode_moment_20261229) | 3 | At exactly zero mass the sharp comparison reduces to one scalar moment |  |
 | [`n1/research/mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29`](mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29) | 4 | Conditional original mixed distinct-probe recursion |  |
 | [`n1/research/mass_gap_d01_mixed_geometry_unbalanced_power_ultrasoft_dec29`](mass_gap_d01_mixed_geometry_unbalanced_power_ultrasoft_dec29) | 14 | Actual mixed lost-bulk geometry, strong flag action, power-ultrasoft and unbalanced native kernel source |  |
 | [`n1/research/mass_gap_d01_native_directional_loss_20261229`](mass_gap_d01_native_directional_loss_20261229) | 24 | Low modes missed by two stable observations |  |
@@ -108,7 +109,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_unbalanced_and_single_filtered_tv_dec29`](mass_gap_d01_unbalanced_and_single_filtered_tv_dec29) | 4 | Unbalanced occupancy dilation and original single filtered whole-word TV |  |
 | [`n1/research/mass_gap_d01_unbounded_rank_exact_dual_bulk_dec29`](mass_gap_d01_unbounded_rank_exact_dual_bulk_dec29) | 5 | Original arbitrary-rank diffuse/bulk opposite-source payment by exact dual profiles |  |
 | [`n1/research/mass_gap_d01_unmarked_two_line_moment_20261229`](mass_gap_d01_unmarked_two_line_moment_20261229) | 5 | One unmarked two-line moment suffices for the opposite sharp comparison |  |
-| [`n1/research/mass_gap_d01_vanishing_sea_mass_20261229`](mass_gap_d01_vanishing_sea_mass_20261229) | 28 | Actual residual-mass sharp B−T on candidate compatible sea trajectory |  |
+| [`n1/research/mass_gap_d01_vanishing_sea_mass_20261229`](mass_gap_d01_vanishing_sea_mass_20261229) | 28 | A vanishing sea mass for the sharp physical overlap comparison |  |
 | [`n1/research/mass_gap_d01_weak_noise_amplification_transgression_dec29`](mass_gap_d01_weak_noise_amplification_transgression_dec29) | 5 | Fixed-stiffness weak noise amplification and compatible local charge transgression |  |
 | [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 2130 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228`](mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228) | 12 | Actual C1 original graph Baire and adjoint row completion |  |
