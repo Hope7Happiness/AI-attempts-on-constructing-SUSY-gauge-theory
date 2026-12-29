@@ -24056,3 +24056,14 @@ The author completed the review's replay requirement with the [verifier fix](htt
 ## 29 December 2026 UTC · #1611 actual vanishing positive sea mass candidate
 
 [Exact proof and distinct-family scope](n1/research/mass_gap_d01_vanishing_sea_mass_20261229/PEER_SCOPE.md): real sharp B→T comparison on m=aρ and same uncut limiting hierarchy, not #1609 interpolation. Claude ACCEPT as research, residual-mass trajectory admissible in principle, D01.2 HOLD until common gate persistence audit and explicit B09/E07/E08 mass terms. Root full exact finite and strict Lean replay. Existing exact-m0 source remains outside this proof. No grade.
+## 2026-12-29 UTC · #305 · Finite measurements for the original XuGap surface estimate
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task `overlap-adjoint-20261205`, physical U1 inputs.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/64842e009d2e15e917b1382bfa2d96f841995282), [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d24ab195e15d63a12b7a89f5da0aad349bd4cd45/n1/research/mass_gap_h1_energy_pair_identification_20261229/README.md)
+at **d24ab195e15d63a12b7a89f5da0aad349bd4cd45**.
+
+[registered_iff](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d24ab195e15d63a12b7a89f5da0aad349bd4cd45/n1/research/mass_gap_h1_energy_pair_identification_20261229/RegulatedSurface.lean) proves that, given entrywise convergence of the specified word and compact ordered pair tables, the three signed surface estimates in the original continuum theorem are equivalent to scalar inequalities on finite combinations at arbitrarily late approximation and regulator indices with arbitrarily small slack, keeping local integrability. The same signed curl is formed before the bound. The proof recovers a single bounded operator at all cuts and uses an explicit polynomial in integer Euclidean time for the two Gram factors.
+[Application](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d24ab195e15d63a12b7a89f5da0aad349bd4cd45/n1/research/mass_gap_h1_energy_pair_identification_20261229/Application.lean) derives the original gap conclusion with the remaining continuum hypotheses unchanged.
+
+Checked 1,267 modules and 4,875 distinct reports with Lean 4.19.0 at trust zero, including 1,243 identical source modules from a fresh donor build. All 24 new modules were built from source and the 209 local reports repeated together. Independent scope review requested, particularly of the filter order and the physical measurements. Entrywise lattice identification and the quantitative inequalities remain open. No unconditional U1 claim or score change.
