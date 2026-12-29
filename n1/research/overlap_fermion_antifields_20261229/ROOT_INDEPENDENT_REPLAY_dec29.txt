@@ -1,0 +1,17 @@
+PASS 20 pinned inputs
+centered PASS 4841 exact matrix assertions
+master PASS 311 exact frame, gauge and master assertions
+jets PASS 132 exact source and inverse assertions
+order PASS 653 exact ordered and perturbation assertions
+mixed PASS 790 exact mixed derivative assertions
+gauge PASS 776 exact signed gauge and cohomology assertions
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Green 13 checked
+Hodge 20 checked
+Ladder 16 checked
+Antifields 12 checked
+Rows 15 checked
+Kernel 9 checked
+Mixed 11 checked
+PublicCheck 96 checked
+PASS 7 modules, 96 public reports repeated
