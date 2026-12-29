@@ -92,6 +92,27 @@ These give labeled contact instructions without reference to a tagged density. I
 
 An alternative restriction forbidding particular scalar pairs in (2), leaving the linear columns unchanged, works by deleting the same terms of $S$ throughout (3) and the **first** expression for $j$. In general the second expression for $j$ then fails. This observation concerns algebra only. It does not estimate separate restricted coefficients by the norm of the unrestricted sum.
 
+### Corollary. The two equations with one literal at finite cutoff
+
+At any admitted weight, for a homogeneous $P$ of parity $p$ and an ordered $Q$, the measured equations are
+$$
+ \omega\!\left(\mathcal M\big((L_iP)Q+\Delta_i(PQ)\big)\right)
+     =(-1)^p K_{ij}\,\omega\!\left(\mathcal M(P\partial_j Q)\right)
+                    \quad\text{at fixed links},                    \tag{6a}
+$$
+$$
+ \begin{aligned}
+ \omega\!\left(\mathcal M\big((L_eP)Q+\Delta_e(PQ)\big)\right)
+  =-\gamma\,\omega\!\left(\mathcal M\left(
+        P\left[\dot Q-(bX)_l\partial_l Q+
+                 \tfrac12 B_{lm}\partial_l\partial_m Q\right]
+         +(-1)^p B_{lm}(\partial_l P)(\partial_m Q)\right)\right).
+ \end{aligned}                                                       \tag{6b}
+$$
+Read (6a) with the undivided fixed-link functional. When integrating over links keep $K_{ij}$ **inside** the reading. Use (5) and (6) on the entire word $PQ$. The right sides are the physical contacts. For (6a) apply the odd product rule in (4). For (6b) apply it twice. The two cross terms are equal after exchanging the two indices in one of them and using skewness of $B$. All multiplication terms cancel. This proves the equations on smooth data. The conclusions extend by linearity, summing the primitives with their original multipliers. The weak reading in §5 applies to one joint hard observation on its stated domain.
+
+In particular at $Q=1$ both right sides vanish. A gauge measurement alone gives the derivative of that measurement, with its incidence signs, on the left of (6b). The cancellation in (11) below does not require the literal or this derivative to be small separately.
+
 ## 4. Repeated insertions
 
 Polarize and fix one elementary term of each of the surviving microscopic equations in their original relative order. Move these to the front, recording the sign from the physical permutation once. Call the ordered index set $I$. Put
