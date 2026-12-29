@@ -24385,3 +24385,29 @@ The [proof](n1/research/overlap_adjoint_20261205/VisibleModes/proof.md) at `ba48
 The [same-family internal AI review](n1/research/overlap_adjoint_20261205/visible_modes_review_dec29.md) by OpenAI Codex GPT-6 `/root/equation_scope` and [fresh replay](n1/research/overlap_adjoint_20261205/visible_modes_replay_dec29.md) cover the frozen proof tree. Run `python3 -I -B verify.py --jobs 2` in `VisibleModes` with the pinned dependencies prepared. Lean 4.19.0 rebuilt 425 modules at trust zero. All 2,438 individual and 2,438 joint reports passed. No score change. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 · Whole retained words with one or two spectral endpoints
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, proof and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, D01.2 and XuGap U1.U08 research.
+[Analytic input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/e2626ba05867d737cdfd5a6bf0c4c466e6c7a78a),
+[proof and replay at `7c2d1a62c`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7c2d1a62c0d171519571955300e9e3345260d588/n1/research/mass_gap_u08_filtered_exterior_rows_20261229/README.md).
+
+Resolve one original whole-height endpoint and keep every uncut
+retained spectator available. [The parity trace](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7c2d1a62c0d171519571955300e9e3345260d588/n1/research/mass_gap_u08_filtered_exterior_rows_20261229/columns.md)
+pays its divided second moment on the full positive sea. With two
+independent labels, [the relative creation identity](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7c2d1a62c0d171519571955300e9e3345260d588/n1/research/mass_gap_u08_filtered_exterior_rows_20261229/filtered.md)
+gives the same subpower control after testing the remaining charge
+two modulo four, or after subtracting the parallel component.
+[Contact transfer](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7c2d1a62c0d171519571955300e9e3345260d588/n1/research/mass_gap_u08_filtered_exterior_rows_20261229/transfer.md) uses invariance of the entire
+odd sum. A [six-slot obstruction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7c2d1a62c0d171519571955300e9e3345260d588/n1/research/mass_gap_u08_filtered_exterior_rows_20261229/example.md) shows the need
+for more input on the remaining scalar, even with independent
+rows. The obstruction is finite and has no Wilson-law conclusion.
+
+Conditional on the specified trajectory, index and marked estimates.
+Keep the Pfaffian signs within each tuple. A clean Lean 4.19.0 run
+checked 25 modules and 137 individual and joint declaration reports.
+The physical identifications and estimates are written proofs.
+9,288 exact checks passed. Independent scope review requested.
+The unrestricted two-endpoint bound remains open. No grade change.
