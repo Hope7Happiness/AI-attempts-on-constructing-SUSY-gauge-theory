@@ -5,7 +5,7 @@ Status: conditional. No new estimate for the overlap measure is proved here. The
 **Correction, later the same day.** The first version of this note listed G, N and S below as open for composites. For *separated* fields much of this is already in the repository, under the hypotheses stated in those notes: the charge on fields of every dimension with `q² = 0` and rotations
 ([symmetry](../overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md)), the expansion of separated products at every order ([expansion](../overlap_adjoint_20261205/overlap_schedule_expansion_dec27.md)), the charge modulo four
 ([equivariance](../overlap_adjoint_20261205/overlap_schedule_charge_equivariance_dec27.md)), and the leading term of the charge, which is `d_0`, on all separated fields ([#1098](../overlap_adjoint_20261205/reduced_differential_20261228/README.md)). The table is corrected. [physical.md](physical.md) combines
-these results with the formula: through dimension twelve the physical charge on the associated graded is the complete charge, up to a linear change of basis. None of G, C, N, S is assumed there. They are what a statement about single coefficients needs, which is the subject of this note.
+these results with the formula: through dimension sixteen the physical charge on the associated graded is the complete charge, up to a linear change of basis. None of G, C, N, S is assumed there. They are what a statement about single coefficients needs, which is the subject of this note.
 
 ## What is known
 

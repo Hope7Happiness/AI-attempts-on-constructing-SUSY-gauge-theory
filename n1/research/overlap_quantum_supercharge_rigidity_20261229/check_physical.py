@@ -1,7 +1,8 @@
 """Exact ranks behind physical.md: products of the closed bilinears S, J_1, J_2, B and their first variation.
 
     python3 -I -B -W error check_physical.py --jobs 9               # w_1+w_2 <= 9 and the smaller checks
-    python3 -I -B -W error check_physical.py --jobs 40 --cxx --first 10 --last 12
+    python3 -I -B -W error check_physical.py --jobs 60 --cxx --first 10 --last 12
+    python3 -I -B -W error check_physical.py --jobs 60 --cxx --first 13 --last 14
 
 A list is a monomial in derivatives of S = c_1.c_2, J_i = c_i.b, B = b.b, before any relation is used.  E evaluates it as a
 word.  D is the odd derivation D S = 0, D J_i = p_i S, D B = 2(p_2 J_1 - p_1 J_2) of lists.  In each bidegree and ghost
@@ -9,7 +10,8 @@ number r the script computes, modulo the prime P = 2^31 - 19 and with H_r the co
 
     a_r = number of invariant words,  h_r = dim H_r,  g_r = dim span [E F],  i_r = dim span [E D F'],  F' of length r-1.
 
-Ranks modulo P are lower bounds for rational ranks.  This is the direction that physical.md needs.
+The rank on invariants is the rank on colour weight 0 minus the rank on colour weight 1.  Ranks modulo P are lower bounds
+for rational ranks.  This is the direction that physical.md needs, see section 3 there.
 """
 import argparse
 import heapq
@@ -25,7 +27,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from check_cohomology import DUAL, P, canon, charge, loops, words  # noqa: E402
+from check_cohomology import CHARGE, DUAL, P, canon, charge, loops, words  # noqa: E402
 
 TREE = (0, 1, 0)
 DEGREE = {"S": (1, 1), "J1": (2, 1), "J2": (1, 2), "B": (2, 2)}
@@ -181,23 +183,77 @@ def start(path):
     SOLVER = path
 
 
+def words_at(w1, w2, r, m, h):
+    """Words of check_cohomology.words with r letters c, h letters b and colour weight m, without listing the others."""
+    letters = [(p, t, a, b) for a in range(w1+1) for b in range(w2+1) for t in range(3) for p in (0, 1)
+               if (a+b if p else a < w1 and b < w2)]
+    size = [(x[2]+1-x[0], x[3]+1-x[0]) for x in letters]
+
+    @cache
+    def possible(i, r1, r2, r, m, h):
+        if r == h == 0:
+            return r1 == r2 == m == 0
+        return i < len(letters) and abs(m) <= r+h and (possible(i+1, r1, r2, r, m, h) or takes(i, r1, r2, r, m, h))
+
+    def takes(i, r1, r2, r, m, h):
+        p, t = letters[i][:2]
+        a, b = size[i]
+        return a <= r1 and b <= r2 and (r if p else h) > 0 and possible(i+p, r1-a, r2-b, r-p, m-CHARGE[t], h-1+p)
+
+    out = []
+
+    def grow(i, r1, r2, r, m, h, word):
+        if r == h == 0:
+            out.append(canon(word)[0])
+            return
+        while possible(i, r1, r2, r, m, h):
+            if takes(i, r1, r2, r, m, h):
+                p, t = letters[i][:2]
+                grow(i+p, r1-size[i][0], r2-size[i][1], r-p, m-CHARGE[t], h-1+p, word+(letters[i],))
+            i += 1
+    if r >= 0 and possible(0, w1, w2, r, m, h):
+        grow(0, w1, w2, r, m, h, ())
+    return out
+
+
+def most_ghosts(total):
+    """Largest number of letters c with total derivative order at most `total`: three colours for each jet."""
+    r, order = 0, 1
+    while True:
+        for _ in range(3*(order+1)):
+            if total < order:
+                return r
+            total, r = total-order, r+1
+        order += 1
+
+
+def list_bs(F):
+    return sum({"S": 0, "J1": 1, "J2": 1, "B": 2}[g[0]] for g in F)
+
+
 def job(task):
-    """Rank of delta into ghost number r at colour weight m; for m = 0 also with the variations and the products added."""
-    w1, w2, r, m = task
-    ws = words(w1, w2)
-    target = ws.get((r, m), [])
+    """Rank of delta into ghost number r at colour weight m on words with h letters b, which delta preserves.
+
+    For m = 0 also with the variations (their lists have one more b) and with the products added."""
+    w1, w2, r, m, h = task
+    target = words_at(w1, w2, r, m, h)
     if not target:
         return 0, [0, 0, 0]
-    stages = [[charge(w, TREE) for w in ws.get((r-1, m), [])]]
+    stages = [[charge(w, TREE) for w in words_at(w1, w2, r-1, m, h)]]
     if m == 0:
-        stages += [[variation(F) for F in lists(w1, w2, r-1)], [evaluate(F) for F in lists(w1, w2, r)]]
+        stages += [[variation(F) for F in lists(w1, w2, r-1) if list_bs(F) == h+1],
+                   [evaluate(F) for F in lists(w1, w2, r) if list_bs(F) == h]]
     return len(target), (ranks(stages, target)*3)[:3]
 
 
 def table(pool, degrees, top):
     # biggest matrices first
-    tasks = sorted(((*w, r, m) for w in degrees for r in range(top+2) for m in (0, 1)), key=lambda t: (-min(t[:2]), -sum(t[:2]), abs(t[2]-4)))
-    res = dict(zip(tasks, pool.map(job, tasks, chunksize=1)))
+    tasks = sorted(((*w, r, m, h) for w in degrees for r in range(top+2) for m in (0, 1) for h in range(min(w)+1)),
+                   key=lambda t: (-min(t[:2]), abs(t[2]-5), abs(t[4]-1)))
+    res = {}
+    for (*place, _), (n, rk) in zip(tasks, pool.map(job, tasks, chunksize=1)):
+        old = res.get(tuple(place), (0, [0, 0, 0]))
+        res[tuple(place)] = (old[0]+n, [x+y for x, y in zip(old[1], rk)])
     for w in degrees:
         dim = [res[(*w, r, 0)][0]-res[(*w, r, 1)][0] for r in range(top+2)]
         into = [res[(*w, r, 0)][1][0]-res[(*w, r, 1)][1][0] for r in range(top+2)]
@@ -273,7 +329,7 @@ def main():
                   f"{sum(y for _, y in done)} of them with a nonzero exact difference")
             for total in range(args.first, args.last+1):
                 degrees = [(total-b, b) for b in range(total//2+1)]           # the others follow by symmetry
-                table(pool, degrees, max((r for w in degrees for r, _ in words(*w)), default=0))
+                table(pool, degrees, most_ghosts(total))
     print(f"PASS {time.time()-begin:.0f}s")
 
 
