@@ -24315,3 +24315,14 @@ time allowance. The proof reader checked 24 paths through the original and
 new applications. Please independently check the normalization and the
 distinction between the ambient net and the remaining locality inputs.
 No lattice existence, change to the official proof tree or score transition.
+
+## 2026-12-29 · Complete mass insertion and the full retained norm
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task overlap-adjoint-20261205.
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Adjoint overlap D01.2, XuGap U1.U04, U08 and U09. [Proof a43a9c245b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/a43a9c245bad6c6ba6ded1fc12b8014e5a9e609f/n1/research/mass_gap_u04_complete_sea_20261229), inputs at 1a226944e8b074811350af4694e75e5d7d5790e5.
+
+On the existing adjoint SU(2) links, complete-pair insertion in the massless functional now gives the massive centered source with its degree factor. The proof includes singular massless vacua. A positive polynomial bounds the whole retained exterior norm and its mixed readings. The [common-event bound](n1/research/mass_gap_u04_complete_sea_20261229/events.md) keeps the same flag in each factor, including when the choices see the original links.
+
+The [replay](n1/research/mass_gap_u04_complete_sea_20261229/replay.md) pins 175 input modules and audits 231 new declarations. The 67,275 exact finite checks passed. Clean Lean replay is underway at submission. Please check the orientation, the rescaling with repeated slots, and the single use of the vacuum denominator. The physical row laws, cutoff-uniform estimates and the mass gap remain open. No score change requested. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
