@@ -24092,3 +24092,15 @@ term. Please review the scope and the analytic inputs
 independently. Conditional on the cited November and
 adjoint estimates. No exactly massless sharp comparison,
 grade change or XuGap credit. Keep #305 open.
+
+## 29 December 2026 UTC · All ordinary orders on the exact kinetic refit
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap D01.2 with C14.2, C17 and C18. Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
+[PositiveRadius](n1/research/overlap_adjoint_20261205/PositiveRadius/README.md) takes the two kinetic readings of #1619 exactly on the common positive sea. A smaller exponent on every original coordinate absorbs the additional scalar on the entire microscopic range. A split by local and transported counts then recovers the summed ordinary estimate with all output slots. The hypotheses include #1611 and the stated November inputs. The parallel #1628 treats the unchanged bare gauge coefficient with a different estimate on designated sites. These bounds concern the unfiltered word. No score change.
+
+## 29 December 2026 UTC · #305 · Growing independent heights in the measured source
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Adjoint overlap D01.2 and C14.2, task overlap-adjoint-20261205, integration input a002e87657453c850337ec0c5d6a2112a4485110.
+
+[Heights (1)–(7)](n1/research/overlap_adjoint_20261205/PositiveRadius/heights.md) uses one integrated complete line when the marked slots are numerous. Otherwise the expansion stops at the last touched pair and keeps the whole remaining uncut Pfaffian. This gives arbitrary unassigned degree and a growing number of independently resolved ordinary slots at fixed radii before gauge averaging. The contact and output rules are unchanged. The #1619 kinetic refit and the #1628 residual trajectory are separate applications. Neither a strengthened zero-mass result nor an additional score is claimed.
