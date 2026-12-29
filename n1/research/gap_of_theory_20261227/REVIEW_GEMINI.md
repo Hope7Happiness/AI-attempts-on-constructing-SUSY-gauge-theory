@@ -33,12 +33,13 @@ intermediate statements and about 20 of the proof files. It did not read the oth
 
 | Finding | Answer |
 |---|---|
-| 1. A source file can redefine the command `example` with `@[command_elab]` and switch off the last check. Tested by the reviewer | **Right.** No file of ours does this. Being fixed, see below |
+| 1. A source file can redefine the command `example` with `@[command_elab]` and switch off the last check. Tested by the reviewer | **Right.** No file of ours does this. Fixed, see below |
 | 2. `\/-` misleads the comment scanner of `verify.py`, and `debug.skipKernelTC` then stores an unchecked theorem. Tested by the reviewer | **Right.** As above |
 | 3. Indented imports, or two on a line, escape the scanner; built Mathlib files are trusted | **Right.** As above |
 | 4. `PREMISES.md` named a file that is not in the package and left out some auxiliary statements | **Right.** Corrected. `REVIEW.md` was absent only in the reviewer's copy |
 | 5. Some comments say more than the definitions below them | Harmless for the proof, as the reviewer says. Comments in `GoT/Defs.lean` wait for the next freeze, so that its hash stays |
 
-Findings 1–3 are about sources written to deceive. A scan of the text cannot exclude all such tricks. So `verify.py` will end with a separate
-process that replays the theorem and everything below it through the kernel from an empty environment. The audit of 29 December already
-did this for the present files, with 71,184 constants and no failure.
+Findings 1–3 are about sources written to deceive. A scan of the text cannot exclude all such tricks. So `verify.py` now ends with a separate
+process, `Replay.lean`, that sends the theorem and everything below it through the kernel from an empty environment. The three attacks are now
+refused by the scan, and by the replay alone with the scan switched off. The audit of 29 December had already made such a replay
+of the present files, with 71,184 constants and no failure. What is still trusted is listed in `BUILD.md`.
