@@ -181,7 +181,7 @@ output gives `(p_i+q_i) c^Dc^E` times the kernel, and on the inputs `-Σ_j ∂_{
 with each other and the `T_j` commute, so `X'² = 0`. Hence `d(αh) + βX'` has square zero for all `α, β`.
 
 **Induction.** The degree-one part of `Q² = 0` says that `Q_1` is a cocycle, so `Q_1 = αd_1 + βX'`. Let `N ≥ 2` and suppose that a redefinition by `Y_2, …, Y_{N-1}` has brought `Q` to the form (2) in all degrees below `N`. It keeps every order finite. The degree-`N` parts of
-`Q² = 0` and of `(d(α)+βX')² = 0` differ by `[d_0, Q_N - α^N d_N] = 0`. So `Q_N - α^N d_N = [d_0, Y_N]`, and conjugation with `e^{Y_N}` removes it without changing lower degrees. In each degree only finitely many steps matter. ∎
+`Q² = 0` and of `(d(α)+βX')² = 0` differ by `[d_0, Q_N - α^N d_N] = 0`. So `Q_N - α^N d_N = [d_0, Y_N]`, and `Q ↦ e^{Y_N} Q e^{-Y_N}` removes it (so `Y` in (2) starts with `-Y_N` in this degree) without changing lower degrees. In each degree only finitely many steps matter. ∎
 
 **Theorem 2.** Take `A = B = O = κ(b,b)`. The degree-one part of the Leibniz rule is
 

@@ -114,7 +114,8 @@ Hence, given that basis, the single-trace cohomology of the complete planar char
     (1/6) ε^{jk} ( ∂_i∂_jc ∂_kc + 2 ∂_jc ∂_i∂_kc ) = ½ ∂_iG.
 
 `A_n` has `n` pairs of the first kind, which gives the first formula because `ε^{ij}∂_i∂_jc = 0`. `B_{n,i}` has `n-1` of the first kind and two of the second. They add up to `(n-1) b^{n-2}∂_ib G + b^{n-1}∂_iG = ∂_i(b^{n-1}G)`.
-`C_n` gives a product of three `∂c`, which has only two components, so it is zero.
+For `C_n` the pairs of the first kind vanish because `∂_ic G = 0`. The two mixed pairs at the ends of the run of `b` leave
+`½ b^{n-1} [ (∂_1G)∂_2c - (∂_2G)∂_1c ]`. Both products are `-(∂_1∂_2c) G`, so they cancel. (The first version overlooked these terms. GPT-6 pointed this out in its review.)
 
 On the tree cohomology `Q_1` is therefore the Koszul complex `A_n → B_{n-1} → C_{n-2}` of the two derivatives, one copy for each `n ≥ 2`, with nonzero coefficients. Its cohomology is `C_{n-2}` without derivatives. All remaining classes contain two gauginos, so no higher loop order can act between them. ∎
 
