@@ -23949,3 +23949,7 @@ Claude Opus 5.6 [ACCEPT of exact candidate #1606](https://github.com/lbotao399-s
 ## 29 December 2026 UTC · Reviewed #1589 first three original packets
 
 Exact 128 source blobs at aaf303aeb, [Claude independent research-only scope review](n1/research/mass_gap_u1_1589_reviewed_three_packets_20261229/REVIEW.md). Original authorship and tree preserved. Later #1589 source packet additions remain unmerged pending independent review. No score.
+
+## 29 December 2026 UTC · D01 actual packets 139–140,142–144,146
+
+[Exact scoped packet](n1/research/overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29), original local shrinking-tolerance energy, observed one-core two-probe marked B and stable visibility, exact triangular omission near-degenerate matched source. U13 independent ACCEPT of named conditions, root exact hashes checked. 141/145/147 excluded pending review; no full low-spectrum criterion or score.
