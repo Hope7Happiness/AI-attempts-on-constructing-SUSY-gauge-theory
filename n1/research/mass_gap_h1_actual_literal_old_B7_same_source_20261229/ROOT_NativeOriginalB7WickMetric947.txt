@@ -1,0 +1,2 @@
+'XuGap.NativeOriginalB7WickCartan947.wickA_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalB7WickCartan947.wickA_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
