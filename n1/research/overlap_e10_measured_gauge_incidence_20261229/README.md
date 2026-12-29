@@ -161,6 +161,12 @@ in nine modules. They do not formalize
 the lattice integration, the hypotheses
 of the imported estimates or the
 analytic arguments in these notes.
+In particular, Release supplies the
+cut identity `exactCut` and the failure
+price `hfail`. The column estimate `hb`
+in `full_output_price` uses Output.
+The rotations in Trees justify the free
+coordinates `freeAt` required by Forest.
 For independent review check in
 particular the centered scalar (3) of
 Release, the off-grid rotations and

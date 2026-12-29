@@ -201,8 +201,10 @@ the verification.
    gives at most $C m_s^{A'}$ for the
    full iteration through zero, including
    the sum of extracted numbers. Indeed
-   $C_j\le L^{C'}$ by the choices in
-   Equations after (9), with constants
+   $C_j\le L^{C'}$ by
+   [Breaking (1)](../overlap_adjoint_20261205/overlap_schedule_breaking_dec26.md),
+   $L(j)\ge (4C_j)^{1000j}$, as used
+   in Equations after (9), with constants
    taken before the ratios, and the
    product of the ratios is $m_s$.
    The fixed lower levels cost a constant.
