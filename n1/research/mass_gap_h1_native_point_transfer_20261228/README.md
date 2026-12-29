@@ -4,6 +4,44 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## The same field table on actual spectator supports
+
+[SupportedGap](SupportedGap.lean) gives `gap_from_supported_products`.
+It uses one list of output fields, one coefficient array and one linear
+window on the same chart for both kinds of measurement.
+
+* [LiteralBand](LiteralBand.lean) identifies the limit of the original
+  two insertions with the chart reading on every positive energy band.
+  [LiteralRestore](LiteralRestore.lean) tests a **single** operator
+  against all bands, with the energy weights on both vectors.
+  [LiteralEnergy](LiteralEnergy.lean) passes this estimate to both
+  ordered rates. The operator can depend on separation. The weight,
+  exponent and prefactor may depend on the spatial direction and pair.
+* [CommonEntries](CommonEntries.lean) gives both the exterior estimates
+  and the sampled products from identical polynomial values. The input
+  can be stated on the finite lists in `collisionSamples` or on a
+  containing field window. [OrderedMeasurements](OrderedMeasurements.lean)
+  and [OrderedProjection](OrderedProjection.lean) keep the same scalar
+  normalization and the same shell comparisons.
+* [SpectatorGap](SpectatorGap.lean) uses the finite spectator words of
+  the original chart. Moving a charge uses the parity of the full word
+  and of the prefix at each slot. [SupportedPairs](SupportedPairs.lean)
+  and [OpenSpectators](OpenSpectators.lean) prove that for each finite row
+  one time threshold works for all angles. Each later pair has a
+  neighborhood on which both insertions avoid every support in the row.
+  The neighborhood may depend on time and angle. Thus the
+  pair error need only be estimated away from the actual supports.
+  The starting time may depend on the word.
+
+The two upstream support lemmas `freeProbePair_valid` and
+`freeProbe_valid_open` were also checked by a separate import of
+`XuGap.NativeOriginalFreeSpectator947` with an axiom query for each.
+Their two standard-axiom reports are outside the replay counts.
+The report SHA-256 is
+`d4615412dfbbb2e0fa96b6bf941d6a6f8f99a62392689fc5bcfcc210a3fe90ad`.
+The probe identities, separated estimates, stress law, field
+transformations and periodic measurements remain physical inputs.
+
 ## Finite rotation and probe selection
 
 [CompactRotationGap](CompactRotationGap.lean) chooses a single rule

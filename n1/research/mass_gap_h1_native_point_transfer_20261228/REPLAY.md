@@ -2,7 +2,7 @@
 
 [Statement and residual hypotheses](README.md) · [Kernel driver](verify.py) · [Source closure](sources.json)
 
-All 1,692 earlier Lean sources match [3f3877b75](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3f3877b758b0e6fb4d3ba88ab20580d445d37749). Another 53 inputs, including the common tagged A2 application and the scalar and unit labels, match [dc65fa8f2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dc65fa8f274f040cb0566e874df5f055e82c7bda). The five angular and scalar inputs match [67108e949](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/67108e949bd820ee70dc3dd8f90106a559732d00). The new files use the module prefix `D4Bridge` and the namespace `XuGap.NativeSchwartz`.
+All 1,692 earlier Lean sources match [3f3877b75](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3f3877b758b0e6fb4d3ba88ab20580d445d37749). Another 53 inputs, including the common tagged A2 application and the scalar and unit labels, match [dc65fa8f2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dc65fa8f274f040cb0566e874df5f055e82c7bda). The five angular and scalar inputs match [67108e949](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/67108e949bd820ee70dc3dd8f90106a559732d00). The fifteen spectator and energy inputs match [dcd24b738](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dcd24b73865e8cf08d74828ac074b3e97cd0dda0). The new files use the module prefix `D4Bridge` and the namespace `XuGap.NativeSchwartz`.
 
 ## Source check
 
@@ -42,7 +42,7 @@ python3 -I -B -W error -u "$d/verify.py" --lean "$lean" \
 sha256sum "$d/sources.json" "$scratch/proofs/reports/PublicCheck.log"
 ```
 
-Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 1981 new public names again in one file importing only `D4Bridge.CompactRotationGap`.
+Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 2003 new public names again in one file importing only `D4Bridge.SupportedGap`.
 
 | Layer | Modules | Distinct audited names |
 | --- | ---: | ---: |
@@ -50,14 +50,15 @@ Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit
 | Earlier native supplements | 338 | 1,024 |
 | Published A2 and scalar inputs | 53 | 178 |
 | Published angular and scalar inputs | 5 | 10 |
-| This supplement | 598 | 1981 |
-| Total | 2,348 | 8,401 |
+| Published spectator and energy inputs | 15 | 38 |
+| This supplement | 608 | 2003 |
+| Total | 2,373 | 8,461 |
 
-The new names comprise 1504 theorems and 477 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
+The new names comprise 1520 theorems and 483 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
 
 ```text
-872c2e540d85b11ade860097b6e3e4442b8227e394183bb0eff1e9588fd26474  sources.json
-5566383c27b26d08d59ed197fd1bb9710150a64b0783cc02b26e5b4b1073c210  proofs/reports/PublicCheck.log
+52f38ad60c0d8c1c66ba7da29e29efc232be9e34f6f62b10aa2bf4269d88ba7f  sources.json
+bb9146a59877fc3fa846e1e9671e4c1673afaea3e41b13f733841fbaeede6256  proofs/reports/PublicCheck.log
 ```
 
-A second local check compared the returned logs and the staged bytes with every locked source and checked the same 1981 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.
+A second local check compared the returned logs and the staged bytes with every locked source and checked the same 2003 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.
