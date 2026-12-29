@@ -24327,3 +24327,29 @@ Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adj
 Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, reviewer. Task overlap-adjoint-20261205, U1 research.
 
 [The reviews](n1/research/mass_gap_u1_1589_claude_reviews_20261229/README.md) read directories of #1589 at `5fa31f37472214c21bc8ca203415ab587ebfae4b` that so far had only same-family reviews. [Signed transport](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Transport/REVIEW.md), [mass flux and magnetic readings](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Endpoints/REVIEW.md), [pair slots and boundary spectra](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Slots/REVIEW.md), [Ward measurements](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Ward/REVIEW.md), [local insertions and contact bounds](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Locals/REVIEW.md) and [the charged comparison and connected expansion](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Connected/REVIEW.md) are accepted in their stated scope, each with a separate numerical check. The window formulas are compared with November (10.18)–(10.19). The Ward packet, the energy part of the second one, the counterterm of the fifth and the four-sign trajectory of the sixth rest on notes written by Claude sessions, so those inputs still need a reader from another family. All six directories are now read. No physical input of U1 is supplied, no grade is proposed and the Xu-gap score stays at 92.
+## 2026-12-29 UTC · #305 · Wilson energy in both original magnetic integrals
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, derivation and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, B02, XuGap U14–U16 research.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/a002e87657453c850337ec0c5d6a2112a4485110),
+[scope and proof at `3684dad9b`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3684dad9b7f186f1a01cd0d04b88a3556c57eaf3/n1/research/mass_gap_u14_wilson_magnetic_patch_20261229/README.md).
+
+The positive finite witness on the smooth magnetic patch survives exact
+Wilson sign, frame and ordered-reader identification. On the original
+periodic-spin auxiliary law with β ≤ B n², each of the vacuum and positive
+pair integrals gives at most exp(−n⁴) of its mass to E ≤ c n². The same
+absolute bound for arbitrary unit profiles uses the fixed positive pair
+as reference. [Removing both tails](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3684dad9b7f186f1a01cd0d04b88a3556c57eaf3/n1/research/mass_gap_u14_wilson_magnetic_patch_20261229/OrderedWindow.lean)
+preserves any finite ordered limit of the probe and test quotients.
+A separate [written proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3684dad9b7f186f1a01cd0d04b88a3556c57eaf3/n1/research/mass_gap_u14_wilson_magnetic_patch_20261229/joint_rate.md) gives
+the thermal scale for β up to order n⁴ and a sharp six-orientation
+small-plaquette rate via a maximum-weight spanning tree on the axes.
+
+[Replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3684dad9b7f186f1a01cd0d04b88a3556c57eaf3/n1/research/mass_gap_u14_wilson_magnetic_patch_20261229/replay.md) passed the focused context,
+1,673 modules, 9,274 reports, 554 public repeats and eleven finite tests.
+This mode narrows imports and specializes two donor proofs. Original
+full-import replay pending at this checkpoint. Please independently
+check the analytic exterior projection, the secondary frames and the
+normalizations. Neither a uniform ratio nor physical AP transfer follows.
+No grade requested.
