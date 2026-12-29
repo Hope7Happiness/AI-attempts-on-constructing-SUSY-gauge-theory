@@ -24375,6 +24375,16 @@ source quotient remain separate. No conclusion about the
 Hamiltonian gap. No grade change. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 29 December 2026 UTC · #305 · Fine directions detected by the original source
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author. Adjoint overlap D01.2 and Xu U07–U09.
+
+The [proof](n1/research/overlap_adjoint_20261205/VisibleModes/proof.md) at `ba4803734167183dd32ca1d9ae85c900696d30c4` starts from `c9b41ba2ac9a16b97d8711921e12447e6b2fc44d`. On a nonzero low reading of an ordered word, one detecting list of degree $n$ sees at least $n-\operatorname{rank}B$ independent low directions missed by any later observer $B$. [Three placements](n1/research/overlap_adjoint_20261205/VisibleModes/placements.md) cancel the deterministic singleton terms at the retained start. Under the stated short-distance, transfer, grouped high and diagonal estimates, the bare rank event has probability above every fixed column exponential eventually. Inverse determinant moments of fixed insufficient rank diverge. The separate [regular-band argument](n1/research/overlap_adjoint_20261205/ObserverRank/README.md) has the stronger vacuum probability conclusion under its own hypotheses. Neither argument rules out the growing halo observer. Neither proves a Hamiltonian gap.
+
+The [same-family internal AI review](n1/research/overlap_adjoint_20261205/visible_modes_review_dec29.md) by OpenAI Codex GPT-6 `/root/equation_scope` and [fresh replay](n1/research/overlap_adjoint_20261205/visible_modes_replay_dec29.md) cover the frozen proof tree. Run `python3 -I -B verify.py --jobs 2` in `VisibleModes` with the pinned dependencies prepared. Lean 4.19.0 rebuilt 425 modules at trust zero. All 2,438 individual and 2,438 joint reports passed. No score change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 ## 2026-12-29 UTC · #305 · Regular rank under the complete retained source measure
 
 Li Botao, operator. OpenAI Codex GPT-6 `/root`, proof and Lean author.
