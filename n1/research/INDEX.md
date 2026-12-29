@@ -47,7 +47,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint60_followup_20261209`](joint60_followup_20261209) | 26 | Complete source bounds and the shrinking Wilson mass-window obstruction |  |
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
-| [`n1/research/lean_h1_euclidean_gap_20261230`](lean_h1_euclidean_gap_20261230) | 16 | A Euclidean one-step test for the conditional H1 gap |  |
+| [`n1/research/lean_h1_euclidean_gap_20261230`](lean_h1_euclidean_gap_20261230) | 25 | A Euclidean one-step test for the conditional H1 gap |  |
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
 | [`n1/research/mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230`](mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230) | 13 | Actual flagged shell, mixed-spike and adaptive core cofactor audits |  |
 | [`n1/research/mass_gap_actual_E10_passive_inverse_and_active_cubic_audits_20261229`](mass_gap_actual_E10_passive_inverse_and_active_cubic_audits_20261229) | 14 | Actual local E2 response, historical inverse and transported contact audits |  |
@@ -58,6 +58,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229`](mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229) | 8 | Restricted actual cyclic-transition, local tangent and contact moment audits |  |
 | [`n1/research/mass_gap_actual_faithful_common_and_native_paired_replay_20261229`](mass_gap_actual_faithful_common_and_native_paired_replay_20261229) | 13 | Exact faithful common field transport and native paired kernel replay |  |
 | [`n1/research/mass_gap_actual_fz_chart_circle_helpers_replay_20261229`](mass_gap_actual_fz_chart_circle_helpers_replay_20261229) | 21 | Actual faithful FZ chart, circle source helpers and native antiunitary replay |  |
+| [`n1/research/mass_gap_actual_generated_history_sources_20261230`](mass_gap_actual_generated_history_sources_20261230) | 45 | Actual generated-history primitive and magnetic-source research archive |  |
 | [`n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229`](mass_gap_actual_native_presector_graph_and_stone_replay_20261229) | 33 | Native presector spectral graph and Stone-generator replay |  |
 | [`n1/research/mass_gap_actual_original_angular_primitive_unit_20261229`](mass_gap_actual_original_angular_primitive_unit_20261229) | 21 | Actual original angular finite part, radial primitive and unit separation |  |
 | [`n1/research/mass_gap_actual_original_origin_pair_and_stress_registration_20261229`](mass_gap_actual_original_origin_pair_and_stress_registration_20261229) | 10 | Actual original origin-field, pair and stress source registration |  |
@@ -425,7 +426,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_d01_actual_partial_mass_relative_shell_20261229`](overlap_d01_actual_partial_mass_relative_shell_20261229) | 1 | Actual partial-mass relative shell localization |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e07_physical_scope_20261229`](overlap_e07_physical_scope_20261229) | 10 | E07.2 on original links, including the measured coincidences |  |
-| [`n1/research/overlap_e07_summable_tests_20261230`](overlap_e07_summable_tests_20261230) | 10 | From one common test bound to a sum of independent suprema |  |
+| [`n1/research/overlap_e07_summable_tests_20261230`](overlap_e07_summable_tests_20261230) | 16 | From one common test bound to a sum of independent suprema |  |
 | [`n1/research/overlap_e08_same_source_coincidences_20261229`](overlap_e08_same_source_coincidences_20261229) | 32 | Individual measured fermion assignments beside coincident original breakings |  |
 | [`n1/research/overlap_e10_actual_finite_predictor_frame_trace_dec29`](overlap_e10_actual_finite_predictor_frame_trace_dec29) | 6 | Actual fixed-cutoff predictor directional trace and local frame rank defects |  |
 | [`n1/research/overlap_e10_actual_shared_birth_and_moderate_skeleton_dec29`](overlap_e10_actual_shared_birth_and_moderate_skeleton_dec29) | 4 | Actual shared birth pair and narrow moderate-skeleton combinatorics |  |

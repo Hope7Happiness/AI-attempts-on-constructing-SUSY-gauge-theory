@@ -23,7 +23,16 @@ compile "$here" DenseDecay
 compile "$here" WordGap
 compile "$here" ExactRate
 compile "$here" ExactStep
+compile "$here" EdgeSymbol
+compile "$here" Endpoint
+compile "$here" EdgeReading
+compile "$here" WordEdge
+compile "$here" BoostFibres
+compile "$here" OrbitTriple
+compile "$here" NoEnergyAtom
+compile "$here" ClosedThreshold
+compile "$here" OptimalMass
 compile "$here" Inspect
-test "$(grep -c '^THEOREM' "$tmp/Inspect.report")" -eq 23
-test "$(grep -c '^DEFINITION' "$tmp/Inspect.report")" -eq 2
+test "$(grep -c '^THEOREM' "$tmp/Inspect.report")" -eq 51
+test "$(grep -c '^DEFINITION' "$tmp/Inspect.report")" -eq 6
 test "$(grep -c '^TELESCOPE[[:space:]]identical[[:space:]]20[[:space:]]' "$tmp/Inspect.report")" -eq 2
