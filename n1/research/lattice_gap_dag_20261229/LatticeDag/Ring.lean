@@ -162,9 +162,8 @@ def PointProducts : Prop := ∀ s, EnergyZero (P.limit s).T →
 def TwoPoint (T : Theory) (ξ : ℂ) : Prop :=
   ∃ G, Continues T ![T.φ, T.φ] G ∧ ∀ x y : E4, x 0 < y 0 → G (euclid ![x, y]) = ξ
 
-/-- **Leaf.** The two-point function of `φ` is constant: the derivatives of `φ` are variations and `φ` is closed.
-Source: [OA Chiral ring relation §6, "The number"; OA Curl identity (2); OA Schedule symmetry (3)]. Owner: nobody.
-Closest theorem: `LatticeGap.valueSquared` (ours) uses the constant and does not prove it. -/
+/-- **Not a leaf**, proved in `PairConstant.lean`. The two-point function of `φ` is constant: the derivatives of `φ` are variations and
+`φ` is closed. Source: [OA Chiral ring relation §6, "The number"; OA Curl identity (2); OA Schedule symmetry (3)]. -/
 def PairConstant : Prop := ∀ s, EnergyZero (P.limit s).T → ∃ ξ, TwoPoint (P.limit s).T ξ
 
 /-- The chiral charge modulo four, `ch = i^charge`, as a symmetry of the vacuum expectation values. -/

@@ -1,3 +1,4 @@
+import LatticeDag.PairConstant
 import LatticeGap.Xi.Root
 import Map.VacuumNonzero
 import LatticeDag.Bounds
@@ -46,7 +47,6 @@ structure RingLeaves (P : Programme) : Prop where
   euclidean : Ring.EuclideanExpansion P
   remainder : Ring.EnergyRemainder P
   points : Ring.PointProducts P
-  pair : Ring.PairConstant P
   exact : Ring.NeutralExact P
   neutral : Ring.NeutralExpansion P
   average : Ring.AverageClosed P
@@ -107,7 +107,8 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
     (Sectors.sectorContinuation_of_leaves v.smearing v.dense v.tube) (LatticeMap.vacuumNonzero _) tie
     (FieldNodes.nullFields_of_leaves fields closed chosen free) fo energy lo lr su mu an st cu ro
     (Ring.expansion_of_leaves _ r.euclidean r.remainder r.points)
-    (Ring.ring_of_leaves _ mu cu inj r.pair r.exact r.neutral r.average) xi
+    (Ring.ring_of_leaves _ mu cu inj
+      (PairConstant.pairConstant_of_leaves P fo c.scale c.algebra c.action c.chiral) r.exact r.neutral r.average) xi
     (FieldNodes.fieldsInSectors_of_leaves fields closed chosen equations sectors)
     fun _ _ _ _ => Filter.Eventually.of_forall fun _ => trivial
   exact final_of_existence ⟨tr, R, w, hw, h.mono fun _ h => h.1⟩
