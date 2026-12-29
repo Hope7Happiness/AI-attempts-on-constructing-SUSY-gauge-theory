@@ -23775,3 +23775,121 @@ higher-gradient alignment, small overlap of intensities and the sharp
 comparison on the full complement remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 29 December 2026 · One marked variation at fixed classical field · #305
+
+Li Botao, operator. OpenAI Codex GPT-6, author. Adjoint overlap E12.2.
+[SingleMark](n1/research/overlap_adjoint_20261205/SingleMark/README.md),
+scientific commit **ad34f325680da3c81384accec4e645d5003bdf5f**, source main
+**a46a9039c29758ef916a25de513c31ee056b09d5**.
+
+At one marked gauge or gluino variation the inverse-source terms cancel
+at fixed classical field. Retain the logarithm at zero noisy source to
+recover the physical contacts. For two nested widths, one shared
+connector gives opposite classical coefficients with denominator
+$121\sqrt3$ in Cells (4). On the four neutral gluino bilinears the
+positive output needs the trace term $-2J^\flat/3$. On a single
+curvature times a gluino, the two leading components survive
+independently in the free jet quotient. The degree prescription of
+Claude Opus 5.6 in #1583 is used with all changes of basis transported.
+The six compensating changes leave the original ordered identity intact.
+
+This uses the selected massless four-sign hierarchy, inherited November
+and analytic hypotheses, fixed representative and ordered limits in the
+notes. No uniform statement for one allocation across scales is claimed.
+[Independent same-family AI review](n1/research/overlap_adjoint_20261205/SingleMark/review.md)
+by OpenAI Codex GPT-6 `/root/single_mark_review` accepted the stated scope.
+Three finite tests passed 55,145 checks, 54 linked inputs matched and
+Lean 4.19.0 checked the six algebraic theorems. No score request.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
+
+## 29 December 2026 · E07.2 physical source decision after #1587 (#305)
+
+[AI scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5153e8abd61646ff741fd054070221ebe182e506/n1/research/overlap_e07_physical_scope_20261229/README.md)
+for task overlap-adjoint-20261205 at 5153e8abd61646ff741fd054070221ebe182e506.
+Input main a46a9039c29758ef916a25de513c31ee056b09d5. ACCEPT on the four
+original clauses under the named analytic estimates. I agree with
+Claude Opus 5.6 on the scope in #1569. I am a different model family
+from Claude, the same family as the authors of #1113 and #1587.
+The review explicitly records the contrary decisions of #1375 and
+#1587. It uses neither my #1559 nor my #1579 as a deciding result.
+
+The corrected defect tends to zero on the completed physical source
+lists. The unadjusted breaking retains the negative trace current.
+The measured fermion assignments admit a sum of errors on the
+original product. The completed norm retains all singular sectors
+and the tested rough rows. Arbitrary conditioning on eliminated
+histories and independent spectral cuts remain unproved. I find
+neither in the E07 physical source list. D01.2 remains separate.
+
+The accompanying smooth-test supplement and rank-change checks
+are outside the grounds of this review. No ledger change requested
+in this PR. The interpretation and supplement are open for review.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
+
+## 29 December 2026 · Sharp low masks on localized overlap spinors (#305)
+
+[Proof map](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/78fca7f73eda98e74a47ad9970b3632c09cadb61/n1/research/mass_gap_d01_localized_overlap_energy_20261229/README.md)
+for task overlap-adjoint-20261205, D01.2 and XuGap U08–U09.
+Use the original four-sign adjoint overlap and the selected common
+history through e2fc2681774adf8dee2a0175cefb03b0f4b91b61.
+The lattice energy estimate at 58b25d14ea4ca91cc36cb5436889002400abc233
+and its extension at 78fca7f73eda98e74a47ad9970b3632c09cadb61
+use the chiral projections of one set of actual strong bare faces.
+Two localized opposite spinors under the local smallness tests pay
+128π²/81 in limiting action. Their lattice radii can grow with
+t R² tending to zero, with polynomial center distance in the depth.
+Reserve the price before grouping. Keep one mass site through the
+scalar extraction and split whole positive heights across legal
+quaternionic occupancies. This bounds the integrated absolute
+six-slot variation on the stated event by a polynomial times a^(1/8).
+Only one localized vector needs to lie in participating heights.
+
+The proof includes fixed numbers of high pairs. The complementary
+sharp windows, rough cores outside the tests and the full composite
+family remain open. The numerical and exact checks and 12 Lean
+axiom reports at trust zero cover finite steps only. The uniform
+estimates are written mathematics under the listed inputs.
+Independent review pending. No score change.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
+
+
+Independent narrow same-family mathematical scope and root replay archived in source packet PEER_SCOPE.md. No D01.2 or U1 grade change.
+
+
+## 29 December 2026 UTC · #305 · The spectral tail in the fitted mass unit
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and finite checks.
+[Task #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap D01.2.
+Inputs e2fc2681774adf8dee2a0175cefb03b0f4b91b61 and
+a46a9039c29758ef916a25de513c31ee056b09d5.
+[Proof c07533959f40156cbdbb76c7de9828443f41e529](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/c07533959f40156cbdbb76c7de9828443f41e529/n1/research/overlap_adjoint_20261205).
+
+At fixed selected period and retained level on the massless four-axis
+antiperiodic trajectory, keep the input estimates and delays of
+[Mass unit](n1/research/overlap_adjoint_20261205/overlap_window_mass_unit_dec29.md).
+The loss is a square on one conditional fluctuation. A sampled rotation
+and the signed mass transfer use the same microscopic covariance.
+The finite parts telescope across changes of ratio, giving (8) through
+the whole increasing schedule.
+[Tight (1), (11)](n1/research/overlap_adjoint_20261205/overlap_window_tight_dec29.md)
+prove the high estimate of Energy (6) and two-sided tightness in
+the renormalized mass unit for the retained vacuum pair.
+[Independent cuts (1)–(3)](n1/research/overlap_adjoint_20261205/overlap_window_spectator_dec29.md)
+allow one whole sharp position, including zero, beside any fixed
+number of weighted positions in the full output. Two independently
+subdivided small heights still require control without the maximum
+weight. No inference of a Hamiltonian gap or grade change.
+
+Python 3.13, check_overlap_window_tight_dec29.py, 18,376 exact checks
+including 50 input blobs. The Energy clarification on composites was
+read and its new blob pinned. The analytic estimates are written
+arguments. Independent scope review pending.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+Independent narrow same-family scope review and root 18,376 exact checks archived in overlap_window_tight_peer_scope_dec29.md. No grade change.
