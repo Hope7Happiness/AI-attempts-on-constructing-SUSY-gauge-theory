@@ -24022,3 +24022,7 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 ## 29 December 2026 UTC · Actual rectangular wave and complete decorated query
 
 [Source](n1/research/mass_gap_u03_actual_rectangular_wave_and_decorated_query_20261229/ROOT_SCOPE.md), B7 four new exact modules/16 root strict reports, U13 narrow ACCEPT. Same physical support comparison/ordered difference under true generated source; no score.
+
+## 29 December 2026 UTC · Actual fixed-coarse original tree-tag source
+
+[Exact source](n1/research/mass_gap_u10_actual_fixed_coarse_tree_tag_source_20261229/ROOT_SCOPE.md) 10 modules/21 root strict reports, U10/U13 independent narrow ACCEPT. Actual same coarse physical law and four tag signed cumulance; no all-scale Short or score closure.
