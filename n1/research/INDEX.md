@@ -80,7 +80,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29`](mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29) | 3 | Finite integrability obstruction for isolated low-pair products |  |
 | [`n1/research/mass_gap_d01_local_integer_charge_bare_startup_dec29`](mass_gap_d01_local_integer_charge_bare_startup_dec29) | 4 | Actual integer-charge projection and strong bare failed-action mark |  |
 | [`n1/research/mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29`](mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29) | 4 | Conditional original mixed distinct-probe recursion |  |
-| [`n1/research/mass_gap_d01_native_directional_loss_20261229`](mass_gap_d01_native_directional_loss_20261229) | 23 | Low modes missed by two stable observations |  |
+| [`n1/research/mass_gap_d01_native_directional_loss_20261229`](mass_gap_d01_native_directional_loss_20261229) | 24 | Low modes missed by two stable observations |  |
 | [`n1/research/mass_gap_d01_opposite_source_supermultiplicativity_20261229`](mass_gap_d01_opposite_source_supermultiplicativity_20261229) | 3 | Original opposite-line positive source supermultiplicativity |  |
 | [`n1/research/mass_gap_d01_ordered_downward_repeated_line_20261229`](mass_gap_d01_ordered_downward_repeated_line_20261229) | 5 | Original full-ket downward spectral and repeated quaternion-line residual |  |
 | [`n1/research/mass_gap_d01_original_annealed_observer_gram_dec29`](mass_gap_d01_original_annealed_observer_gram_dec29) | 6 | Original history annealed observer Gram |  |
@@ -130,7 +130,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_actual_local_pair_graph_spin_20261228`](mass_gap_h1_actual_local_pair_graph_spin_20261228) | 12 | Actual original local pair, spectral graph and real spin charge |  |
 | [`n1/research/mass_gap_h1_actual_measurement_20261228`](mass_gap_h1_actual_measurement_20261228) | 12 | Xu-gap actual noncyclic LocalReading, WardCore and MeasurementOrbit |  |
 | [`n1/research/mass_gap_h1_actual_native_d3_20261228`](mass_gap_h1_actual_native_d3_20261228) | 27 | Actual native common D3 superalgebra contract |  |
-| [`n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229`](mass_gap_h1_actual_original_energy_unit_sources_20261229) | 177 | Actual H1 B1 scalar and full original Energy unit-source connector |  |
+| [`n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229`](mass_gap_h1_actual_original_energy_unit_sources_20261229) | 178 | Actual H1 B1 scalar and full original Energy unit-source connector |  |
 | [`n1/research/mass_gap_h1_actual_positive_tail_20261228`](mass_gap_h1_actual_positive_tail_20261228) | 11 | Xu-gap actual positive shell tail and D4 graph-effect field read |  |
 | [`n1/research/mass_gap_h1_actual_translate_shift_lipschitz_20261229`](mass_gap_h1_actual_translate_shift_lipschitz_20261229) | 6 | Actual spectral translation and shifted graph Lipschitz bound |  |
 | [`n1/research/mass_gap_h1_actual_unit_time_field_spectral_20261229`](mass_gap_h1_actual_unit_time_field_spectral_20261229) | 5 | Actual original physical unit-time spectral identity |  |

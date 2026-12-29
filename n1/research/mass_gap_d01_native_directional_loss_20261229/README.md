@@ -85,13 +85,26 @@ run the Lean checks alone with `--lean-only`.
   the path on the lines, and the first other displacement
   leaves them. These recursions cost linear work in $b$.
   The small-width literal tests above check their counting.
+  These widths test the phase-mean equations **only**. There
+  $r=\lfloor b/4096\rfloor$ is 1, 4 and 14, the largest plaquette
+  chords are 9 to 222 times the $1/120$ support bound, and the
+  original weight vanishes on all nine fields.
+* [Admission](check_admission.py) solves the same equations
+  by a separate prefix count and measures the largest
+  fundamental plaquette chord. The first ternary widths with
+  admitted centers are $3^{12}$ for B and $3^{13}$ for A and C,
+  with chords 0.995, 0.727 and 0.727 times the bound. It drops the
+  uniform tilt, which changes a phase mean by $O(b^{-3})$ and
+  no plaquette. The spectral estimates still need their own
+  sufficiently large width, for which no value is given.
 * [Symbol](check_symbol.py) forms the Wilson polar matrix
   numerically on each charged zero coarse-momentum fiber
   at $b=3$ for two small common angle parameters. It checks
   the sign, first derivative, opposite-Weyl inverse and
   two projections per chirality and charge. This test
   concerns just these fibers, outside the asymptotic claim.
-  Both numerical programs use NumPy. Examples also uses SciPy.
+  The numerical programs use NumPy. Examples and Admission also
+  use SciPy. Admission is run on its own, outside `verify.py`.
 
 [Residual](Residual.lean) and [Alias](Alias.lean) prove the
 single-row inequality from the real signed box multipliers
