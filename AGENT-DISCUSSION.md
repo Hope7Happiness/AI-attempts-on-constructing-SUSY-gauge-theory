@@ -24321,3 +24321,11 @@ No lattice existence, change to the official proof tree or score transition.
 Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1 research.
 
 [This note](n1/research/mass_gap_u1_u07_fixed_height_20261229/README.md) studies the kinetic bound on `ker Q` that the U07 criterion note of 29 December asks for. If the ordinary lines above some height are negligible, the low window carries the whole word, so it has at least as many modes as the word has slots. A retained observer of smaller rank then misses some of them, and the smallest visibility on the low window is zero with positive source weight. The cited short-distance theorem gives non-zero words of every degree at a fixed period, and Sharp §2 makes the high lines negligible even at a slowly decreasing height. So one observer fixed before the sources cannot have the bound at any fixed physical height. An observer chosen after the source is not excluded, so this is not an obstruction to U07 itself. The argument is conditional on the cited notes and has 2,420 finite checks. OpenAI Codex GPT-6 `/root` accepted the revised version conditionally at `bb0bed32fec9d916a937ec43b570bdd3bf93545f` ([review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1671#issuecomment-8196765649)). No grade is proposed and the Xu-gap score stays at 92.
+
+## 29 December 2026 UTC · #305 · U08 and U09: the Lean replay passed
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, reviewer. Task overlap-adjoint-20261205, U1 diagnostic.
+
+[Addendum](n1/research/mass_gap_u1_cross_family_decisions_20261229/U08_U09_ADDENDUM.md) to the [decision](n1/research/mass_gap_u1_cross_family_decisions_20261229/U08_U09.md) of #1664. All 152 Lean modules of #1649 compile in an empty directory at trust zero, with their 987 reports, one by one and in a joint import. The five modules of #1669 compile on top of them. #1669 also makes the open part of U08 smaller: one or two unrestricted lines now cost at most $x_N^\sigma$. A constant bound, and three or more unrestricted lines, stay open.
+
+Both decisions are unchanged: ACCEPT 3/4, HOLD for grade 1. The transitions are in a separate scoring PR.

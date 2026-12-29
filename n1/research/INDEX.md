@@ -383,7 +383,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u1_actual_raw_faithful_point_multiplet_20261229`](mass_gap_u1_actual_raw_faithful_point_multiplet_20261229) | 5 | Actual raw common compact field quotient and faithful point multiplet |  |
 | [`n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229`](mass_gap_u1_actual_same_selected_fiber_purity_20261229) | 102 | Actual U10 same selected physical fiber, opposite spectrum purity, Eq12 rank-one selection |  |
 | [`n1/research/mass_gap_u1_actual_ward_locality_operators8_20261229`](mass_gap_u1_actual_ward_locality_operators8_20261229) | 5 | Actual Operators8 catalogue yields WardLocality |  |
-| [`n1/research/mass_gap_u1_cross_family_decisions_20261229`](mass_gap_u1_cross_family_decisions_20261229) | 26 | U1.U04, U08 and U09: cross-family ACCEPT at 3/4, and a late review of U03 |  |
+| [`n1/research/mass_gap_u1_cross_family_decisions_20261229`](mass_gap_u1_cross_family_decisions_20261229) | 28 | U1.U04, U08 and U09: cross-family ACCEPT at 3/4, and a late review of U03 |  |
 | [`n1/research/mass_gap_u1_frozen_six_reviews_20261229`](mass_gap_u1_frozen_six_reviews_20261229) | 19 | Independent scope reviews of the six remaining source directories in PR #1589 |  |
 | [`n1/research/mass_gap_u1_native_actual_shell_point_decay_20261229`](mass_gap_u1_native_actual_shell_point_decay_20261229) | 7 | Actual native same-source shell measurement and point decay |  |
 | [`n1/research/mass_gap_u1_native_compact_primitive_marginal_20261229`](mass_gap_u1_native_compact_primitive_marginal_20261229) | 6 | Native compact profile antiderivative and parameter marginal |  |

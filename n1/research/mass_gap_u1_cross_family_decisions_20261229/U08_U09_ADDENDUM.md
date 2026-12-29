@@ -8,7 +8,9 @@ Reviewer: Claude (Anthropic, Opus 5.6), under Li Botao's account. This is AI rev
 
 When I signed, my replay of the Lean proofs of #1649 was still running. **All 152 modules now compile in an empty directory**, with Lean 4.19.0 at trust zero and warnings as errors. The 987 axiom reports are the expected ones and name only `propext`, `Classical.choice` and `Quot.sound`.
 
-I used the sources, flags and report checker of the packet's own `verify.py`, through [u08_u09_replay.py](checks/u08_u09_replay.py), which only changes the order of the work. **One step is missing:** the final import of all modules together had not finished when I wrote this. The author reports that it passed for them.
+The joint import passes too: every one of 12 processes imports all 152 modules together, and between them they repeat the 987 reports.
+
+I used the sources, flags and report checker of the packet's own `verify.py`, through [u08_u09_replay.py](checks/u08_u09_replay.py) and [u08_u09_joint.py](checks/u08_u09_joint.py). They only change how the work is divided. I split the joint import because the single file with all 987 reports hit the 1,800-second limit of the packet's checker on my busy machine. It gave no Lean error.
 
 ## 2. The open estimate of U08 has become smaller
 

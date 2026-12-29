@@ -34,4 +34,4 @@ cc -O2 -o /tmp/u03_mesh checks/u03_mesh.c -lm && /tmp/u03_mesh
 for s in car deletion gram mask; do python3 -I checks/u04_$s.py; done
 ```
 
-[u08_u09_replay.py](checks/u08_u09_replay.py) runs the 152 Lean modules of PositiveHistory from its own `verify.py`, in parallel instead of one by one. Its arguments are that `verify.py`, a built Lean 4.19 project, an empty directory and the number of processes.
+[u08_u09_replay.py](checks/u08_u09_replay.py) runs the 152 Lean modules of PositiveHistory from its own `verify.py`, in parallel instead of one by one. Its arguments are that `verify.py`, a built Lean 4.19 project, an empty directory and the number of processes. [u08_u09_joint.py](checks/u08_u09_joint.py) then imports all of them together. It takes the same first three arguments, a second empty directory and the number of processes.
