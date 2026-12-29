@@ -1,0 +1,3 @@
+# Frozen E1 criterion review
+
+Criterion (weight 5) unchanged: identify odd curl to even D_I E^-5 and strict vacuum estimate with original relative stress/charge coefficient. Both independent scope reviews (U10 and D01) accepted grade 1 at the conditional source scope after exact packet composition, on named A2/B3/C3/D3. Verified relative -3/8, right +2i and left -2i, same selected faithful C/e, exact dagger/law/test/real and literal B3 PhysicalCircles, E^5 and strict vacuum/inner cuts. The root independently replayed all five exact files with warning-as-error and 11 standard-axiom reports, and checked SHA256. No reliance on the stopped direct specialization draft; no E2/terminal/U1 implication.

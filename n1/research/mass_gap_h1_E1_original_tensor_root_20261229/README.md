@@ -1,0 +1,3 @@
+# H1 E1 original physical relative stress tensor and strict vacuum
+
+Exact same selected faithful chart and original D_I label, fixed FZ kappa=+2, relative coefficient -3/8 and mixed curl coefficients +2i and -2i. The same B3 PhysicalCircles and A2 original common dagger derive root tensor shell estimates; the exact selected word submodule derives the E^5 point bound, strict vacuum, and all dyadic inner-cut bounds on the same spectrum. Five Lean modules and 11 root-independent standard-axiom reports. Two independent frozen-criterion source reviews accept the local conditional H1 E1 connector relative to named A2/B3/C3/D3, not E2 or a mass-gap theorem. No unconditional lattice obligation or score change in this evidence package.

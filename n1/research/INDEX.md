@@ -126,6 +126,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_C3_same_chart_strict_even_vacuum_review_20261229`](mass_gap_h1_C3_same_chart_strict_even_vacuum_review_20261229) | 5 | Independent frozen H1.C3 actual same-chart even calibration and strict vacuum review |  |
 | [`n1/research/mass_gap_h1_D1_actual_global_temporal_window_20261229`](mass_gap_h1_D1_actual_global_temporal_window_20261229) | 15 | Actual global physical temporal window and column source |  |
 | [`n1/research/mass_gap_h1_D4_D5_native_connector_review_20261229`](mass_gap_h1_D4_D5_native_connector_review_20261229) | 6 | Independent frozen H1.D4 and H1.D5 conditional connector receipts |  |
+| [`n1/research/mass_gap_h1_E1_original_tensor_root_20261229`](mass_gap_h1_E1_original_tensor_root_20261229) | 13 | H1 E1 original physical relative stress tensor and strict vacuum |  |
+| [`n1/research/mass_gap_h1_E2_original_full_dimensional_charge_20261229`](mass_gap_h1_E2_original_full_dimensional_charge_20261229) | 7 | H1 E2 original full-dimensional stress and physical charge |  |
+| [`n1/research/mass_gap_h1_E3_original_sector_terminal_20261229`](mass_gap_h1_E3_original_sector_terminal_20261229) | 6 | H1 E3 original common sector terminal spectral composition |  |
 | [`n1/research/mass_gap_h1_actual_d4_read_20261228`](mass_gap_h1_actual_d4_read_20261228) | 11 | Xu-gap actual original source graph and D4 point-read implication |  |
 | [`n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229`](mass_gap_h1_actual_literal_old_B7_same_source_20261229) | 149 | Actual original old B7 same-source literal lines, Cartan and free spectator chain |  |
 | [`n1/research/mass_gap_h1_actual_local_pair_graph_spin_20261228`](mass_gap_h1_actual_local_pair_graph_spin_20261228) | 12 | Actual original local pair, spectral graph and real spin charge |  |
