@@ -410,6 +410,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_square_budget_same_root_short_connector_dec29`](overlap_e10_square_budget_same_root_short_connector_dec29) | 4 | Original square-budget direct Eq contact on same or genuinely short connected roots |  |
 | [`n1/research/overlap_e10_unmasked_cubic_hits_20261228`](overlap_e10_unmasked_cubic_hits_20261228) | 3 | Original unmasked cubic: two narrow multiple-hit slices |  |
 | [`n1/research/overlap_e12_conditional_actions_20261229`](overlap_e12_conditional_actions_20261229) | 26 | Separate weak actions on overlap measurements |  |
+| [`n1/research/overlap_e12_graph_conditioning_20261229`](overlap_e12_graph_conditioning_20261229) | 22 | Fixing the measured links in the two supercurrent actions |  |
 | [`n1/research/overlap_e12_individual_fermion_rays_20261229`](overlap_e12_individual_fermion_rays_20261229) | 21 | Individual overlap variations on fixed-anchor fermion rays |  |
 | [`n1/research/overlap_e12_physical_draw_actions_20261229`](overlap_e12_physical_draw_actions_20261229) | 24 | The two weak variations on a measured physical product |  |
 | [`n1/research/overlap_e12_weak_graph_derivative_20261229`](overlap_e12_weak_graph_derivative_20261229) | 23 | Weak variation of a measured overlap graph |  |
