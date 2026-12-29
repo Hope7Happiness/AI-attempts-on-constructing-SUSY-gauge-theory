@@ -164,8 +164,16 @@ structure IsLatticeLimit {tr : Trajectory} (R : Renormalization tr) (v : Vacua) 
   would connect lattice fields that are zero with any theory.
   [OA Schedule sectors, Theorem 3: one map `V ↦ φ_V`, one `θ`] -/
   star : ∃ σ : Label → Label, ∀ᵐ l ∂v.μ, ∀ V, (v.T l).star (v.read l V) = v.read l (σ V)
+  /-- Each field obeys one energy bound in all vacua. So the vacuum expectation values of a field are
+  bounded functions of the vacuum, and their moments determine their distribution. Without this clause
+  two different families of vacua can have the same averages.
+  [OA Schedule sectors, Theorem 3 (a): (5) with the same constants] -/
+  bounded : ∀ V, ∃ N : ℕ, ∀ k, ∃ (C : ℝ) (s : Finset (ℕ × ℕ)), ∀ᵐ l ∂v.μ, ∀ (h : Test) w,
+    ‖((v.T l).U.energy k ((v.T l).field (v.read l V) h w) : (v.T l).H)‖ ≤
+      C * s.sup (schwartzSeminormFamily ℂ E4 ℂ) h * ‖((v.T l).U.energy (k + N) w : (v.T l).H)‖
   /-- No field is lost: up to each dimension at most as many labels have the field zero as in the
-  free theory, where these are the field equations.
+  free theory, where these are the field equations. Only the **dimension** of `freeNull` is used, not
+  which labels are in it.
   [OA Schedule field equations, Theorem 1; OA Schedule sectors, Theorem 5] -/
   null : ∀ᵐ l ∂v.μ, ∀ n, Module.finrank ℂ ↥(LinearMap.ker (v.read l) ⊓ Label.dim n) ≤
     Module.finrank ℂ ↥(freeNull ⊓ Label.dim n)

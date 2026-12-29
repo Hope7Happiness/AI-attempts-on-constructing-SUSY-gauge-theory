@@ -67,7 +67,7 @@ theorem existence_of_nodes (P : Programme)
       W := fun a k V => G a k fun j => (P.limit s).read (V j) }
   haveI := D.prob
   refine ⟨P.tr.sub s.p s.c s.hp s.hc, P.R.sub s.p s.c s.hp s.hc, v, ?_, ?_⟩
-  · refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩
+  · refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
     · obtain ⟨box, hbox⟩ := s.limit
       refine ⟨box, fun k V f hf => ?_⟩
       obtain ⟨h1, h2⟩ := hbox k V f hf
@@ -107,6 +107,7 @@ theorem existence_of_nodes (P : Programme)
     · exact Eventually.of_forall fun a => tie.dim s
     · choose σ hσ using fun V => tie.onto s ((P.limit s).T.star ((P.limit s).read V))
       exact ⟨σ, Eventually.of_forall fun a V => (hσ V).symm⟩
+    · exact fun V => hD.bounded ((P.limit s).read V)
     · exact Eventually.of_forall fun a => null s
   · obtain ⟨S, ξ, hS⟩ := ring s (e0 s)
     have h3 : ∀ᵐ a ∂D.μ, ∀ n m, Nonempty ((D.F a).theory.ShortDistance n m) := by

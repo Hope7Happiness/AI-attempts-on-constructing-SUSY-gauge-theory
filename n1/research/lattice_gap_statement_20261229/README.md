@@ -20,8 +20,11 @@ The statement stays a proposal until it has a distinct review and Li Botao has c
 | `LatticeGap/Checks.lean`, `Checks/` | lemmas that test the statement |
 | [NOTES.md](NOTES.md) | the statement in plain words, sources, cheats, **questions for the physicist** |
 | [NODES.md](NODES.md) | node by node: upstream number, clauses it supplies, **what the U03 to U18 list does not say** |
+| [SECTORS.md](SECTORS.md) | proofs on paper of the two nodes that pass from the mixture to one vacuum |
+| `check_free_rank.py` | ranks behind the clause `null`, against Table 1 of the notes; needs numpy |
 | [MAP.md](MAP.md) | node by node: the merged theorem that comes closest, and what is still open |
 
+U07 to U09 stay in the DAG as a gate of upstream's route to U18; `final_of_nodes` is an alternate route.
 The finite lattice is U01 (`mass_gap_u01_finite_input_20261228`), unchanged. The last step is `GoT.gapOfTheory`
 (`gap_of_theory_20261227`, #1529). Both are imported, not copied.
 

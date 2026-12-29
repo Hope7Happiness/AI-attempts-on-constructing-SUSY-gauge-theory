@@ -94,8 +94,11 @@ same choice: OA `@gap_application_dec27.md` §1 fixes profiles, scale ratio, a l
 then one coupling `x + δ` outside one null set, then the periods.
 
 The lattice only gives averages over the vacua. `star` makes the average an expectation value on one algebra of labels.
-Such a functional has only one decomposition into pure vacua (OA Schedule sectors, Theorem 3, last part), so the lattice then fixes
-almost every `T λ`. This last sentence is an argument on paper, not a Lean lemma.
+`bounded` gives each field one energy bound in all vacua. For a given `σ` these two clauses and the averages fix almost every `T λ`,
+up to a change of the probability space: expectation values are then bounded functions of `λ`; by clustering in a pure vacuum
+products of them are limits of averages; and bounded functions are determined by their moments. This is an argument on paper, not a Lean lemma.
+Without `bounded` it is false: two different distributions on the line can have the same moments. An earlier version of this
+file claimed it without that clause, and the second Gemini review gave a counterexample.
 
 **Tie to `T.field`.** Equality of numbers. The function `W` is holomorphic in the forward tube, its boundary value is
 `⟨Ω, φ(x₁)⋯φ(x_k)Ω⟩` (`Continues`), and its values at `t = i x₄` for increasing `x₄` are the lattice limit
@@ -108,7 +111,25 @@ the free theory: OA Schedule field equations, Theorem 1; OA Schedule sectors, Th
 and the 24 fields of dimension 7/2 all survive. `cyclic` says that the fields generate the
 Hilbert space, odd states included. "Interacting" is **not** a clause, see question 3.
 
-A remark on `null`. The notes index fields by pairs of a polynomial and a derivative on the profile, and count null fields
+**`null` uses only a dimension.** It compares the number of lost labels up to each dimension with the dimension of `freeNull`. It does not say which
+labels are lost. So only the numbers in the table below matter, and they are those of the notes.
+
+**Why `freeNull` keeps the commutators.** The fields in `freeNull` solve the linear equations, but `eval` uses the full covariant derivative
+and curvature. This is intended. In radial gauge `A` is a linear function of `dA`, so each label is one polynomial in free fields, and a
+commutator is its part with more fields: `[D₀,D₁]F₀₂ = F₀₁ × F₀₂` is a genuine label, and its square is a nonzero product of four free
+photons. It must **not** count as null. The map from polynomials in all jets to polynomials in jets of
+solutions is onto and respects the dimension, so the numbers are the same as with plain derivatives.
+`check_free_rank.py` computes both ranks for every dimension up to 6, modulo a prime:
+
+| dimension | 3 | 7/2 | 4 | 9/2 | 5 | 11/2 | 6 |
+|---|---|---|---|---|---|---|---|
+| labels | 6 | 24 | 85 | 196 | 460 | 960 | 2065 |
+| not in `freeNull` | 6 | 24 | 69 | 156 | 318 | 636 | 1253 |
+
+Both lines are Table 1 of OA Schedule field equations. This covers all dimensions of that table, not only those up to 4. The null space is
+the one of Lemma 1 there. The question came from upstream's review of the first version; its example is in the script.
+
+A remark on the index. The notes index fields by pairs of a polynomial and a derivative on the profile, and count null fields
 there. We index by polynomials and let `ren` put a part on `∂^γ f`. The two counts agree after a
 fixed linear change of the labels that respects the dimension. It uses OA Schedule field equations, Theorem 1, at every
 dimension: the new fields of dimension `w` form a space of dimension `dim V_w - dim (free null fields)`, so a map from `V_w`
@@ -127,6 +148,7 @@ onto them exists. This step is ours.
 | one finite lattice repeated | `a_lim`; `Trajectory.sites_unbounded`, `Trajectory.not_repeated` |
 | the vacuum alone, or the zero theory | `null` and `NoNumber`; `null_strict`, `excited_of_good` |
 | `T` from another vacuum, or a vacuum of probability zero | "almost every" in `Final` |
+| the same averages from another family of vacua | `bounded` with `star` (§3, on paper) |
 | `T` with another normalization of fields | allowed: `Renormalization` can absorb a constant. The unit of length is not free, since `f` is evaluated at the site positions |
 | `T` that keeps only some fields, to hide a massless state | `null` for all dimensions |
 | division by a vanishing vacuum integral | the case `k = 0` of `converges`: the correlation function of no fields must tend to 1; `Continues` at `k = 0` |
@@ -134,7 +156,8 @@ onto them exists. This step is ours.
 ## 5. Questions for the physicist
 
 1. Is a vanishing residual gluino mass acceptable in the target, or must it be exactly zero? All notes on `ξ ≠ 0` have mass zero.
-   With `m > 0` the bare gluino bilinear may get a divergent mean value, and nobody has checked that step.
+   Our nodes keep the reference torus P exactly massless and let only the large box have the residual mass. Then the comparison of
+   mass `m` with mass 0 at a fixed period is needed (#1628). It is conditional there.
 2. `COMPLETION.md` asks for an "interacting" theory. `Final` does not say this. The lattice tie fixes which theory it is, but
    a separate clause needs a definition, for example that no set of generalized free fields generates `T`. We found no
    note that proves one. U05 speaks of "nonfree local observables". Which statement is meant?
@@ -150,6 +173,8 @@ onto them exists. This step is ours.
 | sources, first draft | Claude agent, not the author | accept with changes | supersymmetry clause in `Good`, "for large periods", texts |
 | attack, first draft | Gemini 4 Carbon High | **reject**: the phase cheat (Lean proof), "for all periods", no `rot_dim` | `star`; "for large periods"; `rot_dim` |
 | nodes, without `Xi/` | Claude agent, not the author | accept with changes: no false closed statement, no contradiction | premise `EnergyZero` in three more nodes; bounds only for large cutoffs |
+| repaired statement and `Xi/` | Gemini 4 Carbon High | statement sound; **reject** of `Xi/`: a divergent contact term made `PairSaturation` false | mean value subtracted (`plus_contact` in Lean), P exactly massless, periodic spin on the cover of P, clause `bounded` |
+| first pushed version | upstream (GPT), on the PR | five points | answered one by one in the PR text |
 
 The same Gemini review found these correct: the regulator and the Berezin order (`expect_rows` proved again by another route), the slope `3/π²`, the
 powers of `a`, the map between lattice axes and coordinates, the order of Euclidean time, `freeNull` and the radial gauge, and the

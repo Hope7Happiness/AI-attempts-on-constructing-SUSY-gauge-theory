@@ -138,9 +138,61 @@ def expect (β m : ℝ) (O : Config n → Obs n) : ℂ := integral β m O / vacu
 theorem expect_one (β m : ℝ) (h : vacuum n β m ≠ 0) : expect (n := n) β m (fun _ => 1) = 1 :=
   div_self h
 
+/-- `shift` of U01 without the antiperiodic seam: the spin of P is periodic on the cover. -/
+def coverShift {k : ℕ} [NeZero k] (U : Config k) (μ : Fin 4) : Op k :=
+  fun i j => if j.1 = advance i.1 μ ∧ i.2.1 = j.2.1 then
+    (adjColor (U (i.1, μ)) i.2.2 j.2.2 : ℂ) else 0
+
+/-- `LatticeGap.spinDiffs` with periodic spin. -/
+def coverDiffs {k : ℕ} [NeZero k] (U : Config k) (ds : List (Fin 4)) : Op k :=
+  ds.foldr (fun μ M => ((1/2:ℂ) • (coverShift U μ - star (coverShift U μ))) * M) 1
+
+/-- `LatticeGap.factorAt` with periodic spin. -/
+def coverFactor {k : ℕ} [NeZero k] (U : Config k) (x : Site k) : Factor → Obs k
+  | (.curv ds ρ σ, a) => LatticeGap.factorAt U x (.curv ds ρ σ, a)
+  | (.gluino ds α, a) => LatticeGap.row (coverDiffs U ds (x, α, a))
+
 /-- A polynomial of `Fields.lean` in physical units at a site of the cover. -/
 def polyAt (a : ℝ) (U : Config n) (y : Site (2 * n)) : Raw →ₐ[ℂ] Obs n :=
-  down.comp (LatticeGap.polyAt a (lift U) y)
+  down.comp (FreeAlgebra.lift ℂ fun p =>
+    ((a ^ (-(p.1.weight : ℝ) / 2) : ℝ) : ℂ) • coverFactor (lift U) y p)
+
+/-- **The contact of the plus bilinear.** For the overlap operator `D = ½ (1 + γ₅ S)` with
+`γ₅² = S² = 1` and inverse `G`, the plus-plus block of `G` is the identity for every gauge field. -/
+theorem plus_contact {R : Type*} [Ring R] [Algebra ℂ R] {g S G : R} (hg : g * g = 1) (hS : S * S = 1)
+    (hG : ((1 / 2 : ℂ) • (1 + g * S)) * G = 1) (hG' : G * ((1 / 2 : ℂ) • (1 + g * S)) = 1) :
+    ((1 / 2 : ℂ) • (1 + g)) * G * ((1 / 2 : ℂ) • (1 + g)) = (1 / 2 : ℂ) • (1 + g) := by
+  have two : (2 : ℂ) • ((1 / 2 : ℂ) • (1 + g * S)) = 1 + g * S := by
+    rw [smul_smul]; norm_num
+  have hL : G * (1 + g * S) = 2 := by
+    rw [← two, Algebra.mul_smul_comm, hG', Algebra.smul_def, mul_one, map_ofNat]
+  have hR : (1 + g * S) * G = 2 := by
+    rw [← two, Algebra.smul_mul_assoc, hG, Algebra.smul_def, mul_one, map_ofNat]
+  -- `g G g` and `2 - G` are both inverse to `½ (1 + S g)`
+  have h1 : (1 + S * g) * (g * G * g) = 2 := by
+    have a : (1 + S * g) * (g * G * g) = g * G * g + S * (g * g) * G * g := by noncomm_ring
+    have b : g * ((1 + g * S) * G) * g = g * G * g + (g * g) * S * G * g := by noncomm_ring
+    rw [a, hg, mul_one, ← one_mul S, ← hg, ← b, hR, mul_two, add_mul, hg, one_add_one_eq_two]
+  have h2 : (2 - G) * (1 + S * g) = 2 := by
+    have e : G * (1 + S * g) = 2 * (S * g) := by
+      calc G * (1 + S * g) = G * (1 + g * S) * (S * g) + G * (1 - g * (S * S) * g) := by noncomm_ring
+        _ = 2 * (S * g) := by rw [hL, hS]; simp [hg]
+    rw [sub_mul, e, mul_add, mul_one, add_sub_cancel_right]
+  have h3 : g * G * g = 2 - G := by
+    have a : (2 - G) * (1 + S * g) * (g * G * g) = (2 - G) * 2 := by rw [mul_assoc, h1]
+    rw [h2] at a
+    have b : (2 : ℂ) • (g * G * g) = (2 : ℂ) • (2 - G) := by
+      simpa [Algebra.smul_def, map_ofNat, two_mul, mul_two] using a
+    simpa [smul_smul] using congrArg (fun x => (1 / 2 : ℂ) • x) b
+  have h4 : G * g = 2 * g - g * G := by
+    calc G * g = g * (g * G * g) + (1 - g * g) * G * g := by noncomm_ring
+      _ = 2 * g - g * G := by rw [h3, hg]; noncomm_ring
+  have h5 : (1 + g) * G * (1 + g) = 2 * (1 + g) := by
+    calc (1 + g) * G * (1 + g) = G + g * G + G * g + g * G * g := by noncomm_ring
+      _ = 2 * (1 + g) := by rw [h3, h4, mul_add, mul_one]; abel
+  rw [Algebra.smul_mul_assoc, Algebra.smul_mul_assoc, Algebra.mul_smul_comm, h5, smul_smul,
+    show (2 : R) * (1 + g) = (2 : ℂ) • (1 + g) by rw [Algebra.smul_def, map_ofNat], smul_smul]
+  norm_num
 
 /-- The first step over the seam of axis 0 meets the transition function of `seamLink`. -/
 theorem twist_advance (hn : 2 ≤ n) (x : Site n) (h : x.1.val + 1 = n) :

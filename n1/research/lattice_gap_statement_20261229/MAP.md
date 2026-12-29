@@ -173,7 +173,9 @@ compiled. For `n ≡ 2 mod 4` nothing merged decides it, so the node asks `4 ∣
 
 U18 is the merged `GoT.gapOfTheory`: `final_of_nodes` applies it.
 
-## 3. Does anything need U07, U08 or U09?
+## 3. Where U07, U08 and U09 enter
+
+They stay in the DAG as a gate of upstream's route to U18. This section only records what the alternate route `final_of_nodes` uses.
 
 These steps give uniform control of the small eigenvalues of the overlap operator, for the convergence of the
 gluino two-point family with its low spectrum (D01.2).

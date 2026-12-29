@@ -147,7 +147,16 @@ def Smooth.eval (Φ : Smooth) : Classical →ₗ[ℂ] Smooth.Grassmann Φ.size :
   classicalZero.liftQ Φ.value.toLinearMap (iInf_le (fun Φ : Smooth => LinearMap.ker Φ.value.toLinearMap) Φ)
 
 /-- The labels whose Wick polynomial is zero in the theory of three free photons and three free
-gluinos. [OA Schedule field equations §1, Lemma 1] -/
+gluinos. [OA Schedule field equations §1, Lemma 1] `IsLatticeLimit.null` uses only the dimensions of
+`freeNull ⊓ Label.dim n`, not which labels are in it.
+
+The fields solve the **linear** equations, but `eval` keeps the commutators in `cov` and `curvature`.
+This is intended. In radial gauge `A` is a linear function of `dA`, so a label is one polynomial in free
+fields: its image under [OA Fields all dimensions (1), Lemma 1]. A commutator is the part of this
+polynomial with more fields. For example `[D₀,D₁]F₀₂ = F₀₁ × F₀₂`, and its square is a nonzero product of four free
+photons, so this label is not null. The number of labels in `freeNull` of each dimension is
+the one of the leading symbols: restriction from all jets to jets of solutions is onto and
+keeps the dimension. `check_free_rank.py` compares the ranks with Table 1 of the note. -/
 def freeNull : Submodule ℂ Label :=
   ⨅ Φ : {Φ : Smooth // Φ.Free}, LinearMap.ker (Φ.1.eval ∘ₗ labels.subtype)
 

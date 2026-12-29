@@ -18,6 +18,12 @@ Three further statements are used by the note and have no number upstream:
 `OA` is `n1/research/overlap_adjoint_20261205`, `MG` is `n1/research/mass_gap_20261227`.
 All sources have gluino mass zero.
 
+**Two masses.** A has the gluino mass `m` of the trajectory, which may be a residual mass that tends to
+zero. P is always exactly massless: the zero modes that make its pair positive exist only at mass zero.
+Where a number of A is used inside P, it is the number of A at mass zero. That the limits of A at mass
+`m` are those at mass zero is part of `PeriodicFunctional`. If the trajectory is massless there is
+nothing to compare.
+
 One trajectory serves this part and the vacuum energy. [OA Gap application §1 (1), (2)] fixes, in this
 order: the profiles and support reserves, `L` and the letter weight, the reference `x` (large), `n₀`
 and `d`, the cutoffs, the coupling `x + δ` outside one null set, the periods, then subsequences.
@@ -194,15 +200,19 @@ def TwoPointIsXi : Prop :=
 
 /-! ## The lattice P beside a programme -/
 
-/-- The bare plus bilinear `½ Xᵀ C P₊ X`. [MG Twisted pair §1; OA Running witness (1)] -/
+/-- The bare plus bilinear `½ λᵀ C P₊ λ` in the integration variable `λ`. The notes write it in the
+centered letter `X`, from which the contact `½ ηᵀ C⁻¹ η` is removed [OA Occupied words (1), (2)]. The
+difference is a number: `P₊ D₀⁻¹ P₊ = P₊` for every gauge field at mass zero (`plus_contact`), which is
+`± 3 a⁻³` per site. It diverges, so `plusA` and `Auxiliary.plus` subtract the mean value in A.
+[MG Twisted pair §1; OA Running witness (1)] -/
 def plusRaw : Raw :=
   (1 / 2 : ℂ) • ∑ α, ∑ β, ∑ a : Fin 3,
     (XuGap.ActualFiniteSU2OverlapU01.chargeSpin *
       ((1 / 2 : ℂ) • (1 + XuGap.ActualFiniteSU2OverlapU01.gradingSpin))) α β •
       (FreeAlgebra.ι ℂ (Letter.gluino [] α, a) * FreeAlgebra.ι ℂ (Letter.gluino [] β, a))
 
-/-- Everything that is chosen for P, once for the programme. The spacing, the bare coupling and the
-gluino mass are those of A. The side does not depend on the period of A. -/
+/-- Everything that is chosen for P, once for the programme. The spacing and the bare coupling are
+those of A, the gluino mass is zero. The side does not depend on the period of A. -/
 structure Auxiliary (P : Programme) where
   /-- The fixed physical side. -/
   d : ℝ
@@ -226,11 +236,17 @@ structure Auxiliary (P : Programme) where
 def corrA {tr : Trajectory} (R : Renormalization tr) (i N : ℕ) (l : Word Label) : ℂ :=
   LatticeGap.expect (tr.β i N) (tr.m i N) fun U => (l.map fun p => R.field i N p.1 p.2 U).prod
 
-/-- The smeared bare plus bilinear on A, with the scalar `Z`. -/
-def plusA {P : Programme} (X : Auxiliary P) (i N : ℕ) (f : Test)
+/-- The smeared bare plus bilinear on A, with the scalar `Z`, before the mean value is subtracted. -/
+def plusSmear {P : Programme} (X : Auxiliary P) (i N : ℕ) (f : Test)
     (U : XuGap.ActualFiniteSU2OverlapU01.Config (P.tr.size i N)) : Obs (P.tr.size i N) :=
   (X.Z i N : ℂ) • ∑ x, (P.tr.a N ^ 4 : ℂ) • f (P.tr.pos i N x) •
     LatticeGap.polyAt (P.tr.a N) U x plusRaw
+
+/-- The smeared plus bilinear on A minus its mean value. -/
+def plusA {P : Programme} (X : Auxiliary P) (i N : ℕ) (f : Test)
+    (U : XuGap.ActualFiniteSU2OverlapU01.Config (P.tr.size i N)) : Obs (P.tr.size i N) :=
+  plusSmear X i N f U -
+    algebraMap ℂ _ (LatticeGap.expect (P.tr.β i N) (P.tr.m i N) (plusSmear X i N f))
 
 namespace Auxiliary
 
@@ -245,25 +261,27 @@ def pos (N : ℕ) (y : XuGap.ActualFiniteSU2OverlapU01.Site (2 * X.size N)) : E4
     P.tr.a N * ((XuGap.ActualFiniteSU2OverlapU01.coord y (μ - 1)).val - (X.size N : ℝ))
 
 /-- The renormalized field on P. The renormalization is that of A on the lattice `(i, N)`, and the
-number that is subtracted is the mean value **in A**. [MG Periodic functional §1] -/
+number that is subtracted is the mean value **in A** at mass zero. [MG Periodic functional §1] -/
 def field (i N : ℕ) (V : Label) (f : Test)
     (U : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)) : Obs (X.size N) :=
   (∑ y, (P.tr.a N ^ 4 : ℂ) • (P.R.ren i N V).sum fun γ Q =>
       profile γ f (X.pos N y) • Magnetic.polyAt (P.tr.a N) U y Q) -
-    algebraMap ℂ _ (LatticeGap.expect (P.tr.β i N) (P.tr.m i N) (P.R.smear i N V f))
+    algebraMap ℂ _ (LatticeGap.expect (P.tr.β i N) 0 (P.R.smear i N V f))
 
 def corr (i N : ℕ) (l : Word Label) : ℂ :=
-  Magnetic.expect (P.tr.β i N) (P.tr.m i N) fun U => (l.map fun p => X.field i N p.1 p.2 U).prod
+  Magnetic.expect (P.tr.β i N) 0 fun U => (l.map fun p => X.field i N p.1 p.2 U).prod
 
-/-- The smeared bare plus bilinear on P, with the scalar `Z` of A. -/
+/-- The smeared plus bilinear on P, with the scalar `Z` of A, minus the mean value in A at mass zero.
+This mean value is the contact. It is not the mean value in P. -/
 def plus (i N : ℕ) (f : Test) (U : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)) :
     Obs (X.size N) :=
   (X.Z i N : ℂ) • ∑ y, (P.tr.a N ^ 4 : ℂ) • f (X.pos N y) •
-    Magnetic.polyAt (P.tr.a N) U y plusRaw
+    Magnetic.polyAt (P.tr.a N) U y plusRaw -
+    algebraMap ℂ _ (LatticeGap.expect (P.tr.β i N) 0 (plusSmear X i N f))
 
-/-- The normalized pair of bare bilinears in P. -/
+/-- The normalized pair of plus bilinears in P. -/
 def pair (i N : ℕ) (f g : Test) : ℂ :=
-  Magnetic.expect (P.tr.β i N) (P.tr.m i N) fun U => X.plus i N f U * X.plus i N g U
+  Magnetic.expect (P.tr.β i N) 0 fun U => X.plus i N f U * X.plus i N g U
 
 end Auxiliary
 
@@ -286,7 +304,7 @@ def IsLimitP {P : Programme} (X : Auxiliary P) (s : Selection P.R) (q e : ℕ �
     IterLim (fun i N => X.corr (s.p (q i)) (s.c (e N)) l)
       (ν (l.map fun p => ((P.limit s).read p.1, p.2)))
 
-/-- In A the bare bilinear times `Z` has the same limit as the renormalized field `V`. -/
+/-- In A the plus bilinear times `Z`, minus its mean value, has the same limit as the renormalized field `V`. -/
 def PlusInA {P : Programme} (X : Auxiliary P) (s : Selection P.R) (V : Label) : Prop :=
   ∀ (f : Test) (l : Word Label), SepA (f :: tests l) →
     IterLim (fun i N => LatticeGap.expect (P.tr.β (s.p i) (s.c N)) (P.tr.m (s.p i) (s.c N))
@@ -306,30 +324,32 @@ variable {P : Programme}
 
 /-- **U14, microscopic analogue. Not used below.** There is a configuration of P such that near it the
 overlap operator has exactly four zero modes, all of plus chirality, and its other singular values
-are at least `c/n`. The note proves this for the operator blocked to the terminal scale, which is
+are at least `c/n`. The plaquettes stay where the gauge weight is positive. The note proves this for the operator blocked to the terminal scale, which is
 not defined in these files. [MG Twisted band (1), (5)] -/
 def FourModes : Prop :=
   ∃ (c : ℝ) (n₀ : ℕ), 0 < c ∧ ∀ (n : ℕ) [NeZero n], n₀ ≤ n → 4 ∣ n →
     ∃ U₀ : XuGap.ActualFiniteSU2OverlapU01.Config n, ∀ U : XuGap.ActualFiniteSU2OverlapU01.Config n,
       (∀ l i j, ‖XuGap.ActualFiniteSU2OverlapU01.fundamental (U l) i j -
         XuGap.ActualFiniteSU2OverlapU01.fundamental (U₀ l) i j‖ ≤ ((n : ℝ) ^ 4)⁻¹) →
+      Magnetic.gaugeDensity 0 U ≠ 0 ∧
       Module.finrank ℂ ↥(LinearMap.ker (Magnetic.overlap U).mulVecLin) = 4 ∧
       (∀ v, Magnetic.overlap U *ᵥ v = 0 → XuGap.ActualFiniteSU2OverlapU01.chir *ᵥ v = v) ∧
       ∀ w, (∀ v, Magnetic.overlap U *ᵥ v = 0 → star v ⬝ᵥ w = 0) →
         (c / n) ^ 2 * ∑ i, ‖w i‖ ^ 2 ≤ ∑ i, ‖(Magnetic.overlap U *ᵥ w) i‖ ^ 2
 
 /-- **U15.** The vacuum integral of P is positive, and the normalized pair of bilinears lies between two
-positive constants, for all large periods of A and all cutoffs.
+positive constants, for all large periods of A and all large cutoffs.
 [MG Twisted pair (4), divided by the vacuum line] -/
 def PairSaturation (X : Auxiliary P) : Prop :=
-  ∃ c C : ℝ, 0 < c ∧ ∀ᶠ i in atTop, ∀ N ≥ 1,
-    (0 < (Magnetic.vacuum (X.size N) (P.tr.β i N) (P.tr.m i N)).re ∧
-      (Magnetic.vacuum (X.size N) (P.tr.β i N) (P.tr.m i N)).im = 0) ∧
+  ∃ c C : ℝ, 0 < c ∧ ∀ᶠ i in atTop, ∀ᶠ N in atTop,
+    (0 < (Magnetic.vacuum (X.size N) (P.tr.β i N) 0).re ∧
+      (Magnetic.vacuum (X.size N) (P.tr.β i N) 0).im = 0) ∧
     c ≤ (X.pair i N X.f X.g).re ∧ (X.pair i N X.f X.g).re ≤ C ∧ (X.pair i N X.f X.g).im = 0
 
 /-- **U16.** Along a further subsequence the words of A and of P converge. The limit of P obeys the local
 rules on its torus, is a function of the labels of A and has the expansion of A. A label that is
-the bare plus bilinear in A is this bilinear in P.
+the plus bilinear in A is this bilinear in P. If A has a residual mass, this includes that its limits
+are those at mass zero (upstream #1628).
 [MG Periodic functional §1, (7), (8), (9); OA Gap application §1, "Fixed-period extraction"] -/
 def PeriodicFunctional (X : Auxiliary P) : Prop :=
   ∀ s : Selection P.R, EnergyZero (P.limit s).T →

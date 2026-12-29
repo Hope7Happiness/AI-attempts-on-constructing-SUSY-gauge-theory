@@ -22,6 +22,7 @@ import verify as got  # noqa: E402  compiler(), libraries()
 U01 = HERE.parent / "mass_gap_u01_finite_input_20261228"
 THEOREMS = """final_of_existence FinalMassless.final FinalAE.final Final.vacuum existence_of_nodes final_of_nodes valueSquared Xi.xi_of_nodes Xi.final_of_split_nodes
 expect_rows Trajectory.sites_unbounded Trajectory.not_repeated trajectory_massless renormalization_nonempty labelDim_finite
+Magnetic.plus_contact pointwise_of_sets sectorExpansion_of_rem
 bilinear null_strict mean_corr_unique corr_unique excited_of_good not_zero not_limit_zero not_ren_zero""".split()
 MAP = """vacuumNonzero compactness_countable center_inputs base commutant_commutative dim_mono dim_finite dim_top
 LatticeGap.U05.vacuumEnergyZero LatticeGap.U11.charges LatticeGap.U13.stressCharge LatticeGap.U13curl.curlExact

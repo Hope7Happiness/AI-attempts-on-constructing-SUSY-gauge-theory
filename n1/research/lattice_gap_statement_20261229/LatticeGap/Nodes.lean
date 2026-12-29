@@ -78,12 +78,16 @@ def vev (T : Theory) (l : List (T.L × Test)) : ℂ :=
   ⟪(T.Ω : T.H), ((l.map fun p => T.field p.1 p.2).prod T.Ω : T.H)⟫_ℂ
 
 /-- The expectation values of the mixture are the averages of those of the sectors, and almost
-every sector has the operator clauses and one vacuum. [OA Schedule sectors, Theorem 3] -/
+every sector has the operator clauses and one vacuum. The energy bounds of the fields hold in almost
+every sector with the same constants. [OA Schedule sectors, Theorem 3] -/
 structure Decomposes {T : Theory} (D : Decomposition T) : Prop where
   average : ∀ l : List (T.L × Test), (∀ q ∈ l, HasCompactSupport q.2) →
     Integrable (fun a => vev (D.F a).theory l) D.μ ∧ ∫ a, vev (D.F a).theory l ∂D.μ = vev T l
   operators : ∀ᵐ a ∂D.μ, Operators (D.F a).theory
   unique : ∀ᵐ a ∂D.μ, VacuumUnique (D.F a).theory
+  bounded : ∀ V, ∃ N : ℕ, ∀ k, ∃ (C : ℝ) (s : Finset (ℕ × ℕ)), ∀ᵐ a ∂D.μ, ∀ (h : Test) w,
+    ‖((D.F a).U.energy k ((D.F a).field V h w) : (D.F a).H)‖ ≤
+      C * s.sup (schwartzSeminormFamily ℂ E4 ℂ) h * ‖((D.F a).U.energy (k + N) w : (D.F a).H)‖
 
 /-- The localized charge of `J̄` around `J` has expectation value zero. In general the value is
 `t^μ_{αα'} ∫ g` times a fixed nonzero multiple of the vacuum energy density. -/

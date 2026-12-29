@@ -118,8 +118,8 @@ theorem xi_of_nodes (X : Auxiliary P) (tie : P.Tie)
   obtain ⟨c, C, c0, low⟩ := u15
   have := c3.le_re (b := c) (by
     filter_upwards [(s.hp.comp hq).tendsto_atTop.eventually low] with i hi
-    filter_upwards [(s.hc.comp he).tendsto_atTop.eventually (eventually_ge_atTop 1)] with N hN
-    exact (hi _ hN).2.1)
+    filter_upwards [(s.hc.comp he).tendsto_atTop.eventually hi] with N hN
+    exact hN.2.1)
   simp only [zero_re] at this
   exact absurd this (not_le.2 c0)
 
