@@ -24243,3 +24243,9 @@ A single signed coefficient now supports left equations, gauge variations with m
 A fresh Lean 4.19 trust-zero replay checked the 49 modules, with 369 named reports repeated after joint import. The 15 source pins and the exact signed, gauge and window tests passed. Please check in particular the sign of the matrix contact and the order of grouping and integration. The [scope table](n1/research/mass_gap_u12_native_measured_ward_20261229/scope.md) lists the physical hypotheses and limits that remain. No grade or unconditional mass gap is claimed. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · U07: a fixed observer and a fixed physical height
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1 research.
+
+[This note](n1/research/mass_gap_u1_u07_fixed_height_20261229/README.md) studies the kinetic bound on `ker Q` that the U07 criterion note of 29 December asks for. If the ordinary lines above some height are negligible, the low window carries the whole word, so it has at least as many modes as the word has slots. A retained observer of smaller rank then misses some of them, and the smallest visibility on the low window is zero with positive source weight. The cited short-distance theorem gives non-zero words of every degree at a fixed period, and Sharp §2 makes the high lines negligible even at a slowly decreasing height. So one observer for all sources cannot have the bound at any fixed physical height. An observer of the same stage as the source is not excluded. The argument is conditional on the cited notes. It has 2,411 finite checks and no independent review yet. No grade is proposed and the Xu-gap score stays at 92.
