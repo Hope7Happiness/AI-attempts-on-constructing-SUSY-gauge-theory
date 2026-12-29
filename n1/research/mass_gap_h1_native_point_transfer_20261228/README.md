@@ -4,6 +4,28 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Testing the products with spacetime smears
+
+[SpacetimeGap](SpacetimeGap.lean) uses actual products of two
+spacetime smears on the common smooth domain. At positive separation
+[CoreObservation](CoreObservation.lean) applies the two fields in
+order, with one common bump index and no projection between the
+factors. [MovingReadings](MovingReadings.lean) assembles the three
+combinations at the moving sites.
+
+At each fixed separation [MatchedReadings](MatchedReadings.lean)
+compares the limit of the smear readings with that of the energy
+cuts. The proof removes the exterior cuts on the common domain and
+controls the tails by an extra energy weight. The two indices tend
+to infinity independently.
+
+[SurfaceProbes](SurfaceProbes.lean) proves equivalence with the
+earlier surface estimates. For **each** smooth pair there must be
+a positive exponential rate. The starting bump index may depend
+on the pair and the log radius. This reduces what must be checked
+about the short-distance error, while leaving its decay as a
+physical input.
+
 ## Testing the surface error on smooth vectors
 
 [SmoothGap](SmoothGap.lean) lets the exponential rate depend on
