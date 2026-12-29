@@ -162,6 +162,56 @@ absolute continuity of invariant **mass**.
 | [TimePolarization](TimePolarization.lean) and [TimeClustering](TimeClustering.lean) | Complex polarization recovers mixed entries with no self-adjointness assumption on the oscillatory difference. **word_cluster** uses the same vacuum normalization and the same words as the Euclidean test. |
 | [StrongBoundary](StrongBoundary.lean) | Unitarity and ground invariance give $\|U(x)w-Pw\|=\|w-Pw\|$ at every translation. Thus convergence in norm to the displayed projection occurs exactly for ground vectors. |
 
+## Leaving compact sets in spacetime
+
+This extension uses **eec0a08a37de6edfbca0d5e28da539c31ce22388**.
+The [scope review of #1667](ROOT_PR1667_SCOPE.md) applies to the
+previous time-axis result only.
+
+For a complete Hilbert space, the same separable acting group and every
+fixed pair of vectors, [spacetime_mixing](Spacetime.lean) gives
+
+$
+ \langle v,U(x)w\rangle \longrightarrow \langle v,Pw\rangle
+ \quad\text{as }x\text{ leaves every compact subset of }\mathbb R^4.
+$
+
+The direction can vary arbitrarily, even close to the light cone.
+**spacetime_words** subtracts the vacuum product in a continuum sector.
+**strong_path_iff** characterizes norm convergence to $Pw$ on any
+nontrivial path filter. It holds precisely when $Pw=w$.
+
+1. [LineAxis](LineAxis.lean) chooses a unit spatial direction $n$ such
+   that both $q^0\pm\mathbf q\cdot n$ are nonzero for a given $q\ne0$.
+   Use a perpendicular axis when $q^0\ne0$ and a parallel one otherwise.
+   Along a boost the line frequency $q^0p^0+\mathbf q\cdot\mathbf p$
+   has the form $(ua+b/u)/2+c$. The preimage of a null set is null
+   unless $a=b=0$, when the boosted energy vanishes.
+   [LineDensity](LineDensity.lean) restricts to nonzero energy **before**
+   taking the marginal. The resulting measure is absolutely continuous
+   even at frequency zero. [LineClustering](LineClustering.lean) then
+   applies the Fourier argument to each nonzero line.
+2. For one fixed pair the boosted coefficients are uniformly approximated
+   in $x$ by a countable set of orbit coefficients. At fixed $x$ they
+   depend continuously on rapidity. [UniformParameter](UniformParameter.lean)
+   uses Baire on the countable cover by closed uniform error sets. An
+   interval in one such set translates to a neighborhood of the identity
+   by the boost product law. Thus [BoostEntries](BoostEntries.lean) gets
+   control uniform in $x$ without choosing continuous lifts.
+3. If $x_i=r_i d_i$, $r_i\to+\infty$ and $d_i\to q\ne0$, the boost with
+   factor $1+s/r_i$ has displacement tending to
+   $sD$, where $D=(-\mathbf q\cdot n,-q^0 n)$ can be chosen nonzero.
+   [BoostShift](BoostShift.lean) shows that the matrix entry with right
+   vector $U(sD)w-w$ tends to zero. The space of such vanishing right
+   vectors is closed by unitarity. Every vector in its orthogonal
+   complement pairs equally with $w$ and $Pw$ by fixed-line mixing.
+   Taking the double orthogonal complement gives the desired limit in
+   [Trajectory](Trajectory.lean).
+4. [Directions](Directions.lean) restricts a hypothetical failing filter
+   to a cluster direction on the compact unit sphere. Step 3 contradicts
+   failure on that finer filter. No rate or uniformity over all unit
+   vectors follows.
+
 ## Inputs still needed for a physical application
 
 The [input table](INPUTS.md) tracks the original argument types.
@@ -204,7 +254,7 @@ Use the [pinned H1 environment](../mass_gap_formal_20261227/README.md#5-reproduc
 In that Lake directory build the existing target **XuGap.ContinuumGap**
 once. Run **lake env bash ../lean_h1_euclidean_gap_20261230/check.sh**.
 The script writes new objects only into a temporary directory.
-The 25 proof modules query 67 theorems and seven definitions.
+The 42 proof modules query 102 theorems and 11 definitions.
 [Inspect.lean](Inspect.lean) is a separate read-only client. It checks the
 declaration owners and kinds, recursively collects axioms, checks the upstream terminal
 is used by both chart implications, and compares their leading binders, including implicit and instance
@@ -215,7 +265,7 @@ The remote CPU run used Lean 4.19.0, mathlib
 **c44e0c8ee63ca166450922a373c7409c5d26b00b**, and the commands
 **lean -j1 --trust=0 -o MODULE.olean MODULE.lean** in dependency order
 with the checked upstream objects on LEAN_PATH. The client used the same flags.
-All 74 reports had exactly the standard axioms **propext**,
+All 113 reports had exactly the standard axioms **propext**,
 **Classical.choice**, **Quot.sound**. The client recorded **TELESCOPE identical 20**
 twice. It visited 61,248 names for **gap_and_euclidean_decay** and
 61,270 for **word_readout_from_continuum**, including library
@@ -223,6 +273,8 @@ and generated declarations. The **optimal_mass** query visited 31,846 names.
 The **energy_ac** and **word_cluster** queries visited 37,594 and
 39,365 names respectively. The inspector requires the latter to use
 the orbit and null-set steps, polarization and Riemann–Lebesgue.
+The **spacetime_words** query visited 39,773 names and requires the
+line marginal, uniform boost estimate, drift, closed subspace and compactness steps.
 [SHA256SUMS](SHA256SUMS) binds the exact sources.
 This is a kernel check and author-side scope audit. No grading or independent
 physical sign-off is claimed.

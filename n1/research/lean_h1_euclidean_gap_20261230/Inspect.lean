@@ -1,6 +1,7 @@
 import Lean
 import OptimalMass
 import StrongBoundary
+import Spacetime
 
 /-! Read-only client. Run after the proof modules have been compiled. -/
 open Lean
@@ -91,8 +92,47 @@ def sameBinders : Expr → Expr → Option Nat
     (`TimeClustering, `XuGap.ContinuumSector.real_time_cluster, true),
     (`TimeClustering, `XuGap.ContinuumSector.word_cluster, true),
     (`StrongBoundary, `XuGap.JointSpectrum.translation_distance, true),
-    (`StrongBoundary, `XuGap.JointSpectrum.time_strong_iff, true)]
-  let localNames := [`BufferGap, `SectorDecay, `BandRead, `DenseDecay, `WordGap, `ExactRate, `ExactStep, `EdgeSymbol, `Endpoint, `EdgeReading, `WordEdge, `BoostFibres, `OrbitTriple, `NoEnergyAtom, `ClosedThreshold, `OptimalMass, `NullRapidity, `NullFubini, `OrbitNull, `EnergyDensity, `PhaseDecay, `TimeMarginal, `TimePolarization, `TimeClustering, `StrongBoundary]
+    (`StrongBoundary, `XuGap.JointSpectrum.time_strong_iff, true),
+    (`LineAxis, `XuGap.spatial_perpendicular, true),
+    (`LineAxis, `XuGap.line_axis, true),
+    (`ShiftNull, `XuGap.rapidity_root_null, true),
+    (`ShiftNull, `XuGap.rapidity_shift_null, true),
+    (`LineFrequency, `XuGap.lineFrequency, false),
+    (`LineFrequency, `XuGap.frequency_cont, true),
+    (`LineFrequency, `XuGap.frequency_boost, true),
+    (`LineFrequency, `XuGap.boost_line_null, true),
+    (`LineFrequency, `XuGap.lifted_boost_measurable, true),
+    (`NullEvent, `XuGap.select_positive_event, true),
+    (`LineDensity, `XuGap.JointSpectrum.linePart, false),
+    (`LineDensity, `XuGap.JointSpectrum.line_finite, true),
+    (`LineDensity, `XuGap.LorentzAction.line_ac, true),
+    (`LineMarginal, `XuGap.line_wave, true),
+    (`LineMarginal, `XuGap.JointSpectrum.line_integral, true),
+    (`LineClustering, `XuGap.LorentzAction.line_mixing, true),
+    (`LineClustering, `XuGap.ContinuumSector.line_cluster, true),
+    (`LineClustering, `XuGap.ContinuumSector.line_words, true),
+    (`UniformParameter, `XuGap.uniform_parameter, true),
+    (`BoostChain, `XuGap.boost_product, true),
+    (`BoostChain, `XuGap.rapidity_one, true),
+    (`BoostChain, `XuGap.boost_continuous, true),
+    (`UniformOrbit, `XuGap.JointSpectrum.entry_dist, true),
+    (`UniformOrbit, `XuGap.LorentzAction.countable_approx, true),
+    (`BoostEntries, `XuGap.LorentzAction.uniform_boost, true),
+    (`Drift, `XuGap.drift, false),
+    (`Drift, `XuGap.drift_nonzero, true),
+    (`Drift, `XuGap.boost_displacement, true),
+    (`Drift, `XuGap.drift_limit, true),
+    (`BoostShift, `XuGap.JointSpectrum.entry_zero, true),
+    (`BoostShift, `XuGap.LorentzAction.drift_vanish, true),
+    (`Fading, `XuGap.JointSpectrum.fading, false),
+    (`Fading, `XuGap.JointSpectrum.fading_closed, true),
+    (`Trajectory, `XuGap.LorentzAction.mixing_path, true),
+    (`Directions, `XuGap.escaping_directions, true),
+    (`Spacetime, `XuGap.LorentzAction.spacetime_mixing, true),
+    (`Spacetime, `XuGap.JointSpectrum.strong_path_iff, true),
+    (`Spacetime, `XuGap.ContinuumSector.spacetime_cluster, true),
+    (`Spacetime, `XuGap.ContinuumSector.spacetime_words, true)]
+  let localNames := [`BufferGap, `SectorDecay, `BandRead, `DenseDecay, `WordGap, `ExactRate, `ExactStep, `EdgeSymbol, `Endpoint, `EdgeReading, `WordEdge, `BoostFibres, `OrbitTriple, `NoEnergyAtom, `ClosedThreshold, `OptimalMass, `NullRapidity, `NullFubini, `OrbitNull, `EnergyDensity, `PhaseDecay, `TimeMarginal, `TimePolarization, `TimeClustering, `StrongBoundary, `LineAxis, `ShiftNull, `LineFrequency, `NullEvent, `LineDensity, `LineMarginal, `LineClustering, `UniformParameter, `BoostChain, `UniformOrbit, `BoostEntries, `Drift, `BoostShift, `Fading, `Trajectory, `Directions, `Spacetime]
   let mut thms := 0
   let mut defs := 0
   for (expected, n, kind) in wanted do
@@ -169,7 +209,43 @@ def sameBinders : Expr → Expr → Option Nat
     if n == `XuGap.ContinuumSector.word_cluster then
       unless state.visited.contains `XuGap.mixed_decay do
         throwError "missing dependency XuGap.mixed_decay"
-  unless thms == 67 && defs == 7 do throwError "incomplete selection"
+    if n == `XuGap.ContinuumSector.spacetime_words then
+      unless state.visited.contains `XuGap.LorentzAction.mixing_path do
+        throwError "missing dependency XuGap.LorentzAction.mixing_path"
+    if n == `XuGap.ContinuumSector.spacetime_words then
+      unless state.visited.contains `XuGap.LorentzAction.line_ac do
+        throwError "missing dependency XuGap.LorentzAction.line_ac"
+    if n == `XuGap.ContinuumSector.spacetime_words then
+      unless state.visited.contains `XuGap.LorentzAction.line_mixing do
+        throwError "missing dependency XuGap.LorentzAction.line_mixing"
+    if n == `XuGap.ContinuumSector.spacetime_words then
+      unless state.visited.contains `XuGap.boost_line_null do
+        throwError "missing dependency XuGap.boost_line_null"
+    if n == `XuGap.ContinuumSector.spacetime_words then
+      unless state.visited.contains `XuGap.rapidity_shift_null do
+        throwError "missing dependency XuGap.rapidity_shift_null"
+    if n == `XuGap.ContinuumSector.spacetime_words then
+      unless state.visited.contains `XuGap.select_positive_event do
+        throwError "missing dependency XuGap.select_positive_event"
+    if n == `XuGap.ContinuumSector.spacetime_words then
+      unless state.visited.contains `XuGap.uniform_parameter do
+        throwError "missing dependency XuGap.uniform_parameter"
+    if n == `XuGap.ContinuumSector.spacetime_words then
+      unless state.visited.contains `XuGap.boost_product do
+        throwError "missing dependency XuGap.boost_product"
+    if n == `XuGap.ContinuumSector.spacetime_words then
+      unless state.visited.contains `XuGap.LorentzAction.uniform_boost do
+        throwError "missing dependency XuGap.LorentzAction.uniform_boost"
+    if n == `XuGap.ContinuumSector.spacetime_words then
+      unless state.visited.contains `XuGap.drift_limit do
+        throwError "missing dependency XuGap.drift_limit"
+    if n == `XuGap.ContinuumSector.spacetime_words then
+      unless state.visited.contains `XuGap.JointSpectrum.fading_closed do
+        throwError "missing dependency XuGap.JointSpectrum.fading_closed"
+    if n == `XuGap.ContinuumSector.spacetime_words then
+      unless state.visited.contains `XuGap.escaping_directions do
+        throwError "missing dependency XuGap.escaping_directions"
+  unless thms == 102 && defs == 11 do throwError "incomplete selection"
   let some old := env.find? `XuGap.MultipletChart.gap_from_continuum | throwError "old"
   for n in [`XuGap.MultipletChart.gap_and_euclidean_decay,
       `XuGap.MultipletChart.word_readout_from_continuum] do
