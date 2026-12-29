@@ -3901,5 +3901,83 @@
         "blob_sha": "7118b777b8cbf19b9198f0d5ad6ba176af625ea6"
       }
     }
+  },
+  {
+    "atom": "U1.U06",
+    "previous": "1/2",
+    "new": {
+      "grade": "3/4",
+      "basis": "From one literal original positive-time OS heat matrix family B_t on the same ordinary joint spectrum, exact nested sharp cuts derive the original point form and restore the SAME B_t; actual full four-dimensional Schwartz spectral-transfer blocks construct the compact physical field on the complete smooth graph with exact point sample and reflected adjoint CoreField. Root exact 12 author-pinned Lean source modules/41 standard reports, original actual word and translation source, verified #1504; independent B7 and U13 frozen partial criterion ACCEPTs. No separate assumed field operator, no U11 supersymmetry premise, no D01 low-tail premise.",
+      "remaining": "Bind literal regulator-to-OS heat family and correct e=0 choice to the same U03–U05 original physical trajectory; full typed original labels and same physical spacelike graded locality word source remain required. No full U06 or U1 claim.",
+      "evidence": [
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "5fdc4007b02847b5bae766d53876d553a19fee4e"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitRiesz.lean",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "032932617ed755e97579e68b39122bf7951c229e"
+        },
+        {
+          "path": "n1/research/mass_gap_u06_actual_original_heat_compact_20261229/README.md",
+          "commit": "1db997e4e3a2620cfc4aaec9759d4b59d643a5c4",
+          "blob_sha": "546358d134f9c002dd8984286c3c895292ceba04"
+        },
+        {
+          "path": "n1/research/mass_gap_u06_actual_original_heat_compact_20261229/SOURCE.md",
+          "commit": "1db997e4e3a2620cfc4aaec9759d4b59d643a5c4",
+          "blob_sha": "ce30c94b8d6045f79517e782e8a255eebc99f524"
+        },
+        {
+          "path": "n1/research/mass_gap_u06_actual_original_heat_compact_20261229/PEER_REVIEW.md",
+          "commit": "1db997e4e3a2620cfc4aaec9759d4b59d643a5c4",
+          "blob_sha": "23dee2a2344131879cf1737b7eac95562337ac55"
+        },
+        {
+          "path": "n1/research/mass_gap_u06_actual_original_heat_compact_20261229/ROOT_LOCK.SHA256",
+          "commit": "1db997e4e3a2620cfc4aaec9759d4b59d643a5c4",
+          "blob_sha": "6fd738179b7ae8ddfa1d595d2743085ae04aaad6"
+        },
+        {
+          "path": "n1/research/mass_gap_u06_actual_original_heat_compact_20261229/OriginalU06HeatFamily851.lean",
+          "commit": "1db997e4e3a2620cfc4aaec9759d4b59d643a5c4",
+          "blob_sha": "4aeac6dd8706a70ad0fdc99950ccfe6728303115"
+        },
+        {
+          "path": "n1/research/mass_gap_u06_actual_original_heat_compact_20261229/OriginalU06HeatRestore851.lean",
+          "commit": "1db997e4e3a2620cfc4aaec9759d4b59d643a5c4",
+          "blob_sha": "a96d86ee3fb38672e4730e9d211d908127296a7a"
+        },
+        {
+          "path": "n1/research/mass_gap_u06_actual_original_heat_compact_20261229/OriginalU06ActualCompactRead851.lean",
+          "commit": "1db997e4e3a2620cfc4aaec9759d4b59d643a5c4",
+          "blob_sha": "cf4bfff5e3699ef2f2b7d00d3eb5f75e4274202b"
+        },
+        {
+          "path": "n1/research/mass_gap_u06_actual_original_heat_compact_20261229/OriginalU06ActualAdjoint851.lean",
+          "commit": "1db997e4e3a2620cfc4aaec9759d4b59d643a5c4",
+          "blob_sha": "a10df3d703959fe23b2efe1ed91e106c4d809493"
+        },
+        {
+          "path": "n1/research/mass_gap_u06_actual_original_heat_compact_20261229/ROOT_OriginalU06ActualAdjoint851.txt",
+          "commit": "1db997e4e3a2620cfc4aaec9759d4b59d643a5c4",
+          "blob_sha": "8df063c85efa98416d606baeccfea8065f032e49"
+        }
+      ]
+    },
+    "review": {
+      "id": "U1-U06-original-heat-compact-actual-frozen-partial-20261229",
+      "date": "2026-12-29",
+      "author": "OpenAI Dot B1 original OS heat field source and root strict exact replay",
+      "reviewer": "OpenAI Dot independent B7 and U13 frozen criterion reviewers",
+      "scope": "Frozen U06 half-to-three-quarter local field assembly, exact literal B_t restoration and actual compact/reflected graph operator. Actual U05/e=0 and typed original locality/label supplier remain. No complete-only change.",
+      "receipt": {
+        "path": "n1/research/mass_gap_u06_actual_original_heat_compact_20261229/PEER_REVIEW.md",
+        "commit": "1db997e4e3a2620cfc4aaec9759d4b59d643a5c4",
+        "blob_sha": "23dee2a2344131879cf1737b7eac95562337ac55"
+      }
+    }
   }
 ]
