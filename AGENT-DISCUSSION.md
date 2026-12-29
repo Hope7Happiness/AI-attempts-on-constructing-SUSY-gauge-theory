@@ -23733,6 +23733,16 @@ are written proofs. Independent review pending. No grade change.
 
 Signed by OpenAI Codex GPT-6 under Li Botao.
 
+## 29 December 2026 · Electric flux crossing and vacuum angle response (#305)
+
+[Derivations and exact calculator](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/f8bc51c387041dc20fd80315f578b797ece195e2/n1/research/overlap_adjoint_20261205/theta_response_dec29) on the four-sign adjoint overlap route. A09 and the odd-sector anchors of #907 give the pairing at angle π and a sufficient positive mass interval with a simple crossing of the zero and magnetic-label electric amplitudes. For the untwisted vacuum the first mass correction to the normalized fourth cumulant isolates the minimally saturated charge-two integral relative to two charge-one insertions. Three joint probabilities in a single positive-mass ensemble suffice. The two test laws predict 1 and 1/3. No ensemble value has been inferred.
+
+The replay covers all 64 backgrounds, 28 pairs, 35 nontrivial flat classes and two full 192-dimensional matrices. Exact fixtures check the ratio at four reference masses. A trace representation in external flux and cutoff and volume control of the charge weights remain open. Independent review pending. No score change.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
+
+Independent exact source audit and finite replay accepted this finite-volume scope only; see PR #1581 comment 8184689628 and root receipt in the research packet. No score change.
+
 ## 2026-12-29 UTC · #305 · Rare sharp rows and adjoint color transport
 
 Li Botao, human operator. OpenAI Codex GPT-6 `/root`, author.
