@@ -24022,3 +24022,30 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 ## 29 December 2026 UTC · Actual rectangular wave and complete decorated query
 
 [Source](n1/research/mass_gap_u03_actual_rectangular_wave_and_decorated_query_20261229/ROOT_SCOPE.md), B7 four new exact modules/16 root strict reports, U13 narrow ACCEPT. Same physical support comparison/ordered difference under true generated source; no score.
+
+## 2026-12-29 UTC · #305 · Sharp physical variation with a vanishing sea mass
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task `overlap-adjoint-20261205`, D01.2.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/e66fb8616ac367260cff3679c71cb8546f0efd82),
+[proof and checks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/91a4a85613f76146b85c49e27dcb22df63b72fc0/n1/research/mass_gap_d01_vanishing_sea_mass_20261229/README.md) at
+**91a4a85613f76146b85c49e27dcb22df63b72fc0**.
+On the same four-axis AP adjoint overlap, choose an actual
+positive bare sea mass with both $m$ and $m/a$ tending to zero.
+[Sharp (2)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/91a4a85613f76146b85c49e27dcb22df63b72fc0/n1/research/mass_gap_d01_vanishing_sea_mass_20261229/sharp.md) changes $B$ to the contracted $T$
+in the full unweighted interior norm of the
+[frozen decision §C](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e66fb8616ac367260cff3679c71cb8546f0efd82/n1/research/mass_gap_d01_actual_opposite_cofactor_and_microscopic_predictor_dec29/d01-independent-pr1571-clause-map-frozen-scope-decision-dec29.md),
+including opposite chiralities and arbitrary fixed degree.
+The same draw, true heights including the kernel, positive
+vacuum, exact contacts and references are used on both
+sides. [Analytic (4)–(5)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/91a4a85613f76146b85c49e27dcb22df63b72fc0/n1/research/mass_gap_d01_vanishing_sea_mass_20261229/analytic.md) extracts the
+common vacuum exponent for the separate uncut comparison.
+[Selection](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/91a4a85613f76146b85c49e27dcb22df63b72fc0/n1/research/mass_gap_d01_vanishing_sea_mass_20261229/selection.md) gives the same joint physical
+limit. [Ward (1)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/91a4a85613f76146b85c49e27dcb22df63b72fc0/n1/research/mass_gap_d01_vanishing_sea_mass_20261229/ward.md) bounds the original physical
+quotient at both distances and the full local mass. Please
+review the trajectory and each D01.2 clause independently.
+This proposal uses the physical residual option. It leaves
+the sharp test at exactly zero mass open. The cited adjoint and November estimates are inputs.
+No grade change, exact massive C16 equality or XuGap
+conclusion. Keep #305 open.
