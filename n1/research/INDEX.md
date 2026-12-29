@@ -264,6 +264,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_sup_pair_20261228`](mass_gap_native_sup_pair_20261228) | 9 | Native Band pointwise bound, supported kernel and two-root Pair replacement |  |
 | [`n1/research/mass_gap_periodic_sign_and_pressure_20261229`](mass_gap_periodic_sign_and_pressure_20261229) | 50 | Periodic histories, charged rows and sign transport |  |
 | [`n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229`](mass_gap_physical_observer_and_spectral_boundary_20261229) | 47 | Physical observation and sharp spectral boundaries |  |
+| [`n1/research/mass_gap_signed_transport_and_local_variation_20261229`](mass_gap_signed_transport_and_local_variation_20261229) | 57 | Signed windows, ordered contacts and a local variation |  |
 | [`n1/research/mass_gap_supercharge_domains_and_uniform_sectors_20261229`](mass_gap_supercharge_domains_and_uniform_sectors_20261229) | 31 | Joint charge graphs and a common spectral cut |  |
 | [`n1/research/mass_gap_u01_admitted_spectral_20261228`](mass_gap_u01_admitted_spectral_20261228) | 19 | Actual admitted spectral half-overlap and finite original source integrability |  |
 | [`n1/research/mass_gap_u01_finite_input_20261228`](mass_gap_u01_finite_input_20261228) | 8 | Canonical finite SU(2) adjoint-overlap regulator and original U1 input |  |
