@@ -155,7 +155,11 @@ subset is empty. The original-height version of (7) still applies.
 For $f=lB$ the paired row is the other output coordinate up to its
 sign. This follows from the real, spin-blind column in
 [Retained §1](../overlap_division_retained_dec24.md),
-blob `59e21bc5fe4d4585840a014a9160bcfbcc16b8d2`.
+blob `59e21bc5fe4d4585840a014a9160bcfbcc16b8d2`. For the
+increasing schedule, [Variation §4](../overlap_joint_schedule_variation_dec26.md),
+blob `12bdbf486f0432f8c14c37b4f4e2107536bf0b27`, lines 358–365,
+keeps this intertwining under composition, real wave factors and
+the original seam signs.
 Read the corresponding signed two-slot **centered** component
 of the unscaled retained vector. At zero mass it is zero pointwise
 by [Chirality (1)](../../mass_gap_d01_common_residual_trajectory_20261229/chirality.md)
