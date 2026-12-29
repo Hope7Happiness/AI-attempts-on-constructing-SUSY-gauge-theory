@@ -134,7 +134,8 @@ def SectorContinuation : Prop :=
           ∫ x : Fin k → E4, W (euclid x) * ∏ j, f j (x j)
 
 /-- **C5.** In one vacuum the square of the condensate is the number `ξ` of the ring relation.
-[OA Schedule sectors, Theorem 4 (b); MG Separated descent §3] -/
+Proved in `LatticeGap/ValueSquared.lean`.
+[OA Schedule sectors, Theorem 4 (b); MG Separated descent §2, after (5)] -/
 def ValueSquared : Prop :=
   ∀ T : Theory, LabelClauses T → Operators T → VacuumUnique T →
     ∀ (S : T.ShortDistance 6 6) (ξ : ℂ), RingAt T S ξ → ξ ≠ 0 → Condensate T

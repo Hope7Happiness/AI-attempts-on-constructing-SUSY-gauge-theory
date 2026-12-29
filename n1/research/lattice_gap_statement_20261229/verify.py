@@ -20,10 +20,11 @@ sys.dont_write_bytecode = True
 import verify as got  # noqa: E402  compiler(), libraries()
 
 U01 = HERE.parent / "mass_gap_u01_finite_input_20261228"
-THEOREMS = """final_of_existence FinalMassless.final FinalAE.final Final.vacuum existence_of_nodes final_of_nodes Xi.xi_of_nodes Xi.final_of_split_nodes
+THEOREMS = """final_of_existence FinalMassless.final FinalAE.final Final.vacuum existence_of_nodes final_of_nodes valueSquared Xi.xi_of_nodes Xi.final_of_split_nodes
 expect_rows Trajectory.sites_unbounded Trajectory.not_repeated trajectory_massless renormalization_nonempty labelDim_finite
-bilinear null_strict mean_corr_unique corr_unique excited_of_good""".split()
-MAP = """vacuumNonzero compactness_countable center_inputs base commutant_commutative dim_mono dim_finite dim_top""".split()
+bilinear null_strict mean_corr_unique corr_unique excited_of_good not_zero not_limit_zero not_ren_zero""".split()
+MAP = """vacuumNonzero compactness_countable center_inputs base commutant_commutative dim_mono dim_finite dim_top
+LatticeGap.U05.vacuumEnergyZero LatticeGap.U11.charges LatticeGap.U13.stressCharge LatticeGap.U13curl.curlExact""".split()
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -41,12 +42,12 @@ def main():
     files |= {".".join(p.relative_to(HERE).with_suffix("").parts): p for p in (HERE / "LatticeGap").rglob("*.lean")}
     names = [f"LatticeGap.{t}" for t in THEOREMS]
     if a.map:
-        files |= {"XuGap." + Path(x).stem: HERE.parent / x for x in (HERE / "Map/modules.txt").read_text().split()}
+        files |= {("CommonRing." if "/CommonRing/" in x else "XuGap.") + Path(x).stem: HERE.parent / x for x in (HERE / "Map/modules.txt").read_text().split()}
         files |= {"Map." + p.stem: p for p in (HERE / "Map").glob("*.lean")}
-        names += [f"LatticeMap.{t}" for t in MAP]
+        names += [t if t.startswith("LatticeGap.") else f"LatticeMap.{t}" for t in MAP]
     deps = {m: [x for x in re.findall(r"^import (\S+)", p.read_text(), re.M) if x in files] for m, p in files.items()}
     for m, p in files.items():
-        got.ensure(m.startswith("XuGap.") or not re.search(r"\b(sorry|admit|axiom|native_decide|unsafe)\b",
+        got.ensure(m.startswith(("XuGap.", "CommonRing.")) or not re.search(r"\b(sorry|admit|axiom|native_decide|unsafe)\b",
                    re.sub(r"/-.*?-/|--[^\n]*", " ", p.read_text(), flags=re.S)), f"forbidden word in {m}")
     with tempfile.TemporaryDirectory() as tmp:
         stage = Path(tmp)
@@ -76,7 +77,7 @@ def main():
                 for t in futures.wait(tasks, return_when=futures.FIRST_COMPLETED)[0]:
                     t.result()
                     graph.done(tasks.pop(t))
-        (stage / "Axioms.lean").write_text("".join(f"import {m}\n" for m in files if not m.startswith("XuGap.")) +
+        (stage / "Axioms.lean").write_text("".join(f"import {m}\n" for m in files if not m.startswith(("XuGap.", "CommonRing."))) +
                                            "".join(f"#print axioms {t}\n" for t in names))
         code, out = got.run([lean, "-j1", "--trust=0", "Axioms.lean"], stage, env)
         got.ensure(code == 0, out)

@@ -135,7 +135,7 @@ theorem clauses_of_nodes (fields : P.FieldOperators) (loc : P.GradedLocality)
 /-- `Final` with `XiNonzero` replaced by the nodes of `Xi/Nodes.lean`. -/
 theorem final_of_split_nodes (X : Auxiliary P)
     (c1 : Compactness) (c2 : Disintegration) (c3 : SectorExpansion) (c4 : SectorContinuation)
-    (c5 : ValueSquared) (u17 : AuxiliaryTransfer) (two : TwoPointIsXi)
+    (u17 : AuxiliaryTransfer) (two : TwoPointIsXi)
     (u02 : P.VacuumNonzero) (u04 : P.UniformBounds)
     (tie : P.Tie) (null : P.NullFields)
     (fields : P.FieldOperators) (e0 : P.VacuumEnergyZero) (loc : P.GradedLocality)
@@ -145,7 +145,7 @@ theorem final_of_split_nodes (X : Auxiliary P)
     (all : P.FieldsInSectors)
     (u15 : PairSaturation X) (u16 : PeriodicFunctional X) (plus : PlusField X)
     (sym : EuclideanSymmetry P) : Final :=
-  final_of_nodes P c1 c2 c3 c4 c5 u02 u04 tie null fields e0 loc lor susy mult anom stress curl rotc
+  final_of_nodes P c1 c2 c3 c4 u02 u04 tie null fields e0 loc lor susy mult anom stress curl rotc
     exp ring (xi_of_nodes X tie (clauses_of_nodes fields loc lor susy mult anom stress curl rotc)
       u15 u16 u17 plus sym two) all
 

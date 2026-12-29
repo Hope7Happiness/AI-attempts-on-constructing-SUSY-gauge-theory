@@ -12,6 +12,8 @@ Pin: upstream main `6945166f6`, 29 December 2026. Later merges are not covered. 
 The compiled applications are in `Map/`. Lean 4.19, `--trust=0`, axioms `propext`, `Classical.choice`, `Quot.sound` only. No status here is a judgement of the
 packets themselves: many do what their own statement says, but that is not what the composition needs next.
 
+`OA` = `overlap_adjoint_20261205`, the folder of the paper proofs.
+
 ## 1. U01 to U10
 
 | Node | Status | Upstream theorem | What was compiled | What stays open |
@@ -37,7 +39,69 @@ short distance expansion, coefficients in sectors; tube, continuation, Euclidean
 injective field; direct integral, fibre, disintegration. The READMEs of the U03–U06 and U10 packets named above
 were read, not every file.
 
-<!--B-->
+## 2. U10 (energy zero), U11 to U13
+
+`ValueSquared` (C5) is proved, see `LatticeGap/ValueSquared.lean`. It has no upstream number.
+
+| Node | Status | Upstream theorem | Commit | Application |
+|---|---|---|---|---|
+| VacuumEnergyZero (U10) | **fits with a named hypothesis open** | `originalU05EnergyActualSelection851`, `mass_gap_u05_actual_energy_deficit_selection_20261229/OriginalU05EnergyActualSelection851.lean` | `5779972b7` | `VacuumEnergy.lean`, `LatticeGap.U05.vacuumEnergyZero` |
+| StressTranslates (U13) | **fits with a named hypothesis open** | `RaisedStress.profile_fixed`, `RaisedStress.wall_constant`, `mass_gap_formal_20261227/XuGap/{FixedProfile,FixedWall}.lean` | `6747ad9c6` | `StressFromWords.lean`, `LatticeGap.U13.stressCharge` |
+| Supercharges (U11), second half | **fits with a named hypothesis open** | `originalU11RawFluxFromActual851`, `mass_gap_u11_actual_word_graph_lower_pauli_20261229/OriginalU11RawFluxFromActual851.lean` | `826652682` | `ChargesFromWords.lean`, `LatticeGap.U11.charges` |
+| Curl (U13) | **fits with a named hypothesis open** | `CurlLine.primitive`, `overlap_adjoint_20261205/CommonRing/CurlLine.lean` | `871fd006d` | `CurlFromLine.lean`, `LatticeGap.U13curl.curlExact` |
+| RotationsOnCohomology (no number) | different object | `RotationShell.point_rotation`, `mass_gap_formal_20261227/XuGap/RotationCollision.lean` | `b98f09ae0` | none |
+| Ring (U13) | different object | `actual_neutral_exact_from_shells`, `mass_gap_u1_actual_full_ring_energy_source_20261229/NativeRingNeutralRank947.lean`; `rotated_primitive`, `overlap_adjoint_20261205/CommonRing/RotationExact.lean` | `0e1ec495f`; `871fd006d` | none |
+| CurrentMultiplet (U12, U13) | different object | `stressFromCurrent.blocks`, `overlap_adjoint_20261205/CommonRing/CurrentStress.lean`; `mass_gap_u1_actual_raw_faithful_point_multiplet_20261229/ActualRawPointMultiplet.lean` | `871fd006d`; `fc16a1f5b` | none |
+| AnomalyNonzero (U12) | different object | `MultipletChart.anomaly_nonzero`, `mass_gap_formal_20261227/XuGap/ChartOrbit.lean`; `MultipletLabels.anomaly`, `XuGap/MultipletCurrents.lean` | `05c75bd65`; `e4bdc37ea` | none |
+| Expansion (U13) | different object | `ShortExpansion`, `mass_gap_formal_20261227/XuGap/ShortExpansion.lean`, and its constructor in `XuGap/WindowExpansion.lean` | `7e9452237`; `9d1e486c5` | none |
+
+### Open hypotheses of the four applications
+
+- **VacuumEnergyZero.** `read`: every expectation in `EnergyZero` is, along each Selection, the limit of a constant times
+  the finite energy `e`. Also the inputs of the upstream theorem itself: trace bound, recursion, exponential moments of the
+  history, bounds of the negative part of `e`. The conclusion chooses coupling and periods: `∃ ns x, … (P ns x).VacuumEnergyZero`.
+- **StressTranslates.** `StressWords T`: for one fixed time profile, the matrix elements between local vectors of
+  `[T(profile_t) − P_ν, φ_V(h)]` are smaller than any `ε` for some arbitrarily large `t`. Also `Θ` even. `Fields`,
+  `Locality` and `∂Θ = 0` come from other nodes.
+- **Supercharges.** `WordCharges T a`: a space of words that reads onto the local vectors, with `p, q, q̄` that satisfy the
+  algebra and the adjoint relations on words. These are the Ward identities of the lattice limit. Given: operators with
+  `charge_star`, `charge_vacuum`, `charge_anti`, `charge_mixed`. **Not given:** `charge_lor`, `variation`, and the whole
+  first half `LabelCharges`.
+- **Curl.** `Input T`: a `CurlLine T.L` with `bar 0 = δb 1`, `bar 1 = δb 0` and `R` the curl of the axial current
+  (contains the multiplicity one of Curl Thm 1(a)); `δb 0 (δb 1 χ) ≠ 0` (Curl Thm 1(b), the step with the anomaly);
+  dimension and weights of `δb 1 χ`; `δb 1` commutes with derivatives. `Multiplet T` comes from CurrentMultiplet.
+  `OA/CommonRing/ThinCurrent.lean` has the anomaly `cX ≠ 0` as a field; it was read, not compiled here.
+
+### Why the others do not fit
+
+- **RotationsOnCohomology.** Upstream: one infinitesimal left rotation of a closed label is exact, given a
+  `RotationShell` (contour and expansion data). Ours: finite rotations, with a primitive in the next dimension. Passing to
+  the group and keeping the dimension bound are both missing. It is the closest statement, not a proof of the node.
+- **Ring.** Upstream has finite-dimensional steps of Ring Lemma 5 (rank of the neutral block, averaging over rotations).
+  Our node is the relation of the short-distance coefficients of `φ φ` with the number `ξ`.
+- **CurrentMultiplet.** `CurrentStress` builds the stress tensor from given supercurrents; `ActualRawPointMultiplet` takes
+  the multiplet identities as hypotheses. `mass_gap_u12_native_measured_ward_20261229` treats identities at finite cutoff
+  (README and statements read). No theorem gives the multiplet for limit fields.
+- **AnomalyNonzero.** Both upstream theorems read `cX ≠ 0` off a field (`fz.nonzero`) of the multiplet structure they are
+  given, so it is assumed, not proved. In a search for `anomaly` and `cX … ≠ 0` in the theorem names and statements of all
+  Lean files under `n1/research`, every other relevant hit has it as a hypothesis. The proof is on paper only (Algebra Thm 3).
+- **Expansion.** `ShortExpansion` is an operator expansion along one ray, with an exponentially small remainder (a power of
+  the distance) after an energy cut. This is close in form to our `remainder`. But `WindowExpansion.lean` and
+  `ActualTaggedOriginalEnergyUnit851.lean` (`b7c7632fd`) build it from an assumed expansion of point products with an
+  energy-weighted error (`hEnergy` in the latter). That assumption is the content of our node, so upstream consumes the
+  node. Upstream also has no coefficients for all pairs of points and labels, and no covariance.
+
+The other `u06_u10`, `u11` directories (selected charge fields, heat Ward, supercharge domains, common diagonal) were read
+at README level: their physical inputs are explicit hypotheses and none is derived from the lattice limit.
+
+One of our nodes says more than its source: `StressTranslates` is about all local fields, while Stress Theorem 1 (8) is about the fields
+of the current multiplet. The Sector note §2 states the general case, but no note writes its proof.
+
+### U14 to U18
+
+U14 to U17 were compared with the notes so far, not yet with merged Lean theorems (the `Magnetic*` folders and the U14 and U15 packets). `NODES.md` §3 has the parts of `XiNonzero` and the source of each part. U18 is
+the merged `GoT.gapOfTheory`: `final_of_nodes` applies it.
+
 ## 3. Does anything need U07, U08 or U09?
 
 These steps give uniform control of the small eigenvalues of the overlap operator, for the convergence of the

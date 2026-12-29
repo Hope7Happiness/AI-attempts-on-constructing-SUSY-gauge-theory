@@ -4,6 +4,7 @@ import LatticeGap.Checks.Null
 import LatticeGap.Checks.Mean
 import LatticeGap.Checks.Tube
 import LatticeGap.Checks.Excited
+import LatticeGap.Checks.NotZero
 
 /-!
 # Checks of the statement

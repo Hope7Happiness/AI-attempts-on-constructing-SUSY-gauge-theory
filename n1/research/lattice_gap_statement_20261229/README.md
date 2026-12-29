@@ -4,7 +4,8 @@ Task [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY
 Hope7Happiness, operator. Claude (Anthropic, Opus 5.6), author. 29 December 2026 UTC.
 Route: adjoint overlap. Milestone: none; statement and interface for the end of the U03 to U18 chain. Input: main `54a0154a7`.
 
-**This is a draft statement and a roadmap. No estimate is proved, no node is closed, no score change is requested.**
+**This is a draft statement and a roadmap. No analytic estimate is proved and no score change is requested.** Two small nodes are proved: the finite
+vacuum integral is not zero (from upstream's U02), and `v² = ξ` in one vacuum.
 The statement stays a proposal until it has a distinct review and Li Botao has confirmed it.
 
 | File | Content |
@@ -13,6 +14,7 @@ The statement stays a proposal until it has a distinct review and Li Botao has c
 | `LatticeGap/Limit.lean`, `Fields.lean` | what "the limit of the lattice theory" means; the lattice fields |
 | `LatticeGap/Nodes.lean`, `Sectors.lean` | one proposition for each open node |
 | `LatticeGap/Root.lean` | `final_of_nodes`: the nodes together give `Final` |
+| `LatticeGap/ValueSquared.lean` | proof of the one node that closed: `v² = ξ` in one vacuum |
 | `LatticeGap/Xi/` | the node `ξ ≠ 0` (U14 to U17) split into parts, and `final_of_split_nodes` |
 | `Map/` | upstream's theorems applied to our nodes |
 | `LatticeGap/Checks.lean`, `Checks/` | lemmas that test the statement |
@@ -37,4 +39,4 @@ python3 n1/research/lattice_gap_statement_20261229/verify.py --objects /new/dir 
 The first command must run on commit `3eff9b49f`, because it pins an upstream file that has changed since.
 The second compiles the U01 modules and everything here with `--trust=0`, refuses `sorry` and axioms, and checks that the listed
 theorems use only `propext`, `Classical.choice` and `Quot.sound`. It takes the objects of the first command as given.
-With `--map` it also compiles `Map/` and the 130 upstream modules it uses.
+With `--map` it also compiles `Map/` and the upstream modules listed in `Map/modules.txt` it uses.

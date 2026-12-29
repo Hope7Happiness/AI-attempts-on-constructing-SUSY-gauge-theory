@@ -1,4 +1,5 @@
 import LatticeGap.Nodes
+import LatticeGap.ValueSquared
 
 /-!
 # The nodes imply the target
@@ -42,7 +43,6 @@ theorem corr_zero {tr : Trajectory} (R : Renormalization tr) (i N : ℕ)
 /-- The limit theory of one selection, split into sectors, is a lattice limit. -/
 theorem existence_of_nodes (P : Programme)
     (c1 : Compactness) (c2 : Disintegration) (c3 : SectorExpansion) (c4 : SectorContinuation)
-    (c5 : ValueSquared)
     (u02 : P.VacuumNonzero) (u04 : P.UniformBounds)
     (tie : P.Tie) (null : P.NullFields)
     (fields : P.FieldOperators) (e0 : P.VacuumEnergyZero) (loc : P.GradedLocality) (lor : P.LorentzRestored)
@@ -119,19 +119,18 @@ theorem existence_of_nodes (P : Programme)
     have hr := hS.sector (D.F a) S' hc hd
     have hla := hl.sector (D.F a)
     exact ⟨sym_of_clauses hla hoa hua hfa.2 hea ⟨S', hr.relation⟩
-      (c5 _ hla hoa hua S' ξ hr (xi s (e0 s) S ξ hS)), hfa.1⟩
+      (valueSquared _ hla hoa hua S' ξ hr (xi s (e0 s) S ξ hS)), hfa.1⟩
 
 /-- The proposed target from the nodes, by `GoT.gapOfTheory`. -/
 theorem final_of_nodes (P : Programme)
     (c1 : Compactness) (c2 : Disintegration) (c3 : SectorExpansion) (c4 : SectorContinuation)
-    (c5 : ValueSquared)
     (u02 : P.VacuumNonzero) (u04 : P.UniformBounds)
     (tie : P.Tie) (null : P.NullFields)
     (fields : P.FieldOperators) (e0 : P.VacuumEnergyZero) (loc : P.GradedLocality) (lor : P.LorentzRestored)
     (susy : P.Supercharges) (mult : P.CurrentMultiplet) (anom : P.AnomalyNonzero)
     (stress : P.StressTranslates) (curl : P.Curl) (rotc : P.RotationsOnCohomology)
     (exp : P.Expansion) (ring : P.Ring) (xi : P.XiNonzero) (all : P.FieldsInSectors) : Final :=
-  final_of_existence (existence_of_nodes P c1 c2 c3 c4 c5 u02 u04 tie null fields e0 loc lor susy mult
+  final_of_existence (existence_of_nodes P c1 c2 c3 c4 u02 u04 tie null fields e0 loc lor susy mult
     anom stress curl rotc exp ring xi all)
 
 end LatticeGap

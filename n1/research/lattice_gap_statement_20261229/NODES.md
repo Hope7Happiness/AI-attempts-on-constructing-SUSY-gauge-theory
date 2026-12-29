@@ -1,6 +1,6 @@
 # The nodes, and what they give
 
-Status: **draft**. No node is proved here, except `VacuumNonzero`, which follows from upstream's U02 theorems (`Map/VacuumNonzero.lean`). `LatticeGap/Nodes.lean` states them and `LatticeGap/Root.lean` proves
+Status: **draft**. No node is proved here, except `VacuumNonzero`, which follows from upstream's U02 theorems (`Map/VacuumNonzero.lean`), and `ValueSquared` (`LatticeGap/ValueSquared.lean`). `LatticeGap/Nodes.lean` states them and `LatticeGap/Root.lean` proves
 `existence_of_nodes` (all nodes → `Existence`) and `final_of_nodes` (all nodes → `Final`, by `GoT.gapOfTheory`).
 
 All statements about the construction speak about one `Programme`: one family of lattices, one choice of
@@ -15,7 +15,7 @@ renormalized fields, and one limit theory `T` for each subsequence along which a
 | `Disintegration` | a mixture is an average of theories with one vacuum, and these keep the operator clauses | U10 |
 | `SectorExpansion` | the short-distance expansion holds in almost every vacuum with the same coefficients | no number |
 | `SectorContinuation` | the correlation functions of the vacua continue to Euclidean points and average there to those of the mixture | no number |
-| `ValueSquared` | in one vacuum `v² = ξ`, so `ξ ≠ 0` gives a condensate | no number (the note has it in Sectors, Theorem 4) |
+| `ValueSquared` | in one vacuum `v² = ξ`, so `ξ ≠ 0` gives a condensate | no number (the note has it in Sectors, Theorem 4); **proved here in Lean** |
 
 One false statement here would make `final_of_nodes` empty. A Claude agent that did not write them checked all five and found **all true**, by
 proofs on paper from exactly the written hypotheses. In `Disintegration` the Lorentz invariance of each vacuum needs no extra hypothesis. In

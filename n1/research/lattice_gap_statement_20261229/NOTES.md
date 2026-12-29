@@ -119,7 +119,8 @@ onto them exists. This step is ours.
 | Cheat | Stopped by |
 |---|---|
 | the free massive theory of `gap_of_theory_20261227/NOTES.md` §4 with an unrelated lattice sequence | `converges` with `continues`: its correlation functions would have to be the lattice limits. `mean_corr_unique`, `corr_unique` |
-| lattice fields zero or constant | `star` with `NoNumber`: the average of `⟨A* A⟩` would be 0 |
+| lattice fields zero | `star`, reflection positivity and `NoNumber`. **Proved in Lean**: `not_zero`, `not_ren_zero` in `Checks/NotZero.lean` |
+| lattice two-point functions that all go to zero | the same proof: `not_limit_zero` |
 | a phase for each vacuum: `read l = c l • r`, so that all averages vanish | `star`. A Gemini review found this hole in the first draft and proved it in Lean: zero lattice fields would have "converged" to any massive theory |
 | spacing does not go to zero | `a_lim` |
 | fixed finite volume | `side_lim` |
