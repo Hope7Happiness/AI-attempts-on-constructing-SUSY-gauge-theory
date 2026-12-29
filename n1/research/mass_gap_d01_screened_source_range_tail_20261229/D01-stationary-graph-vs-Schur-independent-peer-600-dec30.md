@@ -1,0 +1,4 @@
+# Independent narrow ACCEPT native stationary graph versus actual high-Schur scope
+
+Reviewer independent reviewer 947, 29 Dec 2026 02:28 UTC. Exact reviewed D01-native-stationary-graph-contraction-not-actual-Schur-high-compare-600-dec30.md 6509B. Literal review:
+> Narrow math ACCEPT native Stationary vs Schur comparison: actual inherited degree-k end factor L × curvature curl L^-2k conditional stationary response, not unrestricted per-history perturbation. At p=0 sole principal alias t0, exact empty/occupied continuation E_p/E_h norm |t0|^-1 (sign positive with X'†z'_-=-z'_+ and empty −X†), fixed cross-chiral C0 projection yields E_p† G E_h norm |t0|^-2~L. Actual AP nearby at fixed L by continuity; degree-zero perturb not assumed physically admissible. Clearly isolates no generic contraction and required actual coarse high/stable extension comparison; no grade.
