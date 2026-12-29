@@ -1,0 +1,23 @@
+# Actual opposite sharp residual paid when all but one low height have rapidly small raw retained pairing
+
+29 December. This targets actual localized/invisible frames, opposite residual 676bef02 Mixed(13), not old solved same-sign. Same original full retained output B (no site-cap assumption on T/F), numerical row caps sqrt(q)P, sharp row assignments. It gives actual localized class payment WITHOUT stable observer lower or bare M moment, including multiple true ultrasoft distinct heights. The exceptional ultra height can be arbitrarily ill-observed and small.
+
+Fix b_cut with q/b_cut≤P_N. On a bare+history event choose one distinguished actual distinct positive height c_*<b_cut incl all ties (or none). Define selected other positive low heights J={0<c<b_cut,c≠c_*}. Suppose actual RAW retained pairing sum
+                 L_J = sqrt(q) Σ_{c∈J} ||X_c B^T|| ≤ ε_N             (1)
+pointwise rapidly on this event, with matched Weyl blocks for BOTH signs (max/sum conventions fixed), no division by p0 or Λ. X is actual positive centered inverse, B literal full retained rows including compulsory H; h quotient not used. Numerical f,w actual B/F/T caps yield
+ Σ_{c∈J}||C_c(f)|| + Σ_{d∈J}||C_d(w)|| ≤P_N ε_N,
+where C_c(l) actual one-form pairing of external row lE_c into opposite retained output as in Mixed(5). The raw smallness includes the native inverse factor, not merely small normalized response or tiny visible norm.
+
+Use exact Mixed(13) O sum over d>0,c≠d. For any term with c∈J (positive), d≠c, direct external pairing absent; exterior expansion removing fE_c gives equality/upper ||Z_cd||≤||C_c(f)|| ||W_s(wE_d)||. Sum over such c and all d: ≤P_N ε_N Σ_d||W_s(wE_d)||, whose original bracket polynomial by Signed(3)/Probe and measured row cap. For d∈J and arbitrary c≠d incl zero, remove wE_d and bound similarly ≤P_N ε_N Σ_c||W_s(fE_c)||, whose bracket rapid or at worst polynomial. This pays all such O contributions with no Λ inverse and all actual ranks. Terms with either height≥b_cut already paid by Mixed(1) high bound. Thus all positive-positive off-diagonal terms paid: only remaining low height c_* cannot pair with another distinct positive low except J.
+
+If defect plus chirality has NO physical kernel, c=0 absent and full opposite follows directly Mixed(13) stars. If opposite minus chirality has no physical kernel instead, d=0 rows identically zero; the only leftover O term c=0,d=c_* is bounded by row star ||Z_{0,*}|| plus sum other d>0 already paid (high or J), hence rapid. Therefore on ANY actual event with at least one chirality kernel-free and condition (1), full opposite sharp two-row correction is rapid. If both chiral compulsory kernels exist, zero/one distinguished positive height residual can remain, as existing Mixed kernel counterexample; need actual extra kernel span, or include ALL positive low in J (no distinguished) which pays O directly. Do not discard Z00 by assumption.
+
+Actual localized supplier for (1): literal B maximum site block ≤sqrt(q)P_N a² on fixed physical retained level (from original path occupancy and fitted scalar). For any actual positive height subspace E_c, if a site set S_c (may depend on bare field) has physical volume v_c=a⁴|S_c| and ||(1−1_Sc)E_c||≤δ_c, then for unit vectors u∈E_c,
+ ||B u||/sqrt(q)≤P_N (a² sqrt(|S_c|)+δ_c)=P_N(sqrt(v_c)+δ_c).
+Use Cauchy on site sum over S_c and B global cap on tail; actual finite retained root count absorbed fixed. No assumption spatially connected, no site union probability, arbitrary multiplicity and actual AP. By exact D normality/paired height transfer,
+ sqrt(q)||X_c B^T||≤P_N (q/c)(sqrt(v_{c,opp})+δ_{c,opp})
+for the appropriate opposite chiral low subspace, both signs if both localized. Thus if all but one low height have localization volume/tail satisfying
+ Σ_{c∈J} (q/c)(sqrt(v_{c,+})+sqrt(v_{c,-})+δ_{c,+}+δ_{c,-}) rapid,
+condition (1) holds. Example: fixed finite # J with each chiral v_c≤a^α, δ≤a^{α/2}, and height c≥q a^{α/2−η}, fixed 0<η<α/2, gives rapid a^η despite genuinely ultra-soft c versus q/poly. ONE distinguished height can be arbitrarily smaller, even delocalized or jointly missed. No need compare actual F/T site cap since pairing into retained B unique.
+
+This closes a true localized opposite class in actual physical measure via deterministic source support, not requiring probability of the class or high predictor. Remaining localized ultra heights even smaller than their raw visibility scale, multiple visible ultrasoft, bilateral kernel zero/positive coupling, and actual class coverage unknown. No score.
