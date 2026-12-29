@@ -1,0 +1,3 @@
+'XuGap.nativeCanonicalSlotTensor_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeCanonicalTensorRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeCovariantCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
