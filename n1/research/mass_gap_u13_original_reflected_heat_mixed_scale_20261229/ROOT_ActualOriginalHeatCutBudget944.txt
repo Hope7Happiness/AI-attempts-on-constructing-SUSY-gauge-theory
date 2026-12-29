@@ -1,0 +1,5 @@
+'XuGap.nativeHeatCutRealizeDecay944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeHeatCutUndo944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeHeatHighAbsorb944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeHeatCutGrowth944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeHeatCutRealize944' depends on axioms: [propext, Classical.choice, Quot.sound]

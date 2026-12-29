@@ -80,12 +80,15 @@ positive physical window for all sufficiently large $b$.
 
 ## 2. A gauge-invariant separated example
 
-In A take the coarse sites $0$ and $3e_1$ and contract the two
+In A take the coarse sites $0$ and $5e_1$ and contract the two
 adjoint indices in the block entry of (1) with the adjoint
-matrix $T$ of the three original ordered coarse links from
-the later site back to the earlier one. The smearing cells
-are disjoint with a positive physical separation for fixed
-coarse spacing. The color contraction of the matrix of
+matrix $T$ of the five original ordered coarse links from
+the later site back to the earlier one. The measured
+smearing cells $[0,b-1]^4$ are disjoint. So are the supports
+of the two smooth rows, since each four-box displacement has
+$|z_i|\le2b-2$ and $5b-2(2b-2)=b+4$. At coarse distance three
+the smooth supports would overlap. Both separations are positive
+in physical units for fixed coarse spacing. The color contraction of the matrix of
 two fields is $\sum_{a,d} T_{ad} K_{ad}$ at each spin entry.
 Both matrices transform at the same two endpoints, so this
 is gauge invariant. This observable retains the specified
@@ -94,9 +97,9 @@ bound on a pair of independently gauge-singlet local
 point fields.
 
 On the displayed fields $T$ rotates the charged plane by
-$\vartheta=3(2a+b\tau_1)$. All three steps avoid the seam.
+$\vartheta=5(2a+b\tau_1)$. All five steps avoid the seam.
 Its entrywise pairing with $J$ is $2\sin\vartheta$.
-Since $a=\pi/4$, $\sin\vartheta\to-1$. Hence the resulting
+Since $a=\pi/4$, $\sin\vartheta\to1$. Hence the resulting
 matrix of the measured sharp pair is
 $$
  \frac{4b^3}{B^4}|\lambda_Q|^2\sin\vartheta\,
