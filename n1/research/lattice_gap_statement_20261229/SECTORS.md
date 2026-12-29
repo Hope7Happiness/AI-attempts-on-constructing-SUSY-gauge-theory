@@ -152,6 +152,7 @@ Fix `T`, `D`, `S` as in the statement. Let `N = S.weight`, `delta = S.delta`. Fi
     A_j v = phi_V(f_j) phi_W(g_j) v - c(x,y)VW v - phi_{D(x,y)VW}(e_j) v,     r_j(a) = <Y_a, A_j X_a> .
 
 `f_j, g_j, e_j` have compact supports (`ShrinksTo`), so `r_j` is a finite sum of functions in `average`: measurable and integrable.
+Here `r_j` stands for this sum of `vev_a` of words, which is defined for every `a`. It is `<Y_a, A_j X_a>` in every good sector.
 
 1. *Averaged bound on each set.* For measurable `E` by Lemma 2
 
@@ -162,8 +163,8 @@ Fix `T`, `D`, `S` as in the statement. Let `N = S.weight`, `delta = S.delta`. Fi
        limsup_j |int_E r_j dmu| <= B |x-y|^delta (int_E |Y_a|_N^2 dmu)^{1/2} (int_E |X_a|_N^2 dmu)^{1/2} .          (4)
 
 2. *Pointwise limit.* By Lemma 4, in each good sector `r_j(a)` converges to a number `r(a)`.
-3. *No domination is needed.* By Egorov, for each `i` there is a set `L_i` with `mu(L_i) > 1 - 1/i` on which the convergence is uniform. For `E` in
-   `L_i` the integrals in (4) converge to `int_E r dmu`.
+3. *No domination is needed.* By Egorov, for each `i` there is a set `L_i` with `mu(L_i) > 1 - 1/(i+1)` on which the convergence is uniform. So on `L_i`
+   `|r| <= |r_J| + 1` for some `J`, and `r` is integrable there. For `E` in `L_i` the integrals in (4) converge to `int_E r dmu`.
 4. *From sets to points.* So for `E` in `L_i`, real `t` and rational `z > 0`
 
        int_E Re(e^{it} r) dmu <= (1/2) B |x-y|^delta int_E ( z |Y_a|_N^2 + z^{-1} |X_a|_N^2 ) dmu .
@@ -183,7 +184,9 @@ Fix a sector `a` outside the null set. For smooth `v`, `w` of the sector let `r[
 exists and does not depend on the sequences.
 
 1. *All vectors.* Fix `(x,y)` in the countable set. The forms `(w,v) -> <w,A_j v>` are continuous in the energy norms by `field_bound`, and they
-   converge at each pair. By Banach-Steinhaus on the Frechet space of smooth vectors, `|r[x,y](w,v)| <= c |w|_M |v|_M` for some `M`, `c`. They may
+   converge at each pair. For fixed `w` they are linear in `v`, and by Banach-Steinhaus on the Frechet space of smooth vectors the limit is
+   continuous in `v`; the same holds in `w` for fixed `v`. A form on a Frechet space that is continuous in each variable is jointly continuous (Baire).
+   So `|r[x,y](w,v)| <= c |w|_M |v|_M` for some `M`, `c`. They may
    depend on everything; only continuity is used. By Lemma 3 approximate `w`, `v` by `Y_a`, `X_a` with `X`, `Y` in `A0`, in the norm of order
    `max(M,N)`. So (5) holds for all smooth `w`, `v`, with `B` and `N` unchanged.
 2. *All points.* Fix `w`, `v`. On `Z_q` the function `r[x,y](w,v)` is `k(x,y) - c(x,y)VW <w,v> - F(D(x,y)VW)`, where `F(U) = lim <w,phi_U(e_j)v>`
@@ -253,7 +256,8 @@ Proof. Let `F` be the difference of two such functions, and `eta = (0,e0,2e0,..)
 
 * `k >= 2`: fix `x`. `g(z) = F_h(x + z eta)` is holomorphic for `Im z > 0`, and `g(s+i eps) -> 0` for each real `s`. The sets
   `{s : |g(s+i eps)| <= n for 0 < eps <= 1}` are closed and cover the line. By Baire one of them contains an interval `I`. So `g` is bounded on
-  `I x (0,1]` with boundary value 0. Extended by 0 it is holomorphic across `I`, so `g = 0`. Hence `F_h = 0` at all points `x + i eps eta`. A holomorphic
+  `I x (0,1]` with boundary value 0 at each point. Average in `s` with a smooth bump: the averages extend by 0 continuously to the interval, so by Schwarz
+  reflection they are holomorphic across it and vanish. So `g = 0`. (Lean: `moll_zero` in `Checks/Radial.lean`, `continues_unique` in `Checks/Tube.lean`.) Hence `F_h = 0` at all points `x + i eps eta`. A holomorphic
   function on a connected tube that vanishes for all real parts at one imaginary part is zero.
 * `k = 1`: `eta = 0`, and `F_h = 0` on the real points. The conclusion is the same. `k = 0`: one point.
 

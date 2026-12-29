@@ -74,7 +74,10 @@ both have the same short-distance expansion.
 
 **The two boxes have different masses.** The torus P is always exactly massless, because the zero modes exist only there. The
 large box A has the mass of the trajectory, which may be a residual mass that vanishes in the limit. `PeriodicFunctional` contains the comparison of the two.
-**The bilinear needs a subtraction.** Its mean value is `±3a⁻³` per site for every gauge field at mass zero (`Magnetic.plus_contact`), and it
+The two also need different counterterms. At mass `m` the product of the plus and the minus bilinear at one point needs the counterterm
+`m a⁻³` times a bilinear. At mass zero it does not, and `m a⁻³` may diverge although `m/a → 0`. So P uses the renormalization `R0` of A at mass zero.
+In a massless trajectory `R0` is that of A.
+**The bilinear needs a subtraction.** Its mean value is `3a⁻³` per site for every gauge field at mass zero (`Magnetic.plus_contact`), and it
 diverges. The nodes subtract the mean value in A, also inside P.
 
 | Node | Upstream | Says |

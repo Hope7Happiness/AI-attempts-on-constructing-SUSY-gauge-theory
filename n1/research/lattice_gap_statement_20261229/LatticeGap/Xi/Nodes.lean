@@ -20,9 +20,12 @@ All sources have gluino mass zero.
 
 **Two masses.** A has the gluino mass `m` of the trajectory, which may be a residual mass that tends to
 zero. P is always exactly massless: the zero modes that make its pair positive exist only at mass zero.
-Where a number of A is used inside P, it is the number of A at mass zero. That the limits of A at mass
-`m` are those at mass zero is part of `PeriodicFunctional`. If the trajectory is massless there is
-nothing to compare.
+Where a number of A is used inside P, it is the number of A at mass zero. This holds for the
+renormalization too: a composite field can need a counterterm `m a⁻³ M` with an operator `M` of lower
+dimension. Such a term cancels in A at mass `m` and diverges in P. So P uses a second renormalization
+`Auxiliary.R0`, the one of A at mass zero. That the limits of A at mass `m` are those at mass zero is
+part of `PeriodicFunctional`. If the trajectory is massless, `R0` is the renormalization of A and there
+is nothing to compare.
 
 One trajectory serves this part and the vacuum energy. [OA Gap application §1 (1), (2)] fixes, in this
 order: the profiles and support reserves, `L` and the letter weight, the reference `x` (large), `n₀`
@@ -203,7 +206,7 @@ def TwoPointIsXi : Prop :=
 /-- The bare plus bilinear `½ λᵀ C P₊ λ` in the integration variable `λ`. The notes write it in the
 centered letter `X`, from which the contact `½ ηᵀ C⁻¹ η` is removed [OA Occupied words (1), (2)]. The
 difference is a number: `P₊ D₀⁻¹ P₊ = P₊` for every gauge field at mass zero (`plus_contact`), which is
-`± 3 a⁻³` per site. It diverges, so `plusA` and `Auxiliary.plus` subtract the mean value in A.
+`3 a⁻³` per site. It diverges, so `plusA` and `Auxiliary.plus` subtract the mean value in A.
 [MG Twisted pair §1; OA Running witness (1)] -/
 def plusRaw : Raw :=
   (1 / 2 : ℂ) • ∑ α, ∑ β, ∑ a : Fin 3,
@@ -223,6 +226,9 @@ structure Auxiliary (P : Programme) where
   [MG Twisted pair (2)] -/
   Z : ℕ → ℕ → ℝ
   Z_pos : ∀ i N, 0 < Z i N
+  /-- The renormalization of the fields of A at gluino mass zero. P uses it. -/
+  R0 : Renormalization P.tr
+  R0_massless : P.tr.Massless → R0 = P.R
   /-- The two profiles. -/
   f : Test
   g : Test
@@ -260,13 +266,13 @@ def pos (N : ℕ) (y : XuGap.ActualFiniteSU2OverlapU01.Site (2 * X.size N)) : E4
   (WithLp.equiv 2 (Fin 4 → ℝ)).symm fun μ =>
     P.tr.a N * ((XuGap.ActualFiniteSU2OverlapU01.coord y (μ - 1)).val - (X.size N : ℝ))
 
-/-- The renormalized field on P. The renormalization is that of A on the lattice `(i, N)`, and the
-number that is subtracted is the mean value **in A** at mass zero. [MG Periodic functional §1] -/
+/-- The renormalized field on P. The renormalization is that of A at mass zero on the lattice
+`(i, N)`, and the number that is subtracted is the mean value **in A** at mass zero. [MG Periodic functional §1] -/
 def field (i N : ℕ) (V : Label) (f : Test)
     (U : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)) : Obs (X.size N) :=
-  (∑ y, (P.tr.a N ^ 4 : ℂ) • (P.R.ren i N V).sum fun γ Q =>
+  (∑ y, (P.tr.a N ^ 4 : ℂ) • (X.R0.ren i N V).sum fun γ Q =>
       profile γ f (X.pos N y) • Magnetic.polyAt (P.tr.a N) U y Q) -
-    algebraMap ℂ _ (LatticeGap.expect (P.tr.β i N) 0 (P.R.smear i N V f))
+    algebraMap ℂ _ (LatticeGap.expect (P.tr.β i N) 0 (X.R0.smear i N V f))
 
 def corr (i N : ℕ) (l : Word Label) : ℂ :=
   Magnetic.expect (P.tr.β i N) 0 fun U => (l.map fun p => X.field i N p.1 p.2 U).prod
@@ -349,7 +355,7 @@ def PairSaturation (X : Auxiliary P) : Prop :=
 /-- **U16.** Along a further subsequence the words of A and of P converge. The limit of P obeys the local
 rules on its torus, is a function of the labels of A and has the expansion of A. A label that is
 the plus bilinear in A is this bilinear in P. If A has a residual mass, this includes that its limits
-are those at mass zero (upstream #1628).
+are those at mass zero with the renormalization `X.R0` (upstream #1628).
 [MG Periodic functional §1, (7), (8), (9); OA Gap application §1, "Fixed-period extraction"] -/
 def PeriodicFunctional (X : Auxiliary P) : Prop :=
   ∀ s : Selection P.R, EnergyZero (P.limit s).T →
