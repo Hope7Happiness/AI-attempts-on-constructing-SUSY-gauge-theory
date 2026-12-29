@@ -4,11 +4,11 @@
   "diagnostic_only": true,
   "systems": {
     "H1": {
-      "graded": 86.25,
-      "graded_exact": "345/4",
-      "closed_atomic_weight": 56,
+      "graded": 87.75,
+      "graded_exact": "351/4",
+      "closed_atomic_weight": 62,
       "atoms": 19,
-      "complete_atoms": 11,
+      "complete_atoms": 12,
       "terminal_complete": false,
       "rows": {
         "A1": {
@@ -517,9 +517,9 @@
             "H1.B1",
             "H1.B2"
           ],
-          "grade": "3/4",
-          "basis": "Rooted gradient, curl and tensor motion components are checked; integrated common source assembly remains.",
-          "remaining": "Bind the original gradient/circle/null-source data to the actual common field.",
+          "grade": "1",
+          "basis": "Original same-chart physical gradient and circle constructed by actual B2 CommonCollision, two oriented WilsonAlong logN columns and rays via A.laboratory, lab.inputs and g.physical. PhysicalCircles.both produces primary/reflected transfer with exact conj(v) i nonzero from named A3, and native C.right/left_band gives both original curl shell estimates (7/2,1/2) at same J/interior/vacuum/physical C. No independent gradient, circle, or null-shell premise. Exact final source NativeOriginalB7RootElimination948, three independent root trust-zero standard reports; two distinct internal frozen B3 full criterion ACCEPTs. Original B1/B2 and transitive A1/A2/A3 are named conditional upstream only, their open status remains; no unconditional H1 or U1 inferred. Actual main #1466 evidence verified.",
+          "remaining": "",
           "evidence": [
             {
               "path": "n1/research/mass_gap_formal_20261227/XuGap/RootedGradient.lean",
@@ -535,6 +535,41 @@
               "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
               "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
               "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/NativeOriginalB7RootElimination948.lean",
+              "commit": "15e82602674a9df105f09a1bba4c2adef47c3c81",
+              "blob_sha": "b9282d721f9f493145365fccc9e1aa94f0cb96f5"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/ROOT_NativeOriginalB7RootElimination948.txt",
+              "commit": "15e82602674a9df105f09a1bba4c2adef47c3c81",
+              "blob_sha": "d4ef216985f626ef648134070b4b6382cf1d48db"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/H1-B3-frozen-completion-independent-851-ACCEPT-dec30.md",
+              "commit": "15e82602674a9df105f09a1bba4c2adef47c3c81",
+              "blob_sha": "6821ebd42b6479e756ea665122b3e9b8692ded68"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/H1-944-B1-signed-primary-and-B3-root-elimination-independent-receipts-dec30.md",
+              "commit": "15e82602674a9df105f09a1bba4c2adef47c3c81",
+              "blob_sha": "9ae47c8f52792dc44d2d42ccb5f3bd7e07c838bd"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/H1-B3-independent-frozen-criterion-complete-review-dec29.md",
+              "commit": "15e82602674a9df105f09a1bba4c2adef47c3c81",
+              "blob_sha": "913842f4239eb446f42cb9adde41fa47e5161d4b"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/H1-B7-948-frozen-B3-physical-root-elimination-source-dec30.md",
+              "commit": "15e82602674a9df105f09a1bba4c2adef47c3c81",
+              "blob_sha": "56dad079f3ef3d3d219aef004da834584e9138f0"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/SOURCES.sha256",
+              "commit": "15e82602674a9df105f09a1bba4c2adef47c3c81",
+              "blob_sha": "d6296904c93717a163d8e1184d9d303282853375"
             }
           ],
           "open_dependencies": [
@@ -690,9 +725,7 @@
               "blob_sha": "9f58fa01b0cd7a24887ff6b1b9537850636c77f4"
             }
           ],
-          "open_dependencies": [
-            "H1.B3"
-          ]
+          "open_dependencies": []
         },
         "C2": {
           "id": "C2",
@@ -1416,9 +1449,7 @@
               "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
             }
           ],
-          "open_dependencies": [
-            "H1.B3"
-          ]
+          "open_dependencies": []
         },
         "E2": {
           "id": "E2",
@@ -1548,7 +1579,6 @@
           "open_dependencies": [
             "H1.B1",
             "H1.B2",
-            "H1.B3",
             "H1.C2",
             "H1.E1",
             "H1.E2",

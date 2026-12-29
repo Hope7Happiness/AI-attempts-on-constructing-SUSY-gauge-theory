@@ -1,0 +1,6 @@
+Try this: ring_nf
+Try this: ring_nf
+'XuGap.NativeSchwartz.shapeSpinParts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.physicalFamilyRotationTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativePhysicalRead_spin_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativePhysicalRead_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]

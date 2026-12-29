@@ -1,0 +1,1 @@
+'XuGap.originalShared_angularWordEnergyFromTests' depends on axioms: [propext, Classical.choice, Quot.sound]

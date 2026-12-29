@@ -1,0 +1,3 @@
+'XuGap.nativeGroupedCoefficientTable_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeGroupedCoefficientTable_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeGroupedCoefficientTable_action' depends on axioms: [propext, Classical.choice, Quot.sound]

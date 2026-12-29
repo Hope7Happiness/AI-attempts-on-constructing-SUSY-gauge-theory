@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.actualWeightedBuffer_raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualRaiseWitness_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualRaiseWitness_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualFiniteCommonEnergyOrder' depends on axioms: [propext, Classical.choice, Quot.sound]

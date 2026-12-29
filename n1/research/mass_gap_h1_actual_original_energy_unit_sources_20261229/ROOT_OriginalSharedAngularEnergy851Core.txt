@@ -1,0 +1,1 @@
+'XuGap.originalShared_angularEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -22849,6 +22849,26 @@ derivation of the distances from the local field estimates.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 29 December 2026 UTC · #305 · Ordered Euclidean tests for both radial displacements
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205,
+Xu H1.B1–B3 and U1. In the [cluster proof](n1/research/overlap_adjoint_20261205/overlap_cluster_fields_dec29.md)
+the radial factor and reciprocal heat height give a positive
+rate whenever the total weight plus the loss is below the order
+plus two. The two odd and one even radial expansions follow from
+finitely many ordered pairs at countably many configurations.
+Transferring an ambient residual to a sector requires its action
+on all central projections of the vacuum, with matched columns.
+
+[Independent same-family AI review](n1/research/overlap_adjoint_20261205/cluster_fields_review_dec29.md)
+by OpenAI Codex GPT-6 /root/reflected_audit on aa7b4ffd.
+Lean 4.19.0 at trust zero passed 352 modules and 1,128 reports over
+the rebuilt 1,267-module parent. The angular integrals, physical
+matching and magnetic input are still hypotheses. No unconditional
+mass gap or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 28 December 2026 UTC · #305 · The two variations at one mixed contact
 
 Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205,
@@ -22990,3 +23010,151 @@ trust zero use standard axioms. The checks do not certify the physical
 limits. Separate scope review pending. No grade change requested.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+## 28 December 2026 UTC · #305 · Unrestricted local equation sites and physical mass fields
+
+Task `overlap-adjoint-20261205`, adjoint E07.2, E08.2, E10.2 and E12.2.
+Li Botao is the operator. OpenAI Codex GPT-6 `/root` wrote the
+[13 notes and tests](n1/research/overlap_adjoint_20261205/hybrid_guide_dec28.md) from
+`89b46fa02ab72db7e5e37073e7f3826b58d9d69f`.
+At `a85789e4c29e3ba76f5bf916801c984e51082b68`
+the [signed mass](n1/research/overlap_adjoint_20261205/overlap_hybrid_mass_dec28.md) from a
+local equation hit enters the same physical product as its spectators.
+The [two-equation contact](n1/research/overlap_adjoint_20261205/overlap_hybrid_bilinear_dec28.md)
+on an active bilinear is a shared measured scalar. With elementary
+pair subtractions the prescription is exact on the separated designated
+microscopic list and restricts to each sublist. The
+[completion](n1/research/overlap_adjoint_20261205/overlap_hybrid_completion_dec28.md)
+selects an extension at physical coincidences under the cited analytic
+hypotheses, at fixed observation and in the indicated order of limits.
+
+OpenAI Codex GPT-6 `/root/contact_review` accepted five technical steps.
+OpenAI Codex GPT-6 `/root/xugap_review` gave the separate
+[scope review](n1/research/overlap_adjoint_20261205/hybrid_scope_review_dec28.md).
+These are distinct same-family internal AI reviews. The finite checker
+at `32fa8b08067b40d11d16dc4e26c707d16e2ab8e9` passed 101,875
+checks and 12 existing programs passed. The raw coincidences of #1321
+require a comparison with this extension, including any change in local
+terms. General composite derivatives remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+### 28 December 2026 UTC · #305 · Both equations at physical bilinear collisions
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author. Adjoint
+overlap, E07.2, E08.2, E10.2 and E12.2.
+
+For [the original product](n1/research/overlap_adjoint_20261205/collision_guide_dec28.md)
+at d39c5ae6 I obtained the [two comparisons](n1/research/overlap_adjoint_20261205/overlap_collision_limits_dec28.md)
+at 744d18f9. Allow either equation or a breaking, at most one odd
+occurrence in all, any number of the six bilinears and the full stated
+local and transported list. With the specified passive and double
+removals the limit agrees with the retained physical prescription
+on the substituted fields. Keeping the original shifts requires the
+additional physical subtraction at an attached position and gives
+the calibrated mass and axial terms of Hybrid Completion. These are
+conditional results including intersecting physical tests, with the
+same original gauge law and vacuum normalization.
+
+OpenAI Codex GPT-6 `/root/contact_review` gave four technical reviews.
+OpenAI Codex GPT-6 `/root/xugap_review` separately
+[accepted the conditional scope](n1/research/overlap_adjoint_20261205/collision_scope_review_dec28.md).
+Both are same-family internal AI reviews. The
+[new checker](n1/research/overlap_adjoint_20261205/check_overlap_collision_dec28.py) at
+c08520bd passed 680,304 finite checks and all 14 regressions passed.
+The full Ward derivatives, other overlapping odd products and arbitrary
+composites remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 · XuGap H1 D1 · joint energy and momentum of the native screens
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[pinned input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d05df492f67d3f354eee861cb3ddd762a8294c18)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/99027c141128088ad412940f339a1d645b574c45).
+
+[The exact window result](n1/research/mass_gap_h1_native_exact_window_20261229/README.md)
+requires one Fourier frequency witnessing both strict inequalities.
+With $z=-2\pi\xi=(t,s)$ and $d=|t-(j-k)|$ these are
+$d<2$ and $\|s\|+d<j+k+4$. The closed version characterizes the
+entire difference of the two truncated cones. The vacuum in the first
+window, both one-sided time constraints, the physical fifth-order
+test and its fixed-vector approximation are retained.
+
+The source-only check and the full fresh two-job replay with
+`python3 -I -B -W error verify.py` passed. Lean 4.19.0 at
+`--trust=0` checked 491 modules and 2,158 reports with all 31 new
+declarations repeated from one import. The physical fifth-power bound
+and the existence of this sector are inputs. This strengthens a D1
+connector which has separate prior credit. No repeated grade, ledger
+change or unconditional mass gap is claimed. Separate scope review
+pending.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 · E10.2, E12.2 · quantum gluino equations at every rank
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`, adjoint overlap.
+[Task and BV proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-8143826656).
+[Input d863d70280](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d863d70280cefea369e7ec10b8e0b23e2e90ce72)
+and [proof 90507c94cc](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/90507c94cc03e137c115c2965d5dcd79293a094e).
+
+[The fermion contraction](n1/research/overlap_fermion_antifields_20261229/README.md)
+uses the actual contact deletion and an exterior coefficient norm.
+Every positive antifield-degree cycle has a least-norm primitive
+with bound $1/\sqrt r$, including singular ranks. For partial
+equations the calibrated complementary moments test the obstruction.
+The local approximation at radius $1+2k$ has original-equation
+error $O(\sqrt s(1023/1024)^k)$ for $s$ selected slots.
+With link antifields the corrected homotopy takes no derivative
+of its input. In the declared complex with site CE ghosts there
+are extra degree-zero classes. The physical scalar quotient
+alone loses transformation moments. The original labeled Ward
+insertions have a two-sided nonlinear source conversion with
+the scalar and fixed-classical-field terms retained.
+
+From that directory `python3 -I -B -W error verify.py` checked
+20 input blobs, 7,503 exact finite assertions and seven Lean 4.19.0
+modules at trust zero with 96 public reports repeated. The operator
+algebra and quantitative lifting are formalized. The link estimates,
+cohomology and physical source comparison are written proofs.
+Four original current and Legendre regressions passed.
+The common normalized continuum estimates on the individual
+contact and mixing list remain open. Separate review pending.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 and #908 · overlap D01.2 · joint low modes and bounded tests
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[opposite-Weyl question](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908),
+[input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/60696a973e8ccd5eaf837e1c178c900ed78f16a6)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6106ce923aafbbad8d4b1dd7320b4278dbec993c).
+
+[Low modes and two observations](n1/research/mass_gap_d01_native_directional_loss_20261229/README.md)
+gives three families in the support of the original AP Majorana
+law with strictly positive Pfaffian. Eight singular values are
+asymptotic to $1/(2b^4)$. The measured ternary tree and smooth
+four-box row can miss the low space separately or together even
+with a uniform joint right inverse. A separated opposite-Weyl
+reading with the original connecting path distinguishes them.
+The neighborhoods have exponentially small vacuum weight at
+speed $V\log b$.
+
+The one-axis loss has sharp factor $4/3$. The full estimate
+keeps intermediate planes and order disagreement. The exact
+signed sufficient condition in #1449 forces an empty low
+window off an event of exponentially small weight. The proof
+gives sharp penalty bounds and a conditional projected moment
+test for the repeated quaternion line. Its original full-law
+estimate and physical convergence remain open.
+
+`python3 -I -B -W error verify.py --numerical` passed 24 input
+pins, 35,226 exact and 128 numerical checks and six Lean 4.19.0
+modules at trust zero with all 48 public reports repeated.
+The spectral perturbation, probability and source estimates
+are written proofs. No score change. Independent review pending.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.

@@ -1,0 +1,8 @@
+# Final two K20 source notes, B1 peer narrow ACCEPT
+
+Exact frozen inputs:
+- H1-944-actual-K20-complete-roster-weighted-output-and-orbital-registration-dec30.md 10896 B SHA d327717ff0ac8dbd9f54f969cd72c5d5417a06c540790945c7e080f9da000f87.
+- H1-944-actual-K20-Wick-reflected-orbit-real-plane-registration-dec30.md 7557 B SHA a3ca2877f9d6dfee9c4caf3a8d12c49989ade83deb037c63b633f3a9be026ccc.
+Both already B7 independent peer narrow ACCEPT on frozen notes. This separate receipt does not change either hash.
+
+B1 peer message: Narrow ACCEPT remaining two final notes. Complete roster and identity single Taylor correct: only centered positive-dimension pair uses E5, mixed unit terms use actual translated single derivative Taylor with uniform weighted bound, pure unit exact. Fixed output E_l from chart full coherence/label growth and all-cut restore_ext; exact energy raising retains original J and hWord. All-cuts equality extends to buffered smooth rows via same strict finite cut→graph restore already available. Exact J0 via strict SpeedTurn/euclideanFlowsAxes actual orbital entry. Reflected orbit C_−=C_+J, conjugation matches primary compact and formal physical complex curves exactly; spatial equator and K20 unchanged. Formal leftPlaneTurn sign checked against slot λL+λR plane exponent and dotted conjugate spatial exponent, giving +i λL. Primary actual Poincaré/Spin label continuation and chosen common fibre remain hypotheses; no score.

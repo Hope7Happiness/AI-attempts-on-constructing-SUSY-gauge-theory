@@ -1,0 +1,1 @@
+'XuGap.originalB1AngularFinitePart' depends on axioms: [propext, Classical.choice, Quot.sound]

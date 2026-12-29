@@ -1,0 +1,5 @@
+'XuGap.NativeSchwartz.fullLineObservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.full_line_matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.fullLineRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.full_line_read_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.full_line_hlim' depends on axioms: [propext, Classical.choice, Quot.sound]

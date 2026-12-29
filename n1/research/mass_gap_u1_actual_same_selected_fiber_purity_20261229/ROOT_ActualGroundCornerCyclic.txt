@@ -1,0 +1,3 @@
+'XuGap.actualGroundAtom_field_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundAtom_word_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundCorner_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
