@@ -1,0 +1,3 @@
+'XuGap.actualSectorsSameMeasurePairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSectorsSameRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSectorsReadComm' depends on axioms: [propext, Classical.choice, Quot.sound]

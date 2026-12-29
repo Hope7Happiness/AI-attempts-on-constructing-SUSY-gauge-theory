@@ -1,0 +1,5 @@
+'XuGap.actualGroundSign_xor_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundSign_xor_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundAtom_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundAtom_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundWord_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
