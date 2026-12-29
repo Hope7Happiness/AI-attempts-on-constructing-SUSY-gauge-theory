@@ -101,47 +101,6 @@ theorem plusField_of_leaves {X : Auxiliary P} (r : PlusRenormalized X) (p : PhiI
   refine ⟨c * z, V, mul_ne_zero c0 z0, ?_, h⟩
   rw [mul_smul, ← hz, map_smul, smul_smul, mul_inv_cancel₀ c0, one_smul]
 
-/-! ## Limits -/
-
-/-- Small for all large periods and then all large cutoffs. Unlike `IterLim F 0` it does not ask that `F i N` converges at a fixed
-period. -/
-def Tiny (F : ℕ → ℕ → ℂ) : Prop := ∀ ε : ℝ, 0 < ε → ∀ᶠ i in atTop, ∀ᶠ N in atTop, ‖F i N‖ < ε
-
-theorem iterLim_const (c : ℂ) : IterLim (fun _ _ => c) c :=
-  ⟨fun _ => c, Eventually.of_forall fun _ => tendsto_const_nhds, tendsto_const_nhds⟩
-
-theorem tiny_of_iterLim {F : ℕ → ℕ → ℂ} {c : ℂ} (h : IterLim F c) : Tiny fun i N => F i N - c := by
-  obtain ⟨b, h1, h2⟩ := h
-  intro ε ε0
-  filter_upwards [h1, Metric.tendsto_nhds.1 h2 (ε / 2) (half_pos ε0)] with i a b'
-  filter_upwards [Metric.tendsto_nhds.1 a (ε / 2) (half_pos ε0)] with N a'
-  rw [dist_eq_norm] at a' b'
-  calc ‖F i N - c‖ = ‖(F i N - b i) + (b i - c)‖ := by rw [sub_add_sub_cancel]
-    _ ≤ _ := norm_add_le _ _
-    _ < ε := by linarith
-
-theorem Tiny.add {F G : ℕ → ℕ → ℂ} (h : Tiny F) (h' : Tiny G) : Tiny fun i N => F i N + G i N := by
-  intro ε ε0
-  filter_upwards [h _ (half_pos ε0), h' _ (half_pos ε0)] with i a b
-  filter_upwards [a, b] with N a b
-  exact (norm_add_le _ _).trans_lt (by linarith)
-
-theorem Tiny.sub {F : ℕ → ℕ → ℂ} (h : Tiny F) {q e : ℕ → ℕ} (hq : StrictMono q) (he : StrictMono e) :
-    Tiny fun i N => F (q i) (e N) := fun ε ε0 =>
-  (hq.tendsto_atTop.eventually (h ε ε0)).mono fun _ hi => he.tendsto_atTop.eventually hi
-
-/-- If a small function converges, its limit is zero. -/
-theorem iterLim_of_tiny {F : ℕ → ℕ → ℂ} (h : Tiny F) {c : ℂ} (hc : IterLim F c) : IterLim F 0 := by
-  have : c = 0 := by
-    by_contra n
-    have e := (h (‖c‖ / 2) (by positivity)).and (tiny_of_iterLim hc (‖c‖ / 2) (by positivity))
-    obtain ⟨i, a, b⟩ := e.exists
-    obtain ⟨N, a, b⟩ := (a.and b).exists
-    have := norm_sub_le (F i N) (F i N - c)
-    rw [sub_sub_cancel] at this
-    linarith
-  exact this ▸ hc
-
 /-! ## `PeriodicFunctional`: A at mass zero -/
 
 /-- The renormalized field of A at mass zero, with the renormalization `X.R0`. -/
@@ -188,8 +147,9 @@ theorem massZero_of_massless {X : Auxiliary P} (h : P.tr.Massless) : MassZero X 
 
 /-! ## The leaves about P -/
 
-/-- All separated words of P, and all separated pairs of the plus bilinear times `Z`, converge along `q`, `e`. -/
+/-- All separated words of A and of P, and all separated pairs of the plus bilinear times `Z`, converge along `q`, `e`. -/
 structure Converges (X : Auxiliary P) (s : Selection P.R) (q e : ℕ → ℕ) : Prop where
+  wordsA : ∀ l : Word Label, SepA (tests l) → ∃ c, IterLim (fun i N => corrA P.R (s.p (q i)) (s.c (e N)) l) c
   words : ∀ l : Word Label, SepP X.d (tests l) → ∃ c, IterLim (fun i N => X.corr (s.p (q i)) (s.c (e N)) l) c
   pair : ∀ f g : Test, SepP X.d [f, g] → ∃ c, IterLim (fun i N => X.pair (s.p (q i)) (s.c (e N)) f g) c
 
@@ -218,7 +178,8 @@ def PeriodicBound (X : Auxiliary P) : Prop :=
     ∃ (C : ℝ) (t : Finset (ℕ × ℕ)), ∀ᶠ i in atTop, ∀ f : Fin k → Test, (∀ j, tsupport (f j) ⊆ K j) → ∀ᶠ N in atTop,
       ‖X.corr i N (List.ofFn fun j => (V j, f j))‖ ≤ C * ∏ j, t.sup (schwartzSeminormFamily ℂ E4 ℂ) (f j)
 
-/-- **Leaf.** Along a further choice of cutoffs and periods all separated words of P converge, and so do the pairs of the plus bilinear.
+/-- **Leaf.** Along a further choice of cutoffs and periods all separated words of A and of P converge, and so do the pairs of the plus
+bilinear.
 Source: MG Periodic functional §1, assertion 1, and §3. Owner: upstream, U16. Closest merged: `bounded_complex_tests`, applied in
 `Map/PeriodicExtraction.lean` to countably many words. It should follow from `PeriodicBound` and `PeriodicAlgebra` as
 `selection_of_bounds` does for A, with `Compact.extend` and `Compact.separable`. -/
@@ -274,15 +235,6 @@ theorem _root_.LatticeGap.Xi.IterLim.mul_left {F : ℕ → ℕ → ℂ} {c : ℂ
   obtain ⟨b, h1, h2⟩ := h
   exact ⟨fun i => z * b i, h1.mono fun i h => h.const_mul z, h2.const_mul z⟩
 
-theorem diff {F G : ℕ → ℕ → ℂ} {c c' : ℂ} (h : IterLim F c) (h' : IterLim G c') : IterLim (fun i N => F i N - G i N) (c - c') := by
-  obtain ⟨b, h1, h2⟩ := h
-  obtain ⟨b', h3, h4⟩ := h'
-  exact ⟨fun i => b i - b' i, (h1.and h3).mono fun i h => h.1.sub h.2, h2.sub h4⟩
-
-theorem eq_of_tiny {F G : ℕ → ℕ → ℂ} {c c' : ℂ} (h : IterLim F c) (h' : IterLim G c') (d : Tiny fun i N => F i N - G i N) :
-    c = c' :=
-  sub_eq_zero.1 ((diff h h').unique (iterLim_of_tiny d (diff h h')))
-
 theorem _root_.LatticeGap.Xi.IterLim.congr_ev {F G : ℕ → ℕ → ℂ} {c : ℂ} (h : IterLim F c) (e : ∀ᶠ i in atTop, ∀ᶠ N in atTop, F i N = G i N) :
     IterLim G c := by
   obtain ⟨b, h1, h2⟩ := h
@@ -300,14 +252,17 @@ def omegaOf {T : Theory} (K : Ker T.L) (l : Word T.L) : ℂ :=
   ∫ x : Fin l.length → E4, K l.length x (fun j => (l.get j).1) * ∏ j, (l.get j).2 (x j)
 
 theorem limitA {E : Euclid P} (sw : SeparatedWords P E) (s : Selection P.R)
-    (B : Built s.S (E.G s) (E.o s) (P.limit s)) {q e : ℕ → ℕ} (hq : StrictMono q) (he : StrictMono e) :
+    (B : Built s.S (E.G s) (E.o s) (P.limit s)) {q e : ℕ → ℕ} (hq : StrictMono q) (he : StrictMono e)
+    (cv : ∀ l : Word Label, SepA (tests l) → ∃ c, IterLim (fun i N => corrA P.R (s.p (q i)) (s.c (e N)) l) c) :
     IsLimitA s q e (omegaOf (kernelOf (E.G s) (P.limit s) B.onto)) := by
   intro l hl
   have hw : Sp fun j => (l.get j).2 := (sepA_tests l.get).1 (by rwa [List.ofFn_get])
-  have h := (sw s l.length (fun j => (l.get j).1) (fun j => (l.get j).2) hw).sub hq he
+  have ht := (sw s l.length (fun j => (l.get j).1) (fun j => (l.get j).2) hw).sub hq he
+  obtain ⟨c, h⟩ := cv l hl
   have h1 : ∀ i N, corrA P.R i N l = P.R.corr i N (fun j => (l.get j).1) fun j => (l.get j).2 := fun i N => by
     rw [← corrA_ofFn]; congr 1; exact (List.ofFn_get l).symm
-  simp only [h1]
+  simp only [h1] at h ⊢
+  rw [eq_of_tiny h (iterLim_const _) ht] at h
   convert h using 1
   have key : ∀ (m : Word (P.limit s).T.L) (k : ℕ) (w : Fin k → (P.limit s).T.L × Test), m = List.ofFn w →
       omegaOf (kernelOf (E.G s) (P.limit s) B.onto) m =
@@ -573,7 +528,7 @@ theorem periodicFunctional_of_leaves {X : Auxiliary P} {E : Euclid P} (l : Latti
   obtain ⟨q, e, hq, he, cv⟩ := limits s e0
   obtain ⟨ν, hν⟩ := exists_nu B.onto algebra cv fun l₁ l₂ V f hV hd =>
     iterLim_of_tiny (null s q e e0 hq he cv l₁ l₂ V f hV hd) (cv.words _ hd).choose_spec
-  have hω := limitA words s B hq he
+  have hω := limitA words s B hq he cv.wordsA
   have h0 : IsLimit0 X s q e (omegaOf (kernelOf (E.G s) (P.limit s) B.onto)) := fun l hl => by
     have := ((mass.words s l hl).sub hq he).add (tiny_of_iterLim (hω l hl))
     simpa only [sub_add_sub_cancel] using this
