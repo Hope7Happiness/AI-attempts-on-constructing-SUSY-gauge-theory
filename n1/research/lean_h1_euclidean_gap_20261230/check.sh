@@ -41,7 +41,24 @@ compile "$here" TimeMarginal
 compile "$here" TimePolarization
 compile "$here" TimeClustering
 compile "$here" StrongBoundary
+compile "$here" LineAxis
+compile "$here" ShiftNull
+compile "$here" LineFrequency
+compile "$here" NullEvent
+compile "$here" LineDensity
+compile "$here" LineMarginal
+compile "$here" LineClustering
+compile "$here" UniformParameter
+compile "$here" BoostChain
+compile "$here" UniformOrbit
+compile "$here" BoostEntries
+compile "$here" Drift
+compile "$here" BoostShift
+compile "$here" Fading
+compile "$here" Trajectory
+compile "$here" Directions
+compile "$here" Spacetime
 compile "$here" Inspect
-test "$(grep -c '^THEOREM' "$tmp/Inspect.report")" -eq 67
-test "$(grep -c '^DEFINITION' "$tmp/Inspect.report")" -eq 7
+test "$(grep -c '^THEOREM' "$tmp/Inspect.report")" -eq 102
+test "$(grep -c '^DEFINITION' "$tmp/Inspect.report")" -eq 11
 test "$(grep -c '^TELESCOPE[[:space:]]identical[[:space:]]20[[:space:]]' "$tmp/Inspect.report")" -eq 2
