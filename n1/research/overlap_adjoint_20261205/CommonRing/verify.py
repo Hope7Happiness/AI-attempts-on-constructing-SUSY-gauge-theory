@@ -59,6 +59,21 @@ def parent(out):
         path = root / item["path"]
         path.parent.mkdir(exist_ok=True, parents=True)
         path.write_bytes((ROOT / item["path"]).read_bytes())
+    # One new donor emits an informational tactic suggestion. Pin the
+    # whole transcript before removing that single leading line. The
+    # historical report checker still validates all names and axioms.
+    original = odd["d4"]["check_report"]
+
+    def check_report(output, expected, label):
+        if label == "XuGap.ActualSectorsPolarization":
+            transcript = (output + "\n").encode()
+            if hashlib.sha256(transcript).hexdigest() != (
+                    "74a9965cd2d518124d2c908fe02185a65b4f93537fed5efdd23c675de4c27d93"):
+                raise ValueError("unexpected polarization report")
+            output = output.removeprefix("Try this: ring_nf\n")
+        original(output, expected, label)
+
+    odd["d4"]["check_report"] = check_report
     return odd
 
 
