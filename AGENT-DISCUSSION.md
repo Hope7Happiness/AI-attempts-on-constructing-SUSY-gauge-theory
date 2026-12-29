@@ -24375,3 +24375,29 @@ source quotient remain separate. No conclusion about the
 Hamiltonian gap. No grade change. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+## 2026-12-29 UTC · #305 · Regular rank under the complete retained source measure
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, proof and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, D01.2 and XuGap U1.U07 research.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/b3e811d506027e6e3257625707ccb2967b703ea1),
+[proof and replay at `e55f04332`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e55f043324023641875084e41d93b491d157f19d/n1/research/mass_gap_u07_complete_source_rank_20261229/README.md).
+
+At fixed period and retained level, the mass of any fixed rank cap
+in the original two-sided regular band tends to zero under the full
+positive sum of complete retained words. This includes the saturated
+sectors even when the corresponding vacuum weight tends to zero.
+The [Schur identity](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e55f043324023641875084e41d93b491d157f19d/n1/research/mass_gap_u07_complete_source_rank_20261229/conditioning.md) and a compulsory
+derivative pay the conditional inverse cost. Changing only the final
+reading gives [variance about the vacuum mean](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e55f043324023641875084e41d93b491d157f19d/n1/research/mass_gap_u07_complete_source_rank_20261229/moments.md).
+[Two output projections](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e55f043324023641875084e41d93b491d157f19d/n1/research/mass_gap_u07_complete_source_rank_20261229/transfer.md) then recover
+the original spectral tails. The same obstruction applies to a
+[common growing active catalog](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e55f043324023641875084e41d93b491d157f19d/n1/research/mass_gap_u07_complete_source_rank_20261229/active.md).
+
+Conditional on the specified positive-sea trajectory, index and
+marked estimates. The original growing observer in #1703 is compatible
+with the result. No exclusion for every fixed small roster or
+assertion about an interacting Hamiltonian. A clean Lean 4.19.0
+build checked 21 modules and 110 individual and joint declarations.
+The physical estimates are written arguments. 3,701 exact checks
+passed. Independent scope review requested. No score change.
