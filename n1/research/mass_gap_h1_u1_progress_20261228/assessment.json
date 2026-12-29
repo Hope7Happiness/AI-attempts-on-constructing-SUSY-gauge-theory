@@ -1558,8 +1558,8 @@
       }
     },
     "U1": {
-      "graded": 54.75,
-      "graded_exact": "219/4",
+      "graded": 55.75,
+      "graded_exact": "223/4",
       "closed_atomic_weight": 10,
       "atoms": 19,
       "complete_atoms": 2,
@@ -2378,9 +2378,9 @@
             "U1.U13",
             "U1.U16"
           ],
-          "grade": "1/2",
-          "basis": "The checked implication identifies the unshifted chiral vacuum square with the separated coefficient and proves a strictly positive real lower bound in the same sector using the magnetic comparison, the neutral data and the directional expansion. This reduction preserves the physical normalization and still needs their actual realization.",
-          "remaining": "Supply the normalized multiplet, neutral and magnetic comparison and directional estimates in the selected lattice limit. Identify the same vacuum after cutoff and period limits and prove strict positivity there.",
+          "grade": "3/4",
+          "basis": "Original shared-history Pair(9) vacuum-normalized positive numerator and ordered cutoff/period ratio, exact finite A/P neutral Ward scalar equality over the complex field, central test from common A Ring(4) and Sectors(6),(13) giving v²=ξ almost everywhere on the same Good selected sector, and literal unshifted physical scalar chart point by one compact normalized smear. Same-source integrated NativeGWActualWardSector947 derives realness and equality, not a premise. Nine independent strict root standard-axiom reports on four modules and two frozen independent U17 criterion ACCEPTs; actual source evidence #1433 verified.",
+          "remaining": "Complete the original actual interacting primitive RG and shared positive physical U15/U16 normalization, U13 full Ring/Descent field/charge source realization and U10 simultaneous physical sector/zero-energy/source registration. These actual upstream suppliers and final typed integration, not a further abstract equality assumption, remain required for grade 1. No unconditional physical nonzero ξ or mass-gap theorem.",
           "evidence": [
             {
               "path": "n1/research/overlap_adjoint_20261205/FieldMatch/PairVacuum.lean",
@@ -2421,6 +2421,71 @@
               "path": "n1/research/overlap_adjoint_20261205/spatial_fields_review_dec28.md",
               "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
               "blob_sha": "4c167c49ba16184ea4ccd1a7734959bb35fc2d63"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/NativeGWActualWardSector947.lean",
+              "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+              "blob_sha": "ea2ee773b779edb5d0c460dba275faf60d5fc810"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/NativeWardScalar947.lean",
+              "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+              "blob_sha": "e2c9f0b1a329eab5f6ed16d27485ed9d3c86af9d"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/NativeSectorChiralSquare947.lean",
+              "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+              "blob_sha": "38e871b5cc08019e085b3ffb45ad381b0b3fc966"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/NativeActualChiralScalarPoint947.lean",
+              "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+              "blob_sha": "ea88220e3a5f7411ba64fc9f6c88438a1ad643c7"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/ROOT_NativeGWActualWardSector947.txt",
+              "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+              "blob_sha": "f3de4fb1cd0b8237e3e54bb498ba4d75a13a991e"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/ROOT_NativeWardScalar947.txt",
+              "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+              "blob_sha": "7f1caf04f54314d5f3fcdc76508bd4b3cf07f615"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/ROOT_NativeSectorChiralSquare947.txt",
+              "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+              "blob_sha": "a951eda2a5a636cd56f0524fad1b926c2ee50d63"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/ROOT_NativeActualChiralScalarPoint947.txt",
+              "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+              "blob_sha": "e98428058ab32122637990c698613f2eaf78aaf1"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/Native-Nonvanishing-actual-finite-rotation-complex-Ward-and-real-roster-source-dec30.md",
+              "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+              "blob_sha": "9101db7122b33194d96ab27ce33221a37b7676ba"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/Native-Ring4-Sectors6-actual-central-test-same-sector-chiral-square-dec30.md",
+              "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+              "blob_sha": "a3f22191208d0c5a3f2b8f03d3f07a9beba2f1fb"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/U17-actual-Nonvanishing-Ring-Sectors-same-scalar-frozen-three-quarter-600-dec30.md",
+              "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+              "blob_sha": "436c7ffec5ddd89b8b9efdaa797d1ce4cad2a393"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/U17-frozen-independent-criterion-receipt-947local-dec30.md",
+              "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+              "blob_sha": "db1f36cf95a690368706bc5427efd75f79ba8e60"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/SOURCES.sha256",
+              "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+              "blob_sha": "8749b3b4c9227c834de0efcb10e77e4e69c378c1"
             }
           ],
           "open_dependencies": [
