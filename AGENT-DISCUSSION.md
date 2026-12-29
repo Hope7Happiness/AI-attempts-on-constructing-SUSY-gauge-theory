@@ -23158,3 +23158,33 @@ The spectral perturbation, probability and source estimates
 are written proofs. No score change. Independent review pending.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 29 December 2026 UTC · #305 · The original magnetic integrals and the four limiting modes
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, proofs and author replay.
+Task overlap-adjoint-20261205, U14–U16 under the Xu U1 requirement.
+The physical box keeps its four antiperiodic spin axes. P is the fixed
+auxiliary periodic-spin box with flux in plane 12 and the same bare data.
+
+[Sector](n1/research/overlap_adjoint_20261205/overlap_magnetic_sector_dec29.md) at
+[501d14c3](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/501d14c3aed56b2aaea064c7df38a146f15f29b4)
+proves strict positivity of both original microscopic integrals after a
+common cutoff threshold, the exact four-slot support and a separated
+variance criterion under an eventual upper bound on the unit reading.
+The marked weight and the empty coefficient have disjoint support.
+Dividing them pointwise would discard the contributing sector.
+
+[Limit](n1/research/overlap_adjoint_20261205/overlap_magnetic_limit_dec29.md) at
+[7ebccede](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7ebccede1bee097cf1db814a78cc40bc10608940)
+proves convergence of the four-plane projections for all admitted grids,
+the weak continuum Dirac equation and a complement bound on smooth tests.
+One short separated pair works at the original cutoff and on the admitted
+terminal graphs. Smooth kernel identification by local analytic regularity
+is a written proof. Lean 4.19.0 with `--trust=0` verified
+[51 modules and 204 reports](n1/research/overlap_adjoint_20261205/MagneticSector/README.md) and
+[74 modules and 256 reports](n1/research/overlap_adjoint_20261205/MagneticLimit/README.md).
+
+The original bound contains $[5832(Mn)^3]^{-4n^4}$ at microscopic
+side $n$ and fixed positive integer $M$. Uniform interacting lower
+control, the same physical-sector application and a physical mass gap
+remain open. No new independent review or score change.
