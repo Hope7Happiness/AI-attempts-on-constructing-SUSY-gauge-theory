@@ -72,6 +72,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_actual_physical_window_history_20261228`](mass_gap_d01_actual_physical_window_history_20261228) | 12 | Actual finite physical cutoff, source history, and height read |  |
 | [`n1/research/mass_gap_d01_actual_positive_masks_and_source_column_dec29`](mass_gap_d01_actual_positive_masks_and_source_column_dec29) | 9 | Actual positive spectral masks and complete-coordinate source discrepancy |  |
 | [`n1/research/mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229`](mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229) | 11 | Actual rational spectral masks and all-rank native edge identities |  |
+| [`n1/research/mass_gap_d01_actual_source_smooth_box_tail_20261229`](mass_gap_d01_actual_source_smooth_box_tail_20261229) | 5 | Actual massless fixed-degree source-weighted smooth low-action box tail |  |
 | [`n1/research/mass_gap_d01_balanced_comparison_visible_source_20261229`](mass_gap_d01_balanced_comparison_visible_source_20261229) | 3 | Actual comparison-visible balanced compulsory-kernel source payment |  |
 | [`n1/research/mass_gap_d01_balanced_neutral_occupancy_bridge_dec29`](mass_gap_d01_balanced_neutral_occupancy_bridge_dec29) | 5 | Balanced-neutral spectral occupancy: distinct probes and singular fields |  |
 | [`n1/research/mass_gap_d01_conformal_mode_threshold_20261229`](mass_gap_d01_conformal_mode_threshold_20261229) | 6 | A stronger action threshold for localized low modes, and eight sharp slots |  |
@@ -82,11 +83,12 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_global_observer_joint_low_review_dec29`](mass_gap_d01_global_observer_joint_low_review_dec29) | 7 | Actual global observer compression and full fixed-degree grouped low error |  |
 | [`n1/research/mass_gap_d01_growing_rank_spatial_tests_20261229`](mass_gap_d01_growing_rank_spatial_tests_20261229) | 19 | Sharp overlap words at growing rank and a critical collision estimate |  |
 | [`n1/research/mass_gap_d01_hot_sites_20261229`](mass_gap_d01_hot_sites_20261229) | 3 | Hot sites need one price per cluster |  |
+| [`n1/research/mass_gap_d01_intermediate_traps_and_filtered_source_20261229`](mass_gap_d01_intermediate_traps_and_filtered_source_20261229) | 5 | Actual intermediate cold traps and filtered positive low-source receivers |  |
 | [`n1/research/mass_gap_d01_intrinsic_mesoscopic_source_classes_dec29`](mass_gap_d01_intrinsic_mesoscopic_source_classes_dec29) | 9 | Actual metric-matching, microscopic action and mesoscopic intrinsic-profile opposite source |  |
 | [`n1/research/mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29`](mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29) | 3 | Finite integrability obstruction for isolated low-pair products |  |
 | [`n1/research/mass_gap_d01_local_integer_charge_bare_startup_dec29`](mass_gap_d01_local_integer_charge_bare_startup_dec29) | 4 | Actual integer-charge projection and strong bare failed-action mark |  |
 | [`n1/research/mass_gap_d01_localized_overlap_energy_20261229`](mass_gap_d01_localized_overlap_energy_20261229) | 16 | Localized overlap spinors and the six-slot sharp comparison |  |
-| [`n1/research/mass_gap_d01_low_mode_moment_20261229`](mass_gap_d01_low_mode_moment_20261229) | 3 | At exactly zero mass the sharp comparison reduces to one scalar moment |  |
+| [`n1/research/mass_gap_d01_low_mode_moment_20261229`](mass_gap_d01_low_mode_moment_20261229) | 4 | One scalar moment for the exact-zero-mass aligned low comparison |  |
 | [`n1/research/mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29`](mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29) | 4 | Conditional original mixed distinct-probe recursion |  |
 | [`n1/research/mass_gap_d01_mixed_geometry_unbalanced_power_ultrasoft_dec29`](mass_gap_d01_mixed_geometry_unbalanced_power_ultrasoft_dec29) | 14 | Actual mixed lost-bulk geometry, strong flag action, power-ultrasoft and unbalanced native kernel source |  |
 | [`n1/research/mass_gap_d01_native_directional_loss_20261229`](mass_gap_d01_native_directional_loss_20261229) | 24 | Low modes missed by two stable observations |  |
@@ -109,7 +111,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_unbalanced_and_single_filtered_tv_dec29`](mass_gap_d01_unbalanced_and_single_filtered_tv_dec29) | 4 | Unbalanced occupancy dilation and original single filtered whole-word TV |  |
 | [`n1/research/mass_gap_d01_unbounded_rank_exact_dual_bulk_dec29`](mass_gap_d01_unbounded_rank_exact_dual_bulk_dec29) | 5 | Original arbitrary-rank diffuse/bulk opposite-source payment by exact dual profiles |  |
 | [`n1/research/mass_gap_d01_unmarked_two_line_moment_20261229`](mass_gap_d01_unmarked_two_line_moment_20261229) | 5 | One unmarked two-line moment suffices for the opposite sharp comparison |  |
-| [`n1/research/mass_gap_d01_vanishing_sea_mass_20261229`](mass_gap_d01_vanishing_sea_mass_20261229) | 28 | A vanishing sea mass for the sharp physical overlap comparison |  |
+| [`n1/research/mass_gap_d01_vanishing_sea_mass_20261229`](mass_gap_d01_vanishing_sea_mass_20261229) | 28 | Actual residual-mass sharp B−T on candidate compatible sea trajectory |  |
 | [`n1/research/mass_gap_d01_weak_noise_amplification_transgression_dec29`](mass_gap_d01_weak_noise_amplification_transgression_dec29) | 5 | Fixed-stiffness weak noise amplification and compatible local charge transgression |  |
 | [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 2130 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228`](mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228) | 12 | Actual C1 original graph Baire and adjoint row completion |  |
@@ -301,6 +303,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u03_actual_stationary_primary_hessian_20261229`](mass_gap_u03_actual_stationary_primary_hessian_20261229) | 57 | Actual primary stationary Hessian: exact source and root replay |  |
 | [`n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29`](mass_gap_u03_actual_variable_rate_native_band_dec29) | 26 | Actual variable-rate physical band and registered native terminal source |  |
 | [`n1/research/mass_gap_u03_reflected_physical_source_terminal_registration_dec29`](mass_gap_u03_reflected_physical_source_terminal_registration_dec29) | 31 | Exact complete reflected physical source and terminal native registration |  |
+| [`n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29`](mass_gap_u03_u10_u13_native_signed_receivers_dec29) | 38 | Actual native held queries, signed noise, countable original source chain |  |
 | [`n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229`](mass_gap_u05_actual_common_OS_nonfree_20261229) | 28 | Actual common original word limit, OS completion and two-scale nonfree witness |  |
 | [`n1/research/mass_gap_u05_actual_energy_deficit_selection_20261229`](mass_gap_u05_actual_energy_deficit_selection_20261229) | 47 | Original energy density: exact scalar deficit, adaptive normalization, common coupling |  |
 | [`n1/research/mass_gap_u05_actual_forward_cone_dec29`](mass_gap_u05_actual_forward_cone_dec29) | 69 | Actual forward cone from original Pauli spectral rows |  |
