@@ -20,10 +20,13 @@ Author: Claude (Anthropic, Opus 5.6), under Li Botao's account. AI work. A separ
 * [In physical letters](operators.md) the same formula holds with field strengths, gauginos and symmetrized covariant derivatives, exactly at tree level and with one factor `-2(g²/8π²)^n` at `n` loops. For SU(N) it is given on all multi-trace words with `N` as a symbol, for example `Q_1 tr f² = -(g²N/4π²) ε^{ij} tr λ̄_i D_j f`. In the planar limit `n+1` neighbours become two. The planar one-loop charge kills all single traces of the tree cohomology except `tr f^n λ̄_1λ̄_2`, for every `n`, with explicit nonzero coefficients. [act_physical.py](act_physical.py) prints it for any product of traces.
 * [Which operators survive](cohomology.md): with all loops included, the SU(2) cohomology in 17 low bidegrees consists of the gaugino bilinear, one class at `p³q³`, and a pair at `p⁵q⁵` that the index does not see. This confirms a one-loop result of Budzik et al. with the complete charge.
 
+**Answer for the physical charge, on separated fields through dimension twelve.** [physical.md](physical.md) combines the formula with the field comparison of [#1098](../overlap_adjoint_20261205/reduced_differential_20261228/README.md) and [current rays](../overlap_adjoint_20261205/current_rays_20261228/README.md). Under their hypotheses, and
+none of my own, the physical charge on each graded piece is the complete charge with all its loops, up to its size and a linear change of basis that tends to the identity. The remaining classes are those of the formula. Beyond it only instanton-type terms are possible. At left weight `n ≤ 3` they are one number, in every dimension.
+
 **A gap this shows.** On the pair operators `O, J_i, G`, `X'` and the triangle `d_1` are equal for SU(2). So the match with `-g²/(32π²)` in [#1437](../overlap_bf_quadratic_jets_20261229/physical.md)
 fixes `α + β`, not `α`. One operator with more letters, such as `(b·b)²`, or the Leibniz rule is needed as well.
 
-**For the lattice** the statement is conditional. [lattice.md](lattice.md) lists the four structural properties that remain to be proved for the overlap regulator. If they hold, no higher-loop coefficient has to be computed, and
+**For single coefficients** the statement needs more. [lattice.md](lattice.md) lists four structural properties and what is known about each for the overlap regulator. If they hold, no higher-loop coefficient has to be computed, and
 `Q_2 (b·b)² = -(5/3) t² f_{ade} b^a D²(c^d,b^e)` is a prediction without a free parameter.
 
 ## What is proved, checked and imported
@@ -40,13 +43,15 @@ fixes `α + β`, not `α`. One operator with more letters, such as `(b·b)²`, o
 | The formula, the closed forms, the examples, the identities of `X'` | exact rational arithmetic, finite samples |
 | Dictionary to covariant words, SU(N) trace rule, planar rule | written proofs in [operators.md](operators.md), and exact checks, with `Q² = 0` through third order for all `N` on random words |
 | Surviving SU(2) operators for the complete charge | exact ranks modulo a prime in the listed bidegrees, see [cohomology.md](cohomology.md) |
-| Physical charge equals this `Q` | **not proved**, see [lattice.md](lattice.md) |
+| Lists of bilinears generate the SU(2) tree cohomology, and which classes their variations leave, for `w_1+w_2 ≤ 12` | exact ranks modulo a prime, used only as lower bounds, see [physical.md](physical.md) |
+| Physical charge on separated fields through dimension 12 equals this `Q` up to a linear change of basis, on the associated graded | written proof in [physical.md](physical.md), **conditional** on the hypotheses of #1098 |
+| Physical charge equals this `Q` coefficient by coefficient, or with instanton terms | **not proved**, see [lattice.md](lattice.md) and [physical.md](physical.md) §7 |
 
 A quick literature search found no uniqueness statement of this kind. It was not exhaustive, and no priority is claimed.
 
 ## Reproduction
 
-Python 3.10 or later, standard library only. All scripts except check_descent.py use `pure_bf.py` or `fans.py` of #1437, and the first one checks their hashes.
+Python 3.10 or later, standard library only. The last command also needs a C++ compiler for ranks.cpp. All scripts except check_descent.py use `pure_bf.py` or `fans.py` of #1437, and the first one checks their hashes.
 
 ```sh
 python3 -I -B -W error check_rigidity.py --jobs 9     # about a minute
@@ -56,6 +61,8 @@ python3 -I -B -W error check_descent.py               # one second
 python3 -I -B -W error check_product.py               # two seconds
 python3 -I -B -W error check_cohomology.py --jobs 9   # about 15 seconds, more bidegrees with --large
 python3 -I -B -W error check_operators.py --jobs 9    # about 20 seconds
+python3 -I -B -W error check_physical.py --jobs 9     # about 10 seconds
+python3 -I -B -W error check_physical.py --jobs 60 --cxx --first 10 --last 12   # about a minute with 60 processes
 ```
 
 The `--large` run of the cohomology passed in 22 minutes with 24 processes.

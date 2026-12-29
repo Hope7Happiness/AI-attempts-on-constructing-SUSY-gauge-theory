@@ -2,6 +2,11 @@
 
 Status: conditional. No new estimate for the overlap measure is proved here. The purpose is to say exactly what still has to be measured or proved.
 
+**Correction, later the same day.** The first version of this note listed G, N and S below as open for composites. For *separated* fields much of this is already in the repository, under the hypotheses stated in those notes: the charge on fields of every dimension with `q² = 0` and rotations
+([symmetry](../overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md)), the expansion of separated products at every order ([expansion](../overlap_adjoint_20261205/overlap_schedule_expansion_dec27.md)), the charge modulo four
+([equivariance](../overlap_adjoint_20261205/overlap_schedule_charge_equivariance_dec27.md)), and the leading term of the charge, which is `d_0`, on all separated fields ([#1098](../overlap_adjoint_20261205/reduced_differential_20261228/README.md)). The table is corrected. [physical.md](physical.md) combines
+these results with the formula: through dimension twelve the physical charge on the associated graded is the complete charge, up to a linear change of basis. None of G, C, N, S is assumed there. They are what a statement about single coefficients needs, which is the subject of this note.
+
 ## What is known
 
 [#1437, physical.md](../overlap_bf_quadratic_jets_20261229/physical.md) treats the separated insertions `O`, `J_i`, `G` of the selected original theory, under the inherited hypotheses listed there. It finds that the physical charge acts
@@ -39,10 +44,10 @@ This turns the request for `Q_2, Q_3, …` into a different task. There is no hi
 
 | | Statement | Present state |
 |---|---|---|
-| G | Restored rotations, dimension and ghost number, so that no other terms appear in the limit | assumed on the pair sector through the inherited hypotheses. Open for composites |
+| G | Restored rotations, dimension and ghost number, so that no other terms appear in the limit | separated fields: rotations and left weight hold, dimension only as a filtration, ghost number only modulo four. Terms that lower the dimension by `6s` are not excluded. Products at one point: open |
 | C | At first order the charge touches at most two letters. At higher orders any finite bound is enough | true for graphs. No nonperturbative proof |
-| N | `Q² = 0` on composites, including contact terms | open. This is part of E12.2 |
-| S | No contact term between separated letters, or the Leibniz rule for the regular part of the product | separated gauge-invariant insertions only, on the pair sector |
+| N | `Q² = 0` on composites, including contact terms | holds on separated fields. With contact terms it is open, and part of E12.2 |
+| S | No contact term between separated letters, or the Leibniz rule for the regular part of the product | the Leibniz rule holds for separated products of gauge-invariant fields and their expansion, with errors that are a power of the cutoff |
 
 ## Numbers that a direct test can look for
 
