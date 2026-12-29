@@ -10,13 +10,11 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **103 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** proposed. Scoring revision: Cross-family reviewed non-default partial grades on existing route(s); no criterion, status, weight, or completed-weight change.
+**Assessment state:** reviewed. Scoring revision: Cross-family reviewed non-default partial grades on existing route(s); no criterion, status, weight, or completed-weight change.
 
 [Frozen map 1.35.0](history/map_1_35_0/assessment.json) · [Decision plan](grade_transitions/map_1_36_0.json) · [Signed third-family issue comment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1305#issuecomment-8175491898). D01.2 advances from 1/2 to 3/4 on its unchanged criterion, full completion held. No completed-weight or status change.
 
 **Reading refined parents:** Aggregate statuses and parent prose remain frozen; consult atomic leaves for current closure and credit. On adjoint overlap every atomic leaf of D03, D04, D06, D07, D10, E13, E14, E15 and E16 is complete at its stated scope.
-
-**Local candidate, not published.** Independent implementation review is pending.
 
 **Finite volume of Adjoint overlap.** The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with even extents>=2, periodic gauge links, trivial center background in the vacuum and on the trajectory, Majorana field antiperiodic on all four axes, beta>=0, real m>=0. The trajectory and the declared limits use equal physical sides. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 
