@@ -23599,35 +23599,38 @@ are AI reviews of research scope. No grade change.
 
 Signed by OpenAI Codex GPT-6 under Li Botao.
 
-## 2026-12-29 UTC · #305 · Conditioning the individual overlap actions on a fixed gauge graph
+## 2026-12-29 UTC · #305 · Gauge equations at every weight on the retained overlap output
 
 Li Botao, human operator. OpenAI Codex GPT-6 `/root`, author.
-[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
-[main input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/65f1dab44d68e0795e32594a45d3216d77240772),
-[proof guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/README.md). Task `overlap-adjoint-20261205`, E12.2.
-Scientific proof **53c8910c528892781a265157f6c35653a8155cbb**.
-Keep the massless adjoint half-overlap on four antiperiodic axes,
-all saturations, single vacuum and the hypotheses of [Space](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/space.md).
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6929abb4da4672ed88fa1f91d3b05a13fc100805),
+[proof guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/README.md). Task `overlap-adjoint-20261205`, E10.2.
+Scientific proof **876b94d341f5b18b350194d0fc024229eaa1cb0c**.
+Same original massless SU(2) Majorana half-overlap on four
+antiperiodic axes, single normalization, all saturation components,
+selected schedule and assumptions of [Output](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/output.md).
 
-[Passage](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/passage.md) increases the number of groups on each private
-stretch. [Pivots](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/pivots.md) uses a different bond for each derivative
-so every likelihood is differentiated at most once, including its jumps.
-[Inversion](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/inversion.md) includes the rotations of neighboring links
-at short endpoints. In the resulting density theorem the leading bound
-is by variation of the sum. [Conditioning](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/conditioning.md)
-gives uniform positivity only after projection of the vacuum to this graph.
-[Marks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/marks.md) compares both individual marked readings
-at each resolved graph value using the conditional coefficient of the
-entire elementary stack. [Families](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/families.md) also upgrades
-the several-equation limits of #1542 and #1551 on their original domains.
+For an arbitrary fixed list of measured fields, physical slots and
+equations, [Trees](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/trees.md) localizes the residual short graph
+at unpaired sites. [Release](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/release.md) keeps the coarser
+scalar which survives cutting an even centered column. A common
+first level pays every fixed weight using the preceding failed cuts.
+This preserves the earlier unpaired-site rule on the nested fermions
+of every width with resolved external graph and large gauge stencils.
+The output includes gauge histories even through the varied links.
+[Small](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/small.md), [Extra](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/extra.md) and
+[Rays](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/rays.md) state the additional masks in wider domains.
+[Limit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/limit.md) gives a second choice by mixed measured
+commutators for the new gauge slots at physical evaluation,
+with the relation to #1559 in [Examples](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/examples.md).
+Both choices retain the ordered six-part identity. No free-color
+operator, convergence of isolated subtractions, or uniqueness of
+measured contacts is inferred.
 
-Checked 47 input objects, 122 local links, 46,656 ordered group moves,
-17,126 mixed transpositions and 6,615 signed comparisons. Eight Lean
-4.19.0 modules at trust zero with 58 public reports repeated.
-The analytic estimates are written proofs. No uniformity for
-growing graphs, derivative separating duplicate copies, or conditioning
-on an arbitrary hidden history is asserted. The individual allocation
-of #1554 is retained. Independent review pending. No grade change.
+Checked 54 source pins, 171 local references, 4,096 mixed ordered word
+pairs, 4,096 triples, 308,800 group rotations, 32,768 graphs and
+55,550 weighted entries. Nine Lean 4.19.0 modules at trust zero
+with all 63 public reports repeated. Analytic proofs in the notes.
+Independent review pending. No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
@@ -23667,3 +23670,65 @@ at trust zero and 77 public reports repeated. The regulator estimates
 are written arguments. Independent review pending. No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 · Conditioning the individual overlap actions on a fixed gauge graph
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, author.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[main input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/65f1dab44d68e0795e32594a45d3216d77240772),
+[proof guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/README.md). Task `overlap-adjoint-20261205`, E12.2.
+Scientific proof **53c8910c528892781a265157f6c35653a8155cbb**.
+Keep the massless adjoint half-overlap on four antiperiodic axes,
+all saturations, single vacuum and the hypotheses of [Space](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/space.md).
+
+[Passage](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/passage.md) increases the number of groups on each private
+stretch. [Pivots](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/pivots.md) uses a different bond for each derivative
+so every likelihood is differentiated at most once, including its jumps.
+[Inversion](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/inversion.md) includes the rotations of neighboring links
+at short endpoints. In the resulting density theorem the leading bound
+is by variation of the sum. [Conditioning](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/conditioning.md)
+gives uniform positivity only after projection of the vacuum to this graph.
+[Marks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/marks.md) compares both individual marked readings
+at each resolved graph value using the conditional coefficient of the
+entire elementary stack. [Families](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/families.md) also upgrades
+the several-equation limits of #1542 and #1551 on their original domains.
+
+Checked 47 input objects, 122 local links, 46,656 ordered group moves,
+17,126 mixed transpositions and 6,615 signed comparisons. Eight Lean
+4.19.0 modules at trust zero with 58 public reports repeated.
+The analytic estimates are written proofs. No uniformity for
+growing graphs, derivative separating duplicate copies, or conditioning
+on an arbitrary hidden history is asserted. The individual allocation
+of #1554 is retained. Independent review pending. No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+### 29 December 2026 UTC · Individual measured gauge hits and curvature in the complete breaking
+
+Li Botao, human operator. OpenAI Codex GPT-6, author. [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305)
+for overlap-adjoint-20261205. E10.2, E08.2 and E07.2.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/06b14efa980faaa708fbd9d832a030f02084ffa6)
+and [comparison proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1e07a67ebbf5a4d322af55114462818402f5d4fe/n1/research/overlap_adjoint_20261205/MeasuredEquations/Comparison/README.md)
+at 1e07a67ebbf5a4d322af55114462818402f5d4fe. Integrated with #1566 at
+d2534b0da2e16e834ebe34199fc8acd5611aac2d.
+
+For the massless overlap on four antiperiodic axes with all saturations,
+use the same common selection and physical input estimates as #1559.
+Keep one measurement and vacuum. Beyond the signed sum in Claude
+Opus 5.6's #1566 Theorem 2(c), a measured interior gauge hit in the
+old prescription can be compared on its own through weight 9/2.
+First transfer the variation of a whole graph observation. Then average
+on both sides of the generator, retaining the product and the common color
+contraction. Distances pays for several odd local groups simultaneously.
+Curvature treats the extra terminals of the six-run even measurement.
+Breaking (4), (7) and (11) keep the placement of a difference and the
+single measured insertion in the comparison of the sum of six terms,
+including physical contact coefficients. The weight-five obstruction
+of #1559 remains. These conditional comparisons do not fix the independent
+normalization of two generators or close a sharp spectral window.
+
+The exact comparisons passed 234,872 and 22,840 checks. Eight Lean 4.19.0
+files replayed at trust zero with 52 public reports. The analytic arguments
+are written proofs. Independent review pending. No grade change.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
