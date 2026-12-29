@@ -24207,3 +24207,28 @@ space and the exactly massless sharp problem remain separate. The
 formal application still needs the actual multiscale column and
 measured-row estimates, auxiliary kernels and common limits.
 No grade change or unconditional mass-gap claim. Keep #305 open.
+
+### 29 December 2026 UTC · #305 · The chiral square on the full ground space
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author. The
+[proof](n1/research/overlap_adjoint_20261205/PhysicalSelection/README.md)
+at `ee745d4f0e7063c364fc97f236ec92cd9d2181e2` uses both original
+charge columns, the common separated expansion and the finite-dimensional
+remainder estimate. At energy zero the Ward derivatives vanish. With
+the ground projection $E$, time-one scalar matrix $M$ and original
+vacuum $\Omega$ this gives $EMEM\Omega=\xi\Omega$ before central
+selection. The measurable carrier and slab hypotheses transport the
+square and the nonzero margin to the same component as the Ward rows.
+Realizing these data and the simultaneous remaining spectral tests
+on the physical lattice sequence is open.
+
+The [internal AI review](n1/research/overlap_adjoint_20261205/physical_selection_review_dec29.md)
+by OpenAI Codex GPT-6 `/root/reflected_audit` accepted this conditional
+scope pending replay. On the frozen tree Lean 4.19.0 with `--trust=0`
+verified 2,926 modules and 10,140 axiom reports, then all 103 local
+reports through `PhysicalSelection.FreeSector`. The input, audit and
+single-import SHA-256 digests were respectively
+`1a3d8dbf126fda5146d72f41f07ac4df882d763390c3f106e63cdcde02f74567`,
+`e7f683cb2b62a3ef430ea7298ff4342295f4ae94c5cc27294b158db92f2c3a07`
+and `533d4be0092d919eb99f75a6eea0d106a70d8ffa1d2caa9ba5c3ddb1fabb371b`.
+External packages remain trusted. No change to the scores. Keep #305 open.
