@@ -1,0 +1,2 @@
+'XuGap.actualGraphRiemannRead_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraphPlateau_words' depends on axioms: [propext, Classical.choice, Quot.sound]

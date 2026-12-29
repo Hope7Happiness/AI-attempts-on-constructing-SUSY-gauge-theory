@@ -1,0 +1,4 @@
+'XuGap.actualGraphRiemann_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraphRiemann_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraphRiemannError_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraphRiemannError_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
