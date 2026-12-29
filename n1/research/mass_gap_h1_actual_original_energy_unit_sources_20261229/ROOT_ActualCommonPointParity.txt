@@ -1,0 +1,2 @@
+'XuGap.actualCommonPullParity_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonPointParity' depends on axioms: [propext, Classical.choice, Quot.sound]

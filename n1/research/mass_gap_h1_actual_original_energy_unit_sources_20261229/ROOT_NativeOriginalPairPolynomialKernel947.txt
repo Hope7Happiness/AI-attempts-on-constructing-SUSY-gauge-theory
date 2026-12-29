@@ -1,0 +1,3 @@
+'XuGap.originalPair_damped_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPair_damped_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPair_polynomial_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
