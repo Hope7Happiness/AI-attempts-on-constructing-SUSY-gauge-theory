@@ -1,0 +1,6 @@
+'XuGap.actualPresectorShapePush_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorForm_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorForm_translate_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorForm_linearchange_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorPoint_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorPoint_translate' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'XuGap.NativeOriginalSpectatorSupports947.admitted_of_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.radius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.radius_le_support' depends on axioms: [propext, Classical.choice, Quot.sound]

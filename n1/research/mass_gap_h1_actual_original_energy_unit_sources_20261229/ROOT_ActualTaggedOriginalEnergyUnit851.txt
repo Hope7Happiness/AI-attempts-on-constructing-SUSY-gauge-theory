@@ -1,0 +1,2 @@
+'XuGap.originalEnergy_fullUnitWords_fromSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTagged_fullUnitWords_fromOriginalEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]

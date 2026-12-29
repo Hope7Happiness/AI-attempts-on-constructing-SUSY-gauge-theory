@@ -1,0 +1,3 @@
+d25e70e973d57a4f25f37a2935ce80d34147d27636338cbd929969058d7ad6be
+'XuGap.cartesianCoeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.cartesianModes_stable' depends on axioms: [propext, Classical.choice, Quot.sound]

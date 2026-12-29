@@ -1,0 +1,1 @@
+'XuGap.originalAngular_powerError' depends on axioms: [propext, Classical.choice, Quot.sound]

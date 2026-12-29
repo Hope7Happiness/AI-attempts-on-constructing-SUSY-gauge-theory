@@ -1,0 +1,3 @@
+'XuGap.originalCoeffPair_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCoefficientTable_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCoefficientTable_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]

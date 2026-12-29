@@ -1,0 +1,4 @@
+'XuGap.actualPresectorQ_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorBar_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorQ_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorBar_move' depends on axioms: [propext, Classical.choice, Quot.sound]

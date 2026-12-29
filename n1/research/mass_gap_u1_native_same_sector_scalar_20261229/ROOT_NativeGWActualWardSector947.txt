@@ -1,0 +1,6 @@
+'XuGap.NativeGWActualWardSector947.actual_shared_history_complex_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeGWActualWardSector947.actual_shared_history_Ward_sector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

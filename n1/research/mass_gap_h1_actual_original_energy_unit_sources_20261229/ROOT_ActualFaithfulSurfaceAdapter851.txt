@@ -1,0 +1,4 @@
+'XuGap.fullPrimitive_sameCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.cut_of_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.surface_of_orderedPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithful_surface_of_orderedPairs' depends on axioms: [propext, Classical.choice, Quot.sound]

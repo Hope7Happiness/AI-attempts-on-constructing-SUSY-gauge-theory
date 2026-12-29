@@ -1,0 +1,3 @@
+'XuGap.actualBoundedSymbol_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpectralMeasure_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpectralWave_of_Poincare' depends on axioms: [propext, Classical.choice, Quot.sound]

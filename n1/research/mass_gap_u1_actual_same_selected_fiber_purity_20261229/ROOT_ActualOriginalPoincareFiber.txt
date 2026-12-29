@@ -1,0 +1,3 @@
+'XuGap.ActualOriginalPoincareFiber.sameW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOriginalPoincareFiber.sameG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOriginalPoincareFiber.sameP' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'XuGap.ActualPrimarySelectedFiber.centralAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPrimarySelectedFiber.oddPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPrimarySelectedFiber.good' depends on axioms: [propext, Classical.choice, Quot.sound]

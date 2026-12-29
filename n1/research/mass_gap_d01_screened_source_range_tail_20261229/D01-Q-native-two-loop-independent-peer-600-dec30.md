@@ -1,0 +1,9 @@
+# Independent peer receipts on actual Q/native comparison and pair-variance detector
+
+30 Dec research author 600. Exact original notes: D01-actual-measured-direct-Q-vs-native-four-box-low-projector-holonomy-600-dec30.md 7767B; D01-actual-measured-Q-low-detection-pair-path-variance-two-loop-criterion-600-dec30.md 4681B. Independent independent reviewer 947 accepted:
+
+> Independent narrow ACCEPT actual direct-Q vs native four-box. b² probability weights, uniform first offset modulo b yields exact b⁴Σ_R E_z1 gradient-anchor norm sum under AP translations; Jensen/≤Cb later steps gives b² covariant gradient form. Exact endpoint Ω² normalized by same uniform mod b, loop transport same lifts and bounded length, adjacent swaps≤Cb² and cancellations free; actual local gauge-invariant multiplier ≤2. Original Lcov≤14D†D+W yields columnwise low/HS inequality without p0 or spectral denominator, same gauge and true local buffer/exterior D. Atomic one-step only; physical b W/Ω and native multi-step generated gauge remain genuine suppliers, no score.
+
+> Narrow math ACCEPT pair-path variance two-loop criterion. Exact b⁴/2 variance identity, internal x↔y monotone coordinate path cross-section uniform b^-3, edge traversal probability≤b^-3, Cauchy length O(b) gives b² gradient no root bottleneck. Ω_Q second loop multiplier exact endpoint average and unitary gauge/AP, then original W local form and prior Ω_b comparison give N lower on actual E_t conditional projected W and both loops; ker N high t²/5 via N contraction and high/low orthogonality. No stable extension, no smallness of source-weighted projected W/loops at physical b, no score.
+
+Both exact proofs retain original gauge, actual microscopic H, direct measured mean and original native overlapping smooth column. The projected W and two loop hypotheses are genuine unproved actual source bounds at physical scale; no grade.

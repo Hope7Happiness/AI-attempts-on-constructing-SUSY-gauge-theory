@@ -1,0 +1,2 @@
+'XuGap.actualPrimarySameFiber_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPrimarySelectSameFiber' depends on axioms: [propext, Classical.choice, Quot.sound]

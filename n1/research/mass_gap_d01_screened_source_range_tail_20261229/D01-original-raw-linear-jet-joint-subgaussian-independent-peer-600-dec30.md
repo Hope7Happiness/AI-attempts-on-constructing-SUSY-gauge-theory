@@ -1,0 +1,4 @@
+# Independent narrow ACCEPT conditional joint raw linear-jet tails
+
+Reviewer independent reviewer 947, 29 Dec 2026 02:37 UTC. Reviewed exact D01-original-raw-linear-jet-conditional-joint-root-subgaussian-600-dec30.md 7220B. Literal response:
+> Narrow math ACCEPT joint subgaussian addendum. Symmetric compact log tail gives E|Z|^{2m}≤C(cB)^−m m!, m!/(2m)!≤1/m!, mgf exp(Cσ²||u||²); actual raw product. Weighted component anchor uses triangle/exponential reserve, localized overlap L^-2 exp coarse-distance hence distinct prescribed root Gram Schur uniform k, not output independence. Row witness Y sum exp(−cA e^{2ηd})≤C e^-c'A without volume, finite components/signs, reverse mixed roots anchor themselves. Falling factorial/clusters conditional fixed earlier linear frozen coefficient, no conditioning on regular output or fresh-dependent reweight, no physical a-rapid finite terminal or adaptive correction. No score.
