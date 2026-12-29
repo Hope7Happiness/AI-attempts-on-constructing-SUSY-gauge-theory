@@ -79,7 +79,7 @@ Decisions:
    argument, no Lean. Without the invariance the clause would be weaker than the source.
 9. *Expansion in one sector, uniform in directions.* Energy norm §6 passes to almost every sector for all `r` along a
    given configuration. Doing this for all directions at once, and continuity and power bounds jointly in both points,
-   are inferences from the same argument. They are not written there. (map 20, 21)
+   are inferences from the same argument. They are not written there. (map 20, 21) Argument: section 2a.
 10. *One family of coefficients* that is covariant, continuous and satisfies the bound: from (20) of Energy norm.
     Compatibility with derivatives and charges is **not** in `ShortDistance`. It has to come from uniqueness of the
     coefficients up to the remainder.
@@ -87,7 +87,8 @@ Decisions:
     a connected group these agree.
 12. *`J_star`.* The note derives it in a paragraph from multiplicity one. Reality of `R` itself is not stated in what I
     read, so it is not a clause.
-13. *Clean limits of products.* `remainder` uses shrinking densities. The notes use point fields as forms.
+13. *Clean limits of products.* `remainder` uses shrinking densities. The notes use point fields as forms. Argument:
+    section 2a.
 14. *`smooth`.* Defined by smooth orbits. The notes use `⋂ D(Hᵏ)`. They agree by the spectrum condition and Stone's
     theorem, which must be proved in Lean.
 
@@ -99,6 +100,32 @@ Decisions:
 17. Spin frame, orientation sign `ς = +1`, and `Q̄ = -Q*` are fixed here. The notes leave the frame free. With
     `ς = -1` in this orientation `Θ` is not symmetric, so the sign matters.
 18. Spectral statements use Fourier symbols (`SpectrumIn`) and not a joint spectral measure.
+
+## 2a. Arguments for mismatches 9 and 13
+
+From a review on [#1529](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1529) (another Claude
+session). Step 3 of the second argument is changed here. Paper arguments, not in Lean. They concern the construction, not the proof of
+`GapOfTheory`.
+
+**All directions in one sector (9).** `A(x,y)` is the difference in `expansion`, for points of time zero.
+
+1. Fix `V`, `W` in a basis, a natural number `κ` and a countable dense set of pairs. The bound holds for all of them in almost every
+   sector, with the constant of the mixture.
+2. For `t > 0`, `e^{-tH} A(x,y) e^{-tH}` is locally Lipschitz in both points, because a spatial derivative of a point field is a point
+   field and `D` is continuous. The Lipschitz constants also pass to almost every sector, for countably many `t` and compact sets.
+3. So the bound holds for all pairs, first on the vectors `e^{-tH} u`, then on smooth vectors by density in the energy norms.
+
+**Shrinking densities in real time (13).** Let `x ≠ y` have time zero and `ρ = |x - y|`. Put `B(σ) = V(x) e^{-iσH} W(y)`.
+
+1. Between powers of `1 + H`, `B` is holomorphic for `Im σ < 0` and bounded there by `C |Im σ|^{-K}`.
+2. By locality, for real `|σ| < ρ`, `B(σ)` equals up to the sign `e^{-iσH} W(y) e^{iσH} V(x) e^{-iσH}`. For `Im σ > 0` the inner factor
+   is bounded, but the outer factors `e^{-iσH}` grow. So `B` need not continue to a fixed disc between powers of `1 + H`.
+3. Cut both vectors to energy at most `E ≥ 1`. For `0 < Im σ ≤ 1/E` the outer factors are bounded by `e`. The edge of the wedge on discs
+   of radius of order `min(ρ, 1/E)` bounds `B(σ)` by `C E^{K'}` for real `|σ| ≤ ρ/2`, locally uniformly in `x`, `y`.
+4. Split both vectors into dyadic energy bands and sum. With a larger power of `1 + H`, `B(σ)` is a bounded form, continuous in real
+   `|σ| ≤ ρ/2`. Its value at `σ = 0` is the equal-time form.
+5. Time translation is continuous on smooth vectors in every energy norm. So `⟨w, V(f_j) W(g_j) v⟩` tends to the equal-time value for all
+   shrinking densities. The larger power of `1 + H` does no harm: `remainder` fixes `v`, `w` and `s > 0` before `j`.
 
 ## 3. Two clauses added on 29 December
 
