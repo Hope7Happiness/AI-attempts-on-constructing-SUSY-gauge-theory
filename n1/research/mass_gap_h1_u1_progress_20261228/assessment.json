@@ -2052,8 +2052,8 @@
       }
     },
     "U1": {
-      "graded": 60.75,
-      "graded_exact": "243/4",
+      "graded": 62.75,
+      "graded_exact": "251/4",
       "closed_atomic_weight": 10,
       "atoms": 19,
       "complete_atoms": 2,
@@ -2325,9 +2325,9 @@
             "U1.U03",
             "U1.U04"
           ],
-          "grade": "1/2",
-          "basis": "Construction written accepted common continuum hierarchy and selected outputs; transitive literal lattice→continuum formal proof not complete.",
-          "remaining": "Formalize common limits and all OS/reconstructed QFT axioms from actual finite law.",
+          "grade": "3/4",
+          "basis": "Original common actual shifted fixed-volume cutoff then separate chosen period subsequence, dense joint physical profile limit, reflection-positive Gram and literal original positive-time word Hilbert completion with exact read and null condition, plus derived true time shift contraction. Original Operators(26), ForwardCone(20) and Thm3 supply same-carrier mathematical Wightman linkage with explicit raw physical source hypotheses. The actual original six-field Sector-Wick normalized two-scale matrices A²/A⁴ and exact exterior pairing defect −135/8, −57375/512 rule out the original free Gaussian adjoint Majorana pairing with numerical mixing under its stated source. Root strict 12 exact author-pinned modules/25 reports, exact source main #1525 and distinct U13/B7 frozen criterion ACCEPTs. Genuine joint progress on all original rubric parts, not solely numerical e=0 or a separately chosen carrier.",
+          "remaining": "Complete the actual U03/U04 finite-law normalized cutoff/period suppliers, raw physical Ward and energy/rotation input, every typed local observable and full analytic Wightman/forward-cone transport on this same carrier. Actual selected vacuum sector is U10. No complete U05 or unconditional theorem.",
           "evidence": [
             {
               "path": "n1/research/overlap_adjoint_20261205/README.md",
@@ -2338,6 +2338,61 @@
               "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md",
               "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
               "blob_sha": "73c0755ff6ccb44c5aed0196ce2dcff814558b8f"
+            },
+            {
+              "path": "n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229/README.md",
+              "commit": "77ac3b4705e4d4bac6aa197d0af2e33fd1425af4",
+              "blob_sha": "dc08cd755c96efd93a0caab507e5d2359436cc76"
+            },
+            {
+              "path": "n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229/SOURCE.md",
+              "commit": "77ac3b4705e4d4bac6aa197d0af2e33fd1425af4",
+              "blob_sha": "7abb7426fa9f3c7b08ea2d4295a183a05d8670f0"
+            },
+            {
+              "path": "n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229/PEER_REVIEW.md",
+              "commit": "77ac3b4705e4d4bac6aa197d0af2e33fd1425af4",
+              "blob_sha": "8e538a508d6b535f53f995fb3ceac10a20c79ba0"
+            },
+            {
+              "path": "n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229/ROOT_LOCK.SHA256",
+              "commit": "77ac3b4705e4d4bac6aa197d0af2e33fd1425af4",
+              "blob_sha": "caf2b302d8609e5f3014986aa2d2ecfa2c1345ca"
+            },
+            {
+              "path": "n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229/OriginalU05ActualIteratedSelection851.lean",
+              "commit": "77ac3b4705e4d4bac6aa197d0af2e33fd1425af4",
+              "blob_sha": "f2cc0d5f18a78ea1b5a536d3498ce23e0d754bbe"
+            },
+            {
+              "path": "n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229/OriginalU05OSGramLimit851.lean",
+              "commit": "77ac3b4705e4d4bac6aa197d0af2e33fd1425af4",
+              "blob_sha": "e6ad7d95960a935dde7db6a49baa8ca1563c8f3d"
+            },
+            {
+              "path": "n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229/OriginalU05OSCompletion851.lean",
+              "commit": "77ac3b4705e4d4bac6aa197d0af2e33fd1425af4",
+              "blob_sha": "3f78511010af4faea9fe94e6ec14efb61fc40142"
+            },
+            {
+              "path": "n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229/OriginalU05OSWordContraction851.lean",
+              "commit": "77ac3b4705e4d4bac6aa197d0af2e33fd1425af4",
+              "blob_sha": "b0997246d5d62188a874859a7c9af811f4e35f3b"
+            },
+            {
+              "path": "n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229/OriginalU05WickActualTwoScale851.lean",
+              "commit": "77ac3b4705e4d4bac6aa197d0af2e33fd1425af4",
+              "blob_sha": "a43204e45b1b401eb2c2c3a201f0424a810380c4"
+            },
+            {
+              "path": "n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229/OriginalU05WickSeparatedViolation851.lean",
+              "commit": "77ac3b4705e4d4bac6aa197d0af2e33fd1425af4",
+              "blob_sha": "45f93ea8d1135e781615247b6064ea45fadd540d"
+            },
+            {
+              "path": "n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229/ROOT_OriginalU05WickSeparatedViolation851.txt",
+              "commit": "77ac3b4705e4d4bac6aa197d0af2e33fd1425af4",
+              "blob_sha": "276a6f4dae593b3ac6923a012b58d0479938fc5e"
             }
           ],
           "open_dependencies": [
