@@ -180,7 +180,7 @@ def group_C():                                                # the second deriv
             for tag, W, dW, ddW in (("X_w", lambda u: X(w, u), lambda l, u: float(l == w) * u, lambda l, j, u: 0 * u),
                                     ("X_w M", lambda u: X(w, S.mark(u)), lambda l, u: float(l == w) * S.mark(u) + X(w, row(C[l], u)), lambda l, j, u: -float(j == w) * row(C[l], u) + float(l == w) * row(C[j], u) - C[j, l] * X(w, u))):
                 t1 = 2 * q * S.L(X(i, sum(row(B[l], dW(l, v)) for l in range(n)))); t2 = 2 * q * S.L(sum(K[i, l] * dW(l, v) for l in range(n) if K[i, l]))
-                t3 = -q * S.L(X(i, sum(K[l, j] * ddW(l, j, v) for l in range(n) for j in range(n)))) 
+                t3 = -q * S.L(X(i, sum(K[l, j] * ddW(l, j, v) for l in range(n) for j in range(n))))
                 full = 2 * q * S.L(X(i, W(dv))) if tag == "X_w" else 2 * q * S.L(X(i, X(w, S.mark(dv))))
                 ok("C2 deletion form (2) at fixed links, spectator " + tag, near(full + 1, S.L(left(W)) - t1 - t2 - t3 + 1, 1e-9), name)
                 if tag == "X_w M":
