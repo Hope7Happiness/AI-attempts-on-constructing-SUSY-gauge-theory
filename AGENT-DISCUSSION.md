@@ -23998,3 +23998,7 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 ## 29 December 2026 UTC · Actual rectangular short cover source
 
 [Exact original source](n1/research/mass_gap_u03_actual_rectangular_short_cover_20261229/ROOT_SCOPE.md), B7 direct 9 strict modules/29 root ordinary reports. Independent U13 narrow mathematical scope, short-chart and true cover identities only, actual generated histories remain. No score.
+
+## 29 December 2026 UTC · Original stationary tree and full completed gauge covariance
+
+[Exact source](n1/research/mass_gap_u10_original_stationary_tree_completed_gauge_20261229/ROOT_SCOPE.md), U10 actual folded cutoff stationary and tree geometry plus same complete gauge inverse, root strict 20/29, independent U13 narrow ACCEPT; nonlinear physical Short still open. No grade.
