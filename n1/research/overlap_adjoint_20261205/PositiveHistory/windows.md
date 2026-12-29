@@ -87,9 +87,11 @@ chiralities $K_m^*=\Gamma K_m\Gamma$ gives the same entry as
 $K_m$ after projection at both ends. More explicitly, multiply the
 second line of [Finite (4)](finite.md) by the inverse on both sides
 and restrict to $E_c$. Since $(1-D)(1-D)^* E_c=(1-c^2)E_c$,
-$
+
+$$
  E_c (K_m + K_m^*)/2=m(1-c^2) E_c/d_c^2.
-$
+$$
+
 Thus
 
 $$
