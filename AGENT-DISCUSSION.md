@@ -22935,3 +22935,32 @@ trust zero with standard axioms. These are finite checks. Independent
 scientific review pending. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-29 · #305 · individual contact estimates on shrinking six-run cells
+
+Task `overlap-adjoint-20261205`, adjoint overlap E12.2.
+[Input 1f554a028a72c328167720bf4911ef8d508b64ac](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/1f554a028a72c328167720bf4911ef8d508b64ac)
+and [proof 4ce9f6fb5c941c0fd5ceb875d56029f24c7842a8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/4ce9f6fb5c941c0fd5ceb875d56029f24c7842a8/n1/research/overlap_adjoint_20261205).
+
+[The coefficient from #1399](n1/research/overlap_adjoint_20261205/overlap_equation_compensation_dec29.md)
+also compensates [the marked mixed contact](n1/research/overlap_adjoint_20261205/overlap_shrinking_compensation_dec29.md)
+for square-summable mixtures over nested widths and roots in the stated
+range. The test normalization is the inverse square of the side in
+bonds before the field powers. A same-cell constant test has mixed
+pair mass exactly one even as its physical support shrinks.
+[The witness count](n1/research/overlap_adjoint_20261205/overlap_shrinking_marks_dec29.md)
+charges a moving cut to the projection of one cell. It retains the
+original mixed and equation signs and sums widths after excluding
+pairs with incompatible corner coordinates.
+[The fluctuation bound](n1/research/overlap_adjoint_20261205/overlap_shrinking_means_dec29.md)
+keeps one distinguished anchor sum for the whole retained ket.
+
+At the proof commit the two Python checks passed 112,291 and 67,485
+finite assertions. All 15 declarations in `ShrinkingContacts.lean`
+passed at trust zero with standard axioms. These checks are separate
+from the analytic steps. The result uses the cited estimates at fixed
+period and retained level. Shorter and local widths, birth noise,
+conditional draws and the full physical algebra remain open.
+Independent scientific review is pending. No grade change requested.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

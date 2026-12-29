@@ -1,0 +1,35 @@
+Source base 1f554a028a72c328167720bf4911ef8d508b64ac
+aligned root contraction  6
+base sources  25
+finite rotation group  1
+fixed total Haar change  576
+free pair cost  15
+free transverse coordinate  4992
+geometric majorant  6
+inverse tangent sign  13824
+linear step reserve  4
+localized two-label cost  324
+mixed total exponent  4
+no self repetition  5184
+nonvanishing shrinking plateau  4
+normalized common site mass  81
+one common color average  81
+one cut leaves a side  4992
+one moving cut per cycle  24990
+orthogonal rotation  24
+periodic cut count  17712
+private last or penultimate  2496
+reverse connector  192
+same repeated total  576
+sharp root norm  6
+single tangent average  576
+stopped singleton product  4
+straight connector  192
+transported endpoint generator  13824
+two tangents are different  576
+unique unequal-axis interval  4992
+walk endpoints  12868
+weighted marked incidence  3072
+width contraction  66
+width kernel row sums  6
+PASS 112291 checks in 33 groups
