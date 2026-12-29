@@ -89,7 +89,7 @@ All are scalars. The line `(4,8)` begins at `b = 2` and `(4,12)` at `b = 4`. The
 
 formula (146) of [arXiv:2306.01039](https://arxiv.org/abs/2306.01039). So it is one at `N = 0, 2, 6, 12, 20, …` and zero elsewhere, which the table satisfies.
 
-*History.* The classes through `N = 14` were found on the one-loop page in the cited paper. The one at `(16,7)` was expected from [condensate.md](condensate.md) before it was computed. After `N = 16` I noticed that all classes lie on four lines. That the four lines cannot be all, and that a further even class is needed at `N = 20`, followed from the index. The line `(4,12)` came out of §3, and the class at `(10,10)` was computed after that.
+*What was known.* The classes through `N = 14` were found on the one-loop page by Budzik et al. In §8.2 they conjecture the lines `(2,2)` and `(5,8)` for all `b`, their (8.12) and (8.13), with the instanton pairing between them. They also conjecture a class with seven ghosts at `p⁸q⁸` as a partner of the one at `p⁶q⁶`. The calculation confirms this class. §§2–3 prove the two lines for all but finitely many `b` on the one-loop page. The further lines, the class at `p¹⁰q¹⁰`, and the reason for the lines are what this note adds.
 
 ## 5. Every simple gauge algebra
 
@@ -116,7 +116,7 @@ The coupling matrix `Σ_α α_aα_b log β_α` in `W` is that of a one-loop effe
 
 ## 6. Why the classes are scalars and come in pairs
 
-Budzik et al. observe that `∂_1J_2 - ∂_2J_1` becomes exact at one loop, so that translations and all Hamiltonian vector fields act trivially on the cohomology, and call this holomorphic confinement. In the present variables this is an explicit formula, and it has further consequences.
+Budzik et al. observe that `∂_1J_2 - ∂_2J_1` becomes exact at one loop, so that translations and all Hamiltonian vector fields act trivially on the cohomology and operators with spin are exact, and call this holomorphic confinement. In the present variables this is an explicit formula, and it has further consequences.
 
 For a polynomial `f(x_1,x_2)` let `i_f` be the odd derivation that replaces a ghost by `b`, weighted with `f`: `i_fγ(x) = f(x)β(x)`, `i_fβ = 0`, on all jets. This is the action of the mode `∮ f b·b`. Let `L_f` act on `β` and `γ` as the vector field `{f,·}` on functions.
 
@@ -130,7 +130,7 @@ For SU(2) `i_f` also acts on the lists, without a denominator: `i_fB = 0`, `i_fJ
 
 *Proof.* `D i_fX = hL_fX`. The rotations act locally finitely, so completely reducibly, and trivially on the cohomology. So only the invariant part contributes. ∎
 
-That all classes in the tables are scalars is therefore not a numerical accident, and it holds for all `N`.
+The last statement is made by Budzik et al. as well. Here it has an explicit homotopy, for all `N`.
 
 **The pairs.** Let `f` run through the quadratic polynomials. These are the rotations `sl_2`. In the localized algebra of SU(2) the three elements `θ_{ij} = γ_{ij}/β` satisfy `i_fθ_{ij} = ∂_i∂_jf`. So they are a connection in the sense of Cartan for the action of `sl_2`. Let `H_b` be the cohomology of the basic part, that is of the scalars that are killed by all `i_f` with quadratic `f`. Then there is the exact sequence of a principal bundle with group SU(2),
 

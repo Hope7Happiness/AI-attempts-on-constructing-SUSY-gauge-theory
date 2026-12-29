@@ -27,7 +27,7 @@ Then `Y` is not closed. ∎
 
 For all other weights (1) says that for `ξ ≠ 0` the classes of charge `c` and `c+2` have the same number at each `n`. The perturbative classes do not satisfy this. For example `C_4` at `(N,r) = (10,2)` and `Z` at `(12,4)` have `n = 4`, and by Theorem 9 nothing else does. So for `ξ ≠ 0` either both survive as partners or both are lifted. If they are lifted, `Z` needs a source at `(16,7)`.
 
-*A check.* When this was first written, only the classes with `N ≤ 14` were known, and the class at `(16,7)` was an expectation. The [cubic note](../overlap_adjoint_20261205/current_rays_20261228/Cubic.md) of the current-ray packet leaves one scalar open exactly there, at `r = 7`, 14 derivatives and one `b`. The calculation at `N = 16` was made afterwards. It finds exactly one class with `r = 7`, at `(8,8)` and with one `b`. [localization.md](localization.md) has the reason behind this. It shows that the source exists, and not that the element from it to `Z` is not zero.
+*A check.* When this was first written, only the classes with `N ≤ 14` were known, and the class at `(16,7)` was an expectation. Budzik et al. (§8.2) had already conjectured such a class, `-p⁸q⁸v⁻⁹` in their notation, as a possible partner of `p⁶q⁶` under an instanton correction. The [cubic note](../overlap_adjoint_20261205/current_rays_20261228/Cubic.md) of the current-ray packet leaves one scalar open exactly there, at `r = 7`, 14 derivatives and one `b`. The calculation at `N = 16` was made afterwards. It finds exactly one class with `r = 7`, at `(8,8)` and with one `b`. [localization.md](localization.md) has the reason behind this. It shows that the source exists, and not that the element from it to `Z` is not zero.
 
 ## 2. Inputs
 

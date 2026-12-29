@@ -50,8 +50,8 @@ For each bidegree with `N ≤ 16` and each `r` let
 | (6,6) | 4 | 4 | 14 | the term `p⁶q⁶` of the index |
 | (7,7) | 2 | 6 | 15 | `C_6` |
 | (7,7) | 5 | 9/2 | 33/2 | its partner |
-| (8,8) | 4 | 6 | 18 | new |
-| (8,8) | 7 | 9/2 | 39/2 | new, expected from [condensate.md](condensate.md) |
+| (8,8) | 4 | 6 | 18 | beyond the range computed there |
+| (8,8) | 7 | 9/2 | 39/2 | conjectured in arXiv:2306.01039 §8.2, a possible partner of (6,6) |
 
 where the value is one. Through `N = 14` the classes are those that arXiv:2306.01039 finds on the one-loop page. [localization.md](localization.md) explains the pattern: the classes come from the theory with SU(2) broken to U(1). The complete formal charge `d(h)` has the same cohomology for `N ≤ 16`, by the argument for the formal family in the proof of Theorem 7, which uses neither (a) nor (b). This agrees with the bidegrees computed directly in [cohomology.md](cohomology.md).
 
