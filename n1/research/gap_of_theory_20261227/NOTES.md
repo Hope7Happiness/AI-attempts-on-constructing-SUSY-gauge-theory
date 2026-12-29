@@ -1,0 +1,147 @@
+# Sources of the clauses of `SYM`
+
+**OA** = `n1/research/overlap_adjoint_20261205`, **MG** = `n1/research/mass_gap_20261227`, read on `main` at `0dbd0f4fe`; the files
+cited were unchanged at `145d1c757`. Every claim is conditional on the notes' own inputs and is made for almost every sector.
+We compared statements. We did not check the notes' proofs. "Map row" numbers an internal assumption table and can be ignored.
+
+Proof steps: **D** = Descent, **U** = Uniform separation (`gap_curl_locality_dec27`), **S** = Sector.
+
+## 1. Clauses
+
+| Clause | Source | Map row | Used in |
+|---|---|---|---|
+| `Theory.U`, `spectrum` | Sectors Thm 3(a) | 1 | U §1; S §3 |
+| `vacuum_norm`, `_trans`, `_lor`, `_unique` | Sectors Thm 1, Thm 3(c) | 2a | U §1; S §3 |
+| `dim_*`, `der_dim`, `star_dim`, `rot_dim`, `δ_dim` | Symmetry §1, Thm 1; Operators Thm 3(a) | 5 | D §2 (finite span) |
+| `rot`, `rot_poly` | Operators Thm 3(a) (real Lorentz); Symmetry Thm 2(b) (Euclidean) | 5, 21 | D §2; U §2 |
+| `field_bound` | Operators Thm 2 (5) | 3 | D §3; U §1 |
+| `field_injective` | Sectors Thm 5 | 19 | D §2 (coefficients modulo null fields) |
+| `field_star` | Operators Thm 2 | 4 | U (1); S §1 |
+| `field_der`, `field_trans`, `field_lor` | Operators Thm 2, Thm 3 (6), Thm 4(a); Symmetry (2) | 3, 5 | all |
+| `local_even`, `local_odd` | Operators Thm 3 (7) | 6 | U |
+| `cyclic` | Operators Thm 3(c); Sectors Thm 3(a) | 8 | U §1; S §3 |
+| `a_pos`, `charge_*` | Cone Thm 3 (28)–(30); Operators Thm 4; Symmetry Thm 2(c), 4(b); Sectors Thm 3(b) | 10, 11 | U §1; D |
+| `variation` | Operators Thm 4 (8), all dimensions | 10 | every descent step |
+| `φ_dim`, `R_dim`, `J_dim`, `Θ_dim`, `φ_scalar`, `R_vector` | Symmetry Thm 2; Algebra Thm 2 | 5, 12, 14 | D §2 |
+| `chiral` | Algebra (13) | 15 | D (1) |
+| `φ_star` | Sectors, text after Thm 4 | 4 | S §1 |
+| `J_star` | MG Sector §1 (multiplicity one: Algebra Thm 2, Symmetry Thm 3) | 4, 5 | S §1, the opposite curl |
+| `δR`, `δbR`, `J_trace`, `Jb_trace`, `δbJ`, `δJb` | Algebra (17) | 14 | D (2); S (3)–(4) |
+| `trace`, `trace_mirror` | Algebra (18) | 14 | ties φ to Θ |
+| `r_ne`, `rb_ne`, `F_ne`, `Fb_ne` | Algebra Thm 3 | 14 | D (2) divides by r̄ |
+| `Θ_symm`, `Θ_conserved`, `Θ_star` | Algebra §1; Stress §1, Lemma 1(b), (2) | 12 | S §§1–2 |
+| `stress_charge` | MG Sector §2 (all fields, large radius); Stress Thm 1 (8) (multiplet, this radius), §7 (dimension ≤ 4); radius for all fields: Operators Thm 4 (8), (9) and Jacobi | 13 | S §2 (7) |
+| `curl_exact` | Curl Thm 1(c) (3) | 16 | D (2); U (1), (9) |
+| `rotation_trivial` | Ring Thm 1(a) | 17 | D §2 |
+| `expansion` | Energy norm Thm 2 (5), (20), §6; Expansion Thm 1 | 20, 21 | D §2; Xu B.5 |
+| `ring` | Ring Thm 2 (2)–(3) | 18 | D (5) |
+| `condensate` | MG Nonvanishing (1); MG Separated descent (5) for sectors; Sectors Thm 4(b) (constant value only) | 23, 24 | D §1, §5; S (1) |
+| `MassGap` | MG Sector (2) | 25 | conclusion |
+
+Decisions:
+
+- **The curl identity is an explicit clause.** It is not algebra: an exact-arithmetic script finds that the curl is
+  closed and nonzero, and for momenta with `∂_{α-} = 0` it is not `Q̄₋` of any linear descendant of (φ, φ̄, R). It is
+  stated for `T.curl`, which is *defined* from `T.Jb`. The same `T.Jb` gives `T.Θ`, and `T.Θ` translates all fields.
+- **The stress tensor is not assumed traceless.** Its trace is `-(r̄/a)F - (3/2)∂·R`.
+- **`v` is the expectation of the φ in the anomaly equations.** `φ` constant is excluded (`SYM.phi_not_constant`).
+- `strong_local` is absent. Operators §8 says that no algebra of bounded operators is constructed.
+- Redundant but claimed: `Θ_symm`, `Θ_conserved`, one of the two trace equations, some dimensions. They shorten the
+  bridge and add no strength if the checker is right.
+- Derivable, so not listed: clustering, `v² = ξ`, the `√H` bound on charges, the algebra of `δ`, `δb`, `der` on
+  labels (from `field_injective`).
+- Claimed but not used, so not listed: the localized supercharge (Operators (9)), `dim n = 0` for `n < 6`,
+  multiplicity one, matching with free fields at short distance. The one-loop number 6 is not used.
+- Not in `SYM`: anything that says the theory comes from the lattice or has gauge group SU(2). The name is short for
+  "what the SU(2) construction claims". `Existence` must supply the tie.
+
+## 2. Mismatches
+
+**Changes the theorem's meaning**
+
+1. *One sector, not the constructed state.* The constructed ω is a mixture. `SYM` has a unique vacuum. If ξ ≠ 0, ω
+   itself never satisfies `SYM`. (map 2b)
+2. *`⟨φ⟩ = v ≠ 0`.* In ω, φ has mean zero and there is a ℤ₄ symmetry. Both would contradict `SYM`. (map 24)
+3. *The gap depends on the sector.* `GapOfTheory` gives no common `d` for almost all sectors. (map 25)
+4. *Stress translates all fields.* The numbered theorem covers the multiplet's fields, with a remark up to dimension 4.
+   The general case is one paragraph in MG Sector §2. If it is wrong, `SYM` asks too much. Without it `GapOfTheory` is
+   expected to be false (SYM ⊗ photon). Asked in #1085, question 1.
+5. *ξ ≠ 0.* Newest note only; six older notes call it open. If it fails, `GapOfTheory` is still meaningful but is never
+   applied. Asked in #1085, question 2.
+6. *Almost every coupling.* Not visible in `SYM`; belongs in `Existence`. (map 11)
+
+**Bridge needed**
+
+7. *Error-power ring relation.* The Lean `RotationCollision` assumes `Φ - ξ·1 = q Y` exactly. `SYM` has a family `Y_s`
+   that may grow and an error `s^δ`. Needs the finite-part functional of Descent §2. (map 18)
+8. *`nonscalar`.* The notes average over Spin(4). `ring` says that `Q̄_- Y_s + E_s` is invariant and differs from `D` by an
+   element of `nonscalar`, so it is the average of `D`. Uses complete reducibility and `ShortDistance.covariant`; paper
+   argument, no Lean. Without the invariance the clause would be weaker than the source.
+9. *Expansion in one sector, uniform in directions.* Energy norm §6 passes to almost every sector for all `r` along a
+   given configuration. Doing this for all directions at once, and continuity and power bounds jointly in both points,
+   are inferences from the same argument. They are not written there. (map 20, 21)
+10. *One family of coefficients* that is covariant, continuous and satisfies the bound: from (20) of Energy norm.
+    Compatibility with derivatives and charges is **not** in `ShortDistance`. It has to come from uniqueness of the
+    coefficients up to the remainder.
+11. *`rotation_trivial` for the group.* The note has it for the Lie algebra. For a finite-dimensional representation of
+    a connected group these agree.
+12. *`J_star`.* The note derives it in a paragraph from multiplicity one. Reality of `R` itself is not stated in what I
+    read, so it is not a clause.
+13. *Clean limits of products.* `remainder` uses shrinking densities. The notes use point fields as forms.
+14. *`smooth`.* Defined by smooth orbits. The notes use `⋂ D(Hᵏ)`. They agree by the spectrum condition and Stone's
+    theorem, which must be proved in Lean.
+
+**Wording**
+
+15. `rot` is one representation of SL(2,ℂ)×SL(2,ℂ). The notes state the Lorentz and Euclidean groups separately and
+    get one from the other by continuation.
+16. Normalization `{Q,Q*} = a(H+σ·P)`; the Lean files use `2`. Rescale `Q`.
+17. Spin frame, orientation sign `ς = +1`, and `Q̄ = -Q*` are fixed here. The notes leave the frame free. With
+    `ς = -1` in this orientation `Θ` is not symmetric, so the sign matters.
+18. Spectral statements use Fourier symbols (`SpectrumIn`) and not a joint spectral measure.
+
+## 3. Two clauses added on 29 December
+
+Both were in the proofs of the notes and missing from our first transcription.
+
+- `RingRelation`: `Q̄₋ Y_s + E_s` is fixed by all rotations (OA Ring, proof of Theorem 2). Not claimed for `Q̄₋ Y_s` alone.
+- `curl_exact`: `B` is fixed by the dotted rotations `!![1, t; 0, 1]`, so it is a highest weight vector (OA Curl, Theorem 1 (a), (c)).
+
+## 4. Sanity checks
+
+Proved in Lean 4.32; the files follow with the 4.19 port:
+
+- `superconformal_not_SYM`: if the current multiplet has no anomaly (`ε Q̄R = 0`), `SYM` fails. This is free gluon +
+  gluino *with its own current multiplet*. That the free theory satisfies `Superconformal` is taken from MG README,
+  not proved: the free theory is not constructed in Lean.
+- `SYM.phi_not_constant`, `SYM.nontrivial`: φ is not a number, and `ℂΩ` alone is not a model.
+- `SYM.decoupled_static`: a field that commutes with the smeared energy-momentum density does not move. This excludes
+  SYM ⊗ photon with the SYM part of the stress tensor.
+- `SYM.desc_descends`: `Q̄₋𝖺_β = ∂_{β+}φ`, given the algebra on labels. Tests signs and the factor in `desc`.
+- `mink_lorentz`, `exists_profile`, `MassGap.factor`.
+
+Stated only: `GaplessExcluded` (covers the free theory with any choice of multiplet) and `GaplessFactorExcluded` (SYM ⊗
+anything without a gap, any choice of currents). Both are proved *from* `GapOfTheory`. They are close to it in
+strength, so they are targets and not independent evidence. With total currents only `curl_exact` and
+`rotation_trivial` exclude the photon (MG README, Prop 1, paper proof).
+
+**Could `SYM` be inconsistent?** Then the theorem would be empty. Not excluded. Evidence against:
+
+- The notes claim the clauses for one and the same sector, conditional on their inputs. Exceptions: the inferences
+  in mismatches 8–10. `J_star` is consistent with a real `R` (then `c = -1`, by hand).
+- A script outside this directory: exact arithmetic at random momenta. The equations (13)–(18), symmetry and conservation
+  hold together on a 24-dimensional quotient with φ, F, R and the trace nonzero. This tests transcription of the
+  multiplet only, with the same formulas typed a second time, not the Lean text.
+- A second script: the signs in `lorentz`, `charge_lor`, `R_vector`, `euc` agree with each other. An earlier
+  draft had `euc = x₄ + i x·σ`, which is wrong with this `rot`; that error was found by hand, not by the build.
+- The known contradiction (unique vacuum, ⟨φ⟩ = 0, ξ ≠ 0) is avoided.
+
+No check covers all clauses at once. The weakest points are `condensate`, then `expansion` together with `ring` in one
+sector.
+
+## 5. Missing
+
+- No Lean proof that `δ`, `δb`, `der` on labels satisfy the algebra used in `SYM.desc_descends`.
+- The free theory and the photon are not built in Lean.
+- `ShortDistance` covers two fields. MG Descent uses only pairs; Xu's text allows more. I did not check the later proof
+  for products of three.
