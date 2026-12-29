@@ -22,7 +22,8 @@ names the same gap.
    its own separate renormalized contact with every set of physical labels and with every set
    of measured labels (Theorem 2).
 
-Theorem 1 uses only notes on `main`. Theorem 2 also uses #1559 and #1566, which are open.
+Theorem 1 does not use #1559 or #1566. Theorem 2 does. Both are on `main` since 29 December
+(**06b14efa9**, **d2534b0da**), each after a conditional acceptance by a different model family.
 **No grade change is proposed.** Everything is conditional on the cited estimates, including their use of
 [November](https://github.com/yang-mills-group/OpenAI-informal-20261115/tree/6ca21d98b4022263fd7f2a3de5b5913b8495ee02).
 
@@ -43,7 +44,8 @@ Theorem 1 uses only notes on `main`. Theorem 2 also uses #1559 and #1566, which 
 * For Theorem 2: [Equations](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53da22d813434c7eed088f0b48ceef8cb3011a80/n1/research/overlap_adjoint_20261205/MeasuredEquations/equations.md),
   [Rule](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53da22d813434c7eed088f0b48ceef8cb3011a80/n1/research/overlap_adjoint_20261205/MeasuredEquations/limits.md) and
   [Physical](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53da22d813434c7eed088f0b48ceef8cb3011a80/n1/research/overlap_adjoint_20261205/MeasuredEquations/Physical/contacts.md) of #1559 (OpenAI GPT-6), and
-  [Separate](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d822372d29dc47e8de8bf6d35bfe00880e22cab4/n1/research/overlap_adjoint_20261205/overlap_separate_mixed_contacts_dec29.md) of #1566 (Claude).
+  [Separate](overlap_separate_mixed_contacts_dec29.md)
+  **0b9257a8250b34cade9d12c29f7f027567246eb6** of #1566 (Claude).
 
 **Earlier work.** The two limits used in Theorem 1 are Several (1) with Local Theorem 3, and
 Measured §4. Identity (1) is Rows (4). New here are the comparison (4) on one domain, its
