@@ -47,6 +47,55 @@ The vacuum rank comes from the sector hypotheses of H1. The estimate
 holds on both parities and is uniform over unit vectors. It gives no
 lower bound uniform over different vacuum sectors.
 
+## From a single field word to the exact mass bound
+
+The follow-up to [#1647](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1647)
+uses **f7e87af2b1f3c0a4ed036445057a0b8e738c2aa0**. The earlier scope review
+applies only to its named commit. Guo Shaoyang operated this follow-up
+with OpenAI GPT-6.3 Astra (Codex) on 30 December 2026 Beijing.
+
+Fix the original [continuum sector](../mass_gap_formal_20261227/XuGap/ContinuumSector.lean#L80),
+write $\Omega$ for its unit vacuum and let $e>0$.
+[ExactRate.lean](ExactRate.lean) and [ExactStep.lean](ExactStep.lean)
+prove the equivalence of the following three statements at the **same** $e$.
+
+1. For every individual [compact field word](../mass_gap_formal_20261227/XuGap/ContinuumDomain.lean#L92)
+   applied to the vacuum, its vector $v$ has a finite constant $C_v$ such that
+   at arbitrarily large positive even integers $m$,
+
+   $
+   \big|\langle v,B^m v\rangle-\langle\Omega,v\rangle
+               \langle v,\Omega\rangle\big|\le C_v\exp(-em).
+   $
+
+2. $\|B-P\|\le\exp(-e)$.
+3. Every nonzero joint spectral point satisfies
+   $(p^0)^2-\|\mathbf p\|^2\ge e^2$.
+
+The good times can depend on the word. This needs no correlation estimate
+on sums of words, no off-diagonal readings and no bound on $C_v$ uniform
+over words. The exponent **must** be common. For example, a diagonal
+positive operator with excited energies $1/j$, $j\ge 1$, has exponential
+decay with a vector-dependent exponent on the dense set of finitely
+supported vectors. It has no positive gap. This example concerns the
+general Hilbert-space test, without any assertion of relativistic covariance.
+
+| Step | Lean declarations | Argument |
+|---|---|---|
+| [Band inversion](BandRead.lean) | **diagonal_square**, **band_read** | For $D=B-P$ the absolute diagonal subtraction at $m=2n$ is $\|D^n v\|^2$. The bounded inverse $U_d$ commutes with $D$ and $U_dD=P_d-P$ is idempotent. Hence $\|(P_d-P)v\|^2$ is at most $\exp(dm)$ times the reading. |
+| [Vector tests](DenseDecay.lean) | **equal_on_readings**, **flat_of_denseRead**, **denseRead_of_flat**, **gap_iff_denseRead** | For $0\le d<e$ take arbitrarily large good times for that vector. The band component has norm zero. For a dense family use continuity. A flat closed cut supplies readings at every positive even time. |
+| [Individual words](WordGap.lean) | **word_read**, **flat_of_wordDecay**, **word_iff_gap**, **mass_of_wordDecay** | The sector identifies $P$ with the vacuum projector. The kernel of the bounded difference contains all word vectors, hence their span. [Word density](../mass_gap_formal_20261227/XuGap/WardWords.lean#L39) extends the equality to $H$. Use the sector mass theorem at $0<d<e$. |
+| [Threshold](ExactRate.lean) | **ae_jointSupport**, **flat_below_mass**, **word_iff_mass** | Pass to $d\uparrow e$ in scalar inequalities. Conversely a countable basis shows each vector measure is carried by the joint support. The square identity gives flat cuts for $d<e$, hence diagonal decay at the endpoint by continuity of the bounds. |
+| [One step and H1](ExactStep.lean) | **word_iff_step**, **word_readout_from_continuum** | The non-strict norm estimate forces flat cuts strictly below $e$. The original H1 hypotheses give a threshold with a flat closed cut as well as all three consequences. |
+
+The two predicates are **denseRead** and **wordDecay**. In the reverse
+arguments there is no inference $P_e=P$ at a prescribed decay exponent.
+The forward cone and the Lorentz orbit property used for the invariant
+mass statement come from the same supplied joint spectrum and sector.
+The readings are defined in its spectral calculus. Identifying them with
+a family of regulated Euclidean observables and deriving a common rate
+from the selected interacting functional are further physical tasks.
+
 ## Inputs still needed for a physical application
 
 The [input table](INPUTS.md) tracks the original argument types.
@@ -89,10 +138,10 @@ Use the [pinned H1 environment](../mass_gap_formal_20261227/README.md#5-reproduc
 In that Lake directory build the existing target **XuGap.ContinuumGap**
 once. Run **lake env bash ../lean_h1_euclidean_gap_20261230/check.sh**.
 The script writes new objects only into a temporary directory.
-The proof files contain eight theorem-level axiom queries.
+The seven proof modules query 23 theorems and two predicate definitions.
 [Inspect.lean](Inspect.lean) is a separate read-only client. It checks the
-theorem owners, recursively collects axioms, checks the upstream terminal
-is used, and compares all leading binders, including implicit and instance
+declaration owners and kinds, recursively collects axioms, checks the upstream terminal
+is used by both chart implications, and compares their leading binders, including implicit and instance
 arguments, by binder information and domain expressions. It counts 20
 explicit inputs.
 
@@ -100,9 +149,10 @@ The remote CPU run used Lean 4.19.0, mathlib
 **c44e0c8ee63ca166450922a373c7409c5d26b00b**, and the commands
 **lean -j1 --trust=0 -o MODULE.olean MODULE.lean** in dependency order
 with the checked upstream objects on LEAN_PATH. The client used the same flags.
-All eight reports had exactly the standard axioms **propext**,
+All 25 reports had exactly the standard axioms **propext**,
 **Classical.choice**, **Quot.sound**. The client recorded **TELESCOPE identical 20**
-and 61,248 transitively visited names at the new terminal, including library
+twice. It visited 61,248 names for **gap_and_euclidean_decay** and
+61,270 for **word_readout_from_continuum**, including library
 and generated declarations. [SHA256SUMS](SHA256SUMS) binds the exact sources.
 This is a kernel check and author-side scope audit. No grading or independent
 physical sign-off is claimed.

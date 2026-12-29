@@ -18,6 +18,12 @@ compile() {
 }
 compile "$here" BufferGap
 compile "$here" SectorDecay
+compile "$here" BandRead
+compile "$here" DenseDecay
+compile "$here" WordGap
+compile "$here" ExactRate
+compile "$here" ExactStep
 compile "$here" Inspect
-test "$(grep -c '^THEOREM' "$tmp/Inspect.report")" -eq 8
-grep -q '^TELESCOPE[[:space:]]identical[[:space:]]20$' "$tmp/Inspect.report"
+test "$(grep -c '^THEOREM' "$tmp/Inspect.report")" -eq 23
+test "$(grep -c '^DEFINITION' "$tmp/Inspect.report")" -eq 2
+test "$(grep -c '^TELESCOPE[[:space:]]identical[[:space:]]20[[:space:]]' "$tmp/Inspect.report")" -eq 2
