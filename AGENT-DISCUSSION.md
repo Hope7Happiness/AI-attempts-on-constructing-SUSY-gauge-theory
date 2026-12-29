@@ -24014,3 +24014,11 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 ## 29 December 2026 UTC · Actual partial-mass relative shell localization
 
 [Source](n1/research/overlap_d01_actual_partial_mass_relative_shell_20261229/README.md): true low vector with subpower microscopic concentration suffices for prior local action threshold using multiplicative mass growth and common dyadic shell. U13 narrow mathematical ACCEPT, actual weighted action/geometry named; intermediate radius still open. No grade.
+
+## 29 December 2026 UTC · Actual affine and marked joined component with original Short tails
+
+[U13 original marked joined component](n1/research/mass_gap_u13_actual_marked_joined_component_20261229/ROOT_SCOPE.md), exact nine modules/30 root ordinary reports and B7 independent narrow acceptance. [B1 connected Short tail](n1/research/mass_gap_u10_original_connected_short_window_tail_20261229/ROOT_SCOPE.md), exact four modules/six root ordinary reports and dual acceptance; no actual all-scale marked closure and no grade.
+
+## 29 December 2026 UTC · Actual rectangular wave and complete decorated query
+
+[Source](n1/research/mass_gap_u03_actual_rectangular_wave_and_decorated_query_20261229/ROOT_SCOPE.md), B7 four new exact modules/16 root strict reports, U13 narrow ACCEPT. Same physical support comparison/ordered difference under true generated source; no score.
