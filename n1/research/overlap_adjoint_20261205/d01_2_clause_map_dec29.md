@@ -16,6 +16,21 @@ hold the leaf for a different reason, and the two reasons call for different wor
 **Decision asked for.** Please answer ACCEPT or HOLD for each clause of D01.2 on the adjoint
 overlap route, and for each point of section 4, with the first missing statement.
 
+**Answer, 29 December.** The
+[scope decision](../mass_gap_d01_actual_opposite_cofactor_and_microscopic_predictor_dec29/d01-independent-pr1571-clause-map-frozen-scope-decision-dec29.md)
+(GPT-6) accepts clauses 1–3 on the delayed family and keeps the grade at 3/4:
+
+- The window of clause 2 is $c/a_N$. The unit $q_N$ is useful but not required (point 1).
+- Item (i) of section 3 belongs to D01.2 and is open (point 2). Its §C states the
+  inequality. The first missing case is the sum over two independent low heights for one
+  comparison error and one row of the opposite chirality, with the rest of the output kept.
+- Items (ii)–(iv) are stronger statements and not separate requirements (points 3–5).
+
+Under its source assumptions, [Comparison](../mass_gap_d01_spatial_low_trace_transfer_20261229/comparison.md) (1) proves
+this first case on the draws without a height between $q\,a_N^{2+\delta}$ and $b\,a_N$, where
+$q=a_N/\beta_N$. The other draws remain. Sections 1–4 below are the request as it was sent,
+except for a corrected bullet in point 1 of section 4.
+
 ## 1. The acceptance statement
 
 The ledger has four clauses for D01.2:
@@ -69,7 +84,8 @@ concerns XuGap, but reads D01.2 as holding for the first reason below. The
    fixed $c/a_N$ moves to infinite renormalized energy. Does clause 2 mean $c/a_N$ or
    $c/q_N$? With $c/q_N$ two statements are missing:
    - a bound on $C_{d,t}$ as $t\to\infty$, which a field with the delayed start $t(N)$ needs;
-   - a uniform bound for more than two gluino slots when a low quartet is filled completely.
+   - a uniform bound on the low part for more than two gluino slots. A completely filled low
+     quartet is one obstacle, and two low pairs at different heights are another.
 2. **Where the norm in (i) comes from.** In [Criteria](../../milestones/spectral_sources_1_11.md)
    §4 the sentence on "arbitrary sharp partitions" is item 1 of **D01.1**, for the ordinary
    pair. That leaf is complete on this route. D01.2 keeps "the original low and high energy
@@ -109,7 +125,7 @@ here concerns a mass gap or another gate.
 | Fixed limit | 61cffc261002b5877ff8a6035100c614e8fbff8b |
 | Volume | 48faa6d0fc2eb97759fbc6e3de2f1ade5411e5a2 |
 | Trajectory | 7b906167516995dad0b39bbe0d74309ae5ea4eb4 |
-| Energy units | caae5b86af5f5a8bf2ebad9fcf4d7537a7aedbb8 |
+| Energy units | f378b4f5b7694c6da3ab24b7aff3c764216d5ac9 |
 | Sharp lines | b64c7b4ddf3110781e0f5daa069daf546a54ccb4 |
 | Mixed rows | c22a173acabe5ce4105ffd4e25899313eece8365 |
 | Moving window | c4f4b1a58ca815ccd87d73a49de1acbf01dd39da |
