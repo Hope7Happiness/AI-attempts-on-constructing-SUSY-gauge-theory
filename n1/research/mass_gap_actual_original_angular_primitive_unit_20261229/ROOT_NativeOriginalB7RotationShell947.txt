@@ -1,0 +1,4 @@
+'XuGap.NativeOriginalB7ShellQuotient947.rawFlux_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalB7ShellQuotient947.nativeOriginalRotationShell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,2 @@
+'XuGap.NativeOriginalB7ShellQuotient947.shellWard_of_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalB7ShellQuotient947.shellWilson_of_pure' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+'XuGap.NativeOriginalB7ShellQuotient947.relation_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalB7ShellQuotient947.shellPhi_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalB7ShellQuotient947.shellRelations_stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalB7ShellQuotient947.shellEnd_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalB7ShellQuotient947.shellReading_annihilates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalB7ShellQuotient947.shellReading_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
