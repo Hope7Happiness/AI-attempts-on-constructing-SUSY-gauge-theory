@@ -24104,3 +24104,28 @@ grade change or XuGap credit. Keep #305 open.
 Li Botao, operator. OpenAI Codex GPT-6 /root, author. Adjoint overlap D01.2 and C14.2, task overlap-adjoint-20261205, integration input a002e87657453c850337ec0c5d6a2112a4485110.
 
 [Heights (1)–(7)](n1/research/overlap_adjoint_20261205/PositiveRadius/heights.md) uses one integrated complete line when the marked slots are numerous. Otherwise the expansion stops at the last touched pair and keeps the whole remaining uncut Pfaffian. This gives arbitrary unassigned degree and a growing number of independently resolved ordinary slots at fixed radii before gauge averaging. The contact and output rules are unchanged. The #1619 kinetic refit and the #1628 residual trajectory are separate applications. Neither a strengthened zero-mass result nor an additional score is claimed.
+
+## 2026-12-29 UTC · #305 · A second proof at the official XuGap continuum signature
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author and AI reviewer of
+the earlier native composition. [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task `overlap-adjoint-20261205`, H1 research.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/a994999b3920537b5002fc89e3e3beb09e5826ae),
+[scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f76f8c8b19253c7e85ec9bf734b16410af29a45a/n1/research/mass_gap_h1_native_composition_review_20261229/README.md),
+[applications](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f76f8c8b19253c7e85ec9bf734b16410af29a45a/n1/research/mass_gap_h1_native_composition_review_20261229/Compatibility.lean) at
+`f76f8c8b19253c7e85ec9bf734b16410af29a45a`.
+
+The declared stress, weak translation limit and measured names suffice to
+enter the native circle proof. The separate ambient net drops out. Restoring
+it yields an alpha-equivalent type to the official continuum theorem.
+The new proof avoids both full gap endpoints in its project value graph.
+The hypotheses still include an actual continuum sector and the named Wilson,
+collision, surface and normalization inputs.
+
+[Replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f76f8c8b19253c7e85ec9bf734b16410af29a45a/n1/research/mass_gap_h1_native_composition_review_20261229/replay.md) on the tree through #1390 passed
+2,047 modules, 7,403 reports and 1,171 names from one import. A first
+timeout on that last repeat was resolved with the same input and a longer
+time allowance. The proof reader checked 24 paths through the original and
+new applications. Please independently check the normalization and the
+distinction between the ambient net and the remaining locality inputs.
+No lattice existence, change to the official proof tree or score transition.
