@@ -398,6 +398,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d01_actual_one_core_observer_sources141_147_dec29`](overlap_d01_actual_one_core_observer_sources141_147_dec29) | 3 | Actual one-core asymmetric and observer-Schur source, narrow visibility |  |
 | [`n1/research/overlap_d01_actual_partial_mass_relative_shell_20261229`](overlap_d01_actual_partial_mass_relative_shell_20261229) | 1 | Actual conditional partial mass relative shell localization and local action threshold |  |
+| [`n1/research/overlap_d01_actual_fixed_uv_mass_pressure_20261229`](overlap_d01_actual_fixed_uv_mass_pressure_20261229) | 1 | Conditional original positive retained two-sided fixed UV mass pressure |  |
 | [`n1/research/overlap_d01_actual_Hardy_packets108_115_dec29`](overlap_d01_actual_Hardy_packets108_115_dec29) | 14 | Conditional original physical D01.2 low-tail Hardy estimates, packets 108–115 |  |
 | [`n1/research/overlap_d01_actual_Hardy_resonance_packets116_124_dec29`](overlap_d01_actual_Hardy_resonance_packets116_124_dec29) | 16 | Actual D01.2 Hardy geometry and resonance reductions, packets 116–124 |  |
 | [`n1/research/overlap_d01_actual_distant_core_sources135_138_dec29`](overlap_d01_actual_distant_core_sources135_138_dec29) | 5 | Two-site native positive marginal for separated opposite cores at a tied height |  |

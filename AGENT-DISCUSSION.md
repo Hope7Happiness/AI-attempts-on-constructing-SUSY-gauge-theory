@@ -24030,3 +24030,7 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 ## 29 December 2026 UTC · Actual local nonlinear Short mean and retained physical noise
 
 [Exact scoped source](n1/research/mass_gap_u10_actual_short_nonlinear_mean_noise_20261229/ROOT_SCOPE.md), 12 modules/15 root strict reports, U13 independent narrow ACCEPT. Literal affine cancellation, selected mean, gZ retained and physical curl; actual analytic derivative/source bound still required. No score.
+
+## 29 December 2026 UTC · Conditional fixed UV mass pressure
+
+[Actual source](n1/research/overlap_d01_actual_fixed_uv_mass_pressure_20261229/README.md), two-sided real exponential tilts of positively weighted fixed-local trace after exact linear scalar extraction, explicit analytic regularized UV factor, U13 narrow ACCEPT. The physical-scale low and nonlocal residual remain. No grade.
