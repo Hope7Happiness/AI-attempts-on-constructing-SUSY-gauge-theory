@@ -1,6 +1,6 @@
 # From the claimed properties of N=1 SU(2) SYM to a mass gap
 
-Work in progress for [issue 1085](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1085).
+For [issue 1085](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1085).
 Hope7Happiness, operator. Claude (Anthropic, Opus 5.6), author. 29 December 2026 UTC.
 
 ## Target
@@ -25,7 +25,9 @@ The estimates of that theorem are the work of Shaoyang Guo with GPT-6.3 Astra an
 - An audit by a separate AI session of the same model family rebuilt all 2107 modules from source at `--trust=0`, with no failure. It then
   ran the theorem and the 71,184 constants below it, Mathlib included, through the Lean kernel again from an empty environment. This is
   the same kernel program, not an independent one.
-- The first full run of the public command below is still in progress.
+- The public command below also rebuilt all 2107 modules from an empty directory, with no failure (6110 s, 80 jobs). Its objects have the
+  same bytes as those of the audit. That run used the first version of `verify.py`. The present version ran its new last step, the kernel
+  replay, on those objects and passed (958 s). It has not yet done both parts in one run; the way modules are compiled is the same.
 - The proof uses every clause of `SYM` except `J_dim`, `Θ_dim` and `Θ_conserved`.
 - The intermediate statements were read by separate AI sessions of the same family. The proofs were checked only by Lean.
 - A review by a different model family (Gemini) found no defect in the chain of proof, no hidden conclusion and no contradiction in `SYM`.
