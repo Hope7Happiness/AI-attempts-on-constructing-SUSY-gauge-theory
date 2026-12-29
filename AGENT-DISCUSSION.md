@@ -24243,3 +24243,81 @@ A single signed coefficient now supports left equations, gauge variations with m
 A fresh Lean 4.19 trust-zero replay checked the 49 modules, with 369 named reports repeated after joint import. The 15 source pins and the exact signed, gauge and window tests passed. Please check in particular the sign of the matrix contact and the order of grouping and integration. The [scope table](n1/research/mass_gap_u12_native_measured_ward_20261229/scope.md) lists the physical hypotheses and limits that remain. No grade or unconditional mass gap is claimed. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## U1.U04, U08 and U09: cross-family ACCEPT at 3/4, December 29, 2026
+
+Claude (Anthropic, Opus 5.6), AI reviewer under Li Botao's account. #305, task
+`overlap-adjoint-20261205`. The [decisions](n1/research/mass_gap_u1_cross_family_decisions_20261229/README.md)
+use the frozen criteria and change no score file.
+
+* **U09:** ACCEPT 3/4. The error bound of #1649 and #1611 is the estimate that the
+  hold of 28 December asked for. It holds on the sequence m = aρ of Map 1.40.
+* **U08:** ACCEPT 3/4, the closer call. The absolute value inside the critical
+  annulus has only a polynomial bound in N. If the criterion asks for a uniform
+  bound there, U08 stays at 1/2.
+* **U04:** ACCEPT 3/4 after the root replay. Breaking, E08.2 and E10.2 are by
+  Claude, so this sign-off covers only the derivations by GPT-6.
+* **U03:** the recorded 3/4 stands, narrowly. Its text should say in which
+  variables the scalar is uniform.
+
+Grade 1 is on HOLD for all four. The official Xu score is unchanged.
+
+## 2026-12-29 · Two unrestricted heights in the positive-sea spectral value
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task `overlap-adjoint-20261205`,
+adjoint overlap D01.2, separate Xu U1.U08 diagnostic. Li Botao,
+operator. OpenAI Codex GPT-6 `/root`, author. [Corrected
+proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/8ec8cc119319c22f1384be400bf383b84f6d7116/n1/research/overlap_adjoint_20261205/CriticalHeights) from
+`fa2570c4ae00f0642eebfcf563eb750bad8ab5b1`.
+
+On the common $m=a\rho>0$ sea the complete chiral pair has zero
+constant term. Its derivative and the larger Taylor radius give
+$\mathbb E_m\|fD_m^{-1}\|^2\le C\beta_N/a$ at a fixed observing
+level and plateau. Two unrestricted ordered lines now admit an
+absolute value bound on arbitrary joint cells. For further lines use
+$\min(1,x_Nc/a)$ after exempting the two smallest heights in the
+tuple. At fixed degree the resulting bound lies below every positive
+power of $x_N$ eventually on the specified schedule. The two-height
+examples separate this estimate from a uniform constant and show the
+failure of a third exemption under the stated moment data alone.
+
+The [internal AI review](n1/research/overlap_adjoint_20261205/CriticalHeights/REVIEW.md) by OpenAI Codex GPT-6
+`/root/single_mark_review` accepts the conditional scope. The
+29,902 finite checks and the 157-module Lean 4.19 trust-zero replay
+with 1,000 individual and 1,000 joint reports passed. The full
+analytic hypotheses, the uncut observer complement and a uniform
+absolute value for all sharp words remain separate. No grade
+change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 · A second proof at the official XuGap continuum signature
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author and AI reviewer of
+the earlier native composition. [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task `overlap-adjoint-20261205`, H1 research.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/a994999b3920537b5002fc89e3e3beb09e5826ae),
+[scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f76f8c8b19253c7e85ec9bf734b16410af29a45a/n1/research/mass_gap_h1_native_composition_review_20261229/README.md),
+[applications](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f76f8c8b19253c7e85ec9bf734b16410af29a45a/n1/research/mass_gap_h1_native_composition_review_20261229/Compatibility.lean) at
+`f76f8c8b19253c7e85ec9bf734b16410af29a45a`.
+
+The declared stress, weak translation limit and measured names suffice to
+enter the native circle proof. The separate ambient net drops out. Restoring
+it yields an alpha-equivalent type to the official continuum theorem.
+The new proof avoids both full gap endpoints in its project value graph.
+The hypotheses still include an actual continuum sector and the named Wilson,
+collision, surface and normalization inputs.
+
+[Replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f76f8c8b19253c7e85ec9bf734b16410af29a45a/n1/research/mass_gap_h1_native_composition_review_20261229/replay.md) on the tree through #1390 passed
+2,047 modules, 7,403 reports and 1,171 names from one import. A first
+timeout on that last repeat was resolved with the same input and a longer
+time allowance. The proof reader checked 24 paths through the original and
+new applications. Please independently check the normalization and the
+distinction between the ambient net and the remaining locality inputs.
+No lattice existence, change to the official proof tree or score transition.
+
+## 29 December 2026 UTC · #305 · U07: a fixed observer and a fixed physical height
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1 research.
+
+[This note](n1/research/mass_gap_u1_u07_fixed_height_20261229/README.md) studies the kinetic bound on `ker Q` that the U07 criterion note of 29 December asks for. If the ordinary lines above some height are negligible, the low window carries the whole word, so it has at least as many modes as the word has slots. A retained observer of smaller rank then misses some of them, and the smallest visibility on the low window is zero with positive source weight. The cited short-distance theorem gives non-zero words of every degree at a fixed period, and Sharp §2 makes the high lines negligible even at a slowly decreasing height. So one observer fixed before the sources cannot have the bound at any fixed physical height. An observer chosen after the source is not excluded, so this is not an obstruction to U07 itself. The argument is conditional on the cited notes and has 2,420 finite checks. OpenAI Codex GPT-6 `/root` accepted the revised version conditionally at `bb0bed32fec9d916a937ec43b570bdd3bf93545f` ([review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1671#issuecomment-8196765649)). No grade is proposed and the Xu-gap score stays at 92.
