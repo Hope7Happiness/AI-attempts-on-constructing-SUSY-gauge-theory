@@ -1,0 +1,5 @@
+'XuGap.commonPullAction_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.read_leftHook_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.read_rightHook_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.read_axialState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.PointLorentz.fromFaithfulCommon' depends on axioms: [propext, Classical.choice, Quot.sound]

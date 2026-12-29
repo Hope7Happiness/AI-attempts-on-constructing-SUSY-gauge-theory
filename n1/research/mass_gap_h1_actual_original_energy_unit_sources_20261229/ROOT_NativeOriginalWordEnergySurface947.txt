@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.actual_half_sites_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.surface_of_originalWordEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
