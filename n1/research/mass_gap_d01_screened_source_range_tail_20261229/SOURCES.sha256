@@ -1,6 +1,9 @@
 e89b99bea5dc6419295cc2810d7f198b678d29994c718636203ac7dab6fc91a4  D01-1416-deterministic-cell-mean-rare-subset-and-concentration-scope-HOLD-600-dec29.md
 dafff219ae71ac365b2b9f0339546469937de3ddd98dad0da561f3dad4d24618  D01-1416-high-moment-source-independent-peer-receipt-600-dec29.md
 848f25bfb1caf07b06d307797fcee461de0827df8cd73c06311866efd0991bb8  D01-1416-original-fixed-source-high-centered-moments-rare-cell-full-sharp-tail-600-dec29.md
+251f8936b43ae8d0954c16c5aef5ce273ecf15430cd792d04385267884e46f83  D01-Q-native-two-loop-independent-peer-600-dec30.md
+847e44be6ae708f96b96a28e2ae8b9de3bb368b233190a08b68507a9968c5e84  D01-actual-measured-Q-low-detection-pair-path-variance-two-loop-criterion-600-dec30.md
+2a8cb6d6609962f2c0301ce74ec7ab83c7c648dbecfea6cb8459588939436d07  D01-actual-measured-direct-Q-vs-native-four-box-low-projector-holonomy-600-dec30.md
 cb2525bdf1b58666ca5d59bfc1a20e8d61925ddfe139b0fa5c7d40010304536c  D01-actual-rank-two-four-separated-physical-source-degree-six-restricted-tail-600-dec29.md
 fff1be30e418397242f2efa4edd3e246c09da20f79f23e6e4f66c329ecb5d8c3  D01-actual-variable-retained-defect-cumulative-augmented-Schur-locality-600-dec30.md
 b582b3fe7cabbfc53d031db477f02cf2b8ae6d17407c317cfc605785618ba6d6  D01-balanced-kernel-four-analytic-sign-cell-nullity-and-transversality-600-dec29.md
@@ -9,9 +12,12 @@ fe8c102a7222e237f086414ca494ebe0b54be108392b10f47776b43cdd5591cd  D01-covariant-
 da3c9c8abc07682be0bdaf9d7f8a3c33839792ca712f3a00236f9fe6057631bc  D01-cumulative-augmented-Schur-nested-path-regular-patch-extension-600-dec30.md
 8432b47bc2a8d974c5f818b2525825ffe3e35da9ba6bae7278d191dd9dc39242  D01-cumulative-augmented-Schur-uniform-coarse-locality-flat-and-actual-conditions-600-dec30.md
 276ecc924c93e2489c340c0f256295fa53527a2c02638522f8cc9f023404250a  D01-deterministic-local-Dirichlet-heat-polynomial-concentration-witness-600-dec29.md
+bb32d480343480b9830595bc86b47e029a221be356ceb6d2afd2c7cbe841ff10  D01-direct-native-low-detection-overlap-row-variance-rank-obstruction-600-dec30.md
+752691b0c9824824059aedf731d8f058a59a73b4e2c2c8e2dae45bf3105de0b4  D01-direct-native-one-loop-variance-rank-independent-peer-600-dec30.md
 a4d3c36d3af68a19460b2f43ac767623395e843c4547d287ac0b4dee08ff86bb  D01-disparate-and-kernel-four-peer-receipts-600-dec29.md
 1821c9bca581f6d158839deefa15518276c3b95293e22c30666e1dccc4bac58b  D01-fixed-separated-four-region-visibility-or-three-cell-concentration-600-dec29.md
 abfb5c52b08684eaaa16b79e000a8f349dac273935c3d1422c742cd38e6a261d  D01-kernel-four-positive-single-line-separated-source-trace-600-dec29.md
+b365a64bc430e2d2304a079d16a12ee7ab49d82d6c71653394ef0e2b75bc2b95  D01-measured-high-to-native-kernel-high-restricted-low-Hilbert-transfer-600-dec30.md
 8a1487a1d0a6f82d38c056c6d6e6b6d825d496549e81ef29ef8b0a01dd0628a1  D01-native-full-column-joint-concentration-independent-peer-600-dec30.md
 d0f6702484b5a2193bd32939ad67eac8358470391a7b4cbc57ac8f78e4f458c3  D01-native-source-column-nonlinear-reference-independent-peer-600-dec30.md
 6a89f4b1dcf1d103c96dab6f43254560ebc72d31eae3a73ea4ac8a4bc264d7c6  D01-native-stationary-graph-contraction-not-actual-Schur-high-compare-600-dec30.md
@@ -32,6 +38,6 @@ f6d38defc2bb9035edc769acaceb55c1436087b332f3ccc3a1e2123d06d07108  D01-stationary
 43c11062605e519f9ad75bc19f094bbd6bed50cf4497885ed059f91c44f96b7a  D01-stopped-local-shifted-Schur-coarse-concentration-detector-inertia-600-dec29.md
 4a7cf761431061e8aafb3dfebd345d708cb6add4926b0f25bbb235234fee9509  D01-three-cell-concentration-original-Startup-rarity-comparison-HOLD-600-dec29.md
 21aa6be657e8466e2db16ce1fdaa3f21937c118c3ac77c8e99c00dd9ae51b3fd  D01-variable-rank-actual-cumulative-Schur-independent-peer-600-dec30.md
-8dfc6dfc61aefa94c7b4a47d87e11cdacc34d59bc172f74c967d9ccddeb5672a  README.md
+239cfbd5bbfc8099cebef724a767be6cc16a4e068846b566756cf1832af5ead8  README.md
 f2bbb7d85df41a90886e2418381e612b8e554299e8fda3eafa3ff18d865ad90c  ROOT_HIGH_CENTERED_MOMENT_EXPONENTS.txt
 13a95ef5a3020b575c272768a32ed328efb1f0c0326f2dff003d585654b93db2  check_source_centered_degree_exponents_dec29.py
