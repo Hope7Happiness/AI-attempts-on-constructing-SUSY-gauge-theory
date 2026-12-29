@@ -1,0 +1,5 @@
+'XuGap.NativeSchwartz.nativePhysicalPointEval_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativePhysicalQ_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativePhysicalSign_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativePhysicalIBP_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativePhysicalReferenceShell' depends on axioms: [propext, Classical.choice, Quot.sound]

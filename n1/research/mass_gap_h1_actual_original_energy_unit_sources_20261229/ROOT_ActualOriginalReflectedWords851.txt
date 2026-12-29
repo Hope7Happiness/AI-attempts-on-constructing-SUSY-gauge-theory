@@ -1,0 +1,12 @@
+'XuGap.NativeOriginalSpectatorSupports947.actualOriginalReflectedWord_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.actualOriginalReflectedWord_parityCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.actualOriginalReflectedWord_prefixCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.actualOriginalReflectedWord_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

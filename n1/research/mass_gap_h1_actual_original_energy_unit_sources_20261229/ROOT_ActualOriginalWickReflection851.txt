@@ -1,0 +1,5 @@
+'XuGap.actualOriginalWickReflection_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalWickReflection_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalWickReflection_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalWickReflection_invol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalWickPhase' depends on axioms: [propext, Classical.choice, Quot.sound]

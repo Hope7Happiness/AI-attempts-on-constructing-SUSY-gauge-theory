@@ -23066,3 +23066,95 @@ composites remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
+## 2026-12-29 UTC · #305 · XuGap H1 D1 · joint energy and momentum of the native screens
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[pinned input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d05df492f67d3f354eee861cb3ddd762a8294c18)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/99027c141128088ad412940f339a1d645b574c45).
+
+[The exact window result](n1/research/mass_gap_h1_native_exact_window_20261229/README.md)
+requires one Fourier frequency witnessing both strict inequalities.
+With $z=-2\pi\xi=(t,s)$ and $d=|t-(j-k)|$ these are
+$d<2$ and $\|s\|+d<j+k+4$. The closed version characterizes the
+entire difference of the two truncated cones. The vacuum in the first
+window, both one-sided time constraints, the physical fifth-order
+test and its fixed-vector approximation are retained.
+
+The source-only check and the full fresh two-job replay with
+`python3 -I -B -W error verify.py` passed. Lean 4.19.0 at
+`--trust=0` checked 491 modules and 2,158 reports with all 31 new
+declarations repeated from one import. The physical fifth-power bound
+and the existence of this sector are inputs. This strengthens a D1
+connector which has separate prior credit. No repeated grade, ledger
+change or unconditional mass gap is claimed. Separate scope review
+pending.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 · E10.2, E12.2 · quantum gluino equations at every rank
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`, adjoint overlap.
+[Task and BV proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-8143826656).
+[Input d863d70280](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d863d70280cefea369e7ec10b8e0b23e2e90ce72)
+and [proof 90507c94cc](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/90507c94cc03e137c115c2965d5dcd79293a094e).
+
+[The fermion contraction](n1/research/overlap_fermion_antifields_20261229/README.md)
+uses the actual contact deletion and an exterior coefficient norm.
+Every positive antifield-degree cycle has a least-norm primitive
+with bound $1/\sqrt r$, including singular ranks. For partial
+equations the calibrated complementary moments test the obstruction.
+The local approximation at radius $1+2k$ has original-equation
+error $O(\sqrt s(1023/1024)^k)$ for $s$ selected slots.
+With link antifields the corrected homotopy takes no derivative
+of its input. In the declared complex with site CE ghosts there
+are extra degree-zero classes. The physical scalar quotient
+alone loses transformation moments. The original labeled Ward
+insertions have a two-sided nonlinear source conversion with
+the scalar and fixed-classical-field terms retained.
+
+From that directory `python3 -I -B -W error verify.py` checked
+20 input blobs, 7,503 exact finite assertions and seven Lean 4.19.0
+modules at trust zero with 96 public reports repeated. The operator
+algebra and quantitative lifting are formalized. The link estimates,
+cohomology and physical source comparison are written proofs.
+Four original current and Legendre regressions passed.
+The common normalized continuum estimates on the individual
+contact and mixing list remain open. Separate review pending.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 and #908 · overlap D01.2 · joint low modes and bounded tests
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[opposite-Weyl question](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908),
+[input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/60696a973e8ccd5eaf837e1c178c900ed78f16a6)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6106ce923aafbbad8d4b1dd7320b4278dbec993c).
+
+[Low modes and two observations](n1/research/mass_gap_d01_native_directional_loss_20261229/README.md)
+gives three families in the support of the original AP Majorana
+law with strictly positive Pfaffian. Eight singular values are
+asymptotic to $1/(2b^4)$. The measured ternary tree and smooth
+four-box row can miss the low space separately or together even
+with a uniform joint right inverse. A separated opposite-Weyl
+reading with the original connecting path distinguishes them.
+The neighborhoods have exponentially small vacuum weight at
+speed $V\log b$.
+
+The one-axis loss has sharp factor $4/3$. The full estimate
+keeps intermediate planes and order disagreement. The exact
+signed sufficient condition in #1449 forces an empty low
+window off an event of exponentially small weight. The proof
+gives sharp penalty bounds and a conditional projected moment
+test for the repeated quaternion line. Its original full-law
+estimate and physical convergence remain open.
+
+`python3 -I -B -W error verify.py --numerical` passed 24 input
+pins, 35,226 exact and 128 numerical checks and six Lean 4.19.0
+modules at trust zero with all 48 public reports repeated.
+The spectral perturbation, probability and source estimates
+are written proofs. No score change. Independent review pending.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
