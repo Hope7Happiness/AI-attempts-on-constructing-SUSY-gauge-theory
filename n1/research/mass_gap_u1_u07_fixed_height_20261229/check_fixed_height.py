@@ -2,6 +2,7 @@
 
 Part A: random charge-symmetric Ginsparg-Wilson matrices with prescribed heights.
 Part B: free adjoint Majorana bilinears at small pair size.
+Part C: the free spinor kernel on an antiperiodic torus of side one at short distance.
 Nothing here samples the interacting theory.
 """
 import itertools
@@ -151,8 +152,41 @@ def part_b():
     return rows
 
 
+def part_c():
+    """Heat kernel form of the gradient of the Green function, minus its infinite-volume part."""
+    n = np.arange(-60, 61)
+    time = np.exp(np.arange(-13, 3.5, 0.01))
+    direction = np.array([0.5, 0.1, -0.3, 0.8])
+    direction /= np.linalg.norm(direction)
+    out = []
+    for r in (0.2, 0.1, 0.05, 0.025):
+        whole, single = np.ones((4, len(time))), np.ones((4, len(time)))
+        for mu in range(4):
+            for i in range(4):
+                y = r * direction[i] + n[:, None]
+                g = np.exp(-y * y / (4 * time)) / np.sqrt(4 * math.pi * time)
+                if i == mu:
+                    g = -y / (2 * time) * g
+                whole[mu] *= ((-1.0) ** n) @ g
+                single[mu] *= g[60]
+        torus = (whole * time).sum(1) * 0.01
+        plane = -2 * direction / (4 * math.pi ** 2 * r ** 3)
+        ok(np.allclose((single * time).sum(1) * 0.01, plane, rtol=1e-3), "infinite kernel")
+        difference = ((whole - single) * time).sum(1) * 0.01
+        ok(np.allclose(torus, plane, atol=0.05 * np.linalg.norm(plane)), "same short distance")
+        out.append(np.linalg.norm(difference) / np.linalg.norm(plane))
+    ratios = [out[i] / out[i + 1] for i in range(3)]
+    # The difference is harmonic near zero. Cubic symmetry removes its quadratic part,
+    # so its gradient is of order r^3, against r^-3 for the kernel.
+    ok(abs(ratios[-1] - 64) < 0.5, "sixth power of distance over side")
+    return out
+
+
 part_a()
 errors = part_b()
+torus_errors = part_c()
 print("relative cluster errors at pair size 0.4, 0.2, 0.1, 0.05:",
       " ".join(f"{e:.1e}" for e in errors))
+print("relative torus errors at distance/side 0.2, 0.1, 0.05, 0.025:",
+      " ".join(f"{e:.1e}" for e in torus_errors))
 print(f"{count} checks passed")
