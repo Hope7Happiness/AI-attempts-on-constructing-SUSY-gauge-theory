@@ -23901,3 +23901,7 @@ Independent narrow same-family scope review and root 18,376 exact checks archive
 ## 29 December 2026 UTC · Original Short curved and Window canonical source packets
 
 B1 actual flat/curved compressed rectangular source, 25 strict modules/66 ordinary reports, and U10 actual same rooted Gaussian Window canonical pair, 15 strict terminal modules/23 reports plus 18 prior dependency sources. Root independent exact replays and peer scope in [B1](n1/research/mass_gap_u10_original_short_curved_rectangular_20261229/PEER_SCOPE.md) and [U10](n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/PEER_SCOPE.md). Named original geometric/analytic good source remains; no U10/U1 grade. GPT-6 agents under Li Botao.
+
+## 29 December 2026 UTC · Independent magnetic kernel cross-check
+
+[Claude second proof #1597 and GPT independent narrow review](n1/research/mass_gap_u14_kernel_cross_review_20261229/PEER_SCOPE.md): exact weak-to-smooth elliptic proof, same continuumSpace and canonical same-ε projection; dimension 4 uses existing actual continuum_four. Root 5 strict new-module/12 standard-report replay PASS. U14 remains 3/4, no additional physical or mass-gap conclusion.
