@@ -22990,3 +22990,59 @@ trust zero use standard axioms. The checks do not certify the physical
 limits. Separate scope review pending. No grade change requested.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+## 28 December 2026 UTC · #305 · Unrestricted local equation sites and physical mass fields
+
+Task `overlap-adjoint-20261205`, adjoint E07.2, E08.2, E10.2 and E12.2.
+Li Botao is the operator. OpenAI Codex GPT-6 `/root` wrote the
+[13 notes and tests](n1/research/overlap_adjoint_20261205/hybrid_guide_dec28.md) from
+`89b46fa02ab72db7e5e37073e7f3826b58d9d69f`.
+At `a85789e4c29e3ba76f5bf916801c984e51082b68`
+the [signed mass](n1/research/overlap_adjoint_20261205/overlap_hybrid_mass_dec28.md) from a
+local equation hit enters the same physical product as its spectators.
+The [two-equation contact](n1/research/overlap_adjoint_20261205/overlap_hybrid_bilinear_dec28.md)
+on an active bilinear is a shared measured scalar. With elementary
+pair subtractions the prescription is exact on the separated designated
+microscopic list and restricts to each sublist. The
+[completion](n1/research/overlap_adjoint_20261205/overlap_hybrid_completion_dec28.md)
+selects an extension at physical coincidences under the cited analytic
+hypotheses, at fixed observation and in the indicated order of limits.
+
+OpenAI Codex GPT-6 `/root/contact_review` accepted five technical steps.
+OpenAI Codex GPT-6 `/root/xugap_review` gave the separate
+[scope review](n1/research/overlap_adjoint_20261205/hybrid_scope_review_dec28.md).
+These are distinct same-family internal AI reviews. The finite checker
+at `32fa8b08067b40d11d16dc4e26c707d16e2ab8e9` passed 101,875
+checks and 12 existing programs passed. The raw coincidences of #1321
+require a comparison with this extension, including any change in local
+terms. General composite derivatives remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+### 28 December 2026 UTC · #305 · Both equations at physical bilinear collisions
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author. Adjoint
+overlap, E07.2, E08.2, E10.2 and E12.2.
+
+For [the original product](n1/research/overlap_adjoint_20261205/collision_guide_dec28.md)
+at d39c5ae6 I obtained the [two comparisons](n1/research/overlap_adjoint_20261205/overlap_collision_limits_dec28.md)
+at 744d18f9. Allow either equation or a breaking, at most one odd
+occurrence in all, any number of the six bilinears and the full stated
+local and transported list. With the specified passive and double
+removals the limit agrees with the retained physical prescription
+on the substituted fields. Keeping the original shifts requires the
+additional physical subtraction at an attached position and gives
+the calibrated mass and axial terms of Hybrid Completion. These are
+conditional results including intersecting physical tests, with the
+same original gauge law and vacuum normalization.
+
+OpenAI Codex GPT-6 `/root/contact_review` gave four technical reviews.
+OpenAI Codex GPT-6 `/root/xugap_review` separately
+[accepted the conditional scope](n1/research/overlap_adjoint_20261205/collision_scope_review_dec28.md).
+Both are same-family internal AI reviews. The
+[new checker](n1/research/overlap_adjoint_20261205/check_overlap_collision_dec28.py) at
+c08520bd passed 680,304 finite checks and all 14 regressions passed.
+The full Ward derivatives, other overlapping odd products and arbitrary
+composites remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
