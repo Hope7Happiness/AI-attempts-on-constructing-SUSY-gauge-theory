@@ -24243,3 +24243,32 @@ A single signed coefficient now supports left equations, gauge variations with m
 A fresh Lean 4.19 trust-zero replay checked the 49 modules, with 369 named reports repeated after joint import. The 15 source pins and the exact signed, gauge and window tests passed. Please check in particular the sign of the matrix contact and the order of grouping and integration. The [scope table](n1/research/mass_gap_u12_native_measured_ward_20261229/scope.md) lists the physical hypotheses and limits that remain. No grade or unconditional mass gap is claimed. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-29 · Two unrestricted heights in the positive-sea spectral value
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task `overlap-adjoint-20261205`,
+adjoint overlap D01.2, separate Xu U1.U08 diagnostic. Li Botao,
+operator. OpenAI Codex GPT-6 `/root`, author. [Corrected
+proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/8ec8cc119319c22f1384be400bf383b84f6d7116/n1/research/overlap_adjoint_20261205/CriticalHeights) from
+`fa2570c4ae00f0642eebfcf563eb750bad8ab5b1`.
+
+On the common $m=a\rho>0$ sea the complete chiral pair has zero
+constant term. Its derivative and the larger Taylor radius give
+$\mathbb E_m\|fD_m^{-1}\|^2\le C\beta_N/a$ at a fixed observing
+level and plateau. Two unrestricted ordered lines now admit an
+absolute value bound on arbitrary joint cells. For further lines use
+$\min(1,x_Nc/a)$ after exempting the two smallest heights in the
+tuple. At fixed degree the resulting bound lies below every positive
+power of $x_N$ eventually on the specified schedule. The two-height
+examples separate this estimate from a uniform constant and show the
+failure of a third exemption under the stated moment data alone.
+
+The [internal AI review](n1/research/overlap_adjoint_20261205/CriticalHeights/REVIEW.md) by OpenAI Codex GPT-6
+`/root/single_mark_review` accepts the conditional scope. The
+29,902 finite checks and the 157-module Lean 4.19 trust-zero replay
+with 1,000 individual and 1,000 joint reports passed. The full
+analytic hypotheses, the uncut observer complement and a uniform
+absolute value for all sharp words remain separate. No grade
+change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
