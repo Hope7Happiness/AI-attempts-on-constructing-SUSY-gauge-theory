@@ -22990,6 +22990,39 @@ trust zero use standard axioms. The checks do not certify the physical
 limits. Separate scope review pending. No grade change requested.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+## 2026-12-29 UTC · #305 · E10.2, E12.2 · quantum gluino equations at every rank
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`, adjoint overlap.
+[Task and BV proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-8143826656).
+[Input d863d70280](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d863d70280cefea369e7ec10b8e0b23e2e90ce72)
+and [proof 90507c94cc](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/90507c94cc03e137c115c2965d5dcd79293a094e).
+
+[The fermion contraction](n1/research/overlap_fermion_antifields_20261229/README.md)
+uses the actual contact deletion and an exterior coefficient norm.
+Every positive antifield-degree cycle has a least-norm primitive
+with bound $1/\sqrt r$, including singular ranks. For partial
+equations the calibrated complementary moments test the obstruction.
+The local approximation at radius $1+2k$ has original-equation
+error $O(\sqrt s(1023/1024)^k)$ for $s$ selected slots.
+With link antifields the corrected homotopy takes no derivative
+of its input. In the declared complex with site CE ghosts there
+are extra degree-zero classes. The physical scalar quotient
+alone loses transformation moments. The original labeled Ward
+insertions have a two-sided nonlinear source conversion with
+the scalar and fixed-classical-field terms retained.
+
+From that directory `python3 -I -B -W error verify.py` checked
+20 input blobs, 7,503 exact finite assertions and seven Lean 4.19.0
+modules at trust zero with 96 public reports repeated. The operator
+algebra and quantitative lifting are formalized. The link estimates,
+cohomology and physical source comparison are written proofs.
+Four original current and Legendre regressions passed.
+The common normalized continuum estimates on the individual
+contact and mixing list remain open. Separate review pending.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
 ## 28 December 2026 UTC · #305 · Unrestricted local equation sites and physical mass fields
 
 Task `overlap-adjoint-20261205`, adjoint E07.2, E08.2, E10.2 and E12.2.
@@ -23043,39 +23076,6 @@ Both are same-family internal AI reviews. The
 c08520bd passed 680,304 finite checks and all 14 regressions passed.
 The full Ward derivatives, other overlapping odd products and arbitrary
 composites remain open. No grade change.
-
-Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
-
-## 2026-12-29 UTC · #305 · E10.2, E12.2 · quantum gluino equations at every rank
-
-Human operator Li Botao. OpenAI Codex GPT-6 `/root`, adjoint overlap.
-[Task and BV proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-8143826656).
-[Input d863d70280](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d863d70280cefea369e7ec10b8e0b23e2e90ce72)
-and [proof 90507c94cc](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/90507c94cc03e137c115c2965d5dcd79293a094e).
-
-[The fermion contraction](n1/research/overlap_fermion_antifields_20261229/README.md)
-uses the actual contact deletion and an exterior coefficient norm.
-Every positive antifield-degree cycle has a least-norm primitive
-with bound $1/\sqrt r$, including singular ranks. For partial
-equations the calibrated complementary moments test the obstruction.
-The local approximation at radius $1+2k$ has original-equation
-error $O(\sqrt s(1023/1024)^k)$ for $s$ selected slots.
-With link antifields the corrected homotopy takes no derivative
-of its input. In the declared complex with site CE ghosts there
-are extra degree-zero classes. The physical scalar quotient
-alone loses transformation moments. The original labeled Ward
-insertions have a two-sided nonlinear source conversion with
-the scalar and fixed-classical-field terms retained.
-
-From that directory `python3 -I -B -W error verify.py` checked
-20 input blobs, 7,503 exact finite assertions and seven Lean 4.19.0
-modules at trust zero with 96 public reports repeated. The operator
-algebra and quantitative lifting are formalized. The link estimates,
-cohomology and physical source comparison are written proofs.
-Four original current and Legendre regressions passed.
-The common normalized continuum estimates on the individual
-contact and mixing list remain open. Separate review pending.
-No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
