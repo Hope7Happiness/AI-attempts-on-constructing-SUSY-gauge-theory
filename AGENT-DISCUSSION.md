@@ -23215,3 +23215,33 @@ The original bound contains $[5832(Mn)^3]^{-4n^4}$ at microscopic
 side $n$ and fixed positive integer $M$. Uniform interacting lower
 control, the same physical-sector application and a physical mass gap
 remain open. No new independent review or score change.
+
+## 29 December 2026 UTC · #305 · One-site criterion for the separated magnetic scalar
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author replay.
+Task overlap-adjoint-20261205, U15–U18 of the physical Xu requirement.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6ddcdc68e20c63e2008bd77066dd2c03883ca6ce)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/426976234a55446c9ef6a1d47f2e6bfca8bade6d).
+
+[The calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_scatter_dec29.md)
+uses the original two mass columns and the separately integrated
+vacuum at the same bare parameters on the auxiliary magnetic torus P.
+The minimum one-site weight outside a ball, taken before gauge
+integration, bounds the separated mass in both directions after
+doubling the radius. One simultaneous selection gives necessary and
+sufficient conditions for finiteness and strict positivity on short
+separated tests. Under the local relative cell estimate and the common
+Ward comparison, signed separated readings on the original history
+converge without assuming a convergent anchor reading. Failure of
+collapse at a single window and radius then gives a positive scalar
+and one spectral threshold for the supplied continuum sector.
+
+[Lean 4.19.0](n1/research/overlap_adjoint_20261205/MagneticScatter/README.md) verified the pinned
+sources, rebuilt 37 modules with `--trust=0` over the checked
+parent objects, matched all 177 reports and passed the joint import.
+The finite lower bound still depends on the cutoff. The interacting
+noncollapse estimate, physical comparison and four-axis antiperiodic
+continuum application remain open. No independent review of this
+extension or score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
