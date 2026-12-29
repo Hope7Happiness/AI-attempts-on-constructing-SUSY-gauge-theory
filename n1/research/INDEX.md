@@ -330,6 +330,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u06_u10_actual_selected_RMK_mass_and_compact_column_dec29`](mass_gap_u06_u10_actual_selected_RMK_mass_and_compact_column_dec29) | 38 | Same selected normalized Riesz scalar measures and actual compact column read |  |
 | [`n1/research/mass_gap_u06_u10_actual_selected_charge_fields_bare_dec29`](mass_gap_u06_u10_actual_selected_charge_fields_bare_dec29) | 42 | Actual selected charge/fields and bare sector on the original carrier |  |
 | [`n1/research/mass_gap_u06_u10_u11_actual_heat_Ward_RN_dec29`](mass_gap_u06_u10_u11_actual_heat_Ward_RN_dec29) | 36 | Original heat, spectral RN construction and physical Ward source |  |
+| [`n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230`](mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230) | 8 | U07 candidate: uniform low Gram and true kinetic complement with original moving halo observer |  |
 | [`n1/research/mass_gap_u08_spectral_20261228`](mass_gap_u08_spectral_20261228) | 112 | Joint spectral windows in the original finite overlap measure |  |
 | [`n1/research/mass_gap_u10_actual_RN_groundcut_primitive_20261229`](mass_gap_u10_actual_RN_groundcut_primitive_20261229) | 30 | Actual RN primitive and ground spectral cut, odd word variance |  |
 | [`n1/research/mass_gap_u10_actual_RN_integrated_algebra_dec29`](mass_gap_u10_actual_RN_integrated_algebra_dec29) | 30 | Actual integrated Gaussian and original countable *-algebra norm closure |  |
