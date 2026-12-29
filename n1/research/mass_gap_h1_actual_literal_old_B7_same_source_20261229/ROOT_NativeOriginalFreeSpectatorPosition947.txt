@@ -1,0 +1,2 @@
+'XuGap.NativeOriginalFreeSpectator947.freeProbePair_fderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalFreeSpectator947.freeProbe_positionLaw' depends on axioms: [propext, Classical.choice, Quot.sound]

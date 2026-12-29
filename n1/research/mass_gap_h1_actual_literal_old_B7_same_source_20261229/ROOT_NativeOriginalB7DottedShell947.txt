@@ -1,0 +1,4 @@
+'XuGap.nativeOriginalRotationFields_data_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalRotationFields_dotted_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalDottedShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalDottedShell_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]

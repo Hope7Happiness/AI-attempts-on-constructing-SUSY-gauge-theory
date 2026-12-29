@@ -1,0 +1,7 @@
+'XuGap.nativeDottedFrameMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeDottedFrameMatrix_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeDottedFrame_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeInverseDottedFrame_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeInverseDottedFrame_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeDottedFrame_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeDottedFrameEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]

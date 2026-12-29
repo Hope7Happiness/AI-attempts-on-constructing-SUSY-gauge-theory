@@ -1,0 +1,2 @@
+'XuGap.nativeOriginalCompactDotted_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalCompactDotted_fields' depends on axioms: [propext, Classical.choice, Quot.sound]

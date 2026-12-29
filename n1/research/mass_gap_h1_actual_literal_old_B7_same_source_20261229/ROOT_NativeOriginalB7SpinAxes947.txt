@@ -1,0 +1,2 @@
+'XuGap.nativeOriginal_spinAxes_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginal_spinMap_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
