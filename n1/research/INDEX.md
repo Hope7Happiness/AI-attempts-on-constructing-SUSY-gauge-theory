@@ -182,6 +182,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_same_core_locality_20261228`](mass_gap_h1_same_core_locality_20261228) | 13 | Actual same-core local Ward and MeasurementOrbit connector |  |
 | [`n1/research/mass_gap_h1_true_cut_effect_20261228`](mass_gap_h1_true_cut_effect_20261228) | 10 | Xu-gap D3 actual true-cut spatial effect bounds and shifted LocalCore roster |  |
 | [`n1/research/mass_gap_h1_u1_progress_20261228`](mass_gap_h1_u1_progress_20261228) | 9 | Independent Xu-gap H1 and U1 proof-progress scorecards |  |
+| [`n1/research/mass_gap_local_insertions_and_contact_bounds_20261229`](mass_gap_local_insertions_and_contact_bounds_20261229) | 61 | Local insertions and contact bounds at a fixed observing level |  |
 | [`n1/research/mass_gap_magnetic_formal_20261228`](mass_gap_magnetic_formal_20261228) | 8 | Magnetic reference algebra and separated pair positivity in Lean |  |
 | [`n1/research/mass_gap_magnetic_four_dimensional_20261228`](mass_gap_magnetic_four_dimensional_20261228) | 38 | Actual smooth four-dimensional magnetic reference Dirac floor |  |
 | [`n1/research/mass_gap_magnetic_grid_mollification_20261228`](mass_gap_magnetic_grid_mollification_20261228) | 15 | Actual native periodic grid interpolation and smooth mollification |  |
@@ -266,6 +267,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_sup_pair_20261228`](mass_gap_native_sup_pair_20261228) | 9 | Native Band pointwise bound, supported kernel and two-root Pair replacement |  |
 | [`n1/research/mass_gap_periodic_sign_and_pressure_20261229`](mass_gap_periodic_sign_and_pressure_20261229) | 50 | Periodic histories, charged rows and sign transport |  |
 | [`n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229`](mass_gap_physical_observer_and_spectral_boundary_20261229) | 47 | Physical observation and sharp spectral boundaries |  |
+| [`n1/research/mass_gap_physical_pair_slots_and_boundary_spectra_20261229`](mass_gap_physical_pair_slots_and_boundary_spectra_20261229) | 58 | Boundary spectra and measured slots in a fixed history |  |
 | [`n1/research/mass_gap_signed_transport_and_local_variation_20261229`](mass_gap_signed_transport_and_local_variation_20261229) | 57 | Signed windows, ordered contacts and a local variation |  |
 | [`n1/research/mass_gap_supercharge_domains_and_uniform_sectors_20261229`](mass_gap_supercharge_domains_and_uniform_sectors_20261229) | 31 | Joint charge graphs and a common spectral cut |  |
 | [`n1/research/mass_gap_u01_admitted_spectral_20261228`](mass_gap_u01_admitted_spectral_20261228) | 19 | Actual admitted spectral half-overlap and finite original source integrability |  |
