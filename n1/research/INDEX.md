@@ -74,6 +74,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229`](mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229) | 11 | Actual rational spectral masks and all-rank native edge identities |  |
 | [`n1/research/mass_gap_d01_balanced_comparison_visible_source_20261229`](mass_gap_d01_balanced_comparison_visible_source_20261229) | 3 | Actual comparison-visible balanced compulsory-kernel source payment |  |
 | [`n1/research/mass_gap_d01_balanced_neutral_occupancy_bridge_dec29`](mass_gap_d01_balanced_neutral_occupancy_bridge_dec29) | 5 | Balanced-neutral spectral occupancy: distinct probes and singular fields |  |
+| [`n1/research/mass_gap_d01_conformal_mode_threshold_20261229`](mass_gap_d01_conformal_mode_threshold_20261229) | 6 | A stronger action threshold for localized low modes, and eight sharp slots |  |
 | [`n1/research/mass_gap_d01_effective_energy_and_no_predictor_diffuse_class_dec29`](mass_gap_d01_effective_energy_and_no_predictor_diffuse_class_dec29) | 9 | Original effective Gaussian energy transfer and no-predictor diffuse opposite coverage |  |
 | [`n1/research/mass_gap_d01_four_slot_Cuts_pair_mask_error_dec29`](mass_gap_d01_four_slot_Cuts_pair_mask_error_dec29) | 3 | Original four-slot Cuts pair-specific positive-height error |  |
 | [`n1/research/mass_gap_d01_four_slot_original_probe_mask_error_dec29`](mass_gap_d01_four_slot_original_probe_mask_error_dec29) | 4 | Original existing-Probe four-slot independent external row mask error |  |
@@ -104,6 +105,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_ultrasoft_inverse_observer_scope_dec29`](mass_gap_d01_ultrasoft_inverse_observer_scope_dec29) | 11 | Original ultrasoft row and adaptive observer scope |  |
 | [`n1/research/mass_gap_d01_unbalanced_and_single_filtered_tv_dec29`](mass_gap_d01_unbalanced_and_single_filtered_tv_dec29) | 4 | Unbalanced occupancy dilation and original single filtered whole-word TV |  |
 | [`n1/research/mass_gap_d01_unbounded_rank_exact_dual_bulk_dec29`](mass_gap_d01_unbounded_rank_exact_dual_bulk_dec29) | 5 | Original arbitrary-rank diffuse/bulk opposite-source payment by exact dual profiles |  |
+| [`n1/research/mass_gap_d01_unmarked_two_line_moment_20261229`](mass_gap_d01_unmarked_two_line_moment_20261229) | 5 | One unmarked two-line moment suffices for the opposite sharp comparison |  |
 | [`n1/research/mass_gap_d01_weak_noise_amplification_transgression_dec29`](mass_gap_d01_weak_noise_amplification_transgression_dec29) | 5 | Fixed-stiffness weak noise amplification and compatible local charge transgression |  |
 | [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 2130 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228`](mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228) | 12 | Actual C1 original graph Baire and adjoint row completion |  |
@@ -399,6 +401,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_d01_actual_Hardy_packets108_115_dec29`](overlap_d01_actual_Hardy_packets108_115_dec29) | 14 | Conditional original physical D01.2 low-tail Hardy estimates, packets 108–115 |  |
 | [`n1/research/overlap_d01_actual_Hardy_resonance_packets116_124_dec29`](overlap_d01_actual_Hardy_resonance_packets116_124_dec29) | 16 | Actual D01.2 Hardy geometry and resonance reductions, packets 116–124 |  |
 | [`n1/research/overlap_d01_actual_distant_core_sources135_138_dec29`](overlap_d01_actual_distant_core_sources135_138_dec29) | 5 | Two-site native positive marginal for separated opposite cores at a tied height |  |
+| [`n1/research/overlap_d01_actual_fixed_uv_mass_pressure_20261229`](overlap_d01_actual_fixed_uv_mass_pressure_20261229) | 1 | Conditional fixed-scale UV mass pressure, same original positive retained source |  |
 | [`n1/research/overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29`](overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29) | 8 | Original source-paid mesoscopic local diffuse rank-one low exclusion |  |
 | [`n1/research/overlap_d01_actual_one_core_observer_sources141_147_dec29`](overlap_d01_actual_one_core_observer_sources141_147_dec29) | 3 | One localized chirality plus asymmetric observed-row suppression in six-slot sharp sum |  |
 | [`n1/research/overlap_d01_actual_partial_mass_relative_shell_20261229`](overlap_d01_actual_partial_mass_relative_shell_20261229) | 1 | Actual partial-mass relative shell localization |  |
