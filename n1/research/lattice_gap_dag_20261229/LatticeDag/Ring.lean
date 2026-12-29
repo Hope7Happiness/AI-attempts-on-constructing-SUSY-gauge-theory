@@ -146,14 +146,11 @@ Owner: nobody. Closest theorem: none in Lean. -/
 def EnergyRemainder : Prop := ∀ s, EnergyZero (P.limit s).T →
   ∀ ω : Word (P.limit s).T.L → ℂ, Separated _ ω → ∀ n m (K : Kernel (P.limit s).T n m), K.Euclidean ω → K.Energy
 
-/-- **Leaf, bridge. No paper proof found** for the second clause as it stands. The field at a point and the product of
+/-- **Not a leaf**, proved in `PointProducts.lean` from two leaves about an arbitrary theory. The field at a point and the product of
 two fields at two points of time zero exist as limits of densities that shrink in space **and real time**, between
 all smooth vectors.
-Source of the first clause: [OA Schedule operators, Lemma 2 (a), Theorem 1]. For the second clause
-[OA Schedule operators §6 (b)] has the product as an analytic function between Euclidean vectors, and
-[OA Energy norm (6)] has the bound at equal times. Missing is a bound for the smeared products that is uniform in the
-densities. A small boost to equal times should give it. Owner: nobody.
-Closest theorem: `GoT.Proof.PointField` (merged): the first clause, under `SYM T`. -/
+Source of the first clause: [OA Schedule operators, Lemma 2 (a), Theorem 1]. The notes have the second clause only for Euclidean
+vectors [OA Schedule operators §6 (b)] and at equal times [OA Energy norm (6)]. -/
 def PointProducts : Prop := ∀ s, EnergyZero (P.limit s).T →
   (∀ V, ∃ b, IsPoint (P.limit s).T V b) ∧
   ∀ V W x y, x ≠ y → x 0 = 0 → y 0 = 0 → ∃ B, IsPair (P.limit s).T V W x y B

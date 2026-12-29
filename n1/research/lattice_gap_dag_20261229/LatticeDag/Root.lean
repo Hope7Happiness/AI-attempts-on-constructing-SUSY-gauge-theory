@@ -1,4 +1,5 @@
 import LatticeDag.PairConstant
+import LatticeDag.PointProducts
 import LatticeGap.Xi.Root
 import Map.VacuumNonzero
 import LatticeDag.Bounds
@@ -7,6 +8,7 @@ import LatticeDag.FieldNodes
 import LatticeDag.Ring
 import LatticeDag.SectorNodes
 import LatticeDag.XiPair
+import LatticeDag.XiSymmetry
 import LatticeDag.XiTransfer
 
 /-!
@@ -46,17 +48,17 @@ structure RingLeaves (P : Programme) : Prop where
   infinitesimal : Ring.InfinitesimalExact P
   euclidean : Ring.EuclideanExpansion P
   remainder : Ring.EnergyRemainder P
-  points : Ring.PointProducts P
   exact : Ring.NeutralExact P
   neutral : Ring.NeutralExpansion P
   average : Ring.AverageClosed P
 
 /-- The leaves about the constant `ξ`, for one choice of the limit theories. -/
-structure XiLeaves (P : Programme) (X : Xi.Auxiliary P) : Prop where
+structure XiLeaves (P : Programme) (E : FieldNodes.Euclid P) (X : Xi.Auxiliary P) : Prop where
   saturation : Xi.PairSaturation X
   functional : Xi.PeriodicFunctional X
   plus : Xi.PlusField X
-  symmetry : Xi.EuclideanSymmetry P
+  words : Xi.SeparatedWords P E
+  ward : Xi.EuclideanWard P
 
 /-- The leaves about an arbitrary theory and its vacua. They do not mention the lattice. -/
 structure VacuaLeaves : Prop where
@@ -82,16 +84,15 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
     (v : VacuaLeaves)
     (constant : Xi.ConstantPair) (ward : Xi.LocalWard) (torus : Xi.TorusSum) (shell : Xi.ShellLimit)
     (chosen : FieldNodes.Chosen P E) (sectors : FieldNodes.SectorFreeLimit P) (energy : P.VacuumEnergyZero)
-    (c : ChargeLeaves P) (r : RingLeaves P) (X : Xi.Auxiliary P) (x : XiLeaves P X) : Final := by
+    (c : ChargeLeaves P) (r : RingLeaves P) (X : Xi.Auxiliary P) (x : XiLeaves P E X) : Final := by
   have tie := FieldNodes.tie_of_leaves fields closed chosen
   have fo := FieldNodes.fieldOperators_of_leaves fields closed chosen
   have lo := FieldNodes.gradedLocality_of_leaves fields closed chosen
   have lr := FieldNodes.lorentzRestored_of_leaves fields closed chosen
   have inj : Charges.MixtureInjective P := fun s _ => FieldNodes.mixtureInjective_of_leaves fields closed chosen s
   have su := Charges.supercharges_of_leaves fo lr c.scale c.algebra c.spin c.action
-  have cc := Charges.currentConserved_of_leaves fo lo lr su inj c.algebra c.chiral c.variations
-  have mu := Charges.currentMultiplet_of_leaves fo tie c.scale c.algebra c.chiral c.variations cc c.reflection
-    c.mirror c.decay c.log
+  have mu := Charges.currentMultiplet_of_leaves fo lo lr su inj tie c.scale c.chiral c.variations c.reflection c.mirror
+    c.decay c.log
   have an := Charges.anomalyNonzero_of_leaves tie c.mirror c.decay c.log
   have st := Charges.stressTranslates_of_leaves fo lo lr su mu inj c.witness
   have la : Ring.LabelAlgebra P := fun s e =>
@@ -99,14 +100,17 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
       (c.spin s e).spin (c.spin s e).spinb
   have cu := Ring.curl_of_leaves _ fo lr su mu an la r.spins r.square
   have ro := Ring.rotations_of_leaves _ lr cu la r.infinitesimal
+  have sy := Xi.euclideanSymmetry_of_leaves fields closed chosen x.words x.ward
+    (Charges.conserved_of_leaves fo lo lr su inj c.chiral c.variations) su inj mu cu r.exact
   have xi := Xi.xi_of_nodes X tie (Xi.clauses_of_nodes fo lo lr su mu an st cu ro) x.saturation x.functional
-    (Xi.auxiliaryTransfer_of_leaves constant ward torus shell) x.plus x.symmetry Xi.Pair.twoPointIsXi
+    (Xi.auxiliaryTransfer_of_leaves constant ward torus shell) x.plus sy Xi.Pair.twoPointIsXi
   obtain ⟨tr, R, w, hw, h⟩ := existence_with P (fun _ => True) (BoundsSplit.selection_of_leaves bounds)
     (Sectors.disintegration_of_leaves v.lorentz v.central v.fibres v.charges v.vacuum)
     (Sectors.sectorExpansion_of_leaves v.localization v.products v.point v.form)
     (Sectors.sectorContinuation_of_leaves v.smearing v.dense v.tube) (LatticeMap.vacuumNonzero _) tie
     (FieldNodes.nullFields_of_leaves fields closed chosen free) fo energy lo lr su mu an st cu ro
-    (Ring.expansion_of_leaves _ r.euclidean r.remainder r.points)
+    (Ring.expansion_of_leaves _ r.euclidean r.remainder
+      (pointProducts_of_vacua fo lo lr v.point v.products))
     (Ring.ring_of_leaves _ mu cu inj
       (PairConstant.pairConstant_of_leaves P fo c.scale c.algebra c.action c.chiral) r.exact r.neutral r.average) xi
     (FieldNodes.fieldsInSectors_of_leaves fields closed chosen equations sectors)

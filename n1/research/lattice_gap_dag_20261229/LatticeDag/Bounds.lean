@@ -717,8 +717,9 @@ def centered (D : Notes tr) (i N : ℕ) (p : Mark) (U : Config ((massless tr).si
   D.R.smear i N p.1 p.2 U - algebraMap ℂ _ (D.z i N p.1 p.2)
 
 /-- **Leaf B2, conventions.** The generating labels `G` (monomials in the links, the gluino and their
-differences, with a definite parity) span all labels, and the reflections act on finite sets of them. The
-scalar of an odd label is 0. That two fields commute or anticommute inside a word is proved from this
+differences, with a definite parity, times the phases `±1, ±i`) span all labels, and the reflections act on finite sets of
+them. `D.θ` is not asked to be linear; the reflection of the notes is antilinear, and a linear one cannot satisfy
+`theta_theta` together with `ReflectionPositive`. The scalar of an odd label is 0. That two fields commute or anticommute inside a word is proved from this
 (`Conventions.perm`, file `Exchange`). It holds only under the integral, not in the free algebra `Obs`.
 Paper: OA `overlap_schedule_products_dec26.md` §§1-3 (the prescription), OA `overlap_antiperiodic_hierarchy_dec25.md`
 §4 (`Θ² = 1`). That the reading of the notes is one renormalization `D.R` of our type and spans is in no

@@ -6,6 +6,8 @@ import GoT.Lib.Labels
 import GoT.Lib.Deriv
 import Plateau
 import ChargeConservation
+import SpinConservation
+import SpinDerive
 
 /-!
 # Charges, current multiplet, anomaly, stress tensor
@@ -21,6 +23,8 @@ the current multiplet over.
 
 `Plateau`, `Components`, `StressClaim` and `OneClaim` are modules of `overlap_stress_translation_20261230` (#1725,
 merged). `ChargeConservation` and `BalanceData` are modules of `overlap_current_conservation_20261230` (#1737, merged).
+`SpinDerive` and `SpinConservation` are modules of `overlap_spinor_trace_recovery_20261230` (#1743, merged). They give both traces and the
+symmetry of `Θ`, and the conservation of `J`, `J̄` and `Θ`.
 -/
 
 noncomputable section
@@ -138,9 +142,10 @@ Closest theorem: `stressFromCurrent.blocks` (merged). It builds a stress tensor 
 speak about the limit. -/
 def CurrentVariations : Prop := ∀ s, EnergyZero (P.limit s).T → CurrentVariationsT (P.limit s).T
 
-/-- The supercurrent is conserved. Not a leaf: `currentConserved_of_leaves`. -/
+/-- Both supercurrents and the stress tensor are conserved. Not a leaf: `conserved_of_leaves`. -/
 def CurrentConserved : Prop := ∀ s, EnergyZero (P.limit s).T →
-  ∀ α, ∑ μ, (P.limit s).T.der μ ((P.limit s).T.J μ α) = 0
+  (∀ α, ∑ μ, (P.limit s).T.der μ ((P.limit s).T.J μ α) = 0) ∧ (∀ α, ∑ μ, (P.limit s).T.der μ ((P.limit s).T.Jb μ α) = 0) ∧
+    ∀ ν, ∑ μ, (P.limit s).T.der μ ((P.limit s).T.Θ μ ν) = 0
 
 /-- **Leaf.** The adjoint exchanges `φ` and `φ̄` and the spin-3/2 parts of `J` and `J̄`, and `Θ` is real.
 Source: [OA Stress generators, Lemma 1 (b); OA Schedule operators, Theorem 2; OA Schedule sectors, after Theorem 4;
@@ -191,210 +196,7 @@ Closest theorem: none. -/
 def MixtureInjective : Prop := ∀ s, EnergyZero (P.limit s).T →
   ∀ V, (∀ h : Test, HasCompactSupport h → (P.limit s).T.field V h = 0) → V = 0
 
-/-! ## Equations between labels that follow -/
-
-section
-
-open GoT.StressPairs
-
-section
-variable {M : Type} [AddCommGroup M] [Module ℂ M]
-/-- The part of `x` that is antisymmetric in the undotted indices. -/
-def S1 (x : Fin 4 → Fin 4 → M) (a b : Fin 2) : M :=
-  (∑ μ, ∑ ν, (tm μ 1 b * tm ν 0 a) • x μ ν) - ∑ μ, ∑ ν, (tm μ 0 b * tm ν 1 a) • x μ ν
-/-- The part that is antisymmetric in the dotted indices. -/
-def S2 (x : Fin 4 → Fin 4 → M) (a b : Fin 2) : M :=
-  (∑ μ, ∑ ν, (tm μ b 1 * tm ν a 0) • x μ ν) - ∑ μ, ∑ ν, (tm μ b 0 * tm ν a 1) • x μ ν
-
-macro "spin" : tactic => `(tactic| (simp [S1, S2, Fin.sum_univ_four, tm, pauli] <;> match_scalars <;>
-  (try ring_nf) <;> (try simp only [I_sq]) <;> (try ring_nf)))
-variable (x : Fin 4 → Fin 4 → M)
-theorem S1_tr : S1 x 0 1 - S1 x 1 0 = (2 : ℂ) • ∑ μ, x μ μ := by spin
-theorem S1_1 : S1 x 0 0 - S1 x 1 1 = (2 * I) • ((x 0 1 - x 1 0) - (x 2 3 - x 3 2)) := by spin
-theorem S1_2 : S1 x 0 0 + S1 x 1 1 = (-2 : ℂ) • ((x 0 2 - x 2 0) + (x 1 3 - x 3 1)) := by spin
-theorem S1_3 : S1 x 0 1 + S1 x 1 0 = (-2 * I) • ((x 0 3 - x 3 0) - (x 1 2 - x 2 1)) := by spin
-theorem S2_tr : S2 x 0 1 - S2 x 1 0 = (2 : ℂ) • ∑ μ, x μ μ := by spin
-theorem S2_1 : S2 x 0 0 - S2 x 1 1 = (2 * I) • ((x 0 1 - x 1 0) + (x 2 3 - x 3 2)) := by spin
-theorem S2_2 : S2 x 0 0 + S2 x 1 1 = (2 : ℂ) • ((x 0 2 - x 2 0) - (x 1 3 - x 3 1)) := by spin
-theorem S2_3 : S2 x 0 1 + S2 x 1 0 = (-2 * I) • ((x 0 3 - x 3 0) + (x 1 2 - x 2 1)) := by spin
-end
-
-section
-variable (la : LabelAlgebraT T) (cv : CurrentVariationsT T) (a0 : (T.a : ℂ) ≠ 0)
-
-def X (T : Theory) (s : ℂ) (μ ν : Fin 4) : T.L := T.Θ μ ν + (s / 2) • T.C1 μ ν + (1 / 4 : ℂ) • T.C3 μ ν
-
-include cv in
-theorem left (α' β' : Fin 2) : (T.a : ℂ) • S1 (X T 1) α' β' = (2 * T.r) • T.δb α' (T.lamb β') := by
-  have h := congrArg (T.δb α') (cv.J_trace 0 1 β')
-  simp only [bi, map_sub, map_sum, map_smul, cv.δbJ] at h
-  rw [show (2 * T.r) = 2 * T.r * eps 0 1 by simp [eps], ← h]
-  simp only [smul_sub, Finset.smul_sum, smul_smul, X, S1, S2]
-  congr 1 <;> refine Finset.sum_congr rfl fun μ _ => Finset.sum_congr rfl fun ν _ => ?_ <;> module
-
-include cv in
-theorem right (α β : Fin 2) : (T.a : ℂ) • S2 (X T (-1)) α β = (-(2 * T.rb)) • T.δ α (T.lam β) := by
-  have h := congrArg (T.δ α) (cv.Jb_trace 0 β 1)
-  simp only [bi, map_sub, map_sum, map_smul, cv.δJb] at h
-  rw [show (-(2 * T.rb)) = 2 * T.rb * epsd 0 1 by simp [epsd, eps], ← h]
-  simp only [smul_sub, Finset.smul_sum, smul_smul, X, S1, S2]
-  congr 1 <;> refine Finset.sum_congr rfl fun μ _ => Finset.sum_congr rfl fun ν _ => ?_ <;> module
-
-include la in
-theorem lamb_anti (α β : Fin 2) : T.δb α (T.lamb β) = -T.δb β (T.lamb α) := eq_neg_of_add_eq_zero_left (la.antib α β _)
-include la in
-theorem lam_anti (α β : Fin 2) : T.δ α (T.lam β) = -T.δ β (T.lam α) := eq_neg_of_add_eq_zero_left (la.anti α β _)
-
-theorem self_zero {M : Type} [AddCommGroup M] [Module ℂ M] {x : M} (h : x = -x) : x = 0 := by
-  have : (2 : ℂ) • x = 0 := by rw [two_smul]; nth_rw 2 [h]; exact add_neg_cancel x
-  exact (smul_eq_zero.mp this).resolve_left two_ne_zero
-
-
-theorem trX (s : ℂ) : ∑ μ, X T s μ μ = ∑ μ, T.Θ μ μ - (3 * s / 2) • T.divR := by
-  simp only [X, C1, C3, lc_eq, lcZ_tab, Fin.sum_univ_four]
-  simp [tab, divR, Fin.sum_univ_four]
-  match_scalars <;> ring
-
-include la cv a0 in
-theorem trace_mirror : ∑ μ, T.Θ μ μ - (3 / 2 : ℂ) • T.divR = -(T.r / T.a) • T.Fb := by
-  have h := S1_tr (X T 1)
-  have h1 := left cv 0 1
-  have h2 := left cv 1 0
-  rw [lamb_anti la 1 0] at h2
-  rw [trX, show (3 * 1 / 2 : ℂ) = 3 / 2 by ring] at h
-  have k := congrArg ((T.a : ℂ) • ·) h
-  simp only [smul_sub, h1, h2] at k
-  apply smul_right_injective _ (mul_ne_zero a0 two_ne_zero)
-  simp only [smul_smul, Fb] at k ⊢
-  rw [smul_sub, smul_smul, mul_assoc, ← k, show (T.a * 2 * (-(T.r / T.a) * -2) : ℂ) = 4 * T.r by field_simp; ring]
-  module
-
-include la cv a0 in
-theorem trace : ∑ μ, T.Θ μ μ + (3 / 2 : ℂ) • T.divR = -(T.rb / T.a) • T.F := by
-  have h := S2_tr (X T (-1))
-  have h1 := right cv 0 1
-  have h2 := right cv 1 0
-  rw [lam_anti la 1 0] at h2
-  rw [trX, show (3 * (-1) / 2 : ℂ) = -(3 / 2) by ring] at h
-  have k := congrArg ((T.a : ℂ) • ·) h
-  simp only [smul_sub, h1, h2] at k
-  apply smul_right_injective _ (mul_ne_zero a0 two_ne_zero)
-  simp only [smul_smul, F] at k ⊢
-  rw [smul_add, smul_smul, show (T.a * 2 * (-(T.rb / T.a) * 2) : ℂ) = -(4 * T.rb) by field_simp; ring]
-  linear_combination (norm := module) -k
-
-theorem comb {M : Type} [AddCommGroup M] [Module ℂ M] {x y : M} (h : x + y = 0) (k : x - y = 0) : x = 0 := by
-  have : (2 : ℂ) • x = 0 := by linear_combination (norm := module) h + k
-  exact (smul_eq_zero.mp this).resolve_left two_ne_zero
-
-/-- The antisymmetric part of `Θ` has no self-dual and no anti-self-dual part. -/
-theorem dual (s : ℂ) (i j k l : Fin 4)
-    (h : (i, j, k, l) ∈ [((0 : Fin 4), (1 : Fin 4), (2 : Fin 4), (3 : Fin 4)), (0, 2, 3, 1), (0, 3, 1, 2)]) :
-    (X T s i j - X T s j i) - s • (X T s k l - X T s l k) = (T.Θ i j - T.Θ j i) - s • (T.Θ k l - T.Θ l k) +
-      ((s ^ 2 - 1) / 2) • (T.der k (T.R l) - T.der l (T.R k)) := by
-  simp only [List.mem_cons, Prod.mk.injEq, List.mem_nil_iff, or_false] at h
-  rcases h with ⟨rfl, rfl, rfl, rfl⟩ | ⟨rfl, rfl, rfl, rfl⟩ | ⟨rfl, rfl, rfl, rfl⟩ <;>
-  · simp only [X, C1, C3, lc_eq, lcZ_tab, Fin.sum_univ_four]
-    simp [tab]
-    match_scalars <;> ring
-
-include la cv a0 in
-theorem Θ_symm : ∀ μ ν, T.Θ μ ν = T.Θ ν μ := by
-  have az {x : T.L} {c : ℂ} (hc : c ≠ 0) (h : (T.a : ℂ) • c • x = 0) : x = 0 :=
-    (smul_eq_zero.mp ((smul_eq_zero.mp h).resolve_left a0)).resolve_left hc
-  have L00 : S1 (X T 1) 0 0 = 0 := by
-    refine (smul_eq_zero.mp ((left cv 0 0).trans ?_)).resolve_left a0
-    rw [self_zero (lamb_anti la 0 0), smul_zero]
-  have L11 : S1 (X T 1) 1 1 = 0 := by
-    refine (smul_eq_zero.mp ((left cv 1 1).trans ?_)).resolve_left a0
-    rw [self_zero (lamb_anti la 1 1), smul_zero]
-  have L01 : S1 (X T 1) 0 1 + S1 (X T 1) 1 0 = 0 := by
-    refine (smul_eq_zero.mp ?_).resolve_left a0
-    rw [smul_add, left cv, left cv, lamb_anti la 0 1, smul_neg, neg_add_cancel]
-  have R00 : S2 (X T (-1)) 0 0 = 0 := by
-    refine (smul_eq_zero.mp ((right cv 0 0).trans ?_)).resolve_left a0
-    rw [self_zero (lam_anti la 0 0), smul_zero]
-  have R11 : S2 (X T (-1)) 1 1 = 0 := by
-    refine (smul_eq_zero.mp ((right cv 1 1).trans ?_)).resolve_left a0
-    rw [self_zero (lam_anti la 1 1), smul_zero]
-  have R01 : S2 (X T (-1)) 0 1 + S2 (X T (-1)) 1 0 = 0 := by
-    refine (smul_eq_zero.mp ?_).resolve_left a0
-    rw [smul_add, right cv, right cv, lam_anti la 0 1, smul_neg, neg_add_cancel]
-  have c1 : (2 * I : ℂ) ≠ 0 := by simp
-  have c2 : (-2 * I : ℂ) ≠ 0 := by simp
-  have r (i j k l : Fin 4)
-    (h : (i, j, k, l) ∈ [((0 : Fin 4), (1 : Fin 4), (2 : Fin 4), (3 : Fin 4)), (0, 2, 3, 1), (0, 3, 1, 2)])
-      (p : (X T 1 i j - X T 1 j i) - (X T 1 k l - X T 1 l k) = 0)
-      (q : (X T (-1) i j - X T (-1) j i) + (X T (-1) k l - X T (-1) l k) = 0) :
-      T.Θ i j = T.Θ j i ∧ T.Θ k l = T.Θ l k := by
-    have d1 := dual (T := T) 1 i j k l h
-    have d2 := dual (T := T) (-1) i j k l h
-    have e1 : (T.Θ i j - T.Θ j i) - (T.Θ k l - T.Θ l k) = 0 := by
-      linear_combination (norm := module) p - d1
-    have e2 : (T.Θ i j - T.Θ j i) + (T.Θ k l - T.Θ l k) = 0 := by
-      linear_combination (norm := module) q - d2
-    have m := comb e2 e1
-    refine ⟨sub_eq_zero.mp m, sub_eq_zero.mp ?_⟩
-    rw [m, zero_add] at e2; exact e2
-  have w {x : T.L} {c : ℂ} (hc : c ≠ 0) (h : 0 = c • x) : x = 0 := (smul_eq_zero.mp h.symm).resolve_left hc
-  have h1 := r 0 1 2 3 (by simp) (w c1 (by rw [← S1_1, L00, L11, sub_zero])) (w c1 (by rw [← S2_1, R00, R11, sub_zero]))
-  have h2 := r 0 2 3 1 (by simp)
-    (w (c := -2) (by norm_num) (by
-      have := S1_2 (X T 1); rw [L00, L11, add_zero] at this
-      linear_combination (norm := module) this))
-    (w (c := 2) (by norm_num) (by
-      have := S2_2 (X T (-1)); rw [R00, R11, add_zero] at this
-      linear_combination (norm := module) this))
-  have h3 := r 0 3 1 2 (by simp) (w c2 (by rw [← S1_3, L01])) (w c2 (by rw [← S2_3, R01]))
-  intro μ ν
-  fin_cases μ <;> fin_cases ν <;> first
-    | rfl | exact h1.1 | exact h1.1.symm | exact h1.2 | exact h1.2.symm | exact h2.1 | exact h2.1.symm
-    | exact h2.2 | exact h2.2.symm | exact h3.1 | exact h3.1.symm | exact h3.2 | exact h3.2.symm
-
-theorem alt {M : Type} [AddCommGroup M] [Module ℂ M] (f : Fin 4 → Fin 4 → M) (c : Fin 4 → Fin 4 → ℂ)
-    (hc : ∀ i j, c i j = -c j i) (hf : ∀ i j, f i j = f j i) : ∑ i, ∑ j, c i j • f i j = 0 := by
-  refine self_zero ?_
-  conv_lhs => rw [Finset.sum_comm]
-  rw [← Finset.sum_neg_distrib]
-  refine Finset.sum_congr rfl fun i _ => ?_
-  rw [← Finset.sum_neg_distrib]
-  exact Finset.sum_congr rfl fun j _ => by rw [hc, hf, neg_smul]
-
-theorem lc_swap (μ ν ρ σ : Fin 4) : lc μ ν ρ σ = -lc ρ ν μ σ := by
-  rw [lc_eq, lc_eq, lcZ_tab, lcZ_tab, ← Int.cast_neg]; congr 1; revert μ ν ρ σ; decide
-
-include la in
-theorem divX (ν) : ∑ μ, T.der μ (X T 1 μ ν) = ∑ μ, T.der μ (T.Θ μ ν) := by
-  have c1 : ∑ μ, T.der μ (T.C1 μ ν) = 0 := by
-    simp only [C1, map_sub, Finset.sum_sub_distrib, sub_eq_zero]
-    rw [show ∑ μ, T.der μ (if μ = ν then T.divR else 0) = T.der ν T.divR by
-      rw [Finset.sum_eq_single ν] <;> simp +contextual]
-    rw [divR, map_sum]; exact Finset.sum_congr rfl fun μ _ => la.der_der μ ν _
-  have c3 : ∑ μ, T.der μ (T.C3 μ ν) = 0 := by
-    simp only [C3, map_sum, map_smul]
-    have e : ∀ μ, ∑ ρ, ∑ σ, lc μ ν ρ σ • T.der μ (T.der ρ (T.R σ)) =
-      ∑ σ, ∑ ρ, lc μ ν ρ σ • T.der μ (T.der ρ (T.R σ)) := fun μ => Finset.sum_comm
-    simp only [e]
-    rw [Finset.sum_comm]
-    exact Finset.sum_eq_zero fun σ _ => alt (fun μ ρ => T.der μ (T.der ρ (T.R σ))) (fun μ ρ => lc μ ν ρ σ)
-      (fun i j => lc_swap i ν j σ) (fun i j => la.der_der i j _)
-  simp only [X, map_add, map_smul, Finset.sum_add_distrib, ← Finset.smul_sum, c1, c3, smul_zero, add_zero]
-
-include la cv a0 in
-theorem Θ_conserved (cons : ∀ α, ∑ μ, T.der μ (T.J μ α) = 0) : ∀ ν, ∑ μ, T.der μ (T.Θ μ ν) = 0 := by
-  refine LocalStress.components fun α α' => ?_
-  have h := congrArg (T.δb α') (cons α)
-  simp only [map_sum, la.δb_der, cv.δbJ, map_zero, map_smul, ← Finset.smul_sum] at h
-  have h := (smul_eq_zero.mp h).resolve_left a0
-  rw [Finset.sum_comm] at h
-  rw [← h]
-  refine Finset.sum_congr rfl fun ν _ => ?_
-  rw [← divX la ν, Finset.smul_sum]
-  refine Finset.sum_congr rfl fun μ _ => ?_
-  simp only [X]
-end
-
-end
+/-! ## Dimensions of the labels -/
 
 theorem mem_of_components (S : Submodule ℂ T.L) {X : Fin 4 → T.L} (h : ∀ a b, ∑ μ, tm μ a b • X μ ∈ S) :
     ∀ μ, X μ ∈ S := fun μ => (Submodule.Quotient.mk_eq_zero S).mp <|
@@ -745,27 +547,33 @@ theorem anomalyNonzero_of_leaves (ti : P.Tie) (mi : MirrorAnomaly P) (pd : Power
   ⟨fun h => (anomaly_terms ti mi pd ll s e).2 (by rw [h, zero_smul]),
    fun h => (anomaly_terms ti mi pd ll s e).1 (by rw [h, zero_smul])⟩
 
-/-- `CurrentBalance.conserved_current` of #1737 (merged) on the limit theories. -/
-theorem currentConserved_of_leaves (fo : P.FieldOperators) (gl : P.GradedLocality) (lo : P.LorentzRestored)
-    (su : P.Supercharges) (inj : MixtureInjective P) (al : LabelAlgebra P) (cl : ChiralLabels P)
-    (cv : CurrentVariations P) : CurrentConserved P := fun s e =>
-  have a0 : ((P.limit s).T.a : ℂ) ≠ 0 := Complex.ofReal_ne_zero.mpr (su s e).1.a_pos.ne'
-  CurrentBalance.conserved_current
-    { field_injective := inj s e
-      field_der := (fo s).2.field_der
-      field_lor := (lo s e).2.field_lor
-      local_even := (gl s e).local_even
-      a_pos := (su s e).1.a_pos
-      charge_star := (su s e).2.charge_star
-      charge_mixed := (su s e).2.charge_mixed
-      charge_lor := (su s e).2.charge_lor
-      variation := (su s e).2.variation
-      φ_scalar := (cl s e).φ_scalar
-      R_vector := (cl s e).R_vector
-      δR := (cv s e).δR
-      δbR := (cv s e).δbR
-      δbJ := (cv s e).δbJ
-      δJb := (cv s e).δJb }
+theorem seed_of_leaves (fo : P.FieldOperators) (gl : P.GradedLocality) (lo : P.LorentzRestored)
+    (su : P.Supercharges) (inj : MixtureInjective P) (cl : ChiralLabels P) (cv : CurrentVariations P) (s)
+    (e : EnergyZero (P.limit s).T) : LocalStress.Seed (P.limit s).T :=
+  { field_injective := inj s e
+    field_der := (fo s).2.field_der
+    field_lor := (lo s e).2.field_lor
+    local_even := (gl s e).local_even
+    a_pos := (su s e).1.a_pos
+    charge_star := (su s e).2.charge_star
+    charge_mixed := (su s e).2.charge_mixed
+    charge_lor := (su s e).2.charge_lor
+    variation := (su s e).2.variation
+    φ_scalar := (cl s e).φ_scalar
+    R_vector := (cl s e).R_vector
+    δR := (cv s e).δR
+    δbR := (cv s e).δbR
+    δbJ := (cv s e).δbJ
+    δJb := (cv s e).δJb }
+
+theorem spinData_of_leaves (su : P.Supercharges) (cv : CurrentVariations P) (s) (e : EnergyZero (P.limit s).T) :
+    TraceBalance.SpinData (P.limit s).T := ⟨(su s e).2.charge_anti, (cv s e).J_trace, (cv s e).Jb_trace⟩
+
+/-- `TraceBalance.conserved` of #1743 (merged) on the limit theories. -/
+theorem conserved_of_leaves (fo : P.FieldOperators) (gl : P.GradedLocality) (lo : P.LorentzRestored)
+    (su : P.Supercharges) (inj : MixtureInjective P) (cl : ChiralLabels P) (cv : CurrentVariations P) :
+    CurrentConserved P := fun s e =>
+  TraceBalance.conserved (seed_of_leaves fo gl lo su inj cl cv s e)
     { der_dim := (fo s).1.der_dim
       δ_dim := (su s e).1.δ_dim
       field_bound := (fo s).2.field_bound
@@ -774,14 +582,16 @@ theorem currentConserved_of_leaves (fo : P.FieldOperators) (gl : P.GradedLocalit
       charge_anti := (su s e).2.charge_anti
       φ_dim := (cl s e).φ_dim
       R_dim := (cl s e).R_dim
-      chiral := (cl s e).chiral
-      trace := trace (al s e) (cv s e) a0
-      trace_mirror := trace_mirror (al s e) (cv s e) a0 }
+      chiral := (cl s e).chiral } (spinData_of_leaves su cv s e)
 
-theorem currentMultiplet_of_leaves (fo : P.FieldOperators) (ti : P.Tie) (sc : ChargeScale P) (al : LabelAlgebra P)
-    (cl : ChiralLabels P) (cv : CurrentVariations P) (cc : CurrentConserved P) (re : Reflection P)
+/-- The traces and the symmetry of `Θ` are `TraceBalance.derive` of #1743 (merged). -/
+theorem currentMultiplet_of_leaves (fo : P.FieldOperators) (gl : P.GradedLocality) (lo : P.LorentzRestored)
+    (su : P.Supercharges) (inj : MixtureInjective P) (ti : P.Tie) (sc : ChargeScale P) (cl : ChiralLabels P)
+    (cv : CurrentVariations P) (re : Reflection P)
     (mi : MirrorAnomaly P) (pd : PowerDecay P) (ll : LogLower P) : P.CurrentMultiplet := fun s e =>
   have a0 : ((P.limit s).T.a : ℂ) ≠ 0 := Complex.ofReal_ne_zero.mpr (sc s e).a_pos.ne'
+  have d := TraceBalance.derive (seed_of_leaves fo gl lo su inj cl cv s e) (spinData_of_leaves su cv s e)
+  have cc := conserved_of_leaves fo gl lo su inj cl cv s e
   have j := J_dim (sc s e).δ_dim (cl s e).φ_dim (cl s e).R_dim (cv s e).δR (cv s e).δbR
   { φ_dim := (cl s e).φ_dim
     R_dim := (cl s e).R_dim
@@ -798,12 +608,12 @@ theorem currentMultiplet_of_leaves (fo : P.FieldOperators) (ti : P.Tie) (sc : Ch
     Jb_trace := (cv s e).Jb_trace
     δbJ := (cv s e).δbJ
     δJb := (cv s e).δJb
-    trace := trace (al s e) (cv s e) a0
-    trace_mirror := trace_mirror (al s e) (cv s e) a0
+    trace := d.1
+    trace_mirror := d.2.1
     F_ne := fun h => (anomaly_terms ti mi pd ll s e).1 (by rw [h, smul_zero])
     Fb_ne := fun h => (anomaly_terms ti mi pd ll s e).2 (by rw [h, smul_zero])
-    Θ_symm := Θ_symm (al s e) (cv s e) a0
-    Θ_conserved := Θ_conserved (al s e) (cv s e) a0 (cc s e)
+    Θ_symm := d.2.2
+    Θ_conserved := cc.2.2
     Θ_star := (re s e).Θ_star }
 
 /-- `LocalStress.stress_from_one` of #1725 (merged) on the limit theories. -/

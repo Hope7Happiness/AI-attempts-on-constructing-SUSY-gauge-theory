@@ -16,7 +16,7 @@ spec.loader.exec_module(statement)
 if __name__ == "__main__":
     files = {".".join(p.relative_to(HERE).with_suffix("").parts): p for p in (HERE / "LatticeDag").rglob("*.lean")}
     top = {"CommonRing": "CommonRing.", "overlap_stress_translation_20261230": "",
-           "overlap_current_conservation_20261230": ""}  # other upstream modules are XuGap.*
+           "overlap_current_conservation_20261230": "", "overlap_spinor_trace_recovery_20261230": ""}  # other upstream modules are XuGap.*
     for x in (HERE / "modules.txt").read_text().split():
         files[top.get(Path(x).parent.name, "XuGap.") + Path(x).stem] = HERE.parent / x
     statement.main(__doc__, (files, ["LatticeDag." + t for t in (HERE / "theorems.txt").read_text().split()]))

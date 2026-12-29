@@ -11,7 +11,7 @@ import LatticeDag.XiTransfer
 
 noncomputable section
 
-open scoped Topology SchwartzMap
+open scoped Topology SchwartzMap ComplexConjugate
 open MeasureTheory Filter Complex Matrix GoT GoT.Theory LatticeGap LatticeGap.Xi Function
 
 namespace LatticeDag.Xi
@@ -155,6 +155,7 @@ theorem dens_smooth {k : ℕ} (V : Fin k → T.L) {f : Fin k → Test} (hf : Sp 
 variable {ω : Word T.L → ℂ} (r : Rep K ω)
 include r
 
+omit h in
 theorem rep_upd {k : ℕ} (w : Fin k → T.L × Test) (j : Fin k) (V : T.L) (f : Test)
     (hs : Sp (update (fun i => (w i).2) j f)) :
     ω (List.ofFn (update w j (V, f))) =
@@ -180,7 +181,8 @@ theorem sp_of {k : ℕ} {w : Fin k → T.L × Test} {j : Fin k} {V : T.L} {f : T
   · subst e; simp
   · simp [e]
 
-theorem rep_perm {k : ℕ} {i j : Fin k} (ij : i.val + 1 = j.val) (w : Fin k → T.L × Test) (hs : Sp fun a => (w a).2)
+omit h in
+theorem rep_perm {k : ℕ} {i j : Fin k} (w : Fin k → T.L × Test) (hs : Sp fun a => (w a).2)
     (c : ℂ) (hc : ∀ x, Injective x → K k (x ∘ Equiv.swap i j) ((fun a => (w a).1) ∘ Equiv.swap i j) =
       c * K k x fun a => (w a).1) : ω (List.ofFn (w ∘ Equiv.swap i j)) = c * ω (List.ofFn w) := by
   have hs' : Sp fun a => ((w ∘ Equiv.swap i j) a).2 :=
@@ -193,7 +195,7 @@ theorem rep_perm {k : ℕ} {i j : Fin k} (ij : i.val + 1 = j.val) (w : Fin k →
     funext a
     have := Equiv.piCongrLeft_apply_apply (fun _ : Fin k => E4) (Equiv.swap i j) x (Equiv.swap i j a)
     rw [Equiv.swap_apply_self] at this
-    simpa using this
+    exact this
   beta_reduce
   rw [e]
   have p : ∏ a, ((w ∘ Equiv.swap i j) a).2 ((x ∘ Equiv.swap i j) a) = ∏ a, (w a).2 (x a) :=
@@ -207,12 +209,14 @@ omit h r in
 theorem swap_update {k : ℕ} {i j : Fin k} (n : i ≠ j) {α : Type*} (w : Fin k → α) (p q : α) :
     update (update w i q) j p = update (update w i p) j q ∘ Equiv.swap i j := by
   funext a
+  change _ = update (update w i p) j q (Equiv.swap i j a)
   by_cases h1 : a = i
-  · subst h1; simp only [comp_apply, Equiv.swap_apply_left, update_self, update_of_ne n]
+  · rw [h1, Equiv.swap_apply_left, update_self, update_of_ne n, update_self]
   by_cases h2 : a = j
-  · subst h2; simp only [comp_apply, Equiv.swap_apply_right, update_self, update_of_ne n]
-  simp [h1, h2, Equiv.swap_apply_of_ne_of_ne h1 h2]
+  · rw [h2, Equiv.swap_apply_right, update_self, update_of_ne n, update_self]
+  rw [Equiv.swap_apply_of_ne_of_ne h1 h2, update_of_ne h2, update_of_ne h1, update_of_ne h2, update_of_ne h1]
 
+omit r in
 theorem int_deriv {k : ℕ} (V : Fin k → T.L) (f : Fin k → Test) (hf : Sp f) (j : Fin k) (μ : Fin 4) :
     ∫ x : Fin k → E4, K k x (update V j (T.der μ (V j))) * ∏ i, f i (x i) =
       -∫ x : Fin k → E4, K k x V * ∏ i, update f j (partialT μ (f j)) i (x i) := by
@@ -229,11 +233,13 @@ theorem int_deriv {k : ℕ} (V : Fin k → T.L) (f : Fin k → Test) (hf : Sp f)
   have cu : HasCompactSupport u := HasCompactSupport.intro (box_compact hf) fun x hx => by
     simp only [u, prod_out hx, mul_zero]
   have z : ∫ x, fderiv ℝ u x v = 0 := by
+    haveI : (volume : Measure (Fin k → E4)).IsAddHaarMeasure :=
+      Measure.pi.isAddHaarMeasure (fun _ : Fin k => (volume : Measure E4))
+    have c1 : Continuous fun x => fderiv ℝ u x v := (su.continuous_fderiv (by simp)).clm_apply continuous_const
+    have i1 : Integrable (fun x => fderiv ℝ u x v) volume := c1.integrable_of_hasCompactSupport (cu.fderiv_apply (𝕜 := ℝ) v)
+    have i2 : Integrable u volume := su.continuous.integrable_of_hasCompactSupport cu
     have := integral_mul_fderiv_eq_neg_fderiv_mul_of_integrable (μ := (volume : Measure (Fin k → E4)))
-      (f := u) (g := fun _ => (1 : ℂ)) (v := v)
-      (by simpa using ((su.continuous_fderiv (by simp)).clm_apply continuous_const).integrable_of_hasCompactSupport
-          (cu.fderiv_apply (𝕜 := ℝ) v))
-      (by simp) (by simpa using su.continuous.integrable_of_hasCompactSupport cu)
+      (f := u) (g := fun _ => (1 : ℂ)) (v := v) (by simpa using i1) (by simp) (by simpa using i2)
       (su.differentiable (by simp)) (differentiable_const _)
     simpa using this.symm
   have d : ∀ x, fderiv ℝ u x v = K k x (update V j (T.der μ (V j))) * ∏ i, f i (x i) +
@@ -276,7 +282,7 @@ theorem int_deriv {k : ℕ} (V : Fin k → T.L) (f : Fin k → Test) (hf : Sp f)
       have h4 := h2.mul h3
       simp only [zero_smul, add_zero, update_eq_self] at h4
       refine (h1.congr_of_eventuallyEq (Eventually.of_forall fun t => ?_)).unique h4
-      simp only [u, line]; rfl
+      simp only [u, line]
     · have hx' : x ∉ box (update f j (partialT μ (f j))) := fun m => hx fun i _ => by
         have := m i trivial
         by_cases e : i = j
@@ -289,6 +295,440 @@ theorem int_deriv {k : ℕ} (V : Fin k → T.L) (f : Fin k → Test) (hf : Sp f)
   simp only [d] at z
   rw [integral_add (dens_integrable h _ hf) (dens_integrable h _ hf')] at z
   linear_combination z
+
+omit h r in
+theorem prod_upd {k : ℕ} (F : Fin k → Test) (j : Fin k) (g : Test) (x : Fin k → E4) :
+    ∏ i, update F j g i (x i) = g (x j) * ∏ i ∈ Finset.univ.erase j, F i (x i) := by
+  rw [← Finset.mul_prod_erase _ _ (Finset.mem_univ j), update_self]
+  congr 1
+  exact Finset.prod_congr rfl fun i hi => by rw [update_of_ne (Finset.ne_of_mem_erase hi)]
+
+omit h r in
+theorem sp_add {k : ℕ} {F : Fin k → Test} {j : Fin k} {f g : Test} (c : ℂ) (hf : Sp (update F j f))
+    (hg : Sp (update F j g)) : Sp (update F j (c • f + g)) := by
+  have s : tsupport (c • f + g : Test) ⊆ tsupport f ∪ tsupport g :=
+    closure_minimal (fun x hx => by
+      by_contra n
+      rw [Set.mem_union, not_or] at n
+      exact hx (by simp [image_eq_zero_of_nmem_tsupport n.1, image_eq_zero_of_nmem_tsupport n.2]))
+      ((isClosed_tsupport _).union (isClosed_tsupport _))
+  refine ⟨fun i => ?_, fun a b n => ?_⟩
+  · by_cases e : i = j
+    · subst e
+      have a := hf.1 i; have b := hg.1 i
+      rw [update_self] at a b ⊢
+      exact (a.isCompact.union b.isCompact).of_isClosed_subset (isClosed_tsupport _) s
+    · have := hf.1 i; rwa [update_of_ne e] at this ⊢
+  · have a1 := hf.2 a b n; have b1 := hg.2 a b n
+    by_cases e : a = j
+    · subst e
+      rw [update_self, update_of_ne n.symm] at a1 b1 ⊢
+      exact (Set.disjoint_union_left.2 ⟨a1, b1⟩).mono_left s
+    · by_cases e' : b = j
+      · subst e'
+        rw [update_self, update_of_ne e] at a1 b1 ⊢
+        exact (Set.disjoint_union_right.2 ⟨a1, b1⟩).mono_right s
+      · rwa [update_of_ne e, update_of_ne e'] at a1 ⊢
+
+omit h r in
+/-- An open set with compact closure is the support of a test function. -/
+theorem exists_support {U : Set E4} (hU : IsOpen U) (c : IsCompact (closure U)) : ∃ g : Test, tsupport g = closure U := by
+  obtain ⟨g, e, s, -⟩ := hU.exists_smooth_support_eq
+  have e' : support (fun x => (g x : ℂ)) = U := by rw [← e]; ext x; simp
+  have cs : HasCompactSupport fun x => (g x : ℂ) := by
+    change IsCompact (closure (support fun x => (g x : ℂ))); rwa [e']
+  refine ⟨cs.toSchwartzMap (Complex.ofRealCLM.contDiff.comp s), ?_⟩
+  change closure (support fun x => (g x : ℂ)) = _
+  rw [e']
+
+/-- **Rules from the kernel.** -/
+theorem rules : Rules T SepA ω where
+  one := by
+    have := r 0 Fin.elim0 ⟨fun j => j.elim0, fun j => j.elim0⟩
+    rw [List.ofFn_zero] at this
+    rw [this]
+    simp [h.empty, volume_pi, Measure.pi_of_empty, Measure.real]
+  label l₁ l₂ V W c f hs := by
+    obtain ⟨k, j, w, e⟩ := split1 l₁ l₂ (V, f)
+    rw [e] at hs
+    have s := sp_of hs
+    rw [e, e, e, rep_upd r _ _ _ _ s, rep_upd r _ _ _ _ s, rep_upd r _ _ _ _ s, ← integral_const_mul,
+      ← integral_add ((dens_integrable h _ s).const_mul c) (dens_integrable h _ s)]
+    refine integral_congr_ae (Eventually.of_forall fun x => ?_)
+    beta_reduce
+    rw [MultilinearMap.map_update_add, MultilinearMap.map_update_smul, smul_eq_mul]; ring
+  test l₁ l₂ V c f g hf hg := by
+    obtain ⟨k, j, w, e⟩ := split1 l₁ l₂ (V, f)
+    rw [e] at hf hg
+    have s := sp_of hf
+    have s' := sp_of hg
+    rw [e, e, e, rep_upd r _ _ _ _ s, rep_upd r _ _ _ _ s', rep_upd r _ _ _ _ (sp_add c s s'), ← integral_const_mul,
+      ← integral_add ((dens_integrable h _ s).const_mul c) (dens_integrable h _ s')]
+    refine integral_congr_ae (Eventually.of_forall fun x => ?_)
+    beta_reduce
+    rw [prod_upd, prod_upd, prod_upd, SchwartzMap.add_apply, SchwartzMap.smul_apply, smul_eq_mul]; ring
+  even l₁ l₂ V W f g hs hV := by
+    obtain ⟨k, i, j, w, ij, e⟩ := split2 l₁ l₂ (V, f)
+    have n : i ≠ j := fun q => by subst q; omega
+    rw [e] at hs
+    rw [e, e, swap_update n w (V, f) (W, g)]
+    have := rep_perm r (i := i) (j := j) (update (update w i (V, f)) j (W, g)) ((sepA_tests _).1 hs) 1 fun x hx => by
+      rw [one_mul]
+      exact h.even k i j ij _ x hx (by rw [update_of_ne n, update_self]; exact hV)
+    rw [one_mul] at this
+    exact this.symm
+  odd l₁ l₂ V W f g hs hV hW := by
+    obtain ⟨k, i, j, w, ij, e⟩ := split2 l₁ l₂ (V, f)
+    have n : i ≠ j := fun q => by subst q; omega
+    rw [e] at hs
+    rw [e, e, swap_update n w (V, f) (W, g)]
+    have := rep_perm r (i := i) (j := j) (update (update w i (V, f)) j (W, g)) ((sepA_tests _).1 hs) (-1) fun x hx => by
+      rw [neg_one_mul]
+      exact h.odd k i j ij _ x hx (by rw [update_of_ne n, update_self]; exact hV)
+        (by rw [update_self]; exact hW)
+    rw [this, neg_one_mul, neg_neg]
+  der l₁ l₂ V μ f hs := by
+    obtain ⟨k, j, w, e⟩ := split1 l₁ l₂ (V, f)
+    rw [e] at hs
+    have s := sp_of hs
+    have s' : Sp (update (fun i => (w i).2) j (partialT μ f)) := by
+      have t : ∀ i, tsupport (update (fun i => (w i).2) j (partialT μ f) i) ⊆ tsupport (update (fun i => (w i).2) j f i) :=
+        fun i => by
+          by_cases e : i = j
+          · subst e; rw [update_self, update_self]; exact partial_support μ f
+          · rw [update_of_ne e, update_of_ne e]
+      exact ⟨fun i => (s.1 i).of_isClosed_subset (isClosed_tsupport _) (t i), fun a b n => (s.2 a b n).mono (t a) (t b)⟩
+    rw [e, e, rep_upd r _ _ _ _ s, rep_upd r _ _ _ _ s']
+    have := int_deriv h (update (fun i => (w i).1) j V) (update (fun i => (w i).2) j f) s j μ
+    simpa only [update_self, update_idem] using this
+  translate v l l' hl hs hs' := by
+    obtain ⟨w', rfl, hw⟩ := forall₂_fn l.get l' (by rwa [List.ofFn_get])
+    have s := (sepA_tests l.get).1 (by rwa [List.ofFn_get])
+    have s' := (sepA_tests _).1 hs'
+    rw [← congrArg ω (List.ofFn_get l), r _ _ s, r _ _ s', ← integral_add_right_eq_self _ (fun _ : Fin l.length => v)]
+    refine integral_congr_ae (Eventually.of_forall fun x => ?_)
+    beta_reduce
+    have p : ∏ j, (w' j).2 ((x + fun _ : Fin l.length => v) j) = ∏ j, (l.get j).2 (x j) := Finset.prod_congr rfl fun j _ => (hw j).2 (x j)
+    have q : (fun j => (w' j).1) = fun j => (l.get j).1 := funext fun j => (hw j).1
+    rw [p, q]
+    by_cases hx : Injective x
+    · congr 1; exact h.trans _ v x _ hx
+    · rw [prod_noninj s hx, mul_zero, mul_zero]
+  bound k V Kc hK hd := by
+    let L : Fin k → Set E4 := fun j => closure (interior (Kc j))
+    have LK : ∀ j, L j ⊆ Kc j := fun j => closure_minimal interior_subset (hK j).isClosed
+    have cL : ∀ j, IsCompact (L j) := fun j => (hK j).of_isClosed_subset isClosed_closure (LK j)
+    choose g hg using fun j => exists_support (U := interior (Kc j)) isOpen_interior (cL j)
+    have sg : Sp g := (sepA_ofFn g).1 (hd g fun j => (hg j).subset.trans (LK j))
+    have bx : box g = Set.pi Set.univ L := by exact Set.pi_congr rfl fun j _ => hg j
+    have cc : ContinuousOn (fun x => K k x V) (box g) := (h.smooth k V).continuousOn.mono (box_inj sg)
+    obtain ⟨M, hM⟩ := (box_compact sg).exists_bound_of_continuousOn cc
+    refine ⟨max M 0 * (volume (box g)).toReal, {(0, 0)}, fun f hf => ?_⟩
+    have fL : ∀ j, tsupport (f j) ⊆ L j := fun j => by
+      refine closure_mono (interior_maximal ((subset_tsupport _).trans (hf j)) ?_)
+      exact (f j).continuous.isOpen_support
+    have sf : Sp f := ⟨fun j => (cL j).of_isClosed_subset (isClosed_tsupport _) (fL j), fun a b n =>
+      (sg.2 a b n).mono ((fL a).trans (hg a).symm.subset) ((fL b).trans (hg b).symm.subset)⟩
+    have bf : box f ⊆ box g := by rw [bx]; exact Set.pi_mono fun j _ => fL j
+    rw [r k (fun j => (V j, f j)) sf, ← setIntegral_eq_integral_of_forall_compl_eq_zero (s := box g) fun x hx => by
+      rw [prod_out fun m => hx (bf m), mul_zero]]
+    refine (norm_setIntegral_le_of_norm_le_const (C := max M 0 * ∏ j, (({(0, 0)} : Finset (ℕ × ℕ)).sup
+      (schwartzSeminormFamily ℂ E4 ℂ)) (f j)) (box_compact sg).measure_lt_top fun x hx => ?_).trans (le_of_eq ?_)
+    · rw [norm_mul, norm_prod]
+      refine mul_le_mul ((hM x hx).trans (le_max_left _ _)) (Finset.prod_le_prod (fun _ _ => norm_nonneg _) fun j _ => ?_)
+        (Finset.prod_nonneg fun _ _ => norm_nonneg _) (le_max_right _ _)
+      rw [Finset.sup_singleton]
+      exact SchwartzMap.norm_le_seminorm ℂ (f j) (x j)
+    · rw [Measure.real]; ring
+
+/-! ## Rotations -/
+
+omit h r in
+/-- `x ↦ A x Bᵀ` for unitary `A, B`. -/
+theorem exists_rotation (A B : SL2) (hA : A.1 ∈ unitary M2) (hB : B.1 ∈ unitary M2) :
+    ∃ R : E4 ≃ₗᵢ[ℝ] E4, ∀ x, euc (R x) = A.1 * euc x * B.1ᵀ := by
+  -- the matrices of points
+  have shape (S : SL2) (hS : S.1 ∈ unitary M2) : S.1 1 1 = conj (S.1 0 0) ∧ S.1 1 0 = -conj (S.1 0 1) := by
+    have a : star S.1 = S.1.adjugate := by
+      have h1 : star S.1 * S.1 = 1 := (unitary.mem_iff.mp hS).1
+      have h2 : S.1 * S.1.adjugate = 1 := by rw [Matrix.mul_adjugate, S.2, one_smul]
+      calc star S.1 = star S.1 * (S.1 * S.1.adjugate) := by rw [h2, mul_one]
+        _ = S.1.adjugate := by rw [← mul_assoc, h1, one_mul]
+    have a0 := congrFun (congrFun a 0) 0
+    have a1 := congrFun (congrFun a 1) 0
+    simp [Matrix.star_apply, Matrix.adjugate_fin_two] at a0 a1
+    exact ⟨a0.symm, by rw [a1]; ring⟩
+  let co : M2 → E4 := fun M => (WithLp.equiv 2 (Fin 4 → ℝ)).symm ![(M 0 0).re, -(M 0 1).im, -(M 0 1).re, -(M 0 0).im]
+  have euc_co (M : M2) (h1 : M 1 1 = conj (M 0 0)) (h2 : M 1 0 = -conj (M 0 1)) : euc (co M) = M := by
+    ext a b
+    fin_cases a <;> fin_cases b <;>
+      simp [euc, tm, pauli, co, Fin.sum_univ_four, Matrix.sum_apply, h1, h2, Complex.ext_iff]
+  have e11 (x : E4) : euc x 1 1 = conj (euc x 0 0) := by
+    simp [euc, tm, pauli, Fin.sum_univ_four, Matrix.sum_apply, Complex.ext_iff]
+  have e10 (x : E4) : euc x 1 0 = -conj (euc x 0 1) := by
+    simp [euc, tm, pauli, Fin.sum_univ_four, Matrix.sum_apply, Complex.ext_iff]
+  have det (x : E4) : (euc x).det = ((‖x‖ ^ 2 : ℝ) : ℂ) := by
+    rw [EuclideanSpace.norm_sq_eq, Matrix.det_fin_two]
+    simp [euc, tm, pauli, Fin.sum_univ_four, Matrix.sum_apply, Complex.ext_iff, pow_two]
+    constructor <;> ring
+  have key (x : E4) : euc (co (A.1 * euc x * B.1ᵀ)) = A.1 * euc x * B.1ᵀ := by
+    obtain ⟨a1, a2⟩ := shape A hA
+    obtain ⟨b1, b2⟩ := shape B hB
+    refine euc_co _ ?_ ?_
+    · simp only [Matrix.mul_apply, Fin.sum_univ_two, Matrix.transpose_apply, map_add, map_mul, e11 x, e10 x, a1, a2, b1, b2,
+        map_neg, conj_conj]
+      ring
+    · simp only [Matrix.mul_apply, Fin.sum_univ_two, Matrix.transpose_apply, map_add, map_mul, e11 x, e10 x, a1, a2, b1, b2,
+        map_neg, conj_conj]
+      ring
+  have eadd (x y : E4) : euc (x + y) = euc x + euc y := by
+    simp only [euc, PiLp.add_apply, ofReal_add, add_smul, Finset.sum_add_distrib]
+  have esmul (c : ℝ) (x : E4) : euc (c • x) = (c : ℂ) • euc x := by
+    simp only [euc, PiLp.smul_apply, smul_eq_mul, ofReal_mul, MulAction.mul_smul, Finset.smul_sum]
+  let R : E4 →ₗ[ℝ] E4 :=
+    { toFun := fun x => co (A.1 * euc x * B.1ᵀ)
+      map_add' := fun x y => euc_inj (by beta_reduce; rw [eadd (co _), key, key, key, eadd, mul_add, add_mul])
+      map_smul' := fun c x => euc_inj (by
+        beta_reduce; rw [RingHom.id_apply, esmul c (co _), key, key, esmul, _root_.Matrix.mul_smul, _root_.Matrix.smul_mul, coe_smul]) }
+  have nR (x : E4) : ‖R x‖ = ‖x‖ := by
+    have : ((‖R x‖ ^ 2 : ℝ) : ℂ) = ((‖x‖ ^ 2 : ℝ) : ℂ) := by
+      rw [← det, ← det]
+      change (euc (co (A.1 * euc x * B.1ᵀ))).det = _
+      rw [key, Matrix.det_mul, Matrix.det_mul, Matrix.det_transpose, A.2, B.2, one_mul, mul_one]
+    exact (sq_eq_sq₀ (norm_nonneg _) (norm_nonneg _)).1 (by exact_mod_cast this)
+  exact ⟨LinearIsometry.toLinearIsometryEquiv ⟨R, nR⟩ rfl, fun x => key x⟩
+
+/-- **Covariance from the kernel.** -/
+theorem rotate (A B : SL2) (hA : A.1 ∈ unitary M2) (hB : B.1 ∈ unitary M2) (l l' : Word T.L)
+    (hl : List.Forall₂ (fun p q => q.1 = T.rot (A, B) p.1 ∧
+      ∀ x x', euc x' = A.1 * euc x * B.1ᵀ → q.2 x' = p.2 x) l l') (hs : SepA (tests l)) : ω l' = ω l := by
+  obtain ⟨R, hR⟩ := exists_rotation A B hA hB
+  obtain ⟨w', rfl, hw⟩ := forall₂_fn l.get l' (by rwa [List.ofFn_get])
+  have s := (sepA_tests l.get).1 (by rwa [List.ofFn_get])
+  have e (j) (x : E4) : (w' j).2 (R x) = (l.get j).2 x := (hw j).2 x (R x) (hR x)
+  have e' (j) : ((w' j).2 : E4 → ℂ) = (l.get j).2 ∘ R.symm := funext fun x => by
+    have := e j (R.symm x); rwa [R.apply_symm_apply] at this
+  have t (j) : tsupport ((w' j).2 : E4 → ℂ) ⊆ R.symm ⁻¹' tsupport ((l.get j).2 : E4 → ℂ) := by
+    rw [e']; exact FieldNodes.tsupport_preimage _ R.symm.continuous
+  have s' : Sp fun j => (w' j).2 := by
+    refine ⟨fun j => ?_, fun a b n => ?_⟩
+    · refine ((s.1 j).isCompact.image R.continuous).of_isClosed_subset (isClosed_tsupport _) fun x hx => ⟨_, t j hx, ?_⟩
+      exact R.apply_symm_apply x
+    · exact Set.disjoint_left.2 fun x ha hb => Set.disjoint_left.1 (s.2 a b n) (t a ha) (t b hb)
+  have mp : MeasurePreserving (fun (x : Fin l.length → E4) j => R (x j)) volume volume :=
+    volume_preserving_pi fun _ => R.measurePreserving
+  let E : (Fin l.length → E4) ≃ᵐ (Fin l.length → E4) := MeasurableEquiv.piCongrRight fun _ => R.toHomeomorph.toMeasurableEquiv
+  have mp' : MeasurePreserving E volume volume := mp
+  rw [← congrArg ω (List.ofFn_get l), r _ _ s, r _ _ s', ← mp'.integral_comp']
+  refine integral_congr_ae (Eventually.of_forall fun x => ?_)
+  change K _ (fun j => R (x j)) (fun j => (w' j).1) * ∏ j, (w' j).2 (R (x j)) = _
+  have p : ∏ j, (w' j).2 (R (x j)) = ∏ j, (l.get j).2 (x j) := Finset.prod_congr rfl fun j _ => e j (x j)
+  have q : (fun j => (w' j).1) = fun j => T.rot (A, B) (l.get j).1 := funext fun j => (hw j).1
+  rw [p, q]
+  by_cases hx : Injective x
+  · congr 1; exact h.rot _ A B hA hB x _ hx (fun j => hR (x j)) _
+  · beta_reduce; rw [prod_noninj s hx, mul_zero, mul_zero]
+
+/-! ## A label that vanishes in all words is zero -/
+
+omit h r in
+theorem par_par (V : T.L) : T.par (T.par V) = V := by
+  rw [Theory.par, ← Module.End.mul_apply, ← map_mul]
+  have : ((-1, -1) : SL2 × SL2) * (-1, -1) = 1 := by ext <;> simp
+  rw [this]; simp
+
+/-- Even or odd. -/
+def Homg (T : Theory) (V : T.L) : Prop := T.par V = V ∨ T.par V = -V
+
+omit h r in
+/-- A multilinear function that vanishes on homogeneous labels is zero. -/
+theorem homg_ind {k : ℕ} (M : MultilinearMap ℂ (fun _ : Fin k => T.L) ℂ) (z : ∀ V, (∀ a, Homg T (V a)) → M V = 0) (V) :
+    M V = 0 := by
+  suffices ∀ (s : Finset (Fin k)) (V : Fin k → T.L), (∀ a ∉ s, Homg T (V a)) → M V = 0 from
+    this Finset.univ V fun a ha => absurd (Finset.mem_univ a) ha
+  intro s
+  induction s using Finset.induction_on with
+  | empty => exact fun V hom => z V fun a => hom a (Finset.not_mem_empty a)
+  | insert a s _ ih =>
+    intro V hom
+    have part (W : T.L) (hW : Homg T W) : M (update V a W) = 0 := ih _ fun b hb => by
+      by_cases e : b = a
+      · subst e; rw [update_self]; exact hW
+      · rw [update_of_ne e]; exact hom b fun m => (Finset.mem_insert.mp m).elim e hb
+    have split : V = update V a ((1 / 2 : ℂ) • (V a + T.par (V a)) + (1 / 2 : ℂ) • (V a - T.par (V a))) := by
+      rw [← smul_add, add_add_sub_cancel, ← two_smul ℂ, smul_smul]
+      norm_num
+    rw [split, M.map_update_add, part, part, add_zero]
+    · right; rw [map_smul, map_sub, par_par, ← smul_neg, neg_sub]
+    · left; rw [map_smul, map_add, par_par, add_comm]
+
+omit r in
+/-- Parity does not change the correlation functions. -/
+theorem par_inv {k : ℕ} (x : Fin k → E4) (hx : Injective x) (V : Fin k → T.L) : K k x (fun j => T.par (V j)) = K k x V :=
+  h.rot k (-1) (-1) neg_one_unitary neg_one_unitary x x hx (fun j => by simp) V
+
+omit r in
+/-- If `V` vanishes in the first place, it vanishes in every place. -/
+theorem front (V : T.L) (z : ∀ k (V' : Fin k → T.L) (x : Fin (k + 1) → E4), Injective x → K (k + 1) x (Fin.cons V V') = 0)
+    (k) (i : Fin k) (V' : Fin k → T.L) (x) (hx : Injective x) : K k x (update V' i V) = 0 := by
+  -- the parity image of `V` also vanishes in the first place
+  have zp : ∀ k (V' : Fin k → T.L) (x : Fin (k + 1) → E4), Injective x → K (k + 1) x (Fin.cons (T.par V) V') = 0 := by
+    intro k V' x hx
+    rw [← z k (fun j => T.par (V' j)) x hx, ← par_inv h x hx (Fin.cons V fun j => T.par (V' j))]
+    congr 1; funext j
+    refine Fin.cases ?_ (fun j => ?_) j
+    · simp
+    · simp [par_par]
+  -- homogeneous labels move to the first place
+  have move (W : T.L) (hW : Homg T W)
+      (z : ∀ k (V' : Fin k → T.L) (x : Fin (k + 1) → E4), Injective x → K (k + 1) x (Fin.cons W V') = 0) :
+      ∀ (n k : ℕ) (i : Fin k), i.val = n → ∀ (V : Fin k → T.L) (x : Fin k → E4), Injective x → (∀ a, Homg T (V a)) →
+        V i = W → K k x V = 0 := by
+    intro n
+    induction n with
+    | zero =>
+      intro k i hi V x hx _ e
+      obtain _ | k := k
+      · exact i.elim0
+      have i0 : i = 0 := Fin.ext hi
+      subst i0
+      rw [← Fin.cons_self_tail V, e]
+      exact z k _ x hx
+    | succ n ih =>
+      intro k i hi V x hx hom e
+      let j : Fin k := ⟨n, by omega⟩
+      have ij : j.val + 1 = i.val := hi.symm
+      have c := ih k j rfl (V ∘ Equiv.swap j i) (x ∘ Equiv.swap j i) (hx.comp (Equiv.swap j i).injective)
+        (fun a => hom _) (by simp [e])
+      rcases hom j with a | a
+      · rw [← h.even k j i ij V x hx a]; exact c
+      · rcases hW with b | b
+        · have := h.even k j i ij (V ∘ Equiv.swap j i) (x ∘ Equiv.swap j i) (hx.comp (Equiv.swap j i).injective)
+            (by simp [e, b])
+          rw [← this] at c
+          have ii {α : Type} (u : Fin k → α) : (u ∘ Equiv.swap j i) ∘ Equiv.swap j i = u := by
+            funext a; exact congrArg u (Equiv.swap_apply_self j i a)
+          rwa [ii, ii] at c
+        · rw [← neg_eq_zero, ← h.odd k j i ij V x hx a (by rw [e, b])]; exact c
+  have half (W : T.L) (hW : Homg T W)
+      (z : ∀ k (V' : Fin k → T.L) (x : Fin (k + 1) → E4), Injective x → K (k + 1) x (Fin.cons W V') = 0) :
+      K k x (update V' i W) = 0 := by
+    -- others homogeneous: use `homg_ind` for the map with the entry `i` replaced by a multiple of `W`
+    have H : ∀ (s : Finset (Fin k)), i ∉ s → ∀ V : Fin k → T.L, V i = W → (∀ a ∉ s, Homg T (V a)) → K k x V = 0 := by
+      intro s
+      induction s using Finset.induction_on with
+      | empty => exact fun _ V e hom => move W hW z i.val k i rfl V x hx (fun a => hom a (Finset.not_mem_empty a)) e
+      | insert a s _ ih =>
+        intro hi V e hom
+        have ia : i ≠ a := fun q => hi (q ▸ Finset.mem_insert_self _ _)
+        have is : i ∉ s := fun q => hi (Finset.mem_insert_of_mem q)
+        have part (U : T.L) (hU : Homg T U) : K k x (update V a U) = 0 :=
+          ih is _ (by rw [update_of_ne ia]; exact e) fun b hb => by
+            by_cases q : b = a
+            · subst q; rw [update_self]; exact hU
+            · rw [update_of_ne q]; exact hom b fun m => (Finset.mem_insert.mp m).elim q hb
+        have split : V = update V a ((1 / 2 : ℂ) • (V a + T.par (V a)) + (1 / 2 : ℂ) • (V a - T.par (V a))) := by
+          rw [← smul_add, add_add_sub_cancel, ← two_smul ℂ, smul_smul]
+          norm_num
+        rw [split, (K k x).map_update_add, part, part, add_zero]
+        · right; rw [map_smul, map_sub, par_par, ← smul_neg, neg_sub]
+        · left; rw [map_smul, map_add, par_par, add_comm]
+    refine H (Finset.univ.erase i) (Finset.not_mem_erase _ _) _ (update_self _ _ _) fun a ha => ?_
+    have : a = i := not_not.1 fun q => ha (Finset.mem_erase.2 ⟨q, Finset.mem_univ a⟩)
+    subst this; rw [update_self]; exact hW
+  have split : V = (1 / 2 : ℂ) • (V + T.par V) + (1 / 2 : ℂ) • (V - T.par V) := by
+    rw [← smul_add, add_add_sub_cancel, ← two_smul ℂ, smul_smul]
+    norm_num
+  have cs (k) (V' : Fin k → T.L) (x : Fin (k + 1) → E4) (W : T.L) :
+      K (k + 1) x (Fin.cons W V') = (K (k + 1) x) (update (Fin.cons 0 V') 0 W) := by rw [Fin.update_cons_zero]
+  rw [split, (K k x).map_update_add, half, half, add_zero]
+  · right; rw [map_smul, map_sub, par_par, ← smul_neg, neg_sub]
+  · intro k V' x hx
+    rw [cs, MultilinearMap.map_update_smul, MultilinearMap.map_update_sub, ← cs, ← cs, z k V' x hx, zp k V' x hx]; simp
+  · left; rw [map_smul, map_add, par_par, add_comm]
+  · intro k V' x hx
+    rw [cs, MultilinearMap.map_update_smul, MultilinearMap.map_update_add, ← cs, ← cs, z k V' x hx, zp k V' x hx]; simp
+
+/-- Nonzero at a point gives nonzero for test functions close to this point. -/
+theorem smear {k : ℕ} (V : Fin k → T.L) (x₀ : Fin k → E4) (hx : Injective x₀) (ne : K k x₀ V ≠ 0) :
+    ∃ f : Fin k → Test, Sp f ∧ ω (List.ofFn fun j => (V j, f j)) ≠ 0 := by
+  have ca : ContinuousAt (fun x => K k x V) x₀ :=
+    (h.smooth k V).continuousOn.continuousAt ((injective_open k).mem_nhds hx)
+  have ev : ∀ᶠ x in 𝓝 x₀, Injective x ∧ ‖K k x V - K k x₀ V‖ < ‖K k x₀ V‖ / 2 :=
+    (show ∀ᶠ x in 𝓝 x₀, Injective x from (injective_open k).mem_nhds hx).and
+      (((ca.sub continuousAt_const).norm.eventually_lt continuousAt_const (by simpa using ne)))
+  obtain ⟨ε, hε, ball⟩ := Metric.eventually_nhds_iff.1 ev
+  -- the distance of two points
+  have cl : ∀ x : Fin k → E4, (∀ j, dist (x j) (x₀ j) ≤ ε / 2) → Injective x ∧ ‖K k x V - K k x₀ V‖ < ‖K k x₀ V‖ / 2 :=
+    fun x hx => ball ((dist_pi_le_iff (by positivity)).2 hx |>.trans_lt (by linarith))
+  let b (j : Fin k) : ContDiffBump (x₀ j) := ⟨ε / 4, ε / 2, by positivity, by linarith⟩
+  have cs (j) : HasCompactSupport fun x => ((b j).normed volume x : ℂ) :=
+    (b j).hasCompactSupport_normed.comp_left (g := fun t : ℝ => (t : ℂ)) (by simp)
+  let f (j : Fin k) : Test := (cs j).toSchwartzMap (Complex.ofRealCLM.contDiff.comp (b j).contDiff_normed)
+  have fe (j x) : f j x = ((b j).normed volume x : ℂ) := rfl
+  have fs (j) : tsupport (f j) ⊆ Metric.closedBall (x₀ j) (ε / 2) := by
+    have : tsupport (f j) ⊆ tsupport ((b j).normed volume) := closure_mono fun x hx => by
+      intro q; exact hx (by rw [fe, q, ofReal_zero])
+    rwa [(b j).tsupport_normed_eq] at this
+  have sf : Sp f := by
+    refine ⟨cs, fun i j n => Set.disjoint_left.2 fun y hi hj => ?_⟩
+    have := (cl (update (update x₀ i y) j y) fun a => ?_).1
+    · refine n (this ?_); rw [update_of_ne n, update_self, update_self]
+    · by_cases q : a = j
+      · subst q; rw [update_self]; exact fs a hj
+      · rw [update_of_ne q]
+        by_cases q' : a = i
+        · subst q'; rw [update_self]; exact fs a hi
+        · rw [update_of_ne q', dist_self]; positivity
+  refine ⟨f, sf, fun z => ?_⟩
+  rw [r k (fun j => (V j, f j)) sf] at z
+  let p : (Fin k → E4) → ℝ := fun x => ∏ j, (b j).normed volume (x j)
+  have pe (x : Fin k → E4) : ∏ j, f j (x j) = (p x : ℂ) := by simp only [fe, p, ofReal_prod]
+  have p0 (x) : 0 ≤ p x := Finset.prod_nonneg fun j _ => (b j).nonneg_normed _
+  have p1 : ∫ x, p x = 1 := by
+    rw [integral_fintype_prod_eq_prod]
+    exact Finset.prod_eq_one fun j _ => (b j).integral_normed
+  have pc : Continuous fun x : Fin k → E4 => ∏ j, f j (x j) := (prod_smooth f).continuous
+  have pi' : Integrable fun x : Fin k → E4 => ∏ j, f j (x j) :=
+    pc.integrable_of_hasCompactSupport (HasCompactSupport.intro (box_compact sf) fun x hx => prod_out hx)
+  have ip : Integrable p := by
+    have := pi'.re
+    refine this.congr (Eventually.of_forall fun x => ?_)
+    beta_reduce; rw [pe]; exact ofReal_re _
+  have d : K k x₀ V = -∫ x : Fin k → E4, (K k x V - K k x₀ V) * ∏ j, f j (x j) := by
+    simp only [sub_mul]
+    rw [integral_sub (dens_integrable h V sf) (pi'.const_mul _), z, integral_const_mul]
+    have io : ∫ x, (p x : ℂ) = ((∫ x, p x : ℝ) : ℂ) := integral_ofReal
+    simp only [pe]
+    rw [io, p1]; simp
+  have bd : ‖K k x₀ V‖ ≤ ‖K k x₀ V‖ / 2 := by
+    conv_lhs => rw [d, norm_neg]
+    calc _ ≤ ∫ x, ‖K k x₀ V‖ / 2 * p x := by
+          refine norm_integral_le_of_norm_le (ip.const_mul _) (Eventually.of_forall fun x => ?_)
+          rw [norm_mul, pe, norm_real, Real.norm_of_nonneg (p0 x)]
+          by_cases m : x ∈ box f
+          · exact mul_le_mul_of_nonneg_right (cl x fun j => fs j (m j trivial)).2.le (p0 x)
+          · have : p x = 0 := by have := pe x; rw [prod_out m] at this; exact_mod_cast this.symm
+            rw [this]; simp
+      _ = _ := by rw [integral_const_mul, p1, mul_one]
+  have : 0 < ‖K k x₀ V‖ := norm_pos_iff.2 ne
+  linarith
+
+/-- **Separation from the kernel.** -/
+theorem separating (V : T.L) (ne : V ≠ 0) : ∃ (g : Test) (l : Word T.L), SepA (tests ((V, g) :: l)) ∧
+    ω ((V, g) :: l) ≠ 0 := by
+  obtain ⟨k, V', x, hx, nz⟩ : ∃ k, ∃ (V' : Fin k → T.L) (x : Fin (k + 1) → E4), Injective x ∧
+      K (k + 1) x (Fin.cons V V') ≠ 0 := by
+    by_contra q
+    push_neg at q
+    obtain ⟨k, i, V', x, hx, nz⟩ := h.sep V ne
+    exact nz (front h V q k i V' x hx)
+  obtain ⟨f, sf, nf⟩ := smear h r _ x hx nz
+  have e : List.ofFn (fun j => ((Fin.cons V V' : Fin (k + 1) → T.L) j, f j)) =
+      (V, f 0) :: List.ofFn fun j => (V' j, f j.succ) := by simp [List.ofFn_succ]
+  rw [e] at nf
+  refine ⟨f 0, _, ?_, nf⟩
+  rw [← e, sepA_tests]; exact sf
 
 end kernel
 
