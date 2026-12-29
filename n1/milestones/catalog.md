@@ -10,13 +10,11 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **103 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** proposed. Scoring revision: Cross-family reviewed completion of existing adjoint overlap E07.2 on the unchanged original full physical source hierarchy, complete normalized defect, actual reconstruction replacement and common contact prescription; no criterion, weight, route or scoring-rule change.
+**Assessment state:** reviewed. Scoring revision: Cross-family reviewed completion of existing adjoint overlap E07.2 on the unchanged original full physical source hierarchy, complete normalized defect, actual reconstruction replacement and common contact prescription; no criterion, weight, route or scoring-rule change.
 
 [Frozen map 1.38.0](history/map_1_38_0/assessment.json) · [Decision plan](grade_transitions/map_1_39_0.json) · [Cross-family signed issue comment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1596#issuecomment-8185999046). E07.2 completes on the unchanged original physical source scope and common normalized defect; D01.2 remains held.
 
 **Reading refined parents:** Aggregate statuses and parent prose remain frozen; consult atomic leaves for current closure and credit. E07 is also now atomically complete on adjoint overlap.
-
-**Local candidate, not published.** Independent implementation review is pending.
 
 **Finite volume of Adjoint overlap.** The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with even extents>=2, periodic gauge links, trivial center background in the vacuum and on the trajectory, Majorana field antiperiodic on all four axes, beta>=0, real m>=0. The trajectory and the declared limits use equal physical sides. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 
