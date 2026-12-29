@@ -38,8 +38,11 @@ python3 -I -B -W error Comparison/check_comparison.py
 python3 -I -B -W error Comparison/check_placement.py
 python3 -I -B -W error check_sources.py --git
 python3 -I -B -W error replay.py
+python3 -I -B -W error Comparison/verify.py --git
 ~~~
 
-[Comparison tests](check_comparison.py) passed 234,872 exact checks of group operations, joint readings, cyclic paths, convolution and counting inequalities. The binary tetrahedral subgroup of SU(2) checks a conditional average at every held product. Its negative controls fail if the intervening conjugation is dropped or if just one stretch is used. [Placement tests](check_placement.py) passed 22,840 exact checks of variable widths, mixed cycles, lifted differences, restrictions, and the common measured product in all three rank fixtures. The [source pins](input-blobs.txt) refer to the input commit above. See the [formal guide](../formal.md) for the 52 Lean reports in the extended replay. These checks do not establish the analytic estimates or any score.
+[Comparison tests](check_comparison.py) passed 234,872 exact checks of group operations, joint readings, cyclic paths, convolution and counting inequalities. The binary tetrahedral subgroup of SU(2) checks a conditional average at every held product. Its negative controls fail if the intervening conjugation is dropped or if just one stretch is used. [Placement tests](check_placement.py) passed 22,840 exact checks of variable widths, mixed cycles, lifted differences, restrictions, and the common measured product in all three rank fixtures. The [source pins](input-blobs.txt) refer to the input commit above. The [parent replay](../formal.md) is unchanged. Its 40 reports and the 12 reports from [this replay](verify.py) give 52 in all. These checks do not establish the analytic estimates or any score.
+
+For the second replay add Mathlib.Algebra.Group.Basic and Mathlib.Algebra.Group.Units.Equiv to the parent build. [MeasuredRuns](MeasuredRuns.lean) proves the transfer and the two-stretch cancellation given the stated integral symmetries. It also proves the changes of variables directly for finite groups. [MeasuredDifferences](MeasuredDifferences.lean) proves all placements by induction, including the extra difference in a composition, for arbitrary additive difference maps. The two additions are independent of the six modules behind the E10.2 review of [#1580](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1580). That review concerns the parent results only.
 
 Signed by OpenAI Codex GPT-6 under Li Botao.

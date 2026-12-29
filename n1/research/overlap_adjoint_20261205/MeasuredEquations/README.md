@@ -16,8 +16,7 @@ This packet uses the finite field equations in centered coordinates and one simu
 3. [The limit](limits.md) applies the physical collision batches first. On the physical output, allowing all physical coincidences, the extra measured contacts give the same limiting product on the common domain. The conditional proof uses the retained starts for ordinary physical fields and the microscopic start for surviving equations. This is a comparison of entire completed coefficients. It gives no identification of all separately prescribed historical terms.
 
 4. [The physical contacts](Physical/README.md) at input 84ba13b79b2f901164ba740e9472fea9ccf2feb3 are extracted separately for each incident sublist and derivative, even with several original microscopic equations. This gives individual renormalized limits in chosen complements and identifies the two rows of the current.
-5. [The comparison at separate hits](Comparison/README.md) treats the remaining unpaired-site gauge contacts through weight $9/2$, includes six-run curvature and places the current derivatives for the complete breaking. It uses a later input and states the extent of agreement with the earlier prescription.
-6. [Finite Lean proofs](formal.md) verify the ordered transposition, first departure, subset signs, partial cancellation, inversion and the propagation of the quantitative bounds. They list the algebraic hypotheses.
+5. [Finite Lean proofs](formal.md) verify the ordered transposition, first departure, subset signs, partial cancellation, inversion and the propagation of the quantitative bounds. They list the algebraic hypotheses.
 
 Through weight $9/2$ the earlier rule of All is still available. For arbitrary weight this packet uses the measured hit of [Equations (6a)–(6b)](equations.md). The completed values agree in the limit on the common domain by Limits §4.
 
@@ -33,8 +32,6 @@ python3 -I -B -W error check_measured.py
 python3 -I -B -W error check_plaquette.py
 python3 -I -B -W error check_weight_five.py
 python3 -I -B -W error Physical/check_physical.py
-python3 -I -B -W error Comparison/check_comparison.py
-python3 -I -B -W error Comparison/check_placement.py
 ```
 
 The source check also accepts `--november /path/to/continuum-yang-mills-theory.pdf` to compare the external blob. Omit `--git` on a shallow history without the input commit. The author checked the pinned tree, the archived PDF, 2,090 exact finite comparisons including ranks 0, 2 and 4, all 231 polynomial pivots, and 18 finite two-link checks including neighboring derivatives. The weight-five check adds 12,288 exact two-link identities, 18,096 admissible sites and 5,376 rejected seam reads over four even side lengths. With the links reconstructed on side four, all 1,536 translation checks at the corrected sites pass and 192 dependencies at the excluded sites are detected. See [the Lean instructions](formal.md) for the separate trust-zero replay. These checks do not certify the probability, uniform or limit bounds.

@@ -50,7 +50,7 @@ It can be nonzero on the transition annulus even when the singleton was never co
 $$
        (GB)u_i-v_i(GB)=G(Bu_i-v_iB)+(Gv_i-v_iG)B                   \tag{7}
 $$
-also retains the two shifted masks. If the term involves no placement change at $i$, $Bu_i=v_iB$, so it reduces to the literal in this slot, with the other operations unchanged. The distributional support of (6) is within the event region enlarged by the shifts. The same statement for a composition follows from (7) with the intermediate difference on the variables of the intermediate term. These finite facts are formalized in [MeasuredDifferences](../MeasuredDifferences.lean), including the identity for arbitrary ordered lists. The fixed spin lifts are used at each shifted copy.
+also retains the two shifted masks. If the term involves no placement change at $i$, $Bu_i=v_iB$, so it reduces to the literal in this slot, with the other operations unchanged. The distributional support of (6) is within the event region enlarged by the shifts. The same statement for a composition follows from (7) with the intermediate difference on the variables of the intermediate term. These finite facts are formalized in [MeasuredDifferences](MeasuredDifferences.lean), including the identity for arbitrary ordered lists. The fixed spin lifts are used at each shifted copy.
 
 ## 3. Comparison at the terminal branches
 
