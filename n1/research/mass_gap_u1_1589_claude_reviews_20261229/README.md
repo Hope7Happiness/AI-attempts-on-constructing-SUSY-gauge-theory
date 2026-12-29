@@ -6,7 +6,9 @@
 | --- | --- | --- |
 | [Signed transport and local variation](Transport/REVIEW.md) | Accept in its scope | [15,713 checks](Transport/check_transport.py) |
 | [Mass flux and sharp magnetic readings](Endpoints/REVIEW.md) | Accept in its scope | [29,161 checks](Endpoints/check_endpoints.py) |
+| [Pair slots and boundary spectra](Slots/REVIEW.md) | Accept in its scope | [33,644 checks](Slots/check_slots.py) |
+| [Coincident and separated Ward measurements](Ward/REVIEW.md) | Accept in its scope | [2,699 checks](Ward/check_ward.py) |
 
-The other four directories have not been read here.
+The other two directories have not been read here.
 
 **What an acceptance means.** The finite statements follow from their hypotheses, and the analytic statements follow from the repository notes they cite. The hypotheses include the interacting estimates that U1 still needs. No acceptance here supplies one of them, and the Xu-gap score stays at 92 of 100.
