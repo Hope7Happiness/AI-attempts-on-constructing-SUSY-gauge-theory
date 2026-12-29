@@ -12,10 +12,18 @@ da3c9c8abc07682be0bdaf9d7f8a3c33839792ca712f3a00236f9fe6057631bc  D01-cumulative
 a4d3c36d3af68a19460b2f43ac767623395e843c4547d287ac0b4dee08ff86bb  D01-disparate-and-kernel-four-peer-receipts-600-dec29.md
 1821c9bca581f6d158839deefa15518276c3b95293e22c30666e1dccc4bac58b  D01-fixed-separated-four-region-visibility-or-three-cell-concentration-600-dec29.md
 abfb5c52b08684eaaa16b79e000a8f349dac273935c3d1422c742cd38e6a261d  D01-kernel-four-positive-single-line-separated-source-trace-600-dec29.md
+8a1487a1d0a6f82d38c056c6d6e6b6d825d496549e81ef29ef8b0a01dd0628a1  D01-native-full-column-joint-concentration-independent-peer-600-dec30.md
+d0f6702484b5a2193bd32939ad67eac8358470391a7b4cbc57ac8f78e4f458c3  D01-native-source-column-nonlinear-reference-independent-peer-600-dec30.md
 6a89f4b1dcf1d103c96dab6f43254560ebc72d31eae3a73ea4ac8a4bc264d7c6  D01-native-stationary-graph-contraction-not-actual-Schur-high-compare-600-dec30.md
 12749833522471c33aa1f07b1742261a6561088080be46104c569934e0e43c50  D01-original-Sites-uniform-many-flag-volume-and-cluster-rare-physical-raw-600-dec30.md
 0569f51df0947f3dae3217f07401b66c7d0b9ff27db31c92d4ac233444c18a30  D01-original-Sites-uniform-many-flag-volume-independent-peer-600-dec30.md
 0529a31d774c99dd1c9ed4bc551bf60999d6be13726be2e1ec14c73556a9badc  D01-original-covariant-local-graph-jet-remainder-exact-factorization-600-dec30.md
+829125aa4b7eb17d509f514efb6d98659d445ec3d16651178718ab0c844afa78  D01-original-native-column-reference-cancellation-and-full-nonlinear-raw-noise-600-dec30.md
+44a0ec0e0a2629da3096d4bf4c852de9937da1a8feed7b2dcba682981bef8146  D01-original-native-full-column-nonlinear-raw-joint-root-concentration-600-dec30.md
+20c714da9aef2e8be3f0b23c7e874e45b0e21a42aca1ba4b0412cc53e81ea061  D01-original-raw-independent-innovation-linear-graph-jet-annealed-transfer-600-dec30.md
+746719a965b7383423872648a20c94d9ec60f6ee06d7a58a05a7c069995ab952  D01-original-raw-linear-graph-jet-annealed-independent-peer-600-dec30.md
+190f82d448aa384c01f028fe74ae07cf3b27f2aadd6aa923893a3cfc94ca4142  D01-original-raw-linear-jet-conditional-joint-root-subgaussian-600-dec30.md
+920755d215994ddd7ec873a2c582ee57ecb3b6313ec644e0197c705ba597a294  D01-original-raw-linear-jet-joint-subgaussian-independent-peer-600-dec30.md
 0ad3df4792eae86d78e57133f15299b5495459eb0a667b72794340b70ec97bbf  D01-original-screened-repeated-line-conditional-third-moment-and-isolated-visibility-dec29.md
 d93b59f5a872b66fb8ec2cb86d5cf5f3b189bd4e253c02596f8616978d6e02ec  D01-original-screened-source-range-penalized-energy-tail-criterion-dec29.md
 a14d65581c7a96bd8c0f24a50f35d9b679cfa5ff85da5629e9c5a287b667eb9c  D01-rank-two-disparate-heights-sharp-tail-without-comparability-600-dec29.md
@@ -24,6 +32,6 @@ f6d38defc2bb9035edc769acaceb55c1436087b332f3ccc3a1e2123d06d07108  D01-stationary
 43c11062605e519f9ad75bc19f094bbd6bed50cf4497885ed059f91c44f96b7a  D01-stopped-local-shifted-Schur-coarse-concentration-detector-inertia-600-dec29.md
 4a7cf761431061e8aafb3dfebd345d708cb6add4926b0f25bbb235234fee9509  D01-three-cell-concentration-original-Startup-rarity-comparison-HOLD-600-dec29.md
 21aa6be657e8466e2db16ce1fdaa3f21937c118c3ac77c8e99c00dd9ae51b3fd  D01-variable-rank-actual-cumulative-Schur-independent-peer-600-dec30.md
-f47f9adc3c7465bb9048d16111845c49c453d74be3d5a4b86c6b94b9edf72e28  README.md
+8dfc6dfc61aefa94c7b4a47d87e11cdacc34d59bc172f74c967d9ccddeb5672a  README.md
 f2bbb7d85df41a90886e2418381e612b8e554299e8fda3eafa3ff18d865ad90c  ROOT_HIGH_CENTERED_MOMENT_EXPONENTS.txt
 13a95ef5a3020b575c272768a32ed328efb1f0c0326f2dff003d585654b93db2  check_source_centered_degree_exponents_dec29.py
