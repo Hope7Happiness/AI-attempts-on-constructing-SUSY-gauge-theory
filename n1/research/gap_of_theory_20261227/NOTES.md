@@ -125,13 +125,19 @@ anything without a gap, any choice of currents). Both are proved *from* `GapOfTh
 strength, so they are targets and not independent evidence. With total currents only `curl_exact` and
 `rotation_trivial` exclude the photon (MG README, Prop 1, paper proof).
 
+**Constants that `SYM` fixes.** With `star φ = u • φ̄` (`φ_star`), `SYM` forces `r = u · conj r̄`. It also forces the constant of
+`J_star` to be `-1` and `R` to be real (`star R_{αβ̇} = R_{βα̇}`). `Existence` must supply matching phases. All three are proved in Lean
+in our proof of `AxialReal`, which follows with the other proofs. The first was also found by hand in the review of #1529.
+
 **Could `SYM` be inconsistent?** Then the theorem would be empty. Not excluded. Evidence against:
 
 - The notes claim the clauses for one and the same sector, conditional on their inputs. Exceptions: the inferences
-  in mismatches 8–10. `J_star` is consistent with a real `R` (then `c = -1`, by hand).
+  in mismatches 8–10. `J_star` agrees with a real `R`.
 - A script outside this directory: exact arithmetic at random momenta. The equations (13)–(18), symmetry and conservation
   hold together on a 24-dimensional quotient with φ, F, R and the trace nonzero. This tests transcription of the
   multiplet only, with the same formulas typed a second time, not the Lean text.
+- An independent check in the review of #1529 (another Claude session, own code): the same 24-dimensional quotient at six random
+  momenta, and every multiplet relation is closed under the adjoint. It does not cover the last four clauses or `curl_exact`.
 - A second script: the signs in `lorentz`, `charge_lor`, `R_vector`, `euc` agree with each other. An earlier
   draft had `euc = x₄ + i x·σ`, which is wrong with this `rot`; that error was found by hand, not by the build.
 - The known contradiction (unique vacuum, ⟨φ⟩ = 0, ξ ≠ 0) is avoided.
