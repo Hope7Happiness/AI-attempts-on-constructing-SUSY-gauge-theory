@@ -1,0 +1,99 @@
+import LatticeGap.Xi.Root
+import Map.VacuumNonzero
+import LatticeDag.Bounds
+import LatticeDag.Charges
+import LatticeDag.FieldNodes
+import LatticeDag.Ring
+import LatticeDag.XiPair
+import LatticeDag.XiTransfer
+
+/-!
+# `Final` from the leaves
+
+`final_of_leaves` puts the glue of the other files together.
+
+`P.limit` is one fixed choice of the limit theories, and all leaves are about this choice. `FieldNodes.Chosen` says that it is a
+reconstructed theory whenever there is one. The reconstruction determines the Hilbert space, the fields, the rotations and the
+derivatives. It does not determine the charges, the currents and the constants of `GoT.Theory`. So the leaves about charges
+must not be asked of every choice: a choice with the charge zero would refute them. Whoever proves them also has to
+say which charges `P.limit` has.
+-/
+
+open LatticeGap
+
+namespace LatticeDag
+
+/-- The leaves about charges and currents, for one choice of the limit theories. -/
+structure ChargeLeaves (P : Programme) : Prop where
+  scale : Charges.ChargeScale P
+  algebra : Charges.LabelAlgebra P
+  spin : Charges.ChargeSpin P
+  action : Charges.ChargeAction P
+  chiral : Charges.ChiralLabels P
+  variations : Charges.CurrentVariations P
+  conserved : Charges.CurrentConserved P
+  reflection : Charges.Reflection P
+  mirror : Charges.MirrorAnomaly P
+  decay : Charges.PowerDecay P
+  log : Charges.LogLower P
+  witness : Charges.ChargeWitness P
+
+/-- The leaves about the ring relation, for one choice of the limit theories. -/
+structure RingLeaves (P : Programme) : Prop where
+  spins : Ring.SpinTable P
+  square : Ring.SquareNotClosed P
+  infinitesimal : Ring.InfinitesimalExact P
+  euclidean : Ring.EuclideanExpansion P
+  remainder : Ring.EnergyRemainder P
+  points : Ring.PointProducts P
+  pair : Ring.PairConstant P
+  exact : Ring.NeutralExact P
+  neutral : Ring.NeutralExpansion P
+  average : Ring.AverageClosed P
+
+/-- The leaves about the constant `ξ`, for one choice of the limit theories. -/
+structure XiLeaves (P : Programme) (X : Xi.Auxiliary P) : Prop where
+  saturation : Xi.PairSaturation X
+  functional : Xi.PeriodicFunctional X
+  plus : Xi.PlusField X
+  symmetry : Xi.EuclideanSymmetry P
+
+/-- **`Final` from the leaves.** -/
+theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
+    (z : ℕ → ℕ → Label → GoT.Test → ℂ) (D : BoundsSplit.Notes P.tr)
+    (bounds : BoundsSplit.Leaves P.R z D)
+    (fields : FieldNodes.LatticeLeaves P E) (closed : FieldNodes.ClosedLeaves)
+    (free : FieldNodes.FreeLimit P E) (equations : FieldNodes.FieldEquations P E)
+    (disintegration : Disintegration) (expansion : SectorExpansion) (continuation : SectorContinuation)
+    (constant : Xi.ConstantPair) (ward : Xi.LocalWard) (torus : Xi.TorusSum) (shell : Xi.ShellLimit)
+    (chosen : FieldNodes.Chosen P E) (sectors : FieldNodes.SectorFreeLimit P) (energy : P.VacuumEnergyZero)
+    (c : ChargeLeaves P) (r : RingLeaves P) (X : Xi.Auxiliary P) (x : XiLeaves P X) : Final := by
+  have tie := FieldNodes.tie_of_leaves fields closed chosen
+  have fo := FieldNodes.fieldOperators_of_leaves fields closed chosen
+  have lo := FieldNodes.gradedLocality_of_leaves fields closed chosen
+  have lr := FieldNodes.lorentzRestored_of_leaves fields closed chosen
+  have inj : Charges.MixtureInjective P := fun s _ => FieldNodes.mixtureInjective_of_leaves fields closed chosen s
+  have su := Charges.supercharges_of_leaves fo lr c.scale c.algebra c.spin c.action
+  have mu := Charges.currentMultiplet_of_leaves fo tie c.scale c.algebra c.chiral c.variations c.conserved c.reflection
+    c.mirror c.decay c.log
+  have an := Charges.anomalyNonzero_of_leaves tie c.mirror c.decay c.log
+  have st := Charges.stressTranslates_of_leaves fo lo lr su mu inj c.witness
+  have la : Ring.LabelAlgebra P := fun s e =>
+    Ring.labelRules (c.scale s e).a_pos.ne' (c.algebra s e).antib (c.algebra s e).mixed (c.algebra s e).δb_der
+      (c.spin s e).spin (c.spin s e).spinb
+  have cu := Ring.curl_of_leaves _ fo lr su mu an la r.spins r.square
+  have ro := Ring.rotations_of_leaves _ lr cu la r.infinitesimal
+  have xi := Xi.xi_of_nodes X tie (Xi.clauses_of_nodes fo lo lr su mu an st cu ro) x.saturation x.functional
+    (Xi.auxiliaryTransfer_of_leaves constant ward torus shell) x.plus x.symmetry Xi.Pair.twoPointIsXi
+  obtain ⟨tr, R, v, hv, h⟩ := existence_with P (fun _ => True) (BoundsSplit.selection_of_leaves bounds)
+    disintegration expansion continuation (LatticeMap.vacuumNonzero _) tie
+    (FieldNodes.nullFields_of_leaves fields closed chosen free) fo energy lo lr su mu an st cu ro
+    (Ring.expansion_of_leaves _ r.euclidean r.remainder r.points)
+    (Ring.ring_of_leaves _ mu cu inj r.pair r.exact r.neutral r.average) xi
+    (FieldNodes.fieldsInSectors_of_leaves fields closed chosen equations sectors)
+    fun _ _ _ _ => Filter.Eventually.of_forall fun _ => trivial
+  exact final_of_existence ⟨tr, R, v, hv, h.mono fun _ h => h.1⟩
+
+end LatticeDag
+
+#print axioms LatticeDag.final_of_leaves
