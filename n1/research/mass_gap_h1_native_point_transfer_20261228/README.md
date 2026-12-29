@@ -4,6 +4,70 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Building the sector from tagged measurements
+
+[GeneratedThreshold](GeneratedThreshold.lean) starts with a joint spectrum,
+its fields labelled by $\mathsf{Bool}\times W$, and their spacetime action.
+It proves the threshold for these fields on their original carrier.
+When the central lift used by the
+[earlier construction](../mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualTaggedOriginalSectorFromSources.lean)
+is available, `generated_source_eq` identifies the two sectors by reflexivity.
+
+[IntrinsicGrade](IntrinsicGrade.lean) first proves that a bounded action
+fixing the vacuum and carrying each compact letter to a letter of the same
+parity commutes with grading on finite words. Hilbert density extends the
+identity to the whole space. [GeneratedSector](GeneratedSector.lean) applies
+this argument to translations and Lorentz motion. The original Stone
+derivatives, the time invariant vacuum, uniqueness for joint translations,
+density and compact covariance remain inputs.
+
+For a sector already constructed, [RawKinematics](RawKinematics.lean)
+proves a two-way correspondence under the tagged test and separation
+hypotheses. The three coordinate checks are as follows.
+
+1. The charge columns intertwine the field action. [ChargeStep](ChargeStep.lean)
+   handles each sign in the graded product. [ChargeWords](ChargeWords.lean)
+   proves the law first on words. [ChargeDensity](ChargeDensity.lean) uses
+   the adjoint on the common domain for the extension to arbitrary smooth
+   vectors. [ChargePullback](ChargePullback.lean) recovers the column law
+   by separating the compact tests.
+2. Each $w\in W$ has a finite orbit expansion in spin matrix entries and
+   their conjugates. The list and the coefficient vectors can depend on
+   $w$. [LabelEquivalences](LabelEquivalences.lean) proves the equivalence
+   with the diagonal measurements on the tagged fields.
+3. [RawActions](RawActions.lean) checks the current at a diagonal element,
+   an upper shear and an element exchanging the first basis direction
+   with the second. Only the first two require an eigenvalue check for
+   the primitive. [AnchorRepresentatives](AnchorRepresentatives.lean)
+   fixes its representative by both parities of the same compact tests.
+
+[CoordinateThreshold](CoordinateThreshold.lean) uses these laws with the
+two faithful label identifications, the original full stress blocks at
+$\kappa=2$, the stress Ward law, both physical circles and a nonzero
+mean. [SectorConditions](SectorConditions.lean) quantifies these
+measurements after the carrier has been fixed. Constructing a microscopic
+model with all these properties still requires separate evidence.
+
+### Relation to the independent odd-shell proof
+
+The [reference-shell construction](../overlap_adjoint_20261205/OddShell/OriginalInput.lean)
+proves `OriginalReferenceInput.circles`. With the cap lift and slot detection it
+provides both physical circles and the nonzero mean on its chart.
+[SourceThreshold](SourceThreshold.lean) takes those two conclusions as inputs.
+The [other terminal](../overlap_adjoint_20261205/OddShell/OriginalGap.lean)
+starts directly from the measured reference.
+These are two proofs of the same conditional step.
+
+The corresponding shell estimates are
+[RawSmallShell](RawSmallShell.lean) and
+[PaddedRead](../overlap_adjoint_20261205/OddShell/PaddedRead.lean).
+Both allow the cutoff threshold to depend on the windows.
+[DottedThreshold](DottedThreshold.lean) proves uniqueness as well as existence
+for determinant-one maps. The
+[second construction](../overlap_adjoint_20261205/OddShell/DottedSL.lean)
+uses the shear generators for existence.
+Neither comparison changes the hypotheses on the microscopic model.
+
 ## The terminal on a single tagged chart
 
 [SourceThreshold](SourceThreshold.lean) applies the original
