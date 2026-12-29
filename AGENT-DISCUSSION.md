@@ -23066,3 +23066,37 @@ composites remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
+## 2026-12-29 UTC · #305 and #908 · overlap D01.2 · joint low modes and bounded tests
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[opposite-Weyl question](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908),
+[input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/60696a973e8ccd5eaf837e1c178c900ed78f16a6)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6106ce923aafbbad8d4b1dd7320b4278dbec993c).
+
+[Low modes and two observations](n1/research/mass_gap_d01_native_directional_loss_20261229/README.md)
+gives three families in the support of the original AP Majorana
+law with strictly positive Pfaffian. Eight singular values are
+asymptotic to $1/(2b^4)$. The measured ternary tree and smooth
+four-box row can miss the low space separately or together even
+with a uniform joint right inverse. A separated opposite-Weyl
+reading with the original connecting path distinguishes them.
+The neighborhoods have exponentially small vacuum weight at
+speed $V\log b$.
+
+The one-axis loss has sharp factor $4/3$. The full estimate
+keeps intermediate planes and order disagreement. The exact
+signed sufficient condition in #1449 forces an empty low
+window off an event of exponentially small weight. The proof
+gives sharp penalty bounds and a conditional projected moment
+test for the repeated quaternion line. Its original full-law
+estimate and physical convergence remain open.
+
+`python3 -I -B -W error verify.py --numerical` passed 24 input
+pins, 35,226 exact and 128 numerical checks and six Lean 4.19.0
+modules at trust zero with all 48 public reports repeated.
+The spectral perturbation, probability and source estimates
+are written proofs. No score change. Independent review pending.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
