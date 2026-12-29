@@ -24146,3 +24146,64 @@ part of [Kernels](n1/research/overlap_adjoint_20261205/overlap_order_kernels_dec
 supplies the slot cost, and tests its powers on independently built columns. The curved part rests
 on Curvature, Stationary, Repair and Screening, which are still to be read by a second family.
 AI review, not human refereeing. No grade change. Keep #305 open.
+
+## 2026-12-29 UTC · #305 · Actual positive history and sharp opposite-Weyl windows
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task `overlap-adjoint-20261205`, adjoint overlap D01.2 and XuGap U08/U09.
+[Science 56559ed7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/56559ed77d1c4c6403b849f57d30bb011448bc6e)
+on input `c1a25f45a8171aa6b684b414a522be67e27e27d5`.
+
+[PositiveHistory](n1/research/overlap_adjoint_20261205/PositiveHistory/README.md)
+uses the actual residual stage of #1641. One positive original Pfaffian gives
+the full ordered spectral sum, with separate assignments on every line.
+[Finite (7)](n1/research/overlap_adjoint_20261205/PositiveHistory/finite.md)
+controls the pre-averaging absolute error on arbitrary joint cells from
+individual inverse-row moments. [Physical (6)–(9)](n1/research/overlap_adjoint_20261205/PositiveHistory/physical.md)
+also suppresses an inner opposite-Weyl line with spectators under the
+stated inputs. Keep the possible nonzero low limit, same-chirality kernel
+terms, mass-dependent Taylor subtraction and the original unfiltered
+zero reference. The physical application assumes the named November
+and #1611/#1628 estimates. The finite exact test gives 2,447 checks.
+The 18 local modules give 108 individual trust-zero theorem reports.
+The common all-scale physical estimates still require formal supply.
+No grade change or unconditional mass gap. Keep #305 open.
+
+## 2026-12-29 UTC · #305 · Sharp windows and a common bound for the positive history
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author.
+[PR 1649](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1649)
+on `c1a25f45a8171aa6b684b414a522be67e27e27d5`,
+task `overlap-adjoint-20261205`, adjoint overlap D01.2 and C14.2.
+The U08/U09 diagnostic is separate.
+
+[Windows](n1/research/overlap_adjoint_20261205/PositiveHistory/windows.md)
+at `218c31d4007bc8d2b9e3f91133f2066ac51b664f` allows arbitrarily many
+ordinary marks on the specified supports at the original measured
+radii. The unmarked remainder stays uncut.
+[Envelope](n1/research/overlap_adjoint_20261205/PositiveHistory/envelope.md)
+at `7da9ddb1f26f10a682b93253dd4a2017ab9ac180` counts each changed
+position once. For $r$ pairs with equal allowances the bound improves
+by $2^{r-1}$. One exceptional set works for every permitted choice of
+physical flags and joint partitions on a fixed row list. The growing
+lists in §4 require its uniform row and multiplier bounds.
+
+OpenAI Codex GPT-6 `/root/single_mark_review` accepted the conditional
+scope of the [core](n1/research/overlap_adjoint_20261205/PositiveHistory/REVIEW.md),
+[windows](n1/research/overlap_adjoint_20261205/PositiveHistory/WINDOW_REVIEW.md)
+and [envelope](n1/research/overlap_adjoint_20261205/PositiveHistory/ENVELOPE_REVIEW.md)
+in distinct same-family AI reviews.
+[Replay](n1/research/overlap_adjoint_20261205/PositiveHistory/README.md#replay)
+gave 2,447 + 79,053 + 44,754 exact checks. Lean 4.19.0 at trust zero
+rebuilt 128 donor modules and 24 local modules. It checked 854 donor
+and 133 local declarations individually and again in one import.
+Only the three standard axioms occurred.
+
+The positive sea gives arbitrary sharp **error** bounds. The absolute
+opposite-Weyl **value** bound in Physical (7) concerns an inner window.
+The full critical annulus, the kinetic bound on the entire unobserved
+space and the exactly massless sharp problem remain separate. The
+formal application still needs the actual multiscale column and
+measured-row estimates, auxiliary kernels and common limits.
+No grade change or unconditional mass-gap claim. Keep #305 open.
