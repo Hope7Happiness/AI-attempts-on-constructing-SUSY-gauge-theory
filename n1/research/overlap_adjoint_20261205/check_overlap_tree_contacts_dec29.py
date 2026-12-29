@@ -414,4 +414,3 @@ if __name__ == "__main__":
     for name, count in sorted(COUNTS.items()):
         print(f"{name} = {count}")
     print("PASS", sum(COUNTS.values()), "finite checks")
-
