@@ -4,6 +4,101 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## One tagged sector for the measured stress and the ordered products
+
+[TaggedGap](TaggedGap.lean) applies the [common tagged chart](../mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualTaggedCommonNormalizedChart.lean)
+at $\kappa=2$ to the ordered-product criterion. Its conclusion concerns the
+original spectral measure. [FaithfulGap](FaithfulGap.lean) gives the
+corresponding implication for a calibrated quotient at any nonzero real
+normalization.
+
+* [TestSplit](TestSplit.lean) constructs the unique linear parity
+  projections from separation by real tests and one even representative
+  for each class. It proves that the projections sum to the identity.
+  The representative need not be chosen linearly in advance.
+* [TaggedCalibration](TaggedCalibration.lean) uses these projections in
+  the common-class application. The measured stress blocks and the
+  finite-radius translation Ward law are inputs.
+  [CurrentCalibration](CurrentCalibration.lean) uses the parity recovered
+  from the same labels and the equivalence in
+  [CurrentProfile](CurrentProfile.lean) to obtain the weak word limit.
+* [FaithfulSamples](FaithfulSamples.lean) identifies the entire point
+  form of each original label, including its zero parity component.
+  [LabelSums](LabelSums.lean) extends this identity to the finite sums
+  defining the axial current and the primitive.
+  [LabelTransforms](LabelTransforms.lean) and
+  [LabelOrbits](LabelOrbits.lean) reduce the transformation tests to
+  the original matrix elements. [MeasuredOrbit](MeasuredOrbit.lean)
+  assembles the resulting data.
+* [FaithfulAnchors](FaithfulAnchors.lean) uses two even labels in that
+  quotient for the scalar and the mass-normalized unit. The nonvanishing
+  condition can be supplied through a nonzero fixed chiral coefficient
+  or through the moving fit and its accompanying nonvanishing test.
+
+The implication still requires a physical sector, the tagged class and
+charge readings, the common stress and its Ward law, physical spin
+covariance, separated tests, annular and angular data, the chiral
+input, and the moment and ordered-product estimates. In particular,
+the projection construction uses an actual even representative.
+Separation alone only gives uniqueness.
+
+Dot and Gemini suggested checking the projection and the normalization
+against the newly available A2 inputs. The proofs here use Lean and the
+source versions listed in [Replay](REPLAY.md).
+
+## From ordered products to the vacuum comparison
+
+[ProductGap](ProductGap.lean) derives the vacuum comparison and
+the radial tests from one list of actual ordered products. It
+requires more physical information than estimates on the signed
+sums alone. In particular the uncentered scalar pair is tested.
+[SampledProducts](SampledProducts.lean) keeps the correlations
+between the two field labels in each sampled pair.
+
+[SignedProducts](SignedProducts.lean) restores both orders of
+the fields with their graded signs. The radius multiplies the
+gradient and curl contributions once each. The current has no
+radius factor. The operators in [EnergySignal](EnergySignal.lean)
+must reproduce the heat-buffered exterior word measurements and
+obey an exponential bound.
+
+[SphereGround](SphereGround.lean) uses the empty word on the
+equator, rotates a general direction to it and takes the angular
+mean. This identifies the mean for each finite part, with no
+uniformity in the direction of approach. [ProductRows](ProductRows.lean)
+constructs consistent rows for interpolation. Integrable
+representatives can then be chosen without imposing integrability
+on the original scalar coefficients.
+
+The hypotheses still include the physical ordered-product bounds,
+the chiral relation, nonvanishing, angular data and Ward laws.
+
+## Chiral vacuum measurements and the scalar coefficient
+
+[RootGap](RootGap.lean) separates a prescribed finite part from
+a limit statement. The first theorem takes a nonzero scalar
+coefficient in one prescribed chiral relation. The second takes
+a moving coefficient and a finite set of tests. Both use a
+comparison with the actual separated vacuum measurement.
+
+[ChiralPairing](ChiralPairing.lean) uses the supercharge
+anticommutator on each energy band to factor the vacuum pairing.
+[ScalarProduct](ScalarProduct.lean) applies it to the ordered
+product of two normalized chiral smears at positive separation.
+No isolation of the vacuum in the energy spectrum is used.
+
+[RingReconstruction](RingReconstruction.lean) shows that a
+moving charge correction tested on a finite set is equivalent to
+the chiral relation for **every** algebraic finite part. The
+tests separate the span of the unit and the constant angular
+components. A relation for just one prescription is sufficient
+for the first theorem and need not give this stronger criterion.
+
+[RootReading](RootReading.lean) identifies the limiting
+coefficient with the square of the scalar vacuum value. The
+comparison and the nonvanishing condition are independent
+physical inputs at this stage.
+
 ## Exterior words at a fixed positive heat time
 
 [ThermalGap](ThermalGap.lean) gives two ways to verify the
