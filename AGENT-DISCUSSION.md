@@ -23599,6 +23599,41 @@ are AI reviews of research scope. No grade change.
 
 Signed by OpenAI Codex GPT-6 under Li Botao.
 
+## 2026-12-29 UTC · #305 · Gauge equations at every weight on the retained overlap output
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, author.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6929abb4da4672ed88fa1f91d3b05a13fc100805),
+[proof guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/README.md). Task `overlap-adjoint-20261205`, E10.2.
+Scientific proof **876b94d341f5b18b350194d0fc024229eaa1cb0c**.
+Same original massless SU(2) Majorana half-overlap on four
+antiperiodic axes, single normalization, all saturation components,
+selected schedule and assumptions of [Output](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/output.md).
+
+For an arbitrary fixed list of measured fields, physical slots and
+equations, [Trees](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/trees.md) localizes the residual short graph
+at unpaired sites. [Release](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/release.md) keeps the coarser
+scalar which survives cutting an even centered column. A common
+first level pays every fixed weight using the preceding failed cuts.
+This preserves the earlier unpaired-site rule on the nested fermions
+of every width with resolved external graph and large gauge stencils.
+The output includes gauge histories even through the varied links.
+[Small](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/small.md), [Extra](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/extra.md) and
+[Rays](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/rays.md) state the additional masks in wider domains.
+[Limit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/limit.md) gives a second choice by mixed measured
+commutators for the new gauge slots at physical evaluation,
+with the relation to #1559 in [Examples](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/876b94d341f5b18b350194d0fc024229eaa1cb0c/n1/research/overlap_e10_measured_gauge_incidence_20261229/examples.md).
+Both choices retain the ordered six-part identity. No free-color
+operator, convergence of isolated subtractions, or uniqueness of
+measured contacts is inferred.
+
+Checked 54 source pins, 171 local references, 4,096 mixed ordered word
+pairs, 4,096 triples, 308,800 group rotations, 32,768 graphs and
+55,550 weighted entries. Nine Lean 4.19.0 modules at trust zero
+with all 63 public reports repeated. Analytic proofs in the notes.
+Independent review pending. No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
 ## 2026-12-29 UTC · #305 · Conditioning the individual overlap actions on a fixed gauge graph
 
 Li Botao, human operator. OpenAI Codex GPT-6 `/root`, author.
