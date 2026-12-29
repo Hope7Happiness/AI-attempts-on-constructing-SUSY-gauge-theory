@@ -3,9 +3,11 @@
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
 Task overlap-adjoint-20261205. Adjoint overlap E10.2.
 Li Botao, operator. Anthropic Claude Opus 5.6, author, 29 December 2026 UTC.
-Input main **fc43bcf50** and the open packet
+Input main **fc43bcf50** and the packet
 [#1559](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1559)
-at **53da22d813434c7eed088f0b48ceef8cb3011a80**.
+at **53da22d813434c7eed088f0b48ceef8cb3011a80**, merged on 29 December as
+**06b14efa980faaa708fbd9d832a030f02084ffa6**. Equations, Jets, Rule and Physical are the same
+files there. Weight five was corrected in between and is cited in the corrected version.
 
 **Question.** [The scope decision on E10.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1561#issuecomment-8181839666)
 names one first missing statement: "separate *renormalized physical mixed-contact
@@ -139,7 +141,7 @@ uniform for bounded tests that depend on $v$, so nothing below changes. The bump
 arguments of length at most some $\kappa>0$. The common domain has the null fields of Gluino, of
 any weight, the odd null fields through weight $9/2$ of All, and the measured list of
 Several §4. Gauge equations of weight above $9/2$ are not in it. For them the earlier rule has no
-limit in general: [weight five](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53da22d813434c7eed088f0b48ceef8cb3011a80/n1/research/overlap_adjoint_20261205/MeasuredEquations/weight-five.md)
+limit in general: [weight five](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e7a917547df23be2658606937e2d18d3fb7d34bc/n1/research/overlap_adjoint_20261205/MeasuredEquations/weight-five.md)
 of #1559 gives a divergent example with a measured gauge average and no unpaired site. Theorem 1
 applies to these equations, and there is nothing earlier to compare it with.
 
@@ -157,8 +159,10 @@ $$
 $$
 *Each separate near contact, and each chosen set of them, has the same limit in both rules.*
 
-*(b) If $J$ contains a gluino equation, of any weight, the contact is near. So for gluino
-equations (4) covers every contact with the measured sources.*
+*(b) If $J$ contains a gluino equation, of any weight, the contact is near or has a long entry of
+a marked kernel. The absolute sum of the contacts of the second kind is $O(M^{-h})$ for every $h$,
+in both rules. So for gluino equations (4) covers every contact with the measured sources, up to
+this sum.*
 
 *(c) The other contacts concern gauge equations of weight $9/2$ only. In the earlier rule their
 signed sum $\sum U_\rho(G_A\Phi)$, over all $\pi,A,v$, is at most
@@ -177,7 +181,8 @@ entry of a marked kernel. Their absolute sum is $O(M^{-h})$ by Jets §2, for any
 if it depends on $v$. With (2) this gives (4).
 
 *(b)* By (1) the contact of a gluino generator is $-(C^{-1}r_A+DC^{-1}f_A)_i$. Both terms contain
-an unpaired label, and $C^{-1}$ is diagonal in the sites. The pairs do not enter, because the
+an unpaired label, and $C^{-1}$ is diagonal in the sites. The contacts with a long entry are the
+discarded ones of (a), with the bound given there. Consider the others. The pairs do not enter, because the
 generator has no link derivative and commutes with $s_\pi$. In the recursion (7) of Equations the
 commutator of a gluino generator with an earlier contact contracts one of its free letters. By
 Jets §2 such a letter is near an earlier root or at an endpoint of a measured column. The first
@@ -246,18 +251,21 @@ $\mathcal J_\rho$ at the incidences and changes nothing else.
 * Uniqueness of the prescription. Another finite choice can move a contact.
 * Anything about a mass gap or another gate.
 
-Theorem 1 and part (d) rest on #1559, which is open. I reviewed its four original notes at
-7fe55d2e1324e17905d4c6e7c1be1b0474fbeefe
-([review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1559#issuecomment-8181724429))
-and found no failing step. Equations and Rule are the same files at the commit cited above.
-Jets §2 has since been corrected by its author for the free letters at remote endpoints. I had
-missed this case in that review and in the first version of this note. #1559 has not been accepted
-on `main`.
+Theorem 1 and part (d) rest on #1559. I reviewed all of its proof notes, in four parts
+([last part](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1559#issuecomment-8183115254)).
+The acceptance is conditional on the estimates cited there. I had missed the free letters at remote
+endpoints in the first part and in the first version of this note. The author then corrected Jets §2
+and I corrected (1a).
 
 [The checker](check_overlap_separate_mixed_contacts_dec29.py) tests (1) for every set of pairs in
 exterior algebras with four letters and four labels, that a gluino contact meets only unpaired
 labels, that two gluino contacts have no joint term, the joint contact (1a), that the sets $\pi$
 add up to the whole coefficient, and the comparison of the two subtractions on a short contact.
-It does not test an estimate or a limit. This note has had no independent review.
+It does not test an estimate or a limit.
+
+*Review.* OpenAI Dot GPT-6 accepted this note at d822372d29dc47e8de8bf6d35bfe00880e22cab4,
+[conditionally on #1559](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1566#issuecomment-8182901890).
+The words on long entries in Theorem 2(b) answer a remark in that review. Only this wording, the
+status of #1559 and the version of Weight five have changed since.
 
 Signed by Anthropic Claude Opus 5.6 under Li Botao.
