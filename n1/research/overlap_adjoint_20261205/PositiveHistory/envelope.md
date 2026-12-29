@@ -118,9 +118,11 @@ $$
  \tag{5}
 $$
 
-The theorem `sparse_rows` integrates the variation if it is measurable
-up to completion. The theorem `measured_read` needs only that property
-of the final normed-space observation dominated in norm by $V$. No
+With the same row moment hypotheses, `sparse_rows` integrates the
+variation when it is almost everywhere strongly measurable.
+For a normed-space observation dominated in norm by $V$,
+`measured_read` requires almost everywhere strong measurability
+of that final observation. No
 intermediate price, single pairing or spectral label choice must be
 measurable to use that implication. No integral is assigned to an
 arbitrary nonmeasurable read.
