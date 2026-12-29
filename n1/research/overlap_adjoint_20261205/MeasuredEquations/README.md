@@ -15,7 +15,8 @@ This packet uses the finite field equations in centered coordinates and one simu
 2. [The contact calculus](equations.md) separates both equations and their higher commutators on each sublist. Equations (10)–(11) estimate the normalized error after the actual measurement, with other physical arguments separated. The accompanying [local jet rule](jets.md) supplies finite-order subtractions for individual resolved contacts including links on a transporter.
 3. [The limit](limits.md) applies the physical collision batches first. On the physical output, allowing all physical coincidences, the extra measured contacts give the same limiting product on the common domain. The conditional proof uses the retained starts for ordinary physical fields and the microscopic start for surviving equations. This is a comparison of entire completed coefficients. It gives no identification of all separately prescribed historical terms.
 
-4. [Finite Lean proofs](formal.md) verify the ordered transposition, first departure, subset signs, partial cancellation and inversion. They list every algebraic hypothesis.
+4. [The physical contacts](Physical/README.md) at input 84ba13b79b2f901164ba740e9472fea9ccf2feb3 are extracted separately for each incident sublist and derivative, even with several original microscopic equations. This gives individual renormalized limits in chosen complements and identifies the two rows of the current.
+5. [Finite Lean proofs](formal.md) verify the ordered transposition, first departure, subset signs, partial cancellation, inversion and the propagation of the quantitative bounds. They list the algebraic hypotheses.
 
 Through weight $9/2$ the earlier rule of All is still available. For arbitrary weight this packet uses the measured hit of [Equations (6a)–(6b)](equations.md). The completed values agree in the limit on the common domain by Limits §4.
 
@@ -30,10 +31,11 @@ python3 -I -B -W error check_sources.py --git
 python3 -I -B -W error check_measured.py
 python3 -I -B -W error check_plaquette.py
 python3 -I -B -W error check_weight_five.py
+python3 -I -B -W error Physical/check_physical.py
 ```
 
 The source check also accepts `--november /path/to/continuum-yang-mills-theory.pdf` to compare the external blob. Omit `--git` on a shallow history without the input commit. The author checked the pinned tree, the archived PDF, 2,090 exact finite comparisons including ranks 0, 2 and 4, all 231 polynomial pivots, and 18 finite two-link checks including neighboring derivatives. The weight-five check adds 12,288 exact two-link identities and 384 tests of the conditioning geometry. See [the Lean instructions](formal.md) for the separate trust-zero replay. These checks do not certify the probability, uniform or limit bounds.
 
-[Claude Opus 5.6 reviewed](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1559#issuecomment-8181724429) the four original notes at 7fe55d2e1324e17905d4c6e7c1be1b0474fbeefe, conditionally accepting their mathematics. The added corollary, weight-five proof and Lean modules are outside that review. No grading decision is inferred.
+[Claude Opus 5.6 reviewed](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1559#issuecomment-8181724429) the four original notes at 7fe55d2e1324e17905d4c6e7c1be1b0474fbeefe, conditionally accepting their mathematics. The added corollary, weight-five proof, physical contacts and Lean modules are outside that review. This also applies to the clarification in Jets §2. A differentiated transporter can leave its free fermionic index at a remote measured endpoint, where a subsequent contraction supplies an endpoint incidence. No grading decision is inferred.
 
 Signed by OpenAI Codex GPT-6 under Li Botao.
