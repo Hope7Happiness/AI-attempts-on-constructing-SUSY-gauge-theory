@@ -322,6 +322,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u10_actual_positive_valid_word_short_dec29`](mass_gap_u10_actual_positive_valid_word_short_dec29) | 201 | Actual positive-time U10 physical source, one common selector |  |
 | [`n1/research/mass_gap_u10_original_short_curved_rectangular_20261229`](mass_gap_u10_original_short_curved_rectangular_20261229) | 28 |  |  |
 | [`n1/research/mass_gap_u10_original_short_wick_and_gaussian_20261229`](mass_gap_u10_original_short_wick_and_gaussian_20261229) | 25 | Literal original marked projected ordered Wick transfer and connected graph support |  |
+| [`n1/research/mass_gap_u10_original_stationary_tree_completed_gauge_20261229`](mass_gap_u10_original_stationary_tree_completed_gauge_20261229) | 30 |  |  |
 | [`n1/research/mass_gap_u10_original_window_gauge_canonical_20261229`](mass_gap_u10_original_window_gauge_canonical_20261229) | 46 | Literal original Window step (2)–(4) gauge flat pair donor to Short Lemma3 |  |
 | [`n1/research/mass_gap_u11_actual_word_graph_lower_pauli_20261229`](mass_gap_u11_actual_word_graph_lower_pauli_20261229) | 77 | Original U11 actual raw OS word graph, physical charges and lower Pauli source |  |
 | [`n1/research/mass_gap_u12_ward_contact_clause_map_20261229`](mass_gap_u12_ward_contact_clause_map_20261229) | 5 | U1.U12, local Ward identities: what the completed E gates now supply |  |
@@ -388,13 +389,14 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6494 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6499 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d01_actual_Hardy_packets108_115_dec29`](overlap_d01_actual_Hardy_packets108_115_dec29) | 14 | Conditional original physical D01.2 low-tail Hardy estimates, packets 108–115 |  |
 | [`n1/research/overlap_d01_actual_Hardy_resonance_packets116_124_dec29`](overlap_d01_actual_Hardy_resonance_packets116_124_dec29) | 16 | Actual D01.2 Hardy geometry and resonance reductions, packets 116–124 |  |
 | [`n1/research/overlap_d01_actual_distant_core_sources135_138_dec29`](overlap_d01_actual_distant_core_sources135_138_dec29) | 5 | Two-site native positive marginal for separated opposite cores at a tied height |  |
 | [`n1/research/overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29`](overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29) | 8 | Original source-paid mesoscopic local diffuse rank-one low exclusion |  |
+| [`n1/research/overlap_d01_actual_one_core_observer_sources141_147_dec29`](overlap_d01_actual_one_core_observer_sources141_147_dec29) | 3 | One localized chirality plus asymmetric observed-row suppression in six-slot sharp sum |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e07_physical_scope_20261229`](overlap_e07_physical_scope_20261229) | 10 | E07.2 on original links, including the measured coincidences |  |
 | [`n1/research/overlap_e08_same_source_coincidences_20261229`](overlap_e08_same_source_coincidences_20261229) | 32 | Individual measured fermion assignments beside coincident original breakings |  |

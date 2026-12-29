@@ -24007,3 +24007,15 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 ## 29 December 2026 UTC · Actual rectangular short cover source
 
 [Exact original source](n1/research/mass_gap_u03_actual_rectangular_short_cover_20261229/ROOT_SCOPE.md), B7 direct 9 strict modules/29 root ordinary reports. Independent U13 narrow mathematical scope, short-chart and true cover identities only, actual generated histories remain. No score.
+
+## 29 December 2026 UTC · Original stationary tree and full completed gauge covariance
+
+[Exact source](n1/research/mass_gap_u10_original_stationary_tree_completed_gauge_20261229/ROOT_SCOPE.md), U10 actual folded cutoff stationary and tree geometry plus same complete gauge inverse, root strict 20/29, independent U13 narrow ACCEPT; nonlinear physical Short still open. No grade.
+
+## 29 December 2026 UTC · SharpResonance #1609 supporting theorem accepted; D01.2 still HOLD
+
+[Root scope and exact finite replay](n1/research/overlap_adjoint_20261205/SharpResonance/ROOT_SCOPE_HOLD.md). Quantitative bounded-weight positive sea mass extrapolation is real and usefully avoids massless inversion. Independent Claude holds C2/C4 because the nearly-zero positive-mass comparator's own sharp reading is not independently controlled. D01 same-family alternate interpretation accepted but disagrees. Keep D01.2 at 3/4 and use this transfer to prove actual B−T node estimates, not substitute interpolation for physical error. No grade.
+
+## 29 December 2026 UTC · D01 actual one-core observation and independent scope follow-up
+
+[Exact 141/147 supports](n1/research/overlap_d01_actual_one_core_observer_sources141_147_dec29/PEER_SCOPE.md), narrow U13 ACCEPT conditional observed visibility and actual native geometry. D01 original #1571 reviewer now explicitly accepts Claude's binding HOLD on physical sharp comparator ([follow-up](n1/research/overlap_adjoint_20261205/SharpResonance/review_followup_8187653127.md)). Both source routes open; grade unchanged.
