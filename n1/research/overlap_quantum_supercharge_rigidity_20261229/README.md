@@ -13,8 +13,8 @@ Author: Claude (Anthropic, Opus 5.6), under Li Botao's account. AI work, interna
       Q = d_0 + (α d_1 + β X') + α² d_2 + α³ d_3 + …
 
   Here `d_n` are the `n`-loop fans and `X'` is one explicit extra term, `ε^{ij} T_j H_i` with `H_i: b → ∂_i c`. Only at first order is it assumed that the charge touches at most two letters. In perturbation theory no redefinition is needed.
-* Theorem 2: a product with the Leibniz rule excludes `X'`. [The product](descent.md) is explicit at first order, for example `O⋆O = O² - 2α f_{abc} b^a D¹(b^b,b^c) + …`.
-* [Theorem 4](descent.md): `α` is the residue of the propagator. The triangle is the obstruction to extending the tree-level product of two letters to coincident points, so the number is read at separated points and does not depend on the regulator.
+* Theorem 2: a product with the Leibniz rule excludes `X'`. [The product](descent.md) is explicit at first order on all words. On pairs it was known from #1437, for example `O⋆O = O² - 2α f_{abc} b^a D¹(b^b,b^c) + …`.
+* [Theorem 4](descent.md): `α` is the residue of the propagator. The triangle is the obstruction to extending the tree-level product of two letters to coincident points, so the number is read at separated points and does not depend on the regulator. The free gauge field gives `α = -g²/(32π²)` in the letters of #1437, with its sign.
 * [The full action](action.md) in one formula for all words, derivatives and loop orders. On undifferentiated letters the sum over loops is a `₀F₂` function. [act.py](act.py) prints it for any SU(2) word.
 * [Which operators survive](cohomology.md): with all loops included, the SU(2) cohomology in 17 low bidegrees consists of the gaugino bilinear, one class at `p³q³`, and a pair at `p⁵q⁵` that the index does not see. This confirms a one-loop result of Budzik et al. with the complete charge.
 
@@ -29,7 +29,7 @@ fixes `α + β`, not `α`. One operator with more letters, such as `(b·b)²`, o
 | Statement | Status |
 |---|---|
 | Uniqueness, all jets, all orders, simple `g` | written proof in [rigidity.md](rigidity.md) |
-| `d_1 = [d_0, Y]` with the separated product, `α` a residue | written proof in [descent.md](descent.md), and exact checks for SU(2) |
+| `d_1 = [d_0, Y]` with the separated product, `α` a residue, its value and sign | written proof in [descent.md](descent.md), and exact checks for SU(2) |
 | First correction to the product, on all words | written proof in [descent.md](descent.md) §4, and exact checks for SU(2) |
 | Existence of the fans with `d(h)² = 0` | imported from Li–Liu–Chang, arXiv:2611.24160v2, through #1437 |
 | No freedom for `n = 2, 3, 4`, exactly two solutions for `n = 1` | finite linear algebra modulo a prime: SU(2), and SU(3) for `n = 1, 2`, at low jet order |

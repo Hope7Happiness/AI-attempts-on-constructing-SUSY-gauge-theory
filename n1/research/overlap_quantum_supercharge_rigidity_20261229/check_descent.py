@@ -160,6 +160,16 @@ def check_value():
             # d_{+adot} (1/x^2) = -2 sigma^mu_{+adot} x_mu / x^4 = 2 x^-_adot / x^4
             ok(-sum(sigma[m][ad]*x[m] for m in range(4)) == minus[ad], "derivative of the propagator")
             # <f_{++} A_{-adot}> = eps^{cd} d_{+c} (-2 eps_{+-} eps_{d adot}) G = 2 d_{+adot} G
+        # <c(z) b(w)> has dx^{-adot} coefficient (1/2)(1/4) 2 d_{+adot} G(w-z), G = g^2/(4 pi^2 x^2). In units of
+        # g^2/(8 pi^2 x^4) this is -sigma^mu_{+adot} (w-z)_mu, and -(g^2/32 pi^2) phi is minus the numerator of phi.
+        for ad in range(2):
+            numerator = minus[0]*low[1][ad]-minus[1]*low[0][ad]                      # zb_1 dzb_2 - zb_2 dzb_1, zb_i = x^-_i
+            ok(-sum(sigma[m][ad]*-x[m] for m in range(4)) == -numerator, "contraction of c and b with its sign")
+        zeta = [-xu[0][i]/2 for i in range(2)]
+        inner = zeta[0]*minus[0]+zeta[1]*minus[1]
+        ok(4*inner*inner == square*square, "x^4 = 4 (zeta.zb)^2")
+        # zeta_1 zeta_2 (zeta.zb) (u_2 - u_1) = -(zeta.zb)
+        ok(-minus[0]*zeta[0]-minus[1]*zeta[1] == -inner, "jump of the primitive is -1/(zeta_1 zeta_2)")
         for c, ad in product(range(2), repeat=2):
             ok(sum(up[c][d]*-2*low[0][1]*low[d][ad] for d in range(2)) == 2*(c == ad), "contraction of f and A")
 

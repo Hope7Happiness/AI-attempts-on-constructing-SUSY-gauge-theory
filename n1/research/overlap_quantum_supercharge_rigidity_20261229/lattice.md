@@ -49,6 +49,8 @@ The higher coefficients are predictions without a free parameter once `t` is kno
     Q_2 (b·b)² = -(5/3)  t² f_{ade} b^a D²(c^d, b^e),
     Q_3 (b·b)² = -(5/54) t³ D³(c·b).
 
+The signs refer to the letters of #1437, where `D_ic = 2λ̄_i` and `t < 0`. For them the structure constants are minus those of the covariant derivative, see [descent.md](descent.md) §3. The product `f_{ade} c^d` does not depend on this choice.
+
 No gauge-invariant operator with two letters sees `Q_2`. `(b·b)²` is the simplest undifferentiated one that does. Its leading obstruction is already visible in the first-order charge, because `Q_1²(b·b)² = -Q_0Q_2(b·b)² ≠ 0`:
 a lattice measurement of `Q_1` twice in a row is a two-loop test.
 

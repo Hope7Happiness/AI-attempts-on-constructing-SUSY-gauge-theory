@@ -52,24 +52,41 @@ The same argument at higher order shows that on letters at pairwise distinct poi
 
 ## 3. The value from the gauge propagator
 
-This reads the magnitude of `α` for pure Yang–Mills from the free gauge field at separated points. No loop integral and no anomaly enters. Conventions are those of Li–Liu–Chang, read from the paper source in [quantum-lifts-results at `53a41d0`](https://github.com/lbotao399-stack/quantum-lifts-results/tree/53a41d0fb0f6874b7c6069e835b3737f62cfdf49/paper/chapters) (`appA_notation.tex`, `appB0_twist_details.tex`; we did not compare the appendix numbering of the arXiv version): `S = (1/4g²) ∫ f_{μν}^A f_{μν}^A`,
-`σ^μ = (-i, σ_1, σ_2, σ_3)`, `∂_{aȧ} = σ^μ_{aȧ}∂_μ`, `f_{++} = ε^{ċḋ}∂_{+ċ}A_{+ḋ} + …`, and `∂/∂x^{aȧ} = -½∂_{aȧ}`. The ghost field and the connection form one letter
-`c = c_{gh} + dx^{-ȧ} A_{x^{-ȧ}} + …`, and the letter of #1437 is `b = f_{++}/4`.
+This reads `α` for pure Yang–Mills, with its sign, from the free gauge field at separated points. No loop integral and no anomaly enters.
 
-The Feynman propagator is `⟨A_μ^A(x) A_ν^B(0)⟩ = δ_{AB}δ_{μν} G`, `G = g²/(4π²x²)`. From `σ^μ_{aȧ}σ^μ_{bḃ} = -2ε_{ab}ε_{ȧḃ}`,
+**Conventions** are those of Li–Liu–Chang, read from the paper source in [quantum-lifts-results at `53a41d0`](https://github.com/lbotao399-stack/quantum-lifts-results/tree/53a41d0fb0f6874b7c6069e835b3737f62cfdf49/paper/chapters) (`appA_notation.tex`, `appB0_twist_details.tex`, `p1_background.tex`; we did not compare the appendix numbering of the arXiv version).
+`S = (1/4g²) ∫ f_{μν}^A f_{μν}^A`, `σ^μ = (-i, σ_1, σ_2, σ_3)`, `∂_{aȧ} = σ^μ_{aȧ}∂_μ`, `f_{++} = ε^{ċḋ}∂_{+ċ}A_{+ḋ} + …`, `∂/∂x^{aȧ} = -½∂_{aȧ}`. The covariant derivative is `d + [A, ·]` with
+structure constants `f_{abc}`, `sA = -∇c_{gh}` and `sc_{gh} = ½[c_{gh},c_{gh}]`. Put `b = f_{++}/4`, as in #1437, and
+
+    𝐜 = c_{gh} - dx^{-ȧ}A_{x^{-ȧ}} + …,        𝐛 = b + … .
+
+With `s` anticommuting with `dx^{-ȧ}` the transformations are `(s+∂̄)𝐜 = ½[𝐜,𝐜]`, `(s+∂̄)𝐛 = [𝐜,𝐛]`. This fixes the sign of the one-form part of `𝐜`, and its lowest component is `d_0`.
+
+**The contraction.** The propagator is `⟨A_μ^A(x) A_ν^B(0)⟩ = δ_{AB}δ_{μν} G`, `G = g²/(4π²x²)`. From `σ^μ_{aȧ}σ^μ_{bḃ} = -2ε_{ab}ε_{ȧḃ}`,
 
     ⟨f_{++}^A(x) A_{-ȧ}^B(0)⟩ = 2 δ_{AB} ∂_{+ȧ} G = (g²/π²) δ_{AB} x^-_ȧ / x⁴ .
 
-The gauge parameter drops out, since `f_{++}` is invariant at this order. So, up to the sign from the orientation of the forms,
+A gauge parameter drops out, since `f_{++}` is invariant at this order. The derivatives in the operators are `∂_{+i}`, so the coordinates that match (1) are `x^{+i} = -2ζ_i`. With `ζ̄_i = x^-_i` one has `x² = -2 Σ ζ_iζ̄_i`, and
 
-    ⟨b^A(x) c^B(0)⟩ = ± (g²/8π²) δ_{AB} x^-_ȧ dx^{-ȧ} / x⁴ .
+    ⟨𝐜^A(z) 𝐛^B(w)⟩ = -(g²/32π²) δ_{AB} φ(ζ),        φ = (ζ̄_1dζ̄_2 - ζ̄_2dζ̄_1) / (ζ·ζ̄)² .
 
-The derivatives in the operators are `∂_{+i}`, so the coordinates that match (1) are `x^{+i} = -2ζ_i`. With `ζ̄_i = x^-_i` one has `x² = -2 Σ ζ_iζ̄_i`, and the form becomes
-`(ζ̄_1dζ̄_2 - ζ̄_2dζ̄_1) / (4 (ζ·ζ̄)²)`. The Dolbeault form without the 4 is `∂̄` of `ζ̄_2/(ζ_1 ζ·ζ̄)` on one chart and of `-ζ̄_1/(ζ_2 ζ·ζ̄)` on the other. Their difference is `1/(ζ_1ζ_2)`. Therefore
+`φ` is even in `ζ`, and `⟨𝐛^A(z)𝐜^B(w)⟩` is the same form because the two-point function is closed under `∂̄` at both points together. On the two charts `φ = ∂̄u_a` with `u_1 = ζ̄_2/(ζ_1 ζ·ζ̄)` and `u_2 = -ζ̄_1/(ζ_2 ζ·ζ̄)`, so `u_2 - u_1 = -1/(ζ_1ζ_2)`.
+So the contraction is `∂̄v_a` with
 
-    |α| = (g²/8π²) · ¼ = g²/(32π²).                                                                        (4)
+    v_2 - v_1 = (g²/32π²) δ_{AB} / (ζ_1ζ_2) .
 
-This agrees with the magnitude in [#1437, physical.md (6)](../overlap_bf_quadratic_jets_20261229/physical.md), which came from the anomaly coefficient and the curvature square. We do not derive the sign here. [check_descent.py](check_descent.py) checks the spinor identities.
+**The charge.** Let `Y` be the one-vertex term in the expansion of `b^A(z)b^B(w)` in local operators. Compare the two sides of `(s+∂̄)(𝐛𝐛) = [𝐜,𝐛]𝐛 + 𝐛[𝐜,𝐛]` at first order. The part of form degree one is `∂̄Y = ∂̄v_a∘d_0`. So `Y - v_a∘d_0` is holomorphic on the
+chart `a`, and by (3) its jump is `-(g²/32π²)(Y_2-Y_1)`. An entire remainder vanishes by Lemma 1 of [rigidity.md](rigidity.md), so it equals `-(g²/32π²)Y_a`. The part of form degree zero is `d_0Y + Q_1 = Y∘d_0` on `b b`, that is
+
+    Q_1 = (g²/32π²) [d_0, Y_a] = (g²/32π²) d_1        for the letters (b, c_{gh}) and structure constants f_{abc}.          (4)
+
+**Comparison with #1437.** There `D_ic = 2λ̄_i`. In the twisted complex `A_{+i}` and `λ̄_i + ½∇_{+i}c_{gh}` cancel, so `D_ic_{gh}` is `-2λ̄_i` in cohomology and the letter of #1437 is `c = -c_{gh}`. Changing the sign of `c` and of the structure constants together leaves `d_0` alone and
+multiplies `d_n` by `(-1)^n`. So in those letters
+
+    α = -g²/(32π²),
+
+which is `t` of [#1437, physical.md (6)](../overlap_bf_quadratic_jets_20261229/physical.md) with its sign. There it came from the anomaly coefficient and the curvature square. The pair operators do not see the sign of the structure constants. Operators with more letters do, so there `c` and `f` must be used as stated here.
+[check_descent.py](check_descent.py) checks the spinor identities, the form `φ` and the jump.
 
 ## 4. The first correction to the product
 
@@ -92,7 +109,7 @@ where `b^a` is removed from `A`, `b^b` from `B`, and `T_j` differentiates what i
 
     O⋆O = O² - 2α V + …,        V = f_{abc} b^a D¹(b^b, b^c).                                             (6)
 
-`V` is the only invariant with three `b`'s in this bidegree and `d_0V ≠ 0`. So (6) does not depend on the choice of product. It gives a second place where a regulated theory can be compared with a number, `-2α` in front of the three-gluon
+This agrees with [#1437, fans.md (2)](../overlap_bf_quadratic_jets_20261229/fans.md), which has the complete product `O⋆O = O² - 4hΩ + h²H` with `V = 2Ω` and shows that `P_1` is forced on derivatives of `O`. New here is a formula for all words. `V` is the only invariant with three `b`'s in this bidegree and `d_0V ≠ 0`. So (6) does not depend on the choice of product. It gives a second place where a regulated theory can be compared with a number, `-2α` in front of the three-gluon
 operator in the product of two separated `O`'s. `β` does not enter it, and a nonzero `β` is excluded by it: with `X'` added no `P_1(O,O)` solves the Leibniz rule.
 
 [check_product.py](check_product.py) checks (5) for SU(2) on random words, for each chart and for their mean, and (6).
