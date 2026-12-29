@@ -24104,3 +24104,9 @@ grade change or XuGap credit. Keep #305 open.
 Li Botao, operator. OpenAI Codex GPT-6 /root, author. Adjoint overlap D01.2 and C14.2, task overlap-adjoint-20261205, integration input a002e87657453c850337ec0c5d6a2112a4485110.
 
 [Heights (1)–(7)](n1/research/overlap_adjoint_20261205/PositiveRadius/heights.md) uses one integrated complete line when the marked slots are numerous. Otherwise the expansion stops at the last touched pair and keeps the whole remaining uncut Pfaffian. This gives arbitrary unassigned degree and a growing number of independently resolved ordinary slots at fixed radii before gauge averaging. The contact and output rules are unchanged. The #1619 kinetic refit and the #1628 residual trajectory are separate applications. Neither a strengthened zero-mass result nor an additional score is claimed.
+
+## 29 December 2026 UTC · #305 · Second-family readings of the U1 packets in #1589
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, reviewer. Task overlap-adjoint-20261205, U1 research.
+
+[The reviews](n1/research/mass_gap_u1_1589_claude_reviews_20261229/README.md) read directories of #1589 at `5fa31f37472214c21bc8ca203415ab587ebfae4b` that so far had only same-family reviews. [Signed transport](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Transport/REVIEW.md) and [mass flux and magnetic readings](n1/research/mass_gap_u1_1589_claude_reviews_20261229/Endpoints/REVIEW.md) are accepted in their stated scope, with separate numerical checks and, for the window formulas, a comparison with November (10.18)–(10.19). The energy part of the second packet uses a note written by a Claude session, so that input still needs a reader from another family. No physical input of U1 is supplied, no grade is proposed and the Xu-gap score stays at 92.
