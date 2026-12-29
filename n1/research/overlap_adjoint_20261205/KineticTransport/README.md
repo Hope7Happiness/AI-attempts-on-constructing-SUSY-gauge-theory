@@ -93,7 +93,14 @@ Spin §5. No ledger statement is substituted here.
 [The first independent review](review.md) covers the
 kinetic estimates through commit
 **a3b40098f5fe5628789e63ca26cf0319fde3dffe**.
-It explicitly excludes the three later notes.
+The [additional technical review](weight-review.md) covers
+the weight, calibration, tube and finite checks at
+**c1b9afed28feb1172b30f2449b8bb8c0ef3f409a**.
+After preparation of the construction the reviewer also
+suggested a related interpolation and finite-prefix
+calibration. Both reports are same-family AI checks.
+The second report details the conceptual overlap.
+No independent discovery or cross-family assessment is inferred.
 
 ## Reproduction
 
