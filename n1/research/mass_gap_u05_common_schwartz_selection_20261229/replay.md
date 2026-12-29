@@ -62,8 +62,8 @@ and declaration lists.
 |---|---:|
 | 19 U01 and 1 U05 | 229 |
 | 3 extracted statement inputs | 73 |
-| 19 new modules, 81 theorems | 121 |
-| 4 fresh joint import clients | 121 repeated |
+| 21 new modules, 85 theorems | 129 |
+| 4 fresh joint import clients | 129 repeated |
 
 The full run invokes `lean -j1 --trust=0` in dependency order in a
 new temporary package. It checks each specified report by name and

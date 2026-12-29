@@ -14,11 +14,19 @@ in [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-g
 allows the bound and the Schwartz order to grow with the period before
 passing to the cutoff limit.
 
+[CommonTail](CommonTail.lean) and [CommonLate](CommonLate.lean) supply
+the [requested later onset](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1741#issuecomment-8202836772).
+The first bound can now begin at a period depending on the tuple,
+ball and separation. The second bound only applies to cutoff readings
+that exist. Both hold on tails, with separate constants and orders.
+
 | Lean theorem in `XuGap.CommonOS` | Input | Output |
 |---|---|---|
 | `choose_cutoffs` | `FixedBounds R` | One strictly increasing cutoff sequence and all its limits at every period |
 | `choose_periods` | Those limits and `LimitBounds Y` | A single strictly increasing period sequence with convergence on all ordered insertions |
 | `compactness_split` | Fixed-period bounds, plus the second estimate whenever the first limits exist | `Nonempty (LatticeGap.Selection R)` |
+| `choose_late` | `LateBounds R` | One cutoff sequence giving convergence on each support cell at all sufficiently large periods for the chosen labels |
+| `compactness_late` | `LateBounds R` plus `ReadingBounds R c` on any sequence supplying `LateLimits R c` | `Nonempty (LatticeGap.Selection R)` |
 | `compactness` | The draft's original `Bounds R`, allowing exceptional early periods | The original C1 implication, with exactly the weaker eventual period quantifier in `LimitIs` |
 
 [Proof guide](proof.md) · [Reproduction and source boundary](replay.md) ·

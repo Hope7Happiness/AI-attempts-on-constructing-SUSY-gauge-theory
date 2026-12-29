@@ -150,4 +150,26 @@ a separate argument that requires convergence in the cutoff.
 No uniform estimate on the prelimit in both indices follows or
 is required for this version.
 
+### If a period is too small for these fields
+
+The [draft team](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1741#issuecomment-8202836772)
+asked for both the separate estimates and an eventual first bound.
+[CommonTail](CommonTail.lean) keeps the following property during the
+span induction. For the chosen cell and the chosen label tuple, there
+is a tail of periods on which the cutoff limit exists for **every**
+tuple of profiles fitting that cell. This property is stable under
+addition. Intersect two period tails and add the two convergent
+sequences at every profile on the intersection. The argument for
+complex scaling uses the original tail. A label expansion is finite,
+so no uniform period is required across the spanning set.
+
+[CommonLate](CommonLate.lean) applies the second estimate to each
+actual limiting number. On the intersection of the tail where the
+cutoff readings exist and the tail of the second estimate, this pays
+for the canonical array used by the period selection. Its values
+at the other periods play no role. The result is the original
+`Selection R` with both increasing maps. In particular this proof
+places no bound on a chosen value of `limUnder` at a divergent
+sequence and uses no finite-cutoff estimate uniform over periods.
+
 [Back to the statement](README.md)

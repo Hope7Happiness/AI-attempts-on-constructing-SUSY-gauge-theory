@@ -17,7 +17,7 @@ REVISIONS = {'finite': 'e5e3f633ede10d141c2f843d5be4eefb232c0679', 'selection': 
 INDEX = "e2415cbcd59eab0c0c6b5668c133c511e0ad68035d5ed04e5cdd726159299020"
 LAKE = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
 TOOLCHAIN = "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
-LOCAL = (19, 81, 121)
+LOCAL = (21, 85, 129)
 REPORT = re.compile(r"'([\w.']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])")
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 
