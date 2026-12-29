@@ -23957,3 +23957,7 @@ Exact 128 source blobs at aaf303aeb, [Claude independent research-only scope rev
 ## 29 December 2026 UTC · Literal original selected windows and flat stationarity
 
 [Exact source](n1/research/mass_gap_u13_actual_selected_windows_stationarity_20261229/ROOT_SCOPE.md), 13 strict actual U13 receiver modules/33 root reports plus five exact original #1589 Sprint19 donor modules. B7 independent narrow ACCEPT, no U13/U1 grade.
+
+## 29 December 2026 UTC · Actual Short marked ordered and affine Gaussian Wick
+
+[Source and root scope](n1/research/mass_gap_u10_original_short_wick_and_gaussian_20261229/ROOT_SCOPE.md), independent U10 and U13 narrow ACCEPT, 20 exact current source modules/53 fresh root strict reports. No signed interacting nonlinear or uniform Short estimate claimed, no U10 grade.
