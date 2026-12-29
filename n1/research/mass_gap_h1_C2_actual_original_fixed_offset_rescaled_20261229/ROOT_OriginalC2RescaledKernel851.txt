@@ -1,0 +1,3 @@
+'XuGap.originalC2RescaledCoherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalC2UniformSliceKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalC2FixedSliceKernel' depends on axioms: [propext, Classical.choice, Quot.sound]

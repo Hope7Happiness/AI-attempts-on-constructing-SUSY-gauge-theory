@@ -1,0 +1,6 @@
+'XuGap.NativeOriginalB7WickCartan947.wickCartesianStress_fromUpper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalB7WickCartan947.wickCartesianStress_restore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
