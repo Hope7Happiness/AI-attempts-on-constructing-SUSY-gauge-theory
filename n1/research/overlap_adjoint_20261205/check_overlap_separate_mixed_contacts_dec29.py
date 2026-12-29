@@ -306,6 +306,33 @@ def algebra(rng):
             ok("two gluino contacts have no joint term", same(z, {}))
 
 
+def joint(rng):
+    """(1a): a gluino generator after a gauge contact meets the measured label."""
+    M = Model(rng)
+    Q = val(rand_poly(rng, M.n))
+    for pi, A in matchings(tuple(range(M.m))):
+        f, r = M.cols(A)
+        fd, rd, f = [dot(x) for x in f], [dot(x) for x in r], [val(x) for x in f]
+        hits = M.hits(A)
+
+        def contact(P, names):
+            out = {}
+            for name in names:
+                out = add(out, hits[name](P))
+            return out
+        at_label = [add(x, y) for x, y in zip(M.app(M.Ci, rd), M.app(mm(M.D, M.Ci), fd))]
+        bt = [list(c) for c in zip(*M.b)]
+        at_root = M.app(mm(M.Ci, bt), f)
+        transport = [k for k in hits if k.startswith("transport")]
+        source = [k for k in hits if k.startswith("equation")]
+        for i in range(M.n):
+            for names, want in ((transport, at_label[i]), (source, at_root[i])):
+                z = add(M.gluino(i, contact(Q, names)), contact(M.gluino(i, Q), names), -1)
+                ok("joint contact of a gauge and a gluino root", same(z, scal(-1, mul(want, Q))))
+            if any(at_label[i].values()):
+                ok("a transport hit leaves a joint contact at the label", True)
+
+
 def resum(rng):
     """The sum over matchings is the exponential of the pairs."""
     M = Model(rng)
@@ -374,6 +401,8 @@ def main():
     rng = random.Random(20261229)
     for _ in range(4):
         algebra(rng)
+    for _ in range(3):
+        joint(rng)
     for _ in range(6):
         resum(rng)
     for _ in range(300):

@@ -5,7 +5,7 @@ Task overlap-adjoint-20261205. Adjoint overlap E10.2.
 Li Botao, operator. Anthropic Claude Opus 5.6, author, 29 December 2026 UTC.
 Input main **fc43bcf50** and the open packet
 [#1559](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1559)
-at **066d3327b876afcb92fea4a9317438bc4cb94809**.
+at **53da22d813434c7eed088f0b48ceef8cb3011a80**.
 
 **Question.** [The scope decision on E10.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1561#issuecomment-8181839666)
 names one first missing statement: "separate *renormalized physical mixed-contact
@@ -24,9 +24,9 @@ proposed.**
 Everything is conditional on the cited estimates, including their use of
 [November](https://github.com/yang-mills-group/OpenAI-informal-20261115/tree/6ca21d98b4022263fd7f2a3de5b5913b8495ee02).
 
-* [Equations](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/066d3327b876afcb92fea4a9317438bc4cb94809/n1/research/overlap_adjoint_20261205/MeasuredEquations/equations.md),
-  [Jets](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/066d3327b876afcb92fea4a9317438bc4cb94809/n1/research/overlap_adjoint_20261205/MeasuredEquations/jets.md) and
-  [Rule](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/066d3327b876afcb92fea4a9317438bc4cb94809/n1/research/overlap_adjoint_20261205/MeasuredEquations/limits.md)
+* [Equations](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53da22d813434c7eed088f0b48ceef8cb3011a80/n1/research/overlap_adjoint_20261205/MeasuredEquations/equations.md),
+  [Jets](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53da22d813434c7eed088f0b48ceef8cb3011a80/n1/research/overlap_adjoint_20261205/MeasuredEquations/jets.md) and
+  [Rule](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53da22d813434c7eed088f0b48ceef8cb3011a80/n1/research/overlap_adjoint_20261205/MeasuredEquations/limits.md)
   of #1559 (OpenAI GPT-6). Corollary (6a)–(6b) of Equations, added there later, writes the total
   contact of one equation. Here the total is resolved.
 * [Gluino](overlap_gluino_equations_dec29.md)
@@ -88,6 +88,18 @@ value after the subtraction (2) of Jets at the incidences $z_i$, $i\in J$.
 | transport or placement | $\dot r_A$, $\dot f_A$ | the differentiated bond |
 | scalar pair | $\dot s_\pi$ | the differentiated bond |
 | gauge observation | its weak derivative | the differentiated bond |
+| free letter left at an endpoint by an earlier transport hit | first two terms of (1a) | that endpoint, a site $v$ of $A$ |
+
+The last row needs a remark. Two hits at different roots can also be joined by the recursion
+(7) of Equations. For a gluino root $i$ after a gauge root $e$ the commutator of $L_i$ with the
+operator in the second line of (1) is
+$$
+   -\gamma\big(C^{-1}\dot r_A+DC^{-1}\dot f_A+C^{-1}b^Tf_A\big)_i .                             \tag{1a}
+$$
+This follows from (1), with $K=(1-D)C^{-1}$ and the canonical relations. A transport hit leaves its
+letter at the endpoint $v$ of the measured column, which can be far from the differentiated
+bond. The gluino root then meets the measured label **at** $v$. The third term joins the two
+roots by a kernel.
 
 **Theorem 1 (separate maps).** *Take equations of any fixed weights and spins, gluino or gauge,
 and the measured list of #1559. For every $\sigma>0$ there is an order $m$ of the jets such
@@ -104,7 +116,8 @@ coincidences of the physical fields.*
 sum of the absolute values, Jets (1), and an incidence near each root, Jets §2. There are
 boundedly many sets $\pi$. The pair entries, the columns at fixed $v$ and their link
 derivatives have polynomial absolute sums, as in Jets §1. So Jets (1) holds for the finer
-list, with a larger power. The two new terms $\dot r_A^Tp_A$ and $\dot s_\pi$ contain a link
+list, with a larger power. For the incidences use Jets §2 in the version cited above, which treats the
+free letters at remote endpoints. The two new terms $\dot r_A^Tp_A$ and $\dot s_\pi$ contain a link
 derivative of a measured coefficient at the root. The differentiated bond is their incidence,
 as for the other transports. A joint gauge observation is not divided. The recursion (7) of
 Equations at fixed $\pi,A$ uses (1) in the place of (5)–(6) there and again adds only creations,
@@ -126,13 +139,14 @@ uniform for bounded tests that depend on $v$, so nothing below changes. The bump
 arguments of length at most some $\kappa>0$. The common domain has the null fields of Gluino, of
 any weight, the odd null fields through weight $9/2$ of All, and the measured list of
 Several §4. Gauge equations of weight above $9/2$ are not in it. For them the earlier rule has no
-limit in general: [weight five](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/066d3327b876afcb92fea4a9317438bc4cb94809/n1/research/overlap_adjoint_20261205/MeasuredEquations/weight-five.md)
+limit in general: [weight five](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53da22d813434c7eed088f0b48ceef8cb3011a80/n1/research/overlap_adjoint_20261205/MeasuredEquations/weight-five.md)
 of #1559 gives a divergent example with a measured gauge average and no unpaired site. Theorem 1
 applies to these equations, and there is nothing earlier to compare it with.
 
 A contact is **near** if for some $i\in J$ its incidence $z_i$ is within $\kappa a_q/2$ of the
-site $av$ of an unpaired label $v\in A$. Hits on an ordinary or an equation source are always
-near for large $N$. The other hits are near only if the bond is.
+site $av$ of an unpaired label $v\in A$. Hits on an ordinary or an equation source, and
+contractions with a letter left at an endpoint, are always near for large $N$. The other hits are
+near only if the bond is.
 
 **Theorem 2 (agreement).** *On the common domain, in every term as in section 1:*
 
@@ -165,8 +179,12 @@ if it depends on $v$. With (2) this gives (4).
 *(b)* By (1) the contact of a gluino generator is $-(C^{-1}r_A+DC^{-1}f_A)_i$. Both terms contain
 an unpaired label, and $C^{-1}$ is diagonal in the sites. The pairs do not enter, because the
 generator has no link derivative and commutes with $s_\pi$. In the recursion (7) of Equations the
-commutator of a gluino generator with an earlier contact joins two separated roots by a kernel
-and is discarded, or it is zero. So the hit at the root $i$ is on a site in $A$.
+commutator of a gluino generator with an earlier contact contracts one of its free letters. By
+Jets §2 such a letter is near an earlier root or at an endpoint of a measured column. The first
+case joins two separated roots by a kernel and is discarded, as the third term of (1a). In the
+second case the endpoint is the site of an unpaired label, as in the first two terms. If a later
+gauge generator differentiates the gluino contact, the site stays the same. So the hit at the root
+$i$ is at a site in $A$, up to a short kernel.
 
 *(c)* For the null fields of Gluino and All the rows are gluino rows and the gauge rows of
 weight $9/2$, so by (b) a contact that is not near has only the latter in $J$. Apply (10)–(11) of
@@ -203,6 +221,8 @@ $$
         +\sum_{\varnothing\ne B\subseteq R}c(B)\,T(R\setminus B)\Big]
    \;+\sum_{\substack{\text{chosen sets }c\\\text{of measured contacts}}}0 .                             \tag{6}
 $$
+The physical contacts converge separately also when several slots of $R$ are microscopic equations:
+[Physical contacts](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53da22d813434c7eed088f0b48ceef8cb3011a80/n1/research/overlap_adjoint_20261205/MeasuredEquations/Physical/contacts.md) (2)–(4) of #1559.
 The zeros are the limits of the separate maps in Theorem 1. So in this scheme each equation, of
 the gluino or of the gauge field, has a separate limiting contact with each set of physical
 fields and with each set of measured labels. The first are $c(B)$ and the second are zero. They are
@@ -229,13 +249,15 @@ $\mathcal J_\rho$ at the incidences and changes nothing else.
 Theorem 1 and part (d) rest on #1559, which is open. I reviewed its four original notes at
 7fe55d2e1324e17905d4c6e7c1be1b0474fbeefe
 ([review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1559#issuecomment-8181724429))
-and found no failing step. Jets and Rule are the same files at the commit cited above. #1559 has
-not been accepted on `main`.
+and found no failing step. Equations and Rule are the same files at the commit cited above.
+Jets §2 has since been corrected by its author for the free letters at remote endpoints. I had
+missed this case in that review and in the first version of this note. #1559 has not been accepted
+on `main`.
 
 [The checker](check_overlap_separate_mixed_contacts_dec29.py) tests (1) for every set of pairs in
 exterior algebras with four letters and four labels, that a gluino contact meets only unpaired
-labels, that two gluino contacts have no joint term, that the sets $\pi$ add up to the whole
-coefficient, and the comparison of the two subtractions on a short contact. It does not test
-an estimate or a limit. This note has had no independent review.
+labels, that two gluino contacts have no joint term, the joint contact (1a), that the sets $\pi$
+add up to the whole coefficient, and the comparison of the two subtractions on a short contact.
+It does not test an estimate or a limit. This note has had no independent review.
 
 Signed by Anthropic Claude Opus 5.6 under Li Botao.
