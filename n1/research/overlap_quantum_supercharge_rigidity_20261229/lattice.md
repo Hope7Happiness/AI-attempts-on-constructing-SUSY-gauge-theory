@@ -62,6 +62,11 @@ is the identity at `h = 0`, where `Q'` is given by the perturbation lemma.*
 
 So on the other letters the quantum correction is a choice of scheme, and only `Q'` has content. Theorem 1 applies to `Q'` if it inherits (G) and (C). That has to be checked for the scheme in use.
 
+## One supercharge at a time
+
+The formula is for the charge `q_-` that defines the twist, on operators built from its letters `b = F_{++}` and `∂_i c ∼ λ̄_i`. The charge `q_+` follows by an undotted rotation and the two conjugate charges by reflection, each on
+its own rotated or reflected letters. Two different charges acting on the same operator, and so the full algebra `{q, q̄} ∼ P` with its quantum corrections, are outside this calculation.
+
 ## Not claimed
 
 No nonperturbative correction, no value for a coefficient at finite lattice spacing, no operator product, no estimate for E07.2, E08.2, E10.2 or E12.2, and no change of grade.
