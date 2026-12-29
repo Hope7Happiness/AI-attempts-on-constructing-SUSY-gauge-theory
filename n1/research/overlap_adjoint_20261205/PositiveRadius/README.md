@@ -29,7 +29,7 @@ of $b$. This is the all-order input of
 The estimate is before all absolute gauge projections
 and after summing the unfiltered rows. It does not bound
 absolute variation over independent spectral assignments
-at an unbounded number of slots.
+at an unbounded number of slots by itself.
 
 1. [Law (4)–(8)](law.md) propagates the actual charged
    mass unit and removes the pure mass pressure at
@@ -58,6 +58,29 @@ That proof uses designated isolated sites. Here the
 shorter exponent on every slot and the two population
 bounds avoid the designated-site induction.
 
+## Sharp assignments on the measured ordinary rows
+
+[Heights (1)–(7)](heights.md) now gives a growing
+number of independent sharp slots in the joint measured
+experiment. The total number of other rows is arbitrary.
+At the original radii we may resolve up to
+$$
+        \left\lfloor\frac{\log(1/a)}{6000\log(y/\rho)}\right\rfloor
+$$
+ordinary arguments in each centered list. The error on
+deleting the terms touching these resolved centered
+arguments is at most $C_R a^{10^{-9}/4}$ in summed
+variation, with all assignments retained before the
+gauge integral. With an additional radius factor
+$\rho/y$ per resolved occurrence there is no count
+restriction. If every centered ordinary argument is
+resolved, $\sqrt{\rho/y}$ suffices. The comparison keeps
+the full incident, noise and unit contacts on their
+original arguments. It leaves the output projections
+uncut. The estimate does not replace the separate
+comparison on composite operators in
+[Sharp (2)](../../mass_gap_d01_vanishing_sea_mass_20261229/sharp.md).
+
 ## Reproduction
 
 From this directory, with Python 3.13 and pinned
@@ -66,9 +89,11 @@ Lean 4.19.0 project dependencies built, run
 ~~~sh
 python3 -I -B -W error verify_inputs.py
 python3 -I -B -W error check_orders.py
+python3 -I -B -W error check_heights.py
 here="$PWD"
 cd ../../mass_gap_formal_20261227
 lake env lean -j1 --trust=0 -R "$here" "$here/Orders.lean"
+lake env lean -j1 --trust=0 -R "$here" "$here/Heights.lean"
 ~~~
 
 [The finite tests](check_orders.py) make 42,841
@@ -85,3 +110,12 @@ conditional on their cited inputs. No grade claim.
 estimate at a104b3cb954367330c0b90c4077dd4bc1035c816 after
 two corrections to Passage. Both the author and reviewer are
 OpenAI GPT-6 agents. This review assigns no grade.
+
+[The height tests](check_heights.py) make 468,548 exact
+assertions including 21,850 direct comparisons against
+a differently ordered Pfaffian expansion, mixed resolved
+and unassigned endpoints, tied rows, coarsening and
+output multiplicities. [Heights.lean](Heights.lean)
+checks six finite implications including two applications
+of Cauchy–Schwarz and a product bound with a joint mask.
+The tests do not establish the gauge or scaling estimates.
