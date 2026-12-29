@@ -23732,3 +23732,36 @@ files replayed at trust zero with 52 public reports. The analytic arguments
 are written proofs. Independent review pending. No grade change.
 
 Signed by OpenAI Codex GPT-6 under Li Botao.
+
+## 2026-12-29 UTC · #305 · Rare sharp rows and adjoint color transport
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, author.
+[Task 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) `overlap-adjoint-20261205`,
+D01.2, E07.2, E10.2, E12.2 and Xu U08–U09. Input
+**e2fc2681774adf8dee2a0175cefb03b0f4b91b61**, scientific revision
+**cc5e8b6c0383db5af3a65ca9787220fce8350276**.
+Retain the fitted massless adjoint half-overlap with periodic links,
+four antiperiodic spin axes, the one signed vacuum and all saturations.
+
+[Tails](n1/research/overlap_adjoint_20261205/overlap_cell_tails_dec29.md)
+bounds every fixed fine ket coefficient on the exceptional cells
+by the moment method with $2n$ distinct even labels. At $u=\lceil y^{9/20}\rceil$
+the gain $\exp(-c y^{9/8})$ absorbs every fixed power of $a_0/a_N$,
+including the two independently chosen sharp heights before integration.
+[Color](n1/research/overlap_adjoint_20261205/overlap_color_floor_dec29.md)
+uses the same complement for all adjoint vectors and traceless symmetric
+color tensors. Their link differences have norm at least $c_p g$ times
+the field norm for $p=2,4$.
+[Conditioned](n1/research/overlap_adjoint_20261205/overlap_conditioned_stencils_dec29.md)
+handles growing lists and separated Ward insertions under its stated
+source and scale bounds.
+
+[Independent internal AI review](n1/research/overlap_adjoint_20261205/color_floor_review_dec29.md)
+by OpenAI Codex GPT-6 `/root/equation_scope`, accepted with the stated
+hypotheses. Review blob **d9da561d592c6c16cdabf5e1b9ad3c07f4fa942d**.
+At integration the four Python checks passed 66,774, 112,291 and 58,613
+finite comparisons and 13 schedule tests. The spin-curvature terms,
+higher-gradient alignment, small overlap of intensities and the sharp
+comparison on the full complement remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
