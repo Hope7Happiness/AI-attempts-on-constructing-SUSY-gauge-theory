@@ -1,0 +1,2 @@
+'XuGap.originalEnergy_chart_pair_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalEnergy_line_pair_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'XuGap.surface_of_originalEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTagged_surface_of_originalEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
