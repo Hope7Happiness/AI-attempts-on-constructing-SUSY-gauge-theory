@@ -8,7 +8,8 @@ This replaces the final constant in
 [Threshold](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/64110ee22339ae444bc34b7de48da78f66128b60/n1/research/mass_gap_d01_localized_overlap_energy_20261229/threshold.md)
 of #1592 (OpenAI Codex GPT-6). Its hypotheses, notation and
 [Overlap (1)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/64110ee22339ae444bc34b7de48da78f66128b60/n1/research/mass_gap_d01_localized_overlap_energy_20261229/overlap.md)
-are used as they stand.
+are used as they stand. The constants are chosen in the order $\Lambda,c_0,M,\theta,J,I_j$, and then the limit is taken.
+In §6 the letter $A$ is a level, not the operator of §1.
 
 ## 1. Statement
 
@@ -37,8 +38,8 @@ $|w|^{2/3}$ in place of $|w|$ (§§3–6).
 
 *Test of the constant.* The same proof for spinors in the doublet replaces $\sqrt{8/3}$ in (3) by
 $\sqrt{3/2}$ and gives $\|\pi_\sigma G\|^2\ge16\pi^2$, that is $\sum E_p\ge2\pi^2$. This is the action
-of one instanton. Its zero mode $(1+|x|^2)^{-3/2}$ gives equality in every step, so in that case the
-constant cannot be improved. For the adjoint representation we do not know the best constant.
+of one instanton. Its zero mode $(1+|x|^2)^{-3/2}$ gives equality in every step, which indicates
+that the constant is the best one in that case. (A lattice family that also satisfies (1) would be needed for a proof.) For the adjoint representation we do not know the best constant.
 
 In the continuum the ingredients are standard: the inequality for $|\psi|^{2/3}$ of a harmonic spinor
 ([Feehan](https://arxiv.org/abs/math/9903021)), and its use with the sharp Sobolev inequality, for
@@ -70,7 +71,8 @@ Threshold (4) of #1592, $e\le Ch$ and
 $$
 \|Aw\|_2+\sum_{i,j}\|\nabla_i\nabla_jw\|_2+\|R_\rho w\|_2=o(h). \tag{4}
 $$
-Everything below is on the lift, with $w$ extended by zero. The ordinary non-sharp Sobolev inequality
+Everything below is on the lift, with $w$ extended by zero and $\varphi=0$ off the support of $w$. That support injects into the
+torus, so $\|\varphi\|_2\le\|\pi_\sigma G_{\mathcal P}\|_2$ still holds, and $\varphi$ is only used where $w\ne0$. The ordinary non-sharp Sobolev inequality
 $\|f\|_4\le C\|\nabla f\|_2$ holds for finitely supported covariant arrays, by passing to lengths. With
 $f=\nabla_iw$ it gives $\|\nabla_iw\|_4=o(h)$. Write $g(x)=|w(x)|$ and $|\nabla w|^2=\sum_i|\nabla_iw|^2$.
 Constants $C$ do not depend on the level $\tau$ below.
@@ -116,8 +118,8 @@ coordinate-ordered path from $x$ to $x+n$, $|n|_\infty\le2\ell$, telescoping giv
 $$
 w(x+n)=w(x)+\sum_jn_j\nabla_jw(x)+O(C_\ell D(x)),\qquad \nabla w(x+n)=\nabla w(x)+O(C_\ell D(x)).
 $$
-No reordering of paths is needed. The listed sites with $C_\ell D(x)>\frac18|\nabla w(x)|$ contribute at most
-$C'_\ell\sum\|\nabla_j\nabla_kw\|_2^2=o(h^2)$. Let $\mathcal B$ be the others with $\nabla w(x)\neq0$. Take any $y$ and suppose the box of radius $\ell$ about $y$
+No reordering of paths is needed. Among the sites with $|\nabla w(x)|\ge\kappa g(x)$, those with $C_\ell D(x)>\frac18|\nabla w(x)|$ contribute at most
+$C'_\ell\sum\|\nabla_j\nabla_kw\|_2^2=o(h^2)$. Let $\mathcal B$ be the other ones among these sites, with $\nabla w(x)\neq0$. Take any $y$ and suppose the box of radius $\ell$ about $y$
 contains $x_0\in\mathcal B$. Put $a=w(x_0)$, $b=\nabla w(x_0)$. For $x=x_0+n\in\mathcal B$ in that box, $|\nabla w(x)|\le\frac98|b|$ and
 $g(x)\le\kappa^{-1}|\nabla w(x)|$, so $|a+n\cdot b|\le3|b|/\kappa$. Choose $j$ with $|b_j|\ge|b|/2$. For given other components, $n_j$ lies in
 an interval of length $12/\kappa$. Hence there are at most $C\kappa^{-1}\ell^3$ such $x$. Also $|\nabla w(y)|\ge\frac78|b|$. Therefore
@@ -173,18 +175,20 @@ N(\tau)\le\tau^{-4/3}h^4,\qquad N(\tau)\ge N(A)\ge c_0A^{-4/3}h^4\quad(\tau\le A
 $$
 
 **Windows.** Fix $M\ge2$, put $\mu=2M$, let $\Lambda$ bound $\|\varphi\|_2$ and $a_0=(\Lambda+1)/\beta_M$. Take $0<\theta\le\beta_M/(4\mu^{2/3})$. Define $t_0=A$ and
-$t_{j+1}=\mu^{-I_j}t_j$, where the integer $I_j$ is chosen so that
+$t_{j+1}=\mu^{-I_j}t_j$, where $I_j$ is the least integer with
 $$
 2^{I_j-1}>c_0^{-1/2}(A/t_j)^{2/3}\mu^{2/3}.
 $$
-The sets $\{t_{j+1}<g\le t_j\}$ are disjoint. Among the first $J\ge\Lambda^2/\theta^2$ of them one has $\sum\varphi^2\le\theta^2$. Fix that $j$, write $I=I_j$,
+The sets $\{t_{j+1}<g\le t_j\}$ are disjoint. Among the first $J\ge\Lambda^2/\theta^2$ of them one has $\sum\varphi^2\le\theta^2$.
+By induction $I_j$ and $A/t_j$ depend only on $c_0,\mu,j$. The index $j<J$ may change along the sequence, but all
+bounds below are uniform in $j<J$. Fix it for the given member, write $I=I_j$,
 $\tau_i=\mu^{-i}t_j$ and $n_i=N(\tau_i)$ for $0\le i\le I$. All ratios $A/\tau_i$ are bounded by a constant depending on $M,\theta,\Lambda,c_0$ only.
 
 Use (8) with $\tau=2\tau_{i+1}$, so $M\tau=\tau_i$ and $\tau/2=\tau_{i+1}$. Split its sum at $g=t_j$ and use Cauchy on both parts. The error is $o(1)n_0^{1/2}$ by (9). For $0\le i<I$,
 $$
 \beta_Mn_i^{1/2}\le(\|\varphi\|_2+o(1))\,n_0^{1/2}+\theta\,n_{i+1}^{1/2}. \tag{10}
 $$
-Let $m_i=(n_i/n_0)^{1/2}\ge1$. We claim $m_1\le2a_0$ far along the sequence. If not, (10) gives $m_{i+1}\ge\beta_M(m_i-a_0)/\theta\ge2\mu^{2/3}m_i$ for $i=1,\ldots,I-1$ by induction, so
+Let $m_i=(n_i/n_0)^{1/2}\ge1$. We claim $m_1\le2a_0$ once the $o(1)$ in (10) is at most one for all $i<I$. If not, (10) gives $m_{i+1}\ge\beta_M(m_i-a_0)/\theta\ge2\mu^{2/3}m_i$ for $i=1,\ldots,I-1$ by induction, so
 $m_I\ge(2\mu^{2/3})^{I-1}$. But (9) gives $m_I\le c_0^{-1/2}(A/t_j)^{2/3}\mu^{2I/3}$. This contradicts the choice of $I_j$.
 
 Now (10) at $i=0$ reads $\beta_M\le\|\varphi\|_2+o(1)+2a_0\theta$. Let the sequence run, then $\theta\to0$, then $M\to\infty$. This proves $\liminf\|\varphi\|_2\ge3\pi$ and (2). For two

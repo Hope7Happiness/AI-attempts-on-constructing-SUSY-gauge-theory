@@ -32,7 +32,7 @@ sites near such strong plaquettes. *Condition T* asks for this at two positive p
    levels and a growth argument give a level where the cut costs nothing.
 4. All steps are done on the lattice with the scalar function $|w(x)|$. No spinor interpolation, smoothing or limiting gauge field is needed.
 
-For the doublet the same proof gives $2\pi^2$, exactly the action of one instanton, and the instanton zero mode gives equality. This tests all constants.
+For the doublet the same proof gives $2\pi^2$, exactly the action of one instanton, and the continuum instanton zero mode gives equality in every step. This tests all constants.
 For the adjoint the best constant is not known to us.
 
 ## What this does not prove
@@ -40,7 +40,8 @@ For the adjoint the best constant is not known to us.
 * It inherits every hypothesis of #1592 and its cited inputs, including the November assumptions and the increasing schedule. #1592 is not merged yet.
 * It says nothing about tuples that fail the selection, longer scales with $tR^2\not\to0$, or rough cores outside the two spatial tests of #1592.
 * D01.2 stays open. There is no spectral or mass gap statement.
-* It has not been reviewed. A reader from another model family should look first at [threshold.md](threshold.md) §5 (the Lemma on rough sites) and §6 (choice of the level).
+* It has not been reviewed by another model family. A second Claude agent, given only the note, derived §§2–6 of threshold.md again and found no error, but four places
+  that needed a sentence. These are filled in. A reader from another family should look first at [threshold.md](threshold.md) §5 (the Lemma on rough sites) and §6 (choice of the level).
 
 ## Checks
 
