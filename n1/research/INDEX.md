@@ -82,6 +82,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29`](mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29) | 3 | Finite integrability obstruction for isolated low-pair products |  |
 | [`n1/research/mass_gap_d01_local_integer_charge_bare_startup_dec29`](mass_gap_d01_local_integer_charge_bare_startup_dec29) | 4 | Actual integer-charge projection and strong bare failed-action mark |  |
 | [`n1/research/mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29`](mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29) | 4 | Conditional original mixed distinct-probe recursion |  |
+| [`n1/research/mass_gap_d01_mixed_geometry_unbalanced_power_ultrasoft_dec29`](mass_gap_d01_mixed_geometry_unbalanced_power_ultrasoft_dec29) | 14 | Actual mixed lost-bulk geometry, strong flag action, power-ultrasoft and unbalanced native kernel source |  |
 | [`n1/research/mass_gap_d01_native_directional_loss_20261229`](mass_gap_d01_native_directional_loss_20261229) | 24 | Low modes missed by two stable observations |  |
 | [`n1/research/mass_gap_d01_opposite_source_supermultiplicativity_20261229`](mass_gap_d01_opposite_source_supermultiplicativity_20261229) | 3 | Original opposite-line positive source supermultiplicativity |  |
 | [`n1/research/mass_gap_d01_ordered_downward_repeated_line_20261229`](mass_gap_d01_ordered_downward_repeated_line_20261229) | 5 | Original full-ket downward spectral and repeated quaternion-line residual |  |
@@ -131,6 +132,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_D4_D5_native_connector_review_20261229`](mass_gap_h1_D4_D5_native_connector_review_20261229) | 6 | Independent frozen H1.D4 and H1.D5 conditional connector receipts |  |
 | [`n1/research/mass_gap_h1_E1_original_tensor_root_20261229`](mass_gap_h1_E1_original_tensor_root_20261229) | 13 | H1 E1 original physical relative stress tensor and strict vacuum |  |
 | [`n1/research/mass_gap_h1_E2_original_full_dimensional_charge_20261229`](mass_gap_h1_E2_original_full_dimensional_charge_20261229) | 7 | H1 E2 original full-dimensional stress and physical charge |  |
+| [`n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229`](mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229) | 17 | Original H1 terminal conditional continuum theorem: direct odd point decay and actual source packet |  |
 | [`n1/research/mass_gap_h1_E3_E4_original_odd_decay_bypass_20261229`](mass_gap_h1_E3_E4_original_odd_decay_bypass_20261229) | 12 | H1 direct original odd-curl to even-tensor terminal route |  |
 | [`n1/research/mass_gap_h1_E3_original_sector_terminal_20261229`](mass_gap_h1_E3_original_sector_terminal_20261229) | 6 | H1 E3 original common sector terminal spectral composition |  |
 | [`n1/research/mass_gap_h1_actual_d4_read_20261228`](mass_gap_h1_actual_d4_read_20261228) | 11 | Xu-gap actual original source graph and D4 point-read implication |  |
@@ -269,6 +271,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u02_weighted_occupation_polynomial_20261228`](mass_gap_u02_weighted_occupation_polynomial_20261228) | 14 | Actual U02 weighted occupation polynomial |  |
 | [`n1/research/mass_gap_u08_spectral_20261228`](mass_gap_u08_spectral_20261228) | 112 | Joint spectral windows in the original finite overlap measure |  |
 | [`n1/research/mass_gap_u13_original_reflected_heat_mixed_scale_20261229`](mass_gap_u13_original_reflected_heat_mixed_scale_20261229) | 16 | U13 original reflected core moment, heat cut and mixed-scale source estimates |  |
+| [`n1/research/mass_gap_u14_actual_reference_four_mode_partial_20261229`](mass_gap_u14_actual_reference_four_mode_partial_20261229) | 4 | U14 original magnetic reference and four-mode reader: frozen partial 3/4 |  |
 | [`n1/research/mass_gap_u1_actual_canonical_point_shape_sigma_20261229`](mass_gap_u1_actual_canonical_point_shape_sigma_20261229) | 22 | Actual canonical point, shape, Lorentz and sigma catalogue replay |  |
 | [`n1/research/mass_gap_u1_actual_compact_radial_finitepart_sector_20261229`](mass_gap_u1_actual_compact_radial_finitepart_sector_20261229) | 11 | Actual angular, radial, finite-part and common sector-square formal bridges |  |
 | [`n1/research/mass_gap_u1_actual_exterior_radial_chart_20261229`](mass_gap_u1_actual_exterior_radial_chart_20261229) | 6 | Actual U1 exterior and radial source registration |  |

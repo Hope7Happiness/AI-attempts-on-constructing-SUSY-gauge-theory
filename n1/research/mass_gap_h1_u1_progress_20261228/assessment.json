@@ -4,12 +4,12 @@
   "diagnostic_only": true,
   "systems": {
     "H1": {
-      "graded": 96.0,
-      "graded_exact": "96",
-      "closed_atomic_weight": 90,
+      "graded": 100.0,
+      "graded_exact": "100",
+      "closed_atomic_weight": 100,
       "atoms": 19,
-      "complete_atoms": 17,
-      "terminal_complete": false,
+      "complete_atoms": 19,
+      "terminal_complete": true,
       "rows": {
         "A1": {
           "id": "A1",
@@ -1791,9 +1791,9 @@
             "H1.E1",
             "H1.E2"
           ],
-          "grade": "3/4",
-          "basis": "The actual spectral output implication exists in GapFromCollisionTensors; coherence of input record and common threshold remains.",
-          "remaining": "Supply the complete input to that terminal implication without separately chosen bands or thresholds.",
+          "grade": "1",
+          "basis": "Direct original physical odd curl source from named D6/B3/C2/C3, independently proved exact hStrong from original Eq9/10 and compact dual labels; same actual native AllShells receiver and original odd forward coarse and full strict vacuum reports. Exact band supercharge sqrt(E), fifthSpace and E1 D_I label supply direct actual OriginalD6PointDecay; E1 common split and E2 exact normalized stress provide one d>0 with HP(d)=0, selected vacuum cut range and nonzero invariant mass threshold for full sector. Old strong OperatorLocality argument expressly rejected; this direct argument uses no extra graph commutation or WardLocality premise. Six new root strict modules14 reports including scalar tail; prior five bypass modules9 exact; two independent final frozen E3 ACCEPTs. Exact source published #1486.",
+          "remaining": "",
           "evidence": [
             {
               "path": "n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean",
@@ -1804,6 +1804,91 @@
               "path": "n1/research/mass_gap_20261227/gap_sector_dec27.md",
               "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
               "blob_sha": "83446d92ef8b538238f644477c7d1870041ae275"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/DONOR_PINS.json",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "750ab9aed349a20495d1bcde4b925fe9c092d767"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/NativeOriginalE4ActualSourcePacket948.lean",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "ca92319470f8b4a10e99ec906805d623be1445c7"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/NativeOriginalE4OddForward948.lean",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "5b1d4810740eed78ae2ce8f47ceee160f7a62d43"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/NativeOriginalE4OddShellScalar948.lean",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "7348972d0883ae254a071e669ab7d57a936e607e"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/NativeOriginalE4SourcePacket948.lean",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "1713db61765a500e31bb9a065d6d1dd457495941"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/OriginalE4OddShellReceiver851.lean",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "96fc4c2de0ea6056b782c1879d0bbb0ddfeb8d78"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/OriginalE4OddShellTerminal851.lean",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "cad961a360989ef24d2e8153d495f84aa9689f75"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/README.md",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "5d7809a661d78f9bf2e5a4d73b9d257bf1c2804a"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/REVIEW.md",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "54f30d060e25cdfa5bd16153ce10407852833aae"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/ROOT_NativeOriginalE4ActualSourcePacket948.txt",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "0f7bb1731e3ed3a6812f0940a96c711648324618"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/ROOT_NativeOriginalE4OddForward948.txt",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "7db3b7990f92bf429e36f220f1e242fc4d63324d"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/ROOT_NativeOriginalE4OddShellScalar948.txt",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "004a376e84aa948df2c07f9af40a6c7a59a64071"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/ROOT_NativeOriginalE4SourcePacket948.txt",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "8898856c1d39129d92f1bdff6ff271e960a03126"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/ROOT_OriginalE4OddShellReceiver851.txt",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "7dded95ddf64c4ab840afdfb61f5b12c67ff6697"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/ROOT_OriginalE4OddShellTerminal851.txt",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "dfbc93ee803324d8d0b7a1daf1cca675e23975ea"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/SOURCE.md",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "391e9bb7e1fe7f4666665db544c69a117eaad95a"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/SOURCES.sha256",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "3386ae4c0637785dfb43bd6c975461876a7ffa32"
             }
           ],
           "open_dependencies": []
@@ -1832,9 +1917,9 @@
             "H1.E2",
             "H1.E3"
           ],
-          "grade": "1/2",
-          "basis": "On a common sector the checked conditional theorems take the vacuum value or obtain it by magnetic comparison, construct the two families of finite probes, derive the ordered displacement and spatial initial identity, and return a full-sector vacuum projection and an invariant mass bound with one threshold. The independent replay audit covers 1385 modules and 6604 axiom reports at trust zero. This is a substantial conditional composition with extra hypotheses.",
-          "remaining": "Derive the remaining common field, locality, Wilson, weighted and measurement inputs from the declared continuum assumptions, close all upstream edges and obtain official H1 acceptance.",
+          "grade": "1",
+          "basis": "Complete declared-continuum H1 composition from all named prior contracts, actual faithful tagged chart and original A2 normalization; exact native E1 packet plus derived same-chart compact Ward law, dagger rfl and actual B3 circles supply the final packet. Original C2/B3 Eq9/10 mathematical hStrong proof is independently reviewed, same physical four-momentum window, cofinal limit and adjoint; strict actual receiver and original D5/D6 detector provide both actual odd little-o decays, previously strict E1/E2 and direct E3 yield the same one invariant threshold. No unexplained OperatorLocality, WardLocality, arbitrary stress or seed postulate. Six exact root modules14 reports, previous five 9; root checks 136 immutable donor pins against actual main with author fresh strict 138+210 standard reports (not root full donor replay). Exact factored packet/builder strict, redundant timed-out monolith excluded. Distinct reviewers U10/D01/U13 independently ACCEPT frozen conditional E4 criterion subject to all prior atoms1 and official H1 rubric2.0 checked, both now satisfied; actual #1486 source published. H1 conditional continuum theorem only; original analytic source proof mathematical, not all source steps newly Lean-formalized. Official Xu remains92, actual U1 open.",
+          "remaining": "",
           "evidence": [
             {
               "path": "n1/research/overlap_adjoint_20261205/FieldMatch/MultipletGap.lean",
@@ -1875,17 +1960,100 @@
               "path": "n1/research/overlap_adjoint_20261205/spatial_fields_review_dec28.md",
               "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
               "blob_sha": "4c167c49ba16184ea4ccd1a7734959bb35fc2d63"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/DONOR_PINS.json",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "750ab9aed349a20495d1bcde4b925fe9c092d767"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/NativeOriginalE4ActualSourcePacket948.lean",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "ca92319470f8b4a10e99ec906805d623be1445c7"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/NativeOriginalE4OddForward948.lean",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "5b1d4810740eed78ae2ce8f47ceee160f7a62d43"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/NativeOriginalE4OddShellScalar948.lean",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "7348972d0883ae254a071e669ab7d57a936e607e"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/NativeOriginalE4SourcePacket948.lean",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "1713db61765a500e31bb9a065d6d1dd457495941"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/OriginalE4OddShellReceiver851.lean",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "96fc4c2de0ea6056b782c1879d0bbb0ddfeb8d78"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/OriginalE4OddShellTerminal851.lean",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "cad961a360989ef24d2e8153d495f84aa9689f75"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/README.md",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "5d7809a661d78f9bf2e5a4d73b9d257bf1c2804a"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/REVIEW.md",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "54f30d060e25cdfa5bd16153ce10407852833aae"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/ROOT_NativeOriginalE4ActualSourcePacket948.txt",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "0f7bb1731e3ed3a6812f0940a96c711648324618"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/ROOT_NativeOriginalE4OddForward948.txt",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "7db3b7990f92bf429e36f220f1e242fc4d63324d"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/ROOT_NativeOriginalE4OddShellScalar948.txt",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "004a376e84aa948df2c07f9af40a6c7a59a64071"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/ROOT_NativeOriginalE4SourcePacket948.txt",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "8898856c1d39129d92f1bdff6ff271e960a03126"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/ROOT_OriginalE4OddShellReceiver851.txt",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "7dded95ddf64c4ab840afdfb61f5b12c67ff6697"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/ROOT_OriginalE4OddShellTerminal851.txt",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "dfbc93ee803324d8d0b7a1daf1cca675e23975ea"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/SOURCE.md",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "391e9bb7e1fe7f4666665db544c69a117eaad95a"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/SOURCES.sha256",
+              "commit": "dec0da56cb62d88d5c9b491839bf4f54d496937c",
+              "blob_sha": "3386ae4c0637785dfb43bd6c975461876a7ffa32"
             }
           ],
-          "open_dependencies": [
-            "H1.E3"
-          ]
+          "open_dependencies": []
         }
       }
     },
     "U1": {
-      "graded": 56.5,
-      "graded_exact": "113/2",
+      "graded": 58.0,
+      "graded_exact": "58",
       "closed_atomic_weight": 10,
       "atoms": 19,
       "complete_atoms": 2,
@@ -2573,9 +2741,9 @@
             "U1.U01",
             "U1.U03"
           ],
-          "grade": "1/2",
-          "basis": "Written Band proof reviewed under shared baseline; Lean actual alternative cocycle, smooth opposite coercivity and grid reassembly checked, not full native rank/field transfer.",
-          "remaining": "Pay native finite lattice index, full complementary gap and normalized four-mode reader on a valid actual reference.",
+          "grade": "3/4",
+          "basis": "Original actual auxiliary magnetic P seam and fixed admissible reference with positive shift before terminal width, exact occupied dimension 6n^4−4 and native four-mode missing kernel, all opposite ε/(96n) and reduced ε/(192n) gaps, same normalized paired determinant/read. #1484 exact #1470 brings original Wilson reference_control and same missing kernel/partner/gap, common isometric CellLift and fixed-factor comparison, rank4 common continuum projection and O(1/n) read convergence on same original sides; terminal_read under named stationary/ConnectedRows and same fixed separated short-chart pair for terminal and original fine ratio. Independently proved mathematical equivalence to original Band multilinear interpolation. Root source traversal and exact 133 author paths, 51+74 pinned module hashes/204+256 declared report inventory, author full fresh trust-zero and two independent exact frozen partial criterion ACCEPTs. Substantive payment of prior local U14 residual; full stationary physical history and formal primary smooth-kernel identification remain. No U15 uniform interacting lower margin, U16 physical AP transfer or unconditional gap credit.",
+          "remaining": "Actual original stationary-history U03/ConnectedRows registration and formal primary weak-to-smooth kernel identification remain; original native reference four-mode/gap/read convergence largely paid. Uniform interacting U15 and U16 separate.",
           "evidence": [
             {
               "path": "n1/research/mass_gap_20261227/gap_twisted_band_dec27.md",
@@ -2591,6 +2759,121 @@
               "path": "n1/research/mass_gap_native_ap_complex_strip_20261228/ActualNativeTorusContour.lean",
               "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
               "blob_sha": "321c615f78c1db96c97d80d0cf0bff002335d0e3"
+            },
+            {
+              "path": "n1/research/mass_gap_u14_actual_reference_four_mode_partial_20261229/README.md",
+              "commit": "6fdefa5a10752618648b3dfc28cb4725041cfd82",
+              "blob_sha": "55a0b4b6d59fd9ff136f8502c4b1921674922013"
+            },
+            {
+              "path": "n1/research/mass_gap_u14_actual_reference_four_mode_partial_20261229/REVIEW.md",
+              "commit": "6fdefa5a10752618648b3dfc28cb4725041cfd82",
+              "blob_sha": "944f1edb6db521a8e716c9930c063268c14ec505"
+            },
+            {
+              "path": "n1/research/mass_gap_u14_actual_reference_four_mode_partial_20261229/SOURCES.sha256",
+              "commit": "6fdefa5a10752618648b3dfc28cb4725041cfd82",
+              "blob_sha": "75feb2ce0ecf311600add1a89348a4a0d0eaea0b"
+            },
+            {
+              "path": "n1/research/mass_gap_u14_actual_reference_four_mode_partial_20261229/SOURCE_PINS.json",
+              "commit": "6fdefa5a10752618648b3dfc28cb4725041cfd82",
+              "blob_sha": "1dc6120d3ea6598fef38db64b42c4117282c0d4c"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticGrid/GridLift.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "1dcb2d63d9606213a5f43e6506040dc30c360789"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticGrid/GridPatch.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "e492a0b04def338a99190a4b64e9561d9c664483"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/NativeGrid/PatchChoice.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "35e70df3ba55d97561137862ca57f5e6771d4d63"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/NativeGrid/NativeWitness.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "aaeb45a9fd88fed8c37e7470ce3b6fec1edb0e91"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/NativeGrid/ChosenTerminal.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "26d41a2176e00e4962b40d358c3cdd3807708921"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/NativeGrid/ConnectedRows.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "620689a1f9ac9b66363230a6595239b4fec6a45a"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellReference.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "afdc9e9c450de6f4fd1030df2435adf10bda41bd"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/TileControl.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "ad08585d140bbd9986638f9f3b424e43afc88f4c"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellLimit.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "ac08b11fd63ec82db8263cedb1d82a7705c05e62"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellFour.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "d6ddad3e64757c4c01757faad31a36ff9225fa1b"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellKernel.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "ccbfde359d91d691bdbb25239c2d1075092a9035"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellEssential.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "74d2db7023dfb32eb41103fb36ed8ab88e8f58bd"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellTerminal.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "3188aa57456cfcc916edce468d6d6ca9f8699eab"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/FieldApplication.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "a44aa4a5199a9c61fcc189aeb3b187c734cf0da9"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/EdgeSecond.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "aaf89184610a92a4c7d63d7815b267ec60e6fc81"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_magnetic_reference_dec28.md",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "55eb35b5255316d7d9a8ec4dcc4f90b025ea7a29"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_magnetic_limit_dec29.md",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "cbfc72ffc821d8981a8afaa40e34ea58fe1ace63"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_magnetic_sector_dec29.md",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "37462bb7cba206331722cbe6c5032b1e032de7ff"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/magnetic_sector_limit_independent_review_dec29.md",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "29d6fa52d22534c4a634d84c070084b536bdfc17"
             }
           ],
           "open_dependencies": [
@@ -2970,8 +3253,7 @@
             "U1.U11",
             "U1.U12",
             "U1.U13",
-            "U1.U17",
-            "H1.E4"
+            "U1.U17"
           ]
         },
         "U19": {
