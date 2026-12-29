@@ -4,6 +4,48 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Testing the energy error with finite exterior sums
+
+[GramGap](GramGap.lean) gives `gap_from_exterior_rows`. It uses the
+same supported probe measurements and the same coefficient array as
+[SupportedGap](SupportedGap.lean). The new input on the energy side
+contains only scalar inequalities. [GramRead](GramRead.lean) proves
+equivalence with the weighted test.
+
+For a fixed ordered pair and spatial direction, choose the weight
+$m$, a constant $K\ge 0$ and a rate $\delta>0$ before the large time
+threshold. At each later $t$, let $f_j$ be the original buffered
+observation minus the local field from that table as in
+[FullDifference](FullDifference.lean). Write $B_m$ for the weighted
+buffer. For every finitely supported family of complex coefficients
+$w$ on exterior words and every $\varepsilon>0$, there must be
+arbitrarily large smoothing indices $j$ with
+
+$$
+\left|\sum_{u,v}\overline{w_u}w_v f_j(u,v)\right|
+\le K e^{-\delta t}\left\|\sum_u w_u B_m u\right\|^2
++\varepsilon.
+$$
+
+[ExteriorRow](ExteriorRow.lean) identifies the right side's squared
+norm with the real part of the Gram sum. All cross terms matter.
+[RecurringRows](RecurringRows.lean) uses convergence of the actual
+readings to pass from the separate recurring indices to the limit.
+There is no uniform choice of smoothing index across rows.
+
+[DiagonalHeat](DiagonalHeat.lean) uses density and the positive heat
+multiplier on each band. [NumericalPair](NumericalPair.lean) handles
+complex polarization for arbitrary bounded operators. Returning from
+the diagonal estimate to the operator norm costs at most a factor of
+two in $K$. [DiagonalEnergy](DiagonalEnergy.lean) preserves the weight
+and the decay rate. For a specified operator,
+[KernelWords](KernelWords.lean) also gives a two-way identification
+using the individual buffered matrix elements.
+
+The scalar inequalities still require all finite superpositions with
+the stated common bound. The argument does not provide a numerical
+cutoff on word length or establish these estimates for a lattice model.
+
 ## The same field table on actual spectator supports
 
 [SupportedGap](SupportedGap.lean) gives `gap_from_supported_products`.
