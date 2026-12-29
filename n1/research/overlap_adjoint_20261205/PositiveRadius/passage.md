@@ -79,7 +79,7 @@ Here are details on uniformity of the change to $m>0$.
   differentiate the same first column entry.
 * Use Sites (1) once on all resulting slots. The $b$
   original coordinates use zero lengths. For the two
-  surviving positions at distance at least $R/8$ in
+  surviving positions at distance at least $R/16$ in
   a derivative box take the largest lengths allowed by
   $K b(y) l^{l_i}\le R/16$ on both, where $K$ is the
   separation constant of Sites. These are **extra**
@@ -170,8 +170,11 @@ for $b=1$ gives $K_t'a^8$. On a straight traversal
 of length $h_*=\lceil y(\log y)^{3/2}\rceil$ use instead
 the fixed segment count and reserved bonds of Fourier
 §§2–4. The second case of (1) allows the smaller gaps.
-For dimension $v\ge2$ the Fourier entry on the retained
-data is bounded in variation by
+First multiply by the smooth reserved-bond cutoffs
+and their complement tests of Fourier §3. They are
+fixed under the segment integrations. For dimension
+$v\ge2$ the Fourier entry of **this cut-off measure**
+on the retained data is bounded in variation by
 $$
  C_l K_t'\min\{y^{-b'/32},(C_l y/v)^{p_*}\},
 $$
@@ -179,11 +182,13 @@ now with $b'>32(A+14)$ and $p_*>A+14$ fixed for the
 desired power $A$. The reserved-bond cutoff and
 integration by parts are those of Fourier §3. They
 use (1) for the ket and the unchanged conditional
-log-density for the rest. The cutoff loss is below
-any inverse power by Sites (1) on its failure event.
-Summing $v^3$ times this bound below and above $y^3$
+log-density for the rest. Summing $v^3$ times this bound below and above $y^3$
 gives $C_A K_t'y^{-A}$. The constant Fourier term
-is the same complementary marginal. This proves
+is the same complementary marginal of the cut-off
+measure. Restore the omitted measure **once**, on
+both sides together, at total variation cost at most
+$C_l p_* K_t' e^{-c S_y^2}$ by Sites (1) on each
+failure event. This proves
 Fourier (3) for the massive ket, also for the positive
 linear reading $\nu_m$ by increasing $K_t'$ in Law (8).
 For several intervals use the same telescoping as in
