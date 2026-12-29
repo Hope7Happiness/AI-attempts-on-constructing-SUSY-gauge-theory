@@ -4,6 +4,38 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Countable tests of the original heat-buffered products
+
+[GridGap](GridGap.lean) replaces the ordered-product estimate on all
+spatial directions and all late times by estimates on a countable dense
+subset of the spatial equator times $[t_0,\infty)$. It uses **one** order
+$m$, cost $K$, exponent $\delta>0$ and starting time $t_0$ on that grid,
+and continuity of the original coefficient functions on the half-line.
+Separate bounds whose costs diverge along the grid do not suffice.
+
+* [MovingPairs](MovingPairs.lean) and [PairPosition](PairPosition.lean)
+  prove joint position continuity on a fixed positive energy band away
+  from coincidence. The argument uses the iterated limit of the original
+  ordered products. [FullPairs](FullPairs.lean) sums the four parity
+  choices in the same chart.
+* [BufferCriterion](BufferCriterion.lean) compares a bound on the
+  heat-buffered exterior word readings with the bounds on every integer
+  energy compression. [OrderedCorners](OrderedCorners.lean) provides the
+  shared limit for the actual ordered residual. The radius appears once
+  for the pairs that carry it.
+* [CountableAngles](CountableAngles.lean) constructs the dense set.
+  [DenseProducts](DenseProducts.lean) proves both directions for fixed
+  constants. The continuity argument runs separately on each finite
+  band and requires no continuity in the norm of the full operator.
+* [SectorGrid](SectorGrid.lean) intersects only countably many full
+  measure sets before passing to all directions. The costs may vary by
+  sector. They stay fixed across grid points and energy cutoffs within
+  each sector.
+
+The ordered measurements are additional physical information. A family
+of exceptional sets that varies arbitrarily with the direction does
+not by itself supply a common sector or a uniform rate.
+
 ## One tagged sector for the measured stress and the ordered products
 
 [TaggedGap](TaggedGap.lean) applies the [common tagged chart](../mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualTaggedCommonNormalizedChart.lean)
