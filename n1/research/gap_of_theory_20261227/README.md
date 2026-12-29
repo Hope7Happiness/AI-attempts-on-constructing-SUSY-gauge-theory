@@ -21,6 +21,15 @@ The estimates of that theorem are the work of Shaoyang Guo with GPT-6.3 Astra an
 - `SYM` is a hypothesis. Nothing here shows that the lattice theory satisfies it, or that any theory does.
 - `SYM` does not mention the lattice or the gauge group. A proof of existence must supply that link.
 - `SYM` contains no locality of bounded operators.
+
+Two clauses are separate inputs that the construction must prove. The conditional gap theorems of this repository do not supply them.
+
+- **`condensate`**: `v ≠ 0` for the `φ` of the anomaly equation, in the given vacuum. For the lattice theory this still needs the
+  source-weighted RG and normalization of U1 and the transfer to the same vacuum.
+- **`stress_charge`** for every local field. It rests on Operators Theorem 4 (8), (9) and the Jacobi identity (the source bridge),
+  which is an input independent of the multiplet case.
+
+A proof of `GapOfTheory` is therefore a conditional result about an abstract sector, not a mass gap of the lattice theory.
 - No score or milestone change is requested.
 
 ## Check
