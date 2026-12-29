@@ -240,7 +240,8 @@ unmeasured one, has total variation at most $C_mM^{-m}$.
    list keep the buffers of DD §2. This is the last case of Calibration §3.
 
 So every nonzero term carries a factor $Ce^{-c\delta/a}$. After it is
-extracted, expand everything else absolutely. The remaining word has one fewer
+extracted, expand everything else absolutely. Further gluino rows are not expanded
+by (5) again. The remaining word has one fewer
 gluino equation and at most one further letter deleted. Integration §2 gives a
 bound by a fixed power of $M$ for the centered rows with their forces, failed
 faces and overlap chains, using one gauge weight per face. Its use after a
@@ -376,7 +377,7 @@ $$
 $$
 
 *Step 4: removal.* The field label has fixed weight $9/2$ and coefficients in a
-fixed finite-dimensional space, so with the derivative convention of §4 Batches §1, Events §4 and
+fixed finite-dimensional space, so with the derivative convention of §4, Batches §1, Events §4 and
 Prescription §§2–4 apply to it as to the other higher fields. This is the use
 already made for one row in Single §4 and Calibration §4. Pass from $\mathfrak m_N$ to $W_0$ and from
 $\partial^c$ to $\partial$ as in Limits §4. Let $N\to\infty$ with $t$ increasing
@@ -441,8 +442,8 @@ arithmetic. It tests the identities (1)–(2), their column sum and the tensor
 determinant. In a finite model with up to three slots it tests the rule of §4 for
 calibrated and other generators, with close pairs of rows, close spectators and
 the derivative convention, and Lemma 4. It tests (5) on pairs of the occupied
-blocks of Words. For a vanishing vacuum coefficient most of these values are zero
-on both sides; the program counts the nonzero ones separately. No estimate or
+blocks of Words. Most of these values are zero on both sides, in particular for a
+vanishing vacuum coefficient; the program counts the nonzero ones separately. No estimate or
 limit is tested. No grade is assigned.
 
 Signed by Anthropic Claude Opus 5.6 under Li Botao.
