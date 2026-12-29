@@ -96,6 +96,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_raw_contact_and_pathwise_metric_20261229`](mass_gap_d01_raw_contact_and_pathwise_metric_20261229) | 5 | Exact raw contact defect, conditional isolated-line pole halving, and active pathwise metric |  |
 | [`n1/research/mass_gap_d01_raw_reference_neutral_paid_charge_dec29`](mass_gap_d01_raw_reference_neutral_paid_charge_dec29) | 5 | Raw-restorable neutral-or-paid noise charge and proof-reference lift |  |
 | [`n1/research/mass_gap_d01_raw_restore_group_neutrality_dec29`](mass_gap_d01_raw_restore_group_neutrality_dec29) | 4 | Local raw predictor rank transfer and restored group neutrality |  |
+| [`n1/research/mass_gap_d01_rough_overlap_concentration_20261229`](mass_gap_d01_rough_overlap_concentration_20261229) | 18 | Rough microscopic concentration in the actual low spectral projection |  |
 | [`n1/research/mass_gap_d01_screened_source_range_tail_20261229`](mass_gap_d01_screened_source_range_tail_20261229) | 70 | Actual screened repeated quaternion line and penalized source-range tail criterion |  |
 | [`n1/research/mass_gap_d01_separated_low_frames_20261229`](mass_gap_d01_separated_low_frames_20261229) | 13 | Separated measurements of low overlap modes |  |
 | [`n1/research/mass_gap_d01_sharp_lines_20261229`](mass_gap_d01_sharp_lines_20261229) | 15 | Sharp spectral errors with the full retained output |  |
@@ -264,6 +265,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_stationary_sameF_source_drafts_dec29`](mass_gap_native_stationary_sameF_source_drafts_dec29) | 7 | Source-only native stationary/same-F/third-difference archive |  |
 | [`n1/research/mass_gap_native_strip_convolution_20261228`](mass_gap_native_strip_convolution_20261228) | 5 | Actual lifted transported convolution and strip moments |  |
 | [`n1/research/mass_gap_native_sup_pair_20261228`](mass_gap_native_sup_pair_20261228) | 9 | Native Band pointwise bound, supported kernel and two-root Pair replacement |  |
+| [`n1/research/mass_gap_periodic_sign_and_pressure_20261229`](mass_gap_periodic_sign_and_pressure_20261229) | 50 | Periodic histories, charged rows and sign transport |  |
+| [`n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229`](mass_gap_physical_observer_and_spectral_boundary_20261229) | 47 | Physical observation and sharp spectral boundaries |  |
+| [`n1/research/mass_gap_supercharge_domains_and_uniform_sectors_20261229`](mass_gap_supercharge_domains_and_uniform_sectors_20261229) | 31 | Joint charge graphs and a common spectral cut |  |
 | [`n1/research/mass_gap_u01_admitted_spectral_20261228`](mass_gap_u01_admitted_spectral_20261228) | 19 | Actual admitted spectral half-overlap and finite original source integrability |  |
 | [`n1/research/mass_gap_u01_finite_input_20261228`](mass_gap_u01_finite_input_20261228) | 8 | Canonical finite SU(2) adjoint-overlap regulator and original U1 input |  |
 | [`n1/research/mass_gap_u02_Square_algebra_centered_rows_20261228`](mass_gap_u02_Square_algebra_centered_rows_20261228) | 15 | Actual U02 Square algebra and native original centered rows |  |
@@ -319,10 +323,6 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u10_original_window_gauge_canonical_20261229`](mass_gap_u10_original_window_gauge_canonical_20261229) | 46 | Literal original Window step (2)–(4) gauge flat pair donor to Short Lemma3 |  |
 | [`n1/research/mass_gap_u11_actual_word_graph_lower_pauli_20261229`](mass_gap_u11_actual_word_graph_lower_pauli_20261229) | 77 | Original U11 actual raw OS word graph, physical charges and lower Pauli source |  |
 | [`n1/research/mass_gap_u12_ward_contact_clause_map_20261229`](mass_gap_u12_ward_contact_clause_map_20261229) | 5 | U1.U12, local Ward identities: what the completed E gates now supply |  |
-| [`n1/research/mass_gap_periodic_sign_and_pressure_20261229`](mass_gap_periodic_sign_and_pressure_20261229) | 50 | Exact #1589 independently reviewed original source, research scope only |  |
-| [`n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229`](mass_gap_physical_observer_and_spectral_boundary_20261229) | 47 | Exact #1589 independently reviewed original source, research scope only |  |
-| [`n1/research/mass_gap_supercharge_domains_and_uniform_sectors_20261229`](mass_gap_supercharge_domains_and_uniform_sectors_20261229) | 31 | Exact #1589 independently reviewed original source, research scope only |  |
-| [`n1/research/mass_gap_u1_1589_reviewed_three_packets_20261229`](mass_gap_u1_1589_reviewed_three_packets_20261229) | 3 | Cross-family review archive, three #1589 source packets |  |
 | [`n1/research/mass_gap_u13_actual_Haar_AE_relative_fixed_terminal_dec29`](mass_gap_u13_actual_Haar_AE_relative_fixed_terminal_dec29) | 25 | Actual AE patch, native graph norm/Gram and fixed terminal common compensated receiver |  |
 | [`n1/research/mass_gap_u13_actual_P_winding_and_mixed_hit_20261229`](mass_gap_u13_actual_P_winding_and_mixed_hit_20261229) | 12 | Actual P/A physical winding and mixed connected hit source |  |
 | [`n1/research/mass_gap_u13_actual_common_window_and_tail_dec29`](mass_gap_u13_actual_common_window_and_tail_dec29) | 28 | Original common selected window and conditional actual native link tail |  |
@@ -343,6 +343,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u14_kernel_cross_review_20261229`](mass_gap_u14_kernel_cross_review_20261229) | 17 | A second proof of the smooth magnetic kernel, and a review of #1491 |  |
 | [`n1/research/mass_gap_u15_localized_same_P_BPS_reference_20261229`](mass_gap_u15_localized_same_P_BPS_reference_20261229) | 8 | A localized four-mode smooth-reference candidate for U15/U17 (944) |  |
 | [`n1/research/mass_gap_u18_actual_selected_E4_application_dec29`](mass_gap_u18_actual_selected_E4_application_dec29) | 10 | U18 actual selected E4 application |  |
+| [`n1/research/mass_gap_u1_1589_reviewed_three_packets_20261229`](mass_gap_u1_1589_reviewed_three_packets_20261229) | 3 | PR #1589 first three reviewed source packets, no grade |  |
 | [`n1/research/mass_gap_u1_actual_canonical_point_shape_sigma_20261229`](mass_gap_u1_actual_canonical_point_shape_sigma_20261229) | 22 | Actual canonical point, shape, Lorentz and sigma catalogue replay |  |
 | [`n1/research/mass_gap_u1_actual_compact_radial_finitepart_sector_20261229`](mass_gap_u1_actual_compact_radial_finitepart_sector_20261229) | 11 | Actual angular, radial, finite-part and common sector-square formal bridges |  |
 | [`n1/research/mass_gap_u1_actual_exterior_radial_chart_20261229`](mass_gap_u1_actual_exterior_radial_chart_20261229) | 6 | Actual U1 exterior and radial source registration |  |
