@@ -42,20 +42,20 @@ python3 -I -B -W error -u "$d/verify.py" --lean "$lean" \
 sha256sum "$d/sources.json" "$scratch/proofs/reports/PublicCheck.log"
 ```
 
-Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 1277 new public names again in one file importing only `D4Bridge.OrbitFrameGap`.
+Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 1334 new public names again in one file importing only `D4Bridge.FiniteAngularGap`.
 
 | Layer | Modules | Distinct audited names |
 | --- | ---: | ---: |
 | Formal project and root inputs | 1354 | 5,208 |
 | Earlier native supplements | 338 | 1,024 |
-| This supplement | 378 | 1277 |
-| Total | 2,070 | 7,509 |
+| This supplement | 392 | 1334 |
+| Total | 2,084 | 7,566 |
 
-The new names comprise 999 theorems and 278 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
+The new names comprise 1033 theorems and 301 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
 
 ```text
-81e7acaaab6e6deb3db095b7470666bc0785fbda730415ba0506f4737b67a84f  sources.json
-a88b1756f4eb658007b25b21370d0983e5263e955d059ada01793ce24d40f231  proofs/reports/PublicCheck.log
+8fba2d1982f18e159fc1018ebc4faa6820de563226958b63c92bfd3e23b14528  sources.json
+60653111ea14cfebf1f679d88ee5a035ccb769238ce8f7c83f7c3a2abfaa965f  proofs/reports/PublicCheck.log
 ```
 
-A second local check compared the returned logs and the staged bytes with every locked source and checked the same 1277 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.
+A second local check compared the returned logs and the staged bytes with every locked source and checked the same 1334 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.
