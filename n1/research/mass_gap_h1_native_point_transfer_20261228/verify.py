@@ -14,9 +14,9 @@ from graphlib import TopologicalSorter
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 PROJECT = HERE.parent / "mass_gap_formal_20261227"
-LOCK = "9dbc309410c3c8c49f383befe768b3c44c4ffc7db38f1e3c0a1fd72bfeca8bf4"
+LOCK = "7c5e9d9182ba0bf4a8002616495e168fb768ff77cb45e9494c9d851290fec3e2"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-ENTRY = "D4Bridge.CollisionChannelGap"
+ENTRY = "D4Bridge.PrescribedGap"
 PRINT = re.compile(r"(?m)^#print axioms\s+([\w.']+)\s*$")
 AUDIT = re.compile(r"'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])")
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

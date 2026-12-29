@@ -4,6 +4,39 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Scalar identity at a prescribed finite part
+
+[PrescribedGap](PrescribedGap.lean) uses the measured angular
+average of the original scalar pair. Write $s$ for the scalar,
+$\ell$ for the normalized unit, and $v$ for the vacuum mean of
+$s$. We still require $v\ne 0$.
+
+* [ObservedScalar](ObservedScalar.lean) identifies the finite part
+  of each measured average with the corresponding evaluation of
+  the collision. In [PhysicalIdentity](PhysicalIdentity.lean)
+  the residual after subtracting $v^2\ell$ must agree on **every**
+  spectator with the charge of one common field.
+* [MeanSensors](MeanSensors.lean) chooses at most $n+1$ spectators
+  separating the span $W$ of the unit and the $n$ scalar outputs.
+  [SiteObstruction](SiteObstruction.lean) tests the measured
+  difference against the annihilator of the image of
+  $W\cap\operatorname{range} Q$ on this panel. This intersection
+  is taken in the original field space before evaluation.
+* [PrescribedExtension](PrescribedExtension.lean) and
+  [ScalarTests](ScalarTests.lean) treat a prescription $c_0$ fixed
+  on a subspace $D$. For a tested combination $f$ and $d\in D$,
+  every ordinary limit $f(t)-d(t)\to z$ must satisfy
+  $c_0(d)+z=0$. This condition is necessary and sufficient for a
+  common extension satisfying the scalar identity, given the
+  measured moment bounds. For $D$ equal to the entire function
+  space the finite part is fixed throughout.
+
+The rank bound in `scalar_tests` gives at most $n+1$ such
+comparisons chosen independently of the values of $c_0$. It
+assumes access to the full space of convergent differences and
+the physical charge range. It does not decide either from
+finitely many samples of the radial variable.
+
 ## Collision channels
 
 [CollisionChannelGap](CollisionChannelGap.lean) takes an arbitrary
