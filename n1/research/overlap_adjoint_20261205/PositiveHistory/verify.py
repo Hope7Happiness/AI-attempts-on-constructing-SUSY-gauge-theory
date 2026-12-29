@@ -27,7 +27,8 @@ EXTRAS = {
 }
 LOCAL = ("SeaVariation SeaPairs SeaRecursion SeaHistory SeaSpectrum SeaEndpoints SeaStage "
          "SeaContact SeaSharp SeaNorm SeaEnergy SeaTickets SeaBound SeaCentered SeaWindow "
-         "SeaOpposite SeaMoment SeaLimit").split()
+         "SeaOpposite SeaMoment SeaLimit SeaTelescoping SeaIncidence SeaPhysical SeaFlags "
+         "SeaEnvelope SeaChoice").split()
 INPUTS = [
     *(SEA / f"{f}.md" for f in "start source analytic columns paths sharp selection".split()),
     *(RESIDUAL / f"{f}.md" for f in "chirality limits trajectory incidences D01_COMMON_SCOPE_RECEIPT".split()),
@@ -88,9 +89,9 @@ def sources():
     require({p.stem for p in HERE.glob("*.lean")} == set(LOCAL), "Local module list")
     for name in LOCAL:
         add(name, (HERE / (name + ".lean")).read_bytes())
-    require((len(modules), len(seen)) == (146, 962), "Positive history scope")
+    require((len(modules), len(seen)) == (152, 987), "Positive history scope")
     print(f"PASS {len(INPUTS)} proof inputs, 128 donor modules / 854 reports, "
-          "18 local modules / 108 theorem reports.", flush=True)
+          "24 local modules / 133 theorem reports.", flush=True)
     return checker, modules, seen
 
 
@@ -134,6 +135,15 @@ def complete_mathlib(project, temp, env, modules, command):
         print(f"Added missing Mathlib object {name} from pinned source", flush=True)
 
 
+def check_reports(checker, name, output, expected):
+    # Lean 4.19 prints this informational hint from 'abel' at line 64 of
+    # the Git-checked ActualU2GWAlgebra.lean (blob f79ca736). The strict
+    # parser still receives every axiom report and all other diagnostics.
+    if name == "XuGap.ActualU2GWAlgebra":
+        output = output.removeprefix("Try this: abel_nf\n")
+    checker["reports"](output, expected)
+
+
 def replay(project, checker, modules, names):
     paths = checker["dependencies"](project)
     cmd = checker["command"]
@@ -148,7 +158,7 @@ def replay(project, checker, modules, names):
             path.write_bytes(data)
             output = cmd(project, "lean", "-j1", "--trust=0", "-DwarningAsError=true",
                          "-R", str(dest), "-o", str(path.with_suffix(".olean")), str(path), env=env)
-            checker["reports"](output, expected)
+            check_reports(checker, name, output, expected)
 
         for i, (module, (data, expected)) in enumerate(modules.items(), 1):
             run(module, data, expected)

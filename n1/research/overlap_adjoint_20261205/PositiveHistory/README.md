@@ -32,6 +32,13 @@ Arbitrarily many marked ordinary rows are allowed on the stated
 spectral supports, alongside a growing number of unrestricted marks.
 The unmarked remainder stays uncut. This estimate is analytic.
 
+[The sharper bound](envelope.md) uses the individual changes at the
+original positions, including zero allowances for unchanged rows.
+The same exceptional set works for all spectral cells, joint masks
+and allowed choices of the centered part and unit. Under the
+specified polynomial primitive row bounds, §4 also permits a
+growing number of pairs.
+
 | Lean source | Checked conclusion |
 |---|---|
 | [SeaHistory](SeaHistory.lean), [SeaStage](SeaStage.lean) | Real positive partition, normalized empty word, actual history probability, integrable spectral representation, undivided zero reference |
@@ -42,6 +49,9 @@ The unmarked remainder stays uncut. This estimate is analytic.
 | [SeaTickets](SeaTickets.lean), [SeaBound](SeaBound.lean) | `from_rows` for each even degree, with no joint moment assumption |
 | [SeaWindow](SeaWindow.lean), [SeaOpposite](SeaOpposite.lean), [SeaMoment](SeaMoment.lean) | `opposite_window` and `integrated_opposite`, including zero and true multiplicities |
 | [SeaLimit](SeaLimit.lean) | Bounded observations, varying spaces, low limit from uncut convergence and separate high and comparison estimates |
+| [SeaTelescoping](SeaTelescoping.lean), [SeaIncidence](SeaIncidence.lean) | One changed line, each original position used once |
+| [SeaPhysical](SeaPhysical.lean), [SeaFlags](SeaFlags.lean) | Original physical centered and unit entries, mixed flags with one common bound |
+| [SeaEnvelope](SeaEnvelope.lean), [SeaChoice](SeaChoice.lean) | Integrable bound before choosing the flags or cells, one common exceptional set, and integration of a measurable final reading |
 
 ## Replay
 
@@ -51,6 +61,7 @@ Lean 4.19.0 Mathlib packages of the XuGap project available, run
 ```sh
 python3 -I -B -W error check_exact.py
 python3 -I -B -W error check_windows.py
+python3 -I -B -W error check_envelope.py
 python3 -I -B -W error verify.py --sources-only
 python3 -I -B -W error verify.py --project ../../mass_gap_formal_20261227
 ```
@@ -61,7 +72,7 @@ directory and no installed research objects. Missing imported Mathlib
 objects are built there from the pinned sources. The 115 U01/U02 modules
 use the [existing checker](../../mass_gap_u02_finite_measure_20261228/verify.py).
 The additional input modules and 19 written or machine-readable sources
-must match the named input tree. The 18 new modules have 108 theorem
+must match the named input tree. The 24 new modules have 133 theorem
 reports. Each individual and combined `#print axioms` report is
 checked against the declaration inventory, allowing only `propext`,
 `Classical.choice` and `Quot.sound`.
@@ -73,7 +84,10 @@ vacuum with a nonzero saturated word. These examples are algebra tests.
 The SU(2) gauge integration is in the Lean statements.
 The 79,053 checks in [check_windows.py](check_windows.py) include
 historical sources, stopped pairing counts and signs, projected
-entries, window prices and the exponent split.
+entries, window prices and the exponent split. The 44,754 checks of
+[check_envelope.py](check_envelope.py) test all four physical
+pair choices, sparse changes, the exact telescope, common
+exception sets and a kernel case attaining the one-line factor.
 
 ## Scope
 
