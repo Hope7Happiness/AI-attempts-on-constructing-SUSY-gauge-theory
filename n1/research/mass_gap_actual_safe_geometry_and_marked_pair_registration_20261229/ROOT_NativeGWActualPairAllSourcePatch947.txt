@@ -1,0 +1,6 @@
+'XuGap.NativeGWActualPairAllSourcePatch947.ActualProjectedCapSourceAt.cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeGWActualPairAllSourcePatch947.actual_terminal_all_source_patch_roster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

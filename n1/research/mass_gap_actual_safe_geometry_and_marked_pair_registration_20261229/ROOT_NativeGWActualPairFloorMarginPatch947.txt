@@ -1,0 +1,3 @@
+'XuGap.NativeGWActualPairFloorMarginPatch947.actual_terminal_floor_margin_patch_roster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

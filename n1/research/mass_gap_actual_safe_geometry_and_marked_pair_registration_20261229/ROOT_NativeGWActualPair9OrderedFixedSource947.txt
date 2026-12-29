@@ -1,0 +1,9 @@
+'XuGap.NativeGWActualPair9OrderedFixedSource947.ActualPair9FixedRoster.lowerMargin_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeGWActualPair9OrderedFixedSource947.ActualPair9CutoffSource.lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeGWActualPair9OrderedFixedSource947.actual_ordered_pair9_fixed_source_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
