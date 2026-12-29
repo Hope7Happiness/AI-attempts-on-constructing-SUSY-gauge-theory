@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.nativeMeasuredStressWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeMeasuredStressWard_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'XuGap.NativeSchwartz.nativeMeasuredStress_spinFlux' depends on axioms: [propext, Classical.choice, Quot.sound]

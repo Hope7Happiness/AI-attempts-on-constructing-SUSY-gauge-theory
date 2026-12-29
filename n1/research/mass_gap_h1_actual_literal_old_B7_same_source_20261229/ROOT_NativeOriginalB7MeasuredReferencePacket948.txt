@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.nativeMeasuredReferencePacket_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeMeasuredReferencePacket_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeMeasuredReferencePacket_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeMeasuredReferencePacket' depends on axioms: [propext, Classical.choice, Quot.sound]
