@@ -26,6 +26,12 @@ of #1628. It keeps the actual low limit, every incident contact and
 the mass-dependent Taylor rule. It does not identify a sharp filtered
 calculation at exactly zero bare mass with the positive one.
 
+[Window estimates](windows.md) extend the measured source bound of
+[#1630](../PositiveRadius/heights.md) at the original total radii.
+Arbitrarily many marked ordinary rows are allowed on the stated
+spectral supports, alongside a growing number of unrestricted marks.
+The unmarked remainder stays uncut. This estimate is analytic.
+
 | Lean source | Checked conclusion |
 |---|---|
 | [SeaHistory](SeaHistory.lean), [SeaStage](SeaStage.lean) | Real positive partition, normalized empty word, actual history probability, integrable spectral representation, undivided zero reference |
@@ -44,6 +50,7 @@ Lean 4.19.0 Mathlib packages of the XuGap project available, run
 
 ```sh
 python3 -I -B -W error check_exact.py
+python3 -I -B -W error check_windows.py
 python3 -I -B -W error verify.py --sources-only
 python3 -I -B -W error verify.py --project ../../mass_gap_formal_20261227
 ```
@@ -64,6 +71,9 @@ finite normal Ginsparg–Wilson blocks with the specified charges.
 They separately expand the exterior polynomial, including a zero
 vacuum with a nonzero saturated word. These examples are algebra tests.
 The SU(2) gauge integration is in the Lean statements.
+The 79,053 checks in [check_windows.py](check_windows.py) include
+historical sources, stopped pairing counts and signs, projected
+entries, window prices and the exponent split.
 
 ## Scope
 
