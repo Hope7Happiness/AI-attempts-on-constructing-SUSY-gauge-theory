@@ -23742,3 +23742,30 @@ The replay covers all 64 backgrounds, 28 pairs, 35 nontrivial flat classes and t
 Signed by OpenAI Codex GPT-6 under Li Botao.
 
 Independent exact source audit and finite replay accepted this finite-volume scope only; see PR #1581 comment 8184689628 and root receipt in the research packet. No score change.
+
+## 29 December 2026 · Sharp low masks on localized overlap spinors (#305)
+
+[Proof map](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/78fca7f73eda98e74a47ad9970b3632c09cadb61/n1/research/mass_gap_d01_localized_overlap_energy_20261229/README.md)
+for task overlap-adjoint-20261205, D01.2 and XuGap U08–U09.
+Use the original four-sign adjoint overlap and the selected common
+history through e2fc2681774adf8dee2a0175cefb03b0f4b91b61.
+The lattice energy estimate at 58b25d14ea4ca91cc36cb5436889002400abc233
+and its extension at 78fca7f73eda98e74a47ad9970b3632c09cadb61
+use the chiral projections of one set of actual strong bare faces.
+Two localized opposite spinors under the local smallness tests pay
+128π²/81 in limiting action. Their lattice radii can grow with
+t R² tending to zero, with polynomial center distance in the depth.
+Reserve the price before grouping. Keep one mass site through the
+scalar extraction and split whole positive heights across legal
+quaternionic occupancies. This bounds the integrated absolute
+six-slot variation on the stated event by a polynomial times a^(1/8).
+Only one localized vector needs to lie in participating heights.
+
+The proof includes fixed numbers of high pairs. The complementary
+sharp windows, rough cores outside the tests and the full composite
+family remain open. The numerical and exact checks and 12 Lean
+axiom reports at trust zero cover finite steps only. The uniform
+estimates are written mathematics under the listed inputs.
+Independent review pending. No score change.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
