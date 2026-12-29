@@ -8,6 +8,7 @@ import subprocess
 HERE = Path(__file__).resolve().parent
 BASE = '7cd726ab447f4ef39901bc5cffaf90ec8b1dca33'
 PHYSICAL = '84ba13b79b2f901164ba740e9472fea9ccf2feb3'
+COMPARISON = '06b14efa980faaa708fbd9d832a030f02084ffa6'
 PARENT = 'n1/research/overlap_adjoint_20261205/'
 PDF = '693327be07b624cd7c98344da10f6c6bab533fbb'
 
@@ -21,7 +22,8 @@ def main():
     ap.add_argument('--git', action='store_true', help='also check the input tree in local Git')
     ap.add_argument('--november', type=Path, help='path to continuum-yang-mills-theory.pdf')
     args = ap.parse_args()
-    for folder, revision in [(HERE, BASE), (HERE / "Physical", PHYSICAL)]:
+    for folder, revision in [(HERE, BASE), (HERE / "Physical", PHYSICAL),
+                             (HERE / "Comparison", COMPARISON)]:
         check_notes(folder, revision, args.git)
     if args.november:
         if blob(args.november.read_bytes()) != PDF:
