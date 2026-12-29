@@ -1558,8 +1558,8 @@
       }
     },
     "U1": {
-      "graded": 55.75,
-      "graded_exact": "223/4",
+      "graded": 56.5,
+      "graded_exact": "113/2",
       "closed_atomic_weight": 10,
       "atoms": 19,
       "complete_atoms": 2,
@@ -2103,9 +2103,9 @@
             "U1.U11",
             "U1.U12"
           ],
-          "grade": "1/2",
-          "basis": "Written separated descent/curl and improved actual source connectors; precise physical stress/multiplet/OPE formal identification incomplete.",
-          "remaining": "Derive exact H1 multiplet and same-source operator product estimates from actual construction.",
+          "grade": "3/4",
+          "basis": "Actual normalized measured FZ chart, curl and higher-current Ward at the original common cutoff; exact pure-U moving neutral rank with three independent strict root reports, one-Cartan highest source, directional midpoint Spin3 joint dotted-charge kernel and same literal weighted chiral finite part. Entire original ordered Energy(20) finite tensor roster including 46 base labels and finite copies, identity/single-shift Taylor, canonical angular coordinates, actual compact graph cutoff hlim/hEnergy and mean+center same sharedRay. The authoritative Euclidean exterior probe remains common A on the identity-augmented quotient; only physical spatial pair is read on selected graph. Ten exact preexisting source pins and two independent frozen U13 three-quarter ACCEPTs; actual #1441 evidence verified.",
+          "remaining": "Complete actual U06/U11/U12 common physical primitive fields, selected source and literal typed normalized FZ/current and whole ordered coefficient/physical compact site catalogue; bind the same actual weighted hPair and sharedRay to that registration. Full physical H1 provider and original primitive RG estimates remain. No grade 1, no U17 claim, H1.B1 remains independent 3/4.",
           "evidence": [
             {
               "path": "n1/research/mass_gap_20261227/gap_separated_descent_dec27.md",
@@ -2116,6 +2116,121 @@
               "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
               "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
               "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229/NativeRingNeutralRank947.lean",
+              "commit": "8cb698b0bb77f8ca8758579da7895c85555de017",
+              "blob_sha": "794a643e1bd07588f67accf5d56aa87187b97a30"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229/ROOT_NativeRingNeutralRank947.txt",
+              "commit": "8cb698b0bb77f8ca8758579da7895c85555de017",
+              "blob_sha": "a366ed9cf2a29d54c145a281d85e135f9a5a9e48"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229/Native-Ring-actual-shell-pure-U-forbidden-G-and-neutral-rank-refinement-dec30.md",
+              "commit": "8cb698b0bb77f8ca8758579da7895c85555de017",
+              "blob_sha": "7cb500e353d9703b61bbb237285526cf96462ecc"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229/Native-Ring-actual-positive-left-spin-one-Cartan-highest-shell-dec30.md",
+              "commit": "8cb698b0bb77f8ca8758579da7895c85555de017",
+              "blob_sha": "c2f0e2cdf63c83b8e7d9061b4c49a0bb34266f3c"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229/Native-Ring4-actual-canonical-angular-coefficient-reflected-dyadic-sector-dec30.md",
+              "commit": "8cb698b0bb77f8ca8758579da7895c85555de017",
+              "blob_sha": "bbcd6722a58292f4f6c6fdb943ede6d1b258e897"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229/Native-original-normalized-current-Ward-higher-action-one-cutoff-all-separated-fields-dec30.md",
+              "commit": "8cb698b0bb77f8ca8758579da7895c85555de017",
+              "blob_sha": "19faf06f000be40062a2348d113fb7bf2ff14377"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229/Native-Ring-directional-equal-time-actual-energy-norm-Spin3-stabilizer-dec30.md",
+              "commit": "8cb698b0bb77f8ca8758579da7895c85555de017",
+              "blob_sha": "9f6076c25f27730855e35935bbdff681c970fed2"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229/U13-actual-full-H1-ordered-slot-table-weighted-pair-and-sharedRay-source-dec30.md",
+              "commit": "8cb698b0bb77f8ca8758579da7895c85555de017",
+              "blob_sha": "8d5b4c30833bb24a863b433760a07ae2145768f5"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229/U13-600-actual-FZ-directional-Ring-full-ordered-OPE-frozen-three-quarter-dec30.md",
+              "commit": "8cb698b0bb77f8ca8758579da7895c85555de017",
+              "blob_sha": "207b8218179586b82c6abd7e813b7fe2a268b206"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229/U13-frozen-independent-criterion-receipt-947local-dec30.md",
+              "commit": "8cb698b0bb77f8ca8758579da7895c85555de017",
+              "blob_sha": "233f83b132f42b88eb4a49efa3a612ba632cbafc"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229/U13-frozen-actual-complete-source-pack-author-three-quarter-944math-dec30.md",
+              "commit": "8cb698b0bb77f8ca8758579da7895c85555de017",
+              "blob_sha": "af96f9a3bf59a76a6a648cba41db91bef0d91aea"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229/ROOT_EXISTING_SOURCE_PINS.tsv",
+              "commit": "8cb698b0bb77f8ca8758579da7895c85555de017",
+              "blob_sha": "255d3cac12df84a562dcfbaacf9c04349af8de5a"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229/SOURCES.sha256",
+              "commit": "8cb698b0bb77f8ca8758579da7895c85555de017",
+              "blob_sha": "56eff68cf65abf71d6cdf3fcc11fbc6b62a31c19"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_native_primary_scope_and_mixed_tag_20261229/Native-xi-classIV-exact-nonzero-curl-and-neutral-Ring-input-scope-dec28.md",
+              "commit": "67108e949bd820ee70dc3dd8f90106a559732d00",
+              "blob_sha": "6764a1bd8906ec792269aebc2675c7e83f2d60ad"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualTaggedCommonNormalizedChart.lean",
+              "commit": "67108e949bd820ee70dc3dd8f90106a559732d00",
+              "blob_sha": "d95396c4182a8a7b7f3c21fa12f7975691866d1f"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/H1-A2-frozen-criterion-independent-full-connector-review-944math-dec29.md",
+              "commit": "67108e949bd820ee70dc3dd8f90106a559732d00",
+              "blob_sha": "3c6159156c0d9b41003dd2d3e6c6d155eeccc9fa"
+            },
+            {
+              "path": "n1/research/mass_gap_native_actual_circle_and_occupied_chronology_audits_20261229/Native-CircleInputs-actual-WilsonAlong-normalized-FZ-source-947local-dec28.md",
+              "commit": "67108e949bd820ee70dc3dd8f90106a559732d00",
+              "blob_sha": "649fde90f64ca6f945426b5b0b46eb6ccf0a8290"
+            },
+            {
+              "path": "n1/research/mass_gap_native_actual_circle_and_occupied_chronology_audits_20261229/Native-actual-prelimit-selected-marked-multigroup-energy-norm-primitive-947local-dec28.md",
+              "commit": "67108e949bd820ee70dc3dd8f90106a559732d00",
+              "blob_sha": "544e4a38e38dd971c01f99709eb6dc007f97699a"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_original_angular_primitive_unit_20261229/H1-B1-original-angular-finitepart-and-unit-separation-source-dec29.md",
+              "commit": "67108e949bd820ee70dc3dd8f90106a559732d00",
+              "blob_sha": "f66e643ca6ab0cb406d58f7fa737d3ad4adfe209"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/ActualTaggedOriginalEnergyUnit851.lean",
+              "commit": "67108e949bd820ee70dc3dd8f90106a559732d00",
+              "blob_sha": "6c54b02f29fb87a4c00c90336f659b6221438d54"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/H1-B1-actual-original-Energy-surface-full-unit-600-independent-scope-dec30.md",
+              "commit": "67108e949bd820ee70dc3dd8f90106a559732d00",
+              "blob_sha": "d40e8d33a7d91010287154ed4dce42247f11ae21"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/ActualTaggedAngularDisplacement851.lean",
+              "commit": "67108e949bd820ee70dc3dd8f90106a559732d00",
+              "blob_sha": "e57ba8320782ed6b1d99e1a18257cfac0d969f2a"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/H1-B1-600-angular-radial-same-table-frozen-grade1-HOLD-dec30.md",
+              "commit": "67108e949bd820ee70dc3dd8f90106a559732d00",
+              "blob_sha": "2c7114dc0b664c59a79380faa427dc2e0af6c9c7"
             }
           ],
           "open_dependencies": [
