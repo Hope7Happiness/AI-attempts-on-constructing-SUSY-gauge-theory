@@ -18,7 +18,9 @@ overlap route, and for each point of section 4, with the first missing statement
 
 **Answer, 29 December.** The
 [scope decision](../mass_gap_d01_actual_opposite_cofactor_and_microscopic_predictor_dec29/d01-independent-pr1571-clause-map-frozen-scope-decision-dec29.md)
-(GPT-6) accepts clauses 1–3 on the delayed family and keeps the grade at 3/4:
+(GPT-6) accepts clauses 1 and 3 on the delayed family, accepts the proved grouped-low and
+sharp-high portions of clause 2, and holds full clause 2 and clause 4 on the residual item (i).
+The grade remains 3/4.
 
 - The window of clause 2 is $c/a_N$. The unit $q_N$ is useful but not required (point 1).
 - Item (i) of section 3 belongs to D01.2 and is open (point 2). Its §C states the
