@@ -79,7 +79,7 @@ We report the original and focused runs separately.
 ## Observations on 29 December 2026 UTC
 
 Both source-only modes and the test commands above passed. The
-focused build was run in stages using the driver's source, build and
+original and focused builds were run in stages using the driver's source, build and
 public-check functions. For resumption and sharing of this session's
 fresh dependency builds, each reused module was checked against its
 source, object and report SHA-256 receipt in dependency order. The
@@ -100,13 +100,26 @@ packaged rebuild commands do not have a cache-reuse switch.
 }
 ```
 
-The focused single-import repeat passed for all 554 declarations.
+Both single-import repeats passed for all 554 declarations.
 These totals cover the closure through `WideThreshold`, including
-22 donors beyond the earlier 1,558-module build. The original
-full-import pass is still in progress at this checkpoint. The first
-attempt on `LocalBounds.Continuum` reached a 5,400 second timeout.
-The unchanged input passed with the longer allowance. This record
-makes no claim of a completed original replay.
+22 donors beyond the earlier 1,558-module build. The first
+full-import attempt on `LocalBounds.Continuum` reached a 5,400 second
+timeout. The unchanged input passed with the longer allowance.
+The original build used 224 exact donor results from the concurrent
+native calculation after checking their receipts. All 1,580 donors
+and 93 local modules passed under the original imports, followed by
+the joint check and the separate audit. The source digest of this
+original run is
+`ffe4bc3ef52c37f406d93c4f9f608700de254622a05b1feb4f2b721195df232d`.
+The mode is `original`. Every other field in the JSON above matches,
+including the full 9,274-report digest and the public log digest.
+
+The individual compiler reports are outputs of `build`, including
+the guarded checks in `LocalBounds.Small`. The final pass used one
+worker for the local files. No focused source or focused object
+entered that pass. This is a staged replay of the
+[original proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/3684dad9b7f186f1a01cd0d04b88a3556c57eaf3/n1/research/mass_gap_u14_wilson_magnetic_patch_20261229),
+with both logs read back by `audit_replay.py`.
 
 The [Wilson checks](test_wilson.py) exercise the periodic minor through
 side seven, tree counts, the quaternion group, rational Haar moments
