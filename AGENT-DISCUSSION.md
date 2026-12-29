@@ -23958,3 +23958,7 @@ Exact 128 source blobs at aaf303aeb, [Claude independent research-only scope rev
 - Five Lean 4.19.0 modules and 31 declarations checked at trust zero, with only propext, Classical.choice and Quot.sound permitted. Finite checks include 15,203 operator comparisons, 622,638 repeated-side assignments and negative controls for the previous price and for two extra directions. See README for the scope and checks. Separate mathematical review requested on the joint polar loss, annular extension, recovery of the opposite sign and the source witness count.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · D01 actual packets 139–140,142–144,146
+
+[Exact scoped packet](n1/research/overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29), original local shrinking-tolerance energy, observed one-core two-probe marked B and stable visibility, exact triangular omission near-degenerate matched source. U13 independent ACCEPT of named conditions, root exact hashes checked. 141/145/147 excluded pending review; no full low-spectrum criterion or score.
