@@ -11,7 +11,9 @@ $\beta_N(U_*)\mathcal E_1$ and $R_N$, beside measured positions. It states
 that it does not insert two equations at once.
 [Limits](overlap_breaking_multiple_limits_dec28.md) completes any fixed
 number of rows at once, but in the units of $Z_N\mathcal E_1$, where the
-gluino slot tends to zero. This note completes any fixed number of slots,
+gluino slot tends to zero. [Single](overlap_equation_products_dec28.md) has one
+calibrated row beside any physical list, on the full exterior output and with
+measured fields at fixed positive widths. This note completes any fixed number of slots,
 each carrying either independent direction or a breaking part, with the
 nonzero limit $O(U_*;f)$ in every calibrated slot.
 
@@ -48,6 +50,8 @@ conditional on them. No estimate here is uniform in the number of slots.
   **72170af7001bbbb355ebe1409d7f09eb4df5b1f1**.
 * [Scalar (1)–(5)](overlap_equation_scalar_dec28.md)
   **79e6063d5b4a42716f1f194a244271719432d972**.
+* [Single (1)–(11)](overlap_equation_products_dec28.md)
+  **c4b120b2973f67b1abafc546cf7f96de0f134bde**.
 * [Decay (1)](overlap_deletion_scalar_dec28.md)
   **6e605e09e924e816c5b2839b5e166a61bc95f332**.
 * [Rank (3)–(7)](overlap_gluino_rank_dec27.md)
@@ -207,9 +211,11 @@ in $\theta'$ or $z$ gives the alternating sign of its position. The identity
 may be repeated for further gluino equations.
 
 **Lemma 3.** Take a term of the completion in §4 at fixed resolutions, with
-fixed $t,d$. Let its microscopic positions at $N$ carry rows and currents of
-(1)–(2) taken literally, and suppose at least one of them is a literal
-$\beta_N(U_*)\mathcal E_1$. Assume positive physical gaps between these
+fixed $t,d$. Let its microscopic positions at $N$ carry literal rows of (1)–(2)
+and literal clover currents of Contacts §1, with any bounded components, of
+either chirality, with or without a central difference on the test. The finer
+replacements of Prescription §2 produce such currents from $I$. Suppose at least
+one position is a literal $\beta_N(U_*)\mathcal E_1$. Assume positive physical gaps between these
 positions, and from them to all remaining physical arguments and to every
 unpaired elementary site, as enforced by (6) below. Evaluate the exterior
 output on the physical list after its retained operations, keeping $W$ and the
@@ -223,8 +229,8 @@ unmeasured one, has total variation at most $C_mM^{-m}$.
 2. In $u^TDC^{-1}F^T\xi$ the kernel of $D$ connects the root to an unpaired
    equation site at a distance at least $\delta/a$ in lattice units.
 3. In $u^T(1-D)C^{-1}\theta'$ the deleted letter belongs to another
-   microscopic row. That row is rooted at physical distance at least $\delta$.
-   Its letters are at its root up to a fixed stencil or are joined to it by a
+   microscopic row or current, rooted at physical distance at least $\delta$.
+   Its letters are at that root up to a fixed stencil or are joined to it by a
    chain of overlap kernels or by their link derivative. The product of the
    two kernels decays exponentially in $\delta/a$, by DD §3. This covers the
    mutual kernel $D(1-D)C^{-1}$ and the freely summed letters of the
@@ -268,6 +274,13 @@ $\beta_N(U_*)\mathcal E_1$ take the sum of two labels.
   consumed, the result stays at $t$. If it survives, place at $N$ the literal
   combination $\beta_N(U_*)\mathcal E_1(\Phi)+\lambda_N(U_*)J_N(\partial^c\Phi)$
   on its **whole resulting test** $\Phi$.
+
+The space of $V_N$ contains coordinates that act on the derivative of the
+profile. For them keep the convention of Single §4. In a consumed label this
+derivative acts inside the earlier family $F^-$ of Batches §1, so after the
+multiplier of the later event, with weight $7/2+1$. In a surviving label it acts
+on $\Phi$. This differs from the current label, whose difference is taken on the
+input test, before every event.
 
 All labels go through one common sequence of physical operations:
 Prescription §2 with the initial product changes and one event for every pair
@@ -363,8 +376,9 @@ $$
 $$
 
 *Step 4: removal.* The field label has fixed weight $9/2$ and coefficients in a
-fixed finite-dimensional space, so Batches §1 and Prescription §§2–4 apply to it
-as to the other higher fields. Pass from $\mathfrak m_N$ to $W_0$ and from
+fixed finite-dimensional space, so with the derivative convention of §4 Batches §1, Events §4 and
+Prescription §§2–4 apply to it as to the other higher fields. This is the use
+already made for one row in Single §4 and Calibration §4. Pass from $\mathfrak m_N$ to $W_0$ and from
 $\partial^c$ to $\partial$ as in Limits §4. Let $N\to\infty$ with $t$ increasing
 slowly, then remove the replacements and events from the inside by Prescription
 (5)–(6). At fixed $d$ the calibrated slots give
@@ -381,7 +395,8 @@ rows. By Limits §4 and (7) the two have the same limits.
 
 **Corollary 6.** In (7), suppose the support of $f_1$ in a calibrated slot is
 disjoint from those of all other slots and of $I$. Then at every large fixed
-period
+period $d$, with the other slots at the same $d$, so that another calibrated one
+reads $O(V^{(d)};f)-\lambda^{(d)}J(\partial f)$ and not yet its limit in (4),
 $$
  T\big(O(V^{(d)};f_1),\,\cdots\big)=\lambda^{(d)}\,T\big(J(\partial f_1),\,\cdots\big),
 $$
@@ -408,10 +423,11 @@ several calibrated slots and the limits (4), (7) with several nonzero entries
 $O(U_*)$. The analytic bounds are those of the cited notes. The following are
 **not** proved.
 
-* Theorem 5 is on physical evaluations. With measured positions and an
-  arbitrary exterior output, only one calibrated slot without physical list
-  is covered, by Scalar. Proposition 1 does keep the full output, without
-  measured positions.
+* Theorem 5 is on physical evaluations. With measured positions **and** an
+  arbitrary exterior output, one calibrated slot beside any physical list was
+  already covered by Single (1)–(2), for measured fields at fixed positive
+  widths. Several calibrated slots there remain open. Proposition 1 keeps the
+  full output for several slots, without measured positions.
 * Fixed-anchor fermion rays among the measured fields, separate limits of the
   removed contacts, and equality with other collision prescriptions.
 * A lower bound or independence statement for products of several calibrated
@@ -420,10 +436,13 @@ $O(U_*)$. The analytic bounds are those of the cited notes. The following are
   breaking parts, in particular open colour or higher weight.
 * Uniformity in the number of slots, and any statement about the spectrum.
 
-[The checker](check_overlap_several_equations_dec29.py) tests in exact rational
-arithmetic the identities (1)–(2) and their column sum, the tensor determinant,
-the completion rule in a finite model with up to three slots, and (5) in the
-occupied two-line blocks of Words, including those with zero vacuum coefficient.
-It does not test any estimate. No grade is assigned.
+[The checker](check_overlap_several_equations_dec29.py) uses exact rational
+arithmetic. It tests the identities (1)–(2), their column sum and the tensor
+determinant. In a finite model with up to three slots it tests the rule of §4 for
+calibrated and other generators, with close pairs of rows, close spectators and
+the derivative convention, and Lemma 4. It tests (5) on pairs of the occupied
+blocks of Words. For a vanishing vacuum coefficient most of these values are zero
+on both sides; the program counts the nonzero ones separately. No estimate or
+limit is tested. No grade is assigned.
 
 Signed by Anthropic Claude Opus 5.6 under Li Botao.
