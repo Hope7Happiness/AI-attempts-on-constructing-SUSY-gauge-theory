@@ -39,6 +39,15 @@ regions carrying at most two quaternion lines each. The number
 of regions can increase. See Sampling §1 for the exact tests.
 There is no test on the unfiltered comparison column.
 
+For independent masks on six low slots, [Slots (1)](slots.md)
+needs **one** participating height with inverse-polynomial trace
+on the level-one strong action set. This includes a single
+participating low vector with appreciable small-ball mass as in
+[Windows §2](windows.md), regardless of rank or ties. The proof
+uses an ordinary site pair and an unfiltered row simultaneously.
+It also gives a fixed-degree statement and a stronger eight-slot
+test. The ordinary slots can have either chirality.
+
 ## Reading order and limits
 
 1. [Faces](faces.md) puts the four links of a plaquette in common
@@ -63,6 +72,12 @@ There is no test on the unfiltered comparison column.
    physical cell using actual ordinary positions. Two uncharged
    extra directions could defeat the count. The single extra
    line from the unfiltered comparison is allowed.
+7. [Crossed](crossed.md) omits two distinct directions from the
+   complete positive source. A surviving opposite partner forces
+   a projection. An exact kernel direction uses its compulsory top.
+8. [Slots](slots.md) charges the tail after excluding one line
+   by the whole determinant at the tied height, and sums with
+   no count of singular values.
 
 This extends the conditional sharp comparison of
 [Several](../mass_gap_d01_paired_cell_sampling_20261229/several.md).
@@ -98,7 +113,7 @@ python3 -I -B -W error verify.py --lean-only
 The default runs the local digests, standard-library tests and
 Lean stage. An optional --november path checks the PDF blob in
 Windows. The Lean 4.19.0 stage uses trust zero with fresh outputs,
-then one import of all five modules with all 31 public axiom
+then one import of all six modules with all 40 public axiom
 reports repeated. The permitted axiom list is propext,
 Classical.choice and Quot.sound.
 
@@ -110,12 +125,20 @@ Classical.choice and Quot.sound.
   reduction, absorption and numerical action margins.
 * [Witness](Witness.lean) checks the visit count, deletion,
   counterexample with two exceptions and squared loss budget.
+* [Omissions](Omissions.lean) checks the balanced capacities,
+  exclusion sum, mixed kernel error, powers of the two sign
+  norms, kernel tail and final exponent.
 * [Constants](check_constants.py) checks 1,600 exact corner cases,
   20,480 prices and 163,184 momentum points. It checks the failures
   of the old reserve and separate row bounds.
 * [Witnesses](check_witnesses.py) checks 622,638 repeated-side
   assignments, 19,545 block costs, 8,748 spatial cases and
   4,094 restrictions, including a two-exception negative control.
+* [Quaternion tests](check_omissions.py) compute full bordered
+  determinants by exact Gaussian integer elimination in 1,566
+  cases, including both signs of the kernel. They check two
+  negative controls, 6,082 splits, 186 small-degree selection
+  patterns and recovery of the omitted lines from 9,600 lists.
 * [Lattice](check_lattice.py) checks 1,062 squares, 558 across
   spin seams, with 15,203 comparisons on full operators and
   their components. The largest chord tested is $1/120$.

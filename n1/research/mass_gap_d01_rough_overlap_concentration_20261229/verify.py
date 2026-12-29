@@ -12,7 +12,7 @@ import tempfile
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 PROJECT = HERE.parent / "mass_gap_formal_20261227"
-MODULES = ("FaceConstants", "JointRows", "PolarLoss", "GreenPrice", "Witness")
+MODULES = ("FaceConstants", "JointRows", "PolarLoss", "GreenPrice", "Witness", "Omissions")
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 REPORT = re.compile(r"'([\w.']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])")
 
@@ -30,7 +30,7 @@ def run(cwd, *args, env=None):
 
 
 def finite(numerical):
-    tests = ["constants", "witnesses"] + (["lattice"] if numerical else [])
+    tests = ["constants", "witnesses", "omissions"] + (["lattice"] if numerical else [])
     for test in tests:
         output = run(HERE, sys.executable, "-I", "-B", "-W", "error", "check_" + test + ".py")
         check(output.startswith("PASS "), output)
