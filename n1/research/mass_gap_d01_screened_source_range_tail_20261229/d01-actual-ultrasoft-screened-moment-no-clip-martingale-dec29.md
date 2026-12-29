@@ -1,0 +1,29 @@
+# Actual screened ultrasoft repeated-source moments on certified low geometry using full raw-volume martingale (no R sublevel)
+
+29 December. This strengthens previous actual future Λ-weighted probability transfer 6735B and raw log-volume martingale 9212B. On same original selected history and physical q=a/β, original full retained B, true H and kernel quotient h, no extra physical law. Main new gain: on predictor-good/no-clip class, all fixed repeated screened response moments are polynomial in actual original weighted bracket, WITHOUT bounding smallest height or restricting R≤poly. Remaining true predictor geometry and actual clipping event not paid.
+
+Fix a bare gauge-only class E for which actual whole low space E_t=1_[0,t²](H) has fixed finite complex rank r0 (including actual kernel), t≥q/P_N; all low positive heights c≤Ca and remaining heights≥t'>t with q/t'≤P_N. Choose t between low isolated group and rest; it may be gauge-measurable, not dependent future auxiliary history, as long as stated bounds true. On regular two quaternion low lines or balanced kernel4 + one positive line with four fixed separated physical supports and previous strong isolation as in actual source note, earlier charged source gives [1_E M(U_N)]≤P_N, where M=p_tail q^{k0/2+2r}∏c_l^-2 exactly previous deterministic normalized future Λ envelope. No assumption of lower bound on any c_l, and all ranks saturation preserved. If r0=0, no low visibility issue, energy alone bounds R polynomial; focus r0>0. Earlier measurable orthonormal frame V_N of whole E_t exists (finite Borel spectral projection; choose Gram-Schmidt from fixed standard basis on each lexicographic rank chart). It is independent of future auxiliary raw noises conditional U_N.
+
+On actual full forward history define event G: every chronological raw-dependent step begins with predictor Gram G_j^0≥η² I on actually propagated earlier frame, no actual clipping on step, all deterministic-before-fresh transfer ranks preserved, and product of all true predictor Grams plus deterministic-before-fresh Gram determinants ≥P_N^-1 (fixed exponent). Other fresh-adaptive path changes not in original transport assumptions excluded as in martingale note. Event G may depend on all history, no claim probable. Then exact cumulative observation volume on full original E_t satisfies
+ det(V_N† Bhat†Bhat V_N)≥P_N^-1 exp(Σ_j L_j)
+with clipped log increments L_j exactly actual when no clipping; all S normalized contractions. Thus smallest eigenvalue≥det. Actual B/√q=c_N Bhat with c_N,c_N^-1≤P_N (original fitted wave). Full original low visibility σ≥P_N^-1 exp((1/2)Σ_j L_j), possibly very small on individual draw.
+
+Use exact previously peer-reviewed kernel quotient lemma: for actual positive screened response R=√q||UQ||, paired unit w satisfies ||Dw||≤qP_N/R and ||h w||/√q≤1/R; since full low including true kernel observed with σ, split gives
+ R ≤ σ^-1 [1+(σ+P_N) q P_N/t].
+Actual σ≤||B||/√q≤P_N and q/t≤P_N. Thus on G,
+ R ≤P_N exp(−(1/2) Σ_j L_j).                         (1)
+No spectral inverse height upper, no pointwise τ cap and no discarded compulsory zero modes. This bounds large R by actual stochastic log-volume deficit, not by assuming R small.
+
+For any fixed k>0, prior original conditional mgf and mean stopping argument gives
+ E_aux[exp(−k/2 Σ_j L_j)|U_N] ≤exp(C_k Σ_j σ_j²)≤P_{N,k}
+on all original draws of E; stopped increments define expression even outside G. Constants depend fixed rank, plateau, η and k, not physical microscopic volume. This follows directly by product conditional expectation of exp(−k L_j/2), using |E[L_j|F_j]|≤Cσ² and centered mgf, no tail union or clipping probability needed since we bound only G. By (1),
+ E_aux[1_G R^k|U_N]≤P_{N,k}.                          (2)
+The actual auxiliary probability law unchanged (same raw normalized append). No independence with actual retained Λ needed: using deterministic envelope Λ≤P_N M(U_N) on E and (2),
+ [1_E1_G Λ R^k]≤P_{N,k}[1_E M]≤P_{N,k}.               (3)
+Actual full-retained Probe [Λ||τ||²]≤ε_N rapid supplies
+ [1_E1_G Λ ||τ|| R^k]≤([Λ||τ||²] [1_E1_G Λ R^{2k}])^1/2≤ε_N'
+rapid for each fixed k. Therefore on E∩G the previously missing repeated-line donor
+ [1_E1_G Λ(1+||τ||) R^{3+δ}]≤P_{N,δ}
+holds for any fixed δ>0. In particular the actual required high-R cubic tail is arbitrarily rapid: multiply R³ by 1_R>x^M and use (3) with k=3+δ and choose M large; τ part rapid even without high cut. By original full repeated-line conditional theorem (c61e7… and 8ba4…), this pays the remaining repeated-line error on this specified true physical E∩G class, including arbitrarily ultrasoft positive heights and compulsory kernels. It uses all original actual source weights and no substitution of physical rows, unlike earlier purely gauge-tail R^−3 donor; no extra condition R≤poly.
+
+Scope: G must include predictor cumulative polynomial lower and no clipping on raw steps (not just predictor one-step rank). Existing stationarity Taylor/covariant raw concentration does not establish that G is a full-measure or rapidly likely class. The opposite G^c contribution to repeated Λτ R³ is NOT bounded by its small conditional probability alone because (1) not available there. Fixed s clipping may have only e^-cx_s and singular source may amplify it. Other gauge-only geometry and high-rest-floor classes remain; no unrestricted D01/U08/U09 gate or score. Nevertheless actual positive original screened moment on certified class is now paid without residual infrared height inverse, conditional only on the stated true cumulative predictor/no-clip source geometry.
