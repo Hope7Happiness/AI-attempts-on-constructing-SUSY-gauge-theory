@@ -312,6 +312,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u10_actual_RN_word_and_field_source_dec29`](mass_gap_u10_actual_RN_word_and_field_source_dec29) | 39 | Same actual RN word action and physical field source |  |
 | [`n1/research/mass_gap_u10_actual_common_central_diagonal_20261229`](mass_gap_u10_actual_common_central_diagonal_20261229) | 160 | U10 actual common central W*, ground cyclicity and diagonal physical source |  |
 | [`n1/research/mass_gap_u10_actual_concrete_center_PVM_and_cyclic_simple_dec29`](mass_gap_u10_actual_concrete_center_PVM_and_cyclic_simple_dec29) | 48 | Actual concrete original center PVM and cyclic simple |  |
+| [`n1/research/mass_gap_u10_actual_positive_valid_word_short_dec29`](mass_gap_u10_actual_positive_valid_word_short_dec29) | 201 | Actual positive-time U10 physical source, one common selector |  |
 | [`n1/research/mass_gap_u11_actual_word_graph_lower_pauli_20261229`](mass_gap_u11_actual_word_graph_lower_pauli_20261229) | 77 | Original U11 actual raw OS word graph, physical charges and lower Pauli source |  |
 | [`n1/research/mass_gap_u13_actual_Haar_AE_relative_fixed_terminal_dec29`](mass_gap_u13_actual_Haar_AE_relative_fixed_terminal_dec29) | 25 | Actual AE patch, native graph norm/Gram and fixed terminal common compensated receiver |  |
 | [`n1/research/mass_gap_u13_actual_P_winding_and_mixed_hit_20261229`](mass_gap_u13_actual_P_winding_and_mixed_hit_20261229) | 12 | Actual P/A physical winding and mixed connected hit source |  |
