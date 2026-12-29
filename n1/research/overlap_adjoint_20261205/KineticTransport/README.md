@@ -73,6 +73,28 @@ this additional trajectory, and a simultaneous change of
 the other assessed records are not established here.
 No grade or change of criterion.
 
+## One effective calibration for a smooth weight
+
+The [second review of #1611](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1611#issuecomment-8188422649)
+asks how to use the same weight on all the families.
+[Weight](weight.md) permits fixing a single smooth weight
+before choosing the physical target. Each mesh admits an
+effectively enumerable finite set of rational restrictions.
+[Calibration](calibration.md) applies the original cubature
+to every item simultaneously, including the finite
+admission tests. [Tube](tube.md) gives a different
+quantitative domain containing the entire required
+positive interval at both distances. This applies also
+to #1611 without changing its bare coupling. The old
+parabolic test remains a separate choice. The new weight
+is an explicit additional B08.1 prescription allowed in
+Spin §5. No ledger statement is substituted here.
+
+[The first independent review](review.md) covers the
+kinetic estimates through commit
+**a3b40098f5fe5628789e63ca26cf0319fde3dffe**.
+It explicitly excludes the three later notes.
+
 ## Reproduction
 
 From this directory, with Python 3.13 and the pinned
@@ -81,6 +103,7 @@ Lean 4.19.0 project dependencies built, run
 ~~~sh
 python3 -I -B -W error verify_inputs.py
 python3 -I -B -W error check_fit.py
+python3 -I -B -W error check_weight.py
 here="$PWD"
 cd ../../mass_gap_formal_20261227
 lake env lean -j1 --trust=0 -R "$here" "$here/Kinetic.lean"
@@ -94,6 +117,9 @@ different periods, a common bare end, endpoint derivatives
 through degree 48, different extensive scalar factors and
 11,664 six-entry perturbations of both determinant signs.
 The maps used in the refit test are explicit scalar examples.
+[The additional 4,431 assertions](check_weight.py) test
+the interpolation, finite sign tails, calibration budgets,
+complex polynomial identity and determinant estimates.
 [The Lean file](Kinetic.lean) checks nine real scalar
 implications, including existence and uniqueness for a
 positive contractive map on the fitted interval.
