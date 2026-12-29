@@ -1,0 +1,2 @@
+'XuGap.actualFaithfulScalar_point_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulScalar_vacuum_fromOriginal' depends on axioms: [propext, Classical.choice, Quot.sound]
