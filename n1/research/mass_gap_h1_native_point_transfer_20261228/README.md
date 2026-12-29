@@ -4,6 +4,58 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Exterior words at a fixed positive heat time
+
+[ThermalGap](ThermalGap.lean) gives two ways to verify the
+surface estimates on the actual exterior words. The distinction
+is in what is available before testing.
+
+* [ThermalRead](ThermalRead.lean) allows scalar bounds. The bounds
+  must hold for finite complex linear combinations of words on
+  both sides, with the same constants and polynomial weights.
+* [WordEnergy](WordEnergy.lean) starts with one bounded residual
+  operator at each sufficiently late time. Its norm must decay
+  exponentially. Its buffered matrix elements can be identified
+  on **individual** word pairs. The limit in the bump index is
+  taken at fixed positive separation.
+
+[ThermalPair](ThermalPair.lean) uses polynomial growth of the
+whole ordered product and the heat factors to obtain operator
+norm convergence. [ThermalWords](ThermalWords.lean) uses
+cyclicity for density and then undoes the heat factors on each
+finite energy band. [EnergyRows](EnergyRows.lean) connects the
+result back to the common radial expansion.
+
+A physical application still has to match the buffered readings
+and establish the stated bounds. Qualitative convergence on a
+dense family gives no uniform energy estimate by itself.
+
+## Recovering one radial expansion from measurements
+
+[SparseGap](SparseGap.lean) fixes the local shapes and takes the
+measured scalar rows as input. The radial coefficient functions
+are constructed during the proof. Both the fixed prescription
+and the partial prescription are supported.
+
+Write $r=e^{-t}$. [ReadingTiers](ReadingTiers.lean) orders four
+permitted errors. From strongest to weakest they are exponential
+decay, convergence to zero, exponential decay after multiplication
+by $r$, and convergence to zero after multiplication by $r$.
+[ReadingPlan](ReadingPlan.lean) first extends a basis of the most
+precise rows, then adds only independent rows as each weaker
+precision becomes available.
+
+For $n$ shapes, [SparseTests](SparseTests.lean) compares each row
+with representations of its weights by **at most $n$ rows** of
+equal or greater precision. The corresponding scalar discrepancy
+must obey the precision of the target. There may be infinitely many
+targets. The selected basis is common to all of them.
+
+[PhysicalRows](PhysicalRows.lean) proves the criterion equivalent
+to having one locally integrable list of radial coefficients for
+the covariance, measured moments and spacetime estimates together.
+The charge relation and the nonzero mean remain separate inputs.
+
 ## Testing the products with spacetime smears
 
 [SpacetimeGap](SpacetimeGap.lean) uses actual products of two

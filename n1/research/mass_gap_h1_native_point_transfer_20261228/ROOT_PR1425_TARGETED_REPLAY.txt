@@ -1,0 +1,132 @@
+Independent root source verification of original #1425 head359dce8c940a7d87260564ed51f32b6fdcd787a8: all 2204 source lock exact, current main 2166 exact existing plus38 new, no existing source changed. Author full replay not repeated.
+Sources verified, 2204 modules. SHA-256 858d9702e5464c3d74d28fc94ecb27e7ef5134cff77950a7581503367b410410
+Independent root 28 selected exact dependency/module replays, 99 standard-only reports at trust zero and warnings-as-errors. Exact source bodies (no import edits).
+DecayingSpan eeb6d5820618554c8ef7920dc8c618a3034ce11659edcaa1f6b34ac8b9040e16
+'XuGap.NativeSchwartz.exponentialTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.tail_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.radius_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.decayingSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.decaying_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.decaying_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.decaying_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.decaying_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExponentialSpace 812f72df2f0d9cafbf64093c5a30c67dc315b58ac66c1be0cb11757d65943d72
+'XuGap.NativeSchwartz.lower_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.exponentialSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ChannelSelection 264fbc785657a75e93218ca30228ca0c4f0988ef40fb3c16c5b467c14d535e6a
+'XuGap.NativeSchwartz.channelMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.select_channels' depends on axioms: [propext, Classical.choice, Quot.sound]
+FlagSelection 0e8420006d3730fe583eb4e42ae5c849fe8f915b6546b1df0721280520ac28a6
+'XuGap.NativeSchwartz.prefixRows' does not depend on any axioms
+'XuGap.NativeSchwartz.prefix_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.prefix_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.prefix_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+ReadingPlan d21f37d86cb3ff2617403476552e59caa0c6543cb96a0a879fff10951c0b8c2c
+'XuGap.NativeSchwartz.ReadingPlan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.plan_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.plannedReadings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.reading_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ReadingMap f6128ff59e6e989994b71608b05748804b3c919766cb62713c13e571949bdd3a
+'XuGap.NativeSchwartz.interpolateReadings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.interpolation_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.interpolation_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.interpolation_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.interpolation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ReadingTiers d8c3d21f5b4ecd693cf79a3870064719e56d48aea00de8bf3c7297d45de15050
+'XuGap.NativeSchwartz.nullSignals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.timesRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.errorTier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.vanishing_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.error_tier_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.zero_at_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+SignalBasis 19fc5ba2c93bb60e335dc32c50f5f25f87abb244b57213fead86d77d20ab5b82
+'XuGap.NativeSchwartz.integrableSignals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.signal_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.interpolated_signals' depends on axioms: [propext, Classical.choice, Quot.sound]
+SignalRecovery 9f2f3b32e5062b294ac0bdd39f4be5536af53155f86f9daf0e44cfc1eb76fbcc
+'XuGap.NativeSchwartz.signalChecks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.readableSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.signal_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.signal_plan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.signal_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+SparseTests 94166923f3190136a9ddfea9aaabf07aa2f868b3f67376fc8654484c8d310f4d
+'XuGap.NativeSchwartz.comparisonSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.sparseTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.readings_predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.sparse_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.sparse_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+RapidGraph eeb136a3813a3c0eaa940024c0786284ae5013e2568a54b53ca744ee325fa37e
+'XuGap.NativeSchwartz.rapidGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.rapid_graph_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.graph_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.graphZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.graph_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.graph_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+GraphPatch 11059ef076ad037f8d3b8326cd93d99792076c8f692f2d6bc7c296ae2f2d8c7e
+'XuGap.NativeSchwartz.graphRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.graphRadius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.graphRadius_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.graph_tube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.graph_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+GraphIncrement d24a26ab1b691539fa7fe139c7d75e369042d426eaa35626c5a5956a97f02715
+'XuGap.NativeSchwartz.damp_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.graph_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.graphStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.step_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+GraphLimit 8a27cbc3e8c5028545244320f4b623c4d954626514439becdd9fe552233a00a7
+'XuGap.NativeSchwartz.graphEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.graph_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.graph_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThermalPowers 0a8de2455e362ad5698f85712b4b8d5febb829814e2011cdc4f546e669c91657
+'XuGap.NativeSchwartz.weightedBufferSymbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.weighted_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.weightedBuffer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.damp_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.bufferedGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.buffered_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.buffered_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+GraphLifts 5331c0a74c9733d5a5195fc8719a8a8a0914ac2f635e947b969afb7c9ebc2b01
+'XuGap.NativeSchwartz.bandLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.band_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.band_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.lift_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+CornerWithWeights d35a290d06867e69c93efa2cc41af8227e3f37a2c31e39d38ad02f1717d4b7f3
+'XuGap.NativeSchwartz.pair_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+CoreMatrix 9fc5228e97a581478fcd0621c44c81a1e830ad6ac0ca7906ea96d348abb4bf6a
+'XuGap.NativeSchwartz.core_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+DampedConvergence a907593678bd8f3a10248a86ddc380274442314b4d19ab83e206c3205cdfb49c
+'XuGap.NativeSchwartz.damped_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+CoreKernels 763f34fa95f84237b34d8ca237083be909913339a43488cc2f01251fd42c8296
+'XuGap.NativeSchwartz.core_kernels' depends on axioms: [propext, Classical.choice, Quot.sound]
+MatchedReadings a5f10ddaa707a9653bd86c365c97efb91bf780cdf100b58ff0dc1b24a69439ab
+'XuGap.NativeSchwartz.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.matched_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.matched_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.matched_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThermalKernel 407c65267d8d6a4efe5a0747f118ac68ebdfed43c88c5ee72736a8fa2c6c257f
+'XuGap.NativeSchwartz.heatSandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.heat_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.heat_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+CorePairLimit 2847144ca63dfa29007cbf5d4bb03b9f2d4d085055147d65c631d535cbbd9ebf
+'XuGap.NativeSchwartz.matched_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+CoreObservation 67437d8c6f19dfb959c5b3198e5e6ec7e700389e6763289a15427a6fbedc0f6f
+'XuGap.NativeSchwartz.coreObservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.observation_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThermalPair 88c66586d195a192eb0f1512e60d7d32aa2f2dca1a5e05277021cbf3aeb7fe8f
+'XuGap.NativeSchwartz.heatsTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.heat_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.heat_observation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThermalTotal 263379ff6d19d2e92a4536803e2945938a588291900c68689e9df48104ea2ebb
+'XuGap.NativeSchwartz.total_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.total_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThermalIdentification 800c55e72a31e63d5a952e394421a71e4fea4609f101c6259a6e8eb3406f82cc
+'XuGap.NativeSchwartz.heat_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.heat_identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThermalWords d42cf09ef5db634488bad4a529766531b86a1a852a3e7d82f79217760241271a
+'XuGap.NativeSchwartz.exteriorWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.exteriorSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.exterior_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.wordCalibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.pair_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.from_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+Scope: selected SparseTests and ThermalWords including same fixed heat/exterior/core dependencies; no physical-source hypothesis discharge.
