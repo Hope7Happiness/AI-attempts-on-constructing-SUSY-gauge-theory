@@ -1,0 +1,2 @@
+'XuGap.nativeE3SmallTensor_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeE3Terminal_direct' depends on axioms: [propext, Classical.choice, Quot.sound]

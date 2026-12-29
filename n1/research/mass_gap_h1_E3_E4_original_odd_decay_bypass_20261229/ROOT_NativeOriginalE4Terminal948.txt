@@ -1,0 +1,1 @@
+'XuGap.NativeSchwartz.nativeE4TerminalFromOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
