@@ -1,0 +1,6 @@
+'XuGap.NativeSchwartz.physicalFamily_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.physicalFamily_xi1_df' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.physicalFamily_xi1_pf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.physicalFamily_xi2_df' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.physicalFamily_xi2_pf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativePhysicalRead_flux' depends on axioms: [propext, Classical.choice, Quot.sound]

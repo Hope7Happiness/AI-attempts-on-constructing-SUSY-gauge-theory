@@ -1,0 +1,3 @@
+'XuGap.nativeWilsonCollision_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeWilsonCollision_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeWilsonIdentity_same' depends on axioms: [propext, Classical.choice, Quot.sound]

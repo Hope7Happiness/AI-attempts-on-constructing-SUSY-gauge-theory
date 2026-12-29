@@ -1,0 +1,15 @@
+'XuGap.NativeOriginalSpectatorSupports947.actualProfilePullback_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.actualProfilePullback_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.actualProfilePullback_admitted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.actualCompactRotatedWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.actualCompactRotatedWord_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

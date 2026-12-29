@@ -1,0 +1,13 @@
+'XuGap.NativeOriginalSpectatorSupports947.profileDerivative_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.admitted_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.actualCompactDerivativeWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.actualCompactMomentumMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.actualCompactMomentumMove_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
