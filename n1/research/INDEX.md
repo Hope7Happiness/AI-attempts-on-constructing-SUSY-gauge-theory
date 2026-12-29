@@ -288,6 +288,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u03_actual_native_rows_sampled_band_dec29`](mass_gap_u03_actual_native_rows_sampled_band_dec29) | 45 | Actual generated NativeRows and literal SampledBand receiver |  |
 | [`n1/research/mass_gap_u03_actual_occupied_Gram_inverse_dec29`](mass_gap_u03_actual_occupied_Gram_inverse_dec29) | 26 | Literal actual occupied Gram inverse source |  |
 | [`n1/research/mass_gap_u03_actual_overlap_fitted_trajectory_20261229`](mass_gap_u03_actual_overlap_fitted_trajectory_20261229) | 61 | Actual original adjoint-overlap fitted trajectory and compensated scalar |  |
+| [`n1/research/mass_gap_u03_actual_rectangular_short_cover_20261229`](mass_gap_u03_actual_rectangular_short_cover_20261229) | 11 | U03 actual rectangular occupied row: exact common compression and relative wave |  |
 | [`n1/research/mass_gap_u03_actual_reflected_positive_native_orientation_dec29`](mass_gap_u03_actual_reflected_positive_native_orientation_dec29) | 40 | Exact actual reflected positive original / negative native occupied projector registration |  |
 | [`n1/research/mass_gap_u03_actual_scalar_log_offset_dec29`](mass_gap_u03_actual_scalar_log_offset_dec29) | 33 | Actual scalar log offset and fitted array |  |
 | [`n1/research/mass_gap_u03_actual_signed_real_word_normalizer_dec29`](mass_gap_u03_actual_signed_real_word_normalizer_dec29) | 25 | Original nonlinear signed real-edge word and normalizer |  |
@@ -320,6 +321,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u10_actual_concrete_center_PVM_and_cyclic_simple_dec29`](mass_gap_u10_actual_concrete_center_PVM_and_cyclic_simple_dec29) | 48 | Actual concrete original center PVM and cyclic simple |  |
 | [`n1/research/mass_gap_u10_actual_positive_valid_word_short_dec29`](mass_gap_u10_actual_positive_valid_word_short_dec29) | 201 | Actual positive-time U10 physical source, one common selector |  |
 | [`n1/research/mass_gap_u10_original_short_curved_rectangular_20261229`](mass_gap_u10_original_short_curved_rectangular_20261229) | 28 |  |  |
+| [`n1/research/mass_gap_u10_original_short_wick_and_gaussian_20261229`](mass_gap_u10_original_short_wick_and_gaussian_20261229) | 25 | Literal original marked projected ordered Wick transfer and connected graph support |  |
 | [`n1/research/mass_gap_u10_original_window_gauge_canonical_20261229`](mass_gap_u10_original_window_gauge_canonical_20261229) | 46 | Literal original Window step (2)–(4) gauge flat pair donor to Short Lemma3 |  |
 | [`n1/research/mass_gap_u11_actual_word_graph_lower_pauli_20261229`](mass_gap_u11_actual_word_graph_lower_pauli_20261229) | 77 | Original U11 actual raw OS word graph, physical charges and lower Pauli source |  |
 | [`n1/research/mass_gap_u12_ward_contact_clause_map_20261229`](mass_gap_u12_ward_contact_clause_map_20261229) | 5 | U1.U12, local Ward identities: what the completed E gates now supply |  |
@@ -336,6 +338,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u13_actual_native_tilt_Lipschitz_dec29`](mass_gap_u13_actual_native_tilt_Lipschitz_dec29) | 22 | Actual native tilted kernel and chord-Lipschitz centered read |  |
 | [`n1/research/mass_gap_u13_actual_periodized_cover_linear_IMS_dec29`](mass_gap_u13_actual_periodized_cover_linear_IMS_dec29) | 22 | Original periodized complete-cover tree and linear curvature IMS |  |
 | [`n1/research/mass_gap_u13_actual_selected_window_covariance_20261229`](mass_gap_u13_actual_selected_window_covariance_20261229) | 32 | Actual selected window and common Gaussian source, exact independent replay |  |
+| [`n1/research/mass_gap_u13_actual_selected_windows_stationarity_20261229`](mass_gap_u13_actual_selected_windows_stationarity_20261229) | 26 | Original selected local precision gap and principal-window derivatives on actual active patches |  |
 | [`n1/research/mass_gap_u13_original_actual_Band_and_marked_real_limit_dec29`](mass_gap_u13_original_actual_Band_and_marked_real_limit_dec29) | 23 | Actual countable native Band and marked real limit receiver |  |
 | [`n1/research/mass_gap_u13_original_reflected_heat_mixed_scale_20261229`](mass_gap_u13_original_reflected_heat_mixed_scale_20261229) | 16 | U13 original reflected core moment, heat cut and mixed-scale source estimates |  |
 | [`n1/research/mass_gap_u13_primary_remote_flat_seed_20261229`](mass_gap_u13_primary_remote_flat_seed_20261229) | 18 | Original primary remote flat + seed energy conditional source |  |
