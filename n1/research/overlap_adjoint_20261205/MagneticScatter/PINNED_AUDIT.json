@@ -1,0 +1,227 @@
+{
+  "input": "6ddcdc68e20c63e2008bd77066dd2c03883ca6ce",
+  "modules": {
+    "ScatterAtlas": {
+      "log": "7a9374f4d2b0889ae09c191635c01317798ca044a5df2aefb63319f32242e5d6",
+      "reports": 8,
+      "sha256": "c52720c65d8a44abce2cc26d946604a19ad9b4bb80d9446bf025f126f75e03ad",
+      "source": "ScatterAtlas.lean"
+    },
+    "ScatterBall": {
+      "log": "dbc0416c708b41b6fa90da68465d1148a6021aec55f16b339f8f289a9c98ae87",
+      "reports": 4,
+      "sha256": "401447c67fc5702472287a322930540c2382813520ce19908d3b6d88b3428ff0",
+      "source": "ScatterBall.lean"
+    },
+    "ScatterBracket": {
+      "log": "2d7b8ffa3b3fe094215abac4dd2b027879bc65f7b23fc626ef767118fd701334",
+      "reports": 3,
+      "sha256": "30bcc19611f5fdf6d14bceb00d9a56c8b07033e04718ecd175e08eda6f87ac58",
+      "source": "ScatterBracket.lean"
+    },
+    "ScatterCells": {
+      "log": "b68f80d6295256b6ab161920a9e826cfb85456c5d5e49b7f3f2809b3fc21958a",
+      "reports": 3,
+      "sha256": "e34ec8b8e7bd993d5e9c023bc1f859d80dbb344b6693ac71f056302cae3b4a0a",
+      "source": "ScatterCells.lean"
+    },
+    "ScatterCenters": {
+      "log": "c98159386827b7a1690650e290dada58225b9c53fa18e42013448ea6ecef33c6",
+      "reports": 3,
+      "sha256": "c6562b4196e796a98c4c58103acc7a495feb56d3fb07dbb93938234cedf15ace",
+      "source": "ScatterCenters.lean"
+    },
+    "ScatterContrast": {
+      "log": "b48f2f6d8f20fdd49057c9e4398f59e8a3b67567239d64583101c5faa5fa8e4b",
+      "reports": 2,
+      "sha256": "3363fddb157f0973b272a38292e7b1366844742c4cfd350ca580ddbbb605c9e5",
+      "source": "ScatterContrast.lean"
+    },
+    "ScatterCover": {
+      "log": "988b2c879d21aa27184ab1f581797b7a2aef9f153eeeb7f3aefbeb06dcfca1de",
+      "reports": 4,
+      "sha256": "bb8dcfca377c3a2987ba4ea2cf6114ab3ae9fbc127284f040ff4a842170c7ccf",
+      "source": "ScatterCover.lean"
+    },
+    "ScatterCriterion": {
+      "log": "12f8dad4f6d01efce4e76571dffb4618cf57d14779837abe49d8815c98b079b9",
+      "reports": 5,
+      "sha256": "1f670d20ea6bdc40e1306783d9e127fb99d08ea02495e36bcbeb93ccb31f1d8e",
+      "source": "ScatterCriterion.lean"
+    },
+    "ScatterCut": {
+      "log": "b7055142bf74d87eb44488545292b79061c6a78992df6cdf0e0d90b0ef78515d",
+      "reports": 6,
+      "sha256": "4c4b87a2a761725110dae10b1ebfba70a60ec2250e3a6623220bb8b55c02411a",
+      "source": "ScatterCut.lean"
+    },
+    "ScatterDensity": {
+      "log": "3bb007a392011fb4b2af86650c946e46ff8db326fc2eee1ca2920aefba38aaba",
+      "reports": 5,
+      "sha256": "1d8e5981306f069c2a666c7cf8857df0956388758e672252a24ff722cff2fd86",
+      "source": "ScatterDensity.lean"
+    },
+    "ScatterDichotomy": {
+      "log": "ef6d58382031d65d116e4f475df5da721325b4bf517b73918eb7db52e3402410",
+      "reports": 4,
+      "sha256": "312a0aab8761d55291f18bcd47210ed34233d34a5665bb141d02759c59577dca",
+      "source": "ScatterDichotomy.lean"
+    },
+    "ScatterEmbedding": {
+      "log": "822f997f3d657fcb5aac238d3c4a9db6329b824397ea96258822e907517fcfdd",
+      "reports": 6,
+      "sha256": "7247f1107ac8e1b5e50fe0db1e6e6afa2f009edfee4bbd089892d64324b01c61",
+      "source": "ScatterEmbedding.lean"
+    },
+    "ScatterEscape": {
+      "log": "68babd0961529227f210d8b6167adb106080fd29603a80ba8f68bbf91a4c473b",
+      "reports": 5,
+      "sha256": "f3728f16238762703532767f6ec190dfb481ac17d2130e4fb0ba7d9181597bdb",
+      "source": "ScatterEscape.lean"
+    },
+    "ScatterForm": {
+      "log": "d3777ab74d9205b3c085488bad38b08fc9a1e4c5c824e6d833b5359a41a18bd9",
+      "reports": 10,
+      "sha256": "6f82cf532d419f9045a347bb66bba3ec51686cf55e7ba08cd11a23625f9bd37d",
+      "source": "ScatterForm.lean"
+    },
+    "ScatterFunctional": {
+      "log": "67982b44692c841bc1a046431c3bed3d29a098f8e6636f0df8af887f65082bc7",
+      "reports": 6,
+      "sha256": "cbead848c8729c0019efe4475906699cba62b1640ab6c2493be5a327ca89e23d",
+      "source": "ScatterFunctional.lean"
+    },
+    "ScatterGap": {
+      "log": "e055299a6fb2a5739353b7e0a264d50c78f879e856d7d8c697ee62cc542f5e58",
+      "reports": 1,
+      "sha256": "4bfef0d6e551ff95c4cf6d5d5669466feade62e357655b19aabf8700237b4d63",
+      "source": "ScatterGap.lean"
+    },
+    "ScatterGauge": {
+      "log": "093ab0b8fa1442e72bdffd8ba00f16bf6b7eaa61364d9b2b2e29e9d2eb3370fc",
+      "reports": 7,
+      "sha256": "baa52e03ceeaa1dbb63dc9a557166170a87882c240cdead018b2c01fdf2e6bb2",
+      "source": "ScatterGauge.lean"
+    },
+    "ScatterIntegral": {
+      "log": "ea7acb56162d7ee4bacc9a2820e0ce204b74d1c084f0d0b277e12a2c5899c795",
+      "reports": 3,
+      "sha256": "f6fd02ed38aca626f4404e19930e819fb2170add96dd5f347e02c6f8d768d564",
+      "source": "ScatterIntegral.lean"
+    },
+    "ScatterIterated": {
+      "log": "8020e439d7a57ce082cfc6623aaf0f0b9df65e4b5190be23ec51022944846bb7",
+      "reports": 4,
+      "sha256": "661e57d48d76a3cb998725ae3e3a309006eb1562222eb8d2dae32a62549b8cbb",
+      "source": "ScatterIterated.lean"
+    },
+    "ScatterLimits": {
+      "log": "5721ec923bb14be5a4ef136496b4da8009bc551195be1dda1c3ee53edc7151b0",
+      "reports": 6,
+      "sha256": "d88ea5d552f10ba28d197f1a7f7f5f8f0bd1550c076dffa35b405093c9ab7e5f",
+      "source": "ScatterLimits.lean"
+    },
+    "ScatterLocal": {
+      "log": "0e751a59fac37b598a00603a8a5df51f7a10349c3a9fa18e8438667b19fd9233",
+      "reports": 6,
+      "sha256": "980225730a6a2593824784a9069eaa700f21d2ee27900f83d37fead25fa5e5af",
+      "source": "ScatterLocal.lean"
+    },
+    "ScatterMajorant": {
+      "log": "98edd610ee9b1791a48b4ee924463255a3a7113382c7fafe422da6eabf9b33e9",
+      "reports": 5,
+      "sha256": "bdc5e6243f2b2680cb5e9fce2aad7896fdbf07e5c1b677b25663a6d98e4dd9f2",
+      "source": "ScatterMajorant.lean"
+    },
+    "ScatterMinimum": {
+      "log": "6e238f2e9739c310fdaf529980284255a622d90828151f0a128b64987950b082",
+      "reports": 3,
+      "sha256": "6b92b8e2f1bc7e67c83c4759736466e3a2a4b6c1deacb2072eb7c4d8e6252ebe",
+      "source": "ScatterMinimum.lean"
+    },
+    "ScatterNeutral": {
+      "log": "6b2c5df5141d2ffaada1f96f950860a04ef2216245d9bc294b20ccaa194fd6f2",
+      "reports": 3,
+      "sha256": "c8654d74bbaab3d53ca9e6444e22b5f3ba4269621cb45f132fd5a25c9136d0b7",
+      "source": "ScatterNeutral.lean"
+    },
+    "ScatterPlateau": {
+      "log": "034c8e9728b9b37761b26a6d791852a1d4d149bbdbc76cdb546065886ad6e202",
+      "reports": 7,
+      "sha256": "97f15bd6b22faca565d2f8506f59ede6b32dd8a303805b361349ff5f1456ce82",
+      "source": "ScatterPlateau.lean"
+    },
+    "ScatterPrices": {
+      "log": "2ce94b1787d1d523877a355c65fd944ac0cdb323b0670822e8c1c4218fabc9bb",
+      "reports": 5,
+      "sha256": "0d6db66d19905f5ed9013c01c8660ce44ac75f9210877c37837a46913b28e836",
+      "source": "ScatterPrices.lean"
+    },
+    "ScatterScalar": {
+      "log": "ad7512247da8ecf5c174ac7315d70fb5e6a2bf4454846e98f322082baa62416c",
+      "reports": 5,
+      "sha256": "c42251bd2d5542f132b7de3d800f82f7b7a71de7af053a01c67a935907722853",
+      "source": "ScatterScalar.lean"
+    },
+    "ScatterScale": {
+      "log": "e8bac91cd05165bccc19320c747216570b159c54094d58722a6b8bb784d8de5f",
+      "reports": 6,
+      "sha256": "3e7df6ce4f49c5f736ab3a993f02eb651e0a9455fc38183118ae153d38d574ca",
+      "source": "ScatterScale.lean"
+    },
+    "ScatterSelection": {
+      "log": "6237a7c92f1948a24781a6f973e59d3ec8b2b171fc2bf29b5fb8adb918ebc9f7",
+      "reports": 5,
+      "sha256": "8dc35559272e4356124d82869ed5d7815740d2308eebc3bfa6ff6a30f787961f",
+      "source": "ScatterSelection.lean"
+    },
+    "ScatterShare": {
+      "log": "61b3c5e4816c34f80e528da94934b70886420dd0cfff40c1a6c4b1784dc0d254",
+      "reports": 4,
+      "sha256": "fa3a7aa02bf8fa87b443f053c2f73ef0fd3882c52e2d59bc4b59d74d72ea75f5",
+      "source": "ScatterShare.lean"
+    },
+    "ScatterSigned": {
+      "log": "a8f1b8a4b7a2e4b985bd0d938ab09a0cf9092b6011ab76a76c47183bf2a9d4f1",
+      "reports": 6,
+      "sha256": "a353ba843733e38da19914e9a7613502de53986881736d692be527fa21a903c5",
+      "source": "ScatterSigned.lean"
+    },
+    "ScatterSlope": {
+      "log": "b81eefd069d7b2d084274e657300d6a11db6464e4e595255cbc309bcbc4b6708",
+      "reports": 3,
+      "sha256": "891ea8799193a15288199fd379dc9b2f8ddad88fce6aed3e460b90900cb291a6",
+      "source": "ScatterSlope.lean"
+    },
+    "ScatterSupport": {
+      "log": "f0c76f4ab1f25d1127e6d62459eeb3c8c60b983a72a087c9123650d8f782f65d",
+      "reports": 5,
+      "sha256": "e74ed7b84cb9c28fad34bc8c89e30efcc654fc304221c5f673d7209737a1f6b6",
+      "source": "ScatterSupport.lean"
+    },
+    "ScatterTraces": {
+      "log": "9afc18f758e38f209de7c281ceb7b85cb5c00545d5f0c211a8bb8d4204da20ae",
+      "reports": 5,
+      "sha256": "b3c7c6433b04613b6250578f73711d9e5c98f0c06bf5e2146594862c7abc6d7f",
+      "source": "ScatterTraces.lean"
+    },
+    "ScatterTwo": {
+      "log": "378187166b4ef6ddef77bd883ef994f567d2a68985696317121ca6f61cb47adf",
+      "reports": 5,
+      "sha256": "c27943807520e63feee411214826112c5bf7c95815fec04ce02cd3c640488fb3",
+      "source": "ScatterTwo.lean"
+    },
+    "ScatterWindow": {
+      "log": "7e318c406364ef5593f6cd4da9d7b40ac7579e285a5c60ff1fd0ea3985072ae9",
+      "reports": 5,
+      "sha256": "a34b82c74ee298c6da425af5ace57249d2bfd6effc1dd351d7fba79f73ab79d7",
+      "source": "ScatterWindow.lean"
+    },
+    "ScatterWitness": {
+      "log": "7030e7bfb76bfa8e8d124eb47da5fb47e9126525fc952189bafe8bede8599672",
+      "reports": 4,
+      "sha256": "a6cae06dbd9dacb4115f2649228b9c99d7e8db65357c96a25456f8026f5bd0b6",
+      "source": "ScatterWitness.lean"
+    }
+  }
+}
