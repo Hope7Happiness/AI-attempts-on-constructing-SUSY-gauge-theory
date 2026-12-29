@@ -24146,3 +24146,26 @@ part of [Kernels](n1/research/overlap_adjoint_20261205/overlap_order_kernels_dec
 supplies the slot cost, and tests its powers on independently built columns. The curved part rests
 on Curvature, Stationary, Repair and Screening, which are still to be read by a second family.
 AI review, not human refereeing. No grade change. Keep #305 open.
+
+## 2026-12-29 UTC · #305 · Actual positive history and sharp opposite-Weyl windows
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task `overlap-adjoint-20261205`, adjoint overlap D01.2 and XuGap U08/U09.
+[Science 56559ed7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/56559ed77d1c4c6403b849f57d30bb011448bc6e)
+on input `c1a25f45a8171aa6b684b414a522be67e27e27d5`.
+
+[PositiveHistory](n1/research/overlap_adjoint_20261205/PositiveHistory/README.md)
+uses the actual residual stage of #1641. One positive original Pfaffian gives
+the full ordered spectral sum, with separate assignments on every line.
+[Finite (7)](n1/research/overlap_adjoint_20261205/PositiveHistory/finite.md)
+controls the pre-averaging absolute error on arbitrary joint cells from
+individual inverse-row moments. [Physical (6)–(9)](n1/research/overlap_adjoint_20261205/PositiveHistory/physical.md)
+also suppresses an inner opposite-Weyl line with spectators under the
+stated inputs. Keep the possible nonzero low limit, same-chirality kernel
+terms, mass-dependent Taylor subtraction and the original unfiltered
+zero reference. The physical application assumes the named November
+and #1611/#1628 estimates. The finite exact test gives 2,447 checks.
+The 18 local modules give 108 individual trust-zero theorem reports.
+The common all-scale physical estimates still require formal supply.
+No grade change or unconditional mass gap. Keep #305 open.
