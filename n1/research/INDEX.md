@@ -381,6 +381,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u1_actual_raw_faithful_point_multiplet_20261229`](mass_gap_u1_actual_raw_faithful_point_multiplet_20261229) | 5 | Actual raw common compact field quotient and faithful point multiplet |  |
 | [`n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229`](mass_gap_u1_actual_same_selected_fiber_purity_20261229) | 102 | Actual U10 same selected physical fiber, opposite spectrum purity, Eq12 rank-one selection |  |
 | [`n1/research/mass_gap_u1_actual_ward_locality_operators8_20261229`](mass_gap_u1_actual_ward_locality_operators8_20261229) | 5 | Actual Operators8 catalogue yields WardLocality |  |
+| [`n1/research/mass_gap_u1_cross_family_decisions_20261229`](mass_gap_u1_cross_family_decisions_20261229) | 26 | U1.U04, U08 and U09: cross-family ACCEPT at 3/4, and a late review of U03 |  |
 | [`n1/research/mass_gap_u1_frozen_six_reviews_20261229`](mass_gap_u1_frozen_six_reviews_20261229) | 19 | Independent scope reviews of the six remaining source directories in PR #1589 |  |
 | [`n1/research/mass_gap_u1_native_actual_shell_point_decay_20261229`](mass_gap_u1_native_actual_shell_point_decay_20261229) | 7 | Actual native same-source shell measurement and point decay |  |
 | [`n1/research/mass_gap_u1_native_compact_primitive_marginal_20261229`](mass_gap_u1_native_compact_primitive_marginal_20261229) | 6 | Native compact profile antiderivative and parameter marginal |  |
@@ -415,7 +416,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6713 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6725 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d01_actual_Hardy_packets108_115_dec29`](overlap_d01_actual_Hardy_packets108_115_dec29) | 14 | Conditional original physical D01.2 low-tail Hardy estimates, packets 108–115 |  |
