@@ -1,0 +1,5 @@
+'XuGap.NativeRingNeutralRank947.gPlane_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeRingNeutralRank947.actual_forbidden_cubic_pureU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeRingNeutralRank947.actual_neutral_exact_from_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
