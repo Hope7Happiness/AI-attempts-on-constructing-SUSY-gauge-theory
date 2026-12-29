@@ -1,0 +1,4 @@
+'XuGap.actualFaithfulLabel_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulLabel_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulLabel_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulLabel_full' depends on axioms: [propext, Classical.choice, Quot.sound]

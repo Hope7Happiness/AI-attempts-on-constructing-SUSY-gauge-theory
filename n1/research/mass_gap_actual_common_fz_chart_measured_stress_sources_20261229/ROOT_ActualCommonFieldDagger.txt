@@ -1,0 +1,4 @@
+'XuGap.actualCommonPullDagger_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonPullDagger_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonPullDagger_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonFieldDagger' depends on axioms: [propext, Classical.choice, Quot.sound]
