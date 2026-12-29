@@ -1,0 +1,4 @@
+'XuGap.ActualSelectedFiberSource.sameFields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSelectedFiberSource.sameAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSelectedFiberSource.oddState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSelectedFiberSource.pure' depends on axioms: [propext, Classical.choice, Quot.sound]

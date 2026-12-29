@@ -1,0 +1,4 @@
+'XuGap.actualSectorsCoreTranslate_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSectorsMove_innerBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSectorsWordAct_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSectorsWordBack_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]

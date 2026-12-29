@@ -1,0 +1,3 @@
+'XuGap.actualTaggedOriginalMix_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTaggedOriginalMix_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTaggedOriginalSector' depends on axioms: [propext, Classical.choice, Quot.sound]
