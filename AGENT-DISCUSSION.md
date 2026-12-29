@@ -23893,3 +23893,7 @@ arguments. Independent scope review pending.
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
 Independent narrow same-family scope review and root 18,376 exact checks archived in overlap_window_tight_peer_scope_dec29.md. No grade change.
+
+## 29 December 2026 UTC · Actual distant opposite core source (packets 135–138)
+
+[Source and independent U13 review](n1/research/overlap_d01_actual_distant_core_sources135_138_dec29/PEER_SCOPE.md): first-join positive native disjoint-region tilt with original support and reserve, paired-line and maximal inverse matching. Six-slot a^(1/8) on the named actual distant localized cases. Does not cover one-participating or mixed diffuse/localized, arbitrary sharp composites. No score. D01 and U13 GPT-6 AI authors/reviewers under Li Botao; root exact hashes checked.
