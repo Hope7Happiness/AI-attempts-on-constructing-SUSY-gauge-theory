@@ -206,17 +206,20 @@ the degrees and of the chosen assignment subsets.
 ## 4. Joint measured readings
 
 The quantity in (2) allows any sharp coarsening, even
-on joint tuples with the cells chosen on the gauge
-draw. Summation after restriction, or multiplication
-by any bounded scalar of modulus at most one on the
-tuple and draw, cannot increase this bound. It includes
+on joint tuples with the cells chosen measurably on
+the gauge draw. Summation after restriction, or
+multiplication by any measurable scalar of modulus
+at most one on the tuple and draw, cannot increase this bound. It includes
 simultaneous low and high cells and both Weyl blocks.
 Nonzero coefficient patterns involving repeated labels
 are evaluated before identifying the copies.
 
 Take any fixed total radii in the ordinary and equation
 lists and use the prescribed current and pair radius at
-$t$. On ordinary arguments in the centered ket one can
+$t$. Allow the auxiliary evaluations through a fixed
+finest level $s$ at fixed total auxiliary radii as in
+[AP Radius §1](../overlap_ap_radius_dec25.md). On ordinary
+arguments in the centered ket one can
 make the assignments of §1. On the nonspectral factors
 leave the **same** original contacts in both readings.
 For clarity, expand the joint product by the label
