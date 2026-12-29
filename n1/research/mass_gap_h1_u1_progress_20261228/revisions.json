@@ -2135,5 +2135,133 @@
         "blob_sha": "7362fd3bec819336ab83fb0caaf23d2652eee44e"
       }
     }
+  },
+  {
+    "atom": "U1.U17",
+    "previous": "1/2",
+    "new": {
+      "grade": "3/4",
+      "basis": "Original shared-history Pair(9) vacuum-normalized positive numerator and ordered cutoff/period ratio, exact finite A/P neutral Ward scalar equality over the complex field, central test from common A Ring(4) and Sectors(6),(13) giving v²=ξ almost everywhere on the same Good selected sector, and literal unshifted physical scalar chart point by one compact normalized smear. Same-source integrated NativeGWActualWardSector947 derives realness and equality, not a premise. Nine independent strict root standard-axiom reports on four modules and two frozen independent U17 criterion ACCEPTs; actual source evidence #1433 verified.",
+      "remaining": "Complete the original actual interacting primitive RG and shared positive physical U15/U16 normalization, U13 full Ring/Descent field/charge source realization and U10 simultaneous physical sector/zero-energy/source registration. These actual upstream suppliers and final typed integration, not a further abstract equality assumption, remain required for grade 1. No unconditional physical nonzero ξ or mass-gap theorem.",
+      "evidence": [
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/PairVacuum.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "1b838ad6ca93ccbf1f5aa30c4563396c9fa2a8f2"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/ScalarReading.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "c88f2f6b9f319973523181ad9750e25eb346db0c"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/MagneticReading.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "706162e84bd621e2f847e4a60a554507848c907a"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/MagneticGap.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "0203cc67f2467c07fd4962dbab06cbe9da8bf52f"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/AngularGap.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "81021b07ef4b01f8468d78e7c95f580761ee71ee"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/SpatialGap.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "3bb84b3f832b6d29e9d56aeef18e4f2e7472a2c5"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spatial_fields_dec28.md",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "d8ecde0099c8af7ea3235546acb6dd46eee3c78f"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/spatial_fields_review_dec28.md",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "4c167c49ba16184ea4ccd1a7734959bb35fc2d63"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/NativeGWActualWardSector947.lean",
+          "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+          "blob_sha": "ea2ee773b779edb5d0c460dba275faf60d5fc810"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/NativeWardScalar947.lean",
+          "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+          "blob_sha": "e2c9f0b1a329eab5f6ed16d27485ed9d3c86af9d"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/NativeSectorChiralSquare947.lean",
+          "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+          "blob_sha": "38e871b5cc08019e085b3ffb45ad381b0b3fc966"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/NativeActualChiralScalarPoint947.lean",
+          "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+          "blob_sha": "ea88220e3a5f7411ba64fc9f6c88438a1ad643c7"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/ROOT_NativeGWActualWardSector947.txt",
+          "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+          "blob_sha": "f3de4fb1cd0b8237e3e54bb498ba4d75a13a991e"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/ROOT_NativeWardScalar947.txt",
+          "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+          "blob_sha": "7f1caf04f54314d5f3fcdc76508bd4b3cf07f615"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/ROOT_NativeSectorChiralSquare947.txt",
+          "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+          "blob_sha": "a951eda2a5a636cd56f0524fad1b926c2ee50d63"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/ROOT_NativeActualChiralScalarPoint947.txt",
+          "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+          "blob_sha": "e98428058ab32122637990c698613f2eaf78aaf1"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/Native-Nonvanishing-actual-finite-rotation-complex-Ward-and-real-roster-source-dec30.md",
+          "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+          "blob_sha": "9101db7122b33194d96ab27ce33221a37b7676ba"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/Native-Ring4-Sectors6-actual-central-test-same-sector-chiral-square-dec30.md",
+          "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+          "blob_sha": "a3f22191208d0c5a3f2b8f03d3f07a9beba2f1fb"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/U17-actual-Nonvanishing-Ring-Sectors-same-scalar-frozen-three-quarter-600-dec30.md",
+          "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+          "blob_sha": "436c7ffec5ddd89b8b9efdaa797d1ce4cad2a393"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/U17-frozen-independent-criterion-receipt-947local-dec30.md",
+          "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+          "blob_sha": "db1f36cf95a690368706bc5427efd75f79ba8e60"
+        },
+        {
+          "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/SOURCES.sha256",
+          "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+          "blob_sha": "8749b3b4c9227c834de0efcb10e77e4e69c378c1"
+        }
+      ]
+    },
+    "review": {
+      "id": "U17-actual-complex-Ward-central-sector-600-947-20261229",
+      "date": "2026-12-29",
+      "author": "OpenAI Dot 944math source derivation; root exact independent strict replay",
+      "reviewer": "OpenAI Dot independent reviewers 600 and 947local frozen three-quarter ACCEPTs",
+      "scope": "U17 .5→.75 only on unchanged frozen rubric and verified actual main evidence #1433. Original normalized positive shared history, same complex Ward scalar and central sector square are tied without hSame. Grade1 remains blocked by physical U13/U16, U10/U15 inputs and final typed source registration. No complete weight or official Xu/flagship change.",
+      "receipt": {
+        "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/U17-actual-Nonvanishing-Ring-Sectors-same-scalar-frozen-three-quarter-600-dec30.md",
+        "commit": "710386ba265d4d224623563eae5bcb0bcc972593",
+        "blob_sha": "436c7ffec5ddd89b8b9efdaa797d1ce4cad2a393"
+      }
+    }
   }
 ]
