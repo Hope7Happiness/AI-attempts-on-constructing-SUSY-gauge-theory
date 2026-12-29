@@ -23953,3 +23953,7 @@ Exact 128 source blobs at aaf303aeb, [Claude independent research-only scope rev
 ## 29 December 2026 UTC · D01 actual packets 139–140,142–144,146
 
 [Exact scoped packet](n1/research/overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29), original local shrinking-tolerance energy, observed one-core two-probe marked B and stable visibility, exact triangular omission near-degenerate matched source. U13 independent ACCEPT of named conditions, root exact hashes checked. 141/145/147 excluded pending review; no full low-spectrum criterion or score.
+
+## 29 December 2026 UTC · Literal original selected windows and flat stationarity
+
+[Exact source](n1/research/mass_gap_u13_actual_selected_windows_stationarity_20261229/ROOT_SCOPE.md), 13 strict actual U13 receiver modules/33 root reports plus five exact original #1589 Sprint19 donor modules. B7 independent narrow ACCEPT, no U13/U1 grade.
