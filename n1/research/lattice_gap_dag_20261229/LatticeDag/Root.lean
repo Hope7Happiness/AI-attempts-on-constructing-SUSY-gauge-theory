@@ -7,8 +7,8 @@ import LatticeDag.Charges
 import LatticeDag.FieldNodes
 import LatticeDag.Ring
 import LatticeDag.SectorNodes
+import LatticeDag.Xi
 import LatticeDag.XiPair
-import LatticeDag.XiSymmetry
 import LatticeDag.XiTransfer
 
 /-!
@@ -54,11 +54,20 @@ structure RingLeaves (P : Programme) : Prop where
 
 /-- The leaves about the constant `ξ`, for one choice of the limit theories. -/
 structure XiLeaves (P : Programme) (E : FieldNodes.Euclid P) (X : Xi.Auxiliary P) : Prop where
-  saturation : Xi.PairSaturation X
-  functional : Xi.PeriodicFunctional X
-  plus : Xi.PlusField X
   words : Xi.SeparatedWords P E
   ward : Xi.EuclideanWard P
+  pair : Xi.TwistedPair X
+  real : Xi.TwistedReal X
+  renormalized : Xi.PlusRenormalized X
+  phi : Xi.PhiIsPlus P
+  mass : Xi.MassZero X
+  algebra : Xi.PeriodicAlgebra X E
+  bound : Xi.PeriodicBound X
+  limits : Xi.PeriodicLimits X
+  loc : Xi.PeriodicLocal X E
+  null : Xi.NullInP X
+  same : Xi.SameExpansion X
+  carried : Xi.PlusCarried X
 
 /-- The leaves about an arbitrary theory and its vacua. They do not mention the lattice. -/
 structure VacuaLeaves : Prop where
@@ -102,8 +111,9 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
   have ro := Ring.rotations_of_leaves _ lr cu la r.infinitesimal
   have sy := Xi.euclideanSymmetry_of_leaves fields closed chosen x.words x.ward
     (Charges.conserved_of_leaves fo lo lr su inj c.chiral c.variations) su inj mu cu r.exact
-  have xi := Xi.xi_of_nodes X tie (Xi.clauses_of_nodes fo lo lr su mu an st cu ro) x.saturation x.functional
-    (Xi.auxiliaryTransfer_of_leaves constant ward torus shell) x.plus sy Xi.Pair.twoPointIsXi
+  have xi := Xi.xi_of_nodes X tie (Xi.clauses_of_nodes fo lo lr su mu an st cu ro) (Xi.pairSaturation_of_leaves x.pair x.real)
+    (Xi.periodicFunctional_of_leaves fields closed chosen x.words x.pair x.mass x.algebra x.bound x.limits x.loc x.null x.same x.carried)
+    (Xi.auxiliaryTransfer_of_leaves constant ward torus shell) (Xi.plusField_of_leaves x.renormalized x.phi) sy Xi.Pair.twoPointIsXi
   obtain ⟨tr, R, w, hw, h⟩ := existence_with P (fun _ => True) (BoundsSplit.selection_of_leaves bounds)
     (Sectors.disintegration_of_leaves v.lorentz v.central v.fibres v.charges v.vacuum)
     (Sectors.sectorExpansion_of_leaves v.localization v.products v.point v.form)
