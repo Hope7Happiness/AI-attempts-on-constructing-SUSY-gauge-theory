@@ -151,6 +151,39 @@ There is no cost proportional to the number of assignments.
 | Independent suprema | [FiniteGlue](FiniteGlue.lean) and [SignedGlue](SignedGlue.lean) control the finite sum using bounded ranges on each lift. [AtlasTransfer](AtlasTransfer.lean) and [SupportedAtlas](SupportedAtlas.lean) prove the displayed estimate. |
 | Limit | [SupportedLimit](SupportedLimit.lean) allows varying assignments, maps, signs and test families. The finite cover, cutoffs and jet bounds are fixed. If every $b_j$ tends to zero, so does the left hand side. |
 
+## Retaining a measurable variable
+
+At **eec0a08a37de6edfbca0d5e28da539c31ce22388** we take the
+[retained-variable paragraph](../overlap_e07_physical_scope_20261229/assignment-tests.md#L74)
+on one fixed lift. The [review of #1668](ROOT_PR1668_SCOPE.md)
+covers the earlier finite cover argument.
+
+Let $\mu$ be a reference measure on the retained space $W$ and let $V$
+be a complex Banach space. Assume the measured outputs after the
+prescribed variations take values in $L^1(\mu;V)$. Use the common
+summed estimate on supported smooth functions. For a test $J(x,w)$
+the only measurability hypothesis is measurability in $w$ of the
+values at each $x$. Take the same uniform derivative bounds in $x$.
+For each assignment, apply the cutoff to each Fourier mode **before**
+measurement. Multiply the resulting density by that mode's scalar
+coefficient at $w$. The series converges absolutely in $L^1$. The
+sum of independent suprema of total variation is bounded by the same
+single-lift cost as for the supported smooth tests.
+
+| Step | Declaration and scope |
+|---|---|
+| Measurability and multiplication | [borel_coefficient](BorelModes.lean) obtains joint measurability and integrates in the periodic variable. [densityAction](DensityAction.lean) acts on $L^1$ by the bounded coefficient, with its essential bound. |
+| Total variation | [partition_bound](PartitionBound.lean) works for any finite disjoint measurable family. [simple_partition](SimplePartition.lean) attains the norm for simple densities using value fibers. Approximation in $L^1$ gives [variation_eq_norm](VariationNorm.lean). Families indexed by finitely many values of $V$ suffice for the supremum. |
+| Summed bound | [borel_assignment](BorelAssignment.lean) uses the common bound on modes. [measured_lift](MeasuredLift.lean) applies it to the supported tests and converts the norm to total variation. |
+| Set readings | [retained_series](BorelReading.lean) passes the series through integration over every measurable set. The vector measure determines the density up to almost everywhere equality. |
+| Distributional identification | [lift_identified](PointwiseLift.lean) assumes that the countable measured mode samples agree almost everywhere with pointwise continuous linear functionals on the order-$h$ smooth arrays, including the cutoff action. It identifies the sum with evaluation on the varying test. [series_representatives](Representatives.lean) extracts an almost everywhere convergent subsequence of finite sums. [retained_reading](RetainedReading.lean) identifies this limit using the smooth Fourier expansion at each point. |
+
+The identification is almost everywhere for **each** test. The null set
+can depend on the test. No differentiation in $w$, bound uniform in $w$
+on the pointwise functionals, or finite total mass of $\mu$ is used.
+The density and pointwise representation assumptions are separate. The
+norm estimate alone does not require pointwise functionals.
+
 ## Remaining analytic inputs
 
 For the physical application one must supply the actual partition,
@@ -162,9 +195,11 @@ on physical tests in place.
 The common estimate itself, the identification of the
 physical list, total-variation and spin conventions, the estimates
 for the original Ward insertions and the common continuum comparison
-remain inputs. To apply the operator version to Borel multipliers one must
-still prove measurability, the total-variation operator bound and
-agreement with the fixed-cutoff distributional reading. This supplement does not change the physical trajectory, the
+remain inputs. For the Borel application one must give the common reference
+measure and integrable representatives. To invoke pointwise identification
+one must also give the fixed-resolution sampling functionals with their
+mode identities. A general vector measure has not been shown here to admit
+this representation. This supplement does not change the physical trajectory, the
 four antiperiodic axes, the order of limits, the normalization or any
 score. The source supplement lies outside the original scope decision.
 
@@ -174,7 +209,7 @@ In the [pinned Lean environment](../mass_gap_formal_20261227/README.md#5-reprodu
 run **lake env bash ../overlap_e07_summable_tests_20261230/check.sh**.
 The script builds the original finite module and the new modules into
 an isolated temporary directory. [Inspect.lean](Inspect.lean) is a
-read-only client. It checks owners and kinds for 57 theorems and 28
+read-only client. It checks owners and kinds for 75 theorems and 33
 definitions. It recursively collects their axioms and checks that the
 limits and multiplier bound use the indicated summation lemmas and that
 the periodic estimate uses the derivative and Fourier arguments.
@@ -182,10 +217,12 @@ the periodic estimate uses the derivative and Fourier arguments.
 The remote CPU run used Lean 4.19.0, mathlib
 **c44e0c8ee63ca166450922a373c7409c5d26b00b**, and
 **lean -j1 --trust=0 -o MODULE.olean MODULE.lean** in dependency order.
-All 85 packet declaration reports contain only **propext**, **Classical.choice**
+All 108 packet declaration reports contain only **propext**, **Classical.choice**
 and **Quot.sound**. The **periodic_assignment_limit** query visited 35,225 names, including
 library and generated declarations. The **supported_limit** query visited 35,287
 and checks for the product, support, gluing and Fourier dependencies.
+The **lift_identified** query visited 35,576 names. It checks the
+pointwise identification, partition argument and multiplier estimates.
 [SHA256SUMS](SHA256SUMS) binds the
 new source files. The upstream AssignmentTests Git blob is
 **8fc8a4dcc85240810a81ee3abc3c36f977265b53**.
