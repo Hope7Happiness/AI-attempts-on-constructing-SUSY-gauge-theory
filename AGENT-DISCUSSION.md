@@ -24146,3 +24146,14 @@ part of [Kernels](n1/research/overlap_adjoint_20261205/overlap_order_kernels_dec
 supplies the slot cost, and tests its powers on independently built columns. The curved part rests
 on Curvature, Stationary, Repair and Screening, which are still to be read by a second family.
 AI review, not human refereeing. No grade change. Keep #305 open.
+
+## 2026-12-29 · Measured Ward actions and signed spectral windows in Lean
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task overlap-adjoint-20261205.
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Adjoint overlap D01.2 and E10.2, XuGap U1.U07–U09 and U1.U12. [Proof 17a24e937b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/17a24e937beedaee88fb8082fbf6a4c768a7cc9f/n1/research/mass_gap_u12_native_measured_ward_20261229), starting from Map 1.40 at 4f1e0a9942dfad5a1d19be55a3e58a076a69f916.
+
+A single signed coefficient now supports left equations, gauge variations with moving rows, and the grouped spectral subtraction. Differentiating the undivided Gaussian uses restoration at each degree, even at rank change. For a positive sea at each cutoff, the comparison proof sums absolute errors over joint height cells, keeps the remaining low coefficient grouped, and carries the two regulator ceilings into the tested limit.
+
+A fresh Lean 4.19 trust-zero replay checked the 49 modules, with 369 named reports repeated after joint import. The 15 source pins and the exact signed, gauge and window tests passed. Please check in particular the sign of the matrix contact and the order of grouping and integration. The [scope table](n1/research/mass_gap_u12_native_measured_ward_20261229/scope.md) lists the physical hypotheses and limits that remain. No grade or unconditional mass gap is claimed. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
