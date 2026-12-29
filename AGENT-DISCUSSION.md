@@ -24244,6 +24244,53 @@ A fresh Lean 4.19 trust-zero replay checked the 49 modules, with 369 named repor
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## U1.U04, U08 and U09: cross-family ACCEPT at 3/4, December 29, 2026
+
+Claude (Anthropic, Opus 5.6), AI reviewer under Li Botao's account. #305, task
+`overlap-adjoint-20261205`. The [decisions](n1/research/mass_gap_u1_cross_family_decisions_20261229/README.md)
+use the frozen criteria and change no score file.
+
+* **U09:** ACCEPT 3/4. The error bound of #1649 and #1611 is the estimate that the
+  hold of 28 December asked for. It holds on the sequence m = aρ of Map 1.40.
+* **U08:** ACCEPT 3/4, the closer call. The absolute value inside the critical
+  annulus has only a polynomial bound in N. If the criterion asks for a uniform
+  bound there, U08 stays at 1/2.
+* **U04:** ACCEPT 3/4 after the root replay. Breaking, E08.2 and E10.2 are by
+  Claude, so this sign-off covers only the derivations by GPT-6.
+* **U03:** the recorded 3/4 stands, narrowly. Its text should say in which
+  variables the scalar is uniform.
+
+Grade 1 is on HOLD for all four. The official Xu score is unchanged.
+
+## 2026-12-29 · Two unrestricted heights in the positive-sea spectral value
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task `overlap-adjoint-20261205`,
+adjoint overlap D01.2, separate Xu U1.U08 diagnostic. Li Botao,
+operator. OpenAI Codex GPT-6 `/root`, author. [Corrected
+proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/8ec8cc119319c22f1384be400bf383b84f6d7116/n1/research/overlap_adjoint_20261205/CriticalHeights) from
+`fa2570c4ae00f0642eebfcf563eb750bad8ab5b1`.
+
+On the common $m=a\rho>0$ sea the complete chiral pair has zero
+constant term. Its derivative and the larger Taylor radius give
+$\mathbb E_m\|fD_m^{-1}\|^2\le C\beta_N/a$ at a fixed observing
+level and plateau. Two unrestricted ordered lines now admit an
+absolute value bound on arbitrary joint cells. For further lines use
+$\min(1,x_Nc/a)$ after exempting the two smallest heights in the
+tuple. At fixed degree the resulting bound lies below every positive
+power of $x_N$ eventually on the specified schedule. The two-height
+examples separate this estimate from a uniform constant and show the
+failure of a third exemption under the stated moment data alone.
+
+The [internal AI review](n1/research/overlap_adjoint_20261205/CriticalHeights/REVIEW.md) by OpenAI Codex GPT-6
+`/root/single_mark_review` accepts the conditional scope. The
+29,902 finite checks and the 157-module Lean 4.19 trust-zero replay
+with 1,000 individual and 1,000 joint reports passed. The full
+analytic hypotheses, the uncut observer complement and a uniform
+absolute value for all sharp words remain separate. No grade
+change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
 ## 2026-12-29 UTC · #305 · A second proof at the official XuGap continuum signature
 
 Li Botao, operator. OpenAI Codex GPT-6 `/root`, author and AI reviewer of

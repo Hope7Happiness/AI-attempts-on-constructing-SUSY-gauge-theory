@@ -1,5 +1,6 @@
 import Lean
 import MultiplierTests
+import PeriodicAssignment
 
 /-! Read-only client. Run after the proof modules have been compiled. -/
 open Lean
@@ -21,8 +22,45 @@ namespace Query
     (`SharpTests, `E07.Review.tests_total, true),
     (`SharpTests, `E07.Review.smooth_assignment, true),
     (`SharpTests, `E07.Review.smooth_assignment_limit, true),
-    (`MultiplierTests, `E07.Review.multiplier_assignment, true)]
-  let localNames := [`SummableTests, `AssignmentLimit, `DyadicWeights, `SharpTests, `MultiplierTests]
+    (`MultiplierTests, `E07.Review.multiplier_assignment, true),
+    (`PeriodicModes, `E07.Review.axis, false),
+    (`PeriodicModes, `E07.Review.waveNumber, false),
+    (`PeriodicModes, `E07.Review.torus_probability, true),
+    (`PeriodicModes, `E07.Review.mode_translation, true),
+    (`PeriodicModes, `E07.Review.mode_axis, true),
+    (`PeriodicModes, `E07.Review.mode_translated_deriv, true),
+    (`PeriodicModes, `E07.Review.mode_value_le, true),
+    (`PeriodicModes, `E07.Review.coefficient_integral, true),
+    (`PeriodicModes, `E07.Review.coefficient_le, true),
+    (`PeriodicModes, `E07.Review.shifted_coefficient, true),
+    (`TorusPartial, `E07.Review.IsPartial, false),
+    (`TorusPartial, `E07.Review.coefficient_partial, true),
+    (`JetDecay, `E07.Review.Jet, false),
+    (`JetDecay, `E07.Review.IsJet, false),
+    (`JetDecay, `E07.Review.coefficient_power, true),
+    (`JetDecay, `E07.Review.waveNumber_norm, true),
+    (`JetDecay, `E07.Review.jet_decay, true),
+    (`JetDecay, `E07.Review.jet_envelope, true),
+    (`JetModes, `E07.Review.waveProduct, false),
+    (`JetModes, `E07.Review.modeJet, false),
+    (`JetModes, `E07.Review.mode_isJet, true),
+    (`JetModes, `E07.Review.jet_coefficient, true),
+    (`JetModes, `E07.Review.Slots, false),
+    (`JetModes, `E07.Review.Window, false),
+    (`JetModes, `E07.Review.window, false),
+    (`JetModes, `E07.Review.waveProduct_le, true),
+    (`JetModes, `E07.Review.window_growth, true),
+    (`WindowSeries, `E07.Review.window_absolute, true),
+    (`WindowSeries, `E07.Review.entry_summable, true),
+    (`WindowSeries, `E07.Review.window_series, true),
+    (`PeriodicAssignment, `E07.Review.testSpace, false),
+    (`PeriodicAssignment, `E07.Review.test, false),
+    (`PeriodicAssignment, `E07.Review.testMode, false),
+    (`PeriodicAssignment, `E07.Review.test_series, true),
+    (`PeriodicAssignment, `E07.Review.test_mode_bound, true),
+    (`PeriodicAssignment, `E07.Review.periodic_assignment, true),
+    (`PeriodicAssignment, `E07.Review.periodic_assignment_limit, true)]
+  let localNames := [`SummableTests, `AssignmentLimit, `DyadicWeights, `SharpTests, `MultiplierTests, `PeriodicModes, `TorusPartial, `JetDecay, `JetModes, `WindowSeries, `PeriodicAssignment]
   let mut thms := 0
   let mut defs := 0
   for (expected, n, kind) in wanted do
@@ -60,5 +98,17 @@ namespace Query
     if n == `E07.Review.multiplier_assignment then
       unless state.visited.contains `E07.Review.dyadic_cost do
         throwError "missing dependency E07.Review.dyadic_cost"
-  unless thms == 11 && defs == 3 do throwError "incomplete selection"
+    if n == `E07.Review.periodic_assignment then
+      unless state.visited.contains `E07.Review.coefficient_partial do
+        throwError "missing dependency E07.Review.coefficient_partial"
+    if n == `E07.Review.periodic_assignment then
+      unless state.visited.contains `UnitAddTorus.hasSum_mFourier_series_of_summable do
+        throwError "missing dependency UnitAddTorus.hasSum_mFourier_series_of_summable"
+    if n == `E07.Review.periodic_assignment then
+      unless state.visited.contains `E07.Review.window_series do
+        throwError "missing dependency E07.Review.window_series"
+    if n == `E07.Review.periodic_assignment_limit then
+      unless state.visited.contains `E07.Review.dyadic_cost do
+        throwError "missing dependency E07.Review.dyadic_cost"
+  unless thms == 35 && defs == 16 do throwError "incomplete selection"
 end Query
