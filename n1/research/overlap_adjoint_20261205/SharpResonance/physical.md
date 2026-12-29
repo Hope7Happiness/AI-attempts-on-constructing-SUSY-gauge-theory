@@ -105,6 +105,28 @@ common height can contract them. Impose the intersection
 with the prescribed skew ordering. Do not delete a low
 pair from an alternating word and bound its inverse alone.
 
+For the additional smooth high removals in
+[Edges (3)](../overlap_window_edges_dec28.md) with
+$|w_c|\le H\min(1,c/(ab))$, separate any part supported on
+$0<c<ab$ before using (2). Here use the prescribed bounded
+pair unchanged in the comparison. On this interval write
+$D=U|D|$ for the polar decomposition, with $U$ zero on the
+kernel. The mixed pair matrix on $E_c$ is
+$$
+          \frac{w_c}{c}\,E_c(U^\dagger-c)C^{-1}.
+$$
+The circle identity gives
+$\|E_c(U^\dagger-c)\|=\sqrt{1-c^2}$ on a nonempty height.
+Thus the absolute height sum between the two rows costs
+at most $H\|r_i\|\|r_j\|/(ab)$ by orthogonality.
+This uses the original bounded polar multiplier and no
+Pfaffian minor. Only this explicit pair is held fixed.
+Apply Comparison (9) to the full complementary source as
+above. In particular there is no expansion of an isolated
+massive resolvent in a disk larger than its nearest pole.
+The same split works with the actual positive lower bound
+for a finite list of different physical thresholds.
+
 ## 3. Contacts, physical operators and uniformity
 
 Use [Contacts (1)](../overlap_joint_schedule_contacts_dec26.md)

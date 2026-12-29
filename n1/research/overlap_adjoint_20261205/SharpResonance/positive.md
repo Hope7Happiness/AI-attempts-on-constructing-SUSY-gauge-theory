@@ -125,8 +125,9 @@ collection by label sets. The absolute coefficient norm is
 submultiplicative, and intersecting label sets give zero. Neither
 a choice of a second distinguished label nor a factorial is
 required. The single and multiple occurrence estimates apply
-also to the raw first step by Variation §2, using the actual two
-lists of Sites §2. Treat the raw occurrences separately before
+also to the raw first step by Variation §2, adding the third raw
+list on the left of the two existing lists as in Sites §2.
+Treat the raw occurrences separately before
 joining them. Their initial $U_i$ costs at most $C h_N^2\rho$
 and $U_i^{(2)}=0$ there. Equivalently the product of the raw
 factors is their exponential since each label squares to zero.
