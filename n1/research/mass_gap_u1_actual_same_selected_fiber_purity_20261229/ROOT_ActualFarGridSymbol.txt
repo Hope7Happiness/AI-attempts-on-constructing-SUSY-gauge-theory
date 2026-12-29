@@ -1,0 +1,3 @@
+'XuGap.actualFarSymbol_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualZeroMomentumSymbol_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFarComponent_detect' depends on axioms: [propext, Classical.choice, Quot.sound]
