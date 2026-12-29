@@ -4,6 +4,48 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## One tagged sector for the measured stress and the ordered products
+
+[TaggedGap](TaggedGap.lean) applies the [common tagged chart](../mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualTaggedCommonNormalizedChart.lean)
+at $\kappa=2$ to the ordered-product criterion. Its conclusion concerns the
+original spectral measure. [FaithfulGap](FaithfulGap.lean) gives the
+corresponding implication for a calibrated quotient at any nonzero real
+normalization.
+
+* [TestSplit](TestSplit.lean) constructs the unique linear parity
+  projections from separation by real tests and one even representative
+  for each class. It proves that the projections sum to the identity.
+  The representative need not be chosen linearly in advance.
+* [TaggedCalibration](TaggedCalibration.lean) uses these projections in
+  the common-class application. The measured stress blocks and the
+  finite-radius translation Ward law are inputs.
+  [CurrentCalibration](CurrentCalibration.lean) uses the parity recovered
+  from the same labels and the equivalence in
+  [CurrentProfile](CurrentProfile.lean) to obtain the weak word limit.
+* [FaithfulSamples](FaithfulSamples.lean) identifies the entire point
+  form of each original label, including its zero parity component.
+  [LabelSums](LabelSums.lean) extends this identity to the finite sums
+  defining the axial current and the primitive.
+  [LabelTransforms](LabelTransforms.lean) and
+  [LabelOrbits](LabelOrbits.lean) reduce the transformation tests to
+  the original matrix elements. [MeasuredOrbit](MeasuredOrbit.lean)
+  assembles the resulting data.
+* [FaithfulAnchors](FaithfulAnchors.lean) uses two even labels in that
+  quotient for the scalar and the mass-normalized unit. The nonvanishing
+  condition can be supplied through a nonzero fixed chiral coefficient
+  or through the moving fit and its accompanying nonvanishing test.
+
+The implication still requires a physical sector, the tagged class and
+charge readings, the common stress and its Ward law, physical spin
+covariance, separated tests, annular and angular data, the chiral
+input, and the moment and ordered-product estimates. In particular,
+the projection construction uses an actual even representative.
+Separation alone only gives uniqueness.
+
+Dot and Gemini suggested checking the projection and the normalization
+against the newly available A2 inputs. The proofs here use Lean and the
+source versions listed in [Replay](REPLAY.md).
+
 ## From ordered products to the vacuum comparison
 
 [ProductGap](ProductGap.lean) derives the vacuum comparison and
