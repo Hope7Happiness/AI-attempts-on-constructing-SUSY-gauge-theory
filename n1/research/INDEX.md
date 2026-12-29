@@ -68,6 +68,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_actual_joint_borel_and_history_telescope_20261229`](mass_gap_d01_actual_joint_borel_and_history_telescope_20261229) | 7 | Actual joint Borel spectral masks and original high-window telescoping |  |
 | [`n1/research/mass_gap_d01_actual_low_height_variation_20261228`](mass_gap_d01_actual_low_height_variation_20261228) | 20 | D01.2 actual native low-height physical spectral variation |  |
 | [`n1/research/mass_gap_d01_actual_low_limit_and_distinct_height_bins_20261229`](mass_gap_d01_actual_low_limit_and_distinct_height_bins_20261229) | 7 | Actual original low-limit identity and distinct spectral-height bin sums |  |
+| [`n1/research/mass_gap_d01_actual_opposite_cofactor_and_microscopic_predictor_dec29`](mass_gap_d01_actual_opposite_cofactor_and_microscopic_predictor_dec29) | 19 | Original opposite low cofactor and microscopic predictor source |  |
 | [`n1/research/mass_gap_d01_actual_physical_window_history_20261228`](mass_gap_d01_actual_physical_window_history_20261228) | 12 | Actual finite physical cutoff, source history, and height read |  |
 | [`n1/research/mass_gap_d01_actual_positive_masks_and_source_column_dec29`](mass_gap_d01_actual_positive_masks_and_source_column_dec29) | 9 | Actual positive spectral masks and complete-coordinate source discrepancy |  |
 | [`n1/research/mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229`](mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229) | 11 | Actual rational spectral masks and all-rank native edge identities |  |
@@ -80,7 +81,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29`](mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29) | 3 | Finite integrability obstruction for isolated low-pair products |  |
 | [`n1/research/mass_gap_d01_local_integer_charge_bare_startup_dec29`](mass_gap_d01_local_integer_charge_bare_startup_dec29) | 4 | Actual integer-charge projection and strong bare failed-action mark |  |
 | [`n1/research/mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29`](mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29) | 4 | Conditional original mixed distinct-probe recursion |  |
-| [`n1/research/mass_gap_d01_native_directional_loss_20261229`](mass_gap_d01_native_directional_loss_20261229) | 23 | Low modes missed by two stable observations |  |
+| [`n1/research/mass_gap_d01_native_directional_loss_20261229`](mass_gap_d01_native_directional_loss_20261229) | 24 | Low modes missed by two stable observations |  |
 | [`n1/research/mass_gap_d01_opposite_source_supermultiplicativity_20261229`](mass_gap_d01_opposite_source_supermultiplicativity_20261229) | 3 | Original opposite-line positive source supermultiplicativity |  |
 | [`n1/research/mass_gap_d01_ordered_downward_repeated_line_20261229`](mass_gap_d01_ordered_downward_repeated_line_20261229) | 5 | Original full-ket downward spectral and repeated quaternion-line residual |  |
 | [`n1/research/mass_gap_d01_original_annealed_observer_gram_dec29`](mass_gap_d01_original_annealed_observer_gram_dec29) | 6 | Original history annealed observer Gram |  |
@@ -126,6 +127,10 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_C3_same_chart_strict_even_vacuum_review_20261229`](mass_gap_h1_C3_same_chart_strict_even_vacuum_review_20261229) | 5 | Independent frozen H1.C3 actual same-chart even calibration and strict vacuum review |  |
 | [`n1/research/mass_gap_h1_D1_actual_global_temporal_window_20261229`](mass_gap_h1_D1_actual_global_temporal_window_20261229) | 15 | Actual global physical temporal window and column source |  |
 | [`n1/research/mass_gap_h1_D4_D5_native_connector_review_20261229`](mass_gap_h1_D4_D5_native_connector_review_20261229) | 6 | Independent frozen H1.D4 and H1.D5 conditional connector receipts |  |
+| [`n1/research/mass_gap_h1_E1_original_tensor_root_20261229`](mass_gap_h1_E1_original_tensor_root_20261229) | 13 | H1 E1 original physical relative stress tensor and strict vacuum |  |
+| [`n1/research/mass_gap_h1_E2_original_full_dimensional_charge_20261229`](mass_gap_h1_E2_original_full_dimensional_charge_20261229) | 7 | H1 E2 original full-dimensional stress and physical charge |  |
+| [`n1/research/mass_gap_h1_E3_E4_original_odd_decay_bypass_20261229`](mass_gap_h1_E3_E4_original_odd_decay_bypass_20261229) | 12 | H1 direct original odd-curl to even-tensor terminal route |  |
+| [`n1/research/mass_gap_h1_E3_original_sector_terminal_20261229`](mass_gap_h1_E3_original_sector_terminal_20261229) | 6 | H1 E3 original common sector terminal spectral composition |  |
 | [`n1/research/mass_gap_h1_actual_d4_read_20261228`](mass_gap_h1_actual_d4_read_20261228) | 11 | Xu-gap actual original source graph and D4 point-read implication |  |
 | [`n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229`](mass_gap_h1_actual_literal_old_B7_same_source_20261229) | 149 | Actual original old B7 same-source literal lines, Cartan and free spectator chain |  |
 | [`n1/research/mass_gap_h1_actual_local_pair_graph_spin_20261228`](mass_gap_h1_actual_local_pair_graph_spin_20261228) | 12 | Actual original local pair, spectral graph and real spin charge |  |
@@ -261,6 +266,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u02_sector_source_contact_20261228`](mass_gap_u02_sector_source_contact_20261228) | 18 | Original finite sector, flags, all-rank source law and contact |  |
 | [`n1/research/mass_gap_u02_weighted_occupation_polynomial_20261228`](mass_gap_u02_weighted_occupation_polynomial_20261228) | 14 | Actual U02 weighted occupation polynomial |  |
 | [`n1/research/mass_gap_u08_spectral_20261228`](mass_gap_u08_spectral_20261228) | 112 | Joint spectral windows in the original finite overlap measure |  |
+| [`n1/research/mass_gap_u13_original_reflected_heat_mixed_scale_20261229`](mass_gap_u13_original_reflected_heat_mixed_scale_20261229) | 16 | U13 original reflected core moment, heat cut and mixed-scale source estimates |  |
 | [`n1/research/mass_gap_u1_actual_canonical_point_shape_sigma_20261229`](mass_gap_u1_actual_canonical_point_shape_sigma_20261229) | 22 | Actual canonical point, shape, Lorentz and sigma catalogue replay |  |
 | [`n1/research/mass_gap_u1_actual_compact_radial_finitepart_sector_20261229`](mass_gap_u1_actual_compact_radial_finitepart_sector_20261229) | 11 | Actual angular, radial, finite-part and common sector-square formal bridges |  |
 | [`n1/research/mass_gap_u1_actual_exterior_radial_chart_20261229`](mass_gap_u1_actual_exterior_radial_chart_20261229) | 6 | Actual U1 exterior and radial source registration |  |

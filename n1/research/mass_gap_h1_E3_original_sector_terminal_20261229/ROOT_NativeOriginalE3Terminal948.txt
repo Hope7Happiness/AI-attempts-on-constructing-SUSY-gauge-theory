@@ -1,0 +1,3 @@
+'XuGap.nativeE3SmallTensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeE3CommonSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeE3Terminal' depends on axioms: [propext, Classical.choice, Quot.sound]

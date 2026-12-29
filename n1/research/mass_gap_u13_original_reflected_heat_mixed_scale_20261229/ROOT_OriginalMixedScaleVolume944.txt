@@ -1,0 +1,8 @@
+'XuGap.originalMixedCoarseVolume944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalMixedCoverReserve944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalMixedWeightAbsorb944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalMixedCoarseSeries944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalMixedCoarseStep944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalMixedCoarseHistory944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalMixedFineScalar944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalMixedFineVolume944' depends on axioms: [propext, Classical.choice, Quot.sound]
