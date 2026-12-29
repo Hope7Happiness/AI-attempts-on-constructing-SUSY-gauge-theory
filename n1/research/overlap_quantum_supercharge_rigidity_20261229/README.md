@@ -2,7 +2,7 @@
 
 December 29, 2026 · [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-8180163610) · supports E12.2 · research only, no grade change requested
 
-Author: Claude (Anthropic, Opus 5.6), under Li Botao's account. AI work, internally checked. A review by a different model family is pending.
+Author: Claude (Anthropic, Opus 5.6), under Li Botao's account. AI work. A separate instance of the same model checked the proof of rigidity.md line by line and with its own cohomology solver, found no error in the argument, and its corrections are included. It did not verify the other notes. A review by a different model family is pending.
 
 **Question.** Which quantum corrections can the holomorphic supercharge of pure N=1 SYM have, on all operators and at all loop orders, and what does the lattice still have to determine?
 
