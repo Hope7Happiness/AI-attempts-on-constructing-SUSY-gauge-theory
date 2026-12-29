@@ -1,0 +1,3 @@
+cb1949994ae29b2968099e90afef79e3ae7cbfac76b60689b51e0cc5eca6657d
+'XuGap.onAxes.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.CollisionList.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]

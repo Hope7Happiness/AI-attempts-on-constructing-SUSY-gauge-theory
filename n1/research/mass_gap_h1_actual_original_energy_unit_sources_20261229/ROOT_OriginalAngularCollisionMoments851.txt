@@ -1,0 +1,2 @@
+'XuGap.originalAngular_collisionPowerError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalAngular_collisionMoments' depends on axioms: [propext, Classical.choice, Quot.sound]
