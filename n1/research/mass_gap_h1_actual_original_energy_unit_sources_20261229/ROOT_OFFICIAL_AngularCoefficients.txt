@@ -1,0 +1,4 @@
+0221f56359957d130913cdb59f08333b5c6f9ea1f7f344e610cae6a2d070f5af
+'XuGap.assembleAngles_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.angleSection_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.angleSection_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
