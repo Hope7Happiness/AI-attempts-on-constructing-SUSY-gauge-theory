@@ -36,6 +36,7 @@ A reader of `Final` needs `IsLatticeLimit` and `Good` (that is `Wightman`, `NoNu
 | `Final` (**proposed target**) | some sequence of lattices has the limit, almost every vacuum has a gap | a gap uniform in the vacuum, a unique limit, every coupling, "interacting" |
 | `FinalMassless` | the same with gluino mass exactly 0 on each lattice | |
 | `FinalAE` | the same for almost every coupling in an interval, along subsequences that may depend on the coupling | a gap uniform in the coupling |
+| `FinalNonfree` (optional) | `Final`, and almost every vacuum is in none of three classes of free theories (§6) | that no set of free fields generates the theory |
 | `Existence` | the limit exists and almost every vacuum satisfies `SYM` | that `SYM` holds in the mixture, or for a chosen vacuum |
 
 `FinalMassless → Final` and `FinalAE → Final` are proved. A form with a single `T` and no probability
@@ -158,15 +159,36 @@ onto them exists. This step is ours.
 1. Is a vanishing residual gluino mass acceptable in the target, or must it be exactly zero? All notes on `ξ ≠ 0` have mass zero.
    Our nodes keep the reference torus P exactly massless and let only the large box have the residual mass. Then the comparison of
    mass `m` with mass 0 at a fixed period is needed (#1628). It is conditional there.
-2. `COMPLETION.md` asks for an "interacting" theory. `Final` does not say this. The lattice tie fixes which theory it is, but
-   a separate clause needs a definition, for example that no set of generalized free fields generates `T`. We found no
-   note that proves one. U05 speaks of "nonfree local observables". Which statement is meant?
+2. `COMPLETION.md` asks for an "interacting" theory. `Final` does not say this; the lattice tie fixes which theory it is.
+   `FinalNonfree` adds that almost every vacuum is in none of three classes of free theories (§6). Is this the statement you want?
 3. The gap may depend on the vacuum. One vacuum with one gap is enough for `COMPLETION.md`. Is it enough for you?
 4. Only local fields are tied to the lattice, not Wilson loops. Is that the intended state space?
 5. The spatial boundary condition is antiperiodic for the gluino on all axes. It breaks supersymmetry in each finite box.
    Is this the accepted regulator for the final theorem?
 
-## 6. Reviews
+## 6. The optional clause "not a generalized free theory"
+
+`FinalNonfree` (`LatticeGap/Nonfree.lean`) is `Final` with `Nonfree (v.T l)` for almost every vacuum, so for the pure sectors and not only for
+their mixture. It implies `Final`. The clause speaks about the six gluino bilinears (`T.dim 6`) and excludes:
+
+| Class | Theories in which |
+|---|---|
+| `GaussFour` | the bilinears have zero connected four-point functions; for example they are themselves Gaussian fields |
+| `MajoranaPair` | the two-point functions of the bilinears are those of **one** Gaussian Majorana field in the adjoint representation, with any mass spectrum and any mixing. Only this class is excluded by #1525 |
+| `Canonical` | the two-point functions behave at short distance as `t^a (log t)^i`, `i ≥ 0`. By a paper argument this holds for Wick polynomials, with derivatives, in finitely many free fields |
+
+- One class is not enough. The bilinears of a free gluino have a nonzero connected four-point function, and the determinant of #1525 says nothing
+  about free fields of another kind.
+- The clause should hold for the lattice limit because the mass bilinears behave as `1/(r⁶ log²(1/r))` and the axial current as `1/r⁶`. `LogRunning` states this,
+  and Lean proves that it excludes the last two classes (by the value `-135/8`, times `(1/64)³` because one distance is `2r`).
+- **Not excluded:** bilinears of two or more generalized free species with a continuous mass spectrum; composites with derivatives of such fields; Wick
+  polynomials of degree three or more in such fields; bilinears of a bosonic multiplet; an adjoint gluino whose covariance is not `δ^{ab} S`; theories whose
+  other fields are free. So the clause does not mean "interacting", and it does not say that no set of free fields generates the theory. We found no proof of that.
+- The last condition of #1525, `det B = λ³`, is needed: `wickDefect_reflection` is a counterexample without it. For `B = ∧²S` it holds (`wedge_det`).
+
+Node: `Programme.NonfreeSectors`, in two halves (`NODES.md` §2).
+
+## 7. Reviews
 
 | Review | By | Result | What was done |
 |---|---|---|---|
@@ -175,12 +197,13 @@ onto them exists. This step is ours.
 | nodes, without `Xi/` | Claude agent, not the author | accept with changes: no false closed statement, no contradiction | premise `EnergyZero` in three more nodes; bounds only for large cutoffs |
 | repaired statement and `Xi/` | Gemini 4 Carbon High | statement sound; **reject** of `Xi/`: a divergent contact term made `PairSaturation` false | mean value subtracted (`plus_contact` in Lean), P exactly massless, periodic spin on the cover of P, clause `bounded` |
 | first pushed version | upstream (GPT), on the PR | five points | answered one by one in the PR text |
+| `Nonfree`, `Wedge`, §6 | Gemini 4 Carbon High | accept with changes: `GaussFour` has no signs for odd fields (harmless in `FinalNonfree`), two gaps in the source of `RunningSectors` | scope of the clause stated in `Nonfree.lean`, gaps in `NODES.md` §2, longer list in §6 |
 
 The same Gemini review found these correct: the regulator and the Berezin order (`expect_rows` proved again by another route), the slope `3/π²`, the
 powers of `a`, the map between lattice axes and coordinates, the order of Euclidean time, `freeNull` and the radial gauge, and the
 values Lean gives to undefined expressions.
 
-## 7. Sources
+## 8. Sources
 
 OA notes at `54a0154a7`, with blobs. `@` stands for `overlap_`.
 

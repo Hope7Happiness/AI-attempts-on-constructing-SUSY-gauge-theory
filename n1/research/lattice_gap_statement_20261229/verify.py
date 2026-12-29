@@ -23,6 +23,7 @@ U01 = HERE.parent / "mass_gap_u01_finite_input_20261228"
 THEOREMS = """final_of_existence FinalMassless.final FinalAE.final Final.vacuum existence_of_nodes final_of_nodes valueSquared Xi.xi_of_nodes Xi.final_of_split_nodes
 expect_rows Trajectory.sites_unbounded Trajectory.not_repeated trajectory_massless renormalization_nonempty labelDim_finite
 Magnetic.plus_contact pointwise_of_sets sectorExpansion_of_rem
+wickDefect_wedge wickDefect_values not_nonfree_of_numbers LogRunning.not_majoranaPair LogRunning.not_canonical FinalNonfree.final finalNonfree_of_nodes
 bilinear null_strict mean_corr_unique corr_unique excited_of_good not_zero not_limit_zero not_ren_zero""".split()
 MAP = """vacuumNonzero compactness_countable center_inputs base commutant_commutative dim_mono dim_finite dim_top
 LatticeGap.U05.vacuumEnergyZero LatticeGap.U11.charges LatticeGap.U13.stressCharge LatticeGap.U13curl.curlExact
@@ -30,8 +31,9 @@ LatticeGap.U16.periodic_extraction LatticeGap.U17.auxiliaryTransfer""".split()
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 
-def main():
-    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+def main(doc=__doc__, more=None):
+    """`more`: (files, theorem names) of a package that builds on this one."""
+    a = argparse.ArgumentParser(description=doc, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("--objects", type=Path, required=True)
     a.add_argument("--jobs", type=int, default=4)
     a.add_argument("--lean", default="lean")
@@ -47,6 +49,9 @@ def main():
         files |= {("CommonRing." if "/CommonRing/" in x else "XuGap.") + Path(x).stem: HERE.parent / x for x in (HERE / "Map/modules.txt").read_text().split()}
         files |= {"Map." + p.stem: p for p in (HERE / "Map").glob("*.lean")}
         names += [t if t.startswith("LatticeGap.") else f"LatticeMap.{t}" for t in MAP]
+    if more:
+        files |= more[0]
+        names += more[1]
     deps = {m: [x for x in re.findall(r"^import (\S+)", p.read_text(), re.M) if x in files] for m, p in files.items()}
     for m, p in files.items():
         got.ensure(m.startswith(("XuGap.", "CommonRing.")) or not re.search(r"\b(sorry|admit|axiom|native_decide|unsafe)\b",

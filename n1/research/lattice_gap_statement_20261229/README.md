@@ -14,6 +14,7 @@ The statement stays a proposal until it has a distinct review and Li Botao has c
 | `LatticeGap/Limit.lean`, `Fields.lean` | what "the limit of the lattice theory" means; the lattice fields |
 | `LatticeGap/Nodes.lean`, `Sectors.lean` | one proposition for each open node |
 | `LatticeGap/Root.lean` | `final_of_nodes`: the nodes together give `Final` |
+| `LatticeGap/Nonfree.lean`, `Wedge.lean` | optional: `FinalNonfree`, `Final` with a clause "not a generalized free theory", and its node |
 | `LatticeGap/ValueSquared.lean` | proof of the one node that closed: `v² = ξ` in one vacuum |
 | `LatticeGap/Xi/` | the node `ξ ≠ 0` (U14 to U17) split into parts, and `final_of_split_nodes` |
 | `Map/` | upstream's theorems applied to our nodes |
