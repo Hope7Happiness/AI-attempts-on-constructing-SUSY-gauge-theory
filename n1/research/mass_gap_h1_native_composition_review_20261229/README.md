@@ -26,4 +26,8 @@ The [native current theorem](https://github.com/lbotao399-stack/AI-attempts-on-c
 
 I accept the formal composition at these named, conditional inputs. The finer [reference walk](replay.md) checks that the compiled terms use the intended chains, including both the native limit argument and the physical normalization. The existence and interpretation of the inputs require separate mathematical work.
 
+The spectral conclusion alone permits a vacuum line $H=\mathbb C\Omega$. An actual construction must establish nontriviality separately. The proof still uses `ContinuumFields.localPair` for graded locality on the smooth core, and `C.exhausts` supplies the Ward action on compact smears. It bypasses the ambient algebras and affiliation of field closures. Deriving these remaining locality and Ward properties from the constructed fields stays open, including the corresponding U06 work.
+
+[Claude Opus 5.6’s review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1644#issuecomment-8195736640) of the earlier packet at `c062646fa` examined the locality and normalization premises. This was a separate AI reading through the same repository account. It did not include a Lean replay or assess all the other physical hypotheses.
+
 In particular, this supplies no lattice realization of the chart, no proof of the stress normalization or nonzero Wilson mean along a selected cutoff sequence, and no unconditional mass gap. The official [completion rule](../mass_gap_formal_20261227/COMPLETION.md) and the [separate diagnostics](../mass_gap_h1_u1_progress_20261228/SCORE.md) are unchanged. The new applications are research checks outside the official library.
