@@ -1,0 +1,15 @@
+# True local block flag signature without threshold poles: deterministic interval average and regularized row resolvent
+
+29 December companion to actual finite-row inertia note, same physical H_U and literal B_U (Bhat contraction). Write G_U=H_U+b^-2 B_U†B_U. Choose fixed margin 0<c1<c2<c3, scaled λ in I=[c1/b²,c2/b²]. Let r=rank 1_[0,c3/b²](H_U), actual history variable. Since G_U≥H_U, its analogous count≤r by minmax (incl zeros). Choose 0<η<min(1,c3−c2). Remove from I the distance <η/b² neighborhoods of H_U and G_U eigenvalues. All centers relevant ≤c3/b², hence Lebesgue removed length≤4rη/b², fraction ≤4rη/(c2−c1). On actual r≤R (deterministic chosen cap) and η≤(c2−c1)/(8R+8), at least half the interval is admissible. This is deterministic extra test integration over threshold, not new physical law and no assumed zero set measure. If actual r huge, either separate paid tail or η becomes very small; original CLR count alone need not yield polynomial R.
+
+For admissible λ, set A=H_U−λI, C=B_U/b and F=I+C A^-1 C† as prior. Both inverses A^-1 and (A+C†C)^-1 exist with norms ≤b²/η. Exact Woodbury inverse
+ F^-1=I−C(A+C†C)^-1 C†
+follows multiplying and inverse difference A^-1−(A+C†C)^-1=A^-1 C†C(A+C†C)^-1. Since ||C||≤1/b, ||F||,||F^-1||≤1+1/η; thus all actually signed eigenvalues of finite m×m F satisfy absolute ≥η/(1+η). This is the key row signature stability, including original actual kernel.
+
+Regularize signed row resolvent by F_e=I+b^-2 B_U A(A²+e² I)^-1 B_U†, e>0. It replaces simple pole by real part of regularized resolvent; spectral error |1/x−x/(x²+e²)|≤e²/|x|³ and actual threshold distance yield
+ ||F_e−F||≤(e b²)²/η³.
+Choose e b²≤η²/4 for 0<η≤1. Then error≤η/16<η/[2(1+η)], so exact signature inertia(F_e)=inertia(F) by minmax (zero impossible). No divided massless vacuum, no inverse on H_U kernel at λ=0. Thus on admissible λ original flag count below λ is exact n_-(H_U−λ)−n_-(F_e). Quantitative stable rational matrix test with physical regularization e∼η²/b², no unresolved threshold singularity.
+
+If actual physical block violates desired margin G_U≥c1/b² (strict min below c1), then for every λ∈I, G_U has a negative shifted eigenvalue. On r≤R, ≥1/2 of interval yields exact regularized count deficit, so pointwise
+ 1_{min G_U<c1/b², r≤R} ≤ (2/|I|) ∫_I 1_{admissible λ, n_-(H_U−λ)>n_-(F_e)} dλ.
+Conversely if min G_U≥c2/b² no such deficit anywhere in interval away from endpoint. Multiply by any original nonnegative history weight, including Λ(1+||τ||)R_source³ per history, and integrate by Tonelli; test λ not physical randomness. To use this one still needs actual low count cap/tail r≤R and original same-history control of finite regularized row resolvent via true local H_U (not global smooth high hierarchy). This converts exact local observer flag into robust finite signature tests with bounded matrices and no issue of singular threshold values, not a proof physical probability or calculated score.
