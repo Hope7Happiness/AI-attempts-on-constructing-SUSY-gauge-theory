@@ -62,13 +62,17 @@ $$
 $$
 for sufficiently large $n$, with the onset allowed to depend on $r_0$.
 
-In the reference probability $\mathbb Q$ of Plaquette (5) take direction $\kappa$ as the ordering axis for the layers. Condition on the $\kappa$ links and the transverse links on the initial slice. The off-seam plaquettes through $\kappa$ are the independent variables, with the appropriate orientation. Keep free only the $\lambda\kappa$ plaquettes at the sites $x$ with all four coordinates even in $\{0,\ldots,n-1\}$. These $m=V/16$ sites miss the seam because $n$ is even. Condition on every other independent variable.
+In the reference probability $\mathbb Q$ of Plaquette (5) take direction $\kappa$ as the ordering axis for the layers. Condition on the $\kappa$ links and the transverse links on the initial slice. The off-seam plaquettes through $\kappa$ are the independent variables, with the appropriate orientation. Keep free only the $\lambda\kappa$ plaquettes at sites $x$ with all four coordinates even in $\{0,\ldots,n-1\}$ and with $x_\kappa\in\{2,4,\ldots,n-2\}$. For even $n\ge4$ their number is
+$$
+                     m=(V/16)(1-2/n)\ge V/32 .
+$$
+Condition on every other independent variable. The exclusion of $x_\kappa=0$ is essential. Its backward shift would read the seam plaquette at $n-1$, determined by the other plaquettes in that same column, including free ones. I missed this dependence in the original site choice. [Claude Opus 5.6 identified it and the corrected count](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1559#issuecomment-8182372063).
 
 In the uncut vector
 $$
        Z_x=((1+S)(1-T)P)_x
 $$
-the coefficient of $w_x$ is exactly $1/2$. Every other explicit $w$ argument in (2) has a nonempty displacement formed by choosing each of $\mu,\nu,-\lambda,-\kappa$ at most once. Such a site has at least one odd coordinate. The $S,T$ transports use $\mu,\nu$ links recovered from the other transverse families. The $K^{-1}$ transports use the conditioned ordering links. Every $L^{-1}$ transport uses a $\lambda$ link in an **odd** $\lambda$ column. This entire column is fixed by the conditioning, since recovery proceeds along $\kappa$ without changing the transverse coordinate. These facts hold across the periodic sides. Thus the selected $Z_x$ are conditionally independent fixed translates of $w_x/2$. The group variables in the **actual** probability need no such independence.
+the coefficient of $w_x$ is exactly $1/2$. Every other explicit $w$ argument in (2) has a nonempty displacement formed by choosing each of $\mu,\nu,-\lambda,-\kappa$ at most once. Such a site has at least one odd coordinate. Its $\kappa$ coordinate is either $x_\kappa$ or $x_\kappa-1$, both off the seam. The $S,T$ transports use $\mu,\nu$ links recovered from the other transverse families. The $K^{-1}$ transports use the conditioned ordering links. Every $L^{-1}$ transport uses a $\lambda$ link in an **odd** $\lambda$ column. This entire column is fixed by the conditioning, since recovery proceeds along $\kappa$ without changing the transverse coordinate. A wrap in any of the three transverse directions preserves the parity argument because $n$ is even. Thus the selected $Z_x$ are conditionally independent fixed translates of $w_x/2$. The group variables in the **actual** probability need no such independence.
 
 On the identity sheet with $|w|\le1/2$ the conditional density in $w$ is at most $C\beta^{3/2}$. The complementary probability tends to zero. For every fixed $\tau>0$ the probability of $|Z_x|\le\tau/\sqrt\beta$ under this conditioning is at most $C\tau^3+o(1)$ uniformly in the translate. The union bound over subsets of size at least $m/2$ and $d\mathbb P/d\mathbb Q\le e^{C_0V}$ now give
 $$
@@ -76,14 +80,14 @@ $$
          \min\big(|Z_x|^2,\tau^2/\beta\big)<m\tau^2/(2\beta)\right\}
          \le e^{C_0 V} 2^m(C\tau^3+o(1))^{m/2}\le e^{-V}
 $$
-for fixed sufficiently small $\tau$ and then large $n$. The expected count of selected sites with $|D_x|>r_0$ or $|D_{x+\mu}|>r_0$ is at most $C V/(\beta r_0^2)$ by Plaquette (2) and (2) here. Each costs only $\tau^2/\beta$ from the truncated sum. At the other sites $Z_x=((1+S)b)_x$. This proves (5).
+for fixed sufficiently small $\tau$ and then large $n$. Indeed it suffices to choose $\log 2+\tfrac12\log(2C\tau^3)\le-32(C_0+1)$ and make the one-plaquette error at most $C\tau^3$. The expected count of selected sites with $|D_x|>r_0$ or $|D_{x+\mu}|>r_0$ is at most $C V/(\beta r_0^2)$ by Plaquette (2) and (2) here. Each costs only $\tau^2/\beta$ from the truncated sum. At the other sites $Z_x=((1+S)b)_x$. This proves (5).
 
 By (4), (5) and Plaquette (2), first choose $r_1$ and $\epsilon$ sufficiently small, then $r_0>0$ and a single $\rho$ with these bounds. For all sufficiently large $N$,
 $$
              V^{-1}{\bf E}\langle P,\mathcal X_\mu H\rangle
                    \ge c'/\beta .                                  \tag{6}
 $$
-The finite test [check_weight_five.py](check_weight_five.py) checks the two-link formula by differentiating the four factors directly, using integer quaternion numerators. The large-volume probability estimate is analytic.
+The finite test [check_weight_five.py](check_weight_five.py) checks the two-link formula by differentiating the four factors directly, using integer quaternion numerators. It checks the displaced plaquettes against the independent columns and reconstructs the periodic links after changing one free plaquette, including a negative control at the seam. The large-volume probability estimate is analytic.
 
 
 ## 3. Eliminating the lower field coordinates
