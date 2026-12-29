@@ -103,7 +103,7 @@ Decisions:
 
 ## 2a. Arguments for mismatches 9 and 13
 
-From a review on [#1529](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1529) (another Claude
+The reviewer has read the change in the second argument and agrees with it. From a review on [#1529](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1529) (another Claude
 session). Step 3 of the second argument is changed here. Paper arguments, not in Lean. They concern the construction, not the proof of
 `GapOfTheory`.
 
@@ -169,7 +169,7 @@ in our proof of `AxialReal`, which follows with the other proofs. The first was 
   draft had `euc = x₄ + i x·σ`, which is wrong with this `rot`; that error was found by hand, not by the build.
 - The known contradiction (unique vacuum, ⟨φ⟩ = 0, ξ ≠ 0) is avoided.
 
-**A likely model: free massive fields.** On paper, not in Lean, and not yet checked by a second reader. Take free fields of one mass
+**A likely model: free massive fields.** On paper, not in Lean. Take free fields of one mass
 `m > 0`: two chiral multiplets `Φ₁`, `Φ₂` with a Dirac mass and one massive vector multiplet with real lowest field `C`. The labels are
 the normal ordered polynomials in the fields and their derivatives modulo the field equations, together with a constant label `e`.
 
@@ -180,8 +180,28 @@ the normal ordered polynomials in the fields and their derivatives modulo the fi
 - The multiplet equations, `curl_exact` and the constant of `stress_charge` were checked by a script in exact arithmetic.
 - The remaining clauses are standard for free massive fields and were not worked out in detail.
 
+A second AI session, of the same model family, checked `rotation_trivial`, `expansion`, `ring` and `curl_exact` for this model on
+[#1529](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1529) and agrees. Its proof is shorter: the
+normal ordered polynomials without constant term are free over the exterior algebra of `δ̄₋, δ̄₊`, strictly for the degree. For `ring`,
+`K` must be chosen last.
+
 If this is right, `SYM` is not contradictory. It also means that `SYM` does not single out Yang-Mills theory: `∃ T, SYM T` alone would say
 nothing about it. `Existence` must tie `T` to the lattice limit. The model has a gap, as `GapOfTheory` says it must.
+
+**A clause for `Existence`: no label is a number.** The model above needs the constant label `e`. The construction has no such label, and no
+clause of `SYM` says so. The same reader proposed:
+
+~~~lean
+no_number : ∀ V (c : ℂ), (∀ (h : Test) v, T.field V h v = (c * ∫ x, h x) • v) → V = 0
+~~~
+
+- Source: `𝒬` is the quotient by the labels that act as numbers (Schedule field equations, Theorem 1). For one sector, take the argument
+  of (14) in Schedule sectors §6 for one field: the vacuum component of `X_{q,a}(V)` tends to zero in mean square, because a free field
+  has mean zero. So the form with that component removed still tends to `Γ`, and its kernel is no larger than `𝒩`. We checked this step
+  against the note. It is not written there.
+- Effect: `φ` cannot be a `Q̄₋`-exact field plus a number, so this model is excluded. Other free models may remain.
+- The proof of `GapOfTheory` does not need the clause and allows labels that are numbers. So `SYM` stays as it is, and the clause belongs in
+  the statement of `Existence`, next to the tie to the lattice limit.
 
 No check covers all clauses at once. The weakest points are `condensate`, then `expansion` together with `ring` in one
 sector.
