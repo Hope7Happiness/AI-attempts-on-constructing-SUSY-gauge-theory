@@ -23351,3 +23351,43 @@ No absolute physical bottom claim or grade change.
 Independent review pending.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 · one marked fermion ray in the full coefficient
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[main input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6abc79158a784995d0b6afee2e4951145145b5cd),
+[proof guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46622d59faa4cd044486d96bc945b4dd98f239e8/n1/research/overlap_e12_individual_fermion_rays_20261229/README.md).
+Task `overlap-adjoint-20261205`, E12.2.
+Scientific proof commit **46622d59faa4cd044486d96bc945b4dd98f239e8**.
+Use the same fitted massless adjoint half-overlap, signed
+vacuum division, analytic assumptions and ordered limits.
+
+[Action (1)–(2)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46622d59faa4cd044486d96bc945b4dd98f239e8/n1/research/overlap_e12_individual_fermion_rays_20261229/action.md) restores the fixed-anchor
+ordinary and corrected equation rays in both individual
+comparisons of Local tangents. They add only passive mixed
+pairs at equal anchors. Full coefficient errors retain the
+inverse sixtieth power of the running parameter. Each
+retained transporter tangent has the separate inverse
+two-fifths bound, including a mark on a coincident pair.
+The positive derivative uses the same equation mixing.
+
+[Cuts](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46622d59faa4cd044486d96bc945b4dd98f239e8/n1/research/overlap_e12_individual_fermion_rays_20261229/cuts.md) projects on both sides of a single
+traversal and proves a sharp exposed-layer count.
+[Witness](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46622d59faa4cd044486d96bc945b4dd98f239e8/n1/research/overlap_e12_individual_fermion_rays_20261229/witness.md) pays reciprocal pairs, including
+a variable cut, and counts the last free ray before the
+nonray sites. [Prefix](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46622d59faa4cd044486d96bc945b4dd98f239e8/n1/research/overlap_e12_individual_fermion_rays_20261229/prefix.md) cancels the shared
+suffix on the marked pair. Only a short physical prefix
+needs a moving grid estimate.
+
+33 input pins and 90 local proof links checked. Nine
+Lean 4.19.0 modules at trust zero with 43 reports repeated
+from one import. Exact checks include 11,522 layer systems,
+44,800 signed runs and 432 marked products, of which 232
+use the inverse rule. The continuum estimates are written
+proofs. The joint Borel test is held fixed. The common
+action on conditional measurements and changes of physical
+representatives remain open. Independent review pending.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
