@@ -275,6 +275,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u02_partial_occupied_Ward_20261228`](mass_gap_u02_partial_occupied_Ward_20261228) | 33 | Actual partial occupied-Ward and exterior Gaussian normalization |  |
 | [`n1/research/mass_gap_u02_sector_source_contact_20261228`](mass_gap_u02_sector_source_contact_20261228) | 18 | Original finite sector, flags, all-rank source law and contact |  |
 | [`n1/research/mass_gap_u02_weighted_occupation_polynomial_20261228`](mass_gap_u02_weighted_occupation_polynomial_20261228) | 14 | Actual U02 weighted occupation polynomial |  |
+| [`n1/research/mass_gap_u03_actual_ap_full_physical_geometry_dec29`](mass_gap_u03_actual_ap_full_physical_geometry_dec29) | 50 | Actual anti-periodic physical source geometry, projection and product |  |
 | [`n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29`](mass_gap_u03_actual_complete_intrinsic_native_history_dec29) | 91 | Actual complete intrinsic marked path and canonical native history |  |
 | [`n1/research/mass_gap_u03_actual_curved_stationary_countable_roster_20261229`](mass_gap_u03_actual_curved_stationary_countable_roster_20261229) | 76 | Actual curved primitive and countable stationary graph roster |  |
 | [`n1/research/mass_gap_u03_actual_native_rows_sampled_band_dec29`](mass_gap_u03_actual_native_rows_sampled_band_dec29) | 45 | Actual generated NativeRows and literal SampledBand receiver |  |
@@ -298,7 +299,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u06_u10_actual_same_K_ground_field_and_localized_Borel_dec29`](mass_gap_u06_u10_actual_same_K_ground_field_and_localized_Borel_dec29) | 36 | Actual same K original physical read, rank-one ground and full field columns |  |
 | [`n1/research/mass_gap_u06_u10_actual_selected_Borel_joint_and_field_dec29`](mass_gap_u06_u10_actual_selected_Borel_joint_and_field_dec29) | 70 | Actual compact-derived selected Borel JointSpectrum and same original field transfer |  |
 | [`n1/research/mass_gap_u06_u10_actual_selected_RMK_mass_and_compact_column_dec29`](mass_gap_u06_u10_actual_selected_RMK_mass_and_compact_column_dec29) | 38 | Same selected normalized Riesz scalar measures and actual compact column read |  |
-| [`n1/research/mass_gap_u06_u10_actual_selected_charge_fields_bare_dec29`](mass_gap_u06_u10_actual_selected_charge_fields_bare_dec29) | 42 | Actual selected charge, fields and bare sector on the original carrier |  |
+| [`n1/research/mass_gap_u06_u10_actual_selected_charge_fields_bare_dec29`](mass_gap_u06_u10_actual_selected_charge_fields_bare_dec29) | 42 | Actual selected charge/fields and bare sector on the original carrier |  |
 | [`n1/research/mass_gap_u06_u10_u11_actual_heat_Ward_RN_dec29`](mass_gap_u06_u10_u11_actual_heat_Ward_RN_dec29) | 36 | Original heat, spectral RN construction and physical Ward source |  |
 | [`n1/research/mass_gap_u08_spectral_20261228`](mass_gap_u08_spectral_20261228) | 112 | Joint spectral windows in the original finite overlap measure |  |
 | [`n1/research/mass_gap_u10_actual_RN_groundcut_primitive_20261229`](mass_gap_u10_actual_RN_groundcut_primitive_20261229) | 30 | Actual RN primitive and ground spectral cut, odd word variance |  |
@@ -371,10 +372,12 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6433 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6458 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
+| [`n1/research/overlap_d01_actual_Hardy_packets108_115_dec29`](overlap_d01_actual_Hardy_packets108_115_dec29) | 14 | Conditional original physical D01.2 low-tail Hardy estimates, packets 108–115 |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
+| [`n1/research/overlap_e08_same_source_coincidences_20261229`](overlap_e08_same_source_coincidences_20261229) | 32 | Individual measured fermion assignments beside coincident original breakings |  |
 | [`n1/research/overlap_e10_actual_finite_predictor_frame_trace_dec29`](overlap_e10_actual_finite_predictor_frame_trace_dec29) | 6 | Actual fixed-cutoff predictor directional trace and local frame rank defects |  |
 | [`n1/research/overlap_e10_actual_shared_birth_and_moderate_skeleton_dec29`](overlap_e10_actual_shared_birth_and_moderate_skeleton_dec29) | 4 | Actual shared birth pair and narrow moderate-skeleton combinatorics |  |
 | [`n1/research/overlap_e10_all_finite_local_passive_extension_20261228`](overlap_e10_all_finite_local_passive_extension_20261228) | 3 | All fixed finite local physical polynomial collision lists |  |
@@ -399,6 +402,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_joint_weak_transpose_dec29`](overlap_e10_joint_weak_transpose_dec29) | 4 | Exact joint corrected weak transpose for original E10 fixed source roster |  |
 | [`n1/research/overlap_e10_later_history_density_fixed_physical_vector_20261228`](overlap_e10_later_history_density_fixed_physical_vector_20261228) | 3 | Full later-history density carrier relative to native E2 (one source) |  |
 | [`n1/research/overlap_e10_local_fixed_ratio_held_source_20261228`](overlap_e10_local_fixed_ratio_held_source_20261228) | 9 | Local elementary E10 fixed-ratio held-source comparison |  |
+| [`n1/research/overlap_e10_measured_gauge_incidence_20261229`](overlap_e10_measured_gauge_incidence_20261229) | 28 | Gauge equations at every weight on the retained overlap output |  |
 | [`n1/research/overlap_e10_mixed_equation_ordinary_original_inverse_dec29`](overlap_e10_mixed_equation_ordinary_original_inverse_dec29) | 5 | Original mixed local elementary historical inverse and raw auxiliary specialization |  |
 | [`n1/research/overlap_e10_multiple_hit_joint_extension_20261228`](overlap_e10_multiple_hit_joint_extension_20261228) | 5 | Original unmasked multiple-hit joint extension |  |
 | [`n1/research/overlap_e10_one_U_two_local_active_W_only_dec29`](overlap_e10_one_U_two_local_active_W_only_dec29) | 3 | Original fixed rectilinear W-only gauge derivative, one U and two local equations |  |
