@@ -2,7 +2,7 @@
 
 [Statement and residual hypotheses](README.md) · [Kernel driver](verify.py) · [Source closure](sources.json)
 
-All 1,692 earlier Lean sources match [3f3877b75](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3f3877b758b0e6fb4d3ba88ab20580d445d37749). Another 53 inputs, including the common tagged A2 application and the scalar and unit labels, match [dc65fa8f2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dc65fa8f274f040cb0566e874df5f055e82c7bda). The new files use the module prefix `D4Bridge` and the namespace `XuGap.NativeSchwartz`.
+All 1,692 earlier Lean sources match [3f3877b75](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3f3877b758b0e6fb4d3ba88ab20580d445d37749). Another 53 inputs, including the common tagged A2 application and the scalar and unit labels, match [dc65fa8f2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dc65fa8f274f040cb0566e874df5f055e82c7bda). The five angular and scalar inputs match [67108e949](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/67108e949bd820ee70dc3dd8f90106a559732d00). The new files use the module prefix `D4Bridge` and the namespace `XuGap.NativeSchwartz`.
 
 ## Source check
 
@@ -42,21 +42,22 @@ python3 -I -B -W error -u "$d/verify.py" --lean "$lean" \
 sha256sum "$d/sources.json" "$scratch/proofs/reports/PublicCheck.log"
 ```
 
-Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 1914 new public names again in one file importing only `D4Bridge.GridGap`.
+Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 1941 new public names again in one file importing only `D4Bridge.RosterGap`.
 
 | Layer | Modules | Distinct audited names |
 | --- | ---: | ---: |
 | Formal project and root inputs | 1354 | 5,208 |
 | Earlier native supplements | 338 | 1,024 |
 | Published A2 and scalar inputs | 53 | 178 |
-| This supplement | 574 | 1914 |
-| Total | 2,319 | 8,324 |
+| Published angular and scalar inputs | 5 | 10 |
+| This supplement | 585 | 1941 |
+| Total | 2,335 | 8,361 |
 
-The new names comprise 1457 theorems and 457 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
+The new names comprise 1478 theorems and 463 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
 
 ```text
-12e37a37c14e21ccb57d01158cd06a152aff143c5c577d642589999eaf7b3eb9  sources.json
-97950cd642719c467964ec276c3a2f3d1199f170e5c40cc42f0b23bbe052a0cd  proofs/reports/PublicCheck.log
+3c56b1cfb6c8f3709b8e20f885be8c590837c55a6f467173d7fc545e02989cc1  sources.json
+bff3f68f6c57faab381e1ca8a30ec56c01a51a97f5d02cdf9ccca35f9aef8620  proofs/reports/PublicCheck.log
 ```
 
-A second local check compared the returned logs and the staged bytes with every locked source and checked the same 1914 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.
+A second local check compared the returned logs and the staged bytes with every locked source and checked the same 1941 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.

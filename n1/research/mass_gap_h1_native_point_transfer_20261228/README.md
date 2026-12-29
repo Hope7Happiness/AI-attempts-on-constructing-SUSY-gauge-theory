@@ -4,6 +4,39 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## One scalar from the periodic and sector measurements
+
+[RosterGap](RosterGap.lean) connects the tagged sector to the ordered
+limits of the compensated cutoff measurements. The conclusion includes
+convergence of the scalar coefficient, its identification with the
+square of the original vacuum reading, a positive real lower bound and
+the conditional gap for the original joint spectrum.
+
+* [OrderedFloor](OrderedFloor.lean) uses one positive denominator and the
+  same compensation for all marks. The inner limit at fixed period
+  precedes the outer one. The bound is on the sum. No single mark has
+  to work at every period.
+* [WardParts](WardParts.lean) takes each finite part of the moving
+  correction before using exactness. [PeriodicParts](PeriodicParts.lean)
+  turns agreement for every finite part into an ordinary scalar limit.
+* [MeanPanels](MeanPanels.lean) tests the sum of the angular mean space
+  and the image of the local coefficient space.
+  [CommonLabel](CommonLabel.lean) transports the charge image through
+  both parity components, preserving the descent phase.
+  [TransferredRing](TransferredRing.lean) produces the local relation.
+  A vanishing integrated average on its own would not give this relation.
+* [ExteriorEstimates](ExteriorEstimates.lean) takes the angular estimates
+  on the same list of ordered products.
+  [JointSectors](JointSectors.lean) records the separate almost-everywhere
+  scalar comparison. The direct result uses one specified sector.
+
+The compensated inequalities, the two physical limits with common
+marks, the local exactness and Ward data, and the expansion in the same
+sector are hypotheses. This proof imports the five listed sources
+from the angular and scalar developments. It does not reconstruct the
+earlier cutoff argument that depends on the unavailable
+`NativeGWActualPairTerminalPatch947` source in that snapshot.
+
 ## Countable tests of the original heat-buffered products
 
 [GridGap](GridGap.lean) replaces the ordered-product estimate on all
