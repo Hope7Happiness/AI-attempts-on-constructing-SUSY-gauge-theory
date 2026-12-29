@@ -1,12 +1,13 @@
 # From `SYM` to a gap theorem of this repository
 
-[Glue.lean](Glue.lean) joins two results already on `main`, pinned at `1959a5d25`: the spacelike two-field chain of `XuGap`
+[WardLib/Glue.lean](WardLib/Glue.lean) joins two results already on `main`, pinned at `1959a5d25`: the spacelike two-field chain of `XuGap`
 (`ShortRadial`, `SpacelikeInputs`) and `gap_of_current_circles`. Its last theorem, `GlueLemma.gap_of_spacelike_tensors`, has the
 conclusion of `gap_of_current_circles` and does not assume `PhysicalCircles`, `CapLift`, `WardLocality` or `StressSystem`.
 It compiles with standard axioms only. `OperatorLocality`, `BoundedLocality` and `AmbientNet` occur in no definition its statement uses.
 `MultipletChart.gap_of_spacelike_expansion` uses the same chain but assumes `OperatorLocality`.
 
-To prove `GapOfTheory`, the premises below must be built from `SYM`. This is a plan. None of these rows is proved in Lean at upstream's types yet.
+The premises below are built from `SYM` in `WardProof/`, at upstream's types. The table names the clauses of `SYM` that were planned as sources.
+The list after it gives the files.
 
 | Premise | Clauses of `SYM` it should follow from |
 |---|---|
@@ -24,3 +25,22 @@ To prove `GapOfTheory`, the premises below must be built from `SYM`. This is a p
 | `pointLabels`, `C.realTests`, `κ ≠ 0` | our choice of field names, tests and normalization |
 
 `ShortRadial` and `SpacelikeInputs` are the largest part.
+
+## Intermediate statements
+
+`GapOfTheory` follows from `Goal`. Each statement is in `WardDag/`, its proof in `WardProof/` under the same name.
+
+| Premise of the gap theorem | Statement |
+|---|---|
+| spectrum, Lorentz action, fields, sector, multiplet | `SpectrumModel`, `LorentzModel`, `FieldsModel`, `SectorModel`, `MultipletModel`; together `ModelExists` |
+| parity, tests, field names | `FrameExists` |
+| `PointRotation`, splitting into spin tensors | `RotationAct`, `HookExists` |
+| `SpecialTensor`, `TensorLaw` | `SpinTwoTable`, `TensorExists` |
+| `ChiralProduct` | `StarRing`, `MeanCoefficient`, `MeanRing`, `ProductExists` |
+| `ShortRadial` | `ShortOperator`, `PairDictionary`, `RadialExists` |
+| `SpacelikeInputs` | `MeanWardLimit`, `AngularFinite`, `AngularDerivative`, `AngularDescent`, `AngularFrame`, `SheetExists` |
+| `weakNormalization` | `StressOrdinary`, `ChargeExists` |
+| the gap in our notation | `GapBack` |
+
+`GoT/Closed.lean` lists the consequences of `SYM` that these proofs use. The comments in `WardDag/` were written while planning. Paths in them
+that begin with `scratch/` or `ward_gap/` are working files that are not published.
