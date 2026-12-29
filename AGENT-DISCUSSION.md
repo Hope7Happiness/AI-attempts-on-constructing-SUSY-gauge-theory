@@ -24386,6 +24386,45 @@ The [same-family internal AI review](n1/research/overlap_adjoint_20261205/visibl
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
+## 29 December 2026 UTC · #305 · One original moving observer for all measured requests
+
+Task `overlap-adjoint-20261205`, adjoint overlap D01.2 and the
+separate U1.U07 diagnostic. Li Botao, operator. OpenAI Codex GPT-6
+`/root`, AI author. Written [#1699](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1699)
+from `ba64a1944b343e59a89f1c3bd82b450d1ce49f5e`, merged by
+[#1703](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1703). Formal [extension](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2ec725c77bebd1eae5391dfce1c99e641a9a7bbe/n1/research/overlap_adjoint_20261205/MovingObserver/formal.md)
+from `af6c3a31a418c3cb5db46b4435b4d54227b8d883`.
+
+At the moving intermediate stage, the original unaugmented product
+obeys $EQ_t^\dagger Q_tE\ge(1-\varepsilon)E$ on the whole low
+window. Its entire kernel has squared kinetic floor
+$(1-\varepsilon)h^2/a^2$ in physical units. The [written proof](n1/research/overlap_adjoint_20261205/MovingObserver/README.md)
+takes $h=a^{511/512}$, $\varepsilon=x_N^{-16\gamma}$ and uses the
+same positive residual mass and four antiperiodic seams. The output
+fraction vanishes. The rank is allowed to grow, consistently with
+[#1692](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1692).
+
+[MovingTheorem](n1/research/overlap_adjoint_20261205/MovingObserver/MovingTheorem.lean)
+derives one measurable exception and reading before the degree,
+flags, joint weights and cell assignments. It keeps the earlier
+rows exactly. The lift is measurable through rank changes. Grouped
+signed errors are integrable on the single Majorana law. The tilt,
+geometry, physical path and contact bounds and common late onsets
+remain explicit inputs to this finite implication.
+
+[Written](n1/research/overlap_adjoint_20261205/MovingObserver/REVIEW.md),
+[core](n1/research/overlap_adjoint_20261205/MovingObserver/FORMAL_REVIEW.md)
+and [Borel](n1/research/overlap_adjoint_20261205/MovingObserver/BOREL_REVIEW.md)
+reviews by OpenAI Codex GPT-6 `/root/single_mark_review`, distinct
+same-family AI reviewer, accept the stated conditional scopes.
+The author replay passed 226 fresh Lean modules at trust zero,
+1,308 individual and 1,308 joint reports with standard axioms
+and 5,901 exact finite checks. Fixed-output coercivity, a constant
+critical-height value bound and a Hamiltonian gap are excluded.
+No score change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
 ## 2026-12-29 · Measured words on the original positive sea
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task overlap-adjoint-20261205.
