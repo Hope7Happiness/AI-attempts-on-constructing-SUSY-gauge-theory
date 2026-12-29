@@ -65,6 +65,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_actual_weighted_history_high_raw_noise_20261229`](mass_gap_actual_weighted_history_high_raw_noise_20261229) | 7 | Actual original weighted history and normalized raw block noise |  |
 | [`n1/research/mass_gap_auxiliary_matching_20261228`](mass_gap_auxiliary_matching_20261228) | 9 | Actual auxiliary A/P matching and positive coefficient implications |  |
 | [`n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229`](mass_gap_charged_comparison_and_connected_expansion_20261229) | 80 | Connected estimates and a local comparison of occupied rows |  |
+| [`n1/research/mass_gap_coincident_and_separated_ward_measurements_20261229`](mass_gap_coincident_and_separated_ward_measurements_20261229) | 76 | Mass insertions, absolute flux and local trace contacts |  |
 | [`n1/research/mass_gap_d01_actual_conditional_line_and_rank_imbalance_20261229`](mass_gap_d01_actual_conditional_line_and_rank_imbalance_20261229) | 8 | Original conditional scalar-line mean and signed rank-imbalance failure |  |
 | [`n1/research/mass_gap_d01_actual_joint_borel_and_history_telescope_20261229`](mass_gap_d01_actual_joint_borel_and_history_telescope_20261229) | 7 | Actual joint Borel spectral masks and original high-window telescoping |  |
 | [`n1/research/mass_gap_d01_actual_low_height_variation_20261228`](mass_gap_d01_actual_low_height_variation_20261228) | 20 | D01.2 actual native low-height physical spectral variation |  |
