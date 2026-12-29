@@ -97,26 +97,52 @@ python3 -I -B act_physical.py "tr(f10 l01 f)"        # f10 = D_1 f, l01 = the ga
 
 It does not use the trace relations of small `N`, so for a fixed `N` the printed terms can be dependent.
 
-## 5. The product of two curvature squares
+## 5. Which single traces survive in the planar limit
+
+Let `A_n = tr f^n`, `B_{n,i} = tr f^n λ̄_i`, `C_n = tr f^n λ̄_1λ̄_2`. Budzik, Gaiotto, Kulp, Williams, Wu and Yu, [arXiv:2306.01039v2](https://arxiv.org/abs/2306.01039v2) §5, show that at large `N` these and their derivatives are a basis of the single-trace tree
+cohomology (for SU(N): `A_n` with `n ≥ 2`, `B_{n,i}` with `n ≥ 1`, `C_n` with `n ≥ 0`). They give the one-loop action on `A_n` up to normalization, expect a nonzero one on `B_{n,i}` "barring magical cancellation", and conclude that only the `C_n` survive. The following supplies the missing coefficient.
+
+**Proposition.** Up to tree-exact terms the planar one-loop charge, the part of order `N` on single traces, is
+
+    Q_1 A_n = -(g²N/8π²) n/(n-1) ε^{ij} ∂_j B_{n-1,i},        Q_1 B_{n,i} = -(g²N/8π²) ∂_i C_{n-1},        Q_1 C_n = 0.   (9)
+
+Hence, given that basis, the single-trace cohomology of the complete planar charge, with all loops, has exactly the classes `C_0, C_1, C_2, …`, without derivatives.
+
+*Proof.* A tree-exact single trace contains a commutator, so it vanishes when the letters are replaced by graded commuting ones. The basis stays independent there: in `P(∂)f^n` the term with all derivatives on one letter is `n f^{n-1}P(∂)f`, and the same term settles `B_{n,i}` and `C_n` for `n ≥ 1`, with
+`λ̄_i` or `λ̄_1λ̄_2` as spectators. `C_0` is seen in the same way from `λ̄_1 P(∂)λ̄_2`. So the coefficients can be read with commuting letters. We use the formal letters, `G = ∂_1c∂_2c`, and leave out the factor `a`. By (8) two neighbours `b b` give `ε^{ij}∂_ic ∂_jb`. A neighbouring pair of `b` and `∂_ic`, in either order, gives
+
+    (1/6) ε^{jk} ( ∂_i∂_jc ∂_kc + 2 ∂_jc ∂_i∂_kc ) = ½ ∂_iG.
+
+`A_n` has `n` pairs of the first kind, which gives the first formula because `ε^{ij}∂_i∂_jc = 0`. `B_{n,i}` has `n-1` of the first kind and two of the second. They add up to `(n-1) b^{n-2}∂_ib G + b^{n-1}∂_iG = ∂_i(b^{n-1}G)`.
+`C_n` gives a product of three `∂c`, which has only two components, so it is zero.
+
+On the tree cohomology `Q_1` is therefore the Koszul complex `A_n → B_{n-1} → C_{n-2}` of the two derivatives, one copy for each `n ≥ 2`, with nonzero coefficients. Its cohomology is `C_{n-2}` without derivatives. All remaining classes contain two gauginos, so no higher loop order can act between them. ∎
+
+The counts of the complete planar charge on all single traces without a one-letter trace confirm this without using the basis. In every bidegree `(w_1,w_2)` with `w_1+w_2 ≤ 10`, see [cohomology.md](cohomology.md) for the grading, there is one class with two ghosts if `w_1 = w_2` and nothing otherwise.
+
+For comparison, `C_n` has bidegree `(n+1,n+1)`. For SU(2) the traces `C_1` and `C_3` vanish, and the classes with two ghosts found in [cohomology.md](cohomology.md) sit exactly at the places of `C_0, C_2, C_4`. The class with five ghosts at `(5,5)` has no planar counterpart among single traces.
+
+## 6. The product of two curvature squares
 
 For the product of two separated `tr ff`, [descent.md (6)](descent.md) becomes, for every `N`,
 
-    tr ff ⋆ tr ff = (tr ff)² + (g²/4π²) ε^{ij} tr f f_i f_j + O(g⁴).                                          (9)
+    tr ff ⋆ tr ff = (tr ff)² + (g²/4π²) ε^{ij} tr f f_i f_j + O(g⁴).                                         (10)
 
 It satisfies the Leibniz rule at first order: `Q_1` on `(tr ff)²` minus its action on the two factors is the single trace in the table, and it cancels against `-2ε^{ij} tr [f,λ̄_i][f,f_j]`, the tree charge of `ε^{ij} tr f f_i f_j`.
 
-## 6. Checks
+## 7. Checks
 
 [check_operators.py](check_operators.py), about 20 seconds with `--jobs 9`:
 
 * the Lemma in the free associative superalgebra on `D_i, λ̄_i, f`, through fourth order in `z`,
 * the trace rule against the SU(2) component formula of #1437, on random words with derivatives and ghosts, up to `Q_3`,
 * `Σ_{i+j=m} d_i d_j = 0` for `m = 1, 2, 3` as polynomials in `N`, on random multi-trace words with derivatives and ghosts,
-* (4), (5), (7), (8) for `n ≤ 3`, the table and (9).
+* (4), (5), (7), (8) for `n ≤ 3`, the table and (10),
+* (9) with commuting letters for `n ≤ 6`, and the planar count through `w_1+w_2 = 8`, or 10 with `--large`.
 
 ## Not covered
 
 * The charge acts here on words in `f`, `λ̄_i` and `D_i`. The other letters of the theory pair up at tree level, and quantum corrections on them are a choice of scheme, see [lattice.md](lattice.md).
 * The charge `q_+` acts in the same way on `f_{--}`, `λ̄_i` and `∇_{-i}`, and the conjugate charges on the reflected letters.
 * A redefinition of the operators at second order in `g²` changes `Q_2` and higher terms, see [Theorem 1](rigidity.md).
-* We have not searched the literature for the planar rule (8), and claim no priority.
+* At one loop the split into neighbours and other pairs is in arXiv:2306.01039 §5.2 and, for N=4, in Budzik–Kulp, arXiv:2512.07771 §3.4.1. We have not found (8) for higher loops there. The search was short and no priority is claimed.

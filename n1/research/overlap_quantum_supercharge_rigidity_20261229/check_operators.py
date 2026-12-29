@@ -1,4 +1,4 @@
-"""Exact checks of operators.md: covariant words, traces for all N, the planar rule and the table.
+"""Exact checks of operators.md: covariant words, traces for all N, the planar rule and count, and the table.
 
     python3 -I -B check_operators.py --jobs 9
 """
@@ -17,7 +17,7 @@ sys.path[:0] = [str(HERE.parent / "overlap_bf_quadratic_jets_20261229"), str(HER
 from act_physical import parse, physical  # noqa: E402
 from fans import fan, fan_moment  # noqa: E402
 from pure_bf import Jet, accumulate, add, split, sub  # noqa: E402
-from traces import B, C, apply, clean, d, poly, put, total  # noqa: E402
+from traces import B, C, apply, clean, d, normal, poly, put, total  # noqa: E402
 
 
 def ok(value, what):
@@ -285,15 +285,114 @@ def table():
         want = eps(-sign, 1, f"tr({text} L F)")+eps(-sign, 1, f"tr({text} F L)")
         want += eps(-2*sign, 0, f"tr({text}) tr(L F)") if len(x) > 1 else []
         done += ok(got == expression(*want), f"(7) {text}")
-    # (9): Leibniz at first order, in units g^2/(16 pi^2)
+    # (10): Leibniz at first order, in units g^2/(16 pi^2)
     square, extra = physical(1, parse("tr(f f) tr(f f)")), physical(0, expression((4, 0, "tr(f f10 f01)"), (-4, 0, "tr(f f01 f10)")))
-    done += ok(total(square, extra) == expression(*eps(-8, 1, "tr(f f) tr(L F)")), "(9)")
+    done += ok(total(square, extra) == expression(*eps(-8, 1, "tr(f f) tr(L F)")), "(10)")
     return done
+
+
+# 6. The planar proposition: (9) with commuting letters, and the count of single traces.
+
+def commuting(p, power):
+    """The part N^power on single traces, with all letters replaced by graded commuting ones."""
+    out = {}
+    for word, c in p.items():
+        if len(word) == 1:
+            accumulate(out, tuple(Jet(x[0], 0, x[1]) for x in word[0]), c.get(power, 0))
+    return out
+
+
+def derivative(p, axis):
+    out = {}
+    for word, c in p.items():
+        for i, x in enumerate(word):
+            accumulate(out, word[:i]+(x._replace(index=add(x.index, axis)),)+word[i+1:], c)
+    return out
+
+
+def towers():
+    b, c1, c2, done = (B, (0, 0)), (C, (1, 0)), (C, (0, 1)), 0
+
+    def flat(*letters):
+        out = {}
+        accumulate(out, tuple(Jet(x[0], 0, x[1]) for x in letters), Q(1))
+        return out
+    for n in range(2, 7):
+        left = commuting(apply(1, poly((b,)*n), True), 1)
+        want = {}
+        for own, other, s in ((c1, (0, 1), 1), (c2, (1, 0), -1)):
+            for w, v in derivative(flat(*(b,)*(n-1), own), other).items():
+                accumulate(want, w, s*v*Q(n, n-1))
+        done += ok(left == want, f"(9) A_{n}")
+    for n in range(1, 7):
+        for own in (c1, c2):
+            left = commuting(apply(1, poly((b,)*n+(own,)), True), 1)
+            done += ok(left == derivative(flat(*(b,)*(n-1), c1, c2), own[1]) and left, f"(9) B_{n}")
+        for order in ((c1, c2), (c2, c1)):
+            done += ok(not commuting(apply(1, poly((b,)*n+order), True), 1), f"(9) C_{n}")
+    return done
+
+
+PRIME = 2**31-19
+
+
+def single_traces(w1, w2):
+    """Cyclic words of length at least two and given bidegree, without undifferentiated ghosts, by ghost number."""
+    letters = [(p, (a-1+p, b-1+p), (a, b)) for a in range(w1+1) for b in range(w2+1) for p in (B, C) if (a and b if p == B else a+b)]
+    out, stack = {}, [((), w1, w2)]
+    while stack:
+        word, a, b = stack.pop()
+        if not a and not b and len(word) > 1:
+            got = normal((word,))
+            if got:
+                out.setdefault(sum(x[0] for x in word), set()).add(got[0])
+        stack.extend((word+((p, i),), a-u, b-v) for p, i, (u, v) in letters if u <= a and v <= b)
+    return out
+
+
+def rank(rows):
+    pivots = {}
+    for row in rows:
+        while row:
+            k = min(row)
+            if k not in pivots:
+                inverse = pow(row[k], -1, PRIME)
+                pivots[k] = {j: v*inverse % PRIME for j, v in row.items()}
+                break
+            c = row[k]
+            for j, v in pivots[k].items():
+                x = (row.get(j, 0)-c*v) % PRIME
+                if x:
+                    row[j] = x
+                else:
+                    row.pop(j, None)
+    return len(pivots)
+
+
+def planar_count(job):
+    """Dimensions of the cohomology of the complete planar charge at coupling one."""
+    words = single_traces(*job)
+    top, ranks = max(words), {-1: 0}
+    index = {w: i for g in words for i, w in enumerate(sorted(words[g]))}
+    for g in range(top+1):
+        rows = []
+        for w in sorted(words.get(g, ())):
+            image = {}
+            for n in range(min(len(w[0]), 1+sum(x[0] == B for x in w[0]))):
+                for u, c in planar(n, w).items():
+                    if (C, (0, 0)) not in u[0]:
+                        image[index[u]] = image.get(index[u], 0)+c[n]
+            rows.append({k: r for k, v in image.items() if (r := v.numerator*pow(v.denominator, -1, PRIME) % PRIME)})
+        ranks[g] = rank(rows)
+    found = [len(words.get(g, ()))-ranks[g]-ranks[g-1] for g in range(top+1)]
+    ok(found == [int(g == 2 and job[0] == job[1]) for g in range(top+1)], f"planar count {job} {found}")
+    return 1
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--large", action="store_true", help="planar count through total weight 10 instead of 8")
     a = ap.parse_args()
     shapes = [(2,), (3,), (4,), (2, 2), (5,), (2, 3), (2, 2, 2)]
     small = [(s, g, r, k) for s in shapes[:4] for g in range(3) if g < sum(s) for r in range(3) for k in range(2)]
@@ -302,12 +401,15 @@ def main():
     first = [(s, g, r, n) for s in shapes for g in range(3) if g < sum(s) for r in range(3) for n in range(4)
              if n < sum(s) and (n < 3 or r < 2) and g <= sum(s)-n]
     with ProcessPoolExecutor(a.jobs) as pool:
-        late = pool.submit(lemma, 4), pool.submit(component_formulas), pool.submit(table)
+        late = pool.submit(lemma, 4), pool.submit(component_formulas), pool.submit(table), pool.submit(towers)
         print("SU(2) components:", sum(pool.map(against_components, small)))
         print("square of the charge, all N:", sum(pool.map(nilpotent, square)))
         print("planar rule:", sum(pool.map(leading, first)))
-        for name, x in zip(("Lemma", "formulas (4), (5)", "table, (7), (9)"), late):
+        for name, x in zip(("Lemma", "formulas (4), (5)", "table, (7), (10)", "(9)"), late):
             print(f"{name}:", x.result())
+        top = 10 if a.large else 8
+        weights = [(u, t-u) for t in range(top, 1, -1) for u in range(t-1, 0, -1) if u >= t-u]
+        print("planar count, bidegrees:", sum(pool.map(planar_count, weights)))
     print("PASS")
 
 
