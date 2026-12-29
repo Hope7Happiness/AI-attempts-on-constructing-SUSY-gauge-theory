@@ -332,6 +332,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u10_actual_positive_valid_word_short_dec29`](mass_gap_u10_actual_positive_valid_word_short_dec29) | 201 | Actual positive-time U10 physical source, one common selector |  |
 | [`n1/research/mass_gap_u10_actual_short_nonlinear_mean_noise_20261229`](mass_gap_u10_actual_short_nonlinear_mean_noise_20261229) | 16 |  |  |
 | [`n1/research/mass_gap_u10_original_connected_short_window_tail_20261229`](mass_gap_u10_original_connected_short_window_tail_20261229) | 7 | Actual Short connected marked graph: same-cover weight and full-window tail estimate |  |
+| [`n1/research/mass_gap_u10_original_relative_short_and_high_contact_dec29`](mass_gap_u10_original_relative_short_and_high_contact_dec29) | 21 | Exact relative Short normalization and massless high-contact receivers |  |
 | [`n1/research/mass_gap_u10_original_short_curved_rectangular_20261229`](mass_gap_u10_original_short_curved_rectangular_20261229) | 28 |  |  |
 | [`n1/research/mass_gap_u10_original_short_wick_and_gaussian_20261229`](mass_gap_u10_original_short_wick_and_gaussian_20261229) | 25 | Literal original marked projected ordered Wick transfer and connected graph support |  |
 | [`n1/research/mass_gap_u10_original_stationary_tree_completed_gauge_20261229`](mass_gap_u10_original_stationary_tree_completed_gauge_20261229) | 30 |  |  |
