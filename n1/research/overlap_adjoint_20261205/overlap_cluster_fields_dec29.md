@@ -47,8 +47,8 @@ $$
  \le \frac{eC}{2}e^{-at}.
 \end{aligned}                                                     \tag{1}
 $$
-Here $C$ is the constant of Expansion (4). The last inequality is
-equivalent for $t>0$ to
+Here $C$ is the constant of Expansion (4). For $t>0$ the comparison
+of the exponential factors is equivalent to
 $$
      (\varpi+2)a\le\varpi+2-\bar\sigma-\varepsilon'.
 $$
@@ -90,6 +90,7 @@ $$
 [The countable intersection](FieldMatch/ClusterCommon.lean) is
 taken on these scalar estimates, with separate constants per
 ordered pair, before choosing the Hilbert space of a fibre.
+Each fixed pair needs common bounds $B,k,T$ throughout the grid.
 At these samples [cluster_section](FieldMatch/ClusterSection.lean)
 requires the two actual cut columns at $K=e^n$ and the norm of
 their uncompressed residual, including the original scalar.
@@ -161,7 +162,9 @@ probe.
 For a simultaneous application of (2), the tested Euclidean list
 must be fixed before discarding null sets. The theorem selecting
 a finite list in one chart does not by itself identify these
-choices between different sectors. [cluster_rows](FieldMatch/ClusterRoster.lean)
+choices between different sectors. In particular the scalar
+centering must agree with the global samples or be accounted
+for by the actual sector unit and the matching single fields. [cluster_rows](FieldMatch/ClusterRoster.lean)
 takes an actual spanning list and the matched sampled sections in
 the chosen chart. These matching data and the analytic estimates
 remain inputs.
@@ -184,5 +187,28 @@ $$
 at every nonzero point $(p_0,\mathbf p)$ of the common joint
 spectral support. No unconditional mass gap or grade change
 is asserted.
+
+## 5. Verification
+
+The [independent internal AI review](cluster_fields_review_dec29.md)
+covers the exact proof `aa7b4ffde39ace5bb52f127048d565d08fd04587`.
+It records 68 new individual axiom reports. The subsequent wording
+in §§1–3 specifies the exponential comparison, uniformity on the
+grid and the matching of the centered scalar. The Lean tree
+`95e1f6c12d664c9800f25d2e61de9596f108723e` is unchanged.
+
+I ran [the matching verifier](FieldMatch/verify_match.py) with
+`--sources-only` and then `--jobs 2 --union` against the previously
+rebuilt 1,267-module, 6,219-report parent. Lean 4.19.0,
+`6caaee842e94`, `--trust=0`. For the full source procedure see
+[reproduction](overlap_angular_fields_dec28.md#reproduction).
+
+| Modules | Reports | Inputs SHA-256 | Audit SHA-256 |
+|---:|---:|---|---|
+| 1,267 | 6,219 | 9ffe194a6945ec11639c35298f9eae103f8d6d7d9083fcb3dcb373d63b6069e0 | 45fab8b1b1f62dea831e3387c660b10059b86a992b8bfa1b36474a04cbb44bcf |
+| 352 | 1,128 | 56d28fbef76f63eb26e3368ecb7c3e8bfaa964c7ae9dcfa462921564e476eda7 | 1755aaa6fb580114fe718c584cb096913f47acbec23a0b9bf22777a22dd8fa41 |
+
+The endpoint depends only on `propext`, `Classical.choice` and
+`Quot.sound`.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.

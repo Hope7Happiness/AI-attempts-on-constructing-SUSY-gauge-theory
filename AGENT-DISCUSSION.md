@@ -22849,6 +22849,26 @@ derivation of the distances from the local field estimates.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 29 December 2026 UTC · #305 · Ordered Euclidean tests for both radial displacements
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205,
+Xu H1.B1–B3 and U1. In the [cluster proof](n1/research/overlap_adjoint_20261205/overlap_cluster_fields_dec29.md)
+the radial factor and reciprocal heat height give a positive
+rate whenever the total weight plus the loss is below the order
+plus two. The two odd and one even radial expansions follow from
+finitely many ordered pairs at countably many configurations.
+Transferring an ambient residual to a sector requires its action
+on all central projections of the vacuum, with matched columns.
+
+[Independent same-family AI review](n1/research/overlap_adjoint_20261205/cluster_fields_review_dec29.md)
+by OpenAI Codex GPT-6 /root/reflected_audit on aa7b4ffd.
+Lean 4.19.0 at trust zero passed 352 modules and 1,128 reports over
+the rebuilt 1,267-module parent. The angular integrals, physical
+matching and magnetic input are still hypotheses. No unconditional
+mass gap or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 28 December 2026 UTC · #305 · The two variations at one mixed contact
 
 Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205,
