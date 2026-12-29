@@ -68,7 +68,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_actual_joint_borel_and_history_telescope_20261229`](mass_gap_d01_actual_joint_borel_and_history_telescope_20261229) | 7 | Actual joint Borel spectral masks and original high-window telescoping |  |
 | [`n1/research/mass_gap_d01_actual_low_height_variation_20261228`](mass_gap_d01_actual_low_height_variation_20261228) | 20 | D01.2 actual native low-height physical spectral variation |  |
 | [`n1/research/mass_gap_d01_actual_low_limit_and_distinct_height_bins_20261229`](mass_gap_d01_actual_low_limit_and_distinct_height_bins_20261229) | 7 | Actual original low-limit identity and distinct spectral-height bin sums |  |
-| [`n1/research/mass_gap_d01_actual_opposite_cofactor_and_microscopic_predictor_dec29`](mass_gap_d01_actual_opposite_cofactor_and_microscopic_predictor_dec29) | 163 | Original opposite low cofactor and microscopic predictor source |  |
+| [`n1/research/mass_gap_d01_actual_opposite_cofactor_and_microscopic_predictor_dec29`](mass_gap_d01_actual_opposite_cofactor_and_microscopic_predictor_dec29) | 166 | Original opposite low cofactor and microscopic predictor source |  |
 | [`n1/research/mass_gap_d01_actual_physical_window_history_20261228`](mass_gap_d01_actual_physical_window_history_20261228) | 12 | Actual finite physical cutoff, source history, and height read |  |
 | [`n1/research/mass_gap_d01_actual_positive_masks_and_source_column_dec29`](mass_gap_d01_actual_positive_masks_and_source_column_dec29) | 9 | Actual positive spectral masks and complete-coordinate source discrepancy |  |
 | [`n1/research/mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229`](mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229) | 11 | Actual rational spectral masks and all-rank native edge identities |  |
@@ -278,6 +278,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29`](mass_gap_u03_actual_complete_intrinsic_native_history_dec29) | 91 | Actual complete intrinsic marked path and canonical native history |  |
 | [`n1/research/mass_gap_u03_actual_curved_stationary_countable_roster_20261229`](mass_gap_u03_actual_curved_stationary_countable_roster_20261229) | 76 | Actual curved primitive and countable stationary graph roster |  |
 | [`n1/research/mass_gap_u03_actual_native_rows_sampled_band_dec29`](mass_gap_u03_actual_native_rows_sampled_band_dec29) | 45 | Actual generated NativeRows and literal SampledBand receiver |  |
+| [`n1/research/mass_gap_u03_actual_occupied_Gram_inverse_dec29`](mass_gap_u03_actual_occupied_Gram_inverse_dec29) | 26 | Literal actual occupied Gram inverse source |  |
 | [`n1/research/mass_gap_u03_actual_overlap_fitted_trajectory_20261229`](mass_gap_u03_actual_overlap_fitted_trajectory_20261229) | 61 | Actual original adjoint-overlap fitted trajectory and compensated scalar |  |
 | [`n1/research/mass_gap_u03_actual_scalar_log_offset_dec29`](mass_gap_u03_actual_scalar_log_offset_dec29) | 33 | Actual scalar log offset and fitted array |  |
 | [`n1/research/mass_gap_u03_actual_stationary_primary_hessian_20261229`](mass_gap_u03_actual_stationary_primary_hessian_20261229) | 57 | Actual primary stationary Hessian: exact source and root replay |  |
@@ -287,6 +288,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u05_actual_sign_log_ratio_trace_20261229`](mass_gap_u05_actual_sign_log_ratio_trace_20261229) | 37 | Original vacuum energy sign, shifted positive ratio and trace |  |
 | [`n1/research/mass_gap_u06_actual_original_heat_compact_20261229`](mass_gap_u06_actual_original_heat_compact_20261229) | 39 | U06: literal original heat source to graph-regular physical field |  |
 | [`n1/research/mass_gap_u06_u10_actual_RMK_and_compact_test_dec29`](mass_gap_u06_u10_actual_RMK_and_compact_test_dec29) | 44 | Same original selected C*-closure, compact Riesz measures and compact-test extension |  |
+| [`n1/research/mass_gap_u06_u10_actual_selected_RMK_mass_and_compact_column_dec29`](mass_gap_u06_u10_actual_selected_RMK_mass_and_compact_column_dec29) | 38 | Same selected normalized Riesz scalar measures and actual compact column read |  |
 | [`n1/research/mass_gap_u06_u10_u11_actual_heat_Ward_RN_dec29`](mass_gap_u06_u10_u11_actual_heat_Ward_RN_dec29) | 36 | Original heat, spectral RN construction and physical Ward source |  |
 | [`n1/research/mass_gap_u08_spectral_20261228`](mass_gap_u08_spectral_20261228) | 112 | Joint spectral windows in the original finite overlap measure |  |
 | [`n1/research/mass_gap_u10_actual_RN_groundcut_primitive_20261229`](mass_gap_u10_actual_RN_groundcut_primitive_20261229) | 30 | Actual RN primitive and ground spectral cut, odd word variance |  |
@@ -306,6 +308,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u13_actual_native_common_lift_and_null_source_dec29`](mass_gap_u13_actual_native_common_lift_and_null_source_dec29) | 36 | Actual local P/A common lift, original signed Haar numerator and null quotient |  |
 | [`n1/research/mass_gap_u13_actual_native_complex_and_aggregate_dec29`](mass_gap_u13_actual_native_complex_and_aggregate_dec29) | 16 | Actual native complex raw Haar and bond aggregate tail |  |
 | [`n1/research/mass_gap_u13_actual_native_real_bond_tags_dec29`](mass_gap_u13_actual_native_real_bond_tags_dec29) | 16 | Original native real bond/tag source |  |
+| [`n1/research/mass_gap_u13_actual_native_tilt_Lipschitz_dec29`](mass_gap_u13_actual_native_tilt_Lipschitz_dec29) | 22 | Actual native tilted kernel and chord-Lipschitz centered read |  |
 | [`n1/research/mass_gap_u13_actual_periodized_cover_linear_IMS_dec29`](mass_gap_u13_actual_periodized_cover_linear_IMS_dec29) | 22 | Original periodized complete-cover tree and linear curvature IMS |  |
 | [`n1/research/mass_gap_u13_actual_selected_window_covariance_20261229`](mass_gap_u13_actual_selected_window_covariance_20261229) | 32 | Actual selected window and common Gaussian source, exact independent replay |  |
 | [`n1/research/mass_gap_u13_original_reflected_heat_mixed_scale_20261229`](mass_gap_u13_original_reflected_heat_mixed_scale_20261229) | 16 | U13 original reflected core moment, heat cut and mixed-scale source estimates |  |
