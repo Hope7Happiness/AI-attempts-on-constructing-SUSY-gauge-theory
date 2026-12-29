@@ -4,6 +4,33 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Testing the surface error on smooth vectors
+
+[SmoothGap](SmoothGap.lean) lets the exponential rate depend on
+the pair of smooth vectors. At each sufficiently large $t$, the
+matrix element must obey the estimate for all sufficiently large
+integer cuts. The cut threshold may depend on $t$ as well as the
+vectors. This applies to all three surface expressions in
+[SurfaceTests](SurfaceTests.lean).
+
+[SmoothEquivalence](SmoothEquivalence.lean) proves equivalence
+with the original uniform estimate for annular cuts. The forward
+implication has two steps.
+
+1. [RapidGraph](RapidGraph.lean) realizes the inverse weights as a
+   closed space of sequences satisfying $D_m u_m=u_0$ for all
+   $m$. Each zeroth coordinate is smooth. For fixed $t$ the
+   residual on two such sequences has a continuous limit by
+   [SmoothRemainder](SmoothRemainder.lean).
+2. [BaireRates](BaireRates.lean) finds a patch with a common
+   constant, rate and starting time. Taking a difference in each
+   vector variable cancels the center. [GraphUniform](GraphUniform.lean)
+   then gives a single damping order and exponential rate for
+   **all** the cuts.
+
+The quantifier over smooth pairs matters. Pointwise convergence
+on a set of spectators alone does not supply these estimates.
+
 ## Scalar identity at a prescribed finite part
 
 [PrescribedGap](PrescribedGap.lean) uses the measured angular
