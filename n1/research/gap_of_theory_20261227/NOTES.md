@@ -129,7 +129,7 @@ strength, so they are targets and not independent evidence. With total currents 
 `J_star` to be `-1` and `R` to be real (`star R_{αβ̇} = R_{βα̇}`). `Existence` must supply matching phases. All three are proved in Lean
 in our proof of `AxialReal`, which follows with the other proofs. The first was also found by hand in the review of #1529.
 
-**Could `SYM` be inconsistent?** Then the theorem would be empty. Not excluded. Evidence against:
+**Could `SYM` be inconsistent?** Then the theorem would be empty. Not excluded by a proof. Evidence against:
 
 - The notes claim the clauses for one and the same sector, conditional on their inputs. Exceptions: the inferences
   in mismatches 8–10. `J_star` agrees with a real `R`.
@@ -141,6 +141,20 @@ in our proof of `AxialReal`, which follows with the other proofs. The first was 
 - A second script: the signs in `lorentz`, `charge_lor`, `R_vector`, `euc` agree with each other. An earlier
   draft had `euc = x₄ + i x·σ`, which is wrong with this `rot`; that error was found by hand, not by the build.
 - The known contradiction (unique vacuum, ⟨φ⟩ = 0, ξ ≠ 0) is avoided.
+
+**A likely model: free massive fields.** On paper, not in Lean, and not yet checked by a second reader. Take free fields of one mass
+`m > 0`: two chiral multiplets `Φ₁`, `Φ₂` with a Dirac mass and one massive vector multiplet with real lowest field `C`. The labels are
+the normal ordered polynomials in the fields and their derivatives modulo the field equations, together with a constant label `e`.
+
+- `φ` is the sum of the mass bilinears plus `v·e`. The bilinears are `Q̄₋` variations by the field equations, so `c(φ,φ) = v²` and
+  `ring` holds. Any `v ≠ 0` is allowed.
+- `Φ₁ + Φ₁* + C` generates the linear fields freely over the algebra of `δ, δ̄, ∂` modulo `□ = m²`. This gives `rotation_trivial`.
+  `dim n` is the degree up to `n + K` with a large constant `K`; no clause ties `dim` to the natural dimension.
+- The multiplet equations, `curl_exact` and the constant of `stress_charge` were checked by a script in exact arithmetic.
+- The remaining clauses are standard for free massive fields and were not worked out in detail.
+
+If this is right, `SYM` is not contradictory. It also means that `SYM` does not single out Yang-Mills theory: `∃ T, SYM T` alone would say
+nothing about it. `Existence` must tie `T` to the lattice limit. The model has a gap, as `GapOfTheory` says it must.
 
 No check covers all clauses at once. The weakest points are `condensate`, then `expansion` together with `ring` in one
 sector.

@@ -19,7 +19,8 @@ The estimates of that theorem are the work of Shaoyang Guo with GPT-6.3 Astra an
 ## Scope
 
 - `SYM` is a hypothesis. Nothing here shows that the lattice theory satisfies it, or that any theory does.
-- `SYM` does not mention the lattice or the gauge group. A proof of existence must supply that link.
+- `SYM` does not mention the lattice or the gauge group. A proof of existence must supply that link. It is indispensable: a free massive
+  theory probably satisfies `SYM` too ([NOTES.md](NOTES.md), section 4).
 - `SYM` contains no locality of bounded operators.
 
 Two clauses are separate inputs that the construction must prove. The conditional gap theorems of this repository do not supply them.
