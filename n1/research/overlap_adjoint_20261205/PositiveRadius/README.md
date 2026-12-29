@@ -119,3 +119,10 @@ output multiplicities. [Heights.lean](Heights.lean)
 checks six finite implications including two applications
 of Cauchy–Schwarz and a product bound with a joint mask.
 The tests do not establish the gauge or scaling estimates.
+
+[The separate spectral review](HEIGHTS_REVIEW.md) covers the
+growing assignment count and the two reduced radii through
+**45ea7589a88056a568481b960867f6d4c602b732**. It includes
+a separate incident-contact check under rectangular
+substitution. Both technical reviews are by the same
+OpenAI GPT-6 reviewer. Neither changes a scientific grade.
