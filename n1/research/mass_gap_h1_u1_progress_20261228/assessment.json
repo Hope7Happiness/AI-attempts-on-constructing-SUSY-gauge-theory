@@ -1431,8 +1431,8 @@
       }
     },
     "U1": {
-      "graded": 52.25,
-      "graded_exact": "209/4",
+      "graded": 53.5,
+      "graded_exact": "107/2",
       "closed_atomic_weight": 10,
       "atoms": 19,
       "complete_atoms": 2,
@@ -2037,9 +2037,9 @@
             "U1.U02",
             "U1.U14"
           ],
-          "grade": "1/2",
-          "basis": "Written Pair conditional proof and reviewed positive Gram/fixed patch bounds; native proof and all physical normalizer links remain.",
-          "remaining": "Bind native four-slot source/cofactor and fixed patch probabilities with the same actual normalization.",
+          "grade": "3/4",
+          "basis": "Original same-F native graph/rank-four/projected sample cap, actual Pair(9) marked cofactor/read and positive fixed Haar patch with literal raw RN; exact companion vacuum source provides its same-compensated lower/upper denominator, and final shared-history wrapper ties marked and vacuum densities to one original base measure and terminal map before ordered limits. Fourteen exact new modules and 22 root trust-zero standard reports in #1426. Independently reviewed original marked and denominator ledger derives Pair(9)/(4) finite arithmetic from original actual Local/Connected/Stationary/FirstBoxes/Band primitive norms. Two independent frozen U15 three-quarter criterion ACCEPTs; no unconditional strict ξ or actual U1 proof.",
+          "remaining": "Discharge the original actual multi-age stationary/marked and unmarked primitive RG estimates in the same selected A→P history and formal cutoff/period registration, native Band/graph/sample and actual complete marked/denominator source inputs; no independent U15-specific finite inequality is left in the conditional source architecture. U03/U04/U14 and actual U16 same-record/limit obligations remain; actual full physical source supplier and end-to-end review required for 1.",
           "evidence": [
             {
               "path": "n1/research/mass_gap_20261227/gap_twisted_pair_dec27.md",
@@ -2050,6 +2050,111 @@
               "path": "n1/research/mass_gap_20261227/gap_twisted_pair_review_dec27.md",
               "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
               "blob_sha": "ea2f9a612ef50cbdb41cbeea8b166a2631961a87"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairPhysicalPatch947.lean",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "bc563bded93b2fb59d8ab2f2d9480cff692255b4"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairFixedMarginPatch947.lean",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "44cc5df81859d5061cdf79ffed99a27276ada00f"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairFloorMarginPatch947.lean",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "31b2e4a71b853dca91daa2927cf5abf41cd987e4"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairRankSourcePatch947.lean",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "0d8a38f9314bfd18a01b3ade4b0828f39254a78e"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairGraphSourcePatch947.lean",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "ba11b5da2d455c4c4d6258fd6dfc039c8a081b54"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualProjectedSampleCap947.lean",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "76802840e4d9c4df19fcab47b8b6e47ab240ac6c"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairAllSourcePatch947.lean",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "5ceb963e3bbb275b1177cd81f6a317dea917ce9f"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairRawHistorySourcePatch947.lean",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "b6fa3565f5b7be70bfccf50684d8c3736dd45032"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9SampleRawHistorySourcePatch947.lean",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "2b3dffdbb21bc62713a2d1446201f3c2d132ab62"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9FloorSampleRawHistorySourcePatch947.lean",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "5c9e8e87aa89aae042e52d4c0f87064f0412e73d"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9OrderedFixedSource947.lean",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "e8bcd0a0970149fdebde9b4361323b078d396652"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePairActualVacuumSource947.lean",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "a5f7c80fe7ae98e5c1683e68ad84421d3c4c5534"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9OrderedVacuumSource947.lean",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "dc836eecad4ca1b82970645c051b51e66a678d52"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9OrderedSharedHistory947.lean",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "731afc92b3c408d7d77aeb87752022d1c50b37bb"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/Native-Pair9-full-two-mark-and-companion-fixed-period-denominator-error-ledger-dec29.md",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "d0d2c4d9b15bdebd4b286a72e05fc81462fbad1d"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/Native-Pair-original-fixed-terminal-Haar-patch-and-raw-RN-source-binding-dec29.md",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "d4c2ff45302aba36c2c9e4a80e7651aaf26d3d46"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/U15-actual-native-strict-source-chain-frozen-three-quarter-600-dec29.md",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "83dcade85cfd349df27650c52af534bf08505f2f"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/U08-U15-frozen-independent-criterion-receipt-947local-dec29.md",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "569ccabd6b89b1b1df99c8be21c2d20170b51bb1"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/ROOT_NativeGWActualPair9OrderedSharedHistory947.txt",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "504eae8e472ae365a18c13fa69faba123ec1b96f"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/ROOT_NativePairActualVacuumSource947.txt",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "0de7e7249640f49276cda6a298e01a52e5cd933f"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/SOURCES.sha256",
+              "commit": "5048ecc48ca3ea66a33fda4c63cdcc53bb18067b",
+              "blob_sha": "003179f22be3f05eff57b954554f2320da6af694"
             }
           ],
           "open_dependencies": [
