@@ -23518,3 +23518,35 @@ simultaneous bare insertion. Independent review pending.
 No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 · Conditioning the individual overlap actions on a fixed gauge graph
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, author.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[main input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/65f1dab44d68e0795e32594a45d3216d77240772),
+[proof guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/README.md). Task `overlap-adjoint-20261205`, E12.2.
+Scientific proof **53c8910c528892781a265157f6c35653a8155cbb**.
+Keep the massless adjoint half-overlap on four antiperiodic axes,
+all saturations, single vacuum and the hypotheses of [Space](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/space.md).
+
+[Passage](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/passage.md) increases the number of groups on each private
+stretch. [Pivots](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/pivots.md) uses a different bond for each derivative
+so every likelihood is differentiated at most once, including its jumps.
+[Inversion](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/inversion.md) includes the rotations of neighboring links
+at short endpoints. In the resulting density theorem the leading bound
+is by variation of the sum. [Conditioning](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/conditioning.md)
+gives uniform positivity only after projection of the vacuum to this graph.
+[Marks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/marks.md) compares both individual marked readings
+at each resolved graph value using the conditional coefficient of the
+entire elementary stack. [Families](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/53c8910c528892781a265157f6c35653a8155cbb/n1/research/overlap_e12_graph_conditioning_20261229/families.md) also upgrades
+the several-equation limits of #1542 and #1551 on their original domains.
+
+Checked 47 input objects, 122 local links, 46,656 ordered group moves,
+17,126 mixed transpositions and 6,615 signed comparisons. Eight Lean
+4.19.0 modules at trust zero with 58 public reports repeated.
+The analytic estimates are written proofs. No uniformity for
+growing graphs, derivative separating duplicate copies, or conditioning
+on an arbitrary hidden history is asserted. The individual allocation
+of #1554 is retained. Independent review pending. No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
