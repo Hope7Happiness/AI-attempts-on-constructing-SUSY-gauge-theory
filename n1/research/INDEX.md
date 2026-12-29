@@ -273,6 +273,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u1_native_physical_measurement_time_regular_20261229`](mass_gap_u1_native_physical_measurement_time_regular_20261229) | 13 | Actual native physical same-core locality and original time regularity |  |
 | [`n1/research/mass_gap_u1_native_primary_scope_and_mixed_tag_20261229`](mass_gap_u1_native_primary_scope_and_mixed_tag_20261229) | 12 | Native original primary source scope and fixed-tag Gaussian covariance |  |
 | [`n1/research/mass_gap_u1_native_primary_stationary_and_offdiagonal_20261229`](mass_gap_u1_native_primary_stationary_and_offdiagonal_20261229) | 4 | Original stationary affine-base source and offdiagonal Ward argument |  |
+| [`n1/research/mass_gap_u1_native_same_sector_scalar_20261229`](mass_gap_u1_native_same_sector_scalar_20261229) | 14 | U17 actual same-source normalized chiral scalar and central sector square |  |
 | [`n1/research/mass_gap_u1_native_xi_conditional_ledger_20261229`](mass_gap_u1_native_xi_conditional_ledger_20261229) | 13 | Conditional native xi supplier ledger, actual Band and P source refinements |  |
 | [`n1/research/mass_gap_u1_november_minimal_primary_proof_audits_20261229`](mass_gap_u1_november_minimal_primary_proof_audits_20261229) | 11 | Direct primary November proof-scope audit for minimal physical xi |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
