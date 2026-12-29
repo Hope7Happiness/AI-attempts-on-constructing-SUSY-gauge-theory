@@ -24056,3 +24056,9 @@ The author completed the review's replay requirement with the [verifier fix](htt
 ## 29 December 2026 UTC · #1611 actual vanishing positive sea mass candidate
 
 [Exact proof and distinct-family scope](n1/research/mass_gap_d01_vanishing_sea_mass_20261229/PEER_SCOPE.md): real sharp B→T comparison on m=aρ and same uncut limiting hierarchy, not #1609 interpolation. Claude ACCEPT as research, residual-mass trajectory admissible in principle, D01.2 HOLD until common gate persistence audit and explicit B09/E07/E08 mass terms. Root full exact finite and strict Lean replay. Existing exact-m0 source remains outside this proof. No grade.
+
+## 29 December 2026 UTC · Exact kinetic conditions at a common vanishing sea mass
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap D01.2 and C16. Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
+[KineticTransport](n1/research/overlap_adjoint_20261205/KineticTransport/README.md) uses the analytic refit through the massless solution. Inverting the shifted mass unit fixes the same bare mass at every period. The gauge Hessian and AP wave stay exactly fixed, with a quadratic change of the bare coupling. The two physical Ward residuals tend to zero. The sharp comparison is on the refitted law itself. The uncut comparison uses a separate short-width estimate with polynomial real-target sensitivity. All conclusions are relative to the stated inputs including #1611. This is an additional trajectory. No exact finite positive-mass Ward zero, no sharp result at identically zero bare mass and no grade.
