@@ -76,6 +76,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_balanced_comparison_visible_source_20261229`](mass_gap_d01_balanced_comparison_visible_source_20261229) | 3 | Actual comparison-visible balanced compulsory-kernel source payment |  |
 | [`n1/research/mass_gap_d01_balanced_neutral_occupancy_bridge_dec29`](mass_gap_d01_balanced_neutral_occupancy_bridge_dec29) | 5 | Balanced-neutral spectral occupancy: distinct probes and singular fields |  |
 | [`n1/research/mass_gap_d01_common_residual_trajectory_20261229`](mass_gap_d01_common_residual_trajectory_20261229) | 37 | A common residual trajectory for adjoint overlap |  |
+| [`n1/research/mass_gap_d01_common_residual_witnesses_20261229`](mass_gap_d01_common_residual_witnesses_20261229) | 18 | Signed endpoint sums and axial breaking on the exact kinetic refit |  |
 | [`n1/research/mass_gap_d01_conformal_mode_threshold_20261229`](mass_gap_d01_conformal_mode_threshold_20261229) | 6 | A stronger action threshold for localized low modes, and eight sharp slots |  |
 | [`n1/research/mass_gap_d01_effective_energy_and_no_predictor_diffuse_class_dec29`](mass_gap_d01_effective_energy_and_no_predictor_diffuse_class_dec29) | 9 | Original effective Gaussian energy transfer and no-predictor diffuse opposite coverage |  |
 | [`n1/research/mass_gap_d01_four_slot_Cuts_pair_mask_error_dec29`](mass_gap_d01_four_slot_Cuts_pair_mask_error_dec29) | 3 | Original four-slot Cuts pair-specific positive-height error |  |
@@ -472,6 +473,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e12_weak_graph_derivative_20261229`](overlap_e12_weak_graph_derivative_20261229) | 23 | Weak variation of a measured overlap graph |  |
 | [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |
 | [`n1/research/overlap_fermion_antifields_20261229`](overlap_fermion_antifields_20261229) | 29 | The quantum gluino equations at every rank |  |
+| [`n1/research/overlap_november_step_review_20261229`](overlap_november_step_review_20261229) | 3 | The adapted November integration step, read against the source |  |
 | [`n1/research/overlap_np_actual_E_mirror_cubic_quartic_components_20261228`](overlap_np_actual_E_mirror_cubic_quartic_components_20261228) | 22 | Actual E-mirror cubic and quartic structural components |  |
 | [`n1/research/overlap_np_actual_E_mirror_source_contractions_20261228`](overlap_np_actual_E_mirror_source_contractions_20261228) | 21 | Actual first-Wilson-step E-mirror source contractions |  |
 | [`n1/research/overlap_np_actual_E_mirror_structural_hE_and_highJ_source_20261228`](overlap_np_actual_E_mirror_structural_hE_and_highJ_source_20261228) | 18 | Complete structural first-Wilson-step h_E and actual high-J source-lower comparison |  |
@@ -495,6 +497,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_np_signed_bridge_20261228`](overlap_np_signed_bridge_20261228) | 13 | Conditional same-physical signed curvature-square action and relative BV first jet |  |
 | [`n1/research/overlap_np_undivided_finite_assay_20261228`](overlap_np_undivided_finite_assay_20261228) | 3 | Original undivided finite lower Ward assay |  |
 | [`n1/research/overlap_np_unexpanded_scalar_wave_20261228`](overlap_np_unexpanded_scalar_wave_20261228) | 2 | Original unexpanded scalar and wave fit |  |
+| [`n1/research/overlap_order_integration_review_20261229`](overlap_order_integration_review_20261229) | 4 | The integration step at any fixed order, read against November |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
 | [`n1/research/shaoyang_b08_correlated_histories_p03_20261201`](shaoyang_b08_correlated_histories_p03_20261201) | 27 | B08 P03: shared-exterior covariance and actual two-history inverse tails |  |
