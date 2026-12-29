@@ -19,5 +19,9 @@ compile() {
 compile "$here/../overlap_e07_physical_scope_20261229" AssignmentTests
 compile "$here" SummableTests
 compile "$here" AssignmentLimit
+compile "$here" DyadicWeights
+compile "$here" SharpTests
+compile "$here" MultiplierTests
 compile "$here" Inspect
-test "$(grep -c '^THEOREM' "$tmp/Inspect.report")" -eq 4
+test "$(grep -c '^THEOREM' "$tmp/Inspect.report")" -eq 11
+test "$(grep -c '^DEFINITION' "$tmp/Inspect.report")" -eq 3
