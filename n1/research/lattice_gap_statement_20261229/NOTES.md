@@ -24,6 +24,8 @@ theorem is about the limit model. `IsLatticeLimit` is the claim that `T` is the 
 and of nothing else, checked on every observable. `Existence` replaces item 4 by the 59 clauses of
 `SYM`, and `GoT.gapOfTheory` gives `Existence → Final`.
 
+`rot_dim` in `Wightman` keeps every field in a finite multiplet, a standard axiom that the first draft lacked.
+
 A reader of `Final` needs `IsLatticeLimit` and `Good` (that is `Wightman`, `NoNumber`, `Charges`, `MassGap`), not
 `SYM`. `Theory` has data that `Final` does not constrain (currents, anomaly coefficients); they are unused there.
 
@@ -65,7 +67,7 @@ is no separate mass limit." Two findings:
 **Limits.** Cutoff first at a fixed period, then the period, on common cutoffs: OA Schedule limits §1; OA
 Antiperiodic common trajectory §1 (1). Equal sides. The unit is fixed by the common length `a N`. The bare
 coupling obeys `β / log(1/a) → 3/π²`: OA Occupied running (4) and after. That note says its bound is weaker
-than a bounded additive error, so we do not claim one. If `β` drifted by an unbounded amount
+than a bounded additive error, so we do not claim one. The limit is asked for each period, not uniformly in the period. If `β` drifted by an unbounded amount
 the correlation length would go to 0 or infinity in the fixed unit, and items 3 and 4 of §1 should then fail; this
 last remark is not proved. The running notes use thermal spin; the transfer to four antiperiodic axes is OA Antiperiodic
 common trajectory §1, and to the common schedule OA Schedule common (1). For `m > 0`: `start.md` (1), (2) of the sea mass packet
@@ -73,7 +75,7 @@ and `limits.md` §1 of the common trajectory packet.
 
 Convergence in the spacing is asked only for periods that are large enough for the given test functions. A first draft
 asked it for all periods. That was wrong: near the edge of a small box two fields that are ordered in R⁴ touch across the
-seam, and the correlation function diverges like `1/a`. The source review found this independently.
+seam, and the correlation function diverges like a power of `1/a`. Both reviews found this independently.
 
 **Lattice fields.** Labels are all gauge invariant classical polynomials in curvature, gluino and
 covariant derivatives, without a field equation: OA Fields all dimensions §1, Lemma 1. On the lattice they are
@@ -87,7 +89,13 @@ free constant is left. OA Schedule symmetry §1 centers the fields in the mixtur
 probability space, and almost every fibre has one vacuum. `vacuum_unique` in `Wightman` makes the
 fibres pure. All of this needs that the **vacuum energy is zero**. The notes prove it only for almost every coupling in an
 interval, along periods and cutoffs that may depend on the coupling: OA Vacuum energy zero, Theorem 1 (25); OA Schedule
-symmetry, Proposition 1. "Some sequence" in `Final` and the subsequences in `FinalAE` fit this.
+symmetry, Proposition 1. "Some sequence" in `Final` and the subsequences in `FinalAE` fit this. `ξ ≠ 0` is proved on the
+same choice: OA `@gap_application_dec27.md` §1 fixes profiles, scale ratio, a large reference coupling `x` and the small torus first,
+then one coupling `x + δ` outside one null set, then the periods.
+
+The lattice only gives averages over the vacua. `star` makes the average an expectation value on one algebra of labels.
+Such a functional has only one decomposition into pure vacua (OA Schedule sectors, Theorem 3, last part), so the lattice then fixes
+almost every `T λ`. This last sentence is an argument on paper, not a Lean lemma.
 
 **Tie to `T.field`.** Equality of numbers. The function `W` is holomorphic in the forward tube, its boundary value is
 `⟨Ω, φ(x₁)⋯φ(x_k)Ω⟩` (`Continues`), and its values at `t = i x₄` for increasing `x₄` are the lattice limit
@@ -111,7 +119,8 @@ onto them exists. This step is ours.
 | Cheat | Stopped by |
 |---|---|
 | the free massive theory of `gap_of_theory_20261227/NOTES.md` §4 with an unrelated lattice sequence | `converges` with `continues`: its correlation functions would have to be the lattice limits. `mean_corr_unique`, `corr_unique` |
-| lattice fields zero or constant | mean value subtracted, `null`, `NoNumber` |
+| lattice fields zero or constant | `star` with `NoNumber`: the average of `⟨A* A⟩` would be 0 |
+| a phase for each vacuum: `read l = c l • r`, so that all averages vanish | `star`. A Gemini review found this hole in the first draft and proved it in Lean: zero lattice fields would have "converged" to any massive theory |
 | spacing does not go to zero | `a_lim` |
 | fixed finite volume | `side_lim` |
 | one finite lattice repeated | `a_lim`; `Trajectory.sites_unbounded`, `Trajectory.not_repeated` |
@@ -123,7 +132,8 @@ onto them exists. This step is ours.
 
 ## 5. Questions for the physicist
 
-1. Is a vanishing residual gluino mass acceptable in the target, or must it be exactly zero?
+1. Is a vanishing residual gluino mass acceptable in the target, or must it be exactly zero? All notes on `ξ ≠ 0` have mass zero.
+   With `m > 0` the bare gluino bilinear may get a divergent mean value, and nobody has checked that step.
 2. `COMPLETION.md` asks for an "interacting" theory. `Final` does not say this. The lattice tie fixes which theory it is, but
    a separate clause needs a definition, for example that no set of generalized free fields generates `T`. We found no
    note that proves one. U05 speaks of "nonfree local observables". Which statement is meant?
@@ -132,7 +142,19 @@ onto them exists. This step is ours.
 5. The spatial boundary condition is antiperiodic for the gluino on all axes. It breaks supersymmetry in each finite box.
    Is this the accepted regulator for the final theorem?
 
-## 6. Sources
+## 6. Reviews
+
+| Review | By | Result | What was done |
+|---|---|---|---|
+| sources, first draft | Claude agent, not the author | accept with changes | supersymmetry clause in `Good`, "for large periods", texts |
+| attack, first draft | Gemini 4 Carbon High | **reject**: the phase cheat (Lean proof), "for all periods", no `rot_dim` | `star`; "for large periods"; `rot_dim` |
+| nodes, without `Xi/` | Claude agent, not the author | accept with changes: no false closed statement, no contradiction | premise `EnergyZero` in three more nodes; bounds only for large cutoffs |
+
+The same Gemini review found these correct: the regulator and the Berezin order (`expect_rows` proved again by another route), the slope `3/π²`, the
+powers of `a`, the map between lattice axes and coordinates, the order of Euclidean time, `freeNull` and the radial gauge, and the
+values Lean gives to undefined expressions.
+
+## 7. Sources
 
 OA notes at `54a0154a7`, with blobs. `@` stands for `overlap_`.
 
@@ -151,4 +173,5 @@ OA notes at `54a0154a7`, with blobs. `@` stands for `overlap_`.
 | `@schedule_symmetry_dec26.md` | `3d37f7dc1b91786a7556e9a66f32785911267f97` |
 | `@schedule_operators_dec26.md` | `5fdc4007b02847b5bae766d53876d553a19fee4e` |
 | `@schedule_sectors_dec26.md` | `6796a9758621aeedf3eb7ae0f3dc992f681d19de` |
+| `@gap_application_dec27.md` | `73c0755ff6ccb44c5aed0196ce2dcff814558b8f` |
 | `@vacuum_energy_zero_dec26.md` | `d87fb1310b7d3b671f2ba9de82f79f0a4be96c0a` |

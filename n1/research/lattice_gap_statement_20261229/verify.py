@@ -5,7 +5,10 @@
 DIR holds the compiled modules of GoT.gapOfTheory. It is the directory of an earlier
 `n1/research/gap_of_theory_20261227/verify.py --out DIR`. That run is the check of gapOfTheory; here its
 objects are taken as given. The five U01 modules and all modules here are compiled from source with
-`--trust=0`. The script then prints the axioms of the listed theorems.
+`--trust=0`. The script then checks the axioms of the listed theorems.
+
+`--map` also compiles the applications of upstream's theorems in `Map/`, with the upstream modules listed in
+`Map/modules.txt`.
 """
 import argparse, concurrent.futures as futures, os, re, shutil, subprocess, sys, tempfile
 from graphlib import TopologicalSorter
@@ -17,9 +20,10 @@ sys.dont_write_bytecode = True
 import verify as got  # noqa: E402  compiler(), libraries()
 
 U01 = HERE.parent / "mass_gap_u01_finite_input_20261228"
-THEOREMS = """final_of_existence FinalMassless.final FinalAE.final Final.vacuum existence_of_nodes final_of_nodes
+THEOREMS = """final_of_existence FinalMassless.final FinalAE.final Final.vacuum existence_of_nodes final_of_nodes Xi.xi_of_nodes Xi.final_of_split_nodes
 expect_rows Trajectory.sites_unbounded Trajectory.not_repeated trajectory_massless renormalization_nonempty labelDim_finite
 bilinear null_strict mean_corr_unique corr_unique excited_of_good""".split()
+MAP = """vacuumNonzero compactness_countable center_inputs base commutant_commutative dim_mono dim_finite dim_top""".split()
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -29,11 +33,17 @@ def main():
     a.add_argument("--jobs", type=int, default=4)
     a.add_argument("--lean", default="lean")
     a.add_argument("--library", action="append", type=Path, default=[])
+    a.add_argument("--map", action="store_true")
     a = a.parse_args()
     lean, libs, given = got.compiler(a.lean), got.libraries(a.library), a.objects.resolve()
     got.ensure((given / "GapOfTheory.olean").exists(), "no GapOfTheory.olean in --objects")
     files = {"XuGap." + p.stem: p for p in U01.glob("*.lean")}
     files |= {".".join(p.relative_to(HERE).with_suffix("").parts): p for p in (HERE / "LatticeGap").rglob("*.lean")}
+    names = [f"LatticeGap.{t}" for t in THEOREMS]
+    if a.map:
+        files |= {"XuGap." + Path(x).stem: HERE.parent / x for x in (HERE / "Map/modules.txt").read_text().split()}
+        files |= {"Map." + p.stem: p for p in (HERE / "Map").glob("*.lean")}
+        names += [f"LatticeMap.{t}" for t in MAP]
     deps = {m: [x for x in re.findall(r"^import (\S+)", p.read_text(), re.M) if x in files] for m, p in files.items()}
     for m, p in files.items():
         got.ensure(m.startswith("XuGap.") or not re.search(r"\b(sorry|admit|axiom|native_decide|unsafe)\b",
@@ -66,16 +76,16 @@ def main():
                 for t in futures.wait(tasks, return_when=futures.FIRST_COMPLETED)[0]:
                     t.result()
                     graph.done(tasks.pop(t))
-        (stage / "Axioms.lean").write_text("import LatticeGap.Root\nimport LatticeGap.Checks\n" +
-                                           "".join(f"#print axioms LatticeGap.{t}\n" for t in THEOREMS))
+        (stage / "Axioms.lean").write_text("".join(f"import {m}\n" for m in files if not m.startswith("XuGap.")) +
+                                           "".join(f"#print axioms {t}\n" for t in names))
         code, out = got.run([lean, "-j1", "--trust=0", "Axioms.lean"], stage, env)
         got.ensure(code == 0, out)
         lists = re.findall(r"depends on axioms: \[([^\]]*)\]", out)
         free = out.count("does not depend on any axioms")
-        got.ensure(len(lists) + free == len(THEOREMS), out)
+        got.ensure(len(lists) + free == len(names), out)
         used = {x.strip() for y in lists for x in y.split(",")}
         got.ensure(used <= AXIOMS, f"axioms {used - AXIOMS}")
-    print(f"PASS {len(files)} modules compiled; {len(THEOREMS)} theorems use only {', '.join(sorted(used))}.")
+    print(f"PASS {len(files)} modules compiled; {len(names)} theorems use only {', '.join(sorted(used))}.")
 
 
 if __name__ == "__main__":

@@ -159,6 +159,11 @@ structure IsLatticeLimit {tr : Trajectory} (R : Renormalization tr) (v : Vacua) 
   /-- `T` has no other fields. -/
   onto : ∀ᵐ l ∂v.μ, Function.Surjective (v.read l)
   dim : ∀ᵐ l ∂v.μ, ∀ n, (v.T l).dim n = (Label.dim n).map (v.read l)
+  /-- The adjoint of a field is the same label in all vacua. So the average is again an expectation
+  value, with `∫ ⟨A* A⟩ ≥ 0`. Without this clause the averages could cancel: phases `read l = c l • r`
+  would connect lattice fields that are zero with any theory.
+  [OA Schedule sectors, Theorem 3: one map `V ↦ φ_V`, one `θ`] -/
+  star : ∃ σ : Label → Label, ∀ᵐ l ∂v.μ, ∀ V, (v.T l).star (v.read l V) = v.read l (σ V)
   /-- No field is lost: up to each dimension at most as many labels have the field zero as in the
   free theory, where these are the field equations.
   [OA Schedule field equations, Theorem 1; OA Schedule sectors, Theorem 5] -/

@@ -13,9 +13,12 @@ The statement stays a proposal until it has a distinct review and Li Botao has c
 | `LatticeGap/Limit.lean`, `Fields.lean` | what "the limit of the lattice theory" means; the lattice fields |
 | `LatticeGap/Nodes.lean`, `Sectors.lean` | one proposition for each open node |
 | `LatticeGap/Root.lean` | `final_of_nodes`: the nodes together give `Final` |
+| `LatticeGap/Xi/` | the node `ξ ≠ 0` (U14 to U17) split into parts, and `final_of_split_nodes` |
+| `Map/` | upstream's theorems applied to our nodes |
 | `LatticeGap/Checks.lean`, `Checks/` | lemmas that test the statement |
 | [NOTES.md](NOTES.md) | the statement in plain words, sources, cheats, **questions for the physicist** |
 | [NODES.md](NODES.md) | node by node: upstream number, clauses it supplies, **what the U03 to U18 list does not say** |
+| [MAP.md](MAP.md) | node by node: the merged theorem that comes closest, and what is still open |
 
 The finite lattice is U01 (`mass_gap_u01_finite_input_20261228`), unchanged. The last step is `GoT.gapOfTheory`
 (`gap_of_theory_20261227`, #1529). Both are imported, not copied.
@@ -34,3 +37,4 @@ python3 n1/research/lattice_gap_statement_20261229/verify.py --objects /new/dir 
 The first command must run on commit `3eff9b49f`, because it pins an upstream file that has changed since.
 The second compiles the U01 modules and everything here with `--trust=0`, refuses `sorry` and axioms, and checks that the listed
 theorems use only `propext`, `Classical.choice` and `Quot.sound`. It takes the objects of the first command as given.
+With `--map` it also compiles `Map/` and the 130 upstream modules it uses.

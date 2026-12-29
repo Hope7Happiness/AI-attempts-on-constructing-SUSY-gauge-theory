@@ -86,7 +86,7 @@ structure Decomposes {T : Theory} (D : Decomposition T) : Prop where
   unique : ∀ᵐ a ∂D.μ, VacuumUnique (D.F a).theory
 
 /-- The localized charge of `J̄` around `J` has expectation value zero. In general the value is
-minus the vacuum energy density, up to a positive factor. -/
+`t^μ_{αα'} ∫ g` times a fixed nonzero multiple of the vacuum energy density. -/
 def EnergyZero (T : Theory) : Prop :=
   ∀ (α' : Fin 2) (μ : Fin 4) (α : Fin 2) (g f : Test) (ρ τ r : ℝ), InDiamond ρ g → 2 * ρ + τ < r →
     ChargeProfile τ r f →
@@ -96,10 +96,10 @@ def EnergyZero (T : Theory) : Prop :=
 /-! ## Closed statements -/
 
 /-- Bounds that do not depend on the lattice, for supports in a fixed ball at a fixed distance in
-time. The periods that are too small for the ball do not matter. -/
+time. Small periods, and small cutoffs at each period, do not matter. -/
 def Bounds {tr : Trajectory} (R : Renormalization tr) : Prop :=
   ∀ (k : ℕ) (V : Fin k → Label) (ρ ε : ℝ), 0 < ε →
-    ∃ (C : ℝ) (s : Finset (ℕ × ℕ)), ∀ᶠ i in atTop, ∀ N, ∀ f : Fin k → Test,
+    ∃ (C : ℝ) (s : Finset (ℕ × ℕ)), ∀ᶠ i in atTop, ∀ᶠ N in atTop, ∀ f : Fin k → Test,
       (∀ j, tsupport (f j) ⊆ Metric.closedBall 0 ρ) →
       (∀ j j', j < j' → ∀ x ∈ tsupport (f j), ∀ y ∈ tsupport (f j'), x 0 + ε ≤ y 0) →
       ‖R.corr i N V f‖ ≤ C * ∏ j, s.sup (schwartzSeminormFamily ℂ E4 ℂ) (f j)
@@ -190,35 +190,40 @@ def Supercharges : Prop :=
   ∀ s, EnergyZero (P.limit s).T → LabelCharges (P.limit s).T ∧ Charges (P.limit s).T
 
 /-- **U12, U13.** The multiplet of currents and its anomalies. [OA Supercharge algebra (5)-(18)] -/
-def CurrentMultiplet : Prop := ∀ s, Multiplet (P.limit s).T
+def CurrentMultiplet : Prop := ∀ s, EnergyZero (P.limit s).T → Multiplet (P.limit s).T
 
 /-- **U12.** The anomaly coefficients are not zero. [OA Supercharge algebra, Theorem 3] -/
 def AnomalyNonzero : Prop := ∀ s, Anomaly (P.limit s).T
 
 /-- **U13, stress.** [MG Sector §2; OA Stress, Theorem 1] -/
-def StressTranslates : Prop := ∀ s, StressCharge (P.limit s).T
+def StressTranslates : Prop := ∀ s, EnergyZero (P.limit s).T → StressCharge (P.limit s).T
 
 /-- **U13, curl.** [OA Curl identity, Theorem 1 (c)] -/
-def Curl : Prop := ∀ s, CurlExact (P.limit s).T
+def Curl : Prop := ∀ s, EnergyZero (P.limit s).T → CurlExact (P.limit s).T
 
 /-- **No number upstream.** [OA Chiral ring relation, Theorem 1 (a)] -/
-def RotationsOnCohomology : Prop := ∀ s, RotationTrivial (P.limit s).T
+def RotationsOnCohomology : Prop := ∀ s, EnergyZero (P.limit s).T → RotationTrivial (P.limit s).T
 
-/-- **U13, expansion.** [OA Schedule expansion, Theorem 1; OA Energy norm, Theorem 2] -/
-def Expansion : Prop := ∀ s n m, Nonempty ((P.limit s).T.ShortDistance n m)
+/-- **U13, expansion.** [OA `overlap_schedule_expansion_dec27.md` and
+`overlap_schedule_expansion_operators_dec27.md` ("Energy norm"), Theorem 2] -/
+def Expansion : Prop :=
+  ∀ s, EnergyZero (P.limit s).T → ∀ n m, Nonempty ((P.limit s).T.ShortDistance n m)
 
 /-- **U13, ring.** [OA Chiral ring relation, Theorem 2] -/
-def Ring : Prop := ∀ s, ∃ (S : (P.limit s).T.ShortDistance 6 6) (ξ : ℂ), RingAt (P.limit s).T S ξ
+def Ring : Prop :=
+  ∀ s, EnergyZero (P.limit s).T →
+    ∃ (S : (P.limit s).T.ShortDistance 6 6) (ξ : ℂ), RingAt (P.limit s).T S ξ
 
-/-- **U17.** The number in the ring relation is not zero. U14, U15 and U16 serve this node.
-[MG Nonvanishing (1)] -/
+/-- **U17.** The number in the ring relation is not zero. `Xi/Nodes.lean` splits this node.
+[MG Nonvanishing (1); OA Gap application §1 (2): the choice for zero vacuum energy also serves here] -/
 def XiNonzero : Prop :=
-  ∀ s (S : (P.limit s).T.ShortDistance 6 6) (ξ : ℂ), RingAt (P.limit s).T S ξ → ξ ≠ 0
+  ∀ s, EnergyZero (P.limit s).T →
+    ∀ (S : (P.limit s).T.ShortDistance 6 6) (ξ : ℂ), RingAt (P.limit s).T S ξ → ξ ≠ 0
 
 /-- **U10, all fields in each sector.** [OA Schedule sectors, Theorem 5; `NoNumber` is not stated
 in that note] -/
 def FieldsInSectors : Prop :=
-  ∀ s (D : Decomposition (P.limit s).T), Decomposes D →
+  ∀ s, EnergyZero (P.limit s).T → ∀ D : Decomposition (P.limit s).T, Decomposes D →
     ∀ᵐ a ∂D.μ, NoNumber (D.F a).theory ∧ FieldInjective (D.F a).theory
 
 end Programme

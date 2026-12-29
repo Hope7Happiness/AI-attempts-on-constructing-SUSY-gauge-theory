@@ -52,9 +52,10 @@ theorem existence_of_nodes (P : Programme)
     Existence := by
   obtain ⟨s⟩ := c1 P.tr P.R u04
   have hl : LabelClauses (P.limit s).T :=
-    ⟨(fields s).1, (lor s (e0 s)).1, (susy s (e0 s)).1, mult s, anom s, curl s, rotc s⟩
+    ⟨(fields s).1, (lor s (e0 s)).1, (susy s (e0 s)).1, mult s (e0 s), anom s,
+      curl s (e0 s), rotc s (e0 s)⟩
   have ho : Operators (P.limit s).T :=
-    ⟨(fields s).2, loc s (e0 s), (lor s (e0 s)).2, (susy s (e0 s)).2, stress s⟩
+    ⟨(fields s).2, loc s (e0 s), (lor s (e0 s)).2, (susy s (e0 s)).2, stress s (e0 s)⟩
   obtain ⟨D, hD⟩ := c2 _ hl.spaces hl.rotations hl.charges ho
   obtain ⟨G, hG, hGm⟩ := c4 _ hl.spaces ho D hD
   let v : Vacua :=
@@ -66,7 +67,7 @@ theorem existence_of_nodes (P : Programme)
       W := fun a k V => G a k fun j => (P.limit s).read (V j) }
   haveI := D.prob
   refine ⟨P.tr.sub s.p s.c s.hp s.hc, P.R.sub s.p s.c s.hp s.hc, v, ?_, ?_⟩
-  · refine ⟨?_, ?_, ?_, ?_, ?_⟩
+  · refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩
     · obtain ⟨box, hbox⟩ := s.limit
       refine ⟨box, fun k V f hf => ?_⟩
       obtain ⟨h1, h2⟩ := hbox k V f hf
@@ -104,19 +105,21 @@ theorem existence_of_nodes (P : Programme)
     · exact hG.mono fun a h k V => h k _
     · exact Eventually.of_forall fun a => tie.onto s
     · exact Eventually.of_forall fun a => tie.dim s
+    · choose σ hσ using fun V => tie.onto s ((P.limit s).T.star ((P.limit s).read V))
+      exact ⟨σ, Eventually.of_forall fun a V => (hσ V).symm⟩
     · exact Eventually.of_forall fun a => null s
-  · obtain ⟨S, ξ, hS⟩ := ring s
+  · obtain ⟨S, ξ, hS⟩ := ring s (e0 s)
     have h3 : ∀ᵐ a ∂D.μ, ∀ n m, Nonempty ((D.F a).theory.ShortDistance n m) := by
       rw [ae_all_iff]; intro n
       rw [ae_all_iff]; intro m
-      obtain ⟨S₀⟩ := exp s n m
+      obtain ⟨S₀⟩ := exp s (e0 s) n m
       exact (c3 _ hl.spaces hl.rotations ho D hD n m S₀).mono fun a ⟨S', _⟩ => ⟨S'⟩
-    filter_upwards [hD.operators, hD.unique, all s D hD, h3,
+    filter_upwards [hD.operators, hD.unique, all s (e0 s) D hD, h3,
       c3 _ hl.spaces hl.rotations ho D hD 6 6 S] with a hoa hua hfa hea ⟨S', hc, hd⟩
     have hr := hS.sector (D.F a) S' hc hd
     have hla := hl.sector (D.F a)
     exact ⟨sym_of_clauses hla hoa hua hfa.2 hea ⟨S', hr.relation⟩
-      (c5 _ hla hoa hua S' ξ hr (xi s S ξ hS)), hfa.1⟩
+      (c5 _ hla hoa hua S' ξ hr (xi s (e0 s) S ξ hS)), hfa.1⟩
 
 /-- The proposed target from the nodes, by `GoT.gapOfTheory`. -/
 theorem final_of_nodes (P : Programme)

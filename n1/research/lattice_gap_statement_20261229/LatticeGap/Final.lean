@@ -34,6 +34,8 @@ structure Wightman (T : Theory) : Prop where
     (∀ x, h' (lorentz A x) = h x) → ∀ v : T.U.smooth,
     T.U.lor A (T.field V h v) =
       (T.field (T.rot (A, A') V) h' ⟨T.U.lor A v, PoincareRep.lor_mem v.2 A⟩ : T.H)
+  /-- Rotations keep the dimension, so each field has finitely many components. -/
+  rot_dim : ∀ g n, ∀ V ∈ T.dim n, T.rot g V ∈ T.dim n
   local_even : ∀ V W, T.par V = V → ∀ f g, Spacelike f g →
     T.field V f * T.field W g = T.field W g * T.field V f
   local_odd : ∀ V W, T.par V = -V → T.par W = -W → ∀ f g, Spacelike f g →
