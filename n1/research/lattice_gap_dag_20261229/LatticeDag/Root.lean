@@ -7,6 +7,8 @@ import LatticeDag.Charges
 import LatticeDag.FieldNodes
 import LatticeDag.Ring
 import LatticeDag.SectorNodes
+import LatticeDag.Mirror
+import LatticeDag.OneCoupling
 import LatticeDag.Xi
 import LatticeDag.XiPair
 import LatticeDag.XiTransfer
@@ -36,7 +38,6 @@ structure ChargeLeaves (P : Programme) : Prop where
   chiral : Charges.ChiralLabels P
   variations : Charges.CurrentVariations P
   reflection : Charges.Reflection P
-  mirror : Charges.MirrorAnomaly P
   decay : Charges.PowerDecay P
   log : Charges.LogLower P
   witness : Charges.ChargeWitness P
@@ -100,9 +101,10 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
   have lr := FieldNodes.lorentzRestored_of_leaves fields closed chosen
   have inj : Charges.MixtureInjective P := fun s _ => FieldNodes.mixtureInjective_of_leaves fields closed chosen s
   have su := Charges.supercharges_of_leaves fo lr c.scale c.algebra c.spin c.action
-  have mu := Charges.currentMultiplet_of_leaves fo lo lr su inj tie c.scale c.chiral c.variations c.reflection c.mirror
+  have mi := Charges.mirrorAnomaly_of_leaves fo lo lr su inj c.algebra c.spin c.chiral c.variations c.reflection
+  have mu := Charges.currentMultiplet_of_leaves fo lo lr su inj tie c.scale c.chiral c.variations c.reflection mi
     c.decay c.log
-  have an := Charges.anomalyNonzero_of_leaves tie c.mirror c.decay c.log
+  have an := Charges.anomalyNonzero_of_leaves tie mi c.decay c.log
   have st := Charges.stressTranslates_of_leaves fo lo lr su mu inj c.witness
   have la : Ring.LabelAlgebra P := fun s e =>
     Ring.labelRules (c.scale s e).a_pos.ne' (c.algebra s e).antib (c.algebra s e).mixed (c.algebra s e).δb_der

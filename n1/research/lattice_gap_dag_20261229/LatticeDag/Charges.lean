@@ -154,9 +154,8 @@ def Reflection : Prop := ∀ s, EnergyZero (P.limit s).T → ReflectionT (P.limi
 
 /-! ## Leaves of `AnomalyNonzero` -/
 
-/-- **Leaf.** The two anomaly terms vanish together.
-Source: [OA Supercharge algebra, proof of Theorem 3, first step: the reflection of one axis]. Owner: nobody.
-Closest theorem: none. -/
+/-- The two anomaly terms vanish together. **Proved** from other leaves: `mirrorAnomaly_of_leaves` in `Mirror.lean`.
+Source: [OA Supercharge algebra, proof of Theorem 3, first step: the reflection of one axis]. -/
 def MirrorAnomaly : Prop := ∀ s, EnergyZero (P.limit s).T → (
   (P.limit s).T.rb • (P.limit s).T.F = 0 ↔ (P.limit s).T.r • (P.limit s).T.Fb = 0)
 

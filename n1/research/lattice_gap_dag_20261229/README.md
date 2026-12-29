@@ -17,9 +17,12 @@ A leaf is one Lean proposition that one pull request could prove. `final_of_leav
 | `Charges.lean` | `Supercharges`, `CurrentMultiplet`, `AnomalyNonzero`, `StressTranslates` (with the merged theorems of #1725, #1737 and #1743) |
 | `Ring.lean` | `Curl`, `RotationsOnCohomology`, `Expansion`, `Ring` |
 | `PointProducts.lean` | **proved**: products of two fields at one time, from two sector leaves |
+| `Mirror.lean` | **proved**: the two anomaly terms vanish together, from charge and field leaves |
 | `PairConstant.lean` | **proved**: the two-point function of `φ` is constant in every mixture, from four charge leaves |
 | `XiPair.lean`, `XiTransfer.lean` | `XiNonzero`: from the small torus to `ξ` |
 | `XiKernel.lean`, `XiSymmetry.lean` | `EuclideanSymmetry` of the `ξ` part |
+| `Xi.lean` | `PairSaturation`, `PlusField`, `PeriodicFunctional` of the `ξ` part |
+| `OneCoupling.lean` | **proved**: one coupling and one sequence of periods with vacuum energy to zero and bounded deficit |
 | `SectorNodes.lean` | `Disintegration`, `SectorExpansion`, `SectorContinuation`: from the mixture to one vacuum |
 | `Checks/` | small models in which leaves hold together. They test quantifiers, not physics |
 
