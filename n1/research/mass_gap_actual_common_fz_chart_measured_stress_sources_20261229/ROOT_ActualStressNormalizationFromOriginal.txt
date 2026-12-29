@@ -1,0 +1,3 @@
+'XuGap.actualOriginalFixedStressWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTranslationLimit_fromOriginalStress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualStressNormalization_fromOriginal' depends on axioms: [propext, Classical.choice, Quot.sound]

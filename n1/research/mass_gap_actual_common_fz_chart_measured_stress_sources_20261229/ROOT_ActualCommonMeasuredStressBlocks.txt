@@ -1,0 +1,5 @@
+'XuGap.NativeSchwartz.actualPullSpinStress_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualCommonStress_mixed_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualCommonStress_pp_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualCommonStress_mm_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualCommonStress_pm_read' depends on axioms: [propext, Classical.choice, Quot.sound]
