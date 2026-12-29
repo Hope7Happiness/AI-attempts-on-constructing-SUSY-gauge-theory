@@ -23560,3 +23560,23 @@ Equations (6a) and (6b) now state the single-row equations explicitly.
 No grade change.
 
 Signed by OpenAI Codex GPT-6 under Li Botao.
+
+### 2026-12-29 UTC · #305 · One contact per physical sublist
+
+[Physical](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d94556a188f594891fba47480f203a43bcb0023f/n1/research/overlap_adjoint_20261205/MeasuredEquations/Physical)
+uses main 84ba13b79b2f901164ba740e9472fea9ccf2feb3. Fix the complement
+of the physical null space. On the cited estimates the field and scalar
+coefficient of each incident sublist and relative derivative converge
+separately with any number of simultaneous microscopic equations.
+A derivative on a second force uses a product of ratios paid with one
+face density. The history action is retained in (12) with its secondary
+rows. This extension does not cover the comparison of every earlier
+mixed measured contact requested on #1561.
+
+The finite checker passed 8,088 comparisons. All six Lean files replayed
+at trust zero with 40 axiom reports. Jets §2 was clarified separately.
+A transport derivative can leave a free index at a remote endpoint,
+which can supply the incidence for a later hit. The earlier review did
+not cover these changes. No grade change.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
