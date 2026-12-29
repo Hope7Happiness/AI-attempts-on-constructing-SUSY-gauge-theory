@@ -40,6 +40,14 @@
     "prints": 2,
     "sha256": "b29c119279a9d851a79cdaba462b1e0ff980381c980491675a02f6c1ea5f6256"
   },
+  "D4Bridge.AggregateRows": {
+    "imports": [
+      "D4Bridge.ProjectAverage"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/AggregateRows.lean",
+    "prints": 2,
+    "sha256": "65c0fecf9dfb7adf6c57beec0483663fb9dda0ccccdef38fd53dc88850466a93"
+  },
   "D4Bridge.AngleSamples": {
     "imports": [
       "D4Bridge.BilinearMoments"
@@ -185,6 +193,14 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/AnnularTransport.lean",
     "prints": 1,
     "sha256": "acb6be11c2c9ac37a329f96fb570d398d4f462e4a837ac7f2af074dd20cb8ddc"
+  },
+  "D4Bridge.AverageSector": {
+    "imports": [
+      "D4Bridge.RotatedSample"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/AverageSector.lean",
+    "prints": 3,
+    "sha256": "2cd6c477090dbc53de3acc029409ac5ea8b49705a7105f41d3b2d44dd3f564b7"
   },
   "D4Bridge.AxialGeneration": {
     "imports": [
@@ -695,6 +711,14 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/CompactCoordinates.lean",
     "prints": 7,
     "sha256": "693922d9a50b5b13ce9cd3d1c0d38f1d424db1ba46a24440cf42f4758efbc89c"
+  },
+  "D4Bridge.CompactRotationGap": {
+    "imports": [
+      "D4Bridge.FiniteRotationGap"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/CompactRotationGap.lean",
+    "prints": 2,
+    "sha256": "54bc1e547019de8e74dc3f82faeb1c66bef1da6ab3d9310dc59d009b011b0ea8"
   },
   "D4Bridge.ComplexShear": {
     "imports": [
@@ -1360,6 +1384,14 @@
     "prints": 1,
     "sha256": "4f8d55262389faf07c78ec42d01db068e853108f48acbfa97fe69db17015864a"
   },
+  "D4Bridge.FiniteAverage": {
+    "imports": [
+      "D4Bridge.RotationHull"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FiniteAverage.lean",
+    "prints": 2,
+    "sha256": "f9f38e984ddcb977ae09cafed9c7c697cebb2dd4db3456eab251be5fbb5c327e"
+  },
   "D4Bridge.FiniteComparisons": {
     "imports": [
       "D4Bridge.RowSeparation"
@@ -1403,6 +1435,14 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FiniteRestriction.lean",
     "prints": 4,
     "sha256": "fab4b79a04980e5748afcd487e8ed4211d7bbe9f9209fd7ae0a2f6c74728d4ba"
+  },
+  "D4Bridge.FiniteRotationGap": {
+    "imports": [
+      "D4Bridge.AggregateRows"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FiniteRotationGap.lean",
+    "prints": 1,
+    "sha256": "e0f61e22a30df1c47b199e57c6ed037e434fe1785d91a2280dbc814eee3db0b8"
   },
   "D4Bridge.FiniteRows": {
     "imports": [
@@ -2202,6 +2242,15 @@
     "prints": 5,
     "sha256": "2bc77f8b3ae1af07b337c5edf261cfb3c965ff8a4209c513736b656bee2c129e"
   },
+  "D4Bridge.MovingRows": {
+    "imports": [
+      "D4Bridge.FiniteSensors",
+      "XuGap.PeriodicShell"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/MovingRows.lean",
+    "prints": 5,
+    "sha256": "fb382c8fcf5d1a86cdb7940498d7e34e3f39c43a8947be4f503e226d3d019768"
+  },
   "D4Bridge.NativePairing": {
     "imports": [
       "D4Bridge.SpinRows",
@@ -2263,6 +2312,14 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ObservedSpin.lean",
     "prints": 4,
     "sha256": "93f317862dc35964d083062cc515b1eca2fe2e22bfa65e7121e5ffc78a7c452b"
+  },
+  "D4Bridge.ObservedWard": {
+    "imports": [
+      "D4Bridge.MovingRows"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ObservedWard.lean",
+    "prints": 3,
+    "sha256": "c53a2b7df8dba898f7d8529a17b53e1e58b8208b032911c6627fc5da254dd1e8"
   },
   "D4Bridge.OddComponent": {
     "imports": [
@@ -3089,6 +3146,14 @@
     "prints": 2,
     "sha256": "70c38a947b878230d1236114d338fc6bd3f4f554c4377a16d9a0726a3deebcaa"
   },
+  "D4Bridge.ProjectAverage": {
+    "imports": [
+      "D4Bridge.AverageSector"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ProjectAverage.lean",
+    "prints": 5,
+    "sha256": "066471fef67e28c8ee1ca2d8f73cb6d1b3307b7ce305c2dc33ad5389b0c69383"
+  },
   "D4Bridge.ProjectedRead": {
     "imports": [
       "D4Bridge.ProjectedSlots",
@@ -3695,6 +3760,41 @@
     "prints": 1,
     "sha256": "2ce3cc9c09e10d066f5ae9edd9d29718ef105c44be581112e7ae01d13c3ad84a"
   },
+  "D4Bridge.RotatedSample": {
+    "imports": [
+      "D4Bridge.ObservedWard",
+      "D4Bridge.RotationTable",
+      "D4Bridge.ShellBasis"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RotatedSample.lean",
+    "prints": 4,
+    "sha256": "e1bceef1a43fd4ca0b40972b0f18d4c1756c7e01549319d06caaa5a6bfab1cdb"
+  },
+  "D4Bridge.RotationHull": {
+    "imports": [
+      "D4Bridge.RosterGap",
+      "XuGap.NeutralOrbit"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RotationHull.lean",
+    "prints": 3,
+    "sha256": "fea54af699ad65fb801d976463ada2b530b980ed016adc2b80e46f28e0fe85ec"
+  },
+  "D4Bridge.RotationRule": {
+    "imports": [
+      "D4Bridge.FiniteAverage"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RotationRule.lean",
+    "prints": 3,
+    "sha256": "683b6168060cdbe19148d8f9a1e2c1c123452d7ec17bd3cb796675e285fcfdb5"
+  },
+  "D4Bridge.RotationTable": {
+    "imports": [
+      "D4Bridge.RotationRule"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RotationTable.lean",
+    "prints": 4,
+    "sha256": "a88b274a7d2d3cface5a18651466dba8971911eb86c9469cf8bd0e676a1a3460"
+  },
   "D4Bridge.RowComparisons": {
     "imports": [
       "D4Bridge.FiniteSensors",
@@ -4034,6 +4134,14 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ShearVectors.lean",
     "prints": 4,
     "sha256": "33f17e4838ec6f349f02d0cd528914be437f577dfaf73db5e5e9a36c48f354aa"
+  },
+  "D4Bridge.ShellBasis": {
+    "imports": [
+      "D4Bridge.MovingRows"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ShellBasis.lean",
+    "prints": 3,
+    "sha256": "49182a85d6a6e190721455d5a389c0e410c8784a8e26a3dcee5212cf46919280"
   },
   "D4Bridge.ShellVacuum": {
     "imports": [

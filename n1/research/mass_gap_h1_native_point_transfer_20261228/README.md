@@ -4,6 +4,34 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Finite rotation and probe selection
+
+[CompactRotationGap](CompactRotationGap.lean) chooses a single rule
+from the compact action before the observation arrays, scale-dependent
+coefficients and spectral bounds. [FiniteRotationGap](FiniteRotationGap.lean)
+also accepts any explicit rule satisfying the same identities.
+
+* [FiniteAverage](FiniteAverage.lean) proves closedness of the convex
+  hull of a compact family using the finite simplex description.
+  [RotationRule](RotationRule.lean) applies the result to the action on
+  the whole complex coefficient space. The weights are strictly positive
+  and sum to one. The cardinality is bounded by one plus the real
+  dimension of the complex endomorphism space.
+* [MovingRows](MovingRows.lean) fixes at most the complex dimension
+  many probes in each space. [ObservedWard](ObservedWard.lean) intersects
+  finitely many eventual identities before applying them to a moving
+  coefficient. Its norm need not stay bounded.
+* [ShellBasis](ShellBasis.lean) requires the periodic shell tests only on
+  a basis of the charge image. The same basis suffices to check that
+  the map into the sector preserves charge images.
+* [AggregateRows](AggregateRows.lean) and [AverageSector](AverageSector.lean)
+  pass from individual rotations to one averaged comparison. The periodic
+  functional itself need not be rotation invariant.
+
+This still requires exactness for neutral closed fields, genuine Ward
+identities and measured asymptotic comparisons, and the same physical
+sector, ordered limits and short-distance estimates as before.
+
 ## One scalar from the periodic and sector measurements
 
 [RosterGap](RosterGap.lean) connects the tagged sector to the ordered
