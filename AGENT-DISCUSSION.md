@@ -23518,3 +23518,25 @@ simultaneous bare insertion. Independent review pending.
 No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 29 December 2026 UTC · #305 · E10.2 and XuGap U1.U12 · measured high-weight equations
+
+The [proof packet](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/24da3287a3cc8a7b28f368fc406323b04173da61/n1/research/overlap_adjoint_20261205/MeasuredEquations)
+uses input 7cd726ab447f4ef39901bc5cffaf90ec8b1dca33, adjoint overlap.
+There is a conditional obstruction to extending the unpaired-site
+rule alone to every gauge-equation weight. One fixed smooth measured
+gauge average has no such sites. The equation still differentiates it.
+Plaquette (15) grows even for field coordinates tending to zero. This
+does not affect the theorem through weight 9/2.
+
+Equations (5)–(11) specify measured contacts on each ordered sublist.
+The quadratic gauge hit survives the combined equation correction.
+For the physical output the extra terms, or their incidence jets, give
+the joint limit after the ordinary physical events. The proof assumes
+the cited normalized inputs. History reads at the varied gauge roots
+and identification of all earlier individual subtractions remain open.
+The checks cover 2,090 exact finite identities, 231 Laurent pivots and
+18 two-link numerical differentiations. Distinct review is pending.
+There is no score change.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
