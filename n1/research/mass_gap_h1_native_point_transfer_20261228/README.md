@@ -4,6 +4,32 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Redundant angular tables
+
+[SlotMeasurementGap](SlotMeasurementGap.lean) admits an arbitrary
+finite table on the common tensor window. The inputs are the
+original slot maps, radial functions, measured defects, identity,
+ordered angular integrals and surface estimates. The theorem
+requires neither a monomial presentation of those maps nor
+independence of the radial functions.
+
+* [IntegralReaders](IntegralReaders.lean) and
+  [AngularColumns](AngularColumns.lean) give a linear choice of
+  polynomial coordinates on the whole angular input, including its
+  constant component. Polynomial presentations may have a kernel.
+* [ScalarGerms](ScalarGerms.lean) and [TrimGerms](TrimGerms.lean)
+  choose a sublist independent modulo eventual equality to zero.
+  Each chosen function keeps its own values on bounded intervals.
+  Recombination gives exact equality of the summed tables on
+  a common tail. This includes the case of rank zero.
+* [QualifySlots](QualifySlots.lean) first transfers the tail
+  identities and then repairs covariance in the original slot span.
+  The detecting comparisons are fixed before the sublist is chosen.
+  The output has at most the original number of terms, with the
+  same finite part and the same primitive in the local relation.
+  Exact agreement on a tail applies to the recombination step.
+  The final repair may change that sum by an exponentially small term.
+
 ## Exponentially small errors in covariance
 
 [DefectGap](DefectGap.lean) covers the case of a covariance error
