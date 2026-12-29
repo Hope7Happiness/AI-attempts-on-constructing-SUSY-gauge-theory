@@ -4,8 +4,8 @@
   "diagnostic_only": true,
   "systems": {
     "H1": {
-      "graded": 81.75,
-      "graded_exact": "327/4",
+      "graded": 83.25,
+      "graded_exact": "333/4",
       "closed_atomic_weight": 51,
       "atoms": 19,
       "complete_atoms": 10,
@@ -127,9 +127,9 @@
             "H1.A3",
             "H1.B1"
           ],
-          "grade": "1/2",
-          "basis": "Checked CommonCollision and tensor collision proof; the current gap theorem explicitly takes the lines premise.",
-          "remaining": "Discharge lines uniformly for each spatial direction in the common chart.",
+          "grade": "3/4",
+          "basis": "Actual original Energy(4),(5),(6),(20), Operators(24)-(27) and same selected Sectors sharp-time source establish the previously missing buffered same-field point-pair identity (P), uniform all-cut ordered weighted remainders, original finite-part common Ring collision and normalized shared line data. The one common polynomial table and already checked short radial/curl/window recipients supply both physical oriented Wilson lines mathematically under the original named H1 contracts. Exact main #1407 source-level proofs, two independent frozen three-quarter ACCEPTs in #1408, 21 immutable source pins and seven SHA256 references verified. No newly compiled full typed B2 constructor; diagnostic partial only.",
+          "remaining": "Instantiate actual selected ContinuumFields/J/MultipletChart and normalized original FZ/primitive/table with A2/A3/B1; register original same-source (P) and all-cut remainders in Lean; construct exact B7 common collision and both oriented WilsonAlong separated words on that chart for all c,t and directions, including reflected phase, and independent replay/review.",
           "evidence": [
             {
               "path": "n1/research/mass_gap_formal_20261227/XuGap/CommonCollision.lean",
@@ -145,6 +145,121 @@
               "path": "n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean",
               "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
               "blob_sha": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
+            },
+            {
+              "path": "n1/research/mass_gap_native_actual_common_circle_surface_source_dec29/Native-CircleInputs-1397-actual-one-PolynomialRows-covariance-moments-WilsonIdentity-original-source-947local-dec29.md",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "d4e83c1032805ecd1731914029195d8a480af7b3"
+            },
+            {
+              "path": "n1/research/mass_gap_native_actual_common_circle_surface_source_dec29/Native-SurfaceRemainders-1397-original-pair-dampedCut-source-registration-947local-dec29.md",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "9166690e5584e5a526223efbcefe17659a5f8ee7"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_original_origin_pair_and_stress_registration_20261229/Native-SurfaceRemainders-exact-original-Energy4-Operators27-buffered-pair-and-all-cuts-947local-dec29.md",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "8c90544a2e52ab90c87ef532e64b6713a31fac27"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_original_origin_pair_and_stress_registration_20261229/Native-actual-PointForm-original-Energy-band-block-registration-947local-dec29.md",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "cb487fb93dac1d51f4f8d9c43e27e1d98efa12f9"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_original_origin_pair_and_stress_registration_20261229/Native-actual-original-origin-Energy24-Sectors-sharp-time-compact-sample-947local-dec29.md",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "70e54655ad399548dad2af7ac90ea7c6b2643042"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/SurfaceTrace.lean",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "975ed17e9cc60f9a2602b8d46e06bb48bbc8d7c1"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/SurfaceCurl.lean",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "c6701b2c5ab0bcd0db6faf6936f7a4e397cf5dea"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ShortRadial.lean",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "1f667ada279f9569aca4e72f53e16bb9b950da6d"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/WindowExpansion.lean",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "645452237efc436fa53efbbc89ac40dd2652b98f"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/RecoveredWord.lean",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "4eeb73dcf35cc4555db58c3821bc7c6e250517fb"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/AnnularWords.lean",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "198116501e672d42ac9a4e213f5f1204a1f02881"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/CommonCollision.lean",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "7aafd3ef18ee94a955e10314b9b015fec5bdd062"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/SurfaceCircles.lean",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "ed77182932669f4e6a255711b3ec0b99637b1bf7"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/BothCircles.lean",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "bc8afdb2b092241be343e929ea6fcf2bbdd1804c"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_fz_chart_circle_helpers_replay_20261229/ActualFaithfulChart.lean",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "7f00e0309fdcfa7791739581861f3248e905eb09"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SlotMeasurementGap.lean",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "dee2820f8cf49f04d49722ead4f78db1b7cbd786"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_schedule_expansion_operators_dec27.md",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "f372b94642123f4cdaf66743b9c0386515359e29"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "5fdc4007b02847b5bae766d53876d553a19fee4e"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_schedule_sectors_dec26.md",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "6796a9758621aeedf3eb7ae0f3dc992f681d19de"
+            },
+            {
+              "path": "n1/research/mass_gap_20261227/gap_separated_descent_dec27.md",
+              "commit": "64842e009d2e15e917b1382bfa2d96f841995282",
+              "blob_sha": "a046b43518cbd0b8e5e67475ab84aad0e2a076db"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_original_origin_pair_and_stress_registration_20261229/H1-B2-frozen-independent-three-quarter-600-dec29.md",
+              "commit": "d357afb541a38b4f68a1e924889355c0ffed3de0",
+              "blob_sha": "2a5bb38e3babcfa9b36567982d02265923d22193"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_original_origin_pair_and_stress_registration_20261229/H1-B2-945-frozen-criterion-3quarter-independent-review-dec29.md",
+              "commit": "d357afb541a38b4f68a1e924889355c0ffed3de0",
+              "blob_sha": "fe8495d69f2e2d9b91b6b11763465174095b58f9"
+            },
+            {
+              "path": "n1/research/mass_gap_actual_original_origin_pair_and_stress_registration_20261229/Native-original-P-and-B2-frozen-independent-600-dec29.md",
+              "commit": "d357afb541a38b4f68a1e924889355c0ffed3de0",
+              "blob_sha": "2ebcbb1a9942a9d3e2cb50d74022fb04442d48fa"
             }
           ],
           "open_dependencies": [
