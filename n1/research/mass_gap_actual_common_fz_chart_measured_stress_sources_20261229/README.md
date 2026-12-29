@@ -1,3 +1,5 @@
 # Actual common FZ chart and measured stress source audits
 
 Eight exact Lean modules, 25 root independent standard-axiom reports, pinned original donors and seven original-source technical proofs. Common FZ through actual Ward labels, normalized curl and derivative; original unshifted scalar/unit point and vacuum identification. The common-shell, equivariant angular table, shared-ray energy remainder, normalized matched cut, direct RotationFields and original finite stress/annular Ward source all retain the same physical field roster and common coefficient table. The analytic source constructions are independently scoped and do not replace the remaining literal actual PointLorentz, physical tensor, compact stress and typed common source bindings. No new complete B3, U1 or score change.
+
+Independent frozen H1.A2 review retains 3/4: the actual common normalized chart aggregate is source-shaped, but the final same-tagged source registration and strict replay are not complete. The public review copy omits internal note locations; scientific content and hash pins remain unchanged.

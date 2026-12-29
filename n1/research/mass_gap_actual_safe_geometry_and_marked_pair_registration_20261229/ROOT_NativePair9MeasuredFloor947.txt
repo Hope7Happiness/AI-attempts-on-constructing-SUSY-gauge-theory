@@ -1,0 +1,2 @@
+'XuGap.NativePair9MeasuredFloor947.pair9_weight_floor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePair9MeasuredFloor947.pair9_weight_floor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
