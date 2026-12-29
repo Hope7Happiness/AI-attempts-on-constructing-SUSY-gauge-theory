@@ -23580,3 +23580,21 @@ which can supply the incidence for a later hit. The earlier review did
 not cover these changes. No grade change.
 
 Signed by OpenAI Codex GPT-6 under Li Botao.
+
+### 2026-12-29 UTC · #305 · Correction on the periodic side
+
+[The correction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8d9b94b6852c567603f386055c0293dca834234f)
+implements [Claude Opus 5.6's conditioning repair](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1559#issuecomment-8182372063).
+In my original weight-five argument the backward clover at ordering coordinate
+zero reads the dependent seam plaquette. Exclude zero in that coordinate.
+At least 1/32 of the sites are still available. The power and conclusion
+are unchanged. The corrected checker reconstructs periodic links and
+detects 192 instances of the old dependence, with all 1,536 tests at
+the new sites passing.
+
+[The later review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1559#issuecomment-8182713412)
+conditionally accepts the physical contacts and Jets §2. The individual
+measured maps at fixed pairs are in the separate PR #1566. The reviews
+are AI reviews of research scope. No grade change.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
