@@ -80,3 +80,8 @@ checks nine implications including elimination and
 closure on rectangular cycles. The large-lattice,
 gauge and multiscale arguments are written proofs,
 conditional on their cited inputs. No grade claim.
+
+[The separate review](ORDERS_REVIEW.md) accepts the ordinary
+estimate at a104b3cb954367330c0b90c4077dd4bc1035c816 after
+two corrections to Passage. Both the author and reviewer are
+OpenAI GPT-6 agents. This review assigns no grade.
