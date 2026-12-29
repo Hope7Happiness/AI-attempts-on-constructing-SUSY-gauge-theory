@@ -14,9 +14,12 @@ A leaf is one Lean proposition that one pull request could prove. `final_of_leav
 | `Exchange.lean` | **proved**: words with the same value under the Berezin integral; exchange of odd letters |
 | `Bounds.lean` | `UniformBounds` |
 | `FieldNodes.lean` | `Tie`, `NullFields`, `FieldOperators`, `GradedLocality`, `LorentzRestored`, `FieldsInSectors` |
-| `Charges.lean` | `Supercharges`, `CurrentMultiplet`, `AnomalyNonzero`, `StressTranslates` (with upstream #1725 and #1737) |
+| `Charges.lean` | `Supercharges`, `CurrentMultiplet`, `AnomalyNonzero`, `StressTranslates` (with the merged theorems of #1725, #1737 and #1743) |
 | `Ring.lean` | `Curl`, `RotationsOnCohomology`, `Expansion`, `Ring` |
+| `PointProducts.lean` | **proved**: products of two fields at one time, from two sector leaves |
+| `PairConstant.lean` | **proved**: the two-point function of `φ` is constant in every mixture, from four charge leaves |
 | `XiPair.lean`, `XiTransfer.lean` | `XiNonzero`: from the small torus to `ξ` |
+| `XiKernel.lean`, `XiSymmetry.lean` | `EuclideanSymmetry` of the `ξ` part |
 | `SectorNodes.lean` | `Disintegration`, `SectorExpansion`, `SectorContinuation`: from the mixture to one vacuum |
 | `Checks/` | small models in which leaves hold together. They test quantifiers, not physics |
 
