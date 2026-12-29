@@ -197,6 +197,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_magnetic_theta_20261228`](mass_gap_magnetic_theta_20261228) | 8 | Magnetic theta reconstruction and two-axis relative gap in Lean |  |
 | [`n1/research/mass_gap_magnetic_two_plane_20261228`](mass_gap_magnetic_two_plane_20261228) | 10 | Actual smooth magnetic two-plane gap (original Haar rectangle) |  |
 | [`n1/research/mass_gap_magnetic_weak_core_20261228`](mass_gap_magnetic_weak_core_20261228) | 7 | Magnetic weak Gaussian kernel and maximal annihilator gap |  |
+| [`n1/research/mass_gap_mass_flux_and_sharp_magnetic_readings_20261229`](mass_gap_mass_flux_and_sharp_magnetic_readings_20261229) | 41 | Two-interval energy selection and the magnetic gap from two readings |  |
 | [`n1/research/mass_gap_native_actual_OCCC_patch_rank_and_color_moments_20261228`](mass_gap_native_actual_OCCC_patch_rank_and_color_moments_20261228) | 11 | Native GW actual occupied comparison, patch energy and color moments |  |
 | [`n1/research/mass_gap_native_actual_circle_and_occupied_chronology_audits_20261229`](mass_gap_native_actual_circle_and_occupied_chronology_audits_20261229) | 23 | Original native circle and regular occupied chronology source audits |  |
 | [`n1/research/mass_gap_native_actual_common_circle_surface_source_dec29`](mass_gap_native_actual_common_circle_surface_source_dec29) | 3 | Original common circle polynomial table and damped surface remainders |  |
