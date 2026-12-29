@@ -18,27 +18,28 @@ Consider operators `Q = d_0 + Q_1 + Q_2 + …` on `𝒪` with these properties.
 
 * **(G)** `Q_n` raises the ghost number by 1, lowers the number of `b`'s by `n`, raises the number of derivatives by `2n`, and is
   invariant under the dotted `SL_2`.
-* **(C)** `Q_n` is a differential operator of order at most `n+1` in the letters, and `Q_n(1) = 0`.
+* **(C)** `Q_1` is a differential operator of order at most 2 in the letters. Each later `Q_n` has some finite order.
 * **(N)** `Q² = 0` in each degree `n`.
 
-**Theorem 1.** There are unique numbers `α, β` with
+**Theorem 1.** There are unique numbers `α, β`, and an operator redefinition `Y = Y_2 + Y_3 + …` with ghost number zero that lowers the number of `b`'s
+by at least two, such that
 
-    Q_1 = α d_1 + β X',        Q_n = α^n d_n   for all n ≥ 2.                               (2)
+    e^{-Y} Q e^{Y} = d_0 + (α d_1 + β X') + α² d_2 + α³ d_3 + … .                           (2)
 
-Conversely (2) has all the properties for every `α, β`.
+If `Q_n` has order at most `n+1` for all `n`, then `Y = 0`. Conversely the right side of (2) has all the properties for every `α, β`.
 
 **Theorem 2.** Suppose in addition that there is a bilinear product `A⋆B = AB + P_1(A,B) + …` on gauge-invariant operators for which
 `Q` is a graded derivation, where `P_1` lowers the number of `b`'s by one. Then `β = 0`.
 
-So `Q_2, Q_3, …` contain no new information, on any operator and at any derivative order. Property (C) is what connected graphs
-through one operator insertion give: a graph with `n` loops touches at most `n+1` letters. Translation invariance is not
-assumed. It follows.
+So `Q_2, Q_3, …` contain no new information, on any operator and at any derivative order. In perturbation theory a connected graph with `n` loops through one
+insertion touches at most `n+1` letters, so there even `Y = 0`. Translation invariance is not assumed. It follows up to `Y`. [descent.md](descent.md) identifies `α` with the
+residue of the propagator.
 
-The theorem rests on a cohomology computation that uses neither (G) nor translations.
+The theorem rests on a vanishing result that uses neither (G) nor translations.
 
 **Theorem 3.** With all algebraic cochains, `L^{⊗k}` the tensor power of the adjoint module and `Der R` the derivations of `R`:
 
-* (a) `H^j(L; L^{⊗k}) = 0` for `k ≥ 3` and `j ≤ 2`;
+* (a) `H^j(L; L^{⊗k}) = 0` for all `j < k`;
 * (b) `H²(L; L⊗L)` is an extension of `Der R ⊗ Der R` by a copy of `R`, up to parity.
 
 The second part of (b) is where `X'` lives, and the copy of `R` is the triangle with a position-dependent coupling `h(x,θ)`.
@@ -51,14 +52,14 @@ letter `C^a(z,θ)` is evaluation at the point `(z,θ)`, and
 values are polynomials and no completion is needed. The homogeneous cochains form a direct summand of all cochains. The part of
 `[d_0, X]` with `l+1` outputs is the Chevalley–Eilenberg differential `δX`.
 
-**Lemma 1.** Under (G) and (C) only `n+1` letters to 2 letters occurs, for `n ≥ 1`. Its kernel has the form
+**Lemma 1.** Let `X` satisfy (G) with `n ≥ 1` and take `m` letters to `l`. Then `l = m+1-n`. If `m ≤ n+1` only `l = 2` occurs, and the kernel has the form
 
-    X_n( C(z_1) … C(z_{n+1}) ) = (p∧q)^n φ(z_i·p, z_i·q) C(p) C(q),                         (3)
+    X( C(z_1) … C(z_{n+1}) ) = (p∧q)^n φ(z_i·p, z_i·q) C(p) C(q),                         (3)
 
-with a colour tensor in each coefficient of `φ`. Here `p, q` are the derivatives acting on the two output letters. An operator
-with `n+1` inputs and one output letter that lowers the number of `b`'s by `n` and preserves the ghost number is zero.
+with a colour tensor in each coefficient of `φ`. Here `p, q` are the derivatives acting on the two output letters. An invariant operator that lowers the number of
+`b`'s by `n ≥ 1`, raises the number of derivatives by `2n` and has at most one output letter is zero.
 
-*Proof.* The changes in ghost number and `b` number give `l = m+1-n`, and `m ≤ n+1` leaves `l = 2, 1, 0`. The kernel is an
+*Proof.* The changes in ghost number and `b` number give `l`, and `m ≤ n+1` leaves `l = 2, 1, 0`. The kernel is an
 `SL_2` invariant polynomial in the vectors `z_i` and the output derivatives, of degree `deg_p - deg_z = 2n`. By the first
 fundamental theorem it is a polynomial in the pairings `z_i·p`, `z_i∧z_j` and, for two outputs, `p∧q`. With one output or none each
 generator has `deg_p ≤ deg_z`, so the kernel vanishes. This also proves the last sentence. With two outputs a monomial with `r`
@@ -68,25 +69,27 @@ factors `z_i∧z_j` contains `n+r` factors `p∧q`. The identity
 In words: the derivatives on each input split binomially between the two outputs with weights that depend only on their total
 numbers, followed by `n` antisymmetric pairs of derivatives. [solve.py](solve.py) uses exactly these unknowns.
 
-## 3. Distinct points
+## 3. Isolated points
 
-Let `k ≥ 1`, `O = C[z_1,…,z_k]`. For a linear form `ℓ` on `C²` put `Δ_ℓ = Π_{i<j} ℓ(z_i-z_j)`. Let `B` be any localization of `O` in
-which some `Δ_ℓ` is invertible, `L_B = B ⊗ L`, `M_i = g ⊗ B[θ_i]` and `M = M_1 ⊗_B … ⊗_B M_k`, where `f ∈ L_B` acts on `M_i` through
-`f(z_i, θ_i)`. All cochains are `B`-linear, and `H^j(L; L^{⊗k} ⊗_O B) = H^j(L_B; M)`.
+Let `O = C[z_1,…,z_k]`. For a bounded complex `K` of `O`-modules let `Φ^j(K)` be the cohomology of the total complex of `C^•(L; K ⊗_O L^{⊗k})`, where `L` acts on the
+second factor. So `Φ^j(O) = H^j(L; L^{⊗k})`. Since `L^{⊗k}` is free over `O` and each `C^j(L; ·)` is exact, `Φ` takes quasi-isomorphisms to isomorphisms and
+triangles to long exact sequences.
 
-**Proposition 1.** `H^j(L_B; M) = 0` for `j < k`.
+**Proposition 1.** Let `Σ ⊂ {1,…,k}` and let `E` be an `O`-module on which, for some linear form `ℓ` on `C²`, `ℓ(z_i-z_l)` is invertible for all `i ∈ Σ` and `l ≠ i`. Then `Φ^j(E) = 0` for `j < |Σ|`.
 
-*Proof.* With `e_i(x) = Π_{j≠i} (ℓ(x)-ℓ(z_j))/(ℓ(z_i)-ℓ(z_j))` we have `e_i(z_j) = δ_ij`. So evaluation maps `L_B` onto
-`S = ⊕ S_i`, `S_i = g ⊗ B[θ_i]`. The kernel is `J = g ⊗ I[θ]`, where `I ⊂ B[x]` is the ideal of polynomials that vanish at all `z_i`. It acts
+*Proof.* Let `B` be `O` with these elements inverted, `L_B = B ⊗ L`, `M_i = g ⊗ B[θ_i]`, where `f ∈ L_B` acts through `f(z_i, θ_i)`. Put `M = ⊗_{i∈Σ} M_i` and
+`E' = E ⊗ ⊗_{l∉Σ} M_l`, tensor products over `B`. All cochains are now `B`-linear and `Φ^j(E) = H^j(L_B; E'⊗M)`. For `i ∈ Σ` put
+`e_i(x) = Π_{l≠i} (ℓ(x)-ℓ(z_l))/(ℓ(z_i)-ℓ(z_l))`, with `l` running over all other points. Then `e_i(z_i) = 1` and `e_i(z_l) = 0` for `l ≠ i`. So evaluation at the points of `Σ` maps `L_B` onto
+`S = ⊕_{i∈Σ} S_i`, `S_i = g ⊗ B[θ_i]`. The kernel is `J = g ⊗ I[θ]`, where `I ⊂ B[x]` is the ideal of polynomials that vanish at all `z_i`, `i ∈ Σ`. It acts
 trivially on `M`, which is free of finite rank. The Hochschild–Serre spectral sequence is
 
-    E_2^{a,b} = H^a( S; H^b(J; B) ⊗_B M )  ⇒  H^{a+b}(L_B; M).                                (4)
+    E_2^{a,b} = H^a( S; H^b(J; E') ⊗_B M )  ⇒  Φ^{a+b}(E).                                    (4)
 
-*Step 1. A product of elements of `b+1` different `S_i` acts as zero on `H^b(J;B)`.* For `u_r ∈ g[θ]` and `a_r ∈ B[x]`
+*Step 1. A product of elements of `b+1` different `S_i` acts as zero on `H^b(J;E')`.* For `u_r ∈ g[θ]` and `a_r ∈ B[x]`
 the Lie derivatives along `u_0 a_0, …, u_b a_b` act on the cochains of `J`. Their product is multilinear in the `a_r`, so it is defined for
-every `P(x_0,…,x_b) ∈ B[x_0,…,x_b]` in place of `a_0(x_0)⋯a_b(x_b)`. A `b`-cochain has `b` arguments, so in every term two of the `b+1`
-derivatives hit the same argument, and the term depends on `P` only through its restriction to some `x_r = x_{r'}`. Take
-`P = Π_{r<r'} ℓ(x_r - x_{r'}) · Π_r e_{i_r}(x_r)` with distinct `i_r`. The product is zero on cochains. On cohomology `J` acts
+every `P(x_0,…,x_b)` in place of `a_0(x_0)⋯a_b(x_b)`. Take `P = Π_{r<r'} ℓ(x_r - x_{r'}) · Π_r e_{i_r}(x_r)` with distinct `i_r ∈ Σ`. Each derivative hits the
+coefficient module `E'` or one of the `b` arguments. On `E'` it acts through the values at the points `z_l` with `l ∉ Σ`, where `e_{i_r}` vanishes. So all `b+1` hit arguments, and two of them hit the
+same one. That term depends on `P` only through its restriction to some `x_r = x_{r'}`, which is zero. Hence the product is zero on cochains. On cohomology `J` acts
 trivially, so there it equals `P(z_{i_0},…,z_{i_b})` times the product of the elements `u_r ∈ S_{i_r}`. The number in front is a unit of `B`.
 
 *Step 2.* Let `N` be an `S`-module on which the product of the augmentation ideals `𝔞_i` of any `b+1` different `S_i` vanishes. Then `N` has a finite
@@ -96,7 +99,9 @@ and `𝔞_iN` is killed by products over any `b` of the other indices. Use induc
 
 *Step 3.* On such a quotient `N'` the ideal `S' = ⊕_{i∉F} S_i` acts only on `M' = ⊗_{i∉F} M_i`. By Künneth
 `H^q(S'; N' ⊗ M) = N' ⊗ ⊗_{i∈F} M_i ⊗ H^q(S'; M')`, and `H^q(S'; M')` is a sum of products of `H^{q_i}(g[θ]; g[θ])` with `Σ q_i = q`. The group
-`H^0(g[θ]; g[θ])` is the centre of `g[θ]`, which is zero. So `q ≥ k - b` in every nonzero term, and `E_2^{a,b} = 0` for `a < k-b`. ∎
+`H^0(g[θ]; g[θ])` is the centre of `g[θ]`, which is zero. So `q ≥ |Σ| - b` in every nonzero term, and `E_2^{a,b} = 0` for `a < |Σ|-b`. ∎
+
+For the next statement let `k = 2`, `Σ = {1,2}`, `E = B`. Here `Φ^j(B) = H^j(L_B; M_1⊗M_2)`.
 
 **Proposition 2.** For `k = 2` the cup product `W_1 ⊗_B W_2 → H²(L_B; M_1⊗M_2)` is an isomorphism, where `W_i` is the free `B`-module of derivations
 `R → B[θ_i]` over evaluation at `z_i`, with basis `∂_1, ∂_2, ∂_θ, θ∂_1, θ∂_2, θ∂_θ`.
@@ -126,49 +131,57 @@ enough to see that their symbols give all of `E_2^{a,b}`, `a+b=2`.
 
 ## 4. Coincident points
 
-Let `D ⊂ C^{2k}` be the union of the diagonals `z_i = z_j`. Its codimension is two. This is the only place where the two complex
-dimensions of the problem enter. Choose more than `k(k-1)/2` pairwise independent forms `ℓ_α`. At a point off `D` each difference
-is killed by at most one of them, so `D` is the common zero set of the `Δ_α`. Let `Č` be the finite Čech complex
-`N → ⊕ N[1/Δ_α] → …` for `N = L^{⊗k}`. Its cohomology is `H^q_D(O) ⊗ g^{⊗k}[θ_1,…,θ_k]`, which vanishes for `q < 2`. The functor
-`C^j(L; ·)` is exact. Compute the double complex `C^j(L; Č^q)` in both ways. By Proposition 1 the terms with `q ≥ 1` have cohomology
-only for `j ≥ k`. This gives
+For a partition `π` of `{1,…,k}` with `|π|` blocks let `V_π ⊂ C^{2k}` be the subspace where the points of each block coincide. Its codimension is `2(k-|π|)`. This is the only place where the two complex
+dimensions of the problem enter. Put `E_π = H^{2(k-|π|)}_{V_π}(O)`. All other local cohomology of `O` along `V_π` vanishes.
 
-    H^j(L;L^{⊗k}) = 0  for j ≤ 1 < k,      H²(L;L^{⊗k}) = 𝒯_k  for k ≥ 3,
-    0 → 𝒯_2 → H²(L;L⊗L) → ⊕_α H²(L; (L⊗L)[1/Δ_α]),        𝒯_k = H^0( L; H²_D(O) ⊗ g^{⊗k}[θ] ).    (6)
+**Lemma 2.** In the derived category `O` has a finite filtration whose quotients are sums, over the partitions `π`, of complexes in degrees `≥ 2(k-|π|)`. Their terms are finite sums
+of localizations of `E_π` in which some `Δ^π_ℓ = Π ℓ(z_i-z_j)` is invertible, the product over all pairs `i, j` in different blocks.
 
-**`𝒯_k = 0` for `k ≥ 3`.** Two different diagonals meet in codimension four, so Mayer–Vietoris gives `H²_D(O) = ⊕_{i<j} H²_{D_ij}(O)`. The action
-of `L` preserves the summands. Let `m` be an invariant in the summand of `D_12`. A power of `ℓ(z_1-z_2)` kills `m`, and a polynomial that does not vanish
-identically on `D_12` acts injectively. The invariance extends `O`-linearly to `T a(x)` with `T ∈ g` and
-`a(x) = (ℓ(x)-ℓ(z_1))^s Π_{i>3}(ℓ(x)-ℓ(z_i))`. For large `s` only the point `z_3` contributes, with a polynomial factor that is nonzero on `D_12`. So the
-third factor of `m` is a `g`-invariant in `g[θ_3]`, hence zero. This proves (a).
+*Proof.* Let `X_m` be the closed set of points with at most `m` distinct `z_i`. Filter `O = RΓ_{X_k}O` by the `RΓ_{X_m}O`. The quotient for `m` is `RΓ(U; RΓ_{X_m}O)` with `U` the complement of
+`X_{m-1}`. Inside `U` the set `X_m` is the disjoint union of the smooth closed sets `V_π ∩ U` with `|π| = m`, so this is the sum of `RΓ(U; E_π)` shifted by `-2(k-m)`. Choose more
+than `k(k-1)/2` pairwise independent forms `ℓ_α`. At a point of `V_π ∩ U` the blocks are at distinct positions and each difference is killed by at most one `ℓ_α`, so some `Δ^π_{ℓ_α}` is not zero. Where it is not zero there are at least
+`m` distinct points. So these affine open sets lie in `U` and cover the support of `E_π` in `U`, and their Čech complex computes `RΓ(U; E_π)`. ∎
 
-**`𝒯_2 ≅ R`.** Put `ζ = z_1 - z_2`. Invariance under constants puts the colour in `(g⊗g)^g = C·Ω`. Invariance under `T x_i` and `Tθ` gives
+**Proof of Theorem 3(a).** Let `s(π)` be the number of blocks with one element. By Proposition 1 with `Σ` the set of these points, `Φ^a` of each localization of `E_π` in Lemma 2 vanishes for `a < s(π)`. So `π` contributes to `Φ^j(O)` only for
+
+    j ≥ 2(k-|π|) + s(π) = Σ_{blocks} ( 1 for size 1,  2(size-1) for size ≥ 2 ) ≥ k.            (6)
+
+The last step uses `2(size-1) ≥ size` for `size ≥ 2`. ∎
+
+In degree `j = k` only blocks of size one and two can contribute. In one complex dimension the codimension is `size-1` and the bound fails. There `H^1(L; L⊗L)` contains the class of Yang's `r`-matrix.
+
+**The case `k = 2`.** Let `D` be the diagonal and `U` its complement. The triangle of `RΓ_D O → O → RΓ(U;O)` and Proposition 1 on the localizations give
+
+    0 → 𝒯 → H²(L;L⊗L) → ⊕_α Φ²( O[1/ℓ_α(z_1-z_2)] ),        𝒯 = H^0( L; H²_D(O) ⊗ (g⊗g)[θ_1,θ_2] ).    (7)
+
+**`𝒯 ≅ R`.** Put `ζ = z_1 - z_2`. Invariance under constants puts the colour in `(g⊗g)^g = C·Ω`. Invariance under `T x_i` and `Tθ` gives
 `ζ_i m = 0` and `(θ_1-θ_2) m = 0`. So `m = [1/(ζ_1ζ_2)] (θ_1-θ_2) h(z_1,θ_1) Ω` with any `h ∈ R`, and all these are invariant.
 
-**The rest of `H²(L;L⊗L)`.** By Proposition 2 the image in (6) is a compatible family of elements of `W_1⊗W_2`. The `Δ_α` are pairwise coprime in the factorial
+**The rest of `H²(L;L⊗L)`.** By Proposition 2 the image in (7) is a compatible family of elements of `W_1⊗W_2`. The `ℓ_α(z_1-z_2)` are pairwise coprime in the factorial
 ring `O`, so the coefficients lie in the intersection of the localizations, which is `O[θ_1,θ_2]`. Thus the image is in
 `Der R ⊗ Der R`, and every such element is realized by a cup product. This proves (b). ∎
 
-The first class comes from the residue class `[1/(ζ_1ζ_2)]`, that is from the propagator. For three or more inputs there is no invariant residue.
+The first class comes from the residue class `[1/(ζ_1ζ_2)]`, that is from the propagator. [descent.md](descent.md) makes this explicit.
 
 ## 5. Proof of Theorems 1 and 2
 
-**Cocycles with property (G).** Such a cocycle `X_n` is homogeneous of degree `-2n` in the points and raises the `θ` degree by `n`.
+**First order.** Let `X` be a cocycle with (G), `n = 1`, of order at most 2. By Lemma 1 it takes two letters to two. It is homogeneous of degree `-2` in the points and raises the `θ` degree by one.
+The class in `𝒯` has degree `-2` and `θ` degree 1 for `h = 1`, so `h` is constant. In `Der R ⊗ Der R` degree `-2` requires two `∂_i` with
+constant coefficients, and `SL_2` and the `θ` degree leave `ε^{ij}θ_1 ∂_i⊗∂_j` and `ε^{ij}θ_2 ∂_i⊗∂_j`. The exchange of the two inputs
+maps one to minus the other, so one combination has the required symmetry. A primitive could be taken homogeneous and invariant since `SL_2` is reductive. It would have one output letter, and it vanishes by the last sentence of Lemma 1.
+So the space of such `X` has dimension at most two. It contains `d_1 ≠ 0` and `X'`. They are independent for every `g`: with all letters in a Cartan subalgebra the kernel of `d_1` vanishes, since it contains `ad_b` acting on that subalgebra, and the kernel of `X'` does not.
 
-* `n ≥ 2`. Theorem 3(a) with `k = n+1` gives `X_n = δY`. Since `SL_2` is reductive we can take `Y` homogeneous and invariant. Then `Y = 0` by the last
-  sentence of Lemma 1. So **`X_n = 0`**.
-* `n = 1`. The class in `𝒯_2` has degree `-2` and `θ` degree 1 for `h = 1`, so `h` is constant. In `Der R ⊗ Der R` degree `-2` requires two `∂_i` with
-  constant coefficients, and `SL_2` and the `θ` degree leave `ε^{ij}θ_1 ∂_i⊗∂_j` and `ε^{ij}θ_2 ∂_i⊗∂_j`. The exchange of the two inputs
-  maps one to minus the other, so one combination has the required symmetry. Again primitives vanish. So the space has dimension at most two. It contains `d_1 ≠ 0`
-  and `X'`. They are independent for every `g`: with all letters in a Cartan subalgebra the kernel of `d_1` vanishes, since it contains `ad_b` acting on that subalgebra, and the kernel of `X'` does not.
+**Higher order.** Let `E` commute with `d_0`, have (G) with `n ≥ 2` and finite order `M`. Then `E = [d_0, Y]` with `Y` of ghost number zero and order at most `M`. Indeed the part `E^M` of top order takes `M` letters to `l = M+1-n < M`, and the top
+part of `[d_0,E] = 0` says `δE^M = 0`. By Theorem 3(a) `E^M = δY^M`, where `Y^M` can be taken symmetric, homogeneous and invariant. It is zero when `l = 0`. The difference `E - [d_0,Y^M]` has order at most `M-1`, because the
+only other part of `[d_0,Y^M]` contracts both letters of `d_0b` or `d_0c` with `Y^M` and has order `M-1`. Continue downwards. If `M ≤ n+1`, each `Y^m` has `m-n ≤ 1` output letters and vanishes by Lemma 1, so then `E = 0`.
 
 **`X'` and the family.** `T_j` commutes with every `d_n`. Also `{d_n, H_i} = 0` for all `n ≥ 0`. Indeed by [fans.md (1)](../overlap_bf_quadratic_jets_20261229/fans.md)
 the kernel is the same up to the letters, which are `b^Dc^E - c^Db^E` for even inputs and `-c^Dc^E` with one ghost. Acting with `H_i` on the
 output gives `(p_i+q_i) c^Dc^E` times the kernel, and on the inputs `-Σ_j ∂_{z_j,i}` of the kernel. They cancel by translation covariance. The `H_i` anticommute
 with each other and the `T_j` commute, so `X'² = 0`. Hence `d(αh) + βX'` has square zero for all `α, β`.
 
-**Induction.** The degree-one part of `Q² = 0` says that `Q_1` is a cocycle, so `Q_1 = αd_1 + βX'`. Let `N ≥ 2` and suppose (2) holds below `N`. The degree-`N` parts of
-`Q² = 0` and of `(d(α)+βX')² = 0` differ by `[d_0, Q_N - α^N d_N] = 0`. The difference is a cocycle with property (G), hence zero. ∎
+**Induction.** The degree-one part of `Q² = 0` says that `Q_1` is a cocycle, so `Q_1 = αd_1 + βX'`. Let `N ≥ 2` and suppose that a redefinition by `Y_2, …, Y_{N-1}` has brought `Q` to the form (2) in all degrees below `N`. It keeps every order finite. The degree-`N` parts of
+`Q² = 0` and of `(d(α)+βX')² = 0` differ by `[d_0, Q_N - α^N d_N] = 0`. So `Q_N - α^N d_N = [d_0, Y_N]`, and conjugation with `e^{Y_N}` removes it without changing lower degrees. In each degree only finitely many steps matter. ∎
 
 **Theorem 2.** Take `A = B = O = κ(b,b)`. The degree-one part of the Leibniz rule is
 
@@ -186,5 +199,7 @@ which is not zero there. So `β = 0`. ∎
 * The two-letter outputs can be read as a bivector. The connected part of `Q² = 0` says that `Σ_n Q_n` is a graded Poisson bracket on the dual of `L` whose linear part is
   the Lie–Poisson bracket. The quantum supercharge is then a nonlinear deformation with a term of every degree, and Theorem 1 says that this
   deformation has one parameter besides the twist `X'`. The remaining part of `Q² = 0`, where both outputs are contracted, is a separate condition, satisfied by the fans.
-* Without (C) more freedom appears already at `n = 1`, for instance coefficients that depend on the number of letters.
+* At first order the bound on the order matters. Without it products of derivations and triangles in (6) with `j = k` appear, for instance coefficients that depend on the number of letters.
+* The step for `n ≥ 2` uses no rotation symmetry: two charges with the same `Q_1` and properties (C), (N) and the gradings differ by a redefinition `Y`. At first order `SL_2` is what
+  reduces `h(x,θ)` and `Der R ⊗ Der R` to the two numbers.
 * The proof gives uniqueness. Existence of all `d_n` is the content of the graph calculation used in #1437.
