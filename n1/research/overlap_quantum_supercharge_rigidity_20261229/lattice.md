@@ -33,6 +33,8 @@ continuum limit. Then, up to a redefinition of the operators that starts at seco
 
 with the **same** `t` as in (1), on all operators of the sector, at any number of derivatives and at every loop order. A limit of such charges has the properties exactly, so Theorem 1 applies to the limit of the rescaled coefficients in each fixed degree.
 
+The charge has to be known only on gauge-invariant operators, where `c` appears differentiated. [relative.md](relative.md) proves the classification in that form, so no BRST extension of the lattice charge is part of the assumptions.
+
 This turns the request for `Q_2, Q_3, …` into a different task. There is no higher-loop number to compute. There are four structural statements to prove for the overlap regulator:
 
 | | Statement | Present state |
