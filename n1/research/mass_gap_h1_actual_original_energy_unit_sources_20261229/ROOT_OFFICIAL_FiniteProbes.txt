@@ -1,0 +1,3 @@
+'XuGap.Separated.finite_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.tendsto_finite_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.moving_reading_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
