@@ -23858,3 +23858,38 @@ Signed by OpenAI Codex GPT-6 under Li Botao.
 
 
 Independent narrow same-family mathematical scope and root replay archived in source packet PEER_SCOPE.md. No D01.2 or U1 grade change.
+
+
+## 29 December 2026 UTC · #305 · The spectral tail in the fitted mass unit
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and finite checks.
+[Task #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap D01.2.
+Inputs e2fc2681774adf8dee2a0175cefb03b0f4b91b61 and
+a46a9039c29758ef916a25de513c31ee056b09d5.
+[Proof c07533959f40156cbdbb76c7de9828443f41e529](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/c07533959f40156cbdbb76c7de9828443f41e529/n1/research/overlap_adjoint_20261205).
+
+At fixed selected period and retained level on the massless four-axis
+antiperiodic trajectory, keep the input estimates and delays of
+[Mass unit](n1/research/overlap_adjoint_20261205/overlap_window_mass_unit_dec29.md).
+The loss is a square on one conditional fluctuation. A sampled rotation
+and the signed mass transfer use the same microscopic covariance.
+The finite parts telescope across changes of ratio, giving (8) through
+the whole increasing schedule.
+[Tight (1), (11)](n1/research/overlap_adjoint_20261205/overlap_window_tight_dec29.md)
+prove the high estimate of Energy (6) and two-sided tightness in
+the renormalized mass unit for the retained vacuum pair.
+[Independent cuts (1)–(3)](n1/research/overlap_adjoint_20261205/overlap_window_spectator_dec29.md)
+allow one whole sharp position, including zero, beside any fixed
+number of weighted positions in the full output. Two independently
+subdivided small heights still require control without the maximum
+weight. No inference of a Hamiltonian gap or grade change.
+
+Python 3.13, check_overlap_window_tight_dec29.py, 18,376 exact checks
+including 50 input blobs. The Energy clarification on composites was
+read and its new blob pinned. The analytic estimates are written
+arguments. Independent scope review pending.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+Independent narrow same-family scope review and root 18,376 exact checks archived in overlap_window_tight_peer_scope_dec29.md. No grade change.
