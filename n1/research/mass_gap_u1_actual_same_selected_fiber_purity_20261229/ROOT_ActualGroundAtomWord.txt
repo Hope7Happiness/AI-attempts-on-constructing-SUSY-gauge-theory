@@ -1,0 +1,8 @@
+'XuGap.ActualGroundAtom.backAct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGroundAtom.backPar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundAtomAct_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundAtomAct_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundAtomAct_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundAtomBack_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundWordParity_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundWordParity_back' depends on axioms: [propext, Classical.choice, Quot.sound]

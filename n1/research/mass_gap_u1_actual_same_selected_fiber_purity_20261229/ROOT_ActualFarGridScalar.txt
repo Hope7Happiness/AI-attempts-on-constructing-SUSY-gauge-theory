@@ -1,0 +1,6 @@
+'XuGap.actualFarN_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFarStep_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFarMean_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFarMean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFarMean_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFarMean_times_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

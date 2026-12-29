@@ -1,0 +1,7 @@
+'XuGap.actualGroundWord_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundWord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundWordColumn_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundWordCorner_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundWordCorner_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundWordCorner_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundWordCorner_right' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+Try this: ring_nf
+'XuGap.actualFarStep_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFarMean_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFarMean_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
