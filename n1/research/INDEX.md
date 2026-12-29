@@ -88,7 +88,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29`](mass_gap_d01_isolated_pair_mask_finite_obstruction_dec29) | 3 | Finite integrability obstruction for isolated low-pair products |  |
 | [`n1/research/mass_gap_d01_local_integer_charge_bare_startup_dec29`](mass_gap_d01_local_integer_charge_bare_startup_dec29) | 4 | Actual integer-charge projection and strong bare failed-action mark |  |
 | [`n1/research/mass_gap_d01_localized_overlap_energy_20261229`](mass_gap_d01_localized_overlap_energy_20261229) | 16 | Localized overlap spinors and the six-slot sharp comparison |  |
-| [`n1/research/mass_gap_d01_low_mode_moment_20261229`](mass_gap_d01_low_mode_moment_20261229) | 4 | One scalar moment for the exact-zero-mass aligned low comparison |  |
+| [`n1/research/mass_gap_d01_low_mode_moment_20261229`](mass_gap_d01_low_mode_moment_20261229) | 6 | One scalar moment for the exact-zero-mass aligned low comparison |  |
 | [`n1/research/mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29`](mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29) | 4 | Conditional original mixed distinct-probe recursion |  |
 | [`n1/research/mass_gap_d01_mixed_geometry_unbalanced_power_ultrasoft_dec29`](mass_gap_d01_mixed_geometry_unbalanced_power_ultrasoft_dec29) | 14 | Actual mixed lost-bulk geometry, strong flag action, power-ultrasoft and unbalanced native kernel source |  |
 | [`n1/research/mass_gap_d01_native_directional_loss_20261229`](mass_gap_d01_native_directional_loss_20261229) | 24 | Low modes missed by two stable observations |  |
