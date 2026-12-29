@@ -2,7 +2,7 @@
 
 [Statement and residual hypotheses](README.md) · [Kernel driver](verify.py) · [Source closure](sources.json)
 
-All 1,692 earlier Lean sources match [3f3877b75](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3f3877b758b0e6fb4d3ba88ab20580d445d37749). Another 53 inputs, including the common tagged A2 application and the scalar and unit labels, match [dc65fa8f2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dc65fa8f274f040cb0566e874df5f055e82c7bda). The five angular and scalar inputs match [67108e949](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/67108e949bd820ee70dc3dd8f90106a559732d00). The fifteen spectator and energy inputs match [dcd24b738](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dcd24b73865e8cf08d74828ac074b3e97cd0dda0). The new files use the module prefix `D4Bridge` and the namespace `XuGap.NativeSchwartz`.
+All 1,692 earlier Lean sources match [3f3877b75](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3f3877b758b0e6fb4d3ba88ab20580d445d37749). Another 53 inputs, including the common tagged A2 application and the scalar and unit labels, match [dc65fa8f2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dc65fa8f274f040cb0566e874df5f055e82c7bda). The five angular and scalar inputs match [67108e949](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/67108e949bd820ee70dc3dd8f90106a559732d00). The fifteen spectator and energy inputs match [dcd24b738](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dcd24b73865e8cf08d74828ac074b3e97cd0dda0). The 46 physical terminal inputs match [dec0da56c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dec0da56cb62d88d5c9b491839bf4f54d496937c). The new files use the module prefix `D4Bridge` and the namespace `XuGap.NativeSchwartz`.
 
 ## Source check
 
@@ -42,7 +42,7 @@ python3 -I -B -W error -u "$d/verify.py" --lean "$lean" \
 sha256sum "$d/sources.json" "$scratch/proofs/reports/PublicCheck.log"
 ```
 
-Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 2029 new public names again in one file importing only `D4Bridge.GramGap`.
+Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 2085 new public names again in one file importing only `D4Bridge.DottedThreshold`.
 
 | Layer | Modules | Distinct audited names |
 | --- | ---: | ---: |
@@ -51,14 +51,15 @@ Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit
 | Published A2 and scalar inputs | 53 | 178 |
 | Published angular and scalar inputs | 5 | 10 |
 | Published spectator and energy inputs | 15 | 38 |
-| This supplement | 617 | 2029 |
-| Total | 2,382 | 8,487 |
+| Published physical terminal inputs | 46 | 117 |
+| This supplement | 638 | 2085 |
+| Total | 2,449 | 8,660 |
 
-The new names comprise 1537 theorems and 492 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
+The new names comprise 1586 theorems and 499 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
 
 ```text
-bdc63a3b46ecfedc26924295a4f3c2e9d4cd75a40f96e2c5d0f6addbbcf89922  sources.json
-70553422ae382b55168e72ef524e35ee6f9fc3b2adb0ff52d8eba4c618d2b607  proofs/reports/PublicCheck.log
+8e17375f0f8c21703258376f565470c02633e3344b41602951e65b6987e84474  sources.json
+c416b9d0d8651f13c82835f0af5b4d69554ae7f3547210b2faad4f50b59c83de  proofs/reports/PublicCheck.log
 ```
 
-A second local check compared the returned logs and the staged bytes with every locked source and checked the same 2029 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.
+A second local check compared the returned logs and the staged bytes with every locked source and checked the same 2085 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.

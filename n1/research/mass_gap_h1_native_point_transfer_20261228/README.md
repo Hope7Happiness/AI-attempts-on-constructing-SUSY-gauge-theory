@@ -4,6 +4,55 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## The terminal on a single tagged chart
+
+[SourceThreshold](SourceThreshold.lean) applies the original
+[packet constructor](../mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/NativeOriginalE4ActualSourcePacket948.lean)
+and its [terminal theorem](../mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/NativeOriginalE4SourcePacket948.lean).
+The compact-test map $E$ may be any linear equivalence realizing both
+parities. Separation makes it unique. [TaggedPacket](TaggedPacket.lean)
+constructs it using the even representative of each class. The same $E$
+sets the label $(\mathrm{false},E v_I)$ and the pulled-back dagger.
+The normalized stress uses $\kappa=2$. The hypotheses include the
+physical circles and $v\ne 0$.
+
+The proof supplies the shell estimates before invoking the terminal.
+
+1. [OddProfileSource](OddProfileSource.lean) uses the compact Ward law
+   supplied by chart exhaustion, a cap lift and the two physical circles.
+   [MeasuredOddDecay](MeasuredOddDecay.lean) applies the core curl
+   criterion to both chiralities. This proves $o(E^{9/2})$ in full
+   compressed operator norm independently of the packet terminal.
+2. [FixedWindowRate](FixedWindowRate.lean) takes a fixed pair of
+   windows $j,k$ and $c=2+j+k$. For a cut sequence $e_n\to0^+$ and
+   the corresponding operator $A$, the scaled norm is
+   $c^s\|A(c e_n)\|/(c e_n)^s$. It tends to zero for $s=9/2$.
+   [RawSmallShell](RawSmallShell.lean) applies the original Schwartz
+   window bound at order three for each fixed time derivative. The
+   shell constant can be one. The starting index may depend on $j,k$.
+   [RawOddShell](RawOddShell.lean) handles conjugation on the same
+   spectrum. [CircleShells](CircleShells.lean) feeds the two estimates
+   into the original all-shell terminal.
+3. [TaggedThreshold](TaggedThreshold.lean) also exposes the direct
+   point-decay path. The same real labels satisfy the E1 bounds, E2
+   stress inputs, strict fifth-order decay and transfer split at $1/8$.
+   A single $d>0$ gives $HP(d)=0$, the vacuum projection formula and
+   $p_0^2-\|\mathbf p\|^2\ge d^2$ off the origin.
+
+A separate consequence of the same tagged orbit data is
+[tagged_dotted_frame](DottedThreshold.lean). For any determinant-one
+dotted matrix, [ArcFrame](ArcFrame.lean) constructs one field
+equivalence acting on the tensor powers, both charges, axial slots,
+the quartic and invariant scalars. The continuation in
+[FieldPass](FieldPass.lean) uses finite tensor coordinates and
+algebraic linear functionals. It requires no complex-rapidity
+operator on the physical Hilbert space.
+
+The physical circles, original stress blocks, ordinary Ward
+normalization, covariance and nonzero scalar still need a common
+physical realization. The terminal supplies no lattice existence or
+uniform bound over different central sectors.
+
 ## Testing the energy error with finite exterior sums
 
 [GramGap](GramGap.lean) gives `gap_from_exterior_rows`. It uses the
