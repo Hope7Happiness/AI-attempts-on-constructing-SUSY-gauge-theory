@@ -67,6 +67,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_actual_weak_cap_and_local_contact_third_jet_audits_20261229`](mass_gap_actual_weak_cap_and_local_contact_third_jet_audits_20261229) | 14 | Actual weak-cap source bounds and local contact third-jet audits |  |
 | [`n1/research/mass_gap_actual_weighted_history_high_raw_noise_20261229`](mass_gap_actual_weighted_history_high_raw_noise_20261229) | 7 | Actual original weighted history and normalized raw block noise |  |
 | [`n1/research/mass_gap_auxiliary_matching_20261228`](mass_gap_auxiliary_matching_20261228) | 9 | Actual auxiliary A/P matching and positive coefficient implications |  |
+| [`n1/research/mass_gap_complete_history_moving_observer_magnetic_chart_sources_20261230`](mass_gap_complete_history_moving_observer_magnetic_chart_sources_20261230) | 181 | Actual source package: complete raw history, moving observer and magnetic chart |  |
 | [`n1/research/mass_gap_d01_actual_conditional_line_and_rank_imbalance_20261229`](mass_gap_d01_actual_conditional_line_and_rank_imbalance_20261229) | 8 | Original conditional scalar-line mean and signed rank-imbalance failure |  |
 | [`n1/research/mass_gap_d01_actual_joint_borel_and_history_telescope_20261229`](mass_gap_d01_actual_joint_borel_and_history_telescope_20261229) | 7 | Actual joint Borel spectral masks and original high-window telescoping |  |
 | [`n1/research/mass_gap_d01_actual_low_height_variation_20261228`](mass_gap_d01_actual_low_height_variation_20261228) | 20 | D01.2 actual native low-height physical spectral variation |  |
@@ -385,7 +386,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u1_actual_raw_faithful_point_multiplet_20261229`](mass_gap_u1_actual_raw_faithful_point_multiplet_20261229) | 5 | Actual raw common compact field quotient and faithful point multiplet |  |
 | [`n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229`](mass_gap_u1_actual_same_selected_fiber_purity_20261229) | 102 | Actual U10 same selected physical fiber, opposite spectrum purity, Eq12 rank-one selection |  |
 | [`n1/research/mass_gap_u1_actual_ward_locality_operators8_20261229`](mass_gap_u1_actual_ward_locality_operators8_20261229) | 5 | Actual Operators8 catalogue yields WardLocality |  |
-| [`n1/research/mass_gap_u1_cross_family_decisions_20261229`](mass_gap_u1_cross_family_decisions_20261229) | 26 | U1.U04, U08 and U09: cross-family ACCEPT at 3/4, and a late review of U03 |  |
+| [`n1/research/mass_gap_u1_cross_family_decisions_20261229`](mass_gap_u1_cross_family_decisions_20261229) | 28 | U1.U04, U08 and U09: cross-family ACCEPT at 3/4, and a late review of U03 |  |
 | [`n1/research/mass_gap_u1_frozen_six_reviews_20261229`](mass_gap_u1_frozen_six_reviews_20261229) | 19 | Independent scope reviews of the six remaining source directories in PR #1589 |  |
 | [`n1/research/mass_gap_u1_native_actual_shell_point_decay_20261229`](mass_gap_u1_native_actual_shell_point_decay_20261229) | 7 | Actual native same-source shell measurement and point decay |  |
 | [`n1/research/mass_gap_u1_native_compact_primitive_marginal_20261229`](mass_gap_u1_native_compact_primitive_marginal_20261229) | 6 | Native compact profile antiderivative and parameter marginal |  |
