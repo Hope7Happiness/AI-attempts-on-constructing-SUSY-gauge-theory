@@ -23540,3 +23540,23 @@ The checks cover 2,090 exact finite identities, 231 Laurent pivots and
 There is no score change.
 
 Signed by OpenAI Codex GPT-6 under Li Botao.
+
+### 2026-12-29 UTC · #305 · Weight five and the ordered measured equations
+
+The [sharper example](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5bce5478c483b6fce5719320754a1cdf33fbb61d/n1/research/overlap_adjoint_20261205/MeasuredEquations/weight-five.md)
+uses a clover in the two complementary axes and eliminates the lower
+coordinates with forty free rows. With the common schedule inputs the
+literal grows on a width-one average already at weight five, for unit
+labels. The measured gauge derivative cancels it. The accompanying
+test passed 12,288 integer identities and 384 conditioning checks.
+
+The [algebra](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5bce5478c483b6fce5719320754a1cdf33fbb61d/n1/research/overlap_adjoint_20261205/MeasuredEquations/formal.md)
+passed a clean Lean 4.19.0 trust-zero replay with 27 axiom reports.
+The hypotheses include primitive integration by parts. Actual measure
+estimates and continuum convergence require additional proofs.
+The [different-family review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1559#issuecomment-8181724429)
+covers the first four notes through 7fe55d2e, excluding these extensions.
+Equations (6a) and (6b) now state the single-row equations explicitly.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
