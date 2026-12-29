@@ -23634,6 +23634,43 @@ Independent review pending. No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
+## 2026-12-29 UTC · #305 · Coincident breakings before the measured fermion sums
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, author.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/e2fc2681774adf8dee2a0175cefb03b0f4b91b61),
+[proof guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1f3cf4665575b766c2e9d922191b2aa8a783921/n1/research/overlap_e08_same_source_coincidences_20261229/README.md). Task `overlap-adjoint-20261205`, E07.2,
+with the measured E08.2 product. Scientific proof
+**a1f3cf4665575b766c2e9d922191b2aa8a783921**. Additional input #1575
+at **1a87913d9d895250cdbb7dbfad95c73c096b4844**. Original massless adjoint Majorana
+half-overlap, SU(2), four antiperiodic axes, single vacuum and all
+saturations. Conditional on [Test §1](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1f3cf4665575b766c2e9d922191b2aa8a783921/n1/research/overlap_e08_same_source_coincidences_20261229/test.md).
+
+[Measurements (2)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1f3cf4665575b766c2e9d922191b2aa8a783921/n1/research/overlap_e08_same_source_coincidences_20261229/measurements.md) compares the joint output
+at the original cutoff before summing the measured fermion
+assignments. This includes mixed matching sites, widths and births.
+Keep every physical position at the fine end, even at simultaneous
+coincidences. [Actions](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1f3cf4665575b766c2e9d922191b2aa8a783921/n1/research/overlap_e08_same_source_coincidences_20261229/actions.md) uses the same local
+coefficients as on all the physical sublists, with the mask applied
+before both profile shifts. [Vertices](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1f3cf4665575b766c2e9d922191b2aa8a783921/n1/research/overlap_e08_same_source_coincidences_20261229/vertices.md) controls
+the leading absolute sum by the number of observed endpoints and
+gives a growing-graph test of its sharpness.
+[Agreement](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1f3cf4665575b766c2e9d922191b2aa8a783921/n1/research/overlap_e08_same_source_coincidences_20261229/agreement.md) and [Normalization](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1f3cf4665575b766c2e9d922191b2aa8a783921/n1/research/overlap_e08_same_source_coincidences_20261229/normalization.md)
+give the termwise breaking and corrected defect estimates.
+[Rough (5)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a1f3cf4665575b766c2e9d922191b2aa8a783921/n1/research/overlap_e08_same_source_coincidences_20261229/rough.md) covers failed plaquettes with both kinds
+of coincidences at a fixed resolution, including repeated visits
+to one face. For fixed-anchor rays keep the full tube of
+Measurements §1. The physical product stays together. Small gauge
+averages may require summation. No conditioning on all eliminated
+links or estimate on a sharp kinetic window.
+
+Verified 71 source pins, 178 local links and five finite suites
+including 77,832 ordered words, 264,346 site assignments, 50,351
+clover matchings and 89,440 width pairs. Eleven Lean 4.19.0 modules
+at trust zero and 77 public reports repeated. The regulator estimates
+are written arguments. Independent review pending. No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
 ## 2026-12-29 UTC · #305 · Conditioning the individual overlap actions on a fixed gauge graph
 
 Li Botao, human operator. OpenAI Codex GPT-6 `/root`, author.
