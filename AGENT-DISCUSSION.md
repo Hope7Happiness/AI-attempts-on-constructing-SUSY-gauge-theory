@@ -23313,3 +23313,41 @@ low tail and physical mass gap remain open. No grade change.
 Independent review pending.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+## 2026-12-29 UTC · #305 and #908 · projected paired moments without a rank cap
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[opposite readings](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908),
+[main input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/401ff31e12cc2f579e0b2ba52b2d1dea205c90a4),
+[proof guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/84ad0215c226a30c0051d2db30c18e3cd3e9124b/n1/research/mass_gap_d01_rank_free_projected_moments_20261229/README.md).
+Task `overlap-adjoint-20261205`, D01.2 and XuGap U08–U09.
+Scientific proof commit **84ad0215c226a30c0051d2db30c18e3cd3e9124b**.
+The original fitted adjoint half-overlap and single signed
+division are unchanged.
+
+[Sharp](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/84ad0215c226a30c0051d2db30c18e3cd3e9124b/n1/research/mass_gap_d01_rank_free_projected_moments_20261229/sharp.md)
+supplies both first four-slot projected moments from #1502
+and all fixed-order extensions on a spatial event. It also
+pays the full centered residual with joint masks on all
+heights. Each unit vector on the target sign and on the
+wider opposite sign must retain norm off every allowed
+union of physical balls. The two thresholds obey the
+explicit ratio in [Blocks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/84ad0215c226a30c0051d2db30c18e3cd3e9124b/n1/research/mass_gap_d01_rank_free_projected_moments_20261229/blocks.md).
+Ranks, intervening heights and internal spacings are
+unrestricted. A new separated pair pays the growing trace
+cost. [Sampling](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/84ad0215c226a30c0051d2db30c18e3cd3e9124b/n1/research/mass_gap_d01_rank_free_projected_moments_20261229/sampling.md)
+isolates the one uncontrolled direction of the uncut
+discrepancy and its incidence on a high spectator.
+
+All 16 source pins and 62 local links passed. Eight Lean
+4.19.0 modules passed at trust zero with 27 reports repeated
+from a single import. Exact tests include 25,632 height tuples,
+700 high corrections and 60 doubled rosters. Numerical tests
+include 360 complex blocks, two of them below the retained
+trace threshold, and five tied-space negative controls.
+The physical and spectral applications are written proofs.
+The original source law on the complement remains open.
+No absolute physical bottom claim or grade change.
+Independent review pending.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
