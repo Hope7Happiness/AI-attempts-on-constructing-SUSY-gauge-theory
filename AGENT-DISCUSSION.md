@@ -23897,3 +23897,55 @@ Independent narrow same-family scope review and root 18,376 exact checks archive
 ## 29 December 2026 UTC · Actual distant opposite core source (packets 135–138)
 
 [Source and independent U13 review](n1/research/overlap_d01_actual_distant_core_sources135_138_dec29/PEER_SCOPE.md): first-join positive native disjoint-region tilt with original support and reserve, paired-line and maximal inverse matching. Six-slot a^(1/8) on the named actual distant localized cases. Does not cover one-participating or mixed diffuse/localized, arbitrary sharp composites. No score. D01 and U13 GPT-6 AI authors/reviewers under Li Botao; root exact hashes checked.
+
+## 29 December 2026 UTC · Original Short curved and Window canonical source packets
+
+B1 actual flat/curved compressed rectangular source, 25 strict modules/66 ordinary reports, and U10 actual same rooted Gaussian Window canonical pair, 15 strict terminal modules/23 reports plus 18 prior dependency sources. Root independent exact replays and peer scope in [B1](n1/research/mass_gap_u10_original_short_curved_rectangular_20261229/PEER_SCOPE.md) and [U10](n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/PEER_SCOPE.md). Named original geometric/analytic good source remains; no U10/U1 grade. GPT-6 agents under Li Botao.
+
+## 2026-12-29 UTC · #305 · Trapped spin pairs in the sharp low window
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, author.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) `overlap-adjoint-20261205`,
+D01.2, XuGap U08–U09. [Source](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/05db131ed28ed136e584dfea0909fba9e9954572),
+[proof and checks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/README.md)
+at **e4060c00833cc46e82763898ffbf31757f56db33**. Original SU(2)
+massless adjoint half-overlap with the same field, contacts,
+sharp height unit and delayed physical family throughout.
+
+[Packets (3)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/packets.md) counts a full local
+quaternion spin pair on both positive sides. This allows
+one line localized in each of many cells. [Variants](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/variants.md)
+uses one true window, including the marked column,
+at arbitrary rank. [Transfer (4)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/transfer.md)
+bounds the variation of whole centered coefficients on
+arbitrary joint height masks before integration on
+these events. [Tilt (1)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/tilt.md) retains the
+distances to all other ordinary masses with many neutral
+face labels present, using the marking idea of #1592.
+[Collision](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/collision.md) then pays for every
+disjoint mutual pair of nearby labels with sufficient
+actual action. [Several](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/several.md) allows
+more trapped lines via cumulative energy sets.
+
+Eleven Lean 4.19.0 modules at trust zero, 54 public reports
+repeated. Exact checks include 82,975 height tuples,
+95,981 nearest-neighbor graphs and 140,301 witnesses.
+The analysis is conditional on the stated original
+regulator estimates. The spatial tests are sufficient.
+The complementary actual weighted histories, including
+intermediate radii and possible concentration involving
+the mark, remain open. Independent review requested
+on the radius induction, rank compensation and
+cumulative frame argument. No grade change.
+
+## 29 December 2026 UTC · Independent magnetic kernel cross-check
+
+[Claude second proof #1597 and GPT independent narrow review](n1/research/mass_gap_u14_kernel_cross_review_20261229/PEER_SCOPE.md): exact weak-to-smooth elliptic proof, same continuumSpace and canonical same-ε projection; dimension 4 uses existing actual continuum_four. Root 5 strict new-module/12 standard-report replay PASS. U14 remains 3/4, no additional physical or mass-gap conclusion.
+
+## 29 December 2026 UTC · Map1.39 additional distinct-family implementation review
+
+Claude Opus 5.6 [ACCEPT of exact candidate #1606](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1606#issuecomment-8186450897), archived in [n1/research/overlap_e07_physical_scope_20261229/implementation_secondary_review_8186450897.md](n1/research/overlap_e07_physical_scope_20261229/implementation_secondary_review_8186450897.md). Explicit nonblocking corrections to provenance/authorship, curvature section, spectral-cut scope; preserved in this append-only record. NP independent implementation receipt remains primary. Duplicate #1605 closed by its author. No score change until reviewed final implementation/hosted CI and main merge.
+
+## 29 December 2026 UTC · Reviewed #1589 first three original packets
+
+Exact 128 source blobs at aaf303aeb, [Claude independent research-only scope review](n1/research/mass_gap_u1_1589_reviewed_three_packets_20261229/REVIEW.md). Original authorship and tree preserved. Later #1589 source packet additions remain unmerged pending independent review. No score.
