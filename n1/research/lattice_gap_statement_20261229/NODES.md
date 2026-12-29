@@ -51,6 +51,17 @@ values `±√ξ` in the vacua. It added the premise † to three nodes and weake
 
 The clause `bounded` of `IsLatticeLimit` comes from the node `Disintegration`: its field `Decomposes.bounded` says it for the vacua of a decomposition,
 and `existence_of_nodes` passes it on. Source: OA Schedule sectors, Theorem 3 (a), that is (5) of Schedule operators with the same constants, for each energy power `k`.
+
+**Optional node.** `NonfreeSectors` (`LatticeGap/Nonfree.lean`): almost every vacuum is in none of three classes of free theories (`NOTES.md` §6). With the nodes above it
+gives `FinalNonfree` (`finalNonfree_of_nodes`). `Final` does not need it. Two halves give it (`nonfreeSectors`):
+
+| Half | Paper proof | Closest merged theorem |
+|---|---|---|
+| `RunningSectors`: in almost every vacuum the bilinears run with the logarithm of the coupling (`LogRunning`) | OA Sector Wick, Lemma 1, Lemma 2 (7), §4, at the distances `r` and `s`. We also need `2r` and `r + s`: the same proof covers them, but the note does not say so | `originalU05WickSeparatedViolation851` (#1525): only the matrix algebra, the short-distance limits are hypotheses |
+| `CumulantSectors`: in almost every vacuum some connected four-point function of the bilinears is not zero | only for the mixture (OA Running witness, Theorem 4 (31)). For almost every vacuum **no paper proof found**; OA Clustered sectors, Theorem 4 (11) has the tools | none |
+
+"Nonfree" for the mixture gives nothing for one vacuum: a mixture of free theories is not free.
+
 `vacuum_unique` comes from `Disintegration`. Every clause of `SYM` has a node.
 The clauses about labels pass from the mixture to each vacuum by a proof (`LabelClauses.sector`), not by a node.
 

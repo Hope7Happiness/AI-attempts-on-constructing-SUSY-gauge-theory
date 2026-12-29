@@ -40,16 +40,24 @@ theorem corr_zero {tr : Trajectory} (R : Renormalization tr) (i N : ℕ)
   simp only [Renormalization.corr, List.ofFn_zero, List.prod_nil, expect, berezin_one]
   exact div_self h
 
-/-- The limit theory of one selection, split into sectors, is a lattice limit. -/
-theorem existence_of_nodes (P : Programme)
+/-- A property of almost every pure sector of every limit theory. -/
+def Programme.AlmostEverySector (P : Programme) (p : Theory → Prop) : Prop :=
+  ∀ s, EnergyZero (P.limit s).T → ∀ D : Decomposition (P.limit s).T, Decomposes D →
+    ∀ᵐ a ∂D.μ, p (D.F a).theory
+
+/-- The limit theory of one selection, split into sectors, is a lattice limit. `p` is any further
+property which almost every sector has; it is `Nonfree` in `finalNonfree_of_nodes`. -/
+theorem existence_with (P : Programme) (p : Theory → Prop)
     (c1 : Compactness) (c2 : Disintegration) (c3 : SectorExpansion) (c4 : SectorContinuation)
     (u02 : P.VacuumNonzero) (u04 : P.UniformBounds)
     (tie : P.Tie) (null : P.NullFields)
     (fields : P.FieldOperators) (e0 : P.VacuumEnergyZero) (loc : P.GradedLocality) (lor : P.LorentzRestored)
     (susy : P.Supercharges) (mult : P.CurrentMultiplet) (anom : P.AnomalyNonzero)
     (stress : P.StressTranslates) (curl : P.Curl) (rotc : P.RotationsOnCohomology)
-    (exp : P.Expansion) (ring : P.Ring) (xi : P.XiNonzero) (all : P.FieldsInSectors) :
-    Existence := by
+    (exp : P.Expansion) (ring : P.Ring) (xi : P.XiNonzero) (all : P.FieldsInSectors)
+    (extra : P.AlmostEverySector p) :
+    ∃ (tr : Trajectory) (R : Renormalization tr) (v : Vacua), IsLatticeLimit R v ∧
+      ∀ᵐ l ∂v.μ, (SYM (v.T l) ∧ NoNumber (v.T l)) ∧ p (v.T l) := by
   obtain ⟨s⟩ := c1 P.tr P.R u04
   have hl : LabelClauses (P.limit s).T :=
     ⟨(fields s).1, (lor s (e0 s)).1, (susy s (e0 s)).1, mult s (e0 s), anom s,
@@ -115,12 +123,26 @@ theorem existence_of_nodes (P : Programme)
       rw [ae_all_iff]; intro m
       obtain ⟨S₀⟩ := exp s (e0 s) n m
       exact (c3 _ hl.spaces hl.rotations ho D hD n m S₀).mono fun a ⟨S', _⟩ => ⟨S'⟩
-    filter_upwards [hD.operators, hD.unique, all s (e0 s) D hD, h3,
-      c3 _ hl.spaces hl.rotations ho D hD 6 6 S] with a hoa hua hfa hea ⟨S', hc, hd⟩
+    filter_upwards [extra s (e0 s) D hD, hD.operators, hD.unique, all s (e0 s) D hD, h3,
+      c3 _ hl.spaces hl.rotations ho D hD 6 6 S] with a hpa hoa hua hfa hea ⟨S', hc, hd⟩
     have hr := hS.sector (D.F a) S' hc hd
     have hla := hl.sector (D.F a)
-    exact ⟨sym_of_clauses hla hoa hua hfa.2 hea ⟨S', hr.relation⟩
-      (valueSquared _ hla hoa hua S' ξ hr (xi s (e0 s) S ξ hS)), hfa.1⟩
+    exact ⟨⟨sym_of_clauses hla hoa hua hfa.2 hea ⟨S', hr.relation⟩
+      (valueSquared _ hla hoa hua S' ξ hr (xi s (e0 s) S ξ hS)), hfa.1⟩, hpa⟩
+
+theorem existence_of_nodes (P : Programme)
+    (c1 : Compactness) (c2 : Disintegration) (c3 : SectorExpansion) (c4 : SectorContinuation)
+    (u02 : P.VacuumNonzero) (u04 : P.UniformBounds)
+    (tie : P.Tie) (null : P.NullFields)
+    (fields : P.FieldOperators) (e0 : P.VacuumEnergyZero) (loc : P.GradedLocality) (lor : P.LorentzRestored)
+    (susy : P.Supercharges) (mult : P.CurrentMultiplet) (anom : P.AnomalyNonzero)
+    (stress : P.StressTranslates) (curl : P.Curl) (rotc : P.RotationsOnCohomology)
+    (exp : P.Expansion) (ring : P.Ring) (xi : P.XiNonzero) (all : P.FieldsInSectors) :
+    Existence := by
+  obtain ⟨tr, R, v, hv, h⟩ := existence_with P (fun _ => True) c1 c2 c3 c4 u02 u04 tie null fields e0 loc lor susy mult
+    anom stress curl rotc exp ring xi all
+    fun _ _ _ _ => Filter.Eventually.of_forall fun _ => trivial
+  exact ⟨tr, R, v, hv, h.mono fun _ h => h.1⟩
 
 /-- The proposed target from the nodes, by `GoT.gapOfTheory`. -/
 theorem final_of_nodes (P : Programme)
