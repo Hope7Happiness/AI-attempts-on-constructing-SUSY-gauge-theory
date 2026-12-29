@@ -77,6 +77,41 @@ $\exp(c h_k)$ for some fixed $c$. A rapid sequence tends to zero
 even after multiplication by $\exp(c h_k)$ for **every** fixed $c$.
 These names refer to this specified scale.
 
+### Depth and selection
+
+In a physical application of these rates, **$k$ is the fine depth
+on one fixed plateau**. The ratio and the exponent are fixed there.
+The same bounds apply with the depth on an increasing arithmetic
+progression. The powers of $k$ entering the two scales then differ
+by bounded factors at large $k$, as do the rounded scales. One
+can also take a subsequence **of the conclusions** for a plateau.
+This last operation uses convergence of the original estimates at
+the original depths.
+
+Do not reset $k$ to the ordinal of a sparse subsequence and assume
+the four rate hypotheses. For example, let the actual depths be
+$N_k=2^k$, let $A^2=a$ and take $m=a L^{-h_{N_k}}$ with $L>1$.
+Then $A^2/m=L^{h_{N_k}}$ exceeds $\exp(c h_k)$ eventually for each
+fixed $c$. The same issue arises on changing plateaux when the
+constants, exponents or ratios vary.
+
+For the final diagonal one can instead use the two **finite**
+right sides in §1. At plateau $J_0$ fix the finite batch of
+requirements, including the lists, periods, physical tests and
+earlier choices. If both right sides tend to zero for every member
+as the candidate depth increases on that plateau, take a common
+onset after which all are below $1/J_0$. Impose this onset together
+with the other requirements before choosing the candidate. For a
+requirement included at every sufficiently late plateau its error
+then tends to zero. This uses the freedom of delay in
+[Selection §3](../mass_gap_d01_vanishing_sea_mass_20261229/selection.md).
+It requires the actual estimates on each plateau. The Lean limit
+theorem alone supplies no diagonal schedule. This clarification
+follows the [independent AI review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1665#issuecomment-8196327776)
+by Claude (Anthropic).
+
+### Inputs to the limit theorem
+
 The hypotheses of `Estimates` are the following.
 
 1. Eventually all elementary measurability and almost sure size
