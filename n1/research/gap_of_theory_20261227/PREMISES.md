@@ -9,7 +9,7 @@ It compiles with standard axioms only. `OperatorLocality`, `BoundedLocality` and
 The premises below are built from `SYM` in `WardProof/`, at upstream's types. The table names the clauses of `SYM` that were planned as sources.
 The list after it gives the files.
 
-| Premise | Clauses of `SYM` it should follow from |
+| Premise | Clauses of `SYM` (or data of `Theory`) it follows from, as planned |
 |---|---|
 | `JointSpectrum`, `ContinuumSector` | `spectrum`, vacuum clauses, `cyclic`, `rot_poly`, `rot_dim`, `dim_finite` |
 | `ContinuumFields` | `field_bound`, `field_star`, `local_even`, `local_odd` |
@@ -41,6 +41,8 @@ The list after it gives the files.
 | `SpacelikeInputs` | `MeanWardLimit`, `AngularFinite`, `AngularDerivative`, `AngularDescent`, `AngularFrame`, `SheetExists` |
 | `weakNormalization` | `StressOrdinary`, `ChargeExists` |
 | the gap in our notation | `GapBack` |
+| auxiliary, used by several rows | `GroupFacts`, `LorentzCover`, `UnitaryDense`, `ScalarPart`, `LabelProjection`, `RadialRules`, `StarDescent`, `Dictionary` |
 
-`GoT/Closed.lean` lists the consequences of `SYM` that these proofs use. The comments in `WardDag/` were written while planning. Paths in them
+Three files of `WardDag/` (`Model`, `Pins`, `Terms`) hold definitions and have no proof file. These proofs use general consequences of
+`SYM`, stated in `GoT/Stmt/` and proved in `GoT/Proof/`; `GapOfTheory.lean` puts everything together. The comments in `WardDag/` were written while planning. Paths in them
 that begin with `scratch/` or `ward_gap/` are working files that are not published.
