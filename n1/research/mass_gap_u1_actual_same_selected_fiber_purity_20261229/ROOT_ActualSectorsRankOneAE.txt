@@ -1,0 +1,2 @@
+'XuGap.actualSectorsRankOne_of_denseSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSectorsRankOneAE' depends on axioms: [propext, Classical.choice, Quot.sound]

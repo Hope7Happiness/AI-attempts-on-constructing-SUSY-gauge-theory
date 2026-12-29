@@ -1,0 +1,2 @@
+'XuGap.actualLinearMomentum_energyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLorentzAction_of_Poincare' depends on axioms: [propext, Classical.choice, Quot.sound]

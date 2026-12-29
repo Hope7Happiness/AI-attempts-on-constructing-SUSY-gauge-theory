@@ -1,0 +1,5 @@
+Try this: ring_nf
+'XuGap.actualSectors_polarize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSectorsWave_negMomentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSectorsChar_negMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSectorsOppositeMeasurePairs' depends on axioms: [propext, Classical.choice, Quot.sound]

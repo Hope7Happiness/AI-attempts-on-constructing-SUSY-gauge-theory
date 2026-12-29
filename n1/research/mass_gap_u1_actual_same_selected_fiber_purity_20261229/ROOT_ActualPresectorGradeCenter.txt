@@ -1,0 +1,5 @@
+'XuGap.actualPresectorSplit_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorGrade_center_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorGrade_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorGrade_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorGrade_lorentz' depends on axioms: [propext, Classical.choice, Quot.sound]
