@@ -1,0 +1,6 @@
+'XuGap.NativeOriginalFreeSpectator947.originalFiniteGeneratorReading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalFreeSpectator947.originalFiniteMovedReading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

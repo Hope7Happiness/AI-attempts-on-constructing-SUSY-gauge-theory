@@ -129,7 +129,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_actual_local_pair_graph_spin_20261228`](mass_gap_h1_actual_local_pair_graph_spin_20261228) | 12 | Actual original local pair, spectral graph and real spin charge |  |
 | [`n1/research/mass_gap_h1_actual_measurement_20261228`](mass_gap_h1_actual_measurement_20261228) | 12 | Xu-gap actual noncyclic LocalReading, WardCore and MeasurementOrbit |  |
 | [`n1/research/mass_gap_h1_actual_native_d3_20261228`](mass_gap_h1_actual_native_d3_20261228) | 27 | Actual native common D3 superalgebra contract |  |
-| [`n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229`](mass_gap_h1_actual_original_energy_unit_sources_20261229) | 104 | Actual H1 B1 scalar and full original Energy unit-source connector |  |
+| [`n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229`](mass_gap_h1_actual_original_energy_unit_sources_20261229) | 120 | Actual H1 B1 scalar and full original Energy unit-source connector |  |
 | [`n1/research/mass_gap_h1_actual_positive_tail_20261228`](mass_gap_h1_actual_positive_tail_20261228) | 11 | Xu-gap actual positive shell tail and D4 graph-effect field read |  |
 | [`n1/research/mass_gap_h1_actual_translate_shift_lipschitz_20261229`](mass_gap_h1_actual_translate_shift_lipschitz_20261229) | 6 | Actual spectral translation and shifted graph Lipschitz bound |  |
 | [`n1/research/mass_gap_h1_actual_unit_time_field_spectral_20261229`](mass_gap_h1_actual_unit_time_field_spectral_20261229) | 5 | Actual original physical unit-time spectral identity |  |
