@@ -2052,8 +2052,8 @@
       }
     },
     "U1": {
-      "graded": 56.5,
-      "graded_exact": "113/2",
+      "graded": 58.0,
+      "graded_exact": "58",
       "closed_atomic_weight": 10,
       "atoms": 19,
       "complete_atoms": 2,
@@ -2741,9 +2741,9 @@
             "U1.U01",
             "U1.U03"
           ],
-          "grade": "1/2",
-          "basis": "Written Band proof reviewed under shared baseline; Lean actual alternative cocycle, smooth opposite coercivity and grid reassembly checked, not full native rank/field transfer.",
-          "remaining": "Pay native finite lattice index, full complementary gap and normalized four-mode reader on a valid actual reference.",
+          "grade": "3/4",
+          "basis": "Original actual auxiliary magnetic P seam and fixed admissible reference with positive shift before terminal width, exact occupied dimension 6n^4−4 and native four-mode missing kernel, all opposite ε/(96n) and reduced ε/(192n) gaps, same normalized paired determinant/read. #1484 exact #1470 brings original Wilson reference_control and same missing kernel/partner/gap, common isometric CellLift and fixed-factor comparison, rank4 common continuum projection and O(1/n) read convergence on same original sides; terminal_read under named stationary/ConnectedRows and same fixed separated short-chart pair for terminal and original fine ratio. Independently proved mathematical equivalence to original Band multilinear interpolation. Root source traversal and exact 133 author paths, 51+74 pinned module hashes/204+256 declared report inventory, author full fresh trust-zero and two independent exact frozen partial criterion ACCEPTs. Substantive payment of prior local U14 residual; full stationary physical history and formal primary smooth-kernel identification remain. No U15 uniform interacting lower margin, U16 physical AP transfer or unconditional gap credit.",
+          "remaining": "Actual original stationary-history U03/ConnectedRows registration and formal primary weak-to-smooth kernel identification remain; original native reference four-mode/gap/read convergence largely paid. Uniform interacting U15 and U16 separate.",
           "evidence": [
             {
               "path": "n1/research/mass_gap_20261227/gap_twisted_band_dec27.md",
@@ -2759,6 +2759,121 @@
               "path": "n1/research/mass_gap_native_ap_complex_strip_20261228/ActualNativeTorusContour.lean",
               "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
               "blob_sha": "321c615f78c1db96c97d80d0cf0bff002335d0e3"
+            },
+            {
+              "path": "n1/research/mass_gap_u14_actual_reference_four_mode_partial_20261229/README.md",
+              "commit": "6fdefa5a10752618648b3dfc28cb4725041cfd82",
+              "blob_sha": "55a0b4b6d59fd9ff136f8502c4b1921674922013"
+            },
+            {
+              "path": "n1/research/mass_gap_u14_actual_reference_four_mode_partial_20261229/REVIEW.md",
+              "commit": "6fdefa5a10752618648b3dfc28cb4725041cfd82",
+              "blob_sha": "944f1edb6db521a8e716c9930c063268c14ec505"
+            },
+            {
+              "path": "n1/research/mass_gap_u14_actual_reference_four_mode_partial_20261229/SOURCES.sha256",
+              "commit": "6fdefa5a10752618648b3dfc28cb4725041cfd82",
+              "blob_sha": "75feb2ce0ecf311600add1a89348a4a0d0eaea0b"
+            },
+            {
+              "path": "n1/research/mass_gap_u14_actual_reference_four_mode_partial_20261229/SOURCE_PINS.json",
+              "commit": "6fdefa5a10752618648b3dfc28cb4725041cfd82",
+              "blob_sha": "1dc6120d3ea6598fef38db64b42c4117282c0d4c"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticGrid/GridLift.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "1dcb2d63d9606213a5f43e6506040dc30c360789"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticGrid/GridPatch.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "e492a0b04def338a99190a4b64e9561d9c664483"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/NativeGrid/PatchChoice.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "35e70df3ba55d97561137862ca57f5e6771d4d63"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/NativeGrid/NativeWitness.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "aaeb45a9fd88fed8c37e7470ce3b6fec1edb0e91"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/NativeGrid/ChosenTerminal.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "26d41a2176e00e4962b40d358c3cdd3807708921"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/NativeGrid/ConnectedRows.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "620689a1f9ac9b66363230a6595239b4fec6a45a"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellReference.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "afdc9e9c450de6f4fd1030df2435adf10bda41bd"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/TileControl.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "ad08585d140bbd9986638f9f3b424e43afc88f4c"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellLimit.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "ac08b11fd63ec82db8263cedb1d82a7705c05e62"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellFour.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "d6ddad3e64757c4c01757faad31a36ff9225fa1b"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellKernel.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "ccbfde359d91d691bdbb25239c2d1075092a9035"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellEssential.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "74d2db7023dfb32eb41103fb36ed8ab88e8f58bd"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellTerminal.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "3188aa57456cfcc916edce468d6d6ca9f8699eab"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/FieldApplication.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "a44aa4a5199a9c61fcc189aeb3b187c734cf0da9"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/EdgeSecond.lean",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "aaf89184610a92a4c7d63d7815b267ec60e6fc81"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_magnetic_reference_dec28.md",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "55eb35b5255316d7d9a8ec4dcc4f90b025ea7a29"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_magnetic_limit_dec29.md",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "cbfc72ffc821d8981a8afaa40e34ea58fe1ace63"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_magnetic_sector_dec29.md",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "37462bb7cba206331722cbe6c5032b1e032de7ff"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/magnetic_sector_limit_independent_review_dec29.md",
+              "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+              "blob_sha": "29d6fa52d22534c4a634d84c070084b536bdfc17"
             }
           ],
           "open_dependencies": [
