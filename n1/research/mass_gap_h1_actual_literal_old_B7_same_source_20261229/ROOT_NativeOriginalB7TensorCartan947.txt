@@ -1,0 +1,4 @@
+'XuGap.nativeOriginalLeftSlope_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginal_track_diagonal_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalTensorCartan_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalTensorCartan_old' depends on axioms: [propext, Classical.choice, Quot.sound]

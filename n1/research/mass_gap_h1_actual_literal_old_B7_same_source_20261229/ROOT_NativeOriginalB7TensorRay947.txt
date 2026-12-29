@@ -1,0 +1,2 @@
+'XuGap.nativeOriginalB7Stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalB7TensorRay' depends on axioms: [propext, Classical.choice, Quot.sound]

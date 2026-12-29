@@ -1,0 +1,3 @@
+'XuGap.nativeOriginalB7DottedDecomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalB7_statistics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeOriginalB7_oddStatistics' depends on axioms: [propext, Classical.choice, Quot.sound]

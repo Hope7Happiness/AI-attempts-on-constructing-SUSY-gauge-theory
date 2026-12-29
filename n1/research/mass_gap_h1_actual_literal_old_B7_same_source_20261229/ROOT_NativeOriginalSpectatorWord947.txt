@@ -1,0 +1,3 @@
+'XuGap.NativeOriginalSpectatorWord947.variationWord_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalSpectatorWord947.moveSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalSpectatorWord947.moveSeed_radius' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'XuGap.NativeOriginalFreeSpectator947.probeRadius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalFreeSpectator947.probeRadius_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalFreeSpectator947.freeProbeEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalFreeSpectator947.freeProbePair_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalFreeSpectator947.freeProbeSiteData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalFreeSpectator947.freeProbeSiteSum' depends on axioms: [propext, Classical.choice, Quot.sound]
