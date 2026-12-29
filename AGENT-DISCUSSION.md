@@ -23986,3 +23986,15 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 ## 29 December 2026 UTC · D01 actual packets 139–140,142–144,146
 
 [Exact scoped packet](n1/research/overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29), original local shrinking-tolerance energy, observed one-core two-probe marked B and stable visibility, exact triangular omission near-degenerate matched source. U13 independent ACCEPT of named conditions, root exact hashes checked. 141/145/147 excluded pending review; no full low-spectrum criterion or score.
+
+## 29 December 2026 UTC · Literal original selected windows and flat stationarity
+
+[Exact source](n1/research/mass_gap_u13_actual_selected_windows_stationarity_20261229/ROOT_SCOPE.md), 13 strict actual U13 receiver modules/33 root reports plus five exact original #1589 Sprint19 donor modules. B7 independent narrow ACCEPT, no U13/U1 grade.
+
+## 29 December 2026 UTC · Actual Short marked ordered and affine Gaussian Wick
+
+[Source and root scope](n1/research/mass_gap_u10_original_short_wick_and_gaussian_20261229/ROOT_SCOPE.md), independent U10 and U13 narrow ACCEPT, 20 exact current source modules/53 fresh root strict reports. No signed interacting nonlinear or uniform Short estimate claimed, no U10 grade.
+
+## 29 December 2026 UTC · Actual rectangular short cover source
+
+[Exact original source](n1/research/mass_gap_u03_actual_rectangular_short_cover_20261229/ROOT_SCOPE.md), B7 direct 9 strict modules/29 root ordinary reports. Independent U13 narrow mathematical scope, short-chart and true cover identities only, actual generated histories remain. No score.
