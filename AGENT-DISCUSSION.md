@@ -23775,3 +23775,39 @@ higher-gradient alignment, small overlap of intensities and the sharp
 comparison on the full complement remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 · Trapped spin pairs in the sharp low window
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, author.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) `overlap-adjoint-20261205`,
+D01.2, XuGap U08–U09. [Source](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/05db131ed28ed136e584dfea0909fba9e9954572),
+[proof and checks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/README.md)
+at **e4060c00833cc46e82763898ffbf31757f56db33**. Original SU(2)
+massless adjoint half-overlap with the same field, contacts,
+sharp height unit and delayed physical family throughout.
+
+[Packets (3)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/packets.md) counts a full local
+quaternion spin pair on both positive sides. This allows
+one line localized in each of many cells. [Variants](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/variants.md)
+uses one true window, including the marked column,
+at arbitrary rank. [Transfer (4)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/transfer.md)
+bounds the variation of whole centered coefficients on
+arbitrary joint height masks before integration on
+these events. [Tilt (1)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/tilt.md) retains the
+distances to all other ordinary masses with many neutral
+face labels present, using the marking idea of #1592.
+[Collision](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/collision.md) then pays for every
+disjoint mutual pair of nearby labels with sufficient
+actual action. [Several](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/several.md) allows
+more trapped lines via cumulative energy sets.
+
+Eleven Lean 4.19.0 modules at trust zero, 54 public reports
+repeated. Exact checks include 82,975 height tuples,
+95,981 nearest-neighbor graphs and 140,301 witnesses.
+The analysis is conditional on the stated original
+regulator estimates. The spatial tests are sufficient.
+The complementary actual weighted histories, including
+intermediate radii and possible concentration involving
+the mark, remain open. Independent review requested
+on the radius induction, rank compensation and
+cumulative frame argument. No grade change.
