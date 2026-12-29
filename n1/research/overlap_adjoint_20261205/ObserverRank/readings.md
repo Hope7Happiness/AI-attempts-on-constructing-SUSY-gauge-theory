@@ -279,7 +279,16 @@ For $m=a\rho>0$ of [Start (1)](../../mass_gap_d01_vanishing_sea_mass_20261229/st
 write $L_m$ for the same linear reading with the physical factor
 $\sqrt{1-m}$ per centered slot. At fixed $q,t,d$ use
 [Analytic (5)](../../mass_gap_d01_vanishing_sea_mass_20261229/analytic.md)
-with stop $t$. The coefficients on the retained data are bounded
+at the frozen terminal-plateau stop $s\ge J$ with $s\ge t$.
+For $s>t$ carry that retained vector on the unchanged lower history
+to $t$, exactly as in [Selection §§2–3](../../mass_gap_d01_vanishing_sea_mass_20261229/selection.md).
+The conditional draws have mass one and the lower exterior
+substitutions have bounded norm on this fixed prefix. Slot scaling
+commutes with the degree-preserving substitutions. Thus the fixed
+$t$ estimate follows with a fixed-plateau cost times $P_N\rho$,
+where $P_N$ is polynomial in $1+N$. Absorb the prefix cost before
+passing to the next plateau, using the finite coordinate tests of
+Selection §3. The coefficients on the retained data are bounded
 uniformly in $N$ by §2. They can include the fitted deterministic
 matrices of that cutoff. Thus the change of each expectation in
 (1),(5) tends to zero. The same holds for the displayed products

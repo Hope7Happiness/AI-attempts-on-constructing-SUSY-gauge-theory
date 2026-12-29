@@ -148,6 +148,11 @@ $$
 $$
 At fixed $q,t,d$ all $2k$ rows are bounded combinations of the
 finite retained roster. Their coefficients may depend on the draw.
+When the frozen plateau stop $s$ is finer than $t$, write
+$B_{t,N}=B_{t,s} B_{s,N}$ before using the one-row estimates.
+Expand the finitely many coordinates of $B_{s,N}$ with the
+bounded prefix factors, absorbing this fixed-plateau cost at
+the common onset as in [Readings §4](readings.md).
 The projections are on whole heights $c$, the singular values of
 $D$, with both endpoints taken exactly. For the lower tail apply
 [Response (1),(6)](../CriticalHeights/response.md) at
@@ -245,9 +250,11 @@ $\mathbb E_m[F_N;\operatorname{rank}E\le r]\to0$.
 In particular each fixed opposite retained entry has a uniformly
 bounded second moment by (1) and
 [Analytic (5)](../../mass_gap_d01_vanishing_sea_mass_20261229/analytic.md)
-on its two complete lines at its own fixed level. At zero mass
-the normalized complete reading is bounded by the fixed-level
-total output estimate there. Bounded multipliers and finite sums
+on its two complete lines, pushed to its own fixed level as in
+[Readings §4](readings.md). First use coordinate rows. At zero
+mass the normalized complete reading is bounded by the fixed-level
+total output estimate of [Variation §4](../overlap_joint_schedule_variation_dec26.md)
+at that level, independently of the finer stop. Bounded multipliers and finite sums
 preserve this conclusion. It applies to the absolute weight of
 one fixed nonzero probe in (1) of Readings, even if the observing
 stage is chosen **after** that probe. Hence the exceptional event
