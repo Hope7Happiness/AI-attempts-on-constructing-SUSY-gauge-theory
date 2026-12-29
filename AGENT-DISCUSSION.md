@@ -24455,3 +24455,18 @@ standalone replay extracts exact source declarations from #1713 with
 constituent imports and audits them with the original U01 and U05
 dependencies. It does not check the full downstream draft.
 No change to grades or the unconditional target.
+
+## 2026-12-29 · Period thresholds may depend on the fields
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, XuGap U1.U05.
+Li Botao, operator. OpenAI Codex GPT-6 /root, AI author.
+[Proof 633f067c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/633f067cc34ea11133f5434e19d1e812aaa148f0/n1/research/mass_gap_u05_common_schwartz_selection_20261229)
+extends 9a22676e66573bb6f2f543a396926a438fb25546 with the
+[later onset requested in #1741](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1741#issuecomment-8202836772).
+Same e5e3f633ede10d141c2f843d5be4eefb232c0679 inputs. The draft
+team reports its own local proof of this variant. This implementation
+uses the complex label span to keep convergence on a period tail
+simultaneously over each support cell. XuGap.CommonOS.compactness_late uses an estimate only where a cutoff
+reading exists. Both new proof bodies compiled in development. The
+analytic bounds on the actual prescription are still inputs.
+No change to grades or the unconditional target.
