@@ -4,6 +4,33 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## From ordered products to the vacuum comparison
+
+[ProductGap](ProductGap.lean) derives the vacuum comparison and
+the radial tests from one list of actual ordered products. It
+requires more physical information than estimates on the signed
+sums alone. In particular the uncentered scalar pair is tested.
+[SampledProducts](SampledProducts.lean) keeps the correlations
+between the two field labels in each sampled pair.
+
+[SignedProducts](SignedProducts.lean) restores both orders of
+the fields with their graded signs. The radius multiplies the
+gradient and curl contributions once each. The current has no
+radius factor. The operators in [EnergySignal](EnergySignal.lean)
+must reproduce the heat-buffered exterior word measurements and
+obey an exponential bound.
+
+[SphereGround](SphereGround.lean) uses the empty word on the
+equator, rotates a general direction to it and takes the angular
+mean. This identifies the mean for each finite part, with no
+uniformity in the direction of approach. [ProductRows](ProductRows.lean)
+constructs consistent rows for interpolation. Integrable
+representatives can then be chosen without imposing integrability
+on the original scalar coefficients.
+
+The hypotheses still include the physical ordered-product bounds,
+the chiral relation, nonvanishing, angular data and Ward laws.
+
 ## Chiral vacuum measurements and the scalar coefficient
 
 [RootGap](RootGap.lean) separates a prescribed finite part from
