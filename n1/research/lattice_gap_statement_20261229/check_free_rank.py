@@ -1,5 +1,5 @@
 """Check of the clause `null` of IsLatticeLimit. Usage: python3 check_free_rank.py [W], W = twice the
-largest dimension, default 10. W = 12 takes some minutes. Needs numpy.
+largest dimension, 6 <= W <= 12, default 10. W = 12 takes some minutes. Needs numpy.
 
 Ranks of the gauge invariant words of Fields.lean, evaluated literally as Smooth.value does:
 nonlinear covariant derivative and nonlinear curvature at the origin, arithmetic modulo a prime.

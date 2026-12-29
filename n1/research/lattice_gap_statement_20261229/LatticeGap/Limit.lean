@@ -165,7 +165,8 @@ structure IsLatticeLimit {tr : Trajectory} (R : Renormalization tr) (v : Vacua) 
   [OA Schedule sectors, Theorem 3: one map `V ↦ φ_V`, one `θ`] -/
   star : ∃ σ : Label → Label, ∀ᵐ l ∂v.μ, ∀ V, (v.T l).star (v.read l V) = v.read l (σ V)
   /-- Each field obeys one energy bound in all vacua. So the vacuum expectation values of a field are
-  bounded functions of the vacuum, and their moments determine their distribution. Without this clause
+  bounded functions of the vacuum, and their mixed moments determine their distribution. The complex
+  conjugates are covered by `star`. Without this clause
   two different families of vacua can have the same averages.
   [OA Schedule sectors, Theorem 3 (a): (5) with the same constants] -/
   bounded : ∀ V, ∃ N : ℕ, ∀ k, ∃ (C : ℝ) (s : Finset (ℕ × ℕ)), ∀ᵐ l ∂v.μ, ∀ (h : Test) w,

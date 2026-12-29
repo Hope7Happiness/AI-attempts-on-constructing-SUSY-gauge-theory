@@ -97,7 +97,8 @@ then one coupling `x + δ` outside one null set, then the periods.
 The lattice only gives averages over the vacua. `star` makes the average an expectation value on one algebra of labels.
 `bounded` gives each field one energy bound in all vacua. For a given `σ` these two clauses and the averages fix almost every `T λ`,
 up to a change of the probability space: expectation values are then bounded functions of `λ`; by clustering in a pure vacuum
-products of them are limits of averages; and bounded functions are determined by their moments. This is an argument on paper, not a Lean lemma.
+products of them are limits of averages; and bounded complex functions are determined by their mixed moments, those with complex conjugates included. The conjugates are again
+such correlation functions, by `star` with one `σ` for all vacua. This is an argument on paper, not a Lean lemma.
 Without `bounded` it is false: two different distributions on the line can have the same moments. An earlier version of this
 file claimed it without that clause, and the second Gemini review gave a counterexample.
 
@@ -158,7 +159,7 @@ onto them exists. This step is ours.
 
 1. Is a vanishing residual gluino mass acceptable in the target, or must it be exactly zero? All notes on `ξ ≠ 0` have mass zero.
    Our nodes keep the reference torus P exactly massless and let only the large box have the residual mass. Then the comparison of
-   mass `m` with mass 0 at a fixed period is needed (#1628). It is conditional there.
+   mass `m` with mass 0 at a fixed period is needed (#1628), with a separate renormalization at mass 0. It is conditional there.
 2. `COMPLETION.md` asks for an "interacting" theory. `Final` does not say this; the lattice tie fixes which theory it is.
    `FinalNonfree` adds that almost every vacuum is in none of three classes of free theories (§6). Is this the statement you want?
 3. The gap may depend on the vacuum. One vacuum with one gap is enough for `COMPLETION.md`. Is it enough for you?
@@ -198,6 +199,7 @@ Node: `Programme.NonfreeSectors`, in two halves (`NODES.md` §2).
 | repaired statement and `Xi/` | Gemini 4 Carbon High | statement sound; **reject** of `Xi/`: a divergent contact term made `PairSaturation` false | mean value subtracted (`plus_contact` in Lean), P exactly massless, periodic spin on the cover of P, clause `bounded` |
 | first pushed version | upstream (GPT), on the PR | five points | answered one by one in the PR text |
 | `Nonfree`, `Wedge`, §6 | Gemini 4 Carbon High | accept with changes: `GaussFour` has no signs for odd fields (harmless in `FinalNonfree`), two gaps in the source of `RunningSectors` | scope of the clause stated in `Nonfree.lean`, gaps in `NODES.md` §2, longer list in §6 |
+| statement with `bounded`, `Xi/`, `SECTORS.md`, `freeNull` | Gemini 4 Carbon High | accept with changes. `Final`, `IsLatticeLimit`, `Good` sound; `bounded` is Schedule sectors, Theorem 3 (a), and not too strong; `Disintegration`, `SectorExpansion`, `SectorContinuation` true with proofs on paper; ranks confirmed by an independent count. **Defect in `Xi/`**: P used the counterterms of A at mass `m`, so `PeriodicFunctional` was false on a trajectory with a residual mass | `Auxiliary.R0`, the renormalization at mass zero; three steps added in `SECTORS.md` |
 
 The same Gemini review found these correct: the regulator and the Berezin order (`expect_rows` proved again by another route), the slope `3/π²`, the
 powers of `a`, the map between lattice axes and coordinates, the order of Euclidean time, `freeNull` and the radial gauge, and the
