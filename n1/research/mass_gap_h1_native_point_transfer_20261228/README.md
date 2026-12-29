@@ -4,6 +4,35 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Exponentially small errors in covariance
+
+[DefectGap](DefectGap.lean) covers the case of a covariance error
+of the order of the remainder. Fix the coefficient span and the
+linear comparisons from [RowRepair](RowRepair.lean). Each of the
+selected scalar defects on the **summed** radial curve must be
+$O(e^{-\delta t})$ at large $t$. The rate $\delta>0$, the
+constant and the threshold may depend on the comparison.
+The selected set depends only on the allowed span and the
+comparison family.
+
+[LinearRepair](LinearRepair.lean) takes one linear section of the
+joint evaluation map on its range. Subtracting the lifted error
+projects the curve onto the common kernel. Apply that same map to
+every coefficient row. This keeps the radial functions, their
+independence and their local integrability. At every time the
+new rows obey the exact law. The change in the sum is a finite
+combination of fixed vectors with exponentially decreasing
+coefficients. No norm on the whole field space is needed.
+
+[CollisionRepair](CollisionRepair.lean) preserves the scalar
+identity for the given finite part. [MomentRepair](MomentRepair.lean)
+preserves the ordered moments and both displacement conventions.
+[CutRepair](CutRepair.lean) and [StableSurface](StableSurface.lean)
+allow stronger damping and a smaller positive rate on each ray.
+The new order and rate work simultaneously on all energy windows
+of that ray. An error that merely goes to zero does not supply
+the exponential bound used in this step.
+
 ## Finite tests for the angular rows
 
 [FiniteAngularGap](FiniteAngularGap.lean) uses scalar angular integrals
