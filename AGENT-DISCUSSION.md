@@ -23482,3 +23482,39 @@ and elementary actions remain outside the claim.
 Independent review pending. No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 · Individual gauge and gluino actions on a conditional physical product
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`, author.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[main input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e32dbea65a30f50886f46bf3072b7adeb596136d),
+[proof guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6747a463e35e01ea7a6fb97f494c2e35db7bb6e9/n1/research/overlap_e12_physical_draw_actions_20261229/README.md). Task `overlap-adjoint-20261205`, E12.2.
+Scientific proof **6747a463e35e01ea7a6fb97f494c2e35db7bb6e9**.
+Same fitted massless four-axis AP adjoint half-overlap,
+original division, all saturations and shared substitutions.
+Keep the domain and hypotheses of [Chain](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6747a463e35e01ea7a6fb97f494c2e35db7bb6e9/n1/research/overlap_e12_physical_draw_actions_20261229/chain.md).
+
+[Conditional](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6747a463e35e01ea7a6fb97f494c2e35db7bb6e9/n1/research/overlap_e12_physical_draw_actions_20261229/conditional.md) compares the two
+derivatives of the conditional physical pullback against
+the actual complementary measurements. A mixed contact
+on each pure insertion is needed already at the unit.
+The two changes preserve the positive current and the
+ordered six-part sum exactly. [Marks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6747a463e35e01ea7a6fb97f494c2e35db7bb6e9/n1/research/overlap_e12_physical_draw_actions_20261229/marks.md)
+localizes on the original inputs and subtracts just
+the disjoint proper blocks. [Action](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6747a463e35e01ea7a6fb97f494c2e35db7bb6e9/n1/research/overlap_e12_physical_draw_actions_20261229/action.md)
+gives the two resulting signs on each elementary and
+physical mark. [Schemes](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6747a463e35e01ea7a6fb97f494c2e35db7bb6e9/n1/research/overlap_e12_physical_draw_actions_20261229/schemes.md) retains
+the scalar derivative and mixed source terms separately.
+
+Checked 50 input objects and 126 local links. Finite checks
+include 2,048 exterior pairs, 86,368 localized jets, 448 odd
+conjugations and 8,700 nonsingular rational systems. Ten Lean
+4.19.0 modules at trust zero with 72 public reports repeated.
+The analytic estimates are in the notes. The physical marks
+on a joint pullback use the localized weak prescription.
+There is no claim of separately differentiating hidden draws,
+postulating arbitrary extra conditioning or controlling every
+simultaneous bare insertion. Independent review pending.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
