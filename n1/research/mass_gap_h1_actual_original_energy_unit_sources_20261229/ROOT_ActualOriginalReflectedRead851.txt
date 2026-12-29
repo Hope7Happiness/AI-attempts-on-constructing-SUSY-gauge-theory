@@ -1,0 +1,9 @@
+'XuGap.NativeOriginalSpectatorSupports947.actualOriginalReflectedRead_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.actualOriginalReflectedTwo_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.actualOriginalReflectedTwo_position' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

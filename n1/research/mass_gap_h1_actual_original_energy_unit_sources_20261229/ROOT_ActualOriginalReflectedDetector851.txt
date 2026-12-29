@@ -1,0 +1,9 @@
+'XuGap.NativeOriginalSpectatorSupports947.actualOriginalProfileReflection_invol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.actualOriginalReflectedWord_invol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorSupports947.actualOriginalReflectedOne_detects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

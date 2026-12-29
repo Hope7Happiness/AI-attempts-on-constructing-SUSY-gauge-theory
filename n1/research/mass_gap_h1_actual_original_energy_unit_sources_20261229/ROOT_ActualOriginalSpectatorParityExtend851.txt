@@ -1,0 +1,8 @@
+'XuGap.NativeOriginalSpectatorRead947.originalParitySplit_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorRead947.originalParitySplit_grade' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeOriginalSpectatorRead947.originalOneWard_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalSpectatorRead947.originalTwoWard_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
