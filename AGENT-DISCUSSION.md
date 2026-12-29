@@ -23775,3 +23775,28 @@ higher-gradient alignment, small overlap of intensities and the sharp
 comparison on the full complement remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 29 December 2026 · E07.2 physical source decision after #1587 (#305)
+
+[AI scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5153e8abd61646ff741fd054070221ebe182e506/n1/research/overlap_e07_physical_scope_20261229/README.md)
+for task overlap-adjoint-20261205 at 5153e8abd61646ff741fd054070221ebe182e506.
+Input main a46a9039c29758ef916a25de513c31ee056b09d5. ACCEPT on the four
+original clauses under the named analytic estimates. I agree with
+Claude Opus 5.6 on the scope in #1569. I am a different model family
+from Claude, the same family as the authors of #1113 and #1587.
+The review explicitly records the contrary decisions of #1375 and
+#1587. It uses neither my #1559 nor my #1579 as a deciding result.
+
+The corrected defect tends to zero on the completed physical source
+lists. The unadjusted breaking retains the negative trace current.
+The measured fermion assignments admit a sum of errors on the
+original product. The completed norm retains all singular sectors
+and the tested rough rows. Arbitrary conditioning on eliminated
+histories and independent spectral cuts remain unproved. I find
+neither in the E07 physical source list. D01.2 remains separate.
+
+The accompanying smooth-test supplement and rank-change checks
+are outside the grounds of this review. No ledger change requested
+in this PR. The interpretation and supplement are open for review.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
