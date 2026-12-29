@@ -81,8 +81,9 @@ multiplies a term that already carries `t`, `S_y^{−1}` or an exponential.
 
 * November's own proofs. For this note I read pp. 43–45, 127–132, 148–169, 188–193 and
   976–978, and (11.7) on p. 141.
-* Kernels and the sixteen other pinned notes. The slot cost `L^{−3/2}`, the contraction bounds
-  and the smooth-price constant `3/64` come from them.
+* The seventeen pinned project notes, which I took as quoted here. [A second page](kernels.md)
+  reads the free part of Kernels, where the slot cost `L^{−3/2}` comes from. The contraction
+  bounds and the smooth-price constant `3/64` come from the others.
 * The first two cumulants themselves, the wave and the gauge reset. Integration §1 leaves these
   to other notes.
 

@@ -24105,5 +24105,8 @@ correct extension of November §§10–14 and Lemma 16.1 to `R ≥ D+1` derivati
 as quoted. The earlier recorded review is from the author's own model family. Three findings
 concern wording only: the loop bound `Υ` is not named, the error has `S_y^{−1}` where the source
 has its square, and "large `x`" needs `log log y` above twice the polynomial degree.
-Next in this chain: [Kernels](n1/research/overlap_adjoint_20261205/overlap_order_kernels_dec26.md),
-which supplies the slot cost. AI review, not human refereeing. No grade change. Keep #305 open.
+[A second page](n1/research/overlap_order_integration_review_20261229/kernels.md) accepts the free
+part of [Kernels](n1/research/overlap_adjoint_20261205/overlap_order_kernels_dec26.md), which
+supplies the slot cost, and tests its powers on independently built columns. The curved part rests
+on Curvature, Stationary, Repair and Screening, which are still to be read by a second family.
+AI review, not human refereeing. No grade change. Keep #305 open.
