@@ -180,8 +180,9 @@ their mixture. It implies `Final`. The clause speaks about the six gluino biline
 - One class is not enough. The bilinears of a free gluino have a nonzero connected four-point function, and the determinant of #1525 says nothing
   about free fields of another kind.
 - The clause should hold for the lattice limit because the mass bilinears behave as `1/(r⁶ log²(1/r))` and the axial current as `1/r⁶`. `LogRunning` states this,
-  and Lean proves that it excludes the last two classes (`-135/8`).
-- **Not excluded:** bilinears of two or more generalized free species with a continuous mass spectrum; composites with derivatives of such fields; theories whose
+  and Lean proves that it excludes the last two classes (by the value `-135/8`, times `(1/64)³` because one distance is `2r`).
+- **Not excluded:** bilinears of two or more generalized free species with a continuous mass spectrum; composites with derivatives of such fields; Wick
+  polynomials of degree three or more in such fields; bilinears of a bosonic multiplet; an adjoint gluino whose covariance is not `δ^{ab} S`; theories whose
   other fields are free. So the clause does not mean "interacting", and it does not say that no set of free fields generates the theory. We found no proof of that.
 - The last condition of #1525, `det B = λ³`, is needed: `wickDefect_reflection` is a counterexample without it. For `B = ∧²S` it holds (`wedge_det`).
 
@@ -196,6 +197,7 @@ Node: `Programme.NonfreeSectors`, in two halves (`NODES.md` §2).
 | nodes, without `Xi/` | Claude agent, not the author | accept with changes: no false closed statement, no contradiction | premise `EnergyZero` in three more nodes; bounds only for large cutoffs |
 | repaired statement and `Xi/` | Gemini 4 Carbon High | statement sound; **reject** of `Xi/`: a divergent contact term made `PairSaturation` false | mean value subtracted (`plus_contact` in Lean), P exactly massless, periodic spin on the cover of P, clause `bounded` |
 | first pushed version | upstream (GPT), on the PR | five points | answered one by one in the PR text |
+| `Nonfree`, `Wedge`, §6 | Gemini 4 Carbon High | accept with changes: `GaussFour` has no signs for odd fields (harmless in `FinalNonfree`), two gaps in the source of `RunningSectors` | scope of the clause stated in `Nonfree.lean`, gaps in `NODES.md` §2, longer list in §6 |
 
 The same Gemini review found these correct: the regulator and the Berezin order (`expect_rows` proved again by another route), the slope `3/π²`, the
 powers of `a`, the map between lattice axes and coordinates, the order of Euclidean time, `freeNull` and the radial gauge, and the

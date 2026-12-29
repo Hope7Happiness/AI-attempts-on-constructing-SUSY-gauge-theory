@@ -26,7 +26,12 @@ namespace LatticeGap
 
 Everything is said about `T.dim 6`. In a lattice limit this space is the span of the six gauge
 invariant gluino bilinears `λ^a_i λ^a_j` (`IsLatticeLimit.dim`), so no label, basis, phase or
-normalization is chosen here. -/
+normalization is chosen here.
+
+The clause is meant only for such theories, where `T.dim 6` has even fields of dimension exactly three, and with
+`‖Ω‖ = 1`. `T.dim 6` is the space of dimension **at most** three. `GaussFour` has no signs for odd fields, so a
+Gaussian theory with an odd field in `T.dim 6` is not in class 1. In `FinalNonfree` both conditions hold, by
+`IsLatticeLimit.dim` and `Good`. -/
 
 variable (T : Theory)
 

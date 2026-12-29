@@ -57,7 +57,7 @@ gives `FinalNonfree` (`finalNonfree_of_nodes`). `Final` does not need it. Two ha
 
 | Half | Paper proof | Closest merged theorem |
 |---|---|---|
-| `RunningSectors`: in almost every vacuum the bilinears run with the logarithm of the coupling (`LogRunning`) | OA Sector Wick, Lemma 1, Lemma 2 (7), §4, at the distances `r` and `s`. We also need `2r` and `r + s`: the same proof covers them, but the note does not say so | `originalU05WickSeparatedViolation851` (#1525): only the matrix algebra, the short-distance limits are hypotheses |
+| `RunningSectors`: in almost every vacuum the bilinears run with the logarithm of the coupling (`LogRunning`) | OA Sector Wick, Lemma 1, Lemma 2 (7), §4, at the distances `r` and `s`. We also need `2r` and `r + s`: the same proof covers them, but the note does not say so. **Two gaps.** (1) The note is about the older functional and its decomposition into clustered sectors; the node is about the limits of the common schedule and `Decomposes`. OA Schedule sectors §7 says that no relation between the two measures is shown. One has to move the bilinears with OA Older fields, Theorem 2, and repeat the variance argument for the new decomposition. (2) The note has gluino mass 0, a trajectory may have a residual mass | `originalU05WickSeparatedViolation851` (#1525): only the matrix algebra, the short-distance limits are hypotheses |
 | `CumulantSectors`: in almost every vacuum some connected four-point function of the bilinears is not zero | only for the mixture (OA Running witness, Theorem 4 (31)). For almost every vacuum **no paper proof found**; OA Clustered sectors, Theorem 4 (11) has the tools | none |
 
 "Nonfree" for the mixture gives nothing for one vacuum: a mixture of free theories is not free.
