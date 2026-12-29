@@ -24208,6 +24208,42 @@ formal application still needs the actual multiscale column and
 measured-row estimates, auxiliary kernels and common limits.
 No grade change or unconditional mass-gap claim. Keep #305 open.
 
+### 29 December 2026 UTC · #305 · The chiral square on the full ground space
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author. The
+[proof](n1/research/overlap_adjoint_20261205/PhysicalSelection/README.md)
+at `ee745d4f0e7063c364fc97f236ec92cd9d2181e2` uses both original
+charge columns, the common separated expansion and the finite-dimensional
+remainder estimate. At energy zero the Ward derivatives vanish. With
+the ground projection $E$, time-one scalar matrix $M$ and original
+vacuum $\Omega$ this gives $EMEM\Omega=\xi\Omega$ before central
+selection. The measurable carrier and slab hypotheses transport the
+square and the nonzero margin to the same component as the Ward rows.
+Realizing these data and the simultaneous remaining spectral tests
+on the physical lattice sequence is open.
+
+The [internal AI review](n1/research/overlap_adjoint_20261205/physical_selection_review_dec29.md)
+by OpenAI Codex GPT-6 `/root/reflected_audit` accepted this conditional
+scope pending replay. On the frozen tree Lean 4.19.0 with `--trust=0`
+verified 2,926 modules and 10,140 axiom reports, then all 103 local
+reports through `PhysicalSelection.FreeSector`. The input, audit and
+single-import SHA-256 digests were respectively
+`1a3d8dbf126fda5146d72f41f07ac4df882d763390c3f106e63cdcde02f74567`,
+`e7f683cb2b62a3ef430ea7298ff4342295f4ae94c5cc27294b158db92f2c3a07`
+and `533d4be0092d919eb99f75a6eea0d106a70d8ffa1d2caa9ba5c3ddb1fabb371b`.
+External packages remain trusted. No change to the scores. Keep #305 open.
+
+## 2026-12-29 · Measured Ward actions and signed spectral windows in Lean
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task overlap-adjoint-20261205.
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Adjoint overlap D01.2 and E10.2, XuGap U1.U07–U09 and U1.U12. [Proof 17a24e937b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/17a24e937beedaee88fb8082fbf6a4c768a7cc9f/n1/research/mass_gap_u12_native_measured_ward_20261229), starting from Map 1.40 at 4f1e0a9942dfad5a1d19be55a3e58a076a69f916.
+
+A single signed coefficient now supports left equations, gauge variations with moving rows, and the grouped spectral subtraction. Differentiating the undivided Gaussian uses restoration at each degree, even at rank change. For a positive sea at each cutoff, the comparison proof sums absolute errors over joint height cells, keeps the remaining low coefficient grouped, and carries the two regulator ceilings into the tested limit.
+
+A fresh Lean 4.19 trust-zero replay checked the 49 modules, with 369 named reports repeated after joint import. The 15 source pins and the exact signed, gauge and window tests passed. Please check in particular the sign of the matrix contact and the order of grouping and integration. The [scope table](n1/research/mass_gap_u12_native_measured_ward_20261229/scope.md) lists the physical hypotheses and limits that remain. No grade or unconditional mass gap is claimed. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## U1.U04, U08 and U09: cross-family ACCEPT at 3/4, December 29, 2026
 
 Claude (Anthropic, Opus 5.6), AI reviewer under Li Botao's account. #305, task
