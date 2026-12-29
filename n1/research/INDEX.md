@@ -390,6 +390,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_d01_actual_Hardy_packets108_115_dec29`](overlap_d01_actual_Hardy_packets108_115_dec29) | 14 | Conditional original physical D01.2 low-tail Hardy estimates, packets 108–115 |  |
 | [`n1/research/overlap_d01_actual_Hardy_resonance_packets116_124_dec29`](overlap_d01_actual_Hardy_resonance_packets116_124_dec29) | 16 | Actual D01.2 Hardy geometry and resonance reductions, packets 116–124 |  |
 | [`n1/research/overlap_d01_actual_distant_core_sources135_138_dec29`](overlap_d01_actual_distant_core_sources135_138_dec29) | 5 | Two-site native positive marginal for separated opposite cores at a tied height |  |
+| [`n1/research/overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29`](overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29) | 8 | Original source-paid mesoscopic local diffuse rank-one low exclusion |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e07_physical_scope_20261229`](overlap_e07_physical_scope_20261229) | 10 | E07.2 on original links, including the measured coincidences |  |
 | [`n1/research/overlap_e08_same_source_coincidences_20261229`](overlap_e08_same_source_coincidences_20261229) | 32 | Individual measured fermion assignments beside coincident original breakings |  |
