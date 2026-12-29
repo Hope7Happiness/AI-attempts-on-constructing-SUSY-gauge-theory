@@ -4,6 +4,32 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Chiral vacuum measurements and the scalar coefficient
+
+[RootGap](RootGap.lean) separates a prescribed finite part from
+a limit statement. The first theorem takes a nonzero scalar
+coefficient in one prescribed chiral relation. The second takes
+a moving coefficient and a finite set of tests. Both use a
+comparison with the actual separated vacuum measurement.
+
+[ChiralPairing](ChiralPairing.lean) uses the supercharge
+anticommutator on each energy band to factor the vacuum pairing.
+[ScalarProduct](ScalarProduct.lean) applies it to the ordered
+product of two normalized chiral smears at positive separation.
+No isolation of the vacuum in the energy spectrum is used.
+
+[RingReconstruction](RingReconstruction.lean) shows that a
+moving charge correction tested on a finite set is equivalent to
+the chiral relation for **every** algebraic finite part. The
+tests separate the span of the unit and the constant angular
+components. A relation for just one prescription is sufficient
+for the first theorem and need not give this stronger criterion.
+
+[RootReading](RootReading.lean) identifies the limiting
+coefficient with the square of the scalar vacuum value. The
+comparison and the nonvanishing condition are independent
+physical inputs at this stage.
+
 ## Exterior words at a fixed positive heat time
 
 [ThermalGap](ThermalGap.lean) gives two ways to verify the
