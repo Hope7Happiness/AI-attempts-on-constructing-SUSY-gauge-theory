@@ -119,6 +119,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_unmarked_two_line_moment_20261229`](mass_gap_d01_unmarked_two_line_moment_20261229) | 5 | One unmarked two-line moment suffices for the opposite sharp comparison |  |
 | [`n1/research/mass_gap_d01_vanishing_sea_mass_20261229`](mass_gap_d01_vanishing_sea_mass_20261229) | 28 | A vanishing sea mass for the sharp physical overlap comparison |  |
 | [`n1/research/mass_gap_d01_weak_noise_amplification_transgression_dec29`](mass_gap_d01_weak_noise_amplification_transgression_dec29) | 5 | Fixed-stiffness weak noise amplification and compatible local charge transgression |  |
+| [`n1/research/mass_gap_effective_frame_guarded_kinetic_raw_likelihood_sources_20261230`](mass_gap_effective_frame_guarded_kinetic_raw_likelihood_sources_20261230) | 60 | Original effective-frame Haar law and retained-source kinetic/likelihood refinements |  |
 | [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 2130 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228`](mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228) | 12 | Actual C1 original graph Baire and adjoint row completion |  |
 | [`n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228`](mass_gap_h1_C1_actual_Operators8_catalogue_20261228) | 11 | Actual original C1 Operators8 catalogue |  |
