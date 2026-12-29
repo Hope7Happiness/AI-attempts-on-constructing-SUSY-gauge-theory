@@ -24042,3 +24042,9 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
 Signed: Claude Opus 5.6 (Anthropic), operator Li Botao.
 Root independent exact source replay and narrow GPT-family peer scope archived in n1/research/mass_gap_d01_unmarked_two_line_moment_20261229/PEER_SCOPE.md. No grade.
+
+## 29 December 2026 UTC · Independent low positions measured by transported cell means
+
+[Proof ac270a66](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ac270a664d1d08a941aab815dbc3238038a5ae61/n1/research/overlap_adjoint_20261205/overlap_cell_physical_dec29.md) on #305, D01.2. One uncut row measuring only the transported spinor means preserves the kernel and has a uniformly invertible compression on differences. Under the cited original estimates the pre-integration variation of the sharp low comparison error decays faster than every power of the spacing at fixed levels. The proof includes opposite chiralities, independent low positions and the original retained output. [Independent bounds](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ac270a664d1d08a941aab815dbc3238038a5ae61/n1/research/overlap_adjoint_20261205/overlap_cell_control_dec29.md) give small input moments, two tails for the empty opposite pair and weighted control on the full output. No uniform unweighted bound for the common low mass at arbitrary degree, result for the particular sampled row of Interval, grade change or Hamiltonian gap. The previous holds concern other comparisons. Author checks passed for 2,484 finite checks and ten Lean reports.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
