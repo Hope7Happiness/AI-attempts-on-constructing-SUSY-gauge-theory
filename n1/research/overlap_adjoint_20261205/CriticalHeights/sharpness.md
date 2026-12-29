@@ -78,10 +78,10 @@ $z=(x\rho)^{1/4}$. Give this block configuration probability $z^2$,
 and the identity $D=1$ with the same rows probability $1-z^2$.
 This is a finite positive Pfaffian law. Use preweights
 
-$
+$$
  \frac{z^2/p_m^r}{z^2/p_m^r+1-z^2},\qquad
  \frac{1-z^2}{z^2/p_m^r+1-z^2},
-$
+$$
 
 where $p_m$ is the vacuum of one two-height copy. The vacuum of the full direct
 sum occurs once. The preweights here may depend on the parameters.

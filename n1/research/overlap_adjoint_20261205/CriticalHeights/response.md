@@ -98,7 +98,13 @@ $$
 $$
 
 Only the series estimate uses this larger radius. On the physical
-law, $Z(\rho)\ge1/2$ by Analytic §3. Equations (2)–(4) yield
+law, Analytic §3 gives $|Z(\rho)-1|\le P_N\rho$, so
+$\operatorname{Re}Z(\rho)\ge1/2$ eventually. Take real parts in
+(2) before dividing. The paired expectation is real, (3) is
+unchanged and $|\operatorname{Re}Y_j|\le |Y_j|$ preserves (4).
+The real hypotheses of CriticalResponse therefore apply even
+without a reality convention for the extracted exponent.
+Equations (2)–(4) yield
 
 $$
  \begin{aligned}

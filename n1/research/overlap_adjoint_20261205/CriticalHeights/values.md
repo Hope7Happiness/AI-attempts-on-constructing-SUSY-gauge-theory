@@ -13,7 +13,15 @@ be the entry of [Envelope (1)](../PositiveHistory/envelope.md) at
 the original height $c$. One may keep the physical centered part,
 the unit, both, or neither. The flags can depend on this height,
 the history, the ordered positions and the pairing. A separate
-multiplier may inspect the entire tuple.
+multiplier may inspect the entire tuple. Assume the absolute cell
+sum of each pairing and that of the assembled value are almost
+everywhere strongly measurable, and each squared inverse row norm
+is integrable under the sea law. These are the hypotheses of
+`integrated_value` in [CriticalStage](CriticalStage.lean). At fixed
+cutoff the finite spectral sums are measurable for measurable rows,
+flags, masks and cell assignments, by grouping equal ordered
+eigenvalues and using their full spectral projectors. The positive
+mass bounds the inverse norm by $1/m$.
 
 Suppose every row has norm at most $R$, and
 $\mathbb E_m\|vD_m^{-1}\|^2\le M^2$ for every row position.
