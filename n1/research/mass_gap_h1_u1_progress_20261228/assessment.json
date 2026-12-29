@@ -4,11 +4,11 @@
   "diagnostic_only": true,
   "systems": {
     "H1": {
-      "graded": 89.5,
-      "graded_exact": "179/2",
-      "closed_atomic_weight": 69,
+      "graded": 92.25,
+      "graded_exact": "369/4",
+      "closed_atomic_weight": 80,
       "atoms": 19,
-      "complete_atoms": 13,
+      "complete_atoms": 15,
       "terminal_complete": false,
       "rows": {
         "A1": {
@@ -440,9 +440,9 @@
             "H1.A3",
             "H1.B1"
           ],
-          "grade": "3/4",
-          "basis": "Actual original Energy(4),(5),(6),(20), Operators(24)-(27) and same selected Sectors sharp-time source establish the previously missing buffered same-field point-pair identity (P), uniform all-cut ordered weighted remainders, original finite-part common Ring collision and normalized shared line data. The one common polynomial table and already checked short radial/curl/window recipients supply both physical oriented Wilson lines mathematically under the original named H1 contracts. Exact main #1407 source-level proofs, two independent frozen three-quarter ACCEPTs in #1408, 21 immutable source pins and seven SHA256 references verified. No newly compiled full typed B2 constructor; diagnostic partial only.",
-          "remaining": "Instantiate actual selected ContinuumFields/J/MultipletChart and normalized original FZ/primitive/table with A2/A3/B1; register original same-source (P) and all-cut remainders in Lean; construct exact B7 common collision and both oriented WilsonAlong separated words on that chart for all c,t and directions, including reflected phase, and independent replay/review.",
+          "grade": "1",
+          "basis": "Actual original FZ measured annulus source with literal Wick/Cartesian all-centre stress and same phase -2iκ for κ=2, original Laurent finite seed fit incl unit Taylor, same common P0/eval/move and exact measured shell/point/dotted packet. Same original grouped K20, scalar finite part and compact Spin frame in one actual common chart. Final original LinesFromReferencePacket derives one G0,K,n,CommonCollision a before every transverse ray u and both exact dotted WilsonAlong columns, with actual all-ray M from same original source. Exact 11 new canonical modules24 root standard reports, including three exact packet modules. Two distinct source peers independently ACCEPT full frozen B2 local criterion under A1/A2/A3/B1; no independent B2-local supplier or assumed output lines. Named B1 already complete, conditional only; no U1/unconditional. Evidence main #1473 verified.",
+          "remaining": "",
           "evidence": [
             {
               "path": "n1/research/mass_gap_formal_20261227/XuGap/CommonCollision.lean",
@@ -573,6 +573,66 @@
               "path": "n1/research/mass_gap_actual_original_origin_pair_and_stress_registration_20261229/Native-original-P-and-B2-frozen-independent-600-dec29.md",
               "commit": "d357afb541a38b4f68a1e924889355c0ffed3de0",
               "blob_sha": "2ebcbb1a9942a9d3e2cb50d74022fb04442d48fa"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/NativeOriginalB7ReferencePacket948.lean",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "3527506be89883bc42c755185b3e1efe30b900e9"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/ROOT_NativeOriginalB7ReferencePacket948.txt",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "07fc2071f7058cfa19008426723c831d1c96a27d"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/NativeOriginalB7MeasuredReferencePacket948.lean",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "011dfec4084aa48f9e160ed030bc420043a4842e"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/ROOT_NativeOriginalB7MeasuredReferencePacket948.txt",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "d160fc773d111d081e588957172672997c93f407"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/NativeOriginalB7LinesFromReferencePacket948.lean",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "da5192cdc8dc70066f2f1b2db7e7bd384c8fc83d"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/ROOT_NativeOriginalB7LinesFromReferencePacket948.txt",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "5a1137b385c84af7a143b282d3489f9d475ccbdd"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/NativeOriginalB7MeasuredShellComplete948.lean",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "d12ddd1ed9ccad3fb16d5ad889717d250e6dea06"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/NativeOriginalB7LaurentSeedFit948.lean",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "de5b993f82a15606c8ab7a5a4b1b7ab127308ff0"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/H1-B7-948-frozen-B2-exact-measured-packet-old-lines-dec30.md",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "8058148e5606cf982bf76be33e8f985a0f74bb8b"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/H1-944-B2-frozen-full-local-measured-endpoint-independent-accept-dec30.md",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "88c0589f8315c03454807199282e7f3cb5ddbe50"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/H1-B2-independent-frozen-criterion-complete-review-dec29.md",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "57144c9ffca2291e43c0008f02ea532078c9ea2b"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/SOURCES.sha256",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "9ebcc53f47f785fed360ebcb432ba97fe494a305"
             }
           ],
           "open_dependencies": []
@@ -640,9 +700,7 @@
               "blob_sha": "d6296904c93717a163d8e1184d9d303282853375"
             }
           ],
-          "open_dependencies": [
-            "H1.B2"
-          ]
+          "open_dependencies": []
         },
         "C1": {
           "id": "C1",
@@ -801,9 +859,9 @@
           "dependencies": [
             "H1.C1"
           ],
-          "grade": "3/4",
-          "basis": "Original same-source point family now has actual compact time-smearing and point-matrix source, longitudinal boost and spectral dual-time transport, odd refined Eq.(5), even refined Eq.(6), and both coarse Eq.(7) estimates after actual SO(3) rotation and finite angular SpinSlots hull. Constants are fixed before the pointwise refined E limit and jointly uniform in admissible coarse variables. Same original B3 Sectors3/Operators6,8 field label and A1/A2 sector; not an independent boost or point form. Root separate trust-zero checked 4/11, 12/22 and final 10/41 exact standard reports on published packets. Dependency omissions on rotation imports explicitly corrected and reviewed without theorem-body changes; all final exact root modules pass. Independent exact criterion reviewer accepts 3/4 only, not full C2. Conditional H1 diagnostic only.",
-          "remaining": "Derive the actual same-source separated fixed-offset group center-time read, graded variation/adjoint, fixed-offset boost covariance and uniform rH source family for Z_{w,n}, r^4 M_r, r^{9/2} W_r. C3 strict vacuum and terminal H1/U1 remain distinct.",
+          "grade": "1",
+          "basis": "Prior #1296 exact finite point/angular hull and refined point powers (5)-(7) augmented by actual original same-ray PhysicalCircle/FixedPrimitive/SegmentTurn source, original rescaled rH coherent energy kernel restored for every positive cut with uniform m,K before radius. Exact mathematical graph-local actual time smear/adjoint/charge extension with reviewed weighted Schur tails and two-stage original SliceApprox, fixed-e refined error, true fixed-offset boost and r^-1 radial majorant. Uses original C1 ordinary graph/locality/energy context; B2 common ray connector separately closed immediately before this transition, with A1/A2/A3/B1 declared and already closed. No new unresolved independent C2-local source assumption. Two distinct frozen grade1 ACCEPTs and two exact new root Lean modules4 standard reports; individual Schur steps derived mathematically, not all new Lean formalizations. Terminal strict H1 and actual U1 remain separate. Actual #1473 evidence verified.",
+          "remaining": "",
           "evidence": [
             {
               "path": "n1/research/mass_gap_formal_20261227/XuGap/AngularBoost.lean",
@@ -984,6 +1042,76 @@
               "path": "n1/research/mass_gap_h1_C2_actual_finite_point_angular_hull_20261228/PINNED_AUDIT.json",
               "commit": "b4ad100ea04b5ab87a7740c6176cadc5dc58d271",
               "blob_sha": "649f4cf6237664c98c27d46c5db602e87b54426b"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_original_fixed_offset_rescaled_20261229/OriginalC2PhysicalRay851.lean",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "ea528b793d2ecd669f5e21bada1a79fad5313f4b"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_original_fixed_offset_rescaled_20261229/ROOT_OriginalC2PhysicalRay851.txt",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "07da18b479a71dd7f71e4f7e0a5f95d51fd6500b"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_original_fixed_offset_rescaled_20261229/OriginalC2RescaledKernel851.lean",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "095ca4732ae94532554aac342f89dc94ad399cda"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_original_fixed_offset_rescaled_20261229/ROOT_OriginalC2RescaledKernel851.txt",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "98f0dc92921544b58bc47e5adb2650a9edaad665"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_original_fixed_offset_rescaled_20261229/H1-C2-851-actual-fixed-offset-and-uniform-rH-refined-graph-source-dec30.md",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "c92070e5d5bdba47b14e7dd27ae60f25c32a87e2"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_original_fixed_offset_rescaled_20261229/H1-C2-frozen-local-grade1-two-peer-ACCEPT-851-dec30.md",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "d7efb9d8a21686bb24498139c232abf3219c83e7"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C2_actual_original_fixed_offset_rescaled_20261229/SOURCES.sha256",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "9b447b94e764c7d327dd2c7d4693edd780fdb4b8"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/NativeOriginalB7ReferencePacket948.lean",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "3527506be89883bc42c755185b3e1efe30b900e9"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/ROOT_NativeOriginalB7ReferencePacket948.txt",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "07fc2071f7058cfa19008426723c831d1c96a27d"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/NativeOriginalB7MeasuredReferencePacket948.lean",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "011dfec4084aa48f9e160ed030bc420043a4842e"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/ROOT_NativeOriginalB7MeasuredReferencePacket948.txt",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "d160fc773d111d081e588957172672997c93f407"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/NativeOriginalB7LinesFromReferencePacket948.lean",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "da5192cdc8dc70066f2f1b2db7e7bd384c8fc83d"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/ROOT_NativeOriginalB7LinesFromReferencePacket948.txt",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "5a1137b385c84af7a143b282d3489f9d475ccbdd"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_literal_old_B7_same_source_20261229/NativeOriginalB7MeasuredShellComplete948.lean",
+              "commit": "e4be4b0094ee780f6b407aabf49357b27bb8d321",
+              "blob_sha": "d12ddd1ed9ccad3fb16d5ad889717d250e6dea06"
             }
           ],
           "open_dependencies": []
@@ -1111,9 +1239,7 @@
               "blob_sha": "a749aea4865c58cf31e50749e7a5af22627b1f9a"
             }
           ],
-          "open_dependencies": [
-            "H1.C2"
-          ]
+          "open_dependencies": []
         },
         "D1": {
           "id": "D1",
@@ -1183,9 +1309,7 @@
               "blob_sha": "a683692524fe408a74c948773d98dc6aedc841ba"
             }
           ],
-          "open_dependencies": [
-            "H1.C2"
-          ]
+          "open_dependencies": []
         },
         "D2": {
           "id": "D2",
@@ -1644,8 +1768,6 @@
             }
           ],
           "open_dependencies": [
-            "H1.B2",
-            "H1.C2",
             "H1.E1",
             "H1.E2",
             "H1.E3"
