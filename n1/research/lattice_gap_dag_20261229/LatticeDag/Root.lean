@@ -4,6 +4,7 @@ import LatticeDag.Bounds
 import LatticeDag.Charges
 import LatticeDag.FieldNodes
 import LatticeDag.Ring
+import LatticeDag.SectorNodes
 import LatticeDag.XiPair
 import LatticeDag.XiTransfer
 
@@ -58,13 +59,28 @@ structure XiLeaves (P : Programme) (X : Xi.Auxiliary P) : Prop where
   plus : Xi.PlusField X
   symmetry : Xi.EuclideanSymmetry P
 
+/-- The leaves about an arbitrary theory and its vacua. They do not mention the lattice. -/
+structure VacuaLeaves : Prop where
+  lorentz : Sectors.LorentzFixed
+  central : Sectors.CentralMeasure
+  fibres : Sectors.SectorFibres
+  charges : Sectors.SectorCharges
+  vacuum : Sectors.SectorVacuum
+  localization : Sectors.Localization
+  products : Sectors.ProductsConverge
+  point : Sectors.FieldAtPoint
+  form : Sectors.LimitFormBounded
+  smearing : Sectors.JointSmearing
+  dense : Sectors.ProductsDense
+  tube : Sectors.TubeFunction
+
 /-- **`Final` from the leaves.** -/
 theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
     (z : ℕ → ℕ → Label → GoT.Test → ℂ) (D : BoundsSplit.Notes P.tr)
     (bounds : BoundsSplit.Leaves P.R z D)
     (fields : FieldNodes.LatticeLeaves P E) (closed : FieldNodes.ClosedLeaves)
     (free : FieldNodes.FreeLimit P E) (equations : FieldNodes.FieldEquations P E)
-    (disintegration : Disintegration) (expansion : SectorExpansion) (continuation : SectorContinuation)
+    (v : VacuaLeaves)
     (constant : Xi.ConstantPair) (ward : Xi.LocalWard) (torus : Xi.TorusSum) (shell : Xi.ShellLimit)
     (chosen : FieldNodes.Chosen P E) (sectors : FieldNodes.SectorFreeLimit P) (energy : P.VacuumEnergyZero)
     (c : ChargeLeaves P) (r : RingLeaves P) (X : Xi.Auxiliary P) (x : XiLeaves P X) : Final := by
@@ -85,14 +101,16 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
   have ro := Ring.rotations_of_leaves _ lr cu la r.infinitesimal
   have xi := Xi.xi_of_nodes X tie (Xi.clauses_of_nodes fo lo lr su mu an st cu ro) x.saturation x.functional
     (Xi.auxiliaryTransfer_of_leaves constant ward torus shell) x.plus x.symmetry Xi.Pair.twoPointIsXi
-  obtain ⟨tr, R, v, hv, h⟩ := existence_with P (fun _ => True) (BoundsSplit.selection_of_leaves bounds)
-    disintegration expansion continuation (LatticeMap.vacuumNonzero _) tie
+  obtain ⟨tr, R, w, hw, h⟩ := existence_with P (fun _ => True) (BoundsSplit.selection_of_leaves bounds)
+    (Sectors.disintegration_of_leaves v.lorentz v.central v.fibres v.charges v.vacuum)
+    (Sectors.sectorExpansion_of_leaves v.localization v.products v.point v.form)
+    (Sectors.sectorContinuation_of_leaves v.smearing v.dense v.tube) (LatticeMap.vacuumNonzero _) tie
     (FieldNodes.nullFields_of_leaves fields closed chosen free) fo energy lo lr su mu an st cu ro
     (Ring.expansion_of_leaves _ r.euclidean r.remainder r.points)
     (Ring.ring_of_leaves _ mu cu inj r.pair r.exact r.neutral r.average) xi
     (FieldNodes.fieldsInSectors_of_leaves fields closed chosen equations sectors)
     fun _ _ _ _ => Filter.Eventually.of_forall fun _ => trivial
-  exact final_of_existence ⟨tr, R, v, hv, h.mono fun _ h => h.1⟩
+  exact final_of_existence ⟨tr, R, w, hw, h.mono fun _ h => h.1⟩
 
 end LatticeDag
 

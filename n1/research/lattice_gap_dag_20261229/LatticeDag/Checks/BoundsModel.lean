@@ -253,5 +253,3 @@ theorem filled_iff {t : Trajectory} (D : Notes t) :
 
 end LatticeDag.BoundsSplit.Model
 
-#print axioms LatticeDag.BoundsSplit.Model.leaves
-#print axioms LatticeDag.BoundsSplit.Model.filled_iff

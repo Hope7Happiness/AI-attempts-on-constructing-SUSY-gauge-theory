@@ -14,7 +14,7 @@ statement = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(statement)
 
 if __name__ == "__main__":
-    files = {"LatticeDag." + p.stem: p for p in (HERE / "LatticeDag").glob("*.lean")}
+    files = {".".join(p.relative_to(HERE).with_suffix("").parts): p for p in (HERE / "LatticeDag").rglob("*.lean")}
     top = {"CommonRing": "CommonRing.", "overlap_stress_translation_20261230": ""}  # other upstream modules are XuGap.*
     for x in (HERE / "modules.txt").read_text().split():
         files[top.get(Path(x).parent.name, "XuGap.") + Path(x).stem] = HERE.parent / x
