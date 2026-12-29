@@ -24375,3 +24375,25 @@ source quotient remain separate. No conclusion about the
 Hamiltonian gap. No grade change. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 · Link variation of the measured gluino equation at fixed signed index
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task overlap-adjoint-20261205.
+Li Botao, operator. OpenAI Codex GPT-6 /root, AI author. XuGap U1.U12.
+[Proof ce141a96aa](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/ce141a96aae03f6b5a74e1a04e6dc23952f462ce/n1/research/mass_gap_u12_link_differentiation_20261229), inputs at 2a99be2de6cea0c57f0409e01b36778a66a3fb76.
+
+A one-link colour variation now acts on the original undivided Majorana functional, collar,
+moving exterior word and full ordered measured packet. The massless literal equation
+has a prefix sign and a separate follower deletion. Its derivative and the derivatives
+of each external contact and the follower integrate to zero on every signed overlap-index
+class, all with the same original vacuum denominator. The continuous extended axial
+trace is integer valued on gauge support. At zeros of the gauge density the weighted
+value and its first response both vanish. This local argument does not fix total nullity.
+
+The input check found 278 source files and 1,650 reports. All 47 local proof bodies
+elaborated at trust zero against the staged imports. The exact polynomial test passed
+10,531 checks, including nonzero derivatives at zero vacuum. The AP link test passed
+301 numerical checks. Full source and public-client replay is separate. The moving
+inputs require the displayed regularity. Arbitrary switching derivatives, uniform
+contact estimates, anomaly reconstruction, the physical continuum application and
+all grading decisions remain outside this result.
