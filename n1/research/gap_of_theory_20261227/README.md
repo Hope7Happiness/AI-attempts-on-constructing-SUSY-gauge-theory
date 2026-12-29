@@ -20,9 +20,15 @@ The estimates of that theorem are the work of Shaoyang Guo with GPT-6.3 Astra an
 - `WardDag/`: the intermediate statements. `WardProof/`: their proofs, one file each. `WardLib/`: lemmas for them.
 - `WardLib/Glue.lean`: `GlueLemma.gap_of_spacelike_tensors`, the gap from two-field data at spacelike separation.
 
-**Status of the check.** The modules here compile against compiled upstream modules. The rebuild of all 2107 modules from source is
-running. The intermediate statements were read by separate AI sessions of the same
-model family; the proofs were checked only by Lean. No outside reader has checked the proof yet.
+**Status of the check, 29 December.**
+
+- An audit by a separate AI session of the same model family rebuilt all 2107 modules from source at `--trust=0`, with no failure. It then
+  ran the theorem and the 71,184 constants below it, Mathlib included, through the Lean kernel again from an empty environment. This is
+  the same kernel program, not an independent one.
+- The first full run of the public command below is still in progress.
+- The proof uses every clause of `SYM` except `J_dim`, `Θ_dim` and `Θ_conserved`.
+- The intermediate statements were read by separate AI sessions of the same family. The proofs were checked only by Lean.
+  A review by a different model family is still missing.
 
 ## Scope
 

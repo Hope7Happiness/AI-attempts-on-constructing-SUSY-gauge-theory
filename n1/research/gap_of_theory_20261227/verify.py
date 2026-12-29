@@ -22,14 +22,40 @@ ENTRY, THEOREM, TYPES = "GapOfTheory", "GoT.gapOfTheory", ("GoT.GapOfTheory", "G
 OURS = ("GoT", "WardDag", "WardLib", "WardProof", ENTRY)
 EXTERNAL = ("Mathlib", "Lean", "Init", "Std", "Batteries", "Aesop", "Qq")
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
-BANNED = re.compile(r"\b(sorry|admit|axiom|unsafe|partial|native_decide|run_tac|run_cmd|run_elab|opaque|extern|"
-                    r"implemented_by|csimp|macro|macro_rules|elab|elab_rules|syntax|initialize|ofReduceBool|"
-                    r"debug\.\w+)\b|#eval")
+BANNED = re.compile(r"\b(sorry|admit|axiom|unsafe|partial|native_decide|opaque|extern|implemented_by|csimp|initialize|"
+                    r"builtin_\w+|ofReduceBool|ofReduceNat|run_tac|run_cmd|run_meta|run_elab|by_elab|elab|elab_rules|macro|"
+                    r"macro_rules|syntax|declare_syntax_cat|simproc|dsimproc|unif_hint|notation|notation3|infix|infixl|"
+                    r"infixr|prefix|postfix|binder_predicate)\b|\bdebug\b|#(?!print axioms\b)[a-z]\w*")
+# The one file here with notations and string literals. It is pinned, not scanned; it copies names of newer Mathlib.
+PINNED_HERE = {"GoT.Compat": "74ce41a524e5f6137c6ebd1e91eb06ecf84cbd087fb05174d6850076a076e4a8"}
 
 
 def ensure(ok, message):
     if not ok:
         raise SystemExit("FAIL " + message)
+
+
+def code(name, text):
+    """The text without comments. Exact because strings, characters that open them and quoted names are refused."""
+    ensure("/-/" not in text and "/--/" not in text and "/-!/" not in text, f"ambiguous comment in {name}")
+    out, i, depth = [], 0, 0
+    while i < len(text):
+        two = text[i:i + 2]
+        if two == "/-":
+            depth, i = depth + 1, i + 2
+        elif two == "-/" and depth:
+            depth, i = depth - 1, i + 2
+            out.append(" ")
+        elif depth:
+            i += 1
+        elif two == "--":
+            i = text.find("\n", i) if "\n" in text[i:] else len(text)
+        else:
+            ensure(text[i] not in '"\u00ab', f"string or quoted name in {name}")
+            out.append(text[i])
+            i += 1
+    ensure(depth == 0, f"open comment in {name}")
+    return "".join(out)
 
 
 def sources():
@@ -46,10 +72,14 @@ def sources():
         path = HERE.joinpath(*name.split(".")).with_suffix(".lean") if ours else ROOT / pinned[name]["path"]
         data = path.read_bytes()
         sha = hashlib.sha256(data).hexdigest()
-        want = STATEMENT.get(name) if ours else pinned[name]["sha256"]
+        want = {**STATEMENT, **PINNED_HERE}.get(name) if ours else pinned[name]["sha256"]
         ensure(want in (None, sha), f"source mismatch for {name}")
-        plain = re.sub(r"/-.*?-/|--[^\n]*", "", data.decode(), flags=re.S)
-        found = BANNED.search(plain) if ours else re.search(r"\b(sorry|admit|axiom|unsafe|native_decide|opaque)\b", plain)
+        if ours and name not in PINNED_HERE:
+            plain = code(name, data.decode())
+            found = BANNED.search(plain)
+        else:  # the hash fixes the text; this is a second look only
+            plain = re.sub(r"/-.*?-/|--[^\n]*", "", data.decode(), flags=re.S)
+            found = re.search(r"\b(sorry|admit|axiom|unsafe|native_decide|opaque)\b", plain)
         ensure(not found, f"unexpected token {found and found.group()} in {name}")
         texts[name] = data
         deps[name] = [m for m in re.findall(r"(?m)^import\s+([\w.]+)", plain) if m.split(".")[0] not in EXTERNAL]

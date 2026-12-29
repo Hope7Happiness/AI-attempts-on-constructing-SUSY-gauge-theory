@@ -16,3 +16,7 @@ The driver takes the modules here and the upstream modules that they import. Eac
 `mass_gap_h1_native_point_transfer_20261228/sources.json`, and `GoT/Defs.lean` the reviewed one. Everything is copied to an empty
 directory and compiled with `--trust=0`. At the end one more file imports the result, states the theorem again without hypotheses
 and prints its axioms. Only `propext`, `Classical.choice` and `Quot.sound` are accepted.
+
+Our own files may not contain string literals, quoted names, notations, macros or commands that run code; `GoT/Compat.lean`, which needs
+a few notations, is fixed by its hash instead. The driver trusts the Lean 4.19.0 binary and the compiled Mathlib it is given: by default
+it checks the package revisions but not the object files, and with `--library` it checks neither.
