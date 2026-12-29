@@ -5,6 +5,7 @@ import GoT.Lib.Energy
 import GoT.Lib.Labels
 import GoT.Lib.Deriv
 import Plateau
+import ChargeConservation
 
 /-!
 # Charges, current multiplet, anomaly, stress tensor
@@ -19,7 +20,7 @@ limits here. [OA Schedule older fields, Theorem 2 (10), Corollaries 2 and 3] and
 the current multiplet over.
 
 `Plateau`, `Components`, `StressClaim` and `OneClaim` are modules of `overlap_stress_translation_20261230` (#1725,
-merged).
+merged). `ChargeConservation` and `BalanceData` are modules of `overlap_current_conservation_20261230` (#1737, merged).
 -/
 
 noncomputable section
@@ -119,7 +120,7 @@ def ChargeSpin : Prop := ∀ s, EnergyZero (P.limit s).T → ChargeSpinT (P.limi
 /-- **Leaf.** The closed charges: `Q̄` is minus the adjoint of `Q`, both kill the vacuum, and their graded
 commutator with a field is the field of the varied label.
 Source: [OA Schedule operators, Theorem 4 (a), (8); OA Schedule symmetry, Theorem 2 (a), (3), Theorem 4 (a), (7)].
-Owner: nobody; #1718 (open) proves products of localized charges and assumes the action on one label.
+Owner: nobody; #1718 (merged) proves products of localized charges and assumes the action on one label.
 Closest theorem: `LatticeGap.U11.charges` over `originalU11RawFluxFromActual851` (merged). It yields new operators, not
 identified with `T.Q`. -/
 def ChargeAction : Prop := ∀ s, EnergyZero (P.limit s).T → ChargeActionT (P.limit s).T
@@ -137,9 +138,7 @@ Closest theorem: `stressFromCurrent.blocks` (merged). It builds a stress tensor 
 speak about the limit. -/
 def CurrentVariations : Prop := ∀ s, EnergyZero (P.limit s).T → CurrentVariationsT (P.limit s).T
 
-/-- **Leaf.** The supercurrent is conserved.
-Source: [OA Schedule symmetry, Lemma 1 (a); OA Schedule breaking, Corollary 2]. Owner: nobody.
-Closest theorem: the native Ward identity of `mass_gap_u12_native_measured_ward_20261229` (merged), at a cutoff. -/
+/-- The supercurrent is conserved. Not a leaf: `currentConserved_of_leaves`. -/
 def CurrentConserved : Prop := ∀ s, EnergyZero (P.limit s).T →
   ∀ α, ∑ μ, (P.limit s).T.der μ ((P.limit s).T.J μ α) = 0
 
@@ -745,6 +744,39 @@ theorem anomalyNonzero_of_leaves (ti : P.Tie) (mi : MirrorAnomaly P) (pd : Power
     P.AnomalyNonzero := fun s e =>
   ⟨fun h => (anomaly_terms ti mi pd ll s e).2 (by rw [h, zero_smul]),
    fun h => (anomaly_terms ti mi pd ll s e).1 (by rw [h, zero_smul])⟩
+
+/-- `CurrentBalance.conserved_current` of #1737 (merged) on the limit theories. -/
+theorem currentConserved_of_leaves (fo : P.FieldOperators) (gl : P.GradedLocality) (lo : P.LorentzRestored)
+    (su : P.Supercharges) (inj : MixtureInjective P) (al : LabelAlgebra P) (cl : ChiralLabels P)
+    (cv : CurrentVariations P) : CurrentConserved P := fun s e =>
+  have a0 : ((P.limit s).T.a : ℂ) ≠ 0 := Complex.ofReal_ne_zero.mpr (su s e).1.a_pos.ne'
+  CurrentBalance.conserved_current
+    { field_injective := inj s e
+      field_der := (fo s).2.field_der
+      field_lor := (lo s e).2.field_lor
+      local_even := (gl s e).local_even
+      a_pos := (su s e).1.a_pos
+      charge_star := (su s e).2.charge_star
+      charge_mixed := (su s e).2.charge_mixed
+      charge_lor := (su s e).2.charge_lor
+      variation := (su s e).2.variation
+      φ_scalar := (cl s e).φ_scalar
+      R_vector := (cl s e).R_vector
+      δR := (cv s e).δR
+      δbR := (cv s e).δbR
+      δbJ := (cv s e).δbJ
+      δJb := (cv s e).δJb }
+    { der_dim := (fo s).1.der_dim
+      δ_dim := (su s e).1.δ_dim
+      field_bound := (fo s).2.field_bound
+      field_star := (fo s).2.field_star
+      field_trans := (fo s).2.field_trans
+      charge_anti := (su s e).2.charge_anti
+      φ_dim := (cl s e).φ_dim
+      R_dim := (cl s e).R_dim
+      chiral := (cl s e).chiral
+      trace := trace (al s e) (cv s e) a0
+      trace_mirror := trace_mirror (al s e) (cv s e) a0 }
 
 theorem currentMultiplet_of_leaves (fo : P.FieldOperators) (ti : P.Tie) (sc : ChargeScale P) (al : LabelAlgebra P)
     (cl : ChiralLabels P) (cv : CurrentVariations P) (cc : CurrentConserved P) (re : Reflection P)

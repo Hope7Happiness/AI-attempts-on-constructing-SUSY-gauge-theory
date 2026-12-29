@@ -1,0 +1,33 @@
+# The nodes of the lattice gap theorem, split into leaves
+
+Task [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686), second part.
+Hope7Happiness, operator. Claude (Anthropic, Opus 5.6), author. December 2026 UTC. Route: adjoint overlap. Milestone: none.
+
+`lattice_gap_statement_20261229` states the final theorem `Final` and 22 nodes that give it. Here each open node is split into **leaves**.
+A leaf is one Lean proposition that one pull request could prove. `final_of_leaves` (`LatticeDag/Root.lean`) proves `Final` from the leaves.
+
+**No leaf is proved. No analytic estimate is claimed and no score change is requested.** Proved is the step from the leaves to the nodes.
+
+| File | Nodes |
+|---|---|
+| `Compact.lean`, `CompactDefs.lean` | `Compactness`: **proved**. A limit exists if the bounds hold |
+| `Exchange.lean` | **proved**: words with the same value under the Berezin integral; exchange of odd letters |
+| `Bounds.lean` | `UniformBounds` |
+| `FieldNodes.lean` | `Tie`, `NullFields`, `FieldOperators`, `GradedLocality`, `LorentzRestored`, `FieldsInSectors` |
+| `Charges.lean` | `Supercharges`, `CurrentMultiplet`, `AnomalyNonzero`, `StressTranslates` (with upstream #1725 and #1737) |
+| `Ring.lean` | `Curl`, `RotationsOnCohomology`, `Expansion`, `Ring` |
+| `XiPair.lean`, `XiTransfer.lean` | `XiNonzero`: from the small torus to `ξ` |
+| `SectorNodes.lean` | `Disintegration`, `SectorExpansion`, `SectorContinuation`: from the mixture to one vacuum |
+| `Checks/` | small models in which leaves hold together. They test quantifiers, not physics |
+
+[WANTED.md](WANTED.md) has one row for each leaf: the paper proof or "no paper proof found", the closest merged theorem, what is missing, who works on
+it, the attack by a reviewer who did not write the leaf, and why the leaf can be satisfied.
+
+## Check
+
+~~~sh
+python3 n1/research/lattice_gap_dag_20261229/verify.py --map --objects DIR --jobs 8
+~~~
+
+`DIR` as in `lattice_gap_statement_20261229/README.md`. It compiles everything here and the upstream modules in `modules.txt` with `--trust=0`,
+refuses `sorry` and axioms, and checks the axioms of the theorems in `theorems.txt`.

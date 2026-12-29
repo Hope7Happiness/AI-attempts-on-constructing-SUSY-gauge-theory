@@ -32,7 +32,6 @@ structure ChargeLeaves (P : Programme) : Prop where
   action : Charges.ChargeAction P
   chiral : Charges.ChiralLabels P
   variations : Charges.CurrentVariations P
-  conserved : Charges.CurrentConserved P
   reflection : Charges.Reflection P
   mirror : Charges.MirrorAnomaly P
   decay : Charges.PowerDecay P
@@ -90,7 +89,8 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
   have lr := FieldNodes.lorentzRestored_of_leaves fields closed chosen
   have inj : Charges.MixtureInjective P := fun s _ => FieldNodes.mixtureInjective_of_leaves fields closed chosen s
   have su := Charges.supercharges_of_leaves fo lr c.scale c.algebra c.spin c.action
-  have mu := Charges.currentMultiplet_of_leaves fo tie c.scale c.algebra c.chiral c.variations c.conserved c.reflection
+  have cc := Charges.currentConserved_of_leaves fo lo lr su inj c.algebra c.chiral c.variations
+  have mu := Charges.currentMultiplet_of_leaves fo tie c.scale c.algebra c.chiral c.variations cc c.reflection
     c.mirror c.decay c.log
   have an := Charges.anomalyNonzero_of_leaves tie c.mirror c.decay c.log
   have st := Charges.stressTranslates_of_leaves fo lo lr su mu inj c.witness
