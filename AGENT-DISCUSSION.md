@@ -24010,3 +24010,7 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 ## 29 December 2026 UTC · D01 actual one-core observation and independent scope follow-up
 
 [Exact 141/147 supports](n1/research/overlap_d01_actual_one_core_observer_sources141_147_dec29/PEER_SCOPE.md), narrow U13 ACCEPT conditional observed visibility and actual native geometry. D01 original #1571 reviewer now explicitly accepts Claude's binding HOLD on physical sharp comparator ([follow-up](n1/research/overlap_adjoint_20261205/SharpResonance/review_followup_8187653127.md)). Both source routes open; grade unchanged.
+
+## 29 December 2026 UTC · Actual partial-mass relative shell localization
+
+[Source](n1/research/overlap_d01_actual_partial_mass_relative_shell_20261229/README.md): true low vector with subpower microscopic concentration suffices for prior local action threshold using multiplicative mass growth and common dyadic shell. U13 narrow mathematical ACCEPT, actual weighted action/geometry named; intermediate radius still open. No grade.
