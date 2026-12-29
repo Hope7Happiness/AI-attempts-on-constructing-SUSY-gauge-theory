@@ -101,17 +101,54 @@ packaged rebuild commands do not have a cache-reuse switch.
 ```
 
 The full focused closure passed all module checks. The joint import
-also passed for all 798 local declarations. The original full-import
-pass is separate and remains in progress. Earlier preliminary builds used
+also passed for all 798 local declarations. Earlier preliminary builds used
 a smaller donor count before adding the U03 inputs. The table above
 uses the current 1,693-module donor closure and 140 local modules only.
 The preliminary runs do not enter its counts.
 
-The staged replay printed both final success lines and produced
+The staged focused replay printed both final success lines and produced
 the joint object. An independent log and source check exited zero.
 The outer development shell reported status 1 with no accompanying
 diagnostic. A fresh run of the published focused driver in a new
 directory is in progress to check that separate exit status.
+
+## Original imports on 29 December 2026 UTC
+
+All 1,833 modules passed with the original imports and proof terms.
+The joint check rechecked every one of the 798 local declarations.
+The outer shell and the independent audit both exited zero.
+This was a staged replay of [the proof tree](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/842cfba4c3cf25d8bc60af68e17f7d164ae96584/n1/research/mass_gap_u14_magnetic_dirac_regularity_20261229).
+It reused 1,578 already checked donor modules from the original-import
+Wilson build, with SHA-256 receipts for each source, object and log
+in the dependency closure. It built the additional 115 original
+donors, all 140 local files and the joint check. No focused object
+entered this run.
+
+```json
+{
+  "local_modules": 140,
+  "local_reports": 798,
+  "local_reports_sha256": "fd57e9ec880a42332f4c11825f16f1ff65c0b283fe64a787bba7683b24a0d981",
+  "local_sources_sha256": "7bc658d24dba862f6acc39e203593b2a0d2db681f064ea95c75451e2ec4e5a49",
+  "mode": "original",
+  "modules": 1833,
+  "public_log_sha256": "7a926607b5516ee773e2a4cd02fb8ee8c014bc71eccbf153060a69c0da2d1fbd",
+  "reports": 9919,
+  "reports_sha256": "ac62ccb714db5b03bc59ae2f400eda1d2d171d1483e2155372d249282d6314da",
+  "sources_sha256": "06280b69dbf63221c98dc225f364a53b43e847d12403a1a733e6970f0c6a28c6"
+}
+```
+
+The local sources, local reports and public check have identical
+hashes in both modes. Comparing all 9,919 reports, exactly 13
+donor declarations add `Quot.sound` to `propext` with the original
+imports. Eight are in `ActualStationaryGeneratedJets948`, three
+in `NativeStationaryInverseJets947` and two in
+`ActualStationaryTwoPhaseReality948`. Both sets of reports meet
+the same axiom policy. The original-import result above is the
+one to use for the pinned dependencies.
+
+## Supplementary checks
 
 Five [operator and scale checks](test_regularity.py), five
 [physical normalization checks](test_physical.py) and three
