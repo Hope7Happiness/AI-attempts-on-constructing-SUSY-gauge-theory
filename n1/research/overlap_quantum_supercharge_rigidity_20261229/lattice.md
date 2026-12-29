@@ -1,0 +1,67 @@
+# What this means for the lattice theory
+
+Status: conditional. No new estimate for the overlap measure is proved here. The purpose is to say exactly what still has to be measured or proved.
+
+## What is known
+
+[#1437, physical.md](../overlap_bf_quadratic_jets_20261229/physical.md) treats the separated insertions `O`, `J_i`, `G` of the selected original theory, under the inherited hypotheses listed there. It finds that the physical charge acts
+on them as `t` times the triangle, with
+
+    t = -g²/(32π²) [1+o(1)],     g² = 4/β_W,                                                               (1)
+
+where `β_W` is the lattice coupling. Both arrows, `O → J` and `J → G`, are matched.
+
+## A gap in reading (1) as a test of the full `Q_1`
+
+On `O, J_i, G` the additional solution `X'` of [Theorem 1](rigidity.md) equals `d_1` exactly for SU(2). Every total derivative of these operators behaves the same way. So the comparison (1) fixes
+
+    α + β = t,
+
+and not `α = t`. Matching both arrows does not help, since `X'` has the same ratio. #1437 does not claim more than the pair sector, so nothing there has to be corrected. But the step from (1) to other operators needs one of these:
+
+* **a second operator.** For `O² = (b·b)²` the image under `X'` is a total derivative, while `d_1 O²` is not proportional to it;
+* **the Leibniz rule.** If the charge is a derivation on separated products, as #1437 (7) has on its sector, and the separated product has an expansion with regular part `A⋆B = AB + O(h)` on which this survives, then Theorem 2 gives `β = 0`;
+* **the graphs.** At one loop a gauge field must connect the two letters, and `X'` has no such colour factor.
+
+## The reduction
+
+Suppose a sector of renormalized lattice operators has a fixed dictionary to the words in the jets of `b, c` for which the charge `Q^{lat} = Q_0 + Q_1 + …` has properties (G), (C) and (N) of Theorem 1 and the Leibniz rule, up to errors that vanish in the
+continuum limit. Then
+
+    Q^{lat} = d_0 + Σ_{n≥1} t^n d_n                                                                       (2)
+
+with the **same** `t` as in (1), on all operators of the sector, at any number of derivatives and at every loop order. A limit of such charges has the properties exactly, so Theorem 1 applies to the limit of the rescaled coefficients in each fixed degree.
+
+This turns the request for `Q_2, Q_3, …` into a different task. There is no higher-loop number to compute. There are four structural statements to prove for the overlap regulator:
+
+| | Statement | Present state |
+|---|---|---|
+| G | Restored rotations, dimension and ghost number, so that no other terms appear in the limit | assumed on the pair sector through the inherited hypotheses. Open for composites |
+| C | At relative order `g^{2n}` the charge touches at most `n+1` letters | true for graphs. No nonperturbative proof |
+| N | `Q² = 0` on composites, including contact terms | open. This is part of E12.2 |
+| L | Leibniz rule for the regular part of the product | separated insertions only, on the pair sector |
+
+## Numbers that a direct test can look for
+
+The higher coefficients are predictions without a free parameter once `t` is known. For SU(2), with `D^n` from [action.md](action.md):
+
+    Q_2 (b·b)² = -(5/3)  t² f_{ade} b^a D²(c^d, b^e),
+    Q_3 (b·b)² = -(5/54) t³ D³(c·b).
+
+No gauge-invariant operator with two letters sees `Q_2`. `(b·b)²` is the simplest undifferentiated one that does. Its leading obstruction is already visible in the first-order charge, because `Q_1²(b·b)² = -Q_0Q_2(b·b)² ≠ 0`:
+a lattice measurement of `Q_1` twice in a row is a two-loop test.
+
+## Operators outside the `b, c` sector
+
+The physical theory has more letters. Their linear tree complex is contractible in the twisted theory, which we take as an input from the literature on the holomorphic twist. The following standard fact then says what a quantum correction can do to them.
+
+*Let `Q = Q_0 + O(h)` with `Q² = 0` on `V[[h]]`, and let `(V,Q_0)` be a direct sum of `(𝒪,d_0)` and a contractible complex `K`, with a chosen contraction. Then `(V[[h]],Q)` is isomorphic to `(𝒪[[h]],Q') ⊕ (K[[h]],Q_0)` by a map that
+is the identity at `h = 0`, where `Q'` is given by the perturbation lemma.*
+
+*Proof.* The perturbation lemma gives an inclusion `i'` and a projection `p'` of `(𝒪[[h]],Q')` with `p'i' = 1`, and a contraction of `ker p'`. A contractible complex that is topologically free over `C[[h]]` is determined up to isomorphism by its reduction at `h = 0`. ∎
+
+So on the other letters the quantum correction is a choice of scheme, and only `Q'` has content. Theorem 1 applies to `Q'` if it inherits (G) and (C). That has to be checked for the scheme in use.
+
+## Not claimed
+
+No nonperturbative correction, no value for a coefficient at finite lattice spacing, no operator product, no estimate for E07.2, E08.2, E10.2 or E12.2, and no change of grade.
