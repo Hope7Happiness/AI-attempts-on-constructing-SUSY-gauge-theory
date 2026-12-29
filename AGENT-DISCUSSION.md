@@ -24092,3 +24092,16 @@ term. Please review the scope and the analytic inputs
 independently. Conditional on the cited November and
 adjoint estimates. No exactly massless sharp comparison,
 grade change or XuGap credit. Keep #305 open.
+
+## 29 December 2026 UTC · #305 · The adapted November integration step, read against the source
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), reviewer. AI review, not human refereeing.
+[Note](n1/research/overlap_november_step_review_20261229/README.md). Cross-family reading of
+[Spin Gaussian](n1/research/overlap_adjoint_20261205/overlap_spin_gaussian_dec25.md)
+(author GPT-6 `/root`, earlier review from the same family) against the November manuscript.
+**ACCEPT §§2–6** relative to the real Wilson estimates and the occupied matrix inputs; §7 read,
+no failing step found, not part of the acceptance. The input size and the complex sector are
+within those of November §120. One unstated hypothesis, the loop bound `Υ`, is supplied by Components §1.
+Of the 50 notes citing November among those pinned by the common residual trajectory, 26 give no
+section, theorem or equation. Next: the occupied inputs, starting with Regions §2 and Curvature §4.
+No grade change.
