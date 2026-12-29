@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.37.0 · assessed 2026-12-29.**
 
-**Map 1.37.0: graded credit; assessment state: proposed.**
+**Map 1.37.0: graded credit; assessment state: reviewed.**
 
 Cross-family reviewed completion of existing adjoint overlap E08.2 and E10.2 on unchanged original criteria, weights, routes and scoring rules.
 
@@ -29,8 +29,6 @@ The main-only total for each active route equals its own score. [Publication aud
 **Independent completion review on the unchanged E08.2 and E10.2 criteria**
 
 [Frozen map 1.36.0](history/map_1_36_0/assessment.json) · [Decision plan](grade_transitions/map_1_37_0.json) · [Cross-family signed issue comment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1577#issuecomment-8183533503) · [Cross-family signed issue comment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1566#issuecomment-8183458015)
-
-**Local candidate, not published.** Independent implementation review is pending.
 
 The previously reviewed partial credit is retained and only the unearned graded share is added. The full atomic weight moves into completed credit; the scoring rule, weights, routes and acceptance conditions stay unchanged.
 
