@@ -198,7 +198,7 @@ def Supercharges : Prop :=
 def CurrentMultiplet : Prop := ∀ s, EnergyZero (P.limit s).T → Multiplet (P.limit s).T
 
 /-- **U12.** The anomaly coefficients are not zero. [OA Supercharge algebra, Theorem 3] -/
-def AnomalyNonzero : Prop := ∀ s, Anomaly (P.limit s).T
+def AnomalyNonzero : Prop := ∀ s, EnergyZero (P.limit s).T → Anomaly (P.limit s).T
 
 /-- **U13, stress.** [MG Sector §2; OA Stress, Theorem 1] -/
 def StressTranslates : Prop := ∀ s, EnergyZero (P.limit s).T → StressCharge (P.limit s).T

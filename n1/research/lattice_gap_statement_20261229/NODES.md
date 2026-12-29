@@ -40,7 +40,7 @@ values `±√ξ` in the vacua. It added the premise † to three nodes and weake
 | `LorentzRestored` † | **no sentence of its own** | `rot_dim` `rot_poly` `spectrum` `vacuum_lor` `field_lor` |
 | `Supercharges` † | U11 | `a_pos` `δ_dim` `charge_*` `variation` |
 | `CurrentMultiplet` † | U12, U13 | `φ_*` `R_*` `J_*` `Jb_trace` `Θ_*` `chiral` `δR` `δbR` `δbJ` `δJb` `trace` `trace_mirror` `F_ne` `Fb_ne` |
-| `AnomalyNonzero` | U12 | `r_ne` `rb_ne` |
+| `AnomalyNonzero` † | U12 | `r_ne` `rb_ne` |
 | `StressTranslates` † | U13 | `stress_charge` |
 | `Curl` † | U13 | `curl_exact` |
 | `RotationsOnCohomology` † | **no sentence of its own** | `rotation_trivial` |

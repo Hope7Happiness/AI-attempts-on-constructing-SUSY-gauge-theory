@@ -439,7 +439,7 @@ theorem finalNonfree_of_nodes (P : Programme)
     (stress : P.StressTranslates) (curl : P.Curl) (rotc : P.RotationsOnCohomology)
     (exp : P.Expansion) (ring : P.Ring) (xi : P.XiNonzero) (all : P.FieldsInSectors)
     (free : P.NonfreeSectors) : FinalNonfree := by
-  obtain ⟨tr, R, v, hv, h⟩ := existence_with P Nonfree c1 c2 c3 c4 u02 u04 tie null fields e0 loc lor susy mult
+  obtain ⟨tr, R, v, hv, h⟩ := existence_with P Nonfree (c1 P.tr P.R u04) c2 c3 c4 u02 tie null fields e0 loc lor susy mult
     anom stress curl rotc exp ring xi all free
   exact ⟨tr, R, v, hv, h.mono fun l hl => ⟨⟨SYM.wightman hl.1.1, hl.1.2, hl.1.1.a_pos, { hl.1.1 with },
     gapOfTheory (v.T l) hl.1.1⟩, hl.2⟩⟩

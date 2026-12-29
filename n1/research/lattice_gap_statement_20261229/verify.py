@@ -31,8 +31,9 @@ LatticeGap.U16.periodic_extraction LatticeGap.U17.auxiliaryTransfer""".split()
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 
-def main():
-    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+def main(doc=__doc__, more=None):
+    """`more`: (files, theorem names) of a package that builds on this one."""
+    a = argparse.ArgumentParser(description=doc, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("--objects", type=Path, required=True)
     a.add_argument("--jobs", type=int, default=4)
     a.add_argument("--lean", default="lean")
@@ -48,6 +49,9 @@ def main():
         files |= {("CommonRing." if "/CommonRing/" in x else "XuGap.") + Path(x).stem: HERE.parent / x for x in (HERE / "Map/modules.txt").read_text().split()}
         files |= {"Map." + p.stem: p for p in (HERE / "Map").glob("*.lean")}
         names += [t if t.startswith("LatticeGap.") else f"LatticeMap.{t}" for t in MAP]
+    if more:
+        files |= more[0]
+        names += more[1]
     deps = {m: [x for x in re.findall(r"^import (\S+)", p.read_text(), re.M) if x in files] for m, p in files.items()}
     for m, p in files.items():
         got.ensure(m.startswith(("XuGap.", "CommonRing.")) or not re.search(r"\b(sorry|admit|axiom|native_decide|unsafe)\b",

@@ -46,10 +46,11 @@ def Programme.AlmostEverySector (P : Programme) (p : Theory → Prop) : Prop :=
     ∀ᵐ a ∂D.μ, p (D.F a).theory
 
 /-- The limit theory of one selection, split into sectors, is a lattice limit. `p` is any further
-property which almost every sector has; it is `Nonfree` in `finalNonfree_of_nodes`. -/
+property which almost every sector has; it is `Nonfree` in `finalNonfree_of_nodes`. Only one convergent selection is
+needed, so weaker bounds than `UniformBounds` can be used. -/
 theorem existence_with (P : Programme) (p : Theory → Prop)
-    (c1 : Compactness) (c2 : Disintegration) (c3 : SectorExpansion) (c4 : SectorContinuation)
-    (u02 : P.VacuumNonzero) (u04 : P.UniformBounds)
+    (sel : Nonempty (Selection P.R)) (c2 : Disintegration) (c3 : SectorExpansion) (c4 : SectorContinuation)
+    (u02 : P.VacuumNonzero)
     (tie : P.Tie) (null : P.NullFields)
     (fields : P.FieldOperators) (e0 : P.VacuumEnergyZero) (loc : P.GradedLocality) (lor : P.LorentzRestored)
     (susy : P.Supercharges) (mult : P.CurrentMultiplet) (anom : P.AnomalyNonzero)
@@ -58,9 +59,9 @@ theorem existence_with (P : Programme) (p : Theory → Prop)
     (extra : P.AlmostEverySector p) :
     ∃ (tr : Trajectory) (R : Renormalization tr) (v : Vacua), IsLatticeLimit R v ∧
       ∀ᵐ l ∂v.μ, (SYM (v.T l) ∧ NoNumber (v.T l)) ∧ p (v.T l) := by
-  obtain ⟨s⟩ := c1 P.tr P.R u04
+  obtain ⟨s⟩ := sel
   have hl : LabelClauses (P.limit s).T :=
-    ⟨(fields s).1, (lor s (e0 s)).1, (susy s (e0 s)).1, mult s (e0 s), anom s,
+    ⟨(fields s).1, (lor s (e0 s)).1, (susy s (e0 s)).1, mult s (e0 s), anom s (e0 s),
       curl s (e0 s), rotc s (e0 s)⟩
   have ho : Operators (P.limit s).T :=
     ⟨(fields s).2, loc s (e0 s), (lor s (e0 s)).2, (susy s (e0 s)).2, stress s (e0 s)⟩
@@ -139,7 +140,7 @@ theorem existence_of_nodes (P : Programme)
     (stress : P.StressTranslates) (curl : P.Curl) (rotc : P.RotationsOnCohomology)
     (exp : P.Expansion) (ring : P.Ring) (xi : P.XiNonzero) (all : P.FieldsInSectors) :
     Existence := by
-  obtain ⟨tr, R, v, hv, h⟩ := existence_with P (fun _ => True) c1 c2 c3 c4 u02 u04 tie null fields e0 loc lor susy mult
+  obtain ⟨tr, R, v, hv, h⟩ := existence_with P (fun _ => True) (c1 P.tr P.R u04) c2 c3 c4 u02 tie null fields e0 loc lor susy mult
     anom stress curl rotc exp ring xi all
     fun _ _ _ _ => Filter.Eventually.of_forall fun _ => trivial
   exact ⟨tr, R, v, hv, h.mono fun _ h => h.1⟩

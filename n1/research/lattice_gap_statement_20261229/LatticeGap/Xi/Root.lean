@@ -129,7 +129,7 @@ theorem clauses_of_nodes (fields : P.FieldOperators) (loc : P.GradedLocality)
     (anom : P.AnomalyNonzero) (stress : P.StressTranslates) (curl : P.Curl)
     (rotc : P.RotationsOnCohomology) (s : Selection P.R) (e0 : EnergyZero (P.limit s).T) :
     LabelClauses (P.limit s).T ∧ Operators (P.limit s).T :=
-  ⟨⟨(fields s).1, (lor s e0).1, (susy s e0).1, mult s e0, anom s, curl s e0, rotc s e0⟩,
+  ⟨⟨(fields s).1, (lor s e0).1, (susy s e0).1, mult s e0, anom s e0, curl s e0, rotc s e0⟩,
     ⟨(fields s).2, loc s e0, (lor s e0).2, (susy s e0).2, stress s e0⟩⟩
 
 /-- `Final` with `XiNonzero` replaced by the nodes of `Xi/Nodes.lean`. -/
