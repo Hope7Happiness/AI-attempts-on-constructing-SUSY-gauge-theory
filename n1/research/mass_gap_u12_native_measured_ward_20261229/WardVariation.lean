@@ -61,6 +61,7 @@ theorem variation_step (h : ∀ i k x, Y i (T k x) = d i k • x - T k (Y i x))
 
 #print axioms XuGap.Measured.shuffle_zero
 #print axioms XuGap.Measured.shuffle_body
+#print axioms XuGap.Measured.variation
 #print axioms XuGap.Measured.variation_one
 #print axioms XuGap.Measured.variation_two
 #print axioms XuGap.Measured.variation_rest

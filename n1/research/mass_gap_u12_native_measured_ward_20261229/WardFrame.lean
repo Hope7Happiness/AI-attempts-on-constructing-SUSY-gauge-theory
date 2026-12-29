@@ -94,9 +94,15 @@ theorem crossing (i j : I) (x : E) :
   rw [LinearMap.neg_apply, map_neg, P.ac, neg_smul, LinearMap.neg_apply]
   abel
 
+#print axioms XuGap.Measured.Frame
 #print axioms XuGap.Measured.Frame.sub_right
+#print axioms XuGap.Measured.Frame.equation
+#print axioms XuGap.Measured.Frame.entry
+#print axioms XuGap.Measured.Frame.joint
+#print axioms XuGap.Measured.Frame.hit
 #print axioms XuGap.Measured.Frame.entry_contact
 #print axioms XuGap.Measured.Frame.entry_compatible
+#print axioms XuGap.Measured.Frame.scalar
 #print axioms XuGap.Measured.Frame.scalar_skew
 #print axioms XuGap.Measured.Frame.paired_contact
 #print axioms XuGap.Measured.Frame.crossing

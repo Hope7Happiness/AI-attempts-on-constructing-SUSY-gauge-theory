@@ -53,6 +53,7 @@ theorem full_gauge_action (h : P.Linear) (hp : P.k = chargePair C)
 
 #print axioms XuGap.Measured.response_skew
 #print axioms XuGap.Measured.response_pair
+#print axioms XuGap.Measured.spinMatrix
 #print axioms XuGap.Measured.spin_drift
 #print axioms XuGap.Measured.full_gauge_action
 

@@ -38,6 +38,7 @@ theorem recover_left (h : Compatible T b) (x : E) (l : List I) :
       body x l := by
   simpa only [neg_neg] using recover_right _ _ (reverse_compatible T b h) x l
 
+#print axioms XuGap.Measured.Compatible
 #print axioms XuGap.Measured.reverse_compatible
 #print axioms XuGap.Measured.recover_right
 #print axioms XuGap.Measured.recover_left

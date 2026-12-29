@@ -70,6 +70,8 @@ theorem derivative_count {k : ℕ} {x : E} (h : P.homogeneous k x)
   simp only [variation,Nat.cast_add,Nat.cast_ofNat]
   ring
 
+#print axioms XuGap.Measured.PairLaw
+#print axioms XuGap.Measured.PairLaw.variation
 #print axioms XuGap.Measured.PairLaw.top_constant
 #print axioms XuGap.Measured.PairLaw.no_variation
 #print axioms XuGap.Measured.PairLaw.restore_varied

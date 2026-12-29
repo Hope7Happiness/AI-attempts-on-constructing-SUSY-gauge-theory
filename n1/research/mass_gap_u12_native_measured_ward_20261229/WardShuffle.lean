@@ -105,6 +105,7 @@ theorem shuffle_pre (L : E →ₗ[R] E) (l : List I) :
       split_ifs <;> simp
     rw [shuffle, shuffle, e, ih (fun k => A (i :: k)), ih (grade A)]
 
+#print axioms XuGap.Measured.shuffle
 #print axioms XuGap.Measured.shuffle_add_left
 #print axioms XuGap.Measured.shuffle_sub_left
 #print axioms XuGap.Measured.shuffle_smul_left

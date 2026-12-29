@@ -15,7 +15,7 @@ namespace XuGap.Measured.Jet
 open TrivSqZeroExt
 variable {E R : Type*} [AddCommGroup E] [CommRing R] [Module R E]
 
-instance : AddCommGroup (Jet E) := inferInstanceAs (AddCommGroup (E × E))
+instance jetGroup : AddCommGroup (Jet E) := inferInstanceAs (AddCommGroup (E × E))
 
 def value (x : Jet E) : E := x.1
 def dot (x : Jet E) : E := x.2
@@ -29,14 +29,14 @@ theorem dot_add (x y : Jet E) : dot (x+y) = dot x + dot y := rfl
 theorem value_zero : value (0 : Jet E) = 0 := rfl
 theorem dot_zero : dot (0 : Jet E) = 0 := rfl
 
-instance : SMul (DualNumber R) (Jet E) :=
+instance jetSmul : SMul (DualNumber R) (Jet E) :=
   ⟨fun c x => (c.fst • value x, c.fst • dot x + c.snd • value x)⟩
 
 theorem value_smul (c : DualNumber R) (x : Jet E) : value (c • x) = c.fst • value x := rfl
 theorem dot_smul (c : DualNumber R) (x : Jet E) :
     dot (c • x) = c.fst • dot x + c.snd • value x := rfl
 
-instance : Module (DualNumber R) (Jet E) where
+instance jetModule : Module (DualNumber R) (Jet E) where
   one_smul x := by
     apply Jet.ext <;> simp only [value_smul,dot_smul,fst_one,snd_one,one_smul,zero_smul,add_zero]
   mul_smul c d x := by
@@ -89,13 +89,21 @@ theorem value_lift (T dT : E →ₗ[R] E) (x : Jet E) : value (lift T dT x) = T 
 theorem dot_lift (T dT : E →ₗ[R] E) (x : Jet E) :
     dot (lift T dT x) = T (dot x) + dT (value x) := rfl
 
+#print axioms XuGap.Measured.Jet
+#print axioms XuGap.Measured.Jet.jetGroup
+#print axioms XuGap.Measured.Jet.value
+#print axioms XuGap.Measured.Jet.dot
 #print axioms XuGap.Measured.Jet.ext
 #print axioms XuGap.Measured.Jet.value_add
 #print axioms XuGap.Measured.Jet.dot_add
 #print axioms XuGap.Measured.Jet.value_zero
 #print axioms XuGap.Measured.Jet.dot_zero
+#print axioms XuGap.Measured.Jet.jetSmul
 #print axioms XuGap.Measured.Jet.value_smul
 #print axioms XuGap.Measured.Jet.dot_smul
+#print axioms XuGap.Measured.Jet.jetModule
+#print axioms XuGap.Measured.Jet.flow
+#print axioms XuGap.Measured.Jet.lift
 #print axioms XuGap.Measured.Jet.value_lift
 #print axioms XuGap.Measured.Jet.dot_lift
 

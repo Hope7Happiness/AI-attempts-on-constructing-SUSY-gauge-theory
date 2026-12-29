@@ -112,6 +112,7 @@ theorem grade_pow (R : Type*) [CommRing R] [Module R E] (u : List I → E) (l : 
   | nil => simp [grade]
   | cons i l ih => rw [grade, ih, List.length_cons, pow_succ, mul_neg_one, neg_smul]
 
+#print axioms XuGap.Measured.mark
 #print axioms XuGap.Measured.mark_local
 #print axioms XuGap.Measured.mark_add
 #print axioms XuGap.Measured.mark_sub
@@ -120,6 +121,7 @@ theorem grade_pow (R : Type*) [CommRing R] [Module R E] (u : List I → E) (l : 
 #print axioms XuGap.Measured.mark_smul
 #print axioms XuGap.Measured.mark_map
 #print axioms XuGap.Measured.mark_swap
+#print axioms XuGap.Measured.grade
 #print axioms XuGap.Measured.grade_sign
 #print axioms XuGap.Measured.mark_grade
 #print axioms XuGap.Measured.grade_head

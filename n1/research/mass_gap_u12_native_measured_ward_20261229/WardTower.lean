@@ -87,7 +87,10 @@ theorem measured_tower (T : I → E →ₗ[R] E) (b : I → I → R)
   rw [outside, grade_pow R]
   exact measured_pass T b (a j) (L j) (h j) k y
 
+#print axioms XuGap.Measured.outside
 #print axioms XuGap.Measured.outside_mark
+#print axioms XuGap.Measured.tower
+#print axioms XuGap.Measured.commutators
 #print axioms XuGap.Measured.tower_map
 #print axioms XuGap.Measured.tower_short
 #print axioms XuGap.Measured.tower_pass

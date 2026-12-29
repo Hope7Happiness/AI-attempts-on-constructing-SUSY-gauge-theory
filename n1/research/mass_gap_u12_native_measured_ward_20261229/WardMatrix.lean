@@ -40,6 +40,7 @@ theorem hit_row (D : Matrix I I ℂ) (h : Cᵀ = -C) (g f r : I → ℂ) :
     (g ᵥ* (D * (-C))) ⬝ᵥ f + (g ᵥ* (-C)) ⬝ᵥ r := by
   rw [chargePair_inverse h, chargePair_inverse h, Matrix.vecMul_vecMul]
 
+#print axioms XuGap.Measured.chargePair
 #print axioms XuGap.Measured.chargePair_skew
 #print axioms XuGap.Measured.chargePair_inverse
 #print axioms XuGap.Measured.chargePair_add

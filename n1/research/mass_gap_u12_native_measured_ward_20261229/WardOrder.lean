@@ -76,7 +76,9 @@ theorem measured_ward (h : ∀ i x, L (T i x) = a i • x - T i (L x))
 
 #print axioms XuGap.Measured.mark_degree
 #print axioms XuGap.Measured.mark_scale
+#print axioms XuGap.Measured.reversal
 #print axioms XuGap.Measured.reversal_step
+#print axioms XuGap.Measured.measured
 #print axioms XuGap.Measured.measured_empty
 #print axioms XuGap.Measured.measured_pair
 #print axioms XuGap.Measured.measured_pass

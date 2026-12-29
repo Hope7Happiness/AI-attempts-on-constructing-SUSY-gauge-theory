@@ -64,8 +64,10 @@ theorem matrix_drift {C b : Matrix I I ℂ}
   simp only [axis_pair]
   rw [coord_skew,Matrix.mulVec_mulVec,halfSpin_charge hc hi hb,Matrix.mulVec_transpose]
 
+#print axioms XuGap.Measured.axis
 #print axioms XuGap.Measured.coord_sum
 #print axioms XuGap.Measured.coord_skew
+#print axioms XuGap.Measured.halfSpin
 #print axioms XuGap.Measured.halfSpin_diff
 #print axioms XuGap.Measured.halfSpin_charge
 #print axioms XuGap.Measured.axis_pair

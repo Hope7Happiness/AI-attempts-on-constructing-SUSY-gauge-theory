@@ -55,6 +55,7 @@ theorem packet_three (i j k : I) (x : E) :
     packet_one]
 
 #print axioms XuGap.Measured.mark_apply
+#print axioms XuGap.Measured.packet
 #print axioms XuGap.Measured.packet_empty
 #print axioms XuGap.Measured.packet_cons
 #print axioms XuGap.Measured.packet_one

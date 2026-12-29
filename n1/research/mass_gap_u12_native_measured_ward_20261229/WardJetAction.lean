@@ -37,7 +37,9 @@ theorem jet_action [Module R X] (h : P.Linear) (force : R)
     (fun i j => ((P.joint f r n i j,P.dotJoint f r df dr dn i j) : DualNumber R)) dn
     h hw (fun _ _ => rfl) (fun _ _ => rfl) (fun _ _ => rfl) x l
 
+#print axioms XuGap.Measured.Frame.jetPacket
 #print axioms XuGap.Measured.Frame.jet_value
+#print axioms XuGap.Measured.Frame.gaugeJet
 #print axioms XuGap.Measured.Frame.jet_action
 
 end XuGap.Measured.Frame

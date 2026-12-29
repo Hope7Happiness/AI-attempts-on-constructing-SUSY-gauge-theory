@@ -70,6 +70,7 @@ theorem gauge_action (b : I → I → S) (dn : I → I → R)
   rw [ej] at e
   exact e
 
+#print axioms XuGap.Measured.Flow.covariant
 #print axioms XuGap.Measured.Flow.covariant_entry
 #print axioms XuGap.Measured.Flow.gauge_action
 

@@ -88,8 +88,11 @@ theorem act_packet (hv : ∀ i x, H.value (A i x) = T i (H.value x))
       simp only [H.value_packet A T b hv, birth, add_sub_cancel_right]
       abel
 
+#print axioms XuGap.Measured.Flow
 #print axioms XuGap.Measured.Flow.value_mark
 #print axioms XuGap.Measured.Flow.act_mark
+#print axioms XuGap.Measured.Flow.coeff
+#print axioms XuGap.Measured.Flow.birth
 #print axioms XuGap.Measured.Flow.value_packet
 #print axioms XuGap.Measured.Flow.act_packet
 

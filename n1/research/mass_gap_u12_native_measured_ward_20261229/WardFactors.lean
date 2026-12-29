@@ -93,12 +93,15 @@ theorem factors_packet (h : ∀ i j x, S i (T j x) = d i j • x - T j (S i x))
     add_zero] using e
 
 #print axioms XuGap.Measured.mark_noweight
+#print axioms XuGap.Measured.body
 #print axioms XuGap.Measured.packet_body
 #print axioms XuGap.Measured.packet_singletons
+#print axioms XuGap.Measured.phase
 #print axioms XuGap.Measured.phase_unit
 #print axioms XuGap.Measured.phase_cons
 #print axioms XuGap.Measured.phase_action
 #print axioms XuGap.Measured.phase_operator
+#print axioms XuGap.Measured.factors
 #print axioms XuGap.Measured.factors_packet
 
 end XuGap.Measured

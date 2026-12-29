@@ -94,6 +94,8 @@ theorem Span.observe {I : Type*} (f r : Ω → I → X) (n : Ω → I → I → 
     exact .add (.neg (.prepend (hr i) hy)) (.erase (D.row_add (hf i) (hr i)) hy)
   · exact fun i j => D.add (D.pair (hr i) (hf j)) (hn i j)
 
+#print axioms XuGap.Measured.Domain
+#print axioms XuGap.Measured.Span
 #print axioms XuGap.Measured.Span.neg
 #print axioms XuGap.Measured.Span.erase
 #print axioms XuGap.Measured.Span.equation

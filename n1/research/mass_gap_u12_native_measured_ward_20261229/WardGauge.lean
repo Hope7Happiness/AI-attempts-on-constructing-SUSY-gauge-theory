@@ -55,8 +55,11 @@ theorem add_entry [Module R X] (h : P.Linear) (i : I) :
   rw [entry,entry,Z,h.C_add,← add_assoc,h.A_add]
   abel
 
+#print axioms XuGap.Measured.Frame.cross
 #print axioms XuGap.Measured.Frame.entry_cross
 #print axioms XuGap.Measured.Frame.add_left
+#print axioms XuGap.Measured.Frame.dotJoint
+#print axioms XuGap.Measured.Frame.gaugePair
 #print axioms XuGap.Measured.Frame.gauge_cancel
 #print axioms XuGap.Measured.Frame.gauge_skew
 #print axioms XuGap.Measured.Frame.add_entry

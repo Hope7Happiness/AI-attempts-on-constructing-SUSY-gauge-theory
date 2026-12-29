@@ -88,10 +88,14 @@ theorem observe_exhausted (g h : J → X) (p : List J) (x : E) (l : List I)
     commutators (fun j => P.equation (g j) (h j)) (P.observe f r n) p x l = 0 := by
   rw [observe_commutators, tower_short _ _ _ _ hshort]
 
+#print axioms XuGap.Measured.Frame.ordered
+#print axioms XuGap.Measured.Frame.observe
 #print axioms XuGap.Measured.Frame.ordered_packet
 #print axioms XuGap.Measured.Frame.observe_measured
 #print axioms XuGap.Measured.Frame.observe_empty
 #print axioms XuGap.Measured.Frame.observe_two
+#print axioms XuGap.Measured.Frame.product
+#print axioms XuGap.Measured.Frame.undo
 #print axioms XuGap.Measured.Frame.inverse_first
 #print axioms XuGap.Measured.Frame.inverse_last
 #print axioms XuGap.Measured.Frame.observe_pass

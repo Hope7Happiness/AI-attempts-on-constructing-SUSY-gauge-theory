@@ -81,10 +81,16 @@ theorem rotation_drift (h : P.Linear) (s : Finset J) (a : J → R) (u v : J → 
     LinearMap.smul_apply,LinearMap.sub_apply]
   rfl
 
+#print axioms XuGap.Measured.Frame.Z
+#print axioms XuGap.Measured.Frame.spin
 #print axioms XuGap.Measured.Frame.spin_parts
 #print axioms XuGap.Measured.Frame.Z_cross
 #print axioms XuGap.Measured.Frame.spin_cross
+#print axioms XuGap.Measured.Frame.rotation
 #print axioms XuGap.Measured.Frame.rotation_cross
+#print axioms XuGap.Measured.Frame.Linear
+#print axioms XuGap.Measured.Frame.ZLinear
+#print axioms XuGap.Measured.Frame.drift
 #print axioms XuGap.Measured.Frame.rotation_drift
 
 end XuGap.Measured.Frame
