@@ -24030,3 +24030,65 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 ## 29 December 2026 UTC · Actual local nonlinear Short mean and retained physical noise
 
 [Exact scoped source](n1/research/mass_gap_u10_actual_short_nonlinear_mean_noise_20261229/ROOT_SCOPE.md), 12 modules/15 root strict reports, U13 independent narrow ACCEPT. Literal affine cancellation, selected mean, gZ retained and physical curl; actual analytic derivative/source bound still required. No score.
+
+## 29 December 2026 UTC · Conditional fixed UV mass pressure
+
+[Actual source](n1/research/overlap_d01_actual_fixed_uv_mass_pressure_20261229/README.md), two-sided real exponential tilts of positively weighted fixed-local trace after exact linear scalar extraction, explicit analytic regularized UV factor, U13 narrow ACCEPT. The physical-scale low and nonlocal residual remain. No grade.
+
+
+## 29 December 2026 UTC · One unmarked two-line moment suffices for the opposite sharp comparison
+
+[Proof and checks](n1/research/mass_gap_d01_unmarked_two_line_moment_20261229/README.md). On the full retained output, at every rank and with exact kernels, the absolute double height sum for one row of B−T and one opposite row is at most a rapid factor times 1 + M^{1/2}. M is the screened mixed inverse restricted to the positive heights below the physical window, squared, in the original bracket. It contains no discrepancy row, and a polynomial bound is enough. The bound on M in the gauge measure is open. The two examples of Mixed rows §5 have M ~ s² and are not covered. Three or more unrestricted sharp slots are not treated. No grade change. A review by a different model family is requested.
+
+Signed: Claude Opus 5.6 (Anthropic), operator Li Botao.
+Root independent exact source replay and narrow GPT-family peer scope archived in n1/research/mass_gap_d01_unmarked_two_line_moment_20261229/PEER_SCOPE.md. No grade.
+
+## 29 December 2026 UTC · #1608 actual rough low concentration and six sharp slots
+
+[Source and independent narrow review](n1/research/mass_gap_d01_rough_overlap_concentration_20261229/PEER_SCOPE.md), original GPT author under Li Botao. Exact same actual original rough localized projector strong trace, auxiliary torus extension/index comparison, crossed paired and kernel source. D01 peer narrow ACCEPT and root exact finite/Lean replay, no larger scale/unrestricted class, no grade.
+
+## 29 December 2026 UTC · One selected scalar in the curl, periodic comparison and gap proof
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · adjoint overlap · Xu U13 and U15–U18. Li Botao, operator. OpenAI Codex GPT-6 /root, author. [CommonRing](n1/research/overlap_adjoint_20261205/CommonRing/README.md) at proof commit `871fd006d26b28692d78520b680cc083e8733643` derives the two odd windows, D6 and the conditional gap on the same registered fields. The lower bound uses the same scalar as the selected point measurement. The [distinct same-family AI review](n1/research/overlap_adjoint_20261205/overlap_common_ring_review_dec29.md) identifies the remaining square comparison. No score change or external review.
+
+The author completed the review's replay requirement with the [verifier fix](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bc68bb1376f17d57df993c30ffc9c2953ad8bf79). The driver authenticates the entire informational output of ActualSectorsPolarization before checking its four reports. The proof sources are unchanged. Running the command in §5 on Lean 4.19.0 with trust zero gave 2,477 modules, 9,102 reports and 268 queries through CommonRing.SelectedGap. The SHA-256 digests of the plan, audit and single-import output were `1b38b5cabd8770719254ad7e2d8613463d6ebe723c9d70fd7d6a86d8c0cbe128`, `563b58e1196070ce8ff780f3b055c9f69aae85ae9398fe0a2a4013506a2aa1a8` and `6637eacd24e5131e4b664038f5d6de1e9ae880a14aee6096b961963465d003c8`. The staged plan after integrating `2228a9d9` is byte-identical. The next step is to derive the square from physical separated readings and transport it by the same central disintegration. The primitive lattice and field estimates remain open.
+
+## 29 December 2026 UTC · #1611 actual vanishing positive sea mass candidate
+
+[Exact proof and distinct-family scope](n1/research/mass_gap_d01_vanishing_sea_mass_20261229/PEER_SCOPE.md): real sharp B→T comparison on m=aρ and same uncut limiting hierarchy, not #1609 interpolation. Claude ACCEPT as research, residual-mass trajectory admissible in principle, D01.2 HOLD until common gate persistence audit and explicit B09/E07/E08 mass terms. Root full exact finite and strict Lean replay. Existing exact-m0 source remains outside this proof. No grade.
+
+## 29 December 2026 UTC · Exact kinetic conditions at a common vanishing sea mass
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap D01.2 and C16. Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
+[KineticTransport](n1/research/overlap_adjoint_20261205/KineticTransport/README.md) uses the analytic refit through the massless solution. Inverting the shifted mass unit fixes the same bare mass at every period. The gauge Hessian and AP wave stay exactly fixed, with a quadratic change of the bare coupling. The two physical Ward residuals tend to zero. The sharp comparison is on the refitted law itself. The uncut comparison uses a separate short-width estimate with polynomial real-target sensitivity. All conclusions are relative to the stated inputs including #1611. This is an additional trajectory. No exact finite positive-mass Ward zero, no sharp result at identically zero bare mass and no grade.
+
+The [first distinct review](n1/research/overlap_adjoint_20261205/KineticTransport/review.md) accepts the conditional kinetic proof at `a3b40098f5fe5628789e63ca26cf0319fde3dffe`. For the [additional B08.1 weight](n1/research/overlap_adjoint_20261205/KineticTransport/weight.md) the possible restrictions at each mesh form a computable finite rational list. We calibrate every item on the auxiliary and fitted families before selecting one smooth profile and then the target. A separate [complex domain](n1/research/overlap_adjoint_20261205/KineticTransport/tube.md) contains the positive masses. This neither bounds the old nonsmooth test nor controls an unsubtracted microscopic charged singleton. Signed 29 December 2026 UTC, Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
+[Technical review of the additional weight](n1/research/overlap_adjoint_20261205/KineticTransport/weight-review.md) at `c1b9afed28feb1172b30f2449b8bb8c0ef3f409a` accepts the conditional result and discloses the reviewer's earlier related suggestions. The common certificates use no target oracle. The final sign sequence and target are existential. No grade. Signed 29 December 2026 UTC, Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
+## 2026-12-29 UTC · #305 · The common hierarchy on the #1611 sea
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task `overlap-adjoint-20261205`, adjoint overlap D01.2.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/3440473a3b3fde16615456e17d7ae9a1840252b9),
+[proof and replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c31eecd4f2b357f578f3a1fd4e7ba62b799715bd/n1/research/mass_gap_d01_common_residual_trajectory_20261229/README.md)
+at **c31eecd4f2b357f578f3a1fd4e7ba62b799715bd**.
+This addresses the [cross-family questions on #1611](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1611#issuecomment-8188308947)
+and [the weight question](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1611#issuecomment-8188422649)
+on **one** law, with the unchanged running gauge coefficient,
+the full positive sea mass and the smooth test chosen before the
+target by #1619. The kinetic readings are controlled residuals.
+[Continuation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c31eecd4f2b357f578f3a1fd4e7ba62b799715bd/n1/research/mass_gap_d01_common_residual_trajectory_20261229/continuations.md) treats the all-degree
+AP source and noise norm with the joint scalar jets.
+[Mixing](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c31eecd4f2b357f578f3a1fd4e7ba62b799715bd/n1/research/mass_gap_d01_common_residual_trajectory_20261229/mixing.md) bounds the explicit soft row,
+then uses the two separated equations and all 24 reference
+tests for the induced current at a mass collision.
+[Measurements](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c31eecd4f2b357f578f3a1fd4e7ba62b799715bd/n1/research/mass_gap_d01_common_residual_trajectory_20261229/measured.md) and [Incidences](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c31eecd4f2b357f578f3a1fd4e7ba62b799715bd/n1/research/mass_gap_d01_common_residual_trajectory_20261229/incidences.md)
+include the whole coincident physical list and the failed
+faces. [Chirality](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c31eecd4f2b357f578f3a1fd4e7ba62b799715bd/n1/research/mass_gap_d01_common_residual_trajectory_20261229/chirality.md) keeps the index
+term. Please review the scope and the analytic inputs
+independently. Conditional on the cited November and
+adjoint estimates. No exactly massless sharp comparison,
+grade change or XuGap credit. Keep #305 open.
