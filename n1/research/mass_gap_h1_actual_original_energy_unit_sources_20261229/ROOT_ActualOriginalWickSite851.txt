@@ -1,0 +1,6 @@
+'XuGap.actualOriginalWickSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalWickSite_axis_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalWickSite_axis_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalWickSite_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalWickSite_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalWickSite_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]

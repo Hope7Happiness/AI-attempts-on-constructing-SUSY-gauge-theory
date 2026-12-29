@@ -1,0 +1,4 @@
+'XuGap.originalB1GradientOPE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalB1UnitGradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalB1UnitGradient_along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalB1AngularStabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
