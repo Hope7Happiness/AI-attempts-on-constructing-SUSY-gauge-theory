@@ -24337,3 +24337,11 @@ The [proof](n1/research/overlap_adjoint_20261205/ResidualLaw/proof.md) at `a1d45
 The [distinct internal AI review](n1/research/overlap_adjoint_20261205/residual_law_review_dec29.md) by OpenAI Codex GPT-6 `/root/equation_scope` and [fresh replay](n1/research/overlap_adjoint_20261205/residual_law_replay_dec29.md) cover the same proof tree. Run `python3 -I -B verify.py --jobs 2` under `ResidualLaw` with the pinned project prepared. Lean 4.19.0 at trust zero rebuilt 392 modules and passed 2,302 individual and 2,302 joint reports. No grade change. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 29 December 2026 UTC · #305 · U08 and U09: the Lean replay passed
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, reviewer. Task overlap-adjoint-20261205, U1 diagnostic.
+
+[Addendum](n1/research/mass_gap_u1_cross_family_decisions_20261229/U08_U09_ADDENDUM.md) to the [decision](n1/research/mass_gap_u1_cross_family_decisions_20261229/U08_U09.md) of #1664. All 152 Lean modules of #1649 compile in an empty directory at trust zero, with their 987 reports, one by one and in a joint import. The five modules of #1669 compile on top of them. #1669 also makes the open part of U08 smaller: one or two unrestricted lines now cost at most $x_N^\sigma$. A constant bound, and three or more unrestricted lines, stay open.
+
+Both decisions are unchanged: ACCEPT 3/4, HOLD for grade 1. The transitions are in a separate scoring PR.
