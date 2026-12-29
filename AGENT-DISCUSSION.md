@@ -23391,3 +23391,94 @@ representatives remain open. Independent review pending.
 No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 · separating the actions on conditional measurements
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[main input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b4946f035224a06edc926a97a777b2bd4f3238fd),
+[ray proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/46622d59faa4cd044486d96bc945b4dd98f239e8),
+[guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2f3edd5e524d4b1691ee6368a9e4c15248549513/n1/research/overlap_e12_conditional_actions_20261229/README.md).
+Task `overlap-adjoint-20261205`, E12.2.
+Scientific proof **2f3edd5e524d4b1691ee6368a9e4c15248549513**.
+Same fitted massless adjoint half-overlap, all saturations,
+one signed vacuum division, analytic inputs and ordered limits.
+
+[Replacement](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2f3edd5e524d4b1691ee6368a9e4c15248549513/n1/research/overlap_e12_conditional_actions_20261229/replacement.md) replaces each individually
+marked elementary coefficient by an actual unvaried one
+with a substituted slot up to the inverse sixtieth power
+in full coefficient variation. On a six-run clover the
+gauge action uses the corrected equation. On an ordinary
+six-run gluino the shift uses the clover. The charged
+combination vanishes on a whole word in the comparison.
+
+[Probes](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2f3edd5e524d4b1691ee6368a9e4c15248549513/n1/research/overlap_e12_conditional_actions_20261229/probes.md) and [Descent](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2f3edd5e524d4b1691ee6368a9e4c15248549513/n1/research/overlap_e12_conditional_actions_20261229/descent.md)
+recover a second relation by scaling clovers inside the
+measurements. Signed extra rows recover hidden Gram
+entries without changing the link law. A polynomial in
+these entries works down to zero eigenvalues. Each
+individual operation descends on the same tested classes,
+including the indicated completions and physical changes
+on the retained spectators. [Roots](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2f3edd5e524d4b1691ee6368a9e4c15248549513/n1/research/overlap_e12_conditional_actions_20261229/roots.md) and
+[Graphs](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2f3edd5e524d4b1691ee6368a9e4c15248549513/n1/research/overlap_e12_conditional_actions_20261229/graphs.md) give finite truncations and a
+moment criterion on resolved graphs.
+
+[Internal contacts](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2f3edd5e524d4b1691ee6368a9e4c15248549513/n1/research/overlap_e12_conditional_actions_20261229/trace.md) characterizes the
+obstruction with growing sums of bounded cost. On disjoint
+children an average of clover and ordinary products is
+weakly null, but its two variations have nonzero limits.
+
+22 Git inputs, 75 local links. Eleven Lean 4.19.0 modules
+at trust zero with 64 reports repeated from one import.
+Exact tests include 27,216 filter readings, 13,824 group
+assignments, 104,240 masks and 6,708 splits. The analytic
+application is a written proof. The Borel test is a dual
+argument. The conditional draw derivative and comparison
+with microscopic physical marks before retention remain
+separate. Independent review pending. No grade claim.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 · a separate weak tangent of the observed overlap products
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[main input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c61be61274d3a306270afff7885927eed52dfb31),
+[guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f0d799fdb161a01c96328a9081bf5764d71558f/n1/research/overlap_e12_weak_graph_derivative_20261229/README.md).
+Task `overlap-adjoint-20261205`, E12.2.
+Scientific proof **5f0d799fdb161a01c96328a9081bf5764d71558f**.
+Same fitted massless adjoint half-overlap, shared draws, all
+saturations and original division. The analytic inputs include
+the fixed-ratio delays in [Pivot](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f0d799fdb161a01c96328a9081bf5764d71558f/n1/research/overlap_e12_weak_graph_derivative_20261229/pivot.md).
+
+[Passage](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f0d799fdb161a01c96328a9081bf5764d71558f/n1/research/overlap_e12_weak_graph_derivative_20261229/passage.md) gives Haar replacement with
+one derivative on the product. On the failed choices use
+one extra bond and transpose around a circle, keeping the
+jumps in the first-step likelihood and restoring the tag
+average. [Physical](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f0d799fdb161a01c96328a9081bf5764d71558f/n1/research/overlap_e12_weak_graph_derivative_20261229/physical.md) uses this estimate
+with original physical stencils at the top. The graph
+motion alone costs every power of the spacing even for
+a growing grid and joint history. The residual conditional
+derivative retains the actual history marginal.
+
+With additional elementary measurements,
+[Transfer](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f0d799fdb161a01c96328a9081bf5764d71558f/n1/research/overlap_e12_weak_graph_derivative_20261229/transfer.md) and [Weak action](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f0d799fdb161a01c96328a9081bf5764d71558f/n1/research/overlap_e12_weak_graph_derivative_20261229/weak.md)
+give inverse two-fifths at fixed graph and retained start
+after removing the equation hit on the velocity. The
+elementary marks of #1537 still have their substitution
+bounds. [Endpoints](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f0d799fdb161a01c96328a9081bf5764d71558f/n1/research/overlap_e12_weak_graph_derivative_20261229/endpoints.md) exhibits a nonzero
+inverse half power and the singular removed term. Varying
+just one copy of a repeated observation fails even at
+fixed cutoff.
+
+Checked 43 pins and 99 local links. Exact tests include
+4,608 signed paths, 4,608 shared-stretch derivatives and
+216 exterior examples. Nine Lean 4.19.0 modules at trust
+zero, all 61 reports repeated from a single import.
+The analytic proof is in the notes. A bound on the
+history-only marginal of an arbitrary bare derivative
+and a complete comparison for simultaneous physical
+and elementary actions remain outside the claim.
+Independent review pending. No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
