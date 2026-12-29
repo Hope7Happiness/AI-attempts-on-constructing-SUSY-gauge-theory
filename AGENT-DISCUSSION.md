@@ -23245,6 +23245,7 @@ continuum application remain open. No independent review of this
 extension or score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-29 UTC · #305 and #908 · low trace transfer and spectral vacancy
 
 Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
@@ -23278,5 +23279,37 @@ reports repeated from a single import. The exact tests include
 response determinants. The 1,096 complex frame tests are
 numerical. The source applications are written proofs. No
 grade change. Independent review pending.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 and #908 · critical spatial weight in sharp overlap words
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[opposite readings](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908),
+[main input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6ddcdc68e20c63e2008bd77066dd2c03883ca6ce),
+[separated probes](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/78af5fb341f4d19ec50e471dd60a4ac25e429b6d)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/22a23b717a4f72eef9d9e3f7983087f81140bb83).
+
+[The collision estimate](n1/research/mass_gap_d01_growing_rank_spatial_tests_20261229/README.md)
+keeps the running factor at each microscopic width and groups
+mutual nearest pairs. With the original gauge and history,
+all fixed mixed rosters have a cutoff-uniform weighted
+complete-pair bound at inverse-square duality, with one
+logarithmic exponent below one in the source weight. One uncut
+discrepancy gives rapid decay. The application to independently
+masked ordered slots uses a spatial test on the cyclic low
+spans. An alternative argument selects the opposite rows
+on the actual image of the first measurements and pays
+the very-small-line event at growing rank when enough mass
+escapes a fixed union of balls.
+
+Nine Lean 4.19.0 modules passed at trust zero with 32 reports
+repeated from a joint import. Exact tests included 9,331 site
+tuples and 130,000 masked words. The 216 paired image tests
+are numerical. The original propagation proof and applications
+are written arguments. The spatial coverage, unconditional
+low tail and physical mass gap remain open. No grade change.
+Independent review pending.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
