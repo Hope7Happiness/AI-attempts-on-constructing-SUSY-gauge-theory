@@ -137,7 +137,8 @@ $\delta$. The bound holds for every measurable subdivision of the interval
 and with bounded functions of the whole observed history.
 
 **Proof.** Use Lemma 1 with $u=\delta q_N$, Cauchy–Schwarz for
-$[\,\cdot\,]$ and (4). $\square$
+$[\,\cdot\,]$ and (4). For every $u\le1/2$ the same proof bounds the part at
+$c\le u$ by $C_{d,t}\,u/q_N$. $\square$
 
 There is no kernel term. Two rows of opposite chirality cannot fill a
 nonempty kernel (Physical §4). For large $\delta$, (5) also bounds the
@@ -153,9 +154,10 @@ $$
 $$
 
 **Proof.** By Diagonal (1) the part with $c\ge ba_N$ tends to zero for each
-fixed $b>0$. With (5) this gives the last statement. If $q_N\ge\rho a_N$ on a
+fixed $b>0$. The proof of (5) with $u=\min(\delta q_N,ba_N)$ gives the last statement. If $q_N\ge\rho a_N$ on a
 further subsequence with $\rho>0$, choose $\delta$ with $C\delta<\sigma/2$ and
-$b=\delta\rho$. Then $ba_N\le\delta q_N$, so the whole reading is at most
+$b=\delta\rho$. Then $u=ba_N\le\delta q_N$ and $u\le1/2$ for large $N$. The bound for this $u$
+gives at most $C\delta$ below $ba_N$, so the whole reading is at most
 $C\delta+o(1)<\sigma$, a contradiction. $\square$
 
 This is the running of the mass seen in the spectrum. A fixed threshold in
