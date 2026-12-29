@@ -13,7 +13,7 @@ set_option maxHeartbeats 1900000
 set_option synthInstance.maxHeartbeats 200000
 set_option maxRecDepth 5400
 
-variable {I V W : Type} [AddCommGroup V] [Module ℂ V] [AddCommGroup W] [Module ℂ W]
+variable {I : Type} {V W : Type*} [AddCommGroup V] [Module ℂ V] [AddCommGroup W] [Module ℂ W]
     {f g : I → V}
 
 def clusterFinite (f : I → V) : Prop :=
