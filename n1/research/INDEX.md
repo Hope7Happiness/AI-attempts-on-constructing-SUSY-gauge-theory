@@ -49,6 +49,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
 | [`n1/research/lean_h1_euclidean_gap_20261230`](lean_h1_euclidean_gap_20261230) | 64 | A Euclidean one-step test for the conditional H1 gap |  |
+| [`n1/research/lean_h1_full_energy_support_20261230`](lean_h1_full_energy_support_20261230) | 24 | Energy laws and smooth Weyl sequences in a theory satisfying SYM |  |
+| [`n1/research/lean_h1_full_energy_support_independent_scope_20261230`](lean_h1_full_energy_support_independent_scope_20261230) | 2 | Exact conditional H1 energy support intake |  |
 | [`n1/research/lean_h1_physical_threshold_20261230`](lean_h1_physical_threshold_20261230) | 26 | Sharp energy threshold for a theory satisfying SYM |  |
 | [`n1/research/lean_h1_physical_threshold_independent_scope_20261230`](lean_h1_physical_threshold_independent_scope_20261230) | 5 | Independent exact source and statement replay for PR #1709 |  |
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
@@ -62,9 +64,11 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_actual_compulsory_rough_and_retained_variance_20261230`](mass_gap_actual_compulsory_rough_and_retained_variance_20261230) | 38 | Actual compulsory rough packing and retained-profile variance |  |
 | [`n1/research/mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229`](mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229) | 8 | Restricted actual cyclic-transition, local tangent and contact moment audits |  |
 | [`n1/research/mass_gap_actual_faithful_common_and_native_paired_replay_20261229`](mass_gap_actual_faithful_common_and_native_paired_replay_20261229) | 13 | Exact faithful common field transport and native paired kernel replay |  |
+| [`n1/research/mass_gap_actual_first_inverse_stronger_profile_and_observed_source_20261230`](mass_gap_actual_first_inverse_stronger_profile_and_observed_source_20261230) | 26 | Fixed finer first inverse, stronger profile, and actual observed source |  |
 | [`n1/research/mass_gap_actual_fixed_finer_profile_toron_geometry_and_hard_path_source_20261230`](mass_gap_actual_fixed_finer_profile_toron_geometry_and_hard_path_source_20261230) | 30 | Fixed finer profile, actual toron geometry, and strong hard-path source |  |
 | [`n1/research/mass_gap_actual_fz_chart_circle_helpers_replay_20261229`](mass_gap_actual_fz_chart_circle_helpers_replay_20261229) | 21 | Actual faithful FZ chart, circle source helpers and native antiunitary replay |  |
 | [`n1/research/mass_gap_actual_generated_history_sources_20261230`](mass_gap_actual_generated_history_sources_20261230) | 45 | Actual generated-history primitive and magnetic-source research archive |  |
+| [`n1/research/mass_gap_actual_moving_local_inverse_sparse_profile_and_generated_plateau_20261230`](mass_gap_actual_moving_local_inverse_sparse_profile_and_generated_plateau_20261230) | 21 | Actual moving local inverse, sparse profile and generated plateau source |  |
 | [`n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229`](mass_gap_actual_native_presector_graph_and_stone_replay_20261229) | 33 | Native presector spectral graph and Stone-generator replay |  |
 | [`n1/research/mass_gap_actual_normalized_partition_regular_massive_and_axial_source_20261230`](mass_gap_actual_normalized_partition_regular_massive_and_axial_source_20261230) | 47 | Actual normalized physical partition, regular massive response and restricted axial Ward sources |  |
 | [`n1/research/mass_gap_actual_one_vacuum_joint_rare_history_and_odd_response_20261230`](mass_gap_actual_one_vacuum_joint_rare_history_and_odd_response_20261230) | 36 | One physical vacuum, joint rare history, and odd retained mass response |  |
