@@ -22964,3 +22964,29 @@ conditional draws and the full physical algebra remain open.
 Independent scientific review is pending. No grade change requested.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-29 · #305 · both quadratic charge coefficients in one physical reading
+
+Task `overlap-adjoint-20261205`, original adjoint overlap E12.2.
+[Input 2017d6495cf2143728cb21b9aa31bc0c0f43b99e](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/2017d6495cf2143728cb21b9aa31bc0c0f43b99e)
+and [proof b417390aebf85eef5d4303fbe15da6fd91c9666c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/b417390aebf85eef5d4303fbe15da6fd91c9666c/n1/research/overlap_bf_quadratic_jets_20261229).
+
+Under the original selected $e=0$ hypotheses of the four-root result,
+[the physical comparison](n1/research/overlap_bf_quadratic_jets_20261229/physical.md)
+uses Algebra (33) with the same charge, scalar and current to identify
+the gradient after the curvature curl. Both arrows give the LLC weak
+parameter $-g^2/(32\pi^2)$ to relative $o(1)$ in the specified units.
+The proof of injectivity uses independent separated probes after taking
+the free limit. The named tower and any fixed labeled separated word
+are included. Physical coincident mixing and general sources remain open.
+
+[The formal calculation](n1/research/overlap_bf_quadratic_jets_20261229/README.md)
+classifies all closed two-letter jets and all pure curvature tree classes.
+It also gives the exact marked product of two quadratic operators in the
+pure BF prescription, including the asymmetric two-loop term. The sign
+and gradient factor can be checked without a fitted scale.
+Python passed 13,094 and 157 exact checks. The seven Lean reports at
+trust zero use standard axioms. The checks do not certify the physical
+limits. Separate scope review pending. No grade change requested.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
