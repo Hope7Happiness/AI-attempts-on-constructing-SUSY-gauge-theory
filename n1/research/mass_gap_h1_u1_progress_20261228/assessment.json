@@ -4,11 +4,11 @@
   "diagnostic_only": true,
   "systems": {
     "H1": {
-      "graded": 87.75,
-      "graded_exact": "351/4",
-      "closed_atomic_weight": 62,
+      "graded": 89.5,
+      "graded_exact": "179/2",
+      "closed_atomic_weight": 69,
       "atoms": 19,
-      "complete_atoms": 12,
+      "complete_atoms": 13,
       "terminal_complete": false,
       "rows": {
         "A1": {
@@ -229,9 +229,9 @@
             "H1.A1",
             "H1.A2"
           ],
-          "grade": "3/4",
-          "basis": "Original Energy/Expansion/locality and signed displacement identity, the same normalized finite complete Spin(4) table and uniform tested remainder yield the angular finite part and zero-mean inverse-Laplacian primitive; integrate the original radial word with one finite-part functional and the full absolutely integrable remainder, including its finite initial interval. Under #1402 table repair changes cancel exactly between coefficient and remainder integrals, preserving the actual primitive and unit-radius identity. Original declared A1/A2 source scope and selected chart are retained. #1411 exact source mathematical peer and two independent frozen three-quarter ACCEPTs; no new complete typed B6 Lean proof or separate C2 exponents.",
-          "remaining": "Register exact same original selected sector and faithful C.full/C.linePair and CutRemainder/restore, normalized actual field/compact exterior tests, common finite coefficient table and F, compact finite harmonic stabilizer action, signed angular/radial primitives and all typed B6 unit connector; original A1/A2 contracts remain. Verify original low-energy exponent bounds separately when applying scaled large-radius family (C2), and keep B2/B3 mean collision separate.",
+          "grade": "1",
+          "basis": "Actual original same common signed primary compact one/two and Ward/position source with exact Wick reflection, exact total K20 finite coefficient and common normalized unit, primary raw and all-exterior physical weighted hWord, finite full-window hCov and original grouped WilsonAction on that same table. Literal OrbitalLift, old actual physical measured generator and covariance source independent of B2 mean. Exact original B1 GradientOPE/UnitGradient fixed before polarization, original angular finite-part and primitive parity/weight two on same G0, same U/M word witnesses and separate orders before every fp and positive cut c. Final stronger AllCuts and angular endpoint independently replayed from exact sources; 16 new canonical modules 41 root standard reports, two distinct independent frozen B1 local criterion ACCEPTs, original named A1/A2 and declared A3 assumptions only. Actual main #1471 evidence verified. C2 scale and B2 mean/collision remain separate; no unconditional H1/U1 claim.",
+          "remaining": "",
           "evidence": [
             {
               "path": "n1/research/mass_gap_formal_20261227/XuGap/FinitePart.lean",
@@ -357,6 +357,76 @@
               "path": "n1/research/mass_gap_actual_original_origin_pair_and_stress_registration_20261229/Native-SurfaceRemainders-exact-original-Energy4-Operators27-buffered-pair-and-all-cuts-947local-dec29.md",
               "commit": "8177c5b04c09ab19435d27235941c28ea2ec9639",
               "blob_sha": "8c90544a2e52ab90c87ef532e64b6713a31fac27"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/OriginalB1SharedUnitWordsAllCuts851.lean",
+              "commit": "77237828424829812ec44c165a6dac7ad74c011f",
+              "blob_sha": "c3e627880d1e290a054f889df4dfc3dd0d25f52e"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/ROOT_OriginalB1SharedUnitWordsAllCuts851.txt",
+              "commit": "77237828424829812ec44c165a6dac7ad74c011f",
+              "blob_sha": "2f7ffef77e485a59489f3f2e9170e96f287c5a92"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/OriginalB1AngularFinitePart851.lean",
+              "commit": "77237828424829812ec44c165a6dac7ad74c011f",
+              "blob_sha": "f8e14306e847021b8b8cd5334c96c41ecda991e6"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/ROOT_OriginalB1AngularFinitePart851.txt",
+              "commit": "77237828424829812ec44c165a6dac7ad74c011f",
+              "blob_sha": "486068baa4fac9b950d2f9b253ff7ce2b8dbac73"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/OriginalB1GradientRealization851.lean",
+              "commit": "77237828424829812ec44c165a6dac7ad74c011f",
+              "blob_sha": "39d2b81a29ff0126dd6a544c858695078b04532c"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/ROOT_OriginalB1GradientRealization851.txt",
+              "commit": "77237828424829812ec44c165a6dac7ad74c011f",
+              "blob_sha": "7ad0d3b04f40e07106b7e184a953e7934e2b95c9"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/OriginalPrimaryGroupedSharedProvider944.lean",
+              "commit": "77237828424829812ec44c165a6dac7ad74c011f",
+              "blob_sha": "2adce369a72f579ab91e543cae3d5aad4c47bd4e"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/OriginalK20WindowCovariance944.lean",
+              "commit": "77237828424829812ec44c165a6dac7ad74c011f",
+              "blob_sha": "ec2b446efa40cbd8db3b6945e3fb485abd44b5d1"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/ActualOriginalPrimarySeparatedTests851.lean",
+              "commit": "77237828424829812ec44c165a6dac7ad74c011f",
+              "blob_sha": "ebe761c0115f652d21e278dfc908a4895b76fc45"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/H1-944-B1-frozen-full-local-connector-independent-accept-dec30.md",
+              "commit": "77237828424829812ec44c165a6dac7ad74c011f",
+              "blob_sha": "52d5239a82e4c19ef023ac16729edac2da33d184"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/H1-B1-948-independent-frozen-completion-B7-peer-dec30.md",
+              "commit": "77237828424829812ec44c165a6dac7ad74c011f",
+              "blob_sha": "92a2f1f7dc87003dc07544a668c69a37657cc916"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/H1-B1-frozen-original-source-endpoint-and-two-peer-ACCEPT-dec30.md",
+              "commit": "77237828424829812ec44c165a6dac7ad74c011f",
+              "blob_sha": "5e58002797d752cb92b5e2a1c3d93013d025136a"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/H1-B1-independent-frozen-criterion-complete-review-dec29.md",
+              "commit": "77237828424829812ec44c165a6dac7ad74c011f",
+              "blob_sha": "5bdfa55d70a3fc8c64549218b99331c081dc4e63"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_original_energy_unit_sources_20261229/SOURCES.sha256",
+              "commit": "77237828424829812ec44c165a6dac7ad74c011f",
+              "blob_sha": "3ba04c7e54daa8948c4b8015ad36b271fa87129d"
             }
           ],
           "open_dependencies": []
@@ -505,9 +575,7 @@
               "blob_sha": "2ebcbb1a9942a9d3e2cb50d74022fb04442d48fa"
             }
           ],
-          "open_dependencies": [
-            "H1.B1"
-          ]
+          "open_dependencies": []
         },
         "B3": {
           "id": "B3",
@@ -573,7 +641,6 @@
             }
           ],
           "open_dependencies": [
-            "H1.B1",
             "H1.B2"
           ]
         },
@@ -1577,7 +1644,6 @@
             }
           ],
           "open_dependencies": [
-            "H1.B1",
             "H1.B2",
             "H1.C2",
             "H1.E1",
