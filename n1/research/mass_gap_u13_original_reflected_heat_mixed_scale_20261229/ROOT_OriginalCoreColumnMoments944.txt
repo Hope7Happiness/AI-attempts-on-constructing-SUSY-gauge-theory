@@ -1,0 +1,6 @@
+'XuGap.coreColumnReflectedMomentBound944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.coreColumnInitialSchwarz944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.coreColumnPowerSchwarz944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.coreColumnDyadic944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.coreColumnDyadicRoot944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.coreColumnMomentBound944' depends on axioms: [propext, Classical.choice, Quot.sound]

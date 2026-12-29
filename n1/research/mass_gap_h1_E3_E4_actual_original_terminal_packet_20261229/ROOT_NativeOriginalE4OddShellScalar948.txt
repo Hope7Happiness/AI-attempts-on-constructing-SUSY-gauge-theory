@@ -1,0 +1,3 @@
+'XuGap.nativeE4OddScalarHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeE4OddScalarLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.nativeE4OddDyadicHighTail' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'XuGap.NativeSchwartz.nativeSeedFit' depends on axioms: [propext, Classical.choice, Quot.sound]

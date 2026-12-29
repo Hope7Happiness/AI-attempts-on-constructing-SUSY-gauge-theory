@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.originalE2StressSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalE2StressInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalE2CompactWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalE2RealCharge' depends on axioms: [propext, Classical.choice, Quot.sound]

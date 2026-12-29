@@ -1,0 +1,97 @@
+[
+  {
+    "path": "n1/research/overlap_adjoint_20261205/MagneticGrid/GridLift.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "1dcb2d63d9606213a5f43e6506040dc30c360789"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/MagneticGrid/GridPatch.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "e492a0b04def338a99190a4b64e9561d9c664483"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/NativeGrid/PatchChoice.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "35e70df3ba55d97561137862ca57f5e6771d4d63"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/NativeGrid/NativeWitness.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "aaeb45a9fd88fed8c37e7470ce3b6fec1edb0e91"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/NativeGrid/ChosenTerminal.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "26d41a2176e00e4962b40d358c3cdd3807708921"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/NativeGrid/ConnectedRows.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "620689a1f9ac9b66363230a6595239b4fec6a45a"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellReference.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "afdc9e9c450de6f4fd1030df2435adf10bda41bd"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/TileControl.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "ad08585d140bbd9986638f9f3b424e43afc88f4c"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellLimit.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "ac08b11fd63ec82db8263cedb1d82a7705c05e62"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellFour.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "d6ddad3e64757c4c01757faad31a36ff9225fa1b"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellKernel.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "ccbfde359d91d691bdbb25239c2d1075092a9035"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellEssential.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "74d2db7023dfb32eb41103fb36ed8ab88e8f58bd"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/CellTerminal.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "3188aa57456cfcc916edce468d6d6ca9f8699eab"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/FieldApplication.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "a44aa4a5199a9c61fcc189aeb3b187c734cf0da9"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/MagneticLimit/EdgeSecond.lean",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "aaf89184610a92a4c7d63d7815b267ec60e6fc81"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/overlap_magnetic_reference_dec28.md",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "55eb35b5255316d7d9a8ec4dcc4f90b025ea7a29"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/overlap_magnetic_limit_dec29.md",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "cbfc72ffc821d8981a8afaa40e34ea58fe1ace63"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/overlap_magnetic_sector_dec29.md",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "37462bb7cba206331722cbe6c5032b1e032de7ff"
+  },
+  {
+    "path": "n1/research/overlap_adjoint_20261205/magnetic_sector_limit_independent_review_dec29.md",
+    "commit": "b7acf3b07777820dbdab45d9ba73d96d5b67cb88",
+    "blob_sha": "29d6fa52d22534c4a634d84c070084b536bdfc17"
+  }
+]
