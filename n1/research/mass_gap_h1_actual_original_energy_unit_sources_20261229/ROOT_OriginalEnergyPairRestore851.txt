@@ -1,0 +1,2 @@
+'XuGap.originalEnergy_pair_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTagged_originalEnergy_pair_restore' depends on axioms: [propext, Classical.choice, Quot.sound]

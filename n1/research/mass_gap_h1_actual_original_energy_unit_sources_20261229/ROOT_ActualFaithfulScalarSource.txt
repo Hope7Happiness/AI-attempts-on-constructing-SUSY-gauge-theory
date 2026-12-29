@@ -1,0 +1,5 @@
+'XuGap.actualFaithfulScalar_source_ofLorentz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulOne_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulOne_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulScalar_hasParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulScalar_source' depends on axioms: [propext, Classical.choice, Quot.sound]
