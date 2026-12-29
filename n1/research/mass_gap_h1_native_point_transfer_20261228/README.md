@@ -4,6 +4,41 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Collision channels
+
+[CollisionChannelGap](CollisionChannelGap.lean) takes an arbitrary
+finite Wilson table on the original field space and checks its
+covariance only on the simultaneous orbits of the ordered pairs
+used in the measurements. The scalar identity, original moment
+estimates and surface remainders all refer to that same table.
+
+* [PairDomain](PairDomain.lean) forms the span of the tensors of
+  required pairs, allowing a simultaneous Lorentz action and
+  simultaneous parity. The order of the two factors matters.
+  This span can be smaller than the tensor square of the space
+  spanned by the individual fields.
+* [SquareAction](SquareAction.lean), [ParityRetract](ParityRetract.lean)
+  and [SquareRetract](SquareRetract.lean) supply an equivariant
+  projection. [PairPlane](PairPlane.lean) continues the intertwining
+  identity on scalar matrix elements.
+  [PairTurns](PairTurns.lean) expresses the remaining left
+  rotation by a spatial phase and the plane action at $-t/2$.
+* [CollisionRetract](CollisionRetract.lean) and
+  [ProjectedSlots](ProjectedSlots.lean) project **after** restoring
+  both input fields from their common finite window. This gives
+  exact equality on the required pairs. [ProjectedRead](ProjectedRead.lean)
+  and [ProjectedSurface](ProjectedSurface.lean) carry the original
+  tests to the resulting table.
+* [OrbitChannels](OrbitChannels.lean) selects at most $n$ actual
+  scalar comparisons for $n$ radial functions. It uses the span
+  of the defect rows, independently of the values of the radial
+  functions. Each selected comparison controls the **summed**
+  defect with its own exponential rate. The choice uses the
+  full family of rows and need not be computable from a sample.
+
+This proves the conditional reduction with these inputs. It leaves
+their realization on a common physical sector open.
+
 ## Redundant angular tables
 
 [SlotMeasurementGap](SlotMeasurementGap.lean) admits an arbitrary
