@@ -30,7 +30,8 @@ points `c = (c_1,…,c_k)` with `|c_i| ≤ 2` put
 
     |ω(A_r(z)W) - ω(A_r)ω(W) - ω(Ō(D;δ_z)W)| ≤ C δ^{-A} r^{ϖ+1-σ̄-ε'},        |D_u| ≤ C δ^{-A} r^{u-σ̄-ε'}.                   (1)
 
-*Here `D_u` is the part of weight `u`. `r_0` and `C` do not depend on `c`. Two vectors `D` with the first bound for all classes
+*Here `D_u` is the part of weight `u`. `r_0` and `C` do not depend on `c`. They depend on `ε'`, `B`, the class of `W`, `δ_0` and the
+bounded set of `z`. `A` does not depend on any of these. Two vectors `D` with the first bound for all classes
 of `W` differ in `𝒱_ϖ/𝒩_ϖ` by at most `C δ^{-A} r^{ϖ+1-σ̄-ε'}`.*
 
 **Corollary B (Lemma 11 of the condensate note).** *For given `k`, `w̄_i`, `ϖ` and `ε' > 0` there is `η ∈ (0,1]` such that
@@ -46,7 +47,8 @@ The order of the choices matters. `A` is fixed before `ε'` and `B`. It is not c
 
 Let `q = q(r)` be the interior level of (E.7), so `r ≤ a_q ≤ r Ξ_q^{1/√λ}`. `M` is short for `M_{0,q}`. Fix `ε'` and `B`. In this
 note `C` is a number that depends only on `k`, `ϖ` and the `w̄_i`, **not** on `ε'`, `B`, `r` or `c`. It can change from line to
-line, and finitely many occur. "Large `q`" can depend on `ε'` and `B`. A quantity is a *loss* if for each `ε'' > 0` it is at
+line, and finitely many occur. "Large `q`" can depend on `ε'`, `B`, the class of `W`, `δ_0` and the
+bounded set of `z`. A quantity is a *loss* if for each `ε'' > 0` it is at
 most
 
     δ^{-C} M^{ε''}        for q ≥ q_0(ε'',B).                                                                               (2)
@@ -85,7 +87,7 @@ It holds at every level `s ≥ q` with the constants of that level. The levels n
 (2) one has `C_jL + p_s ≤ P_q M_{q,s}^{ε''}` for each `ε''` and large `q`. Moreover `C_j ≤ L`.
 
 *Where the cover pays.* An entry with `|I| ≥ 2` that is not zero reads two of the sets `o+a_qB_i`. So it has a cover
-`n ≥ cσa_q/(b_sa_s) ≥ c'σ M_{q,s}^{19/20}/b_q`, by `b_s ≤ Cb_qM_{q,s}^{1/20}`. Let `𝖢` be a large number that depends on `ε'` and
+`n ≥ cσa_q/(b_sa_s) ≥ c'σ M_{q,s}^{19/20}/b_q`, by `b_s ≤ Cb_qM_{q,s}^{1/20}`. Let `𝖢` be a large number that can depend on
 `B` too, and let `K_0` be the smallest number with
 
     M_{q,q+K_0} ≥ (𝖢 σ^{-1} b_q log M)^{20}.                                                                                (6)
@@ -110,10 +112,16 @@ by one unit of cover, and it decays like `M_{s,q}^{-29/10}`. ∎
 *The first labels.* A sharp thin label `O(c,φ)_o` with `φ(y) = ∂^α φ^0((y-y_i)/σ)`, `|α|` bounded, has test norms at most
 `Cσ^{-C}P_q^C`, because the norm at a level uses a fixed number of derivatives. So it satisfies (4), by Short, Lemma 1 (a).
 
+This number of derivatives must not depend on `W`, since it enters `A`. Short takes one number for all labels of a word. Here each
+label of the cluster is tested with the number that belongs to the cluster. Products §§1 and 5 allow this, because each label is its
+own group there. A set of labels that contains labels of `W` too occurs only in outer sets. For these any power `M^{C(1+B)}` is paid
+by the cover (§4, item 2), also if `C` depends on `W`.
+
 ## 4. Merging, tuning and the volume
 
 **Merging.** Lemma 2 of Expansion is an identity and has no `σ` in it. In (E.12) the array `Ĝ_q(S)` is a sum of at most `C`
-products of at most `k` arrays and numbers from Lemma 1'. The hits of `K^0` cost `e^{n/8}`, where `n` is the cover of the core, and
+products of at most `k` arrays and numbers from Lemma 1'. The spare units of cover that are used there cost one more step (5), which
+is a loss. The hits of `K^0` cost `e^{n/8}`, where `n` is the cover of the core, and
 this does not involve `σ`. So
 
     |Ĝ_q(S)| ≤ 𝖷_1,        |Ĝ_s(S)| ≤ 𝖷_1 M_{s,q}^{-29/10}   (s ≤ q),        𝖷_1 a loss.                                    (7)
@@ -146,7 +154,9 @@ proof uses `ρ` in four ways.
    `σ_{c,S}` are at most `ρ^{|S|}𝖷 ≤ 1` per cell.
 
 The value of the filled torus is at most `κ` to the number of cells, with
-`κ = C 2^k ρ^{-k} r_{l_0}^{-n(W)} M_{l_0,q}^{-θ+ε/2}`. As `l_0` and `r_{l_0}` are fixed and `ρ^{-k}` is a loss, this is the claim. ∎
+`κ = C 2^k ρ^{-k} r_{l_0}^{-n(W)} M_{l_0,q}^{-θ+ε/2}`. The left side `‖[X_oW]‖` does not depend on
+`ρ`, since `X_o`, `d` and `N` do not. So the bound holds for every `ε'' > 0`, with `q ≥ q_0(ε'')`. As `l_0` and `r_{l_0}` are fixed, this is
+the claim. ∎
 
 ## 5. Products of point masses
 
@@ -173,7 +183,8 @@ vectors `V^{[n]}` and the bounds for them do not involve the other points, and t
 
     Ō(V_i;ψ^{m_i,x_i}) = Ō(V_i^{[q̄]};ψ^{q̄,x_i}) + Σ_{q̄≤n<m_i} 𝖸_n.                                                          (10)
 
-* *The first term* is a sum of sharp thin labels at `q` with `σ = 1/M_{q,q̄}`, up to a constant. The part of weight `u` of
+* *The first term* is a sum of sharp thin labels at `q`. Their profiles have the scale `1/M_{q,q̄}` in units of `a_q`, and `M_{q,q̄}` is a
+  loss. This scale can be smaller than `σ`. The distances of the supports are still at least `cσa_q`. The part of weight `u` of
   `V_i^{[q̄]}` is at most `C min(1, a_{q̄}^{u-w̄_i-ε''})`. The profile `ψ^{q̄,x_i}` is `a_{q̄}^{-4}` times a function at the scale
   `a_{q̄} = a_q/M_{q,q̄}`. Together with (8) of Columns the coefficients are at most `M_{q,q̄}^C a_q^{-w̄_i-2ε''}Ξ_q^C`, that is a loss
   times `a_q^{-w̄_i}`.
@@ -201,6 +212,10 @@ only the first line of (1). ∎
 
 ## 7. Remarks
 
+* **Reading.** Another instance of the same model family read this note against Expansion, Short and Generation and tried to refute it.
+  It found no error and one small gap: that `A` does not depend on `W` was not justified. The paragraph on this in §3 and five
+  clarifications were added afterwards and have not been read again. It took the cited packets as given, as I do. It shares blind
+  spots with the author. A reading by another model family is needed, above all of Lemma 1' and Proposition 1'.
 * **What `A` contains.** Each of the finitely many powers of `σ^{-1}` above enters it: the test norms of the sharp profiles, the
   number 20 in (6), and the exponent `C'k` from `ρ^{-k}`. For all of them a number that depends on `k`, `ϖ` and the `w̄_i` is enough.
   No attempt is made to compute it. The true singularities are expected to be much weaker.
