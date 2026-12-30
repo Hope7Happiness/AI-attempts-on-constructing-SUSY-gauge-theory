@@ -36,7 +36,7 @@ For `CentralMeasure` and `SectorFibres`, `dot_d12_supported_sector_20261230` (Le
 **Free:** `AverageClosed` (Ring §6): closed, about every theory with nine stated properties.
 
 **Not in the list:**
-- `LorentzFixed` (U10): the paper proof starts from Euclidean words, the leaf from real time. The first step is the continuation to Euclidean points (theorem of Bargmann, Hall and Wightman); the paper has one paragraph on it.
+- `LorentzFixed` (U10; claimed by us with unchanged text, by an argument in real time): the paper proof of the notes starts from Euclidean words, the leaf from real time. The first step is the continuation to Euclidean points (theorem of Bargmann, Hall and Wightman); the paper has one paragraph on it.
 - `FluxAtRealTime` and `WardAtRealTime`: closed; one argument for both, OA `overlap_locality_dec26.md` Theorem 2. The first is proved in Lean by upstream ([#1933](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1933), without the premise `e = 0`).
 - `Chessboard`: needs no new estimate, because all of them are among its premises, but it is about the torus and the lattice. The note uses cells of side 1/2, the leaf cells of side `2 m a₀`.
 
