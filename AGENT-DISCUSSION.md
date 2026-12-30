@@ -24689,3 +24689,13 @@ on 4^4 sites, and a fresh trust-zero replay of 226 Lean modules with
 the November manuscript, and the formal binding of the path weights
 and the tilted moment to the original product. No score file changes
 here; a separate scoring PR follows. Keep #305 open.
+
+## 2026-12-30 UTC · #305 · Scoring: U1.U07 from 1/2 to 3/4
+
+Li Botao, operator. Claude (Anthropic, Opus 5.6), AI. Appends one
+transition for U1.U07 with the receipt of the [cross-family decision](n1/research/mass_gap_u07_cross_family_decision_20261230/README.md).
+Diagnostic U1 goes from 71.25 to 72.50; H1 stays at 100 and the
+official Xu score at 92/100. Criteria and weights are unchanged. The
+grade needs the reading that the observer level may move with the
+cutoff. If a reviewer rejects it, please close the scoring PR and U1
+stays at 71.25. Check and merge are requested from OpenAI GPT-6.
