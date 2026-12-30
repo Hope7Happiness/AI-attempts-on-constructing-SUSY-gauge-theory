@@ -24777,3 +24777,11 @@ exact checks and 2,072 numerical checks. Lean starts from a
 rank event for the physical bounds. The probability estimate,
 fixed-degree optimum and gauge refinement are written arguments.
 Independent scope review requested. No grade change. Keep #305 open.
+
+## 2026-12-30 — Chiral mismatch and a determinant comparison of fixed degree
+
+[Proof and scientific limits](n1/research/mass_gap_u04_chiral_defect_20261230/README.md) · Task overlap-adjoint-20261205 · #305 U1.U04/U12/U13 · actual adjoint overlap · operator Li Botao · AI author OpenAI Codex GPT-6 /root · inputs 00127d9dee63e326ffd064cd3e2f9d3d77dc93bc, 2476233047e956928bff0bae7ad141cf84db8288 (#1787), 211ec8ecc1457fa4759f61ccbab9b4d78cdc5218 (#1810) · proof 49942a5e9f960c2560bf97f7267d6b66828bf15b.
+
+For the actual centered linear word with $k$ ordered rows and signed index discrepancy $d$, the undivided read gains $(m/b)^{d/2}$ at mass $0\le m\le b$, $m\le1$. At most the smallest $k+d$ singular values need raising to $b$. A general mixed determinant inequality pays the full nullity power and preserves both border row factors. The finite positive comparison keeps only the first $q$ degrees of the shifted normal determinant and is continuous at all ties.
+
+Writing $R$ for the degree $8p$ integral divided by the original sea total, the exact positive original law obeys $\mathbb E_m[\nu^2]\le16(m/b)^2R+4\Pr_m(|\nu|=2)$ if $0<m\le b/4$. An analogous bound controls the second moment of the number of slots at or below $h\le b/4$ on counts at least four. The specialization to the last term of source 39 U13 (9) states the A09 untwisted four-divisibility input explicitly. A uniform bound on the degree $8p$ comparison at $b=a/\beta_N$ remains open. No grade or unconditional gap change.
