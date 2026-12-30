@@ -603,6 +603,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_pr1769_review`](post100_pr1769_review) | 1 | PR 1769 exact source intake: localized Ward action from weak charge limits |  |
 | [`n1/research/post100_pr1774_review`](post100_pr1774_review) | 1 | PR 1774 exact source intake: conditional spectral realization and smooth energy law |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
+| [`n1/research/schwartz_kernel_20261230`](schwartz_kernel_20261230) | 14 | Two standard facts about Schwartz functions: products are total, and the kernel theorem |  |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
 | [`n1/research/shaoyang_b08_correlated_histories_p03_20261201`](shaoyang_b08_correlated_histories_p03_20261201) | 27 | B08 P03: shared-exterior covariance and actual two-history inverse tails |  |
 | [`n1/research/shaoyang_b08_denominator_20261201`](shaoyang_b08_denominator_20261201) | 16 | B08 denominator: correlated-history correction and inverse-tail boundary |  |
