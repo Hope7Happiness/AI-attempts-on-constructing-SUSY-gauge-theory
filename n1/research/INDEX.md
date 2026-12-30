@@ -432,6 +432,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u13_actual_periodized_cover_linear_IMS_dec29`](mass_gap_u13_actual_periodized_cover_linear_IMS_dec29) | 22 | Original periodized complete-cover tree and linear curvature IMS |  |
 | [`n1/research/mass_gap_u13_actual_selected_window_covariance_20261229`](mass_gap_u13_actual_selected_window_covariance_20261229) | 32 | Actual selected window and common Gaussian source, exact independent replay |  |
 | [`n1/research/mass_gap_u13_actual_selected_windows_stationarity_20261229`](mass_gap_u13_actual_selected_windows_stationarity_20261229) | 26 | Original selected local precision gap and principal-window derivatives on actual active patches |  |
+| [`n1/research/mass_gap_u13_axial_imbalance_20261230`](mass_gap_u13_axial_imbalance_20261230) | 80 | From a fixed probability at one test mass to the physical index bound |  |
 | [`n1/research/mass_gap_u13_original_actual_Band_and_marked_real_limit_dec29`](mass_gap_u13_original_actual_Band_and_marked_real_limit_dec29) | 23 | Actual countable native Band and marked real limit receiver |  |
 | [`n1/research/mass_gap_u13_original_reflected_heat_mixed_scale_20261229`](mass_gap_u13_original_reflected_heat_mixed_scale_20261229) | 16 | U13 original reflected core moment, heat cut and mixed-scale source estimates |  |
 | [`n1/research/mass_gap_u13_primary_remote_flat_seed_20261229`](mass_gap_u13_primary_remote_flat_seed_20261229) | 18 | Original primary remote flat + seed energy conditional source |  |
