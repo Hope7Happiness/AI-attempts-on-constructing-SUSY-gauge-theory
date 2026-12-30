@@ -16,7 +16,10 @@ spec.loader.exec_module(statement)
 if __name__ == "__main__":
     files = {".".join(p.relative_to(HERE).with_suffix("").parts): p for p in (HERE / "LatticeDag").rglob("*.lean")}
     top = {"CommonRing": "CommonRing.", "overlap_stress_translation_20261230": "",
-           "overlap_current_conservation_20261230": "", "overlap_spinor_trace_recovery_20261230": ""}  # other upstream modules are XuGap.*
+           "overlap_current_conservation_20261230": "", "overlap_spinor_trace_recovery_20261230": "",
+           "overlap_translation_core_20261230": "", "overlap_odd_locality_20261230": "", "overlap_vacuum_recovery_20261230": ""}  # other upstream modules are XuGap.*
     for x in (HERE / "modules.txt").read_text().split():
         files[top.get(Path(x).parent.name, "XuGap.") + Path(x).stem] = HERE.parent / x
+    # upstream's `CommonLate` builds on copies of our definitions; here it gets the definitions themselves
+    files.update(("XuGap." + p.stem, p) for p in (HERE / "Shims").glob("*.lean"))
     statement.main(__doc__, (files, ["LatticeDag." + t for t in (HERE / "theorems.txt").read_text().split()]))

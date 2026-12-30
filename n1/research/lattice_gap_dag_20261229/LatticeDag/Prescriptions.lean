@@ -19,9 +19,10 @@ variable {tr : Trajectory}
 /-- The bare plus bilinear times the scalar `Z`. -/
 def plusFam (Z : ℕ → ℕ → ℝ) : Fam := fun i N => Finsupp.single [] ((Z i N : ℂ) • Xi.plusRaw)
 
-/-- **Leaf.** The fields of the notes. `R n` is the prescription for the fields up to dimension `n / 2`; `𝓕` contains the fields of all `R n` and
-the plus
-bilinear, and is stable under the symmetries. Modulo fields of `𝓕` that are 0 in the limit:
+/-- **A step, not a leaf.** The properties of the fields of the notes. `R n` is the prescription for the fields up to dimension `n / 2`; `𝓕` contains
+the fields of all `R n` and the plus bilinear, and is stable under the symmetries. `R` and `𝓕` are parameters: nothing here ties them to the notes.
+"Some `R`, `𝓕` have these properties" says no more than the conclusion of `exists_one` (`Checks/Trivial.lean`, `prescriptions_iff`). To make a leaf of
+it one has to define the prescriptions of the notes in Lean first. Modulo fields of `𝓕` that are 0 in the limit:
 * `refl`, `par`: a prescription commutes with the reflections of the lattice and with parity (the notes even claim it exactly for one prescription);
 * `older`: an older field in the new prescription is an older field of the old prescription;
 * `plus`: in dimension 3 the plus bilinear, times `Z`, is the field of its label up to a factor.
@@ -131,17 +132,16 @@ theorem covariant_of_ren {tr tr' : Trajectory} {R : Renormalization tr} {R' : Re
   have k : ∀ V, fam R' V = fam R V := fun V => by funext i N; change R'.ren i N V = R.ren i N V; rw [e]
   exact ⟨fun μ V => by rw [k, k, h.refl], fun V => by rw [k, k, h.par]⟩
 
-/-- **Choice, not a theorem.** `P.R` is the one map of `exists_one`, and the two renormalizations at mass 0 commute with the reflections and with
-parity. For `D.R` and `X.R0` one may take the coefficients of `P.R` (`covariant_of_ren`). -/
-structure Renorm {P : Programme} (X : Xi.Auxiliary P) (D : BoundsSplit.Notes P.tr) (R : ℕ → Renormalization P.tr) (𝓕 : Submodule ℂ Fam) : Prop where
-  one : One P.tr X.Z R 𝓕 P.R
+/-- **Choice, not a theorem.** The two renormalizations at mass 0 commute with the reflections and with parity. If `P.R` is the map of `exists_one`, one
+may take its coefficients for `D.R` and `X.R0` (`covariant_of_ren`); then `PlusRenormalized` holds too (`plusRenormalized_of_one`). -/
+structure Renorm {P : Programme} (X : Xi.Auxiliary P) (D : BoundsSplit.Notes P.tr) : Prop where
   notes : Covariant D.R
   periodic : Covariant X.R0
   generators : D.G = homogeneous
   reflection : ∀ μ V, D.θ μ V = lrefl (μ - 1) V
   scalar : ∀ V, lpar V = -V → ∀ i N f, D.z i N V f = 0
 
-theorem Renorm.conventions {P : Programme} {X : Xi.Auxiliary P} {D : BoundsSplit.Notes P.tr} {R 𝓕} (h : Renorm X D R 𝓕) : BoundsSplit.Conventions D :=
+theorem Renorm.conventions {P : Programme} {X : Xi.Auxiliary P} {D : BoundsSplit.Notes P.tr} (h : Renorm X D) : BoundsSplit.Conventions D :=
   conventions_of_covariant h.notes h.generators h.reflection h.scalar
 
 end LatticeDag.OneMap

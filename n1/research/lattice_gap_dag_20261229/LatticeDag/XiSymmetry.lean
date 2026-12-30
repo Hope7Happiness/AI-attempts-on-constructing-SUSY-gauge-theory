@@ -373,7 +373,7 @@ theorem centered_of_limit {s : Selection P.R} (onto : Surjective (P.limit s).rea
 
 /-- The total variation of a separated word is zero in every limit of the words of A. -/
 theorem total_of_chargeAction {P : Programme} {E : Euclid P}
-    (l : LatticeLeaves P E) (c : ClosedLeaves) (chosen : Chosen P E)
+    (l : LatticeFacts P E) (c : ClosedLeaves) (chosen : Chosen P E)
     (words : SeparatedWords P E) (sp : Charges.ChargeSpin P) (ca : Charges.ChargeAction P)
     (s : Selection P.R) (e0 : EnergyZero (P.limit s).T)
     {q e : ℕ → ℕ} (hq : StrictMono q) (he : StrictMono e)
@@ -445,7 +445,7 @@ theorem total_of_chargeAction {P : Programme} {E : Euclid P}
          total_of_ordered cl r (Charges.par_δb (sp s e0) α) (ord_zero _ (vev_varied_Qb (ca s e0) α))⟩
 
 /-- **Node `EuclideanSymmetry`.** The premises after `ward` are leaves or nodes of other files. -/
-theorem euclideanSymmetry_of_leaves (l : LatticeLeaves P E) (c : ClosedLeaves) (chosen : Chosen P E)
+theorem euclideanSymmetry_of_leaves (l : LatticeFacts P E) (c : ClosedLeaves) (chosen : Chosen P E)
     (words : SeparatedWords P E) (ward : EuclideanWard P)
     (cc : Charges.CurrentConserved P) (su : P.Supercharges) (inj : Charges.MixtureInjective P) (mu : P.CurrentMultiplet)
     (cu : P.Curl) (exact : Ring.NeutralExact P) (spin : Charges.ChargeSpin P) (action : Charges.ChargeAction P) : EuclideanSymmetry P := by

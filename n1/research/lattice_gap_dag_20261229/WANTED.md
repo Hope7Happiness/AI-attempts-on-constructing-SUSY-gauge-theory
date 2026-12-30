@@ -14,83 +14,83 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 
 | leaf | file | attacked | verdict | satisfiable because | trivial witness? |
 |---|---|---|---|---|---|
-| `Grid` | `Bounds` | yes | survived | model `dyadic` (Lean, `model_grid`); on the notes' trajectory `m = 8 M₀ 3^k`, periods `3^p` | not checked |
-| `GridTranslation` | `Bounds` | yes | survived | Lean model (`model_translation`); supports stay away from the seam, so no sign and no wrapping occurs | not checked |
-| `ReflectionPositive` | `Bounds` | yes | survived; one odd and two odd fields tested numerically on the exact 4D integral, all four axes | Lean model (`model_reflection`); the shift by half a spacing vanishes in the cutoff limit | not checked |
-| `MassComparison` | `Bounds` | yes | survived | `m = 0` in Lean (`model_mass`); for `m > 0` one more derivative makes the test functions precompact | not checked |
-| `FilledCells` | `Bounds` | yes | survived | holds for the model of the other bounds leaves; from Limits §3 (6) and Common (3) on paper; `|w|` and the distances are bounded at a fixed period, so one threshold in the cutoff serves all words | not checked |
-| `ReflectedIntegral` | `SameLimit` | no | - | - | not checked |
-| `ParityOfLabels` | `SameLimit` | no | - | - | not checked |
-| `Prescriptions` | `Prescriptions` | no | - | - | not checked |
-| `PointFunctions` | `FieldNodes` | yes | survived; the note assumes zero vacuum energy, now a premise (`Energy.Choice`) | nonzero two-dimensional model of `Axioms` and the reconstruction (Lean, `model_axioms`, `modelSpace`) | not checked |
-| `Translations` | `FieldNodes` | yes | survived | the functions depend on differences only; nonzero two-dimensional model of `Axioms` and the reconstruction (Lean, `model_axioms`, `modelSpace`) | not checked |
-| `Rotations` | `FieldNodes` | yes | survived; same premise as `PointFunctions` | `spinor_rot_poly`, `spinor_star_rot` (Lean): rotations and adjoint of spinors fit together; free theory | not checked |
-| `Derivatives` | `FieldNodes` | yes | survived; condition on `P.R`: no note chooses it for all dimensions at once | free theory; fields normalized at a small scale (Field equations, Corollary 1) | not checked |
-| `ReflectionPositivity` | `FieldNodes` | yes | survived; signs of odd fields checked | `form_hermitian` (Lean); nonzero two-dimensional model of `Axioms` and the reconstruction (Lean, `model_axioms`, `modelSpace`) | not checked |
-| `ManyFields` | `FieldNodes` | yes | repaired: norms without weight; with a weight the bound is of no use for `Chessboard` | separated supports in the box limit the number of factors; free Wick powers with any fixed degree | not checked |
-| `Chessboard` | `FieldNodes` | yes | repaired docstring: does not follow from `ManyFields` alone, the proof needs reflection positivity on the torus and the grid (Lean: `seminorm_shift_unbounded`, `not_operatorBound_neg_star`) | holds with `OperatorBound` of the free theory | not checked |
-| `FreeLimit` | `FieldNodes` | yes | survived; same condition on `P.R` as `Derivatives` | free massless theory with scales `2^-q`; 74 independent fields up to dimension 4 fit in the 91 labels | not checked |
-| `FieldEquations` | `FieldNodes` | yes | survived; excludes nothing alone, with `FreeLimit` the dimensions are equal | ranks 0, 2, 17, 50 up to dimension 4.5 agree with the free count | not checked |
-| `WordSpace` | `FieldNodes` | yes | survived | `form_hermitian` (Lean) and the space of the model | not checked |
-| `PoincareAction` | `FieldNodes` | yes | survived | standard: `bounded` gives a contraction semigroup, rotations give the cone; model | not checked |
-| `RealTimeFields` | `FieldNodes` | yes | survived; the added clause `field_bound` is sufficient | `OperatorBound` is uniform in the length of words; model | not checked |
-| `CovariantCyclic` | `FieldNodes` | yes | survived | words at positive times are a core; model | not checked |
-| `TubeContinuation` | `FieldNodes` | yes | survived | only strictly ordered times are asked, these points are inside the tube; model | not checked |
-| `Swap` | `FieldNodes` | yes | survived | edge of the wedge with covariance; model | not checked |
-| `SectorFreeLimit` | `FieldNodes` | yes | survived | one null set, since each `Label.dim n` is finite-dimensional; averages over boxes; two steps are ours, not in a note | not checked |
-| `ChargeScale` | `Charges` | yes | survived | Lean model with 11 nonzero fields (`modelT`) | not checked |
-| `LabelAlgebra` | `Charges` | yes | survived | `modelT` (Lean) | not checked |
-| `ChargeSpin` | `Charges` | yes | survived | `modelT` (Lean) | not checked |
-| `ChargeAction` | `Charges` | yes | survived | free supersymmetric theory; the minus sign agrees with positive energy | not checked |
-| `ChiralLabels` | `Charges` | yes | survived | `modelT` (Lean) | not checked |
-| `CurrentVariations` | `Charges` | yes | survived | `modelT` (Lean), and exact arithmetic at one momentum: 24 dimensions, no field forced to 0 | not checked |
-| `Reflection` | `Charges` | yes | survived | `modelT` (Lean), with constant -1 for the currents | not checked |
-| `PowerDecay` | `Charges` | yes | survived; it is an argument by contradiction: its premises are false in the theory we want | its premise excludes every theory with an anomaly; needs asymptotic freedom, a free massless theory violates it | not checked |
-| `LogLower` | `Charges` | yes | survived | scaling checked: `r⁸ · r⁻⁶ / log²`; positive test functions | not checked |
-| `ChargeWitness` | `Charges` | yes | survived | signs agree with the constant -1 in `Reflection` | not checked |
-| `SpinTable` | `Ring` | yes | survived | count of labels 6, 24, 85 by spin; one type (0,1) is left after the field equations | not checked |
-| `SquareNotClosed` | `Ring` | yes | survived | the only highest left scalar of dimension 4 is the square of the plus field; false only without the anomaly, which is assumed | not checked |
-| `InfinitesimalExact` | `Ring` | yes | survived | boundary cases of dimension 3 and 3.5 checked by weights | not checked |
-| `EuclideanExpansion` | `Ring` | yes | survived | free composite fields; separated words reduce to time order by rotations and exchange | not checked |
-| `EnergyRemainder` | `Ring` | yes | survived | the spaces of labels are finite dimensional, so finitely many words fix the coefficients | not checked |
-| `NeutralExact` | `Ring` | yes | survived; same content as `Xi.ChargeFour` | the charge acts by powers of `i`; weights of `Q̄_-` agree | not checked |
-| `NeutralExpansion` | `Ring` | yes | survived | average of an expansion over the charge of order four | not checked |
-| `AverageClosed` | `Ring` | yes | survived | average over rotations; uses `Q̄ φ = 0` | not checked |
-| `JointSmearing` | `SectorNodes` | yes | survived; stronger than the usual kernel theorem because the values are vectors | `two_jointSmearing` (Lean, all `k`); Schwartz space is nuclear, or expand in Hermite functions | not checked |
-| `ProductsDense` | `SectorNodes` | yes | survived | `k = 0` proved in Lean; `k ≥ 1` by Hermite functions and a cutoff | not checked |
-| `TubeFunction` | `SectorNodes` | yes | survived | `k = 0` proved in Lean; the time gaps of `f` give one kernel for all theories | not checked |
-| `Localization` | `SectorNodes` | yes | survived | `two_localization` (Lean) | not checked |
-| `ProductsConverge` | `SectorNodes` | yes | survived | `two_productsConverge` (Lean); different points of one time are spacelike | not checked |
-| `FieldAtPoint` | `SectorNodes` | yes | survived | `two_fieldAtPoint` (Lean) | not checked |
-| `LimitFormBounded` | `SectorNodes` | yes | survived | proved in Lean for energy 0 and every Hilbert space | not checked |
-| `LorentzFixed` | `SectorNodes` | yes | survived; false without locality: explicit counterexample over `SL(2,C)/SL(2,Z)` | rotating a Euclidean word by 2π gives `e^{-2πK} = ±1` on the fixed vectors, so each boost generator `K` is 0 there; two-sector model (Lean) | not checked |
-| `CentralMeasure` | `SectorNodes` | yes | survived | `twoC` (Lean); the Hilbert space is separable because words over countably many tests are dense | not checked |
-| `SectorFibres` | `SectorNodes` | yes | survived | `two_fibres` (Lean); one null set is enough because a countable dense set of tests decides all | not checked |
-| `SectorCharges` | `SectorNodes` | yes | survived | energy bound of the charges proved in Lean on local vectors, so they pass to the sectors | not checked |
-| `SectorVacuum` | `SectorNodes` | yes | survived | two-sector model (Lean); `Central.total` excludes the known bad example `ℂ² ⊗ ℂ²` | not checked |
-| `ConstantPair` | `XiTransfer` | yes | survived; the reviewer gives a full paper proof | true theorem of analysis; nonzero model `c (∫f)(∫g)` (Lean) | not checked |
-| `LocalWard` | `XiTransfer` | yes | survived; the exponent `9/10` checked for all dimensions | `Pair` forces nonzero fields and zero energy (Lean); true consequence on paper | not checked |
-| `TorusSum` | `XiTransfer` | yes | survived; signs, overlaps across the seam and one-field words checked; paper proof given | true for every theory; `par² = 1` (Lean) | not checked |
-| `ShellLimit` | `XiTransfer` | yes | survived; the missing evenness of `D j` follows from the first conclusion at `A = B = -1` (Lean) | `χ₁ = 0, D = 0`; on paper the expansion (6,6,12) | not checked |
-| `SeparatedWords` | `XiSymmetry` | yes | survived | free fields; separated words are obtained from ordered ones by rotations and exchange | not checked |
-| `EuclideanWard` | `XiSymmetry` | yes | survived; the review had also the clause that total variations vanish, which is now proved (`total_of_chargeAction`); needs zero vacuum energy | on paper: three free vector multiplets, where the current is nonzero and its flux around a field is one unit; a cutoff function exists for every separated word (Lean) | not checked |
-| `TwistedPair` | `Xi` | yes | survived | four zero modes give a nonzero positive pair; signs of the plus bilinear square to +1 | not checked |
-| `TwistedReal` | `Xi` | no | - | - | not checked |
-| `PhiIsPlus` | `Xi` | yes | survived; a condition on the names of `P.limit` | `φ` and its mirror are independent, so the names can be chosen | not checked |
-| `MassZero` | `Xi` | yes | survived | a theorem for a massless trajectory (Lean); the mass vanishes faster than every power of the spacing | not checked |
-| `PeriodicBound` | `Xi` | yes | survived; repaired: the threshold of the cutoff does not depend on the tests | nonempty premise (Lean); note Main gap §3 | not checked |
-| `PeriodicLimits` | `Xi` | yes | survived; it does not follow from `PeriodicBound` as the docstring said (repaired) | countable dense set of tests and a diagonal sequence | not checked |
-| `PeriodicLocal` | `Xi` | yes | survived | the shift is periodic on all four axes; the twist acts trivially on gauge invariant fields | not checked |
-| `NullInP` | `Xi` | yes | survived; true only because the mean value of A is subtracted | a field that is 0 in A is a multiple of the field equations | not checked |
-| `SameExpansion` | `Xi` | yes | survived | a mean value that differs between A and P is absorbed by the nonzero one-point values | not checked |
-| `PlusCarried` | `Xi` | yes | survived | contact term cancels on the zero modes; shifts by null labels vanish by `NullInP` | not checked |
-| `BoxLimits` | `Energy` | yes | survived; the end points of the interval are not fixed by the almost-everywhere clause, harmless because `slope` closes it | four coupling leaves hold together in a nonzero Lean model (`abstract_family_sat`); on the lattice both partition functions are analytic in the coupling and positive | not checked |
-| `LargeDeficits` | `Energy` | yes | survived | `abstract_family_sat` (Lean); the fixed first volume goes into the constants | not checked |
-| `EnergySign` | `Energy` | yes | survived; the null set may depend on the bound and on the period, countably many are enough | `abstract_family_sat` (Lean); note Lemma 7 and Theorem 2 | not checked |
-| `RatioVolume` | `Energy` | yes | survived; it is the corollary of the note, the one-step recursion is inside its proof | `abstract_family_sat` (Lean); continuous functions on a compact interval | not checked |
-| `BoxFlux` | `Energy` | yes | survived; sign, order of indices, seam and contact terms checked | a programme with nonzero vacuum integral satisfies it with the other energy leaves (Lean, `programme_energy_sat`) | not checked |
-| `OddCurrents` | `Energy` | yes | survived; cannot be derived from the other leaves (Lean: `built_and_oddConserved_independence`) | an identity of labels in the limit, true in a mixture and without zero energy | not checked |
-| `FluxAtRealTime` | `Energy` | yes | survived; sign and factor checked for the free Weyl fermion | the review gives a paper argument that needs no Lorentz covariance of the currents: the jump of the smeared function has derivative 0, so it is constant; offered to upstream | not checked |
+| `Grid` | `Bounds` | yes | survived | model `dyadic` (Lean, `model_grid`); on the notes' trajectory `m = 8 M₀ 3^k`, periods `3^p` | none: Only integers (q, m, H): spacings and sides are commensurable. |
+| `GridTranslation` | `Bounds` | yes | survived | Lean model (`model_translation`); supports stay away from the seam, so no sign and no wrapping occurs | none: No existential. |
+| `ReflectionPositive` | `Bounds` | yes | survived; one odd and two odd fields tested numerically on the exact 4D integral, all four axes | Lean model (`model_reflection`); the shift by half a spacing vanishes in the cutoff limit | no: Vectors and times are given by the caller; the positivity of the actual lattice integral is the content. |
+| `MassComparison` | `Bounds` | yes | survived | `m = 0` in Lean (`model_mass`); for `m > 0` one more derivative makes the test functions precompact | none: Only r. It ties D.R to P.R. |
+| `FilledCells` | `Bounds` | yes | survived | holds for the model of the other bounds leaves; from Limits §3 (6) and Common (3) on paper; `|w|` and the distances are bounded at a fixed period, so one threshold in the cutoff serves all words | none: Numbers K and r, uniform in the period. The factor u is only in the proved steps FilledNumerator and VacuumLower. |
+| `ReflectedIntegral` | `SameLimit` | no | - | - | none: No existential. |
+| `ParityOfLabels` | `SameLimit` | no | - | - | none: No existential. |
+| `PointFunctions` | `FieldNodes` | yes | survived; the note assumes zero vacuum energy, now a premise (`Energy.Choice`) | nonzero two-dimensional model of `Axioms` and the reconstruction (Lean, `model_axioms`, `modelSpace`) | none: The point functions G are data of Euclid, fixed almost everywhere by the limit s.S. |
+| `Translations` | `FieldNodes` | yes | survived | the functions depend on differences only; nonzero two-dimensional model of `Axioms` and the reconstruction (Lean, `model_axioms`, `modelSpace`) | none: No existential. |
+| `Rotations` | `FieldNodes` | yes | survived; same premise as `PointFunctions` | `spinor_rot_poly`, `spinor_star_rot` (Lean): rotations and adjoint of spinors fit together; free theory | none: The rotations o.rot are data of Euclid, tied to s.S. |
+| `Derivatives` | `FieldNodes` | yes | survived; condition on `P.R`: no note chooses it for all dimensions at once | free theory; fields normalized at a small scale (Field equations, Corollary 1) | none: The derivatives o.der are data of Euclid, tied to s.S. |
+| `ReflectionPositivity` | `FieldNodes` | yes | survived; signs of odd fields checked | `form_hermitian` (Lean); nonzero two-dimensional model of `Axioms` and the reconstruction (Lean, `model_axioms`, `modelSpace`) | none: Only C; the adjoint o.star is tied to s.S. |
+| `ManyFields` | `FieldNodes` | yes | repaired: norms without weight; with a weight the bound is of no use for `Chessboard` | separated supports in the box limit the number of factors; free Wick powers with any fixed degree | none: Numbers C, K, r for actual lattice correlation functions. |
+| `Chessboard` | `FieldNodes` | yes | repaired docstring: does not follow from `ManyFields` alone, the proof needs reflection positivity on the torus and the grid (Lean: `seminorm_shift_unbounded`, `not_operatorBound_neg_star`) | holds with `OperatorBound` of the free theory | none: Numbers N, C, s. Weaker than its conclusion OperatorBound: it has ManyFields as premise. |
+| `FreeLimit` | `FieldNodes` | yes | survived; same condition on `P.R` as `Derivatives` | free massless theory with scales `2^-q`; 74 independent fields up to dimension 4 fit in the 91 labels | YES: T q and Γ are free: orthonormalize at each scale. Equivalent to NullFields when tests see all fields. |
+| `FieldEquations` | `FieldNodes` | yes | survived; excludes nothing alone, with `FreeLimit` the dimensions are equal | ranks 0, 2, 17, 50 up to dimension 4.5 agree with the free count | none: An inequality of dimensions. |
+| `WordSpace` | `FieldNodes` | yes | survived | `form_hermitian` (Lean) and the space of the model | no: The Hilbert space must carry vectors of words with the inner products s.S; unique up to a unitary map. |
+| `PoincareAction` | `FieldNodes` | yes | survived | standard: `bounded` gives a contraction semigroup, rotations give the cone; model | no: The representation must move the word vectors in the given way; these span the space. |
+| `RealTimeFields` | `FieldNodes` | yes | survived; the added clause `field_bound` is sufficient | `OperatorBound` is uniform in the length of words; model | no: Vacuum and fields are tied to the Euclidean vectors by Quantized. |
+| `CovariantCyclic` | `FieldNodes` | yes | survived | words at positive times are a core; model | none: w is an approximation in the span of local vectors, as usual. |
+| `TubeContinuation` | `FieldNodes` | yes | survived | only strictly ordered times are asked, these points are inside the tube; model | no: The function W is unique: it is fixed at Euclidean points and must have the operators as boundary values. |
+| `Swap` | `FieldNodes` | yes | survived | edge of the wedge with covariance; model | none: No existential. |
+| `SectorFreeLimit` | `FieldNodes` | yes | survived | one null set, since each `Label.dim n` is finite-dimensional; averages over boxes; two steps are ours, not in a note | YES: As FreeLimit: T q and Γ are free. Equivalent to the dimension bound of null fields in the sector. |
+| `ChargeScale` | `Charges` | yes | survived | Lean model with 11 nonzero fields (`modelT`) | none: No free data; numbers of the theory are nonzero. |
+| `LabelAlgebra` | `Charges` | yes | survived | `modelT` (Lean) | none: Identities for the given variations. |
+| `ChargeSpin` | `Charges` | yes | survived | `modelT` (Lean) | none: Identities for the given variations and rotations. |
+| `ChargeAction` | `Charges` | yes | survived | free supersymmetric theory; the minus sign agrees with positive energy | none: Identities for the given charges and fields. |
+| `ChiralLabels` | `Charges` | yes | survived | `modelT` (Lean) | none: Identities for given labels. |
+| `CurrentVariations` | `Charges` | yes | survived | `modelT` (Lean), and exact arithmetic at one momentum: 24 dimensions, no field forced to 0 | none: Identities for given labels and numbers of the theory. |
+| `Reflection` | `Charges` | yes | survived | `modelT` (Lean), with constant -1 for the currents | none: Only numbers; the clauses repeat clauses of the multiplet, so little is gained, but no witness is free. |
+| `PowerDecay` | `Charges` | yes | survived; it is an argument by contradiction: its premises are false in the theory we want | its premise excludes every theory with an anomaly; needs asymptotic freedom, a free massless theory violates it | none: Numbers c, C. Doubt: vacuous when the anomaly is nonzero, so given LogLower it is equivalent to AnomalyNonzero. |
+| `LogLower` | `Charges` | yes | survived | scaling checked: `r⁸ · r⁻⁶ / log²`; positive test functions | no: Tests f, g may be chosen, but the limit b must be nonzero for the actual two-point function. |
+| `ChargeWitness` | `Charges` | yes | survived | signs agree with the constant -1 in `Reflection` | no: The cutoff g must equal the given profile inside the ball and give the exact commutator with every field. |
+| `SpinTable` | `Ring` | yes | survived | count of labels 6, 24, 85 by spin; one type (0,1) is left after the field equations | no: Labels must have given spin and dimension and span the actual space. |
+| `SquareNotClosed` | `Ring` | yes | survived | the only highest left scalar of dimension 4 is the square of the plus field; false only without the anomaly, which is assumed | none: No existential over data. |
+| `InfinitesimalExact` | `Ring` | yes | survived | boundary cases of dimension 3 and 3.5 checked by weights | no: W must be a primitive of the infinitesimal rotation. Doubt: elementary to pass to RotationTrivial, so little smaller. |
+| `EuclideanExpansion` | `Ring` | yes | survived | free composite fields; separated words reduce to time order by rotations and exchange | no: One coefficient D for all words, with an error of a power of the distance, for functions fixed by the theory. |
+| `EnergyRemainder` | `Ring` | yes | survived | the spaces of labels are finite dimensional, so finitely many words fix the coefficients | none: Numbers weight, δ, r, C; the expansion is given. |
+| `NeutralExact` | `Ring` | yes | survived; same content as `Xi.ChargeFour` | the charge acts by powers of `i`; weights of `Q̄_-` agree | no: The charge ch must act on φ and the variations with prescribed signs. |
+| `NeutralExpansion` | `Ring` | yes | survived | average of an expansion over the charge of order four | no: Must be an expansion of the theory; c is the two-point function and A is fixed modulo nonscalar labels. |
+| `AverageClosed` | `Ring` | yes | survived | average over rotations; uses `Q̄ φ = 0` | none: Numbers δ, r, C. |
+| `JointSmearing` | `SectorNodes` | yes | survived; stronger than the usual kernel theorem because the values are vectors | `two_jointSmearing` (Lean, all `k`); Schwartz space is nuclear, or expand in Hermite functions | no: Φ must agree with products of fields on product tests; unique by density. |
+| `ProductsDense` | `SectorNodes` | yes | survived | `k = 0` proved in Lean; `k ≥ 1` by Hermite functions and a cutoff | none: No existential over data. |
+| `TubeFunction` | `SectorNodes` | yes | survived | `k = 0` proved in Lean; the time gaps of `f` give one kernel for all theories | no: One function for all theories; its boundary values fix it. |
+| `Localization` | `SectorNodes` | yes | survived | `two_localization` (Lean) | no: The operator must agree with the fields and have the stated bound. |
+| `ProductsConverge` | `SectorNodes` | yes | survived | `two_productsConverge` (Lean); different points of one time are spacelike | no: The limit is unique, and convergence is required. |
+| `FieldAtPoint` | `SectorNodes` | yes | survived | `two_fieldAtPoint` (Lean) | no: The form is a limit of smeared fields, hence unique. |
+| `LimitFormBounded` | `SectorNodes` | yes | survived | proved in Lean for energy 0 and every Hilbert space | none: Numbers C and M. |
+| `LorentzFixed` | `SectorNodes` | yes | survived; false without locality: explicit counterexample over `SL(2,C)/SL(2,Z)` | rotating a Euclidean word by 2π gives `e^{-2πK} = ±1` on the fixed vectors, so each boost generator `K` is 0 there; two-sector model (Lean) | none: No existential. |
+| `CentralMeasure` | `SectorNodes` | yes | survived | `twoC` (Lean); the Hilbert space is separable because words over countably many tests are dense | no: A measure at one point fails unless the vacuum is unique: the clause total needs all invariant vectors. |
+| `SectorFibres` | `SectorNodes` | yes | survived | `two_fibres` (Lean); one null set is enough because a countable dense set of tests decides all | no: The fibre spaces must reproduce the expectation values of almost every sector. |
+| `SectorCharges` | `SectorNodes` | yes | survived | energy bound of the charges proved in Lean on local vectors, so they pass to the sectors | no: The charges must have the given commutators with all fields of the fibre. |
+| `SectorVacuum` | `SectorNodes` | yes | survived | two-sector model (Lean); `Central.total` excludes the known bad example `ℂ² ⊗ ℂ²` | none: No existential. |
+| `ConstantPair` | `XiTransfer` | yes | survived; the reviewer gives a full paper proof | true theorem of analysis; nonzero model `c (∫f)(∫g)` (Lean) | none: One number c. |
+| `LocalWard` | `XiTransfer` | yes | survived; the exponent `9/10` checked for all dimensions | `Pair` forces nonzero fields and zero energy (Lean); true consequence on paper | none: No existential over data. |
+| `TorusSum` | `XiTransfer` | yes | survived; signs, overlaps across the seam and one-field words checked; paper proof given | true for every theory; `par² = 1` (Lean) | none: No existential over data. |
+| `ShellLimit` | `XiTransfer` | yes | survived; the missing evenness of `D j` follows from the first conclusion at `A = B = -1` (Lean) | `χ₁ = 0, D = 0`; on paper the expansion (6,6,12) | none: No existential over data. |
+| `SeparatedWords` | `XiSymmetry` | yes | survived | free fields; separated words are obtained from ordered ones by rotations and exchange | none: No existential over data. |
+| `EuclideanWard` | `XiSymmetry` | yes | survived; the review had also the clause that total variations vanish, which is now proved (`total_of_chargeAction`); needs zero vacuum energy | on paper: three free vector multiplets, where the current is nonzero and its flux around a field is one unit; a cutoff function exists for every separated word (Lean) | none: No existential over data. |
+| `TwistedPair` | `Xi` | yes | survived | four zero modes give a nonzero positive pair; signs of the plus bilinear square to +1 | YES: u = log of the vacuum integral. The leaf says: vacuum positive, pair comparable with it. No lower bound of the vacuum. |
+| `TwistedReal` | `Xi` | no | - | - | none: No existential. |
+| `PlusRenormalized` | `Xi` | no | - | - | no: One number c for all lattices; Z and P.R are tied. A step, already proved from the choice of P.R. |
+| `PhiIsPlus` | `Xi` | yes | survived; a condition on the names of `P.limit` | `φ` and its mirror are independent, so the names can be chosen | none: One number z; a condition on the names, as the docstring says. |
+| `MassZero` | `Xi` | yes | survived | a theorem for a massless trajectory (Lean); the mass vanishes faster than every power of the spacing | none: No existential over data. |
+| `PeriodicBound` | `Xi` | yes | survived; repaired: the threshold of the cutoff does not depend on the tests | nonempty premise (Lean); note Main gap §3 | none: Numbers C and seminorms. The docstring wrongly says that TwistedPair gives the lower bound of the vacuum. |
+| `PeriodicLimits` | `Xi` | yes | survived; it does not follow from `PeriodicBound` as the docstring said (repaired) | countable dense set of tests and a diagonal sequence | no: Only subsequences may be chosen, and along them all correlation functions must converge. |
+| `PeriodicLocal` | `Xi` | yes | survived | the shift is periodic on all four axes; the twist acts trivially on gauge invariant fields | none: No existential. |
+| `NullInP` | `Xi` | yes | survived; true only because the mean value of A is subtracted | a field that is 0 in A is a multiple of the field equations | none: No existential. |
+| `SameExpansion` | `Xi` | yes | survived | a mean value that differs between A and P is absorbed by the nonzero one-point values | no: The same coefficients must serve the two functionals ω and ν. It is a clause of the parent, taken verbatim. |
+| `PlusCarried` | `Xi` | yes | survived | contact term cancels on the zero modes; shifts by null labels vanish by `NullInP` | none: No existential. |
+| `BoxLimits` | `Energy` | yes | survived; the end points of the interval are not fixed by the almost-everywhere clause, harmless because `slope` closes it | four coupling leaves hold together in a nonzero Lean model (`abstract_family_sat`); on the lattice both partition functions are analytic in the coupling and positive | YES: Clause vacuum only: w = log of the vacuum integral, H = 0. The other clauses fix e and u as lattice limits. |
+| `LargeDeficits` | `Energy` | yes | survived | `abstract_family_sat` (Lean); the fixed first volume goes into the constants | YES: Clauses meas and rare hold with H = 0; then growth says that e is bounded, which is stronger than the note. |
+| `EnergySign` | `Energy` | yes | survived; the null set may depend on the bound and on the period, countably many are enough | `abstract_family_sat` (Lean); note Lemma 7 and Theorem 2 | none: No existential; its strength depends on the free H of Boxes. |
+| `RatioVolume` | `Energy` | yes | survived; it is the corollary of the note, the one-step recursion is inside its proof | `abstract_family_sat` (Lean); continuous functions on a compact interval | none: No existential; u is fixed by BoxLimits.ratio. |
+| `BoxFlux` | `Energy` | yes | survived; sign, order of indices, seam and contact terms checked | a programme with nonzero vacuum integral satisfies it with the other energy leaves (Lean, `programme_energy_sat`) | YES: With Choice P.tr the energy tends to 0 and κ is bounded, so κ = 0 works: the leaf is zero lattice flux. |
+| `OddCurrents` | `Energy` | yes | survived; cannot be derived from the other leaves (Lean: `built_and_oddConserved_independence`) | an identity of labels in the limit, true in a mixture and without zero energy | none: No existential. |
+| `FluxAtRealTime` | `Energy` | yes | survived; sign and factor checked for the free Weyl fermion | the review gives a paper argument that needs no Lorentz covariance of the currents: the jump of the smeared function has derivative 0, so it is constant; offered to upstream | none: No existential. |
 
 ## Wanted for `FixedPeriodBound` and `LimitBound`
 
@@ -118,9 +118,14 @@ parity, has all fields of the prescriptions modulo fields that are 0 in the limi
 
 | leaf | what to show | paper proof | closest merged theorem | what is missing | who |
 |---|---|---|---|---|---|
-| `Prescriptions` | For each highest dimension the fields of the notes are one `Renormalization`. Modulo fields that are 0 in the limit they commute with reflections and parity, the older fields stay the same fields, and in dimension 3 the plus bilinear times `Z` is one of them | `overlap_schedule_fields_dec26.md` Theorem 4 (b); `overlap_schedule_older_fields_dec26.md` Theorem 2 (b), (c), (9); `overlap_schedule_reflection_dec26.md` §5 (13), (14); conditional on the RG estimates. Parity is written nowhere; the weights are invariant under `ψ → -ψ` | none | the translation of the fields of the notes into polynomials `Raw`, and one thinned trajectory on which the correlation functions of all these fields converge | nobody |
 | `ReflectedIntegral` | On each finite lattice the reflected word in the opposite order has the complex conjugate correlation function, for the overlap operator with the antiperiodic seam | `overlap_schedule_reflection_dec26.md` §5 before (13); `overlap_antiperiodic_hierarchy_dec25.md` §4 | none | a finite change of variables in the links (Haar measure) and in the gluino (Berezin integral); no estimate | nobody |
 | `ParityOfLabels` | The rotation by 2π acts on the field of a label as `(-1)^(number of gluinos)` | **no note writes it**; clear for the fields of the notes, since a gluino has spin 1/2 | none | part of the choice of the rotations in `Rotations` (`FieldNodes`) | nobody |
+
+**`Prescriptions` is not a leaf.** It lists the properties that the fields of the notes have (one map for each highest dimension, exact symmetry only modulo
+fields that are 0 in the limit). Its data are free, so "some data have these properties" is equivalent to the conclusion of `exists_one`
+(`Checks/Trivial.lean`, `prescriptions_iff`). **Missing first is a definition:** the prescriptions of the notes as polynomials `Raw` in Lean. Then the
+properties are a leaf: `overlap_schedule_fields_dec26.md` Theorem 4 (b); `overlap_schedule_older_fields_dec26.md` Theorem 2 (b), (c), (9);
+`overlap_schedule_reflection_dec26.md` §5 (13), (14), conditional on the RG estimates. Owner: nobody. `ReflectedIntegral` is used for `exists_one` only.
 
 ## Leaves of Tie, NullFields, FieldOperators, GradedLocality, LorentzRestored, FieldsInSectors
 
@@ -165,7 +170,7 @@ Notes are in `n1/research/overlap_adjoint_20261205/`. Short names:
 | `WordSpace` | the Hilbert space of words at positive times | Operators §1; Generation §1 | `originalU05OSCompletion851` (3341582b6) | the form on words of fields as input; short | upstream U05 |
 | `PoincareAction` | the Poincaré group acts, invariant vacuum, spectrum in the forward cone | Generation Cor. 2; Forward cone Thm 2; Symmetry Thm 4 (b) | `originalU05ConeBandsAssemble851` (ae5e567dc), `originalRNMultiplierRep851` | cone bands and multiplier are hypotheses; no Euclidean rotations | upstream U05, U06 |
 | `RealTimeFields` | fields as operators at real time with energy bounds; null labels give zero | Operators Thms 1, 2, (1)-(5) | `originalU06ActualSmear_adjoint851` (59425a255) | one bounded observable only | nobody |
-| `CovariantCyclic` | the Lorentz group moves the fields; local vectors are a core for all powers of the energy | Operators Thm 3 (a) (6), (c) | `originalRNMultiplierRep851` | no fields there | nobody |
+| `CovariantCyclic` | the Lorentz group moves the fields; local vectors are dense in the norm (all powers of the energy follow, #1762) | Operators Thm 3 (a) (6), (c) | `originalRNMultiplierRep851` | no fields there | nobody |
 | `TubeContinuation` | vacuum expectation values continue to the tube, with values `G` at Euclidean points | Operators §6 (26), Thm 3 (c) | `LatticeGap.continues_unique` (ours) | existence | nobody |
 | `Swap` | two neighbours at spacelike distance can be exchanged in vacuum expectation values | Operators Thm 3 (b), set (27) | `actualRNGraphLaw_local` (66d5dbeea) | it assumes that the bounded operators commute | nobody |
 
@@ -236,9 +241,9 @@ it is not a published source.
 |---|---|---|---|---|---|
 | `LorentzFixed` | A vector fixed by the translations is fixed by the Lorentz group. | OA Theorem 1, §2; from real time to Euclidean words: R3 step 2 only | `actualCommonLorentz_extension` | it assumes this (`hFix`); the OA proof starts from Euclidean words, we have a real-time `Theory`. The reviewer gives the step in outline: continue to Euclidean points, rotate by 2π | U10 |
 | `CentralMeasure` | The projections of the commutant form a measure on a standard space, and `Ω` generates all vacua under them. | OA Theorem 2 (a), (b); §4 (12); R3 steps 1, 3, 4 | `actualCommonGraph_exactAbelian`, `actualCommonCenterPVM_exists` | both are for upstream's selected graph; needed for each `Theory` | U10 |
-| `SectorFibres` | For almost every point a sector with fields, energy bounds and Poincaré group, with the right mean values. | OA Theorem 3 (4), (a); R3 steps 4 to 6 | `mass_gap_u10_actual_RN_selected_typed_sector_dec29` | the relations of the sector are its inputs | U10 |
-| `SectorCharges` | Almost every sector has the supercharges. | OA Theorem 3 (b); R3 step 6 | `mass_gap_supercharge_domains_and_uniform_sectors_20261229` | done there for noninteracting shells only | U10 |
-| `SectorVacuum` | Almost every sector has one vacuum. | OA Theorem 3 (c), §4 (12); R3 steps 4, 6 | `mass_gap_u10_actual_RN_groundcut_primitive_20261229` | the vacuum projection of the fibre is an input | U10, U18 |
+| `SectorFibres` | For almost every point a sector with fields, energy bounds and covariance, with the right mean values. Not asked: the cone, the Lorentz invariance of the vacuum, density in the energy norms. | OA Theorem 3 (4), (a); R3 steps 4 to 6 | `mass_gap_u10_actual_RN_selected_typed_sector_dec29` | the relations of the sector are its inputs | U10 |
+| `SectorCharges` | Almost every sector has the supercharges. That they annihilate the vacuum is not asked. | OA Theorem 3 (b); R3 step 6 | `mass_gap_supercharge_domains_and_uniform_sectors_20261229` | done there for noninteracting shells only | U10 |
+| `SectorVacuum` | Almost every sector has one vacuum. The Lorentz invariance of the vacuum is not a premise; it is proved from this leaf. | OA Theorem 3 (c), §4 (12); R3 steps 4, 6 | `mass_gap_u10_actual_RN_groundcut_primitive_20261229` | the vacuum projection of the fibre is an input | U10, U18 |
 | `Localization` | The scalar product over a set of sectors comes from one operator that commutes with energy and fields. | SECTORS Lemma 2 | `actualCommonGraph_exactAbelian` | it does not start from a given decomposition | nobody |
 | `ProductsConverge` | The product of two fields has a limit at two different points of one time, as a form, continuous in the points. | SECTORS Lemma 4 (a) | `GoT.Proof.PointField` | products; use of locality | nobody |
 | `FieldAtPoint` | One field at a point is a form on smooth vectors. | SECTORS Lemma 4 (b) | `GoT.Proof.PointField` | it is stated for `SYM T`; only bound, spectrum and translations are used | nobody |
@@ -264,12 +269,13 @@ blob 0f4334c0), MG Periodic functional (`gap_periodic_functional_dec27.md`, blob
 |---|---|---|---|---|---|
 | `TwistedPair` | Bound the vacuum integral of P and the integral of the pair of plus bilinears above and below by constants times one scalar `e^u`, constants independent of period and cutoff | MG Twisted pair (4); conditional on the November estimates | `held_ratio` (25f786f01), `magnetic_positive` (501d14c3a) | one constant for all cutoffs; `held_ratio` assumes its inputs | upstream U14, U15: #1700, #1687, #1491 |
 | `TwistedReal` | Show that both integrals are real | MG Twisted pair §1 (3) | `actualU2_original_denominator_nonzero`, for A | the same for the magnetic overlap operator | upstream U14: #1700 |
+| `PlusRenormalized` | Show that `Z` times the bare plus bilinear, minus its mean, is a nonzero constant times the renormalized field with this label, in A | OA Running witness (1), (15), (16); OA Older fields (9), Theorem 2; MG Twisted pair (2) | `actualFaithfulScalar_point_label` | it assumes the label; with the map of `OneMap.exists_one` it is a theorem (`plusRenormalized_of_one`), but the prescriptions of the notes are not defined in Lean | nobody |
 | `PhiIsPlus` | Show that `φ` of the multiplet is the field of the plus bilinear, up to a factor | OA Supercharge algebra (13)-(16) | none | all | nobody |
 | `MassZero` | Show that the limits of A at the residual mass with `P.R` are those at mass 0 with `X.R0`, for words and for the plus bilinear | #1628 `products.md` §4 (4), `limits.md` §1; conditional | none; `massZero_of_massless` proves the massless case | Lean; the clause for the plus bilinear is not written | D01 |
 | `PeriodicBound` | Bound the separated correlation functions of P with finitely many derivatives of the tests | MG Periodic functional §3 with (1), (4), (5) | `actual_ordered_centered_quotient` (3b47cb135) | it takes the bound as a hypothesis | upstream U16 |
 | `PeriodicLimits` | Choose cutoffs and periods along which all separated words of P and the pairs of plus bilinears converge | MG Periodic functional §1 assertion 1, §3 | `bounded_complex_tests` (2b7858abb), applied in `Map/PeriodicExtraction.lean` | from countably many words to all; follows from `PeriodicBound`, `Periodic.corr_label`, `Periodic.corr_test` and a bound for the pair | upstream U16 |
 | `PeriodicLocal` | Show for the limit of P: derivative of a field, translations, moving a test by a period | MG Periodic functional §1, §3; OA Field equations Corollary 1 | `PeriodicRows.descend` | it assumes the rows; the approximation of translations by lattice steps | upstream U16 |
-| `NullInP` | Show that a label with zero limit in A has zero limit in P | MG Periodic functional §1 assertion 2, §4 (7) | `PeriodicRows.descend`, `actual_ordered_centered_quotient` | field equations with small remainders are assumed | upstream U16 |
+| `NullInP` | Show that a label with zero limit in A has zero limit in P | MG Periodic functional §1 assertion 2, §4 (7); assumed in `periodic.md` (`b5088c37`, #1767) | `PeriodicRows.descend`, `actual_ordered_centered_quotient` | field equations with small remainders are assumed | upstream U16 |
 | `SameExpansion` | Show that A and P have the same expansion of a pair at short distance, with the same field and number | MG Periodic functional §1 assertion 3, §5 (9)-(11) | none for (9) | all | upstream U16 |
 | `PlusCarried` | Show that a field equal to `Z` times the plus bilinear in A equals it in P, in the pair | MG Periodic functional §4 (7), (8); OA Older fields (9), Theorem 2 | `actual_ordered_centered_quotient` | as in `NullInP` | upstream U16 |
 | `SeparatedWords` | Show that words of A with disjoint supports converge to the integrals of the point functions, also if not ordered in time | OA Schedule operators Lemma 2 (b) (24), (25); OA Schedule limits §1 | `actualNativeRow_locality` | the limit | nobody |
@@ -279,6 +285,7 @@ Satisfiable because:
 
 - `TwistedPair`: the note proves it for the intended `Z`. `u`, `c`, `C` come before the period and the cutoff; a factor common to both integrals cancels. The four plus zero modes give a pair of positive sign, and the vacuum is positive. The tests `X.f`, `X.g` are fixed.
 - `TwistedReal`: conjugation symmetry of the magnetic overlap operator, exact at each cutoff. No quantifier is delicate.
+- `PlusRenormalized`: `Z` is one real factor per lattice; `c` may depend on the selection only. The mean is subtracted on both sides, so there is no constant term. Supports are disjoint, so there is no contact term.
 - `PhiIsPlus`: there is one label `V` with this class, and in the notes `φ` is defined as its field, so the factor is one.
 - `MassZero`: for a massless trajectory proved in Lean. With a residual mass: smaller than every power of the cutoff logarithm at each fixed period. The second clause has the premise `PlusInA`, which excludes an arbitrary `Z`.
 - `PeriodicBound`: the constants depend on the labels and on the compact sets, not on the period or the tests. The premise makes the supports disjoint on the torus, also across a period. No test in contact.

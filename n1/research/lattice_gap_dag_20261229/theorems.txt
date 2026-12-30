@@ -20,3 +20,4 @@ Exchange.even_comm Exchange.odd_comm Exchange.berezinOf_odd
 Periodic.slack_bound Periodic.good_integrable Periodic.corr_label Periodic.corr_test Periodic.corr_even Periodic.corr_odd
 FieldNodes.exists_named
 OneMap.exists_covariant OneMap.exists_one OneMap.limitIs_of_null OneMap.conventions_of_covariant OneMap.latticeParity_of_covariant OneMap.plusRenormalized_of_one
+NormFields.fields relativity_of_unique Sectors.spectrum_descends

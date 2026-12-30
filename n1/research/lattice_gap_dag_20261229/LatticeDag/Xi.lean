@@ -79,8 +79,8 @@ theorem pairSaturation_of_leaves {X : Auxiliary P} (b : TwistedPair X) (r : Twis
 
 /-! ## `PlusField` -/
 
-/-- **Step, proved from the choice of the renormalization (`OneMap.plusRenormalized_of_one`).** The bare plus bilinear times the scalar `Z`, minus its mean value, is a renormalized field of A: a multiple of the field
-whose label is this bilinear. This is the clause that fixes `Z`.
+/-- **Leaf.** The bare plus bilinear times the scalar `Z`, minus its mean value, is a renormalized field of A: a multiple of the field
+whose label is this bilinear. This is the clause that fixes `Z`. It holds if `P.R` is the map of `OneMap.exists_one` (`OneMap.plusRenormalized_of_one`).
 Source: OA Running witness (1), (15), (16); OA Schedule older fields (9), Theorem 2; MG Twisted pair (2). Owner: nobody. Closest merged:
 `actualFaithfulScalar_point_label`; it assumes the label. -/
 def PlusRenormalized (X : Auxiliary P) : Prop :=
@@ -542,7 +542,7 @@ theorem rulesP {E : Euclid P} (B : Built s.S (E.G s) (E.o s) (P.limit s)) (e0 : 
 end P
 
 /-- `PeriodicFunctional` from its leaves. -/
-theorem periodicFunctional_of_leaves {X : Auxiliary P} {E : Euclid P} (l : LatticeLeaves P E) (c : ClosedLeaves) (chosen : Chosen P E)
+theorem periodicFunctional_of_leaves {X : Auxiliary P} {E : Euclid P} (l : LatticeFacts P E) (c : ClosedLeaves) (chosen : Chosen P E)
     (words : SeparatedWords P E) (pair : TwistedPair X) (mass : MassZero X) (parity : LatticeParity X) (bound : PeriodicBound X)
     (limits : PeriodicLimits X) (loc : PeriodicLocal X E) (null : NullInP X) (same : SameExpansion X) (plus : PlusCarried X) :
     PeriodicFunctional X := by

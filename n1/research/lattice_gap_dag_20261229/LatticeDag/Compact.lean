@@ -4,18 +4,12 @@ import XuGap.ActualU1AdmittedPolarityU01
 import XuGap.ActualU1SourceWellDefinedU01
 
 /-!
-# A convergent subsequence from the two bounds
+# Tools: linearity, integrability, countable dense sets
 
-`selection_of_bounds`: a bound at each period and one bound for the limits in the cutoff give periods and
-cutoffs along which all correlation functions converge. `Bounds` is not used.
-
-1. Test functions with support in one ball are separable (`separable`), and labels have a countable spanning
-   set (`labels_countable`).
-2. Correlation functions are linear in each label and each test function (`corr_add_left`, `corr_sub_right`).
-   This needs that the integrals over the gauge field exist (`good_integrable`), from upstream's U01.
-3. Admissible tuples lie in products of rational slabs (`slabs`), so countably many tuples are dense.
-4. Cutoffs by one diagonal choice for all periods and the countable set (`diag`), then all test functions by
-   (a), then the bound (b) for the limits, then the periods, then all labels.
+The step from the bounds to a limit is upstream's (`Selection.lean`). The tools here are used by other files.
+* Test functions with support in one ball are separable (`separable`), and labels have a countable spanning set (`labels_countable`).
+* Correlation functions are linear in each label and each test function (`corr_add_left`, `corr_sub_right`). This needs that the integrals over the
+  gauge field exist (`good_integrable`), from upstream's U01.
 -/
 
 noncomputable section
@@ -648,95 +642,5 @@ theorem margin {k : ℕ} {f : Fin k → Test} (h : TimeOrdered f) :
 
 end
 end Compact
-
-open Filter Topology Function Set GoT LatticeGap Compact
-
-/-- **C1 from the two bounds.** First the cutoffs are chosen, then the periods. -/
-theorem selection_of_bounds {tr : Trajectory} (R : Renormalization tr) (hF : FixedPeriodBound R) (hL : LimitBound R) :
-    Nonempty (Selection R) := by
-  classical
-  obtain ⟨B, hBc, hB⟩ := labels_countable
-  have hT : ∀ q, ∃ T : Set Test, T ⊆ supp (slab q) ∧ T.Countable ∧ ∀ s, ∀ f ∈ supp (slab q), ∀ δ > 0,
-      ∃ t ∈ T, sn s (f - t) < δ := fun q => separable (q.1 : ℝ) (supp (slab q) : Set Test) fun f hf => Subset.trans hf inter_subset_left
-  choose T hTD hTc hT using hT
-  haveI : Countable B := hBc.to_subtype
-  haveI : ∀ q, Countable (T q) := fun q => (hTc q).to_subtype
-  let J := Σ k : ℕ, (Fin k → B) × Σ q : Fin k → ℕ × ℚ × ℚ, ∀ j, T (q j)
-  -- the cutoffs
-  obtain ⟨c, hc, hcJ⟩ := diag fun N (x : ℕ × J) =>
-    R.corr x.1 N (fun j => (x.2.2.1 j).1) fun j => (x.2.2.2.2 j).1
-  have conv : ∀ (k : ℕ) (V : Fin k → Label), (∀ j, V j ∈ B) → ∀ ρ ε : ℝ, 0 < ε → ∀ᶠ i in atTop,
-      ∀ f, Adm ρ ε f → ∃ l, Tendsto (fun N => R.corr i (c N) V f) atTop (𝓝 l) := by
-    intro k V hV ρ ε hε
-    filter_upwards [hF k V ⌈ρ⌉₊ (ε / 2) (by positivity)] with i hi
-    obtain ⟨C, s, hi⟩ := hi
-    refine converge hTD hT hε (fun N f => R.corr i (c N) V f) C s
-      (Eventually.of_forall fun N f a t _ _ _ => corr_sub_right R i (c N) V f a t)
-      (hc.tendsto_atTop.eventually hi) ?_
-    intro q f h
-    exact hcJ (i, ⟨k, fun j => ⟨V j, hV j⟩, q, f⟩) ⟨_, hi.mono fun N hN => hN _ h⟩
-  let box : ℕ → Schwinger := fun i k V f => limUnder atTop fun N => R.corr i (c N) V f
-  have hbox : ∀ {i k V f}, (∃ l, Tendsto (fun N => R.corr i (c N) (k := k) V f) atTop (𝓝 l)) →
-      Tendsto (fun N => R.corr i (c N) V f) atTop (𝓝 (box i k V f)) := fun h => tendsto_nhds_limUnder h
-  have bdd : ∀ (k : ℕ) (V : Fin k → Label), (∀ j, V j ∈ B) → ∀ ρ ε : ℝ, 0 < ε →
-      ∃ (A : ℝ) (s : Finset (ℕ × ℕ)), ∀ᶠ i in atTop, ∀ f, Adm ρ ε f → ‖box i k V f‖ ≤ A * semi s f := by
-    intro k V hV ρ ε hε
-    obtain ⟨A, s, h⟩ := hL k V ρ ε hε
-    refine ⟨A, s, ?_⟩
-    filter_upwards [h, conv k V hV ρ ε hε] with i h1 h2
-    exact h1 c hc (box i k V) fun f hf => hbox (h2 f hf)
-  -- the periods
-  obtain ⟨p, hp, hpJ⟩ := diag fun i (x : J) => box i x.1 (fun j => (x.2.1 j).1) fun j => (x.2.2.2 j).1
-  have conv2 : ∀ (k : ℕ) (V : Fin k → Label), (∀ j, V j ∈ B) → ∀ ρ ε : ℝ, 0 < ε →
-      ∀ f, Adm ρ ε f → ∃ l, Tendsto (fun i => box (p i) k V f) atTop (𝓝 l) := by
-    intro k V hV ρ ε hε
-    obtain ⟨A, s, h⟩ := bdd k V hV ⌈ρ⌉₊ (ε / 2) (by positivity)
-    refine converge hTD hT hε (fun i f => box (p i) k V f) A s ?_ (hp.tendsto_atTop.eventually h)
-      fun q f h' => hpJ ⟨k, fun j => ⟨V j, hV j⟩, q, f⟩ ⟨_, h.mono fun i hi => hi _ h'⟩
-    filter_upwards [hp.tendsto_atTop.eventually (conv k V hV ⌈ρ⌉₊ (ε / 2) (by positivity))] with i hi f a t h1 h2 h3
-    refine tendsto_nhds_unique ((hbox (hi _ h1)).sub (hbox (hi _ h2))) ((hbox (hi _ h3)).congr fun N => ?_)
-    exact (corr_sub_right R (p i) (c N) V f a t).symm
-  have all : ∀ (k : ℕ) (f : Fin k → Test), TimeOrdered f → ∀ V : Fin k → Label,
-      (∀ᶠ i in atTop, ∃ l, Tendsto (fun N => R.corr i (c N) V f) atTop (𝓝 l)) ∧
-        ∃ l, Tendsto (fun i => box (p i) k V f) atTop (𝓝 l) := by
-    intro k f hf
-    obtain ⟨ρ, ε, hε, h1, h2⟩ := margin hf
-    refine multi_ind _ B hB (fun V hV => ⟨(conv k V hV ρ ε hε).mono fun i h => h f ⟨h1, h2⟩,
-      conv2 k V hV ρ ε hε f ⟨h1, h2⟩⟩) ?_ ?_ ?_
-    · intro V a
-      have h0 : ∀ i, Tendsto (fun N => R.corr i (c N) (update V a 0) f) atTop (𝓝 0) := fun i => by
-        have : ∀ N, R.corr i (c N) (update V a 0) f = 0 := fun N => by
-          have := corr_smul_left R i (c N) V f a 0 0
-          rwa [zero_mul, smul_zero] at this
-        simp only [this]
-        exact tendsto_const_nhds
-      refine ⟨Eventually.of_forall fun i => ⟨0, h0 i⟩, 0, ?_⟩
-      have : ∀ i, box (p i) k (update V a 0) f = 0 := fun i => (h0 _).limUnder_eq
-      simp only [this]
-      exact tendsto_const_nhds
-    · rintro V a x y ⟨hx, lx, hx'⟩ ⟨hy, ly, hy'⟩
-      have h0 : ∀ᶠ i in atTop, Tendsto (fun N => R.corr i (c N) (update V a (x + y)) f) atTop
-          (𝓝 (box i k (update V a x) f + box i k (update V a y) f)) := by
-        filter_upwards [hx, hy] with i h1 h2
-        simp only [corr_add_left]
-        exact (hbox h1).add (hbox h2)
-      refine ⟨h0.mono fun i h => ⟨_, h⟩, lx + ly, (hx'.add hy').congr' ?_⟩
-      filter_upwards [hp.tendsto_atTop.eventually h0] with i h using h.limUnder_eq.symm
-    · rintro V a z x ⟨hx, lx, hx'⟩
-      have h0 : ∀ᶠ i in atTop, Tendsto (fun N => R.corr i (c N) (update V a (z • x)) f) atTop
-          (𝓝 (z * box i k (update V a x) f)) := by
-        filter_upwards [hx] with i h1
-        simp only [corr_smul_left]
-        exact (hbox h1).const_mul z
-      refine ⟨h0.mono fun i h => ⟨_, h⟩, z * lx, (hx'.const_mul z).congr' ?_⟩
-      filter_upwards [hp.tendsto_atTop.eventually h0] with i h using h.limUnder_eq.symm
-  exact ⟨{ p := p, c := c, hp := hp, hc := hc
-           S := fun k V f => limUnder atTop fun i => box (p i) k V f
-           limit := ⟨fun i => box (p i), fun k V f hf =>
-            ⟨(hp.tendsto_atTop.eventually (all k f hf V).1).mono fun i h => hbox h,
-              tendsto_nhds_limUnder (all k f hf V).2⟩⟩ }⟩
-
-/-- Node C1. -/
-theorem compactness : Compactness := fun _ R h => selection_of_bounds R (fixed_of_bounds h) (limit_of_bounds h)
 
 end LatticeDag

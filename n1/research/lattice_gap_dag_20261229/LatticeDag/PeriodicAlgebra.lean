@@ -14,6 +14,9 @@ proved here for the Wilson operator of P wherever the gauge weight is not zero (
 (`actual_slack_admitted`). The one new step is `shift_switch`: a product of two links over the corner of the seams differs from the
 plaquette of the cover by the central element `-1`, and the adjoint colour matrix does not see it (`omega_comm`).
 Upstream proved the same bound for its own copy of P (`XuGap.MagneticGrid.fine_wilson_bounds`); that proof is not used.
+
+Written source: `mass_gap_u03_recovered_magnetic_rows_20261229/periodic.md`, blob `b5088c37` (#1767), section Finite identity. It fixes the
+parity of each slot and does not discuss that the integrals exist.
 -/
 
 noncomputable section

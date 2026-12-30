@@ -8,18 +8,22 @@ A leaf is one Lean proposition that one pull request could prove. `final_of_leav
 
 `final_of_family` starts from a family of couplings instead of one trajectory: it derives the condition `Choice` on the couplings.
 
-Four hypotheses are choices and not leaves: `Choice` (couplings and periods), `Chosen` (`P.limit` is the reconstructed theory), `Named` (which
-lattice fields become the currents and the charges) and `Renorm` (`P.R` is one map that commutes with the reflections and with parity). The notes write one
-prescription for each highest dimension; that one map exists is proved from them (`exists_one`).
+Five hypotheses are choices and not leaves: `Choice` (couplings and periods), `Chosen` (`P.limit` is the reconstructed theory), `Named` (which
+lattice fields become the currents and the charges), `Renorm` (the renormalizations at mass 0 commute with the reflections and with parity) and
+`AdjointIsReflection` (the adjoint of a field is its reflection in time). The notes write one prescription for each highest dimension; that one covariant
+map exists is proved from their properties (`exists_one`).
 
 **No leaf is proved. No analytic estimate is claimed and no score change is requested.** Proved is the step from the leaves to the nodes.
 
 | File | Nodes |
 |---|---|
-| `Compact.lean`, `CompactDefs.lean` | `Compactness`: **proved**. A limit exists if the bounds hold |
+| `Selection.lean`, `CompactDefs.lean` | `Compactness`: **proved** by upstream's `compactness_late` (#1741). A limit exists if the bounds hold |
+| `Compact.lean` | tools: linearity, integrability, countable dense sets |
 | `Exchange.lean` | **proved**: words with the same value under the Berezin integral; exchange of odd letters |
 | `Bounds.lean` | `UniformBounds` |
 | `FieldNodes.lean` | `Tie`, `NullFields`, `FieldOperators`, `GradedLocality`, `LorentzRestored`, `FieldsInSectors` |
+| `Chessboard.lean` | the leaf `Chessboard`: from the bound for many fields to operator bounds, with all facts that its proof uses |
+| `Recover.lean` | **proved**: facts that need not be asked in the sector leaves, from merged theorems (#1749, #1759, #1762) |
 | `Charges.lean` | `Supercharges`, `CurrentMultiplet`, `AnomalyNonzero`, `StressTranslates` (with the merged theorems of #1725, #1737 and #1743) |
 | `Ring.lean` | `Curl`, `RotationsOnCohomology`, `Expansion`, `Ring` |
 | `PointProducts.lean` | **proved**: products of two fields at one time, from two sector leaves |
@@ -30,13 +34,13 @@ prescription for each highest dimension; that one map exists is proved from them
 | `Energy.lean` | `VacuumEnergyZero`, from seven leaves and the choices `Choice` and `Named` |
 | `PeriodicAlgebra.lean` | **proved**: correlation functions on the small periodic torus are linear, and odd fields anticommute |
 | `Symmetry.lean` | **proved**: reflections and fermion parity of lattice polynomials and labels |
-| `OneMap.lean`, `SameLimit.lean`, `Prescriptions.lean` | **proved**: one covariant renormalization for all dimensions, from the prescriptions of the notes (a mean over the finite group, then gluing). Leaves: `Prescriptions`, `ReflectedIntegral`, `ParityOfLabels` |
+| `OneMap.lean`, `SameLimit.lean`, `Prescriptions.lean` | **proved**: one covariant renormalization for all dimensions, from the prescriptions of the notes (a mean over the finite group, then gluing). Leaves: `ReflectedIntegral`, `ParityOfLabels`. `Prescriptions` lists what the notes give; the prescriptions are not defined in Lean yet |
 | `Variation.lean` | **proved**: the total variation of a separated word is zero |
 | `XiKernel.lean`, `XiSymmetry.lean` | `EuclideanSymmetry` of the `ξ` part |
 | `Xi.lean` | `PairSaturation`, `PlusField`, `PeriodicFunctional` of the `ξ` part |
 | `OneCoupling.lean` | **proved**: one coupling and one sequence of periods with vacuum energy to zero and bounded deficit |
 | `SectorNodes.lean` | `Disintegration`, `SectorExpansion`, `SectorContinuation`: from the mixture to one vacuum |
-| `Checks/` | small models in which leaves hold together. They test quantifiers, not physics. `Joint.lean`, `TwoVacua.lean`: the same for leaves of several files at once |
+| `Checks/` | small models in which leaves hold together. They test quantifiers, not physics. `Joint.lean`, `TwoVacua.lean`: the same for leaves of several files at once. `Trivial.lean`: leaves of the form "there are data such that ..." that a trivial choice of the data would prove from their conclusion. `CanonicalSize.lean`: what the clause of this name excludes |
 
 [WANTED.md](WANTED.md) has one row for each leaf: the paper proof or "no paper proof found", the closest merged theorem, what is missing, who works on
 it, the attack by a reviewer who did not write the leaf, and why the leaf can be satisfied.
@@ -48,4 +52,5 @@ python3 n1/research/lattice_gap_dag_20261229/verify.py --map --objects DIR --job
 ~~~
 
 `DIR` as in `lattice_gap_statement_20261229/README.md`. It compiles everything here and the upstream modules in `modules.txt` with `--trust=0`,
-refuses `sorry` and axioms, and checks the axioms of the theorems in `theorems.txt`.
+refuses `sorry` and axioms, and checks the axioms of the theorems in `theorems.txt`. `Shims/`: #1741 compiles against copies of our definitions; here its
+three input modules are replaced by the definitions themselves.

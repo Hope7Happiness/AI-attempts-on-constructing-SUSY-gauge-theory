@@ -492,7 +492,7 @@ def twoC : Central two where
       (Submodule.smul_mem _ _ (Submodule.subset_span ⟨{1}, MeasurableSet.of_discrete, rfl⟩))
 
 /-- Its sectors are the two one-dimensional theories, with one vacuum each. -/
-theorem two_fibres : Fibres twoC pure where
+theorem two_fibres : FibreLaws twoC pure where
   value l _ := by
     refine ⟨two_integrable _, fun E _ => ?_⟩
     obtain ⟨r, h1, h2⟩ := words_two l
@@ -502,8 +502,16 @@ theorem two_fibres : Fibres twoC pure where
     change ⟪(1 : ℂ), _⟫_ℂ = _
     erw [h2 i]
     simp
-  fields := Eventually.of_forall fun i => (pure_operators i).fields
-  relativity := Eventually.of_forall fun i => (pure_operators i).relativity
+  fields := Eventually.of_forall fun i => { (pure_operators i).fields with
+    dense := by
+      refine Metric.dense_iff.mpr fun v ε ε0 => ?_
+      have sm : v ∈ (pure i).U.smooth := by
+        change ContDiff ℝ ∞ fun _ : E4 => (v : ℂ)
+        exact contDiff_const
+      obtain ⟨w, hw, h⟩ := (pure_operators i).fields.cyclic ⟨v, sm⟩ 0 ε ε0
+      rw [Point.energy_zero, Submodule.coe_sub, ← dist_eq_norm, dist_comm] at h
+      exact ⟨w, h, w, hw, rfl⟩ }
+  field_lor := Eventually.of_forall fun i => (pure_operators i).relativity.field_lor
   bounded := two_bounded
 
 end LatticeDag.Sectors.Model

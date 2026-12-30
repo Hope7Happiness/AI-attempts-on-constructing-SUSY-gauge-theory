@@ -162,7 +162,8 @@ def MirrorAnomaly : Prop := ∀ s, EnergyZero (P.limit s).T → (
 /-- **Leaf.** If there were no anomaly, `⟨φ(x) φ̄(y)⟩` at distance `r` would be smaller than the free value by a
 power of `r`. Smeared it is `O(r^{2+c})`; the note gets `c = 13/5`.
 Source: [OA Supercharge algebra, Lemma 3 (24), Proposition 1 (27), proof of Theorem 3 (30), (31), with (19) of the
-witness note]. Owner: nobody.
+witness note]. Owner: nobody. Its conclusion contradicts `LogLower`, so with that leaf it says the same as `AnomalyNonzero`: a step of the
+proof in the notes, not a weaker statement.
 Closest theorem: `MultipletChart.anomaly_nonzero` (merged), which reads the conclusion off a field of a structure. -/
 def PowerDecay : Prop := ∀ s, EnergyZero (P.limit s).T →
   (P.limit s).T.rb • (P.limit s).T.F = 0 → (P.limit s).T.r • (P.limit s).T.Fb = 0 →

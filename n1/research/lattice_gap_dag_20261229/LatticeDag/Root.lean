@@ -5,7 +5,7 @@ import Map.VacuumNonzero
 import LatticeDag.Bounds
 import LatticeDag.Charges
 import LatticeDag.Energy
-import LatticeDag.FieldNodes
+import LatticeDag.Chessboard
 import LatticeDag.Ring
 import LatticeDag.SectorNodes
 import LatticeDag.Mirror
@@ -25,10 +25,11 @@ reconstructed theory whenever there is one. The reconstruction determines the Hi
 derivatives. It does not determine the charges, the currents and the constants of `GoT.Theory`. So the leaves about charges
 must not be asked of every choice: a choice with the charge zero would refute them. `Names` is the list of lattice fields that become
 the currents and the variations, and `Named` says that `P.limit` has these names. `exists_named` gives such a `P.limit`; `exists_chosen` does not.
+The operators `Q, Q̄` and the numbers `a, r, r̄` are still free after `Named`: `exists_named` leaves `a = 0`. The leaves about the charges fix them.
 
 The same holds for the other two parts of `P`. There is one renormalization `P.R`; `Derivatives`, `FreeLimit`, `FieldEquations`,
 `MassComparison` and the leaves about charges all speak of it. The notes write one prescription for each highest dimension. `OneMap.exists_one` makes one
-map from them, and `OneMap.Renorm` says that `P.R` is this map; `Conventions`, `LatticeParity` and `PlusRenormalized` are then theorems. And there is one trajectory `P.tr`:
+map from them that commutes with reflections and parity. `OneMap.Renorm` is the choice of such a map; `Conventions` and `LatticeParity` are then theorems. And there is one trajectory `P.tr`:
 its couplings and periods must serve `Grid`, the zero vacuum energy and the leaves about `ξ` together.
 -/
 
@@ -74,6 +75,7 @@ structure XiLeaves (P : Programme) (E : FieldNodes.Euclid P) (X : Xi.Auxiliary P
   ward : Xi.EuclideanWard P
   pair : Xi.TwistedPair X
   real : Xi.TwistedReal X
+  renormalized : Xi.PlusRenormalized X
   phi : Xi.PhiIsPlus P
   mass : Xi.MassZero X
   bound : Xi.PeriodicBound X
@@ -102,14 +104,17 @@ structure VacuaLeaves : Prop where
 theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
     (z : ℕ → ℕ → Label → GoT.Test → ℂ) (D : BoundsSplit.Notes P.tr)
     (bounds : BoundsLeaves P.R z D)
-    (fields : FieldNodes.LatticeLeaves P E) (closed : FieldNodes.ClosedLeaves)
+    (leaves : FieldNodes.LatticeLeaves P E) (adjoint : FieldNodes.AdjointIsReflection E D) (closed : FieldNodes.ClosedLeaves)
     (free : FieldNodes.FreeLimit P E) (equations : FieldNodes.FieldEquations P E)
     (v : VacuaLeaves)
     (constant : Xi.ConstantPair) (ward : Xi.LocalWard) (torus : Xi.TorusSum) (shell : Xi.ShellLimit)
     (chosen : FieldNodes.Chosen P E) (sectors : FieldNodes.SectorFreeLimit P)
     (choice : Energy.Choice P.tr) (n : FieldNodes.Names) (named : FieldNodes.Named P n) (box : Energy.BoxFlux P n) (odd : Energy.OddCurrents P) (real : Energy.FluxAtRealTime)
     (c : ChargeLeaves P) (r : RingLeaves P) (X : Xi.Auxiliary P) (x : XiLeaves P E X)
-    {R : ℕ → Renormalization P.tr} {𝓕 : Submodule ℂ OneMap.Fam} (renorm : OneMap.Renorm X D R 𝓕) (parity : OneMap.ParityOfLabels P) : Final := by
+    (renorm : OneMap.Renorm X D) (parity : OneMap.ParityOfLabels P) : Final := by
+  have b : BoundsSplit.Leaves P.R z D :=
+    ⟨bounds.grid, renorm.conventions, bounds.translation, bounds.reflection, bounds.filled, bounds.mass⟩
+  have fields := leaves.facts b adjoint
   have energy := Energy.vacuumEnergyZero_of_leaves choice named box odd real x.words fields closed chosen
   have tie := FieldNodes.tie_of_leaves fields closed chosen
   have fo := FieldNodes.fieldOperators_of_leaves fields closed chosen
@@ -131,8 +136,8 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
     (Charges.conserved_of_leaves fo lo lr su inj c.chiral c.variations) su inj mu cu r.exact c.spin c.action
   have xi := Xi.xi_of_nodes X tie (Xi.clauses_of_nodes fo lo lr su mu an st cu ro) (Xi.pairSaturation_of_leaves x.pair x.real)
     (Xi.periodicFunctional_of_leaves fields closed chosen x.words x.pair x.mass (OneMap.latticeParity_of_covariant X renorm.periodic parity) x.bound x.limits x.loc x.null x.same x.carried)
-    (Xi.auxiliaryTransfer_of_leaves constant ward torus shell) (Xi.plusField_of_leaves (OneMap.plusRenormalized_of_one X renorm.one) x.phi) sy Xi.Pair.twoPointIsXi
-  obtain ⟨tr, R, w, hw, h⟩ := existence_with P (fun _ => True) (BoundsSplit.selection_of_leaves ⟨bounds.grid, renorm.conventions, bounds.translation, bounds.reflection, bounds.filled, bounds.mass⟩)
+    (Xi.auxiliaryTransfer_of_leaves constant ward torus shell) (Xi.plusField_of_leaves x.renormalized x.phi) sy Xi.Pair.twoPointIsXi
+  obtain ⟨tr, R, w, hw, h⟩ := existence_with P (fun _ => True) (BoundsSplit.selection_of_leaves b)
     (Sectors.disintegration_of_leaves v.lorentz v.central v.fibres v.charges v.vacuum)
     (Sectors.sectorExpansion_of_leaves v.localization v.products v.point v.form)
     (Sectors.sectorContinuation_of_leaves v.smearing v.dense v.tube) (LatticeMap.vacuumNonzero _) tie
@@ -157,11 +162,12 @@ structure ClosedPart : Prop where
 
 /-- The leaves about one programme, all for the same `P.tr`, `P.R` and `P.limit`. -/
 structure ProgrammePart (P : Programme) (E : FieldNodes.Euclid P) (z : ℕ → ℕ → Label → GoT.Test → ℂ) (D : BoundsSplit.Notes P.tr)
-    (X : Xi.Auxiliary P) (n : FieldNodes.Names) (R : ℕ → Renormalization P.tr) (𝓕 : Submodule ℂ OneMap.Fam) : Prop where
-  renorm : OneMap.Renorm X D R 𝓕
+    (X : Xi.Auxiliary P) (n : FieldNodes.Names) : Prop where
+  renorm : OneMap.Renorm X D
   parity : OneMap.ParityOfLabels P
   bounds : BoundsLeaves P.R z D
   fields : FieldNodes.LatticeLeaves P E
+  adjoint : FieldNodes.AdjointIsReflection E D
   free : FieldNodes.FreeLimit P E
   equations : FieldNodes.FieldEquations P E
   chosen : FieldNodes.Chosen P E
@@ -181,10 +187,10 @@ theorem final_of_family {fam : CouplingFamily} {B : Energy.Boxes fam} (h : Energ
     (rest : ∀ δ ∈ fam.I, (∀ n, S n δ) → ∀ (p : ℕ → ℕ) (hp : StrictMono p), Energy.Choice ((fam.tr δ).sub p B.c hp B.mono) →
       BoundsSplit.VacuumLower (tr := (fam.tr δ).sub p B.c hp B.mono) (fun i N => B.w δ (p i) (B.c N)) →
       ∃ (P : Programme) (p' c' : ℕ → ℕ) (hp' : StrictMono p') (hc' : StrictMono c'),
-        P.tr = ((fam.tr δ).sub p B.c hp B.mono).sub p' c' hp' hc' ∧ ∃ E z D X n R 𝓕, ProgrammePart P E z D X n R 𝓕) : Final := by
+        P.tr = ((fam.tr δ).sub p B.c hp B.mono).sub p' c' hp' hc' ∧ ∃ E z D X n, ProgrammePart P E z D X n) : Final := by
   obtain ⟨δ, hδ, hS, p, hp, ch, lower⟩ := Energy.choice_of_leaves h cond
-  obtain ⟨P, p', c', hp', hc', e, E, z, D, X, n, R, 𝓕, l⟩ := rest δ hδ hS p hp ch lower
-  exact final_of_leaves P E z D l.bounds l.fields cl.closed l.free l.equations cl.vacua cl.constant cl.ward cl.torus cl.shell l.chosen
+  obtain ⟨P, p', c', hp', hc', e, E, z, D, X, n, l⟩ := rest δ hδ hS p hp ch lower
+  exact final_of_leaves P E z D l.bounds l.fields l.adjoint cl.closed l.free l.equations cl.vacua cl.constant cl.ward cl.torus cl.shell l.chosen
     l.sectors (e ▸ ch.sub hp' hc') n l.named l.box l.odd cl.real l.charges l.ring X l.xi l.renorm l.parity
 
 end LatticeDag

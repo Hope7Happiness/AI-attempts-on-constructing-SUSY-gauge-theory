@@ -1,4 +1,5 @@
 import LatticeDag.Compact
+import LatticeDag.Selection
 import LatticeDag.Exchange
 import LatticeGap.Root
 

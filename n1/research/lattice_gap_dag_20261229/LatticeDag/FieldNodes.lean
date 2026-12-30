@@ -2,6 +2,7 @@ import GoT.Lib.Labels
 import LatticeGap.Root
 import LatticeGap.Checks.Dim
 import LatticeGap.Checks.Tube
+import LatticeDag.Recover
 import LocalBounds.Cone
 
 /-!
@@ -15,7 +16,7 @@ rotations and the derivatives of labels. The labels are those of `P.R`.
 
 **Three kinds of leaves.**
 * About the lattice limit `s.S`: `PointFunctions`, `Translations`, `Rotations`, `Derivatives`,
-  `ReflectionPositivity`, `ManyFields`, `Chessboard`, `FreeLimit`, `FieldEquations`.
+  `ReflectionPositivity`, `ManyFields`, `Chessboard` (in `Chessboard.lean`), `FreeLimit`, `FieldEquations`.
 * Closed, from Euclidean functions to operators: `WordSpace`, `PoincareAction`, `RealTimeFields`,
   `CovariantCyclic`, `TubeContinuation`, `Swap`. There is no lattice in them. Together they give one theory
   (`built_of_leaves`).
@@ -223,22 +224,25 @@ def ManyFields : Prop :=
     ∀ᶠ N in atTop, ‖P.R.corr i N V f‖ ≤
       Real.exp (C * P.tr.side i ^ 4) * ∏ j, (C / ε ^ K * (Finset.range (r + 1)).sup (SchwartzMap.seminorm ℂ 0) (f j))
 
-/-- **Leaf.** The chessboard inequality on the torus turns the bound of many fields into the bound of one operator.
-Source: Operators, Lemma 1 (17), Proposition 2 (18) and Theorem 1 (1); Limits §4. Owner: nobody. Closest merged: `OriginalU05OSContractionScalar851`,
-the same iteration of Cauchy and Schwarz for one abstract contraction. The sides of `P.tr` must be those of the note (`d = 3^i`),
-so that reflections in cells of side `1/2` are possible (`BoundsSplit.Grid`). `ManyFields` alone does not give this bound. The proof also needs
-facts about the lattices of `P`: reflection positivity on the torus in the limit of the cutoff (`BoundsSplit.ReflectionPositive`, for the fields without mean
-value at mass 0; `MassComparison`) and that `E.o.star` is the reflection of the labels. -/
-def Chessboard : Prop := ManyFields P → ∀ s, OperatorBound s.S (E.o s)
+/-- `T q` is at most as large as canonical dimensions allow, up to powers `r q ^ (-ε)`: its part of dimension `k/2` has the size
+`r q ^ (k/2 - 4)`. A field of dimension `k/2`, smeared with a fixed function scaled to `r q` without a Jacobian, has the size `r q ^ (4 - k/2)`,
+so these factors make it of order 1. A field may mix with fields of lower dimension. `A q k V` need not be homogeneous.
+Source: Symmetry note, Lemma 3 (a). Logarithms in place of `r q ^ (-ε)` are proved in no note (Expansion note, §8). -/
+def CanonicalSize {n : ℕ} (r : ℕ → ℝ) (T : ℕ → Label.dim n →ₗ[ℂ] Label.dim n) : Prop :=
+  ∃ A : ℕ → ℕ → Label.dim n →ₗ[ℂ] Label, (∀ q k V, A q k V ∈ Label.dim k) ∧
+    (∀ q V, (T q V : Label) = ∑ k ∈ Finset.range (n + 1), ((r q ^ ((k : ℝ) / 2 - 4) : ℝ) : ℂ) • A q k V) ∧
+    ∀ ε : ℝ, 0 < ε → ∀ k V (l : Label →ₗ[ℂ] ℂ), ∃ C : ℝ, ∀ q, ‖l (A q k V)‖ ≤ C * r q ^ (-ε)
 
 /-- **Leaf.** At short distance the two-point functions of suitable fields of `P.R` tend to those of the free theory, where
 only the free field equations are zero. One may take `∫ g a = 0`, so that expectation values of single fields play no role. `r q` are the interior scales and `T q` is the normalization at that scale.
-Source: Short distance, Theorem 1 (9), and Field equations, Lemma 1, for the last clause. As in `Derivatives` the fields of `P.R` must be all fields.
+The leaf uses only the rank of the free two-point form, so it does not say that `Γ` is the form of the free theory. `CanonicalSize` says that the fields are
+not smaller than in the free theory, up to `r q ^ (-ε)`. Without it any theory with few enough null fields would do (`Checks/Trivial`).
+Source: Short distance, Theorem 1 (9); Symmetry, Lemma 3 (a), for `CanonicalSize`; Field equations, Lemma 1, for the last clause. As in `Derivatives` the fields of `P.R` must be all fields.
 Owner: nobody. Closest merged: nothing found. -/
 def FreeLimit : Prop :=
   ∀ (s : Selection P.R) (n : ℕ), ∃ (r : ℕ → ℝ) (T : ℕ → Label.dim n →ₗ[ℂ] Label.dim n) (m : ℕ) (g : Fin m → Test) (h h' : ℕ → Fin m → Test)
     (Γ : Label.dim n → Label.dim n → ℂ),
-    (∀ q, 0 < r q) ∧ Tendsto r atTop (𝓝 0) ∧
+    (∀ q, 0 < r q) ∧ Tendsto r atTop (𝓝 0) ∧ CanonicalSize r T ∧
     (∀ a, HasCompactSupport (g a) ∧ ∀ x ∈ tsupport (g a), 0 < x 0) ∧
     (∀ q a x, h q a (r q • x) = g a x ∧ h' q a (flip (r q • x)) = conj (g a x)) ∧
     (∀ V W, Tendsto (fun q => ∑ a, s.S 2 ![(E.o s).star (T q W), (T q V : Label)] ![h' q a, h q a]) atTop (𝓝 (Γ W V))) ∧
@@ -359,14 +363,15 @@ def RealTimeFields : Prop :=
   ∀ S G o, Axioms S G o → ∀ (K : Space S o) (U : PoincareRep K.H), Acts K U →
     ∃ Ω φ, Quantized K U Ω φ ∧ FieldLaws (raw K U Ω φ) ∧ ∀ V ∈ null G, φ V = 0
 
-/-- **Leaf.** The Lorentz group moves the fields, and local fields create a core for all powers of the energy.
+/-- **Leaf.** The Lorentz group moves the fields, and local fields create a dense set in the norm. `LocalCore.cyclic` of upstream gives density for
+all powers of the energy.
 Source: Operators, Theorem 3 (a) (6) and (c). Owner: nobody. Closest merged: `originalRNMultiplierRep851`, no fields. -/
 def CovariantCyclic : Prop :=
   ∀ S G o, Axioms S G o → ∀ (K : Space S o) (U : PoincareRep K.H) Ω φ, Acts K U → Quantized K U Ω φ →
     FieldLaws (raw K U Ω φ) →
     (∀ V (A A' : SL2) (h h' : Test), A'.1 = A.1.map conj → (∀ x, h' (lorentz A x) = h x) → ∀ v : U.smooth,
       U.lor A (φ V h v) = (φ (o.rot (A, A') V) h' ⟨U.lor A v, PoincareRep.lor_mem v.2 A⟩ : K.H)) ∧
-    ∀ v k, ∀ ε > 0, ∃ w ∈ (raw K U Ω φ).localVectors, ‖(U.energy k (v - w) : K.H)‖ < ε
+    LocalCore.Total U (raw K U Ω φ).localVectors
 
 /-- **Leaf.** Vacuum expectation values continue to the tube, with the Euclidean functions at Euclidean points.
 Source: Operators §6 (26) and Theorem 3 (c). Owner: nobody. Closest merged: `LatticeGap.continues_unique` (ours), uniqueness only. -/
@@ -418,8 +423,9 @@ def Chosen (P : Programme) (E : Euclid P) : Prop :=
 /-! ## Leaf about the sectors -/
 
 /-- **Leaf.** In almost every sector the vectors of suitable fields at short distance have the Gram matrix of the free theory.
-Here `T q` is the normalization at the scale `r q`, and the test functions have integral zero.
-Source: Sectors, proof of Theorem 5 in §6: the mean by Short distance, Theorem 1, and the variance (14) by the same theorem for four fields. A Euclidean function at
+Here `T q` is the normalization at the scale `r q`, and the test functions have integral zero. As in `FreeLimit` only the rank of `Γ` is used, and
+`CanonicalSize` says that the fields of the sector are not smaller than free ones, up to `r q ^ (-ε)`. The note has the same `T q` in all sectors.
+Source: Sectors, proof of Theorem 5 in §6: the mean by Short distance, Theorem 1, and the variance (14) by the same theorem for four fields; `CanonicalSize` as in `FreeLimit`. A Euclidean function at
 positive times gives the same vector as a Schwartz function at real time, because the energy is positive.
 Two remarks are ours. The note has no condition `∫ g = 0`. It can be added, since a field whose derivatives vanish on the free
 vacuum is null. And the note uses its own decomposition; for any `D` with `Decomposes D` the variance is bounded in the
@@ -430,7 +436,7 @@ def SectorFreeLimit (P : Programme) : Prop :=
   ∀ s, EnergyZero (P.limit s).T → ∀ D : Decomposition (P.limit s).T, Decomposes D → ∀ᵐ a ∂D.μ, ∀ n,
     ∃ (r : ℕ → ℝ) (T : ℕ → Label.dim n →ₗ[ℂ] Label.dim n) (m : ℕ) (g : Fin m → Test) (h : ℕ → Fin m → Test)
       (Γ : Label.dim n → Label.dim n → ℂ),
-      (∀ q, 0 < r q) ∧ Tendsto r atTop (𝓝 0) ∧ (∀ q b x, h q b (r q • x) = g b x) ∧ (∀ q b, ∫ x, h q b x = 0) ∧
+      (∀ q, 0 < r q) ∧ Tendsto r atTop (𝓝 0) ∧ CanonicalSize r T ∧ (∀ q b x, h q b (r q • x) = g b x) ∧ (∀ q b, ∫ x, h q b x = 0) ∧
       (∀ V W, Tendsto (fun q => ∑ b, ⟪((D.F a).field ((P.limit s).read (T q W)) (h q b) (D.F a).Ω : (D.F a).H),
         ((D.F a).field ((P.limit s).read (T q V)) (h q b) (D.F a).Ω : (D.F a).H)⟫_ℂ) atTop (𝓝 (Γ W V))) ∧
       ∀ V, Γ V V = 0 → V.1 ∈ freeNull
@@ -605,7 +611,7 @@ theorem scaled_compact {h g : Test} {r : ℝ} (hr : 0 < r) (e : ∀ x, h (r • 
 
 theorem null_bound {P : Programme} {E : Euclid P} (pt : PointFunctions P E) (fr : FreeLimit P E) (s : Selection P.R)
     (n : ℕ) : finrank ℂ ↥(null (E.G s) ⊓ Label.dim n) ≤ finrank ℂ ↥(freeNull ⊓ Label.dim n) := by
-  obtain ⟨r, T, m, g, h, h', Γ, r0, -, hg, hh, lim, ker⟩ := fr s n
+  obtain ⟨r, T, m, g, h, h', Γ, r0, -, -, hg, hh, lim, ker⟩ := fr s n
   have c (q a) := scaled_compact (r0 q) (fun x => (hh q a x).1) (hg a).1
   have p (q a) : ∀ x ∈ tsupport (h q a), 0 < x 0 := fun x hx => by
     have := (hg a).2 _ (scaled_support (r0 q) (fun x => (hh q a x).1) x hx)
@@ -954,10 +960,11 @@ theorem built_of_leaves (h1 : WordSpace) (h2 : PoincareAction) (h3 : RealTimeFie
       have := congrArg Complex.re e
       simpa [← ofReal_pow] using this
     nlinarith [norm_nonneg (K.cls [])]
+  have vt' : ∀ x, T.U.trans x T.Ω = T.Ω := fun x => by change U.trans x Ω = Ω; rw [qu.vacuum, vt]
   have F : Fields T := { law with
     vacuum_norm := norm
-    vacuum_trans := fun x => by change U.trans x Ω = Ω; rw [qu.vacuum, vt]
-    cyclic := cyc }
+    vacuum_trans := vt'
+    cyclic := LocalCore.cyclic (T := T) ⟨vt', law.field_trans⟩ cyc }
   have L : Locality T := by
     constructor
     · intro V V' e f g sp
@@ -992,15 +999,14 @@ theorem exists_chosen (P : Programme) (E : Euclid P) :
   exact ⟨fun s => if h : ∃ M, Built s.S (E.G s) (E.o s) M then h.choose else P.limit s,
     fun s h => by change Built _ _ _ (dite _ _ _); rw [dif_pos h]; exact h.choose_spec⟩
 
-/-- All leaves about the lattice limit that the reconstruction needs. -/
-structure LatticeLeaves (P : Programme) (E : Euclid P) : Prop where
+/-- What the reconstruction needs from the lattice limit: the leaves of `Chessboard.lean` (`LatticeLeaves`) give it. -/
+structure LatticeFacts (P : Programme) (E : Euclid P) : Prop where
   points : PointFunctions P E
   trans : Translations P E
   rot : Rotations P E
   der : Derivatives P E
   refl : ReflectionPositivity P E
-  many : ManyFields P
-  chess : Chessboard P E
+  bound : ∀ s, OperatorBound s.S (E.o s)
 
 /-- All closed leaves. -/
 structure ClosedLeaves : Prop where
@@ -1014,32 +1020,32 @@ structure ClosedLeaves : Prop where
 section nodes
 variable {P : Programme} {E : Euclid P}
 
-theorem built (l : LatticeLeaves P E) (c : ClosedLeaves) (ch : Chosen P E) (s : Selection P.R) :
+theorem built (l : LatticeFacts P E) (c : ClosedLeaves) (ch : Chosen P E) (s : Selection P.R) :
     Built s.S (E.G s) (E.o s) (P.limit s) :=
   ch s (built_of_leaves c.space c.poincare c.fields c.covariant c.tube c.swap
-    ⟨l.points s, l.trans s, l.rot s, l.der s, l.refl s, l.chess l.many s⟩)
+    ⟨l.points s, l.trans s, l.rot s, l.der s, l.refl s, l.bound s⟩)
 
 /-- **Node `Tie`.** -/
-theorem tie_of_leaves (l : LatticeLeaves P E) (c : ClosedLeaves) (ch : Chosen P E) : P.Tie where
+theorem tie_of_leaves (l : LatticeFacts P E) (c : ClosedLeaves) (ch : Chosen P E) : P.Tie where
   euclidean s _ V f hf := (built l c ch s).euclidean _ V f hf
   continues s k V := (built l c ch s).continues k V
   onto s := (built l c ch s).onto
   dim s := (built l c ch s).dim
 
 /-- **Node `FieldOperators`.** -/
-theorem fieldOperators_of_leaves (l : LatticeLeaves P E) (c : ClosedLeaves) (ch : Chosen P E) : P.FieldOperators :=
+theorem fieldOperators_of_leaves (l : LatticeFacts P E) (c : ClosedLeaves) (ch : Chosen P E) : P.FieldOperators :=
   fun s => ⟨(built l c ch s).spaces, (built l c ch s).fields⟩
 
 /-- **Node `GradedLocality`.** -/
-theorem gradedLocality_of_leaves (l : LatticeLeaves P E) (c : ClosedLeaves) (ch : Chosen P E) : P.GradedLocality :=
+theorem gradedLocality_of_leaves (l : LatticeFacts P E) (c : ClosedLeaves) (ch : Chosen P E) : P.GradedLocality :=
   fun s _ => (built l c ch s).locality
 
 /-- **Node `LorentzRestored`.** -/
-theorem lorentzRestored_of_leaves (l : LatticeLeaves P E) (c : ClosedLeaves) (ch : Chosen P E) : P.LorentzRestored :=
+theorem lorentzRestored_of_leaves (l : LatticeFacts P E) (c : ClosedLeaves) (ch : Chosen P E) : P.LorentzRestored :=
   fun s _ => ⟨(built l c ch s).rotations, (built l c ch s).relativity⟩
 
 /-- **Node `NullFields`.** -/
-theorem nullFields_of_leaves (l : LatticeLeaves P E) (c : ClosedLeaves) (ch : Chosen P E) (fr : FreeLimit P E) :
+theorem nullFields_of_leaves (l : LatticeFacts P E) (c : ClosedLeaves) (ch : Chosen P E) (fr : FreeLimit P E) :
     P.NullFields := fun s n => by
   rw [(built l c ch s).ker]
   exact null_bound l.points fr s n
@@ -1223,11 +1229,11 @@ theorem injective_of_built {S : Schwinger} {G : Points} {o : Ops} {M : Mixture} 
   exact this m
 
 /-- The leaf `Charges.MixtureInjective` of the other file, without `EnergyZero` and without the sectors. -/
-theorem mixtureInjective_of_leaves (l : LatticeLeaves P E) (c : ClosedLeaves) (ch : Chosen P E) (s : Selection P.R) :
+theorem mixtureInjective_of_leaves (l : LatticeFacts P E) (c : ClosedLeaves) (ch : Chosen P E) (s : Selection P.R) :
     FieldInjective (P.limit s).T := injective_of_built (l.points s) (built l c ch s)
 
 /-- **Node `FieldsInSectors`.** -/
-theorem fieldsInSectors_of_leaves (l : LatticeLeaves P E) (c : ClosedLeaves) (ch : Chosen P E)
+theorem fieldsInSectors_of_leaves (l : LatticeFacts P E) (c : ClosedLeaves) (ch : Chosen P E)
     (fe : FieldEquations P E) (sf : SectorFreeLimit P) : P.FieldsInSectors := fun s hs D hD => by
   have B := built l c ch s
   filter_upwards [sf s hs D hD, hD.operators] with a lim op
@@ -1242,7 +1248,7 @@ theorem fieldsInSectors_of_leaves (l : LatticeLeaves P E) (c : ClosedLeaves) (ch
     rw [hV, map_zero, LinearMap.zero_apply]
   have main (V) (hV : V ∈ K) : (P.limit s).read V = 0 := by
     obtain ⟨n, hn⟩ := label_exists_dim V
-    obtain ⟨r, T, m, g, h, Γ, -, -, -, h0, t, ker⟩ := lim n
+    obtain ⟨r, T, m, g, h, Γ, -, -, -, -, h0, t, ker⟩ := lim n
     have k1 : finrank ℂ ↥(K ⊓ Label.dim n) ≤ finrank ℂ ↥(freeNull ⊓ Label.dim n) := by
       refine rank_dim (J := Label.dim n) K _ T (fun q W => ∑ b,
         (innerₛₗ ℂ ((D.F a).field ((P.limit s).read (T q W)) (h q b) (D.F a).Ω : (D.F a).H)) ∘ₗ
@@ -1277,12 +1283,12 @@ end nodes
 
 /-- The six nodes for the given lattices and fields, with `P.limit` replaced by the reconstructed theories. The leaves about `S` do not
 mention `P.limit`. The leaf about the sectors does, so it is asked of the new programme. -/
-theorem fields_of_leaves {P : Programme} {E : Euclid P} (l : LatticeLeaves P E) (c : ClosedLeaves) (fr : FreeLimit P E)
+theorem fields_of_leaves {P : Programme} {E : Euclid P} (l : LatticeFacts P E) (c : ClosedLeaves) (fr : FreeLimit P E)
     (fe : FieldEquations P E) (sf : ∀ m, Chosen ⟨P.tr, P.R, m⟩ ⟨E.o, E.G⟩ → SectorFreeLimit ⟨P.tr, P.R, m⟩) :
     ∃ m : Selection P.R → Mixture, let P' : Programme := ⟨P.tr, P.R, m⟩
       P'.Tie ∧ P'.NullFields ∧ P'.FieldOperators ∧ P'.GradedLocality ∧ P'.LorentzRestored ∧ P'.FieldsInSectors := by
   obtain ⟨m, ch⟩ := exists_chosen P E
-  have l' : LatticeLeaves ⟨P.tr, P.R, m⟩ ⟨E.o, E.G⟩ := ⟨l.points, l.trans, l.rot, l.der, l.refl, l.many, l.chess⟩
+  have l' : LatticeFacts ⟨P.tr, P.R, m⟩ ⟨E.o, E.G⟩ := ⟨l.points, l.trans, l.rot, l.der, l.refl, l.bound⟩
   exact ⟨m, tie_of_leaves l' c ch, nullFields_of_leaves l' c ch fr, fieldOperators_of_leaves l' c ch,
     gradedLocality_of_leaves l' c ch, lorentzRestored_of_leaves l' c ch, fieldsInSectors_of_leaves l' c ch fe (sf m ch)⟩
 

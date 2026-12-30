@@ -66,7 +66,9 @@ theorem Choice.sub {tr : Trajectory} (h : Choice tr) {p c : ℕ → ℕ} (hp : S
 
 /-- What the notes attach to a family of couplings and one fixed sequence `c` of cutoffs. Each entry is a function of the coupling
 `δ` on one interval, for each period. `e` is the energy density, `u = -𝒱⁻¹ log (Z_P / Z_A)`, `ϰ = (π²/3) ∂β/∂δ`, `w` is the logarithm of
-the factor that is taken out of `Z_A`, and `H` is the deficit: `e^{-w} Z_A → e^{-𝒱 H}`. -/
+the factor that is taken out of `Z_A`, and `H` is the deficit: `e^{-w} Z_A → e^{-𝒱 H}`.
+`w`, `H` and `ϰ` are not defined here, so only the four leaves together mean something. For example `w = log ‖Z_A‖`, `H = 0` satisfies the clauses
+`vacuum`, `meas` and `rare` for every family; then `growth` and `EnergySign` ask more than the notes give (`Checks/Trivial.lean`, `vacuum_trivial`). -/
 structure Boxes (fam : CouplingFamily) where
   c : ℕ → ℕ
   mono : StrictMono c
@@ -298,6 +300,8 @@ variable (P : Programme)
 zero; the error leaves room for the residual mass and for labels that agree with the currents only in the limit of large periods.
 The statement is about the lattices, the fields `P.R` and the lattice names `n.J`, `n.Jb` of the currents. It does not mention the limit theory, so it
 can be proved before the reconstruction.
+With `Choice P.tr`, as in `final_of_leaves`, the energy tends to 0 and `κ` is bounded, so the leaf is equivalent to: **the lattice flux of `J̄` around `J`
+tends to 0** (`Checks/Trivial.lean`, `boxFlux_iff`). The number `κ_i` is the route of the notes, not extra content.
 The energy is that of mass 0 at the couplings of `P.tr`; the words have the mass of `P.tr` (`BoundsSplit.MassComparison` joins them).
 The notes need at each large period that the limits of `Z_P / Z_A` and of the normalized `Z_A` are positive (`r_i > 0`, `D_i > 0`). The first is a premise
 here. The second is not in `Choice`, because the scalar that normalizes `Z_A` has no definition in Lean; `choice_of_leaves` has it (`VacuumLower` with
@@ -390,7 +394,7 @@ variable {P}
 /-- **Node `VacuumEnergyZero`.** `Choice P.tr` is the choice of couplings and periods. The other hypotheses are leaves; `SeparatedWords`
 and the leaves in `Built` are the ones that `Root.lean` has already. `named` ties the currents of the limit theory to the lattice fields in `BoxFlux`. -/
 theorem vacuumEnergyZero_of_leaves {E : Euclid P} {n : Names} (choice : Choice P.tr) (named : Named P n) (box : BoxFlux P n) (odd : OddCurrents P)
-    (real : FluxAtRealTime) (words : SeparatedWords P E) (fields : LatticeLeaves P E) (closed : ClosedLeaves)
+    (real : FluxAtRealTime) (words : SeparatedWords P E) (fields : LatticeFacts P E) (closed : ClosedLeaves)
     (chosen : Chosen P E) : P.VacuumEnergyZero := by
   intro s α' μ α g f ρ τ r hg hr hf
   obtain ⟨κ, C, hκ, flux⟩ := box
@@ -401,7 +405,7 @@ theorem vacuumEnergyZero_of_leaves {E : Euclid P} {n : Names} (choice : Choice P
   have cg := compact_of_diamond hg
   obtain ⟨h, hh⟩ := exists_plateau cg
   have ax : Axioms s.S (E.G s) (E.o s) :=
-    ⟨fields.points s, fields.trans s, fields.rot s, fields.der s, fields.refl s, fields.chess fields.many s⟩
+    ⟨fields.points s, fields.trans s, fields.rot s, fields.der s, fields.refl s, fields.bound s⟩
   rw [real _ _ _ _ ax (built fields closed chosen s) (odd s) V Vb reads α' μ α g f h ρ τ r hg hr hf hh]
   -- the flux goes to zero, by the choice of the trajectory
   obtain ⟨e, he, he0⟩ := choice.energy

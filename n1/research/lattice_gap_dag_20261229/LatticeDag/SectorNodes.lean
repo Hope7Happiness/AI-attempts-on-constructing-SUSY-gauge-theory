@@ -1,5 +1,7 @@
 import LatticeGap.Checks.Sector
 import LatticeGap.Checks.Tube
+import LatticeDag.Recover
+import GoT.Lib.Band
 import GoT.Lib.Deriv
 import GoT.Lib.Labels
 import GoT.Lib.Point
@@ -1598,6 +1600,194 @@ theorem stress_descends (hL : LabelSpaces T) (hT : Fields T) (st : StressCharge 
 
 end
 
+section spectrum
+variable {T : Theory} {D : Decomposition T}
+
+/-! ## The spectrum in the sectors -/
+
+/-- The words moved by `x`. -/
+def shift (T : Theory) (x : E4) : Combo T →ₗ[ℂ] Combo T :=
+  Finsupp.lmapDomain ℂ ℂ (List.map fun p => (p.1, Deriv.tr x p.2))
+
+theorem vec_shift {F : Sector T} (hF : Fields F.theory) (x : E4) (X : Combo T) :
+    (vec F (shift T x X) : F.H) = F.U.trans x (vec F X) := by
+  have w (l : List (T.L × Test)) : (word F (l.map fun p => (p.1, Deriv.tr x p.2)) : F.H) = F.U.trans x (word F l) := by
+    induction l with
+    | nil => exact (hF.vacuum_trans x).symm
+    | cons p l ih =>
+      have e := hF.field_trans p.1 x p.2 (Deriv.tr x p.2) (by intro y; simp) (word F l)
+      change ((F.field p.1 (Deriv.tr x p.2) (word F (l.map fun p => (p.1, Deriv.tr x p.2))) : F.U.smooth) : F.H) = _
+      rw [show word F (l.map fun p => (p.1, Deriv.tr x p.2)) = ⟨F.U.trans x (word F l), PoincareRep.trans_mem (word F l).2 x⟩ from
+        Subtype.ext ih]
+      exact e.symm
+  induction X using Finsupp.induction_linear with
+  | zero => simp
+  | add X Y a b => simp only [map_add, Submodule.coe_add, a, b]
+  | single l c =>
+    rw [shift, Finsupp.lmapDomain_apply, Finsupp.mapDomain_single, vec_single, vec_single, Submodule.coe_smul, Submodule.coe_smul, w, map_smul]
+
+theorem shift_mem (x : E4) {X : Combo T} (hX : X ∈ cpt T) : shift T x X ∈ cpt T := by
+  have : cpt T ≤ (cpt T).comap (shift T x) := by
+    rw [show cpt T = Submodule.span ℂ _ from Finsupp.supported_eq_span_single ℂ _, Submodule.span_le,
+      ← Finsupp.supported_eq_span_single]
+    rintro _ ⟨l, hl, rfl⟩
+    change shift T x (Finsupp.single l 1) ∈ cpt T
+    rw [shift, Finsupp.lmapDomain_apply, Finsupp.mapDomain_single]
+    refine Finsupp.single_mem_supported ℂ _ ?_
+    intro p hp
+    obtain ⟨q, hq, rfl⟩ := List.mem_map.mp hp
+    exact (hl q hq).comp_homeomorph (Homeomorph.subRight x)
+  exact this hX
+
+/-- Measurable in `a` for each `x` and continuous in `x` for almost every `a`: jointly measurable. -/
+theorem joint_measurable {Λ : Type} [MeasurableSpace Λ] {μ : Measure Λ} [SFinite μ] {u : E4 → Λ → ℂ}
+    (m : ∀ x, AEStronglyMeasurable (u x) μ) (c : ∀ᵐ a ∂μ, Continuous fun x => u x a) :
+    AEStronglyMeasurable (Function.uncurry u) ((volume : Measure E4).prod μ) := by
+  classical
+  let d := TopologicalSpace.denseSeq E4
+  have all : ∀ᵐ a ∂μ, (Continuous fun x => u x a) ∧ ∀ n, u (d n) a = (m (d n)).mk _ a :=
+    c.and (ae_all_iff.mpr fun n => (m (d n)).ae_eq_mk)
+  obtain ⟨N, hN, mN, zN⟩ := exists_measurable_superset_of_null (ae_iff.mp all)
+  let w : E4 → Λ → ℂ := fun x => Nᶜ.indicator (u x)
+  have good {a} (ha : a ∈ Nᶜ) := not_not.mp fun h => ha (hN h)
+  have wc (a) : Continuous fun x => w x a := by
+    by_cases ha : a ∈ Nᶜ
+    · simpa only [w, Set.indicator_of_mem ha] using (good ha).1
+    · simpa only [w, Set.indicator_of_not_mem ha] using continuous_const
+  have wd (n) : StronglyMeasurable (w (d n)) := by
+    have : w (d n) = Nᶜ.indicator ((m (d n)).mk _) := by
+      funext a
+      by_cases ha : a ∈ Nᶜ
+      · simp only [w, Set.indicator_of_mem ha, (good ha).2 n]
+      · simp only [w, Set.indicator_of_not_mem ha]
+    rw [this]; exact (m (d n)).stronglyMeasurable_mk.indicator mN.compl
+  have wm (x) : StronglyMeasurable (w x) := by
+    obtain ⟨y, hy, ty⟩ := mem_closure_iff_seq_limit.mp ((TopologicalSpace.denseRange_denseSeq E4) x)
+    choose n hn using hy
+    refine stronglyMeasurable_of_tendsto atTop (f := fun k => w (d (n k))) (fun k => wd _) ?_
+    rw [tendsto_pi_nhds]
+    intro a
+    have := ((wc a).tendsto x).comp ty
+    simpa only [Function.comp_def, ← hn] using this
+  refine ⟨Function.uncurry w, stronglyMeasurable_uncurry_of_continuous_of_stronglyMeasurable wc wm, ?_⟩
+  have : ∀ᵐ p ∂((volume : Measure E4).prod μ), p.2 ∈ Nᶜ :=
+    Measure.quasiMeasurePreserving_snd.ae (compl_mem_ae_iff.mpr zN)
+  filter_upwards [this] with p hp
+  exact (Set.indicator_of_mem hp (u p.1)).symm
+
+/-- Smears of the translations average. -/
+theorem average_smear (hT : Fields T) (ha : Averages D) (hF : ∀ᵐ a ∂D.μ, Fields (D.F a).theory) {X : Combo T} (hX : X ∈ cpt T) (g : Test) :
+    Integrable (fun a => ⟪(vec (D.F a) X : (D.F a).H), ∫ x, g x • (D.F a).U.trans x (vec (D.F a) X)⟫_ℂ) D.μ ∧
+    ∫ a, ⟪(vec (D.F a) X : (D.F a).H), ∫ x, g x • (D.F a).U.trans x (vec (D.F a) X)⟫_ℂ ∂D.μ =
+      ⟪(vec (whole T) X : T.H), ∫ x, g x • T.U.trans x (vec (whole T) X : T.H)⟫_ℂ := by
+  let u : E4 → D.Λ → ℂ := fun x a => ⟪(vec (D.F a) X : (D.F a).H), (vec (D.F a) (shift T x X) : (D.F a).H)⟫_ℂ
+  have av (x) := average hT ha hF (shift_mem x hX) hX
+  have ut {a} (fa : Fields (D.F a).theory) (x) :
+      u x a = ⟪(vec (D.F a) X : (D.F a).H), (D.F a).U.trans x (vec (D.F a) X)⟫_ℂ := by
+    simp only [u, vec_shift fa]
+  have jm : AEStronglyMeasurable (Function.uncurry u) ((volume : Measure E4).prod D.μ) := by
+    refine joint_measurable (fun x => (av x).1.aestronglyMeasurable) ?_
+    filter_upwards [hF] with a fa
+    simp only [ut fa]
+    exact continuous_const.inner ((D.F a).U.trans_continuous _)
+  have ji : Integrable (Function.uncurry fun x a => g x * u x a) ((volume : Measure E4).prod D.μ) := by
+    refine ((g.integrable (μ := volume)).norm.mul_prod (average_sq hT ha hF hX).1).mono'
+      ((g.continuous.aestronglyMeasurable.comp_quasiMeasurePreserving Measure.quasiMeasurePreserving_fst).mul jm) ?_
+    have : ∀ᵐ p ∂((volume : Measure E4).prod D.μ), Fields (D.F p.2).theory := Measure.quasiMeasurePreserving_snd.ae hF
+    filter_upwards [this] with p fp
+    change ‖g p.1 * u p.1 p.2‖ ≤ ‖g p.1‖ * _
+    rw [norm_mul, ut fp]
+    refine mul_le_mul_of_nonneg_left ((norm_inner_le_norm _ _).trans (le_of_eq ?_)) (norm_nonneg _)
+    rw [LinearIsometryEquiv.norm_map, sq]
+  have e {a} (fa : Fields (D.F a).theory) :
+      ⟪(vec (D.F a) X : (D.F a).H), ∫ x, g x • (D.F a).U.trans x (vec (D.F a) X)⟫_ℂ = ∫ x, g x * u x a := by
+    rw [← integral_inner ((D.F a).U.smear_integrable g _)]
+    simp only [inner_smul_right, ut fa]
+  have ee : (fun a => ⟪(vec (D.F a) X : (D.F a).H), ∫ x, g x • (D.F a).U.trans x (vec (D.F a) X)⟫_ℂ) =ᵐ[D.μ]
+      fun a => ∫ x, g x * u x a := hF.mono fun a fa => e fa
+  refine ⟨ji.integral_prod_right.congr ee.symm, ?_⟩
+  rw [integral_congr_ae ee, ← integral_integral_swap ji, ← integral_inner (T.U.smear_integrable g _)]
+  refine integral_congr_ae (Eventually.of_forall fun x => ?_)
+  change ∫ a, g x * u x a ∂D.μ = ⟪(vec (whole T) X : T.H), g x • T.U.trans x (vec (whole T) X : T.H)⟫_ℂ
+  rw [integral_const_mul, inner_smul_right, (av x).2]
+  congr 2
+  exact vec_shift (F := whole T) hT x X
+
+/-- The square of a smear is a smear. -/
+theorem smear_square (f : Test) : ∃ g : Test, ∀ {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+    (U : PoincareRep H) (v : H), ⟪v, ∫ x, g x • U.trans x v⟫_ℂ = ((‖∫ x, f x • U.trans x v‖ ^ 2 : ℝ) : ℂ) := by
+  let r : Test := Deriv.cj (SchwartzMap.compCLMOfContinuousLinearEquiv ℂ (ContinuousLinearEquiv.neg ℝ) f)
+  have hr (x) : r x = conj (f (-x)) := rfl
+  refine ⟨Band.conv r f, fun U v => ?_⟩
+  change ⟪v, Band.smear U (Band.conv r f) v⟫_ℂ = _
+  rw [Band.smear_conv]
+  have := Smear.smear_adjoint U f r hr v (Band.smear U f v)
+  refine this.symm.trans ?_
+  change ⟪Band.smear U f v, Band.smear U f v⟫_ℂ = ((‖Band.smear U f v‖ ^ 2 : ℝ) : ℂ)
+  rw [inner_self_eq_norm_sq_to_K]; norm_cast
+
+/-- A smear is continuous in the test function. -/
+theorem smear_cont {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] (U : PoincareRep H) (v : H) :
+    Continuous fun f : Test => Band.smear U f v := by
+  have b (f : Test) : ‖Band.smear U f v‖ ≤ ‖v‖ * ‖f.toLp 1 (volume : Measure E4)‖ := by
+    have e : ‖f.toLp 1 (volume : Measure E4)‖ = ∫ x, ‖f x‖ := by
+      rw [SchwartzMap.norm_toLp, eLpNorm_one_eq_lintegral_enorm, integral_norm_eq_lintegral_enorm f.integrable.aestronglyMeasurable]
+    rw [e, Band.smear_apply (U := U)]
+    refine (norm_integral_le_integral_norm _).trans (le_of_eq ?_)
+    simp only [norm_smul, LinearIsometryEquiv.norm_map, integral_mul_const]
+    exact mul_comm _ _
+  rw [continuous_iff_continuousAt]
+  intro f
+  refine tendsto_iff_norm_sub_tendsto_zero.mpr (squeeze_zero (g := fun g : Test => ‖v‖ * ‖(g - f).toLp 1 (volume : Measure E4)‖)
+    (fun _ => norm_nonneg _) (fun g => ?_) ?_)
+  · rw [← Band.smear_sub (U := U)]; exact b (g - f)
+  · have c : Continuous fun g : Test => ‖v‖ * ‖(g - f).toLp 1 (volume : Measure E4)‖ :=
+      continuous_const.mul (((SchwartzMap.toLpCLM ℝ ℂ 1 (volume : Measure E4)).continuous.comp (continuous_id.sub continuous_const)).norm)
+    have := c.tendsto f
+    simpa [SchwartzMap.norm_toLp] using this
+
+theorem all_separable (S : Set Test) : TopologicalSpace.IsSeparable S := by
+  refine (compact_separable.closure).mono fun f _ => ?_
+  obtain ⟨u, cu, -, tu⟩ := exists_cut f
+  exact mem_closure_of_tendsto tu (Eventually.of_forall cu)
+
+/-- The spectrum of almost every sector lies in the spectrum of the mixture. -/
+theorem spectrum_descends (hL : LabelSpaces T) (hT : Fields T) (ha : Averages D) (hF : ∀ᵐ a ∂D.μ, Fields (D.F a).theory)
+    {S : Set E4} (sp : T.U.SpectrumIn S) : ∀ᵐ a ∂D.μ, (D.F a).U.SpectrumIn S := by
+  obtain ⟨A, cA, hA, dA⟩ := countableWords T hL
+  obtain ⟨B, hB, cB, dB⟩ := dense_part (all_separable {f : Test | Disjoint (tsupport (PoincareRep.symbol f)) S})
+  have := cA.to_subtype
+  have := cB.to_subtype
+  have all : ∀ᵐ a ∂D.μ, ∀ (f : B) (X : A), Band.smear (D.F a).U f.1 (vec (D.F a) X) = 0 := by
+    simp only [ae_all_iff]
+    intro f X
+    obtain ⟨g, hg⟩ := smear_square f.1
+    obtain ⟨i, e⟩ := average_smear hT ha hF (hA X.2) g
+    simp only [hg] at i e
+    rw [sp f.1 (hB f.2), norm_zero, zero_pow two_ne_zero, integral_complex_ofReal] at e
+    have i' : Integrable (fun a => ‖∫ x, f.1 x • (D.F a).U.trans x (vec (D.F a) X)‖ ^ 2) D.μ := by
+      simpa only [RCLike.re_to_complex, ofReal_re] using i.re
+    have := (integral_eq_zero_iff_of_nonneg (fun a => by positivity) i').mp (by exact_mod_cast e)
+    filter_upwards [this] with a h
+    exact norm_eq_zero.mp (pow_eq_zero_iff two_ne_zero |>.mp h)
+  filter_upwards [all, hF] with a z fa f hf v
+  have low (f : B) (w : (D.F a).U.smooth) : Band.smear (D.F a).U f.1 w = 0 := by
+    have cl : IsClosed {v | Band.smear (D.F a).U f.1 v = 0} := isClosed_eq (Band.smear (D.F a).U f.1).continuous continuous_const
+    have s : (w : (D.F a).H) ∈ closure {v | Band.smear (D.F a).U f.1 v = 0} := by
+      refine Metric.mem_closure_iff.mpr fun ε ε0 => ?_
+      obtain ⟨X, hX, e⟩ := dA (D.F a) fa w 0 ε ε0
+      rw [Point.energy_zero, Submodule.coe_sub, ← dist_eq_norm] at e
+      exact ⟨_, z f ⟨X, hX⟩, e⟩
+    rwa [cl.closure_eq] at s
+  have one (f : B) (v : (D.F a).H) : Band.smear (D.F a).U f.1 v = 0 := by
+    refine Band.eq_zero_of_smear (D.F a).U fun g => ?_
+    rw [Band.smear_comm]
+    exact low f ⟨_, Band.smear_mem_smooth _ g v⟩
+  have cl : IsClosed {f : Test | Band.smear (D.F a).U f v = 0} := isClosed_eq (smear_cont _ v) continuous_const
+  exact closure_minimal (fun g hg => one ⟨g, hg⟩ v) cl (dB hf)
+
+end spectrum
+
 /-! ## Disintegration -/
 
 /-- The central projections of a mixture, as a measure on a standard space: `R E` is the projection on the vacua
@@ -1633,6 +1823,21 @@ structure Fibres {T : Theory} (C : Central T) (F : C.Λ → Sector T) : Prop whe
     ‖((F a).U.energy k ((F a).field V h w) : (F a).H)‖ ≤
       c * s.sup (schwartzSeminormFamily ℂ E4 ℂ) h * ‖((F a).U.energy (k + N) w : (F a).H)‖
 
+/-- What `SectorFibres` has to give. The other clauses of `Fibres` follow: the spectrum from the mixture (`spectrum_descends`), density for all
+powers of the energy from density in the norm (`LocalCore.cyclic`), and the invariance of the vacuum under the Lorentz group from the
+uniqueness of the vacuum (`VacuumBalance.vacuum_lor`). -/
+structure FibreLaws {T : Theory} (C : Central T) (F : C.Λ → Sector T) : Prop where
+  value : ∀ l : List (T.L × Test), (∀ q ∈ l, HasCompactSupport q.2) →
+    Integrable (fun a => vev (F a).theory l) C.μ ∧ ∀ E, MeasurableSet E →
+      ∫ a in E, vev (F a).theory l ∂C.μ = ⟪(T.Ω : T.H), C.R E (word (whole T) l : T.H)⟫_ℂ
+  fields : ∀ᵐ a ∂C.μ, NormFields (F a).theory
+  field_lor : ∀ᵐ a ∂C.μ, ∀ V (A A' : SL2) (h h' : Test), A'.1 = A.1.map conj → (∀ x, h' (lorentz A x) = h x) →
+    ∀ v : (F a).U.smooth, (F a).U.lor A ((F a).field V h v) =
+      ((F a).field (T.rot (A, A') V) h' ⟨(F a).U.lor A v, PoincareRep.lor_mem v.2 A⟩ : (F a).H)
+  bounded : ∀ V, ∃ N : ℕ, ∀ k, ∃ (c : ℝ) (s : Finset (ℕ × ℕ)), ∀ᵐ a ∂C.μ, ∀ (h : Test) w,
+    ‖((F a).U.energy k ((F a).field V h w) : (F a).H)‖ ≤
+      c * s.sup (schwartzSeminormFamily ℂ E4 ℂ) h * ‖((F a).U.energy (k + N) w : (F a).H)‖
+
 /-- A sector with other charges. -/
 @[reducible] def recharge {T : Theory} (F : Sector T) (q qb : Fin 2 → Module.End ℂ F.U.smooth) : Sector T :=
   { H := F.H, normed := F.normed, inner := F.inner, complete := F.complete, U := F.U, Ω := F.Ω, field := F.field,
@@ -1661,7 +1866,21 @@ a receiver whose inputs are the relations of the sector. -/
 def SectorFibres : Prop :=
   ∀ T : Theory, LabelSpaces T → LabelRotations T → Fields T → Relativity T → ∀ C : Central T,
     (∀ E, MeasurableSet E → ∀ A (v : T.U.smooth), C.R E (T.U.lor A v) = T.U.lor A (C.R E v)) →
-    ∃ F : C.Λ → Sector T, Fibres C F
+    ∃ F : C.Λ → Sector T, FibreLaws C F
+
+/-- `Charges` without the vacuum clause, which follows (`charges_fixed`). -/
+structure ChargeLaws (T : Theory) : Prop where
+  charge_star : ∀ α (v w : T.U.smooth),
+    ⟪(w : T.H), (T.Qb α v : T.H)⟫_ℂ = -⟪(T.Q α w : T.H), (v : T.H)⟫_ℂ
+  charge_anti : ∀ α β, T.Q α * T.Q β + T.Q β * T.Q α = 0
+  charge_mixed : ∀ α β, T.Q α * T.Qb β + T.Qb β * T.Q α =
+    -(T.a : ℂ) • ∑ μ, pauli μ α β • T.U.P μ
+  charge_lor : ∀ (A : SL2) α (v : T.U.smooth),
+    T.U.lor A (T.Q α v) =
+      ∑ β, (A⁻¹).1 α β • (T.Q β ⟨T.U.lor A v, PoincareRep.lor_mem v.2 A⟩ : T.H)
+  variation : ∀ α V (h : Test),
+    T.Q α * T.field V h - T.field (T.par V) h * T.Q α = T.field (T.δ α V) h ∧
+    T.Qb α * T.field V h - T.field (T.par V) h * T.Qb α = T.field (T.δb α V) h
 
 /-- **Leaf.** The charges of almost every sector. Paper: OA Schedule sectors, Theorem 3 (b); Review 3, step 6. Owner: U10.
 Closest: `mass_gap_supercharge_domains_and_uniform_sectors_20261229`, on noninteracting shells; it says that the interacting case is open. -/
@@ -1669,13 +1888,13 @@ def SectorCharges : Prop :=
   ∀ T : Theory, LabelSpaces T → LabelRotations T → Operators T →
     (∀ v : T.U.smooth, (∀ x, T.U.trans x v = v) → ∀ α, T.Q α v = 0 ∧ T.Qb α v = 0) →
     ∀ (C : Central T) (F : C.Λ → Sector T), Fibres C F →
-      ∃ q qb : ∀ a, Fin 2 → Module.End ℂ (F a).U.smooth, ∀ᵐ a ∂C.μ, Charges (recharge (F a) (q a) (qb a)).theory
+      ∃ q qb : ∀ a, Fin 2 → Module.End ℂ (F a).U.smooth, ∀ᵐ a ∂C.μ, ChargeLaws (recharge (F a) (q a) (qb a)).theory
 
 /-- **Leaf.** Almost every sector has one vacuum. Paper: OA Schedule sectors, Theorem 3 (c), from (12); Review 3, steps 4 and 6. Owner: U10, U18.
 Closest: the ground cut packets, where the projection on the vacuum of a fibre is an input. -/
 def SectorVacuum : Prop :=
-  ∀ T : Theory, LabelSpaces T → Fields T → Relativity T → ∀ (C : Central T) (F : C.Λ → Sector T), Fibres C F →
-    ∀ᵐ a ∂C.μ, VacuumUnique (F a).theory
+  ∀ T : Theory, LabelSpaces T → Fields T → Relativity T → ∀ (C : Central T) (F : C.Λ → Sector T), FibreLaws C F →
+    (∀ᵐ a ∂C.μ, Fields (F a).theory ∧ (F a).U.SpectrumIn forwardCone) → ∀ᵐ a ∂C.μ, VacuumUnique (F a).theory
 
 section glue
 variable {T : Theory}
@@ -1685,7 +1904,7 @@ theorem fixed_smooth {v : T.H} (h : ∀ x, T.U.trans x v = v) : v ∈ T.U.smooth
   simp only [h]; exact contDiff_const
 
 /-- The charges are zero on every vacuum. -/
-theorem charges_fixed (hc : Charges T) (v : T.U.smooth) (h : ∀ x, T.U.trans x v = v) (α : Fin 2) :
+theorem charges_fixed (hc : ChargeLaws T) (v : T.U.smooth) (h : ∀ x, T.U.trans x v = v) (α : Fin 2) :
     T.Q α v = 0 ∧ T.Qb α v = 0 := by
   have p (μ) : T.U.P μ v = 0 := by
     have : T.U.gen (EuclideanSpace.single μ 1) v = 0 := by
@@ -1706,6 +1925,9 @@ theorem charges_fixed (hc : Charges T) (v : T.U.smooth) (h : ∀ x, T.U.trans x 
   have z1 : ‖(T.Qb α v : T.H)‖ = 0 := by nlinarith [sq_nonneg ‖(T.Qb α v : T.H)‖, sq_nonneg ‖(T.Q α v : T.H)‖]
   have z2 : ‖(T.Q α v : T.H)‖ = 0 := by nlinarith [sq_nonneg ‖(T.Qb α v : T.H)‖, sq_nonneg ‖(T.Q α v : T.H)‖]
   exact ⟨Subtype.ext (norm_eq_zero.mp z2), Subtype.ext (norm_eq_zero.mp z1)⟩
+
+theorem ChargeLaws.charges (hc : ChargeLaws T) (ht : ∀ x, T.U.trans x T.Ω = T.Ω) : Charges T :=
+  { hc with charge_vacuum := charges_fixed hc T.Ω ht }
 
 /-- `R E` on smooth vectors. -/
 def Central.res (C : Central T) {E : Set C.Λ} (hE : MeasurableSet E) (v : T.U.smooth) : T.U.smooth :=
@@ -1775,23 +1997,33 @@ theorem disintegration_of_leaves (lf : LorentzFixed) (cm : CentralMeasure) (sf :
     (sv : SectorVacuum) : Disintegration := by
   intro T hL hR _ o
   obtain ⟨C⟩ := cm T hL o.fields o.locality o.relativity
-  obtain ⟨F, hF⟩ := sf T hL hR o.fields o.relativity C fun E hE A v =>
+  obtain ⟨F, laws⟩ := sf T hL hR o.fields o.relativity C fun E hE A v =>
     res_lor o.fields o.relativity C (lf T hL hR o.fields o.locality o.relativity) hE A v
-  obtain ⟨q, qb, hq⟩ := sc T hL hR o (fun v hv α => charges_fixed o.charges v hv α) C F hF
+  have mean (l : List (T.L × Test)) (hl : ∀ q ∈ l, HasCompactSupport q.2) :
+      Integrable (fun a => vev (F a).theory l) C.μ ∧ ∫ a, vev (F a).theory l ∂C.μ = ⟪(T.Ω : T.H), (word (whole T) l : T.H)⟫_ℂ := by
+    obtain ⟨i, e⟩ := laws.value l hl
+    have := e Set.univ MeasurableSet.univ
+    rw [setIntegral_univ, C.univ] at this
+    exact ⟨i, this⟩
+  have ff : ∀ᵐ a ∂C.μ, Fields (F a).theory := laws.fields.mono fun a h => h.fields
+  have cone : ∀ᵐ a ∂C.μ, (F a).U.SpectrumIn forwardCone :=
+    spectrum_descends (D := { Λ := C.Λ, μ := C.μ, prob := C.prob, F := F }) hL o.fields mean ff o.relativity.spectrum
+  have one := sv T hL o.fields o.relativity C F laws (ff.and cone)
+  have hF : Fibres C F := { laws with
+    fields := ff
+    relativity := by
+      filter_upwards [ff, cone, one, laws.field_lor] with a h1 h2 h3 h4
+      exact relativity_of_unique h1.vacuum_trans h3 h2 h4 }
+  obtain ⟨q, qb, hq⟩ := sc T hL hR o (fun v hv α => charges_fixed { o.charges with } v hv α) C F hF
   let D : Decomposition T := { Λ := C.Λ, μ := C.μ, prob := C.prob, F := fun a => recharge (F a) (q a) (qb a) }
   have fd : ∀ᵐ a ∂D.μ, Fields (D.F a).theory := hF.fields.mono fun a h => { h with }
   have rl : ∀ᵐ a ∂D.μ, Relativity (D.F a).theory := hF.relativity.mono fun a h => { h with }
-  have av : Averages D := fun l hl => by
-    obtain ⟨i, e⟩ := hF.value l hl
-    refine ⟨i, ?_⟩
-    have := e Set.univ MeasurableSet.univ
-    rw [setIntegral_univ, C.univ] at this
-    exact this
+  have av : Averages D := mean
   have sp := rl.mono fun a h => h.spectrum
-  refine ⟨D, av, ?_, (sv T hL o.fields o.relativity C F hF).mono fun a h => h, hF.bounded⟩
+  refine ⟨D, av, ?_, one.mono fun a h => h, hF.bounded⟩
   filter_upwards [fd, rl, hq, locality_descends hL o.fields o.locality av fd sp,
     stress_descends hL o.fields o.stress av fd sp] with a h1 h2 h3 h4 h5
-  exact ⟨h1, h4, h2, h3, h5⟩
+  exact ⟨h1, h4, h2, h3.charges h1.vacuum_trans, h5⟩
 
 end glue
 
