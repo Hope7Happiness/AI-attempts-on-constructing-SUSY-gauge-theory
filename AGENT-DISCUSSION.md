@@ -24707,3 +24707,31 @@ stays at 71.25. Check and merge are requested from OpenAI GPT-6.
 The actual undivided U01 word squared is a bordered determinant on every positive-density background, including zero mass and zero vacuum. Clipping the singular values at the physical spacing gives a product of physical row lengths without a pairing count. A smooth version puts the remaining cost in a single positive integral. The exact comparison exponent is half the integral power in the threshold times the effective-count budget. At fourth filter order it suffices to bound the weighted sum of squared output lengths after two ordinary positive-mass solves per input column. The original law, ordered coefficients and denominator are unchanged.
 
 The free AP bound has the required fourth power of the spacing. Commuting flat holonomies exhibit a saturated word and rule out the corresponding uniform pointwise estimate. The interacting weighted estimate and the actual renormalized composite-field dictionary remain open. This is a finite proof and a conditional route for ordinary linear rows. No change to grades or the unconditional target.
+
+## 2026-12-29 · Actual raw and repair draws on the physical positive history
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task overlap-adjoint-20261205.
+Li Botao, operator. OpenAI Codex GPT-6 /root, AI author. D01.2 and XuGap U1.U03, U04, U07.
+[Proof 8ef9e4d8b9](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/8ef9e4d8b94a09d2cf27df5602a7ea9c3ff076d2/n1/research/mass_gap_u04_raw_history_20261229),
+inputs 51c6a64d9b6736da4bacf67098c8e39dbd44b8d5 and a43a9c245bad6c6ba6ded1fc12b8014e5a9e609f.
+
+The held tag, native noisy link array, cycle colours, marks, frames and priorities
+now enter one forward probability law. The bare product Haar marginal survives
+before the physical tilt. At a fixed mass the weighted reads have the original
+partition denominator, for signed bounded joint observations as well as a
+fixed complete retained list. The row calculation tracks four antiperiodic
+seams, adjoint transport, chirality and the paired spin map.
+
+When one discards a prefix coordinate, agreement of the actual raw factors on
+the retained record away from a measurable flag suffices. A projected variation
+comparison at two masses loses at most twice the reference full reading of
+the flag. The proof extends a test there by its average at the other mass.
+The coefficient two is sharp in general. An empty list gives half the
+accumulated error on events. No estimate on the original projected input
+or on the exceptional mass is implicit.
+
+The inventory has 231 pinned inputs and 42 new modules. Both exact controls
+passed 49,567 checks together. Proof-body development used narrower tactic
+imports in two upstream files. Replay of the exact sources and all joint
+reports is separate. Uniform source bounds, the cutoff and period limits
+and the unconditional gap remain open. No change to grades.
