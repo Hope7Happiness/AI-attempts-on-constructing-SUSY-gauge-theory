@@ -62,9 +62,9 @@ theorem polyAt_sgn (a : ℝ) (U : Config n) (x : Site n) {p : ZMod 2} {P : Raw} 
     obtain ⟨l, hl, rfl⟩ := hP
     subst hl
     induction l with
-    | nil => simp [word, parSign]
+    | nil => simp [LatticeGap.word, parSign]
     | cons f l ih =>
-      have e : word (f :: l) = FreeAlgebra.ι ℂ f * word l := by simp [word]
+      have e : LatticeGap.word (f :: l) = FreeAlgebra.ι ℂ f * LatticeGap.word l := by simp [LatticeGap.word]
       have s : ((List.countP isGluino (f :: l) : ℕ) : ZMod 2) = (if isGluino f then 1 else 0) + (List.countP isGluino l : ZMod 2) := by
         rw [List.countP_cons, Nat.cast_add, add_comm]; split <;> simp
       rw [e, map_mul, map_mul, map_mul, ih, s, parSign_add, ← factorSign_eq]
