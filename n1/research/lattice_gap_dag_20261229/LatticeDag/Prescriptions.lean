@@ -146,21 +146,27 @@ theorem covariant_of_ren {tr tr' : Trajectory} {R : Renormalization tr} {R' : Re
   have k : ∀ V, fam R' V = fam R V := fun V => by funext i N; change R'.ren i N V = R.ren i N V; rw [e]
   exact ⟨fun μ V => by rw [k, k, h.refl], fun V => by rw [k, k, h.par]⟩
 
-/-- **Choice, not a theorem.** `P.R` and the two renormalizations at mass 0 commute with the reflections and with parity. The map of `exists_one` does
-(`One.covariant`). If `P.tr` has mass 0, one may take the coefficients of `P.R` for `D.R` and `X.R0` (`covariant_of_ren`). For positive mass `P.R` has
+/-- **Choice, not a theorem.** `P.R` and the renormalization `D.R` at mass 0 commute with the reflections and with parity. The map of `exists_one` does
+(`One.covariant`). `X.R0` has the coefficients of `D.R`: both are the fields at mass 0 (MG Periodic functional §1). Without `atZero` nothing ties `X.R0` to
+the other data at positive mass, and the leaves of `Xi.lean` about it are false for a wrong one, for example for `X.R0 = 0`.
+If `P.tr` has mass 0, one may take the coefficients of `P.R` for `D.R` (`covariant_of_ren`). For positive mass `P.R` has
 further subtractions of lower dimension, so there `exists_one` is used twice, on `P.tr` and on `massless P.tr`. `plus` ties the scalar `X.Z` to `P.R`; it gives
 `PlusRenormalized`. `shift`: the scalar `D.z` is free data, and the leaves about `D` are false for a wrong one, so what they need of it is stated here
 (`Scalar.lean`); the notes have it for their averaged scalar. That the notes' fields can be chosen so is `Prescriptions.plus`, which is not proved. -/
 structure Renorm {P : Programme} (X : Xi.Auxiliary P) (D : BoundsSplit.Notes P.tr) : Prop where
   fields : Covariant P.R
   notes : Covariant D.R
-  periodic : Covariant X.R0
+  atZero : X.R0.ren = D.R.ren
   generators : D.G = homogeneous
   reflection : ∀ μ V, D.θ μ V = lrefl (μ - 1) V
   scalar : ∀ V, lpar V = -V → ∀ i N f, D.z i N V f = 0
   linear : ∀ i N V, IsLinearMap ℂ (D.z i N V)
   shift : BoundsSplit.ScalarConditions D
   plus : CarriesPlus X
+
+/-- `X.R0` is covariant, because its coefficients are those of `D.R`. -/
+theorem Renorm.periodic {P : Programme} {X : Xi.Auxiliary P} {D : BoundsSplit.Notes P.tr} (h : Renorm X D) : Covariant X.R0 :=
+  covariant_of_ren h.atZero h.notes
 
 theorem Renorm.conventions {P : Programme} {X : Xi.Auxiliary P} {D : BoundsSplit.Notes P.tr} (h : Renorm X D) : BoundsSplit.Conventions D :=
   conventions_of_covariant h.notes h.generators h.reflection h.scalar h.linear
