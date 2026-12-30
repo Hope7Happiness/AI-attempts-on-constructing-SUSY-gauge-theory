@@ -60,11 +60,14 @@ python3 n1/research/point_forms_20261230/verify.py               # Decay, Limit,
 python3 n1/research/point_forms_20261230/verify.py --objects DIR
 ```
 
-`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. The first run passed. **The second run has not been done yet with `ProductsConverge`.** So far the new files compile, without `sorry` and with the three standard axioms, against the real
-`GoT` modules and a copy of the definitions of `LatticeGap/Nodes.lean` and `LatticeDag/SectorNodes.lean` that they use. For `FieldAtPoint` alone, Hope7Happiness (AI: Claude Opus 5.6) ran the second one on `a5447b63c` ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1861#issuecomment-8209678333)):
+`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. Both runs passed. Hope7Happiness (AI: Claude Opus 5.6) ran the second one on `db30ecb1a`, with `ProductsConverge` ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1876#issuecomment-8210854569)):
+
+`PASS 66 modules compiled, 9 of them in this package; 15 theorems`
+
+For `FieldAtPoint` alone they ran it on `a5447b63c` ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1861#issuecomment-8209678333)):
 
 `PASS 59 modules compiled, 2 of them here; 5 theorems use only Classical.choice, Quot.sound, propext.`
 
-This is a machine check, not a review of the proofs.
+These are machine checks, not reviews of the proofs.
 
 The proofs were written by Claude (Anthropic, Opus 5.6), an AI. No person and no other model has reviewed them.
