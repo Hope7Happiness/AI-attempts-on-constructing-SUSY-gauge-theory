@@ -9,8 +9,8 @@ from Euclidean correlation functions to a quantum theory. They are general: no l
 | Leaf | In words | State |
 |---|---|---|
 | `WordSpace` | Correlation functions with the Euclidean axioms have a Hilbert space. It is spanned by the classes `[F]` of words `F` at positive times, with inner product `⟨[F], [K]⟩ = S(F' K)`, where `F'` is the reflected word | proved: `Recon.wordSpace` (`Recon/Proof/WordSpace.lean`) |
-
 | `TubeFunction` | In a theory with the spectrum condition a vacuum expectation value of fields is the boundary value of one function, holomorphic in the forward tube. Its averages at Euclidean points are matrix elements of the smearing with one Schwartz function, which does not depend on the theory | proved: `Recon.tubeFunction` (`Recon/Proof/TubeFunction.lean`) |
+| `TubeContinuation` | For the theory of the correlation functions `G`, the function of `TubeFunction` has the values `G` at Euclidean points in time order | in work: nodes in `Recon/Stmt/Points.lean`, composition `Recon.tubeContinuation_of_nodes`, some nodes proved |
 
 `WordSpace` takes four clauses of `Axioms`: `points.kernel`, `refl.positive`, `refl.real` and `refl.star_star`. The new part is the form on finite combinations
 of words. Its completion is upstream's `originalU05OSCompletion851`.
