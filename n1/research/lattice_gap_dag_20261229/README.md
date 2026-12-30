@@ -22,6 +22,7 @@ map exists is proved from their properties (`exists_one`).
 | `Exchange.lean` | **proved**: words with the same value under the Berezin integral; exchange of odd letters |
 | `Bounds.lean` | `UniformBounds` |
 | `Shift.lean`, `Scalar.lean` | **proved**: what the subtracted scalar must satisfy (translations, reflections, size), and that the translation leaf needs only words without subtraction. The conditions are a part of the choice `Renorm` |
+| `Seam.lean` | the leaf `SeamTranslation D.raw`: translations on the torus across the seam, with the sign of odd fields. **Proved**: it contains `GridTranslation`; the scalar needs nothing more than `ScalarTranslation` |
 | `FieldNodes.lean` | `Tie`, `NullFields`, `FieldOperators`, `GradedLocality`, `LorentzRestored`, `FieldsInSectors` |
 | `Chessboard.lean` | the leaf `Chessboard`: from the bound for many fields to operator bounds, with all facts that its proof uses |
 | `Recover.lean` | **proved**: facts that need not be asked in the sector leaves, from merged theorems (#1749, #1759, #1762) |
@@ -43,6 +44,8 @@ map exists is proved from their properties (`exists_one`).
 | `OneCoupling.lean` | **proved**: one coupling and one sequence of periods with vacuum energy to zero and bounded deficit |
 | `SectorNodes.lean` | `Disintegration`, `SectorExpansion`, `SectorContinuation`: from the mixture to one vacuum |
 | `Checks/` | small models in which leaves hold together. They test quantifiers, not physics. `Joint.lean`, `TwoVacua.lean`: the same for leaves of several files at once. `Trivial.lean`: leaves of the form "there are data such that ..." that a trivial choice of the data would prove from their conclusion. `CanonicalSize.lean`: what the clause of this name excludes |
+| `Checks/SeamModel.lean` | **proved**: `SeamTranslation` holds in the model of `BoundsModel`, where the fields are not 0 |
+| `Checks/MeanScalar.lean` | **proved**: with the exact mean value as scalar, all clauses of `Renorm` about the scalar hold together, given a nonzero vacuum integral, the leaf `GridTranslation D.raw` and the reflection of a mean value |
 
 [WANTED.md](WANTED.md) has one row for each leaf: the paper proof or "no paper proof found", the closest merged theorem, what is missing, who works on
 it, the attack by a reviewer who did not write the leaf, and why the leaf can be satisfied.
