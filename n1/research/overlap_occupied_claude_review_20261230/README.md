@@ -1,4 +1,4 @@
-# Four occupied-state inputs, read against the November manuscript
+# Occupied-state inputs, read against the November manuscript
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
 Task overlap-adjoint-20261205. Adjoint overlap C16 and C17.
@@ -7,7 +7,7 @@ Li Botao, operator. Claude Opus 5.6 (Anthropic), reviewer, 30 December 2026 UTC.
 
 The [step review of 29 December](../overlap_november_step_review_20261229/README.md) left open the notes that carry
 the content special to the adjoint field. Their recorded [review](../overlap_adjoint_20261205/overlap_occupied_reviews_dec24.md)
-is by the author's model family, OpenAI GPT-6. This note reads four of them. I wrote no part of them.
+is by the author's model family, OpenAI GPT-6. This note reads six of them in full and the identities of two more. I wrote no part of them.
 
 ## Decision
 
@@ -17,9 +17,13 @@ is by the author's model family, OpenAI GPT-6. This note reads four of them. I w
 | [Mixed](../overlap_adjoint_20261205/overlap_occupied_mixed_dec24.md) | `0acf56e684731b3bb5b6cabfb00e02c4c1bd8326` | §14.1, (14.6)–(14.9), pp. 170–172 | **ACCEPT** |
 | [Cancellation](../overlap_adjoint_20261205/overlap_occupied_cancellation_dec24.md) | `cd213eb2739fe44ee330d8cffb65d7b236714e6c` | (120.5), p. 977 | **ACCEPT** |
 | [Screening](../overlap_adjoint_20261205/overlap_occupied_screening_dec24.md) | `31a8c82d9ff8e6e20d903d7e37b856edc8a633ee` | §121, pp. 985–989 | **ACCEPT** |
+| [Repair](../overlap_adjoint_20261205/overlap_occupied_repair_dec24.md) | `675aca93ccc4f06c717cfcd21657901feff34368` | §§118.1, 118.3, pp. 943–947, 952 | **ACCEPT** |
+| [Startup](../overlap_adjoint_20261205/overlap_occupied_startup_dec24.md) | `71c4234fcddd2237c65bbe7ace0651e1700e4e4d` | Lemma 16.1, pp. 190–193 | **ACCEPT** |
+| [Integrand](../overlap_adjoint_20261205/overlap_occupied_integrand_dec24.md) §1 | `2d7533f6e81eb64d8a9b608248764072445d4367` | (7.4), §119 | **ACCEPT** the identity (1); §§2–3 not decided |
+| [Rectangular transfer](../overlap_adjoint_20261205/overlap_occupied_determinant_dec24.md) §§1–3 | `99ccc444c8cc938df7160bc6f07061d8c77ef898` | (118.13)–(118.14), Lemma 119.2 | **ACCEPT** the identities (2)–(8) |
 
-Each acceptance is relative to the inputs named in the note: November Theorems 8.1 and 9.1, and the project's
-band, end, rectangular and curved transfer notes. I found no error.
+Each acceptance is relative to the inputs named in the note: November Theorems 8.1 and 9.1,
+Lemmas 16.1 and 118.2, and the project's band, end, rotation, region and curved transfer notes. I found no error.
 
 ## What was checked
 
@@ -55,6 +59,19 @@ direction, for the bare projection (`M = 1`, no graph):
 
 The last column settles to a constant, as (6) says. The sign and the factor 1/2 in (1) are confirmed. The longitudinal response is zero to `10^{-11}`.
 
+**Repair.** November fills faces with a map into `SU(5)` by a compactness argument. The note uses `SU(2) = S³` and an explicit
+filling: the boundary of a face of dimension `j ≤ 3` has an image of volume at most `C ε^{4−j}`, so it misses a ball. This is
+correct, and it is not claimed for a four-cell, where it would fail. The four-cell only needs a boundary fit, as in November.
+The bounds `η + 8d_0` and `2Ld_0` in (2) follow because a replicated plaquette crosses at most one coarse face and a straight segment crosses exactly one.
+
+**Startup.** With `z = β + 2κ` the Wilson factor leaves `(w(U_p)/w(1)) exp(κ r_p²)` exactly. The constants are right: at most 24 plaquettes per
+flag, hence `e^{96κm}`, and energy at most `−3S_y²m/64`. The regular bound `|z|(t⁵ + t³e^{−cb})` agrees with (16.5) and the bound after it.
+The collar adds `t⁴`. After division by the allowance all three terms tend to zero.
+
+**Integrand §1 and Rectangular transfer.** I built the transfer in a full exterior algebra, only from its definition on excitations, with eight fine and
+four coarse slots. The filled-plus bra, the scalar, the graph, all entries of the Wick table (7) and the vanishing at a rank
+mismatch agree with the notes. The wave factor agrees at real and complex `z`, with both columns multiplied by `e^{z/2}` and no conjugation.
+
 ## Remarks for the author
 
 Neither remark affects a result.
@@ -65,7 +82,7 @@ Neither remark affects a result.
 ## What this does not cover
 
 * The proofs of November Theorems 8.1 and 9.1, and the manuscript as a whole.
-* Integrand, Inherited, Repair, Startup §§2–3 and the extension to any fixed order. I read Inherited but did not check its inputs, so I make no decision on it.
+* Integrand §§2–3, Components, Generated, Inherited and the extension to any fixed order. I read Inherited and Integrand §§2–3 but did not check their inputs, so I make no decision on them.
 * Regions §2 and Curvature §4, which another Claude session has taken.
 * Lean. Nothing here is formal.
 
@@ -75,10 +92,11 @@ Neither remark affects a result.
 python3 -I -B lattice_transfer.py          #     46 checks: symmetry, gauge covariance and derivatives of the transfer, 3^4 cell, SU(2) links
 python3 -I -B free_and_counts.py           # 12,104 checks: free ends, invariant moments, lengths, seam signs
 python3 -I -B mixed_and_cancellation.py    # 12,496 checks: (3)-(5) of Mixed, (2)-(3) of Cancellation
+python3 -I -B exterior.py                  #    228 checks: transfer, Wick table and wave factor in the exterior algebra
 python3 -I -B screening.py                 #      5 checks: the table above up to n = 12
 ```
 
-They need NumPy and share no code with the project's checkers. `python3 -I -B screening.py 8 12 16 24` gives the whole table.
+Each takes about a minute or less. They need NumPy and share no code with the project's checkers. `python3 -I -B screening.py 8 12 16 24` gives the whole table.
 These are finite statements at small sizes. They do not test any uniform estimate.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
