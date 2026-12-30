@@ -36,7 +36,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/continuum_20261123`](continuum_20261123) | 28 | The four-dimensional N=1 SU(2) continuum problem | #4 |
 | [`n1/research/continuum_20261124`](continuum_20261124) | 14 | Positive transfer and gauge-background locality |  |
 | [`n1/research/critical_closure_20261125`](critical_closure_20261125) | 22 | Critical Wilson blocking: stronger reference gaps and exact mass precision | #73 |
-| [`n1/research/dot_d12_supported_sector_20261230`](dot_d12_supported_sector_20261230) | 37 | D12 supported-sector selection in Lean 4.32 |  |
+| [`n1/research/dot_d12_supported_sector_20261230`](dot_d12_supported_sector_20261230) | 49 | D12 supported-sector selection in Lean 4.32 |  |
 | [`n1/research/dot_g2201_finite_moment_20261230`](dot_g2201_finite_moment_20261230) | 7 | Finite-energy conditional moment bound and ordered CAR contact (Lean 4.32) |  |
 | [`n1/research/e10_actual_nonlocal_shared_graph_and_columns_20261228`](e10_actual_nonlocal_shared_graph_and_columns_20261228) | 10 | Actual isolated nonlocal Eq with graph contacts and additional ordinary columns |  |
 | [`n1/research/e10_actual_reference_isolated_tree_eq_20261228`](e10_actual_reference_isolated_tree_eq_20261228) | 6 | E10: actual retained reference and first isolated nonlocal Eq source |  |
@@ -615,6 +615,10 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source46_20261230`](post100_actual_physical_source46_20261230) | 38 | Actual physical source audit 46: finite local Borel transfer and weak noise-only rank pressure |  |
 | [`n1/research/post100_actual_physical_source47_20261230`](post100_actual_physical_source47_20261230) | 29 | Actual physical source audit 47: oriented finite catalogue, retained transport and actual paired-source routes |  |
 | [`n1/research/post100_actual_physical_source48_20261230`](post100_actual_physical_source48_20261230) | 34 | Actual physical source audit 48: full-incident compulsory owner and restricted Ward transport |  |
+| [`n1/research/post100_actual_physical_source49_20261230`](post100_actual_physical_source49_20261230) | 39 | Actual physical source audit 49: integrated incident component, local curvature and mixed Ward receivers |  |
+| [`n1/research/post100_actual_physical_source50_20261230`](post100_actual_physical_source50_20261230) | 19 | Actual physical source audit 50: original generated coefficients and adaptive charged force |  |
+| [`n1/research/post100_actual_physical_source51_20261230`](post100_actual_physical_source51_20261230) | 17 | Actual physical source audit 51: generated forced hierarchy and physical shell diagnostics |  |
+| [`n1/research/post100_actual_physical_source52_20261230`](post100_actual_physical_source52_20261230) | 15 | Actual physical source audit 52: selected-component original weight and fixed-cap force threshold |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
