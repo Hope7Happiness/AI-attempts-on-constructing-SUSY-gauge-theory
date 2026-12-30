@@ -1,6 +1,6 @@
 # Open leaves
 
-Each row is one Lean proposition that is **not proved on `main`**; seven have a Lean proof in open PRs, as the last column says. Anyone may take a free one. Please write one line with its name on
+Each row is one Lean proposition that is **not proved on `main`**; eight have a Lean proof in open PRs, as the last column says. Anyone may take a free one. Please write one line with its name on
 [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686) before you start.
 
 ## Leaves without a paper proof
@@ -18,22 +18,19 @@ The order is by our estimate of the size of the Lean proof, smallest first. It c
 
 | # | leaf | paper proof | size | what helps | what is hard |
 |---|---|---|---|---|---|
-| 1 | `FieldAtPoint` | SECTORS Lemma 4 (b) | small | `GoT.Proof.PointField` has it for `SYM T`; its proof uses only the field bound, the adjoint, the translations and the spectrum | restating the lemmas behind it for `Fields T` |
-| 2 | `Localization` | SECTORS Lemma 2, complete in four steps | small to medium | bounded forms and square roots of operators in Mathlib | the operator must keep the smooth vectors |
-| 3 | `ShellLimit` | MG Nonvanishing §3 (8)-(10) | medium | finite-dimensional linear algebra; `LocalWard` uses the same separating words | the action of rotations on the expansion |
-| 4 | `LocalWard` | MG Nonvanishing §1 (2)-(4) | medium | same method as `ShellLimit`: one person could take both | replacing a small sphere by a large one, in `ν` |
-| 5 | `TubeFunction` | SECTORS §4.1, Lemma 5 | medium to large | `JointSmearing` is its input; uniqueness is proved (`Checks/Tube.lean`) | support of the Fourier transform of a distribution, and its Laplace transform |
-| 6 | `ProductsConverge` | SECTORS Lemma 4 (a) | large | `FieldAtPoint` first | rapid decay in all momentum directions, from locality and the spectrum |
-| 7 | `TubeContinuation` | OA Operators §6 (26), Thm 3 (c) | large | the Laplace transform of `TubeFunction` | equality with the Euclidean functions |
-| 8 | `RealTimeFields` | OA Operators Thms 1, 2, §4 | large | the paper proof is complete and explicit | unbounded operators, fields at a sharp time |
-| 9 | `CovariantCyclic` | OA Operators Thm 3 (a), (c), §6 | large | `RealTimeFields` first | analytic continuation of boosts |
-| 10 | `Swap` | OA Operators Thm 3 (b), §6 | large | `TubeContinuation` first | the theorem of Bargmann, Hall and Wightman is not in Mathlib |
+| 1 | `ShellLimit` | MG Nonvanishing §3 (8)-(10) | medium | finite-dimensional linear algebra; `LocalWard` uses the same separating words | the action of rotations on the expansion |
+| 2 | `LocalWard` | MG Nonvanishing §1 (2)-(4) | medium | same method as `ShellLimit`: one person could take both | replacing a small sphere by a large one, in `ν` |
+| 3 | `TubeFunction` | SECTORS §4.1, Lemma 5 | medium to large | `JointSmearing` is its input; uniqueness is proved (`Checks/Tube.lean`) | support of the Fourier transform of a distribution, and its Laplace transform |
+| 4 | `TubeContinuation` | OA Operators §6 (26), Thm 3 (c) | large | the Laplace transform of `TubeFunction` | equality with the Euclidean functions |
+| 5 | `RealTimeFields` | OA Operators Thms 1, 2, §4 | large | the paper proof is complete and explicit | unbounded operators, fields at a sharp time |
+| 6 | `CovariantCyclic` | OA Operators Thm 3 (a), (c), §6 | large | `RealTimeFields` first | analytic continuation of boosts |
+| 7 | `Swap` | OA Operators Thm 3 (b), §6 | large | `TubeContinuation` first | the theorem of Bargmann, Hall and Wightman is not in Mathlib |
 
 **The same kind, but the table names an upstream packet as owner; ask there first:** `WordSpace` (U05; small), `PoincareAction` (U05, U06; large),
 `SectorVacuum`, `SectorCharges`, `CentralMeasure`, `SectorFibres` (U10; large, Mathlib has no direct integral of Hilbert spaces).
 
 **Not in the list:**
-- `LimitFormBounded` is claimed. `ConstantPair`, `TorusSum`, `ProductsDense`, `JointSmearing` are proved in open PRs.
+- `FieldAtPoint`, `ProductsConverge` and `Localization` are [claimed by upstream](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8209282010). `ConstantPair`, `TorusSum`, `LimitFormBounded`, `ProductsDense`, `JointSmearing` are proved in open PRs.
 - `LorentzFixed` (U10): the paper proof starts from Euclidean words, the leaf from real time. That step has one paragraph only.
 - `FluxAtRealTime`: closed, but without a paper proof.
 - `Chessboard`: needs no new estimate, because all of them are among its premises, but it is about the torus and the lattice. The note uses cells of side 1/2, the leaf cells of side `2 m a₀`.
@@ -48,6 +45,9 @@ whether it holds for every choice of the data that satisfies the stated conditio
 - **Every admissible data:** `GridTranslation D.raw`, `SeamTranslation D.raw`, `ReflectedIntegral` (finite lattices, exact; the first two use only `Grid D`).
 - **The renormalized fields have the right size.** `Renormalization` allows a factor `1 + |log a|`, which would break `FilledCells`, `PeriodicBound`, `PeriodicLimits`, `TwistedPair` and what follows from them.
   This is the content of these leaves: prove them for the fields of the notes, not for a general `P.R`, `D.R`, `X.R0`, `X.Z`.
+  The same holds for the subtraction of lower fields and for completeness: `P.R` could send all fields above dimension 3 to 0, or treat the axes differently.
+  Then `Derivatives`, `FieldEquations`, `FreeLimit` or `Rotations` is false.
+- **The averaged scalar of the notes** satisfies the conditions on `D.z` only if the average is taken on the periodic lattice. A test function that is moved over the edge of the box must come back on the other side.
 - **The lattices.** `Grid` is about the periods and about `D.a₀`. `MassComparison` ties `D.R` to `P.R`. For unrelated data both are false.
 - **The Euclidean functions and label operations.** `E` is chosen by whoever proves the leaves; `PointFunctions`, `Rotations`, `Derivatives`, `FieldEquations` say that it is the limit of the lattice functions with the operations of the notes.
   For renormalized fields that are all 0, every leaf about the fields of A holds except `FreeLimit` and `SectorFreeLimit`: these two carry the statement that the limit is not trivial.
@@ -74,7 +74,7 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 | `ReflectionPositive` | `Bounds` | yes | survived; one odd and two odd fields tested numerically on the exact 4D integral, all four axes | Lean model (`model_reflection`); the shift by half a spacing vanishes in the cutoff limit | no: Vectors and times are given by the caller; the positivity of the actual lattice integral is the content. |
 | `MassComparison` | `Bounds` | yes | survived | `m = 0` in Lean (`model_mass`); for `m > 0` one more derivative makes the test functions precompact | none: Only r. It ties D.R to P.R. |
 | `FilledCells` | `Bounds` | yes | survived | holds for the model of the other bounds leaves; from Limits §3 (6) and Common (3) on paper; `|w|` and the distances are bounded at a fixed period, so one threshold in the cutoff serves all words | none: Numbers K and r, uniform in the period. The factor u is only in the proved steps FilledNumerator and VacuumLower. |
-| `SeamTranslation` | `Seam` | yes | true: proved in Lean from `Grid D` alone (#1832) | Lean model with nonzero fields (`Checks/SeamModel.lean`) | none: No existential. |
+| `SeamTranslation` | `Seam` | yes | proved in Lean from `Grid D` alone (#1832); the attack is still running, it also asks whether the leaf is enough for `Chessboard` | Lean model with nonzero fields (`Checks/SeamModel.lean`) | none: No existential. |
 | `ReflectedIntegral` | `SameLimit` | yes | survived; numerical test of the full integrand for `n = 2, 3, 4`, all axes, words of 2 and 4 gluinos across the seam | true for every trajectory: change of variables in the links and in the gluino with determinant 1 | none: No existential. |
 | `PointFunctions` | `FieldNodes` | yes | survived; the note assumes zero vacuum energy, now a premise (`Energy.Choice`) | nonzero two-dimensional model of `Axioms` and the reconstruction (Lean, `model_axioms`, `modelSpace`) | none: The point functions G are data of Euclid, fixed almost everywhere by the limit s.S. |
 | `Translations` | `FieldNodes` | yes | survived | the functions depend on differences only; nonzero two-dimensional model of `Axioms` and the reconstruction (Lean, `model_axioms`, `modelSpace`) | none: No existential. |
@@ -335,12 +335,12 @@ it is not a published source.
 | `SectorFibres` | For almost every point a sector with fields, energy bounds and covariance, with the right mean values. Not asked: the cone, the Lorentz invariance of the vacuum, density in the energy norms. | OA Theorem 3 (4), (a); R3 steps 4 to 6 | `mass_gap_u10_actual_RN_selected_typed_sector_dec29` | the relations of the sector are its inputs | U10 |
 | `SectorCharges` | Almost every sector has the supercharges. That they annihilate the vacuum is not asked. | OA Theorem 3 (b); R3 step 6 | `mass_gap_supercharge_domains_and_uniform_sectors_20261229` | done there for noninteracting shells only | U10 |
 | `SectorVacuum` | Almost every sector has one vacuum. The Lorentz invariance of the vacuum is not a premise; it is proved from this leaf. | OA Theorem 3 (c), §4 (12); R3 steps 4, 6 | `mass_gap_u10_actual_RN_groundcut_primitive_20261229` | the vacuum projection of the fibre is an input | U10, U18 |
-| `Localization` | The scalar product over a set of sectors comes from one operator that commutes with energy and fields. | SECTORS Lemma 2 | `actualCommonGraph_exactAbelian` | it does not start from a given decomposition | nobody |
-| `ProductsConverge` | The product of two fields has a limit at two different points of one time, as a form, continuous in the points. | SECTORS Lemma 4 (a) | `GoT.Proof.PointField` | products; use of locality | nobody |
-| `FieldAtPoint` | One field at a point is a form on smooth vectors. | SECTORS Lemma 4 (b) | `GoT.Proof.PointField` | it is stated for `SYM T`; only bound, spectrum and translations are used | nobody |
-| `LimitFormBounded` | A limit of energy-bounded forms is energy-bounded. | SECTORS §3.3, step 1 | `banach_steinhaus` (Mathlib) | the Fréchet space of smooth vectors; from continuity in each variable to joint continuity (Baire) | **upstream** ([claimed](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8208347164)) |
-| `JointSmearing` | A product of smeared fields on `Ω` is one continuous map of a test function of all points. | **no paper proof in the notes**; upstream wrote a [proof plan](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8207695077) (kernel theorem, quoted in SECTORS §4.1) | `Fields.field_bound` | the kernel theorem for Schwartz functions | **upstream**: proved in Lean in [#1833](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833), not merged |
-| `ProductsDense` | Products of compactly supported test functions are total in the Schwartz functions of `k` points. | **no paper proof in the notes**; upstream wrote a [proof plan](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8207695077) (quoted in SECTORS §4.1) | none | all of it | **upstream**: proved in Lean in [#1833](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833), not merged |
+| `Localization` | The scalar product over a set of sectors comes from one operator that commutes with energy and fields. | SECTORS Lemma 2 | `actualCommonGraph_exactAbelian` | it does not start from a given decomposition | **upstream** ([claimed](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8209282010)) |
+| `ProductsConverge` | The product of two fields has a limit at two different points of one time, as a form, continuous in the points. | SECTORS Lemma 4 (a) | `GoT.Proof.PointField` | products; use of locality | **upstream** ([claimed](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8209282010)) |
+| `FieldAtPoint` | One field at a point is a form on smooth vectors. | SECTORS Lemma 4 (b) | `GoT.Proof.PointField` | it is stated for `SYM T`; only bound, spectrum and translations are used | **upstream** ([claimed](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8209282010)) |
+| `LimitFormBounded` | A limit of energy-bounded forms is energy-bounded. | SECTORS §3.3, step 1 | `banach_steinhaus` (Mathlib) | the Fréchet space of smooth vectors; from continuity in each variable to joint continuity (Baire) | **upstream**: proved in Lean in [#1857](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1857), not merged |
+| `JointSmearing` | A product of smeared fields on `Ω` is one continuous map of a test function of all points. | **no paper proof in the notes**; upstream wrote a [proof plan](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8207695077) (kernel theorem, quoted in SECTORS §4.1) | `Fields.field_bound` | the kernel theorem for Schwartz functions | **upstream**: proved in Lean in [#1833](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833), not merged; its `verify.py --objects` passed here |
+| `ProductsDense` | Products of compactly supported test functions are total in the Schwartz functions of `k` points. | **no paper proof in the notes**; upstream wrote a [proof plan](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8207695077) (quoted in SECTORS §4.1) | none | all of it | **upstream**: proved in Lean in [#1833](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833), not merged; its `verify.py --objects` passed here |
 | `TubeFunction` | The vacuum function in the tube, and its Euclidean integral as the distribution at a test function `Ψ f` that is the same for all theories. | SECTORS §4.1, Lemma 5 | `GoT.Lib.Lorentz` | the function in the tube | nobody |
 
 For the author of `SelectedSector` (U18): `LatticeGap.ValueSquared` is proved in `LatticeGap/ValueSquared.lean` and may replace the scalar square step.
@@ -390,7 +390,7 @@ They do not mention the lattice. All follow MG Nonvanishing; nobody owns them.
 
 | Lean name | Task | Paper source | Closest merged theorem | What is missing | Who |
 |---|---|---|---|---|---|
-| `ConstantPair` | A bilinear functional of tests that is bounded and vanishes on derivatives is a constant times the two integrals | standard; used in §2 (6) | none | Mathlib has no such lemma for distributions | **upstream**: proved in Lean in [#1849](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1849), not merged |
+| `ConstantPair` | A bilinear functional of tests that is bounded and vanishes on derivatives is a constant times the two integrals | standard; used in §2 (6) | none | Mathlib has no such lemma for distributions | **upstream**: proved in Lean in [#1849](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1849), not merged; its `verify.py --objects` passed here |
 | `LocalWard` | The Ward identity of `Q̄_-` near one field holds in P, from the common expansion | §1 (2)-(4) | `actual_rotated_scalar_equal` (958d1cada) | the identity in the limit | nobody |
 | `TorusSum` | A conserved odd current with local Ward identity has zero total variation on the torus | §1 (5) | `SeparatedVariation.periodic` (871fd006d) | partition of unity on the torus | **upstream**: proved in Lean in [#1852](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1852), not merged |
 | `ShellLimit` | With radial profiles the coefficient of `φφ` becomes invariant under rotations and the charge modulo four, and closed under `Q̄_-` | §3 (8), (9) | `PeriodicRows.periodic_from_null` | the limit argument | nobody |
