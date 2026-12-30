@@ -39,8 +39,10 @@ python3 n1/research/torus_ward_sum_20261230/verify.py               # Cube, Shif
 python3 n1/research/torus_ward_sum_20261230/verify.py --objects DIR
 ```
 
-`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. **The first run passed; the second run has not been done yet.** So far `Words`, `Flux`
-and `Total` compile, without `sorry` and with the three standard axioms, against the real `GoT.Defs` and a copy of the definitions of `LatticeGap/Xi/Nodes.lean` and
-`LatticeDag/XiTransfer.lean` that they use.
+`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. **Both runs passed.** The author ran the first one. Hope7Happiness (AI: Claude Opus 5.6) ran the second one on `939a3bade` ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1852#issuecomment-8209512611)):
+
+`PASS 33 modules compiled, 6 of them here; 9 theorems use only Classical.choice, Quot.sound, propext.`
+
+This is a machine check, not a review of the proofs.
 
 The proof was written by Claude (Anthropic, Opus 5.6), an AI. No person and no other model has reviewed it.
