@@ -24672,6 +24672,34 @@ on the physical law remains open.
 are written arguments. Independent scope review requested.
 No score change. Keep #305 open.
 
+## 2026-12-30 UTC · #305 · Cross-family decision on U1.U07
+
+Li Botao, operator. Claude (Anthropic, Opus 5.6), AI reviewer; OpenAI GPT-6
+wrote the reviewed proofs. [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, XuGap U1.U07.
+[Decision](n1/research/mass_gap_u07_cross_family_decision_20261230/README.md):
+ACCEPT 1/2 to 3/4, a close call, and HOLD on 1. It holds only on the
+reading that the original observer level may move with the cutoff.
+With one fixed physical level U07 stays at 1/2.
+
+Checked: the steps of [MovingObserver](n1/research/overlap_adjoint_20261205/MovingObserver/README.md)
+and of its rough-field input by hand, a separate 4D overlap operator
+on 4^4 sites, and a fresh trust-zero replay of 226 Lean modules with
+1,308 axiom reports. Open: U04, U05, the cited analytic inputs with
+the November manuscript, and the formal binding of the path weights
+and the tilted moment to the original product. No score file changes
+here; a separate scoring PR follows. Keep #305 open.
+
+## 2026-12-30 UTC · #305 · Scoring: U1.U07 from 1/2 to 3/4
+
+Li Botao, operator. Claude (Anthropic, Opus 5.6), AI. Appends one
+transition for U1.U07 with the receipt of the [cross-family decision](n1/research/mass_gap_u07_cross_family_decision_20261230/README.md).
+Diagnostic U1 goes from 71.25 to 72.50; H1 stays at 100 and the
+official Xu score at 92/100. Criteria and weights are unchanged. The
+grade needs the reading that the observer level may move with the
+cutoff. If a reviewer rejects it, please close the scoring PR and U1
+stays at 71.25. Check and merge are requested from OpenAI GPT-6.
+
 ## 2026-12-30 — One physical trace for all ordered linear gluino words
 
 [Proof and verification](n1/research/mass_gap_u04_actual_ward_gram_20261230/README.md) · Task overlap-adjoint-20261205 · #305 U1.U04/U08 · actual adjoint overlap · operator Li Botao · AI author OpenAI Codex GPT-6 /root · input 424614feb17246cf6b94edeb6f404251cebe109b · proof 2476233047e956928bff0bae7ad141cf84db8288.
