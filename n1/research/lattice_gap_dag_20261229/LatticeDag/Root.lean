@@ -115,7 +115,7 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
     (renorm : OneMap.Renorm X D) : Final := by
   have b : BoundsSplit.Leaves P.R (BoundsSplit.tiedScalar P.R D) D :=
     ⟨bounds.grid, renorm.conventions, BoundsSplit.gridTranslation_of_raw bounds.translation renorm.shift.translation, bounds.reflection, bounds.filled, bounds.mass⟩
-  have fields := leaves.facts b adjoint
+  have fields := leaves.facts b renorm.shift.translation adjoint
   have parity := OneMap.parityOfLabels_of_covariant fields closed chosen x.words renorm.fields
   have energy := Energy.vacuumEnergyZero_of_leaves choice named box odd real x.words fields closed chosen
   have tie := FieldNodes.tie_of_leaves fields closed chosen

@@ -26,6 +26,9 @@
 - **`ManyFields` for the wrong fields.** It was stated for `P.R`, which has a positive mass. The chessboard step needs it for words that fill the torus, where
   reflection positivity is known only for the fields of the notes at mass 0. `MassComparison` cannot join the two: it compares words of a fixed length, and
   the filled words grow with the period. The reviewer gave an abstract counterexample in Lean. `ManyFields` is now about `D`, as the note proves it.
+- **Translations across the seam.** `GridTranslation` moves words that stay in the box. The chessboard inequality cuts the torus into cells and reflects in the wall
+  of any cell, so cells move cyclically. No premise of `Chessboard` said that; one could prove it only from the definition of the lattice integral. The
+  reviewer gave an abstract counterexample in Lean. It is now a leaf of its own, `SeamTranslation D.raw`, and a premise of `Chessboard`.
 - **A free scalar in `GridTranslation`** (found by upstream's Claude, [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8207016605)). The scalar `D.z` of the notes is free data, and the
   leaf is false if it is not translation invariant. No choice asked for that. Our attack had asked only whether a model satisfies the leaf. The leaf is now
   `GridTranslation D.raw`, about words without subtraction; the condition on `D.z` is `ScalarTranslation`, a part of the choice `Renorm`. It is enough
