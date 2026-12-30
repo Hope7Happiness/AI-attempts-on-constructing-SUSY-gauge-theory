@@ -159,7 +159,7 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 | `OnePoint` | `Energy/Family` | yes | survived | one coupling for each lattice; nothing uniform in the coupling is claimed | not checked |
 | `TwistBound` | `Energy/Family` | yes | survived | a limit statement at a fixed period; `Z_P = Z_A` satisfies it | not checked |
 | `SmallBoxes` | `Energy/Family` | yes | survived | finitely many boxes, constant may depend on `k` | not checked |
-| `CouplingRate` | `Energy/Family` | yes | survived | the coupling at a cutoff is an explicit holomorphic function on the disk | not checked |
+| `CouplingRate` | `Energy/Family` | yes | survived | in the notes the bare coupling solves a fitting condition in each box; the solution is a uniform limit of a contraction, so it is holomorphic (trajectory note, §2) | not checked |
 | `TwoBoxes` | `Energy/Family` | yes | survived | the two lattices are the same lattice; `K`, `C₁` come from the choice of the family | not checked |
 | `EnergyGrowth` | `Energy/Family` | yes | survived | `e = 0`; numerical model in `Checks/FamilyModel.lean` | not checked |
 | `EnergyNonneg` | `Energy/Family` | yes | survived | `e = 0`; numerical model in `Checks/FamilyModel.lean` | not checked |

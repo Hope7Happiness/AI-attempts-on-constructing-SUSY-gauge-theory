@@ -1,7 +1,7 @@
 # Smaller leaves below the mixed ones
 
 18 leaves of `CORE.md` and `WANTED.md` contain an estimate **and** routine work. Here 16 of them, and 5 other leaves of the same groups, are derived from 23 smaller ones. A 24th leaf, `VariationDescends`, replaces a claim that stood in a condition (see below).
-The theorem is `final_of_small` (`LatticeDag/Split/Root.lean`): `Final`, with standard axioms, from the smaller leaves and the leaves that did not change. **None of the smaller leaves is proved here.**
+The theorem is `final_of_small` (`LatticeDag/Split/Root.lean`): `Final`, with standard axioms, from the smaller leaves and the leaves that did not change. **None of the smaller leaves is proved here.** Lean proofs of `LatticeTranslation`, `ChargesFromLabels` and `RegularKernel` exist and follow in their own PRs.
 
 - The old texts stay as they are and stay frozen. Whoever proves an old leaf directly may still do so.
 - `ReflectionPositiveO` and `EuclideanWardO` are mixed and are not split.
@@ -50,8 +50,8 @@ OA is `n1/research/overlap_adjoint_20261205/`, MG is `n1/research/mass_gap_20261
 |---|---|
 | `LatticeTranslation` | finite lattice; follows in five lines from `LatticeMove.corr_translate` of `lattice_moves_20261230`, on `main` |
 | `TorusTranslation` | the same on the small torus: a change of variables in a finite integral |
-| `ChargesFromLabels` | operators from variations of labels. Closed statement about one theory. **Claimed by us, text frozen** |
-| `RegularKernel` | make a coefficient continuous and covariant by a mean over `SU(2) × SU(2)`. Closed. **Claimed by us, text frozen** |
+| `ChargesFromLabels` | operators from variations of labels. Closed statement about one theory. **Proved by us, PR follows; text frozen** |
+| `RegularKernel` | make a coefficient continuous and covariant by a mean over `SU(2) × SU(2)`. Closed. **Proved by us, PR follows; text frozen** |
 | `FreeFacts` | finite linear algebra in the free model `freeM` (`Split/Ring/FreeModel.lean`) |
 | `ScalarStep` | the closed scalars of the free model up to dimension six, then a limit of subspaces |
 
@@ -69,7 +69,7 @@ the propagator, the order in the shell and the numbers of fields agree. The read
 
 `G` is asked for in this form: every `G` that represents the words **and is smooth** at different points. Without "smooth" the demand would be false, because integrals do not see single points (`not_derivatives`); with it `G` is unique there (`points_unique`), and it is enough to prove the leaves for one `G` (`Split/Agree.lean`, `after_iff`).
 
-The reconstruction uses the closed leaves `WordSpace`, `PoincareAction`, `RealTimeFields`, `CovariantCyclic`, `TubeContinuation`, `Swap`. All six are proved on other branches. After their merge they leave the list.
+The reconstruction uses the closed leaves `WordSpace`, `PoincareAction`, `RealTimeFields`, `CovariantCyclic`, `TubeContinuation`, `Swap`. All six are proved on `main` (#1978).
 
 ## The conditions on the choice that remain
 
