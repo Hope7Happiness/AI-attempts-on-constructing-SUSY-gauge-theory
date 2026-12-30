@@ -1,1 +1,2 @@
 wordSpace : LatticeDag.FieldNodes.WordSpace
+tubeFunction : LatticeDag.Sectors.TubeFunction

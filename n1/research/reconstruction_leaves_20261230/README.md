@@ -10,10 +10,18 @@ from Euclidean correlation functions to a quantum theory. They are general: no l
 |---|---|---|
 | `WordSpace` | Correlation functions with the Euclidean axioms have a Hilbert space. It is spanned by the classes `[F]` of words `F` at positive times, with inner product `⟨[F], [K]⟩ = S(F' K)`, where `F'` is the reflected word | proved: `Recon.wordSpace` (`Recon/Proof/WordSpace.lean`) |
 
+| `TubeFunction` | In a theory with the spectrum condition a vacuum expectation value of fields is the boundary value of one function, holomorphic in the forward tube. Its averages at Euclidean points are matrix elements of the smearing with one Schwartz function, which does not depend on the theory | proved: `Recon.tubeFunction` (`Recon/Proof/TubeFunction.lean`) |
+
 `WordSpace` takes four clauses of `Axioms`: `points.kernel`, `refl.positive`, `refl.real` and `refl.star_star`. The new part is the form on finite combinations
 of words. Its completion is upstream's `originalU05OSCompletion851`.
 
-What this does not say: that lattice limits satisfy `Axioms`. That is what other leaves are for.
+`TubeFunction` is split into statements in `Recon/Stmt/Tube.lean`. `Recon/Compose` derives the leaf from them, and `Recon/Proof` proves each one. The idea:
+the point `z` of the tube is represented by a Schwartz function `R z` whose Fourier transform is `exp(i⟨p, z⟩)` on the forward cone (`Kernels`), and the function in
+the tube is `z ↦ ⟨Ω, Φ(R z)⟩`. At the boundary the energy bounds of the fields allow the limit (`ChainLimit`). The proof uses the first clauses
+of `Fields` and the spectrum condition, no locality and no Lorentz covariance. Source: *Operators* §5, Lemma 2 and §6
+(`overlap_adjoint_20261205/overlap_schedule_operators_dec26.md`). It imports `SchwartzKernel` (`../schwartz_kernel_20261230`, on `main` since #1889).
+
+What this does not say: that lattice limits satisfy `Axioms`. That is what other leaves are for. `TubeFunction` takes the operators as given.
 
 ## Check
 
