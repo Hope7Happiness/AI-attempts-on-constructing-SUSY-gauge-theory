@@ -144,6 +144,7 @@ structure LatticeParity (X : Auxiliary P) : Prop where
 
 /-- **Leaf.** The separated correlation functions of P are bounded, with finitely many derivatives of each test function. The words are
 divided by the vacuum integral, so its lower bound relative to the numerators is a part of this leaf (`TwistedPair` gives only that it is positive).
+The cutoff may depend on the tests here. That is all our proof needs; the note's threshold depends only on the compact sets.
 Source: MG Periodic functional §3 with (1), (4), (5). Owner: upstream, U16. Closest merged: `actual_ordered_centered_quotient`; it takes the
 bound as a hypothesis. -/
 def PeriodicBound (X : Auxiliary P) : Prop :=
@@ -155,12 +156,12 @@ def PeriodicBound (X : Auxiliary P) : Prop :=
 /-- **Leaf.** Along a further choice of cutoffs and periods all separated words of A and of P converge.
 Source: MG Periodic functional §1, assertion 1, and §3. Owner: upstream, U16. Closest merged: `bounded_complex_tests`, applied in
 `Map/PeriodicExtraction.lean` to countably many words. For the words of P it should follow from `PeriodicBound`, `Periodic.corr_label`
-and `corr_test`, with `Compact.diag`, `extend` and `separable`. For the words of A with supports that are separated but not ordered in time no leaf
+and `corr_test`, with `Compact.diag`, `extend` and `separable`, once the cutoff in that bound does not depend on the tests. For the words of A with supports that are separated but not ordered in time no leaf
 gives a bound that is uniform in the test functions. -/
 def PeriodicLimits (X : Auxiliary P) : Prop :=
   ∀ s : Selection P.R, EnergyZero (P.limit s).T → ∃ q e : ℕ → ℕ, StrictMono q ∧ StrictMono e ∧ Converges X s q e
 
-/-- **Leaf.** The limit of P is local: a derivative of a field is a field, small translations do not change the limit, and a
+/-- **Leaf.** The limit of P is local: a derivative of a field is a field, a translation that keeps the supports in the cube does not change the limit, and a
 test function may be moved by a period.
 Source: MG Periodic functional §1, assertion 1, and the end of §3; for `der` OA Field equations, Corollary 1, with the caveat of
 `FieldNodes.Derivatives` about the choice of the fields. Owner: upstream, U16. Closest merged: `PeriodicRows.descend`. -/

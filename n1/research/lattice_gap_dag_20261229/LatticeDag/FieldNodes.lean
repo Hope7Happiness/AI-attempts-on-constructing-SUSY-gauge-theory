@@ -16,7 +16,7 @@ rotations and the derivatives of labels. The labels are those of `P.R`.
 
 **Three kinds of leaves.**
 * About the lattice limit `s.S`: `PointFunctions`, `Translations`, `Rotations`, `Derivatives`,
-  `ReflectionPositivity`, `ManyFields`, `Chessboard` (in `Chessboard.lean`), `FreeLimit`, `FieldEquations`.
+  `ReflectionPositivity`, `ManyFields` and `Chessboard` (both in `Chessboard.lean`), `FreeLimit`, `FieldEquations`.
 * Closed, from Euclidean functions to operators: `WordSpace`, `PoincareAction`, `RealTimeFields`,
   `CovariantCyclic`, `TubeContinuation`, `Swap`. There is no lattice in them. Together they give one theory
   (`built_of_leaves`).
@@ -212,18 +212,6 @@ def Derivatives : Prop := ∀ s, DerivativeClause (E.G s) (E.o s)
 Source: Limits, Theorem in §1 and §5 (11); Translations note (10); Operators §1. Owner: upstream's U05 (`OriginalU05OSGramLimit851`).
 Closest merged: that file; it treats words of link variables and gluinos, not the fields `P.R.field`. -/
 def ReflectionPositivity : Prop := ∀ s, ReflectionClauses s.S (E.G s) (E.o s)
-
-/-- **Leaf.** A product of any number of separated fields is bounded by the product of one factor for each field and one factor
-for the volume. The constants depend on the labels, not on the number of fields, their distance `ε` or the period. Small periods do not matter.
-The norms have no weight `|x|^a`, as in the note: with a weight the bound would grow when cells are shifted, and `Chessboard` could not use it.
-Source: Operators, Proposition 1 (11), also for the fields without their mean value. Owner: nobody. Closest merged: nothing found. -/
-def ManyFields : Prop :=
-  ∀ A : Finset Label, ∃ (C : ℝ) (K r : ℕ), ∀ᶠ i in atTop, ∀ k (V : Fin k → Label) (f : Fin k → Test) (ε : ℝ),
-    0 < ε → ε ≤ 1 → (∀ j, V j ∈ A) → (∀ j, HasCompactSupport (f j)) →
-    (∀ j, ∀ x ∈ tsupport (f j), ∀ μ, |x μ| ≤ P.tr.side i / 2 - ε) →
-    (∀ j j', j ≠ j' → ∀ x ∈ tsupport (f j), ∀ y ∈ tsupport (f j'), ε ≤ dist x y) →
-    ∀ᶠ N in atTop, ‖P.R.corr i N V f‖ ≤
-      Real.exp (C * P.tr.side i ^ 4) * ∏ j, (C / ε ^ K * (Finset.range (r + 1)).sup (SchwartzMap.seminorm ℂ 0) (f j))
 
 /-- `T q` is at most as large as canonical dimensions allow, up to powers `r q ^ (-ε)`: its part of dimension `k/2` has the size
 `r q ^ (k/2 - 4)`. A field of dimension `k/2`, smeared with a fixed function scaled to `r q` without a Jacobian, has the size `r q ^ (4 - k/2)`,

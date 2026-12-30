@@ -25,7 +25,7 @@ import LatticeDag.XiTransfer
 reconstructed theory whenever there is one. The reconstruction determines the Hilbert space, the fields, the rotations and the
 derivatives. It does not determine the charges, the currents and the constants of `GoT.Theory`. So the leaves about charges
 must not be asked of every choice: a choice with the charge zero would refute them. `Names` is the list of lattice fields that become
-the currents and the variations, and `Named` says that `P.limit` has these names. `exists_named` gives such a `P.limit`; `exists_chosen` does not.
+the currents and the variations, and `Named` says that `P.limit` has these names. `exists_named` gives such a `P.limit`, if the variations of null labels are null; `exists_chosen` does not.
 The operators `Q, Q̄` and the numbers `a, r, r̄` are still free after `Named`: `exists_named` leaves `a = 0`. The leaves about the charges fix them.
 
 The same holds for the other two parts of `P`. There is one renormalization `P.R`; `Derivatives`, `FreeLimit`, `FieldEquations`,
@@ -38,13 +38,15 @@ open LatticeGap
 
 namespace LatticeDag
 
-/-- The leaves of `UniformBounds` for one renormalization, without `Conventions`, which is a theorem for a covariant renormalization. -/
-structure BoundsLeaves {tr : Trajectory} (R : Renormalization tr) (z : ℕ → ℕ → Label → GoT.Test → ℂ) (D : BoundsSplit.Notes tr) : Prop where
+/-- The leaves of `UniformBounds` for one renormalization, without `Conventions`, which is a theorem for a covariant renormalization. `translation` is about
+the words without subtraction (`gridTranslation_of_raw`). The scalar of `P.R` in `mass` is no free choice: `tiedScalar` gives each single field the mean value it has in
+the notes. -/
+structure BoundsLeaves {tr : Trajectory} (R : Renormalization tr) (D : BoundsSplit.Notes tr) : Prop where
   grid : BoundsSplit.Grid D
-  translation : BoundsSplit.GridTranslation D
+  translation : BoundsSplit.GridTranslation D.raw
   reflection : BoundsSplit.ReflectionPositive D
   filled : BoundsSplit.FilledCells D
-  mass : BoundsSplit.MassComparison R z D
+  mass : BoundsSplit.MassComparison R (BoundsSplit.tiedScalar R D) D
 
 /-- The leaves about charges and currents, for one choice of the limit theories. -/
 structure ChargeLeaves (P : Programme) : Prop where
@@ -101,9 +103,9 @@ structure VacuaLeaves : Prop where
 
 /-- **`Final` from the leaves.** -/
 theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
-    (z : ℕ → ℕ → Label → GoT.Test → ℂ) (D : BoundsSplit.Notes P.tr)
-    (bounds : BoundsLeaves P.R z D)
-    (leaves : FieldNodes.LatticeLeaves P E) (adjoint : FieldNodes.AdjointIsReflection E D) (closed : FieldNodes.ClosedLeaves)
+    (D : BoundsSplit.Notes P.tr)
+    (bounds : BoundsLeaves P.R D)
+    (leaves : FieldNodes.LatticeLeaves P E D) (adjoint : FieldNodes.AdjointIsReflection E D) (closed : FieldNodes.ClosedLeaves)
     (free : FieldNodes.FreeLimit P E) (equations : FieldNodes.FieldEquations P E)
     (v : VacuaLeaves)
     (constant : Xi.ConstantPair) (ward : Xi.LocalWard) (torus : Xi.TorusSum) (shell : Xi.ShellLimit)
@@ -111,8 +113,8 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
     (choice : Energy.Choice P.tr) (n : FieldNodes.Names) (named : FieldNodes.Named P n) (box : Energy.BoxFlux P n) (odd : Energy.OddCurrents P) (real : Energy.FluxAtRealTime)
     (c : ChargeLeaves P) (r : RingLeaves P) (X : Xi.Auxiliary P) (x : XiLeaves P E X)
     (renorm : OneMap.Renorm X D) : Final := by
-  have b : BoundsSplit.Leaves P.R z D :=
-    ⟨bounds.grid, renorm.conventions, bounds.translation, bounds.reflection, bounds.filled, bounds.mass⟩
+  have b : BoundsSplit.Leaves P.R (BoundsSplit.tiedScalar P.R D) D :=
+    ⟨bounds.grid, renorm.conventions, BoundsSplit.gridTranslation_of_raw bounds.translation renorm.shift.translation, bounds.reflection, bounds.filled, bounds.mass⟩
   have fields := leaves.facts b adjoint
   have parity := OneMap.parityOfLabels_of_covariant fields closed chosen x.words renorm.fields
   have energy := Energy.vacuumEnergyZero_of_leaves choice named box odd real x.words fields closed chosen
@@ -161,11 +163,11 @@ structure ClosedPart : Prop where
   real : Energy.FluxAtRealTime
 
 /-- The leaves about one programme, all for the same `P.tr`, `P.R` and `P.limit`. -/
-structure ProgrammePart (P : Programme) (E : FieldNodes.Euclid P) (z : ℕ → ℕ → Label → GoT.Test → ℂ) (D : BoundsSplit.Notes P.tr)
+structure ProgrammePart (P : Programme) (E : FieldNodes.Euclid P) (D : BoundsSplit.Notes P.tr)
     (X : Xi.Auxiliary P) (n : FieldNodes.Names) : Prop where
   renorm : OneMap.Renorm X D
-  bounds : BoundsLeaves P.R z D
-  fields : FieldNodes.LatticeLeaves P E
+  bounds : BoundsLeaves P.R D
+  fields : FieldNodes.LatticeLeaves P E D
   adjoint : FieldNodes.AdjointIsReflection E D
   free : FieldNodes.FreeLimit P E
   equations : FieldNodes.FieldEquations P E
@@ -186,10 +188,10 @@ theorem final_of_family {fam : CouplingFamily} {B : Energy.Boxes fam} (h : Energ
     (rest : ∀ δ ∈ fam.I, (∀ n, S n δ) → ∀ (p : ℕ → ℕ) (hp : StrictMono p), Energy.Choice ((fam.tr δ).sub p B.c hp B.mono) →
       BoundsSplit.VacuumLower (tr := (fam.tr δ).sub p B.c hp B.mono) (fun i N => B.w δ (p i) (B.c N)) →
       ∃ (P : Programme) (p' c' : ℕ → ℕ) (hp' : StrictMono p') (hc' : StrictMono c'),
-        P.tr = ((fam.tr δ).sub p B.c hp B.mono).sub p' c' hp' hc' ∧ ∃ E z D X n, ProgrammePart P E z D X n) : Final := by
+        P.tr = ((fam.tr δ).sub p B.c hp B.mono).sub p' c' hp' hc' ∧ ∃ E D X n, ProgrammePart P E D X n) : Final := by
   obtain ⟨δ, hδ, hS, p, hp, ch, lower⟩ := Energy.choice_of_leaves h cond
-  obtain ⟨P, p', c', hp', hc', e, E, z, D, X, n, l⟩ := rest δ hδ hS p hp ch lower
-  exact final_of_leaves P E z D l.bounds l.fields l.adjoint cl.closed l.free l.equations cl.vacua cl.constant cl.ward cl.torus cl.shell l.chosen
+  obtain ⟨P, p', c', hp', hc', e, E, D, X, n, l⟩ := rest δ hδ hS p hp ch lower
+  exact final_of_leaves P E D l.bounds l.fields l.adjoint cl.closed l.free l.equations cl.vacua cl.constant cl.ward cl.torus cl.shell l.chosen
     l.sectors (e ▸ ch.sub hp' hc') n l.named l.box l.odd cl.real l.charges l.ring X l.xi l.renorm
 
 end LatticeDag

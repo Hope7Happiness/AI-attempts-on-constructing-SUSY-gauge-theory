@@ -5,12 +5,15 @@
 2. A nonzero lattice family can satisfy it. Reading alone did not catch a violation (see below), so each leaf has a reason in `WANTED.md`.
 3. If it says "there are data such that ...", a trivial choice of the data must not prove it from its own conclusion.
 4. A reviewer who did not write it tried to refute it, alone and together with the others.
+5. It holds for **every** choice of the data that satisfies the stated choices, or the missing property of the data is named. One model is not enough.
 
 ## Errors found by these rules
 - **An equality in the free algebra.** One clause asked that exchanging two odd fields gives the same element of the free algebra up to a sign. That holds
   only after the Berezin integral, so the clause was false for every nonzero family. Now `Exchange.lean` proves the exchange under the integral.
 - **A weight in `ManyFields`** made the bound useless for `Chessboard`. The bound is now without weight.
-- **Order of quantifiers in `PeriodicBound`.** The threshold of the cutoff depended on the tests. The note says that it does not.
+- **Order of quantifiers in `PeriodicBound`.** The threshold of the cutoff may depend on the tests. The note proves more: it depends only on the compact sets.
+  Our proof needs only the weaker form, so the leaf stays. A proof of `PeriodicLimits` for the words of P needs the stronger one. (An earlier version of
+  this file said that the leaf was changed. It was not.)
 - **`PeriodicLimits`** does not follow from `PeriodicBound` alone, as an earlier docstring said.
 - **`Prescriptions`** looked like a leaf. Its data are free, and "some data exist" is equivalent to its conclusion. It is now a list of properties;
   a definition of the prescriptions of the notes in Lean comes first.
@@ -20,6 +23,16 @@
 
 - **`Chessboard` as "for every programme"** was false: the adjoint of a label was tied to nothing (counterexample in Lean by the reviewer). The leaf now has
   the facts that its proof uses as premises, and the link between adjoint and reflection is the choice `AdjointIsReflection`.
+- **`ManyFields` for the wrong fields.** It was stated for `P.R`, which has a positive mass. The chessboard step needs it for words that fill the torus, where
+  reflection positivity is known only for the fields of the notes at mass 0. `MassComparison` cannot join the two: it compares words of a fixed length, and
+  the filled words grow with the period. The reviewer gave an abstract counterexample in Lean. `ManyFields` is now about `D`, as the note proves it.
+- **A free scalar in `GridTranslation`** (found by upstream's Claude, [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8207016605)). The scalar `D.z` of the notes is free data, and the
+  leaf is false if it is not translation invariant. No choice asked for that. Our attack had asked only whether a model satisfies the leaf. The leaf is now
+  `GridTranslation D.raw`, about words without subtraction; the condition on `D.z` is `ScalarTranslation`, a part of the choice `Renorm`. It is enough
+  (`gridTranslation_of_raw`) and, where the vacuum integral is not 0, needed (`scalarTranslation_of_grid`).
+- **The same question for the other data.** `ReflectionPositive` needs that the scalar of a reflected field is the complex conjugate
+  (`ScalarReflection`; `mean_reflection_of_positive` shows what the leaf forces). A bound of words needs a scalar near the mean value (`ScalarCentred`). Both are now
+  parts of `Renorm`. The scalar of `P.R` in `MassComparison` was free too; it is now `tiedScalar`.
 - **`FreeLimit`, `SectorFreeLimit`.** The rescaling `T q` was free, so orthonormalizing at each scale proved them from the bound that they should give. The
   clause `CanonicalSize` now asks that `T q` scales by the canonical dimension up to a small power (`Checks/CanonicalSize.lean`). The limit form `Γ` is still not
   required to be the free one.

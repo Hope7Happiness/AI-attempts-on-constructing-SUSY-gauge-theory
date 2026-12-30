@@ -1,4 +1,5 @@
 import LatticeDag.SameLimit
+import LatticeDag.Scalar
 
 /-!
 # The renormalization of the notes, for all dimensions
@@ -148,7 +149,8 @@ theorem covariant_of_ren {tr tr' : Trajectory} {R : Renormalization tr} {R' : Re
 /-- **Choice, not a theorem.** `P.R` and the two renormalizations at mass 0 commute with the reflections and with parity. The map of `exists_one` does
 (`One.covariant`). If `P.tr` has mass 0, one may take the coefficients of `P.R` for `D.R` and `X.R0` (`covariant_of_ren`). For positive mass `P.R` has
 further subtractions of lower dimension, so there `exists_one` is used twice, on `P.tr` and on `massless P.tr`. `plus` ties the scalar `X.Z` to `P.R`; it gives
-`PlusRenormalized`. That the notes' fields can be chosen so is `Prescriptions.plus`, which is not proved. -/
+`PlusRenormalized`. `shift`: the scalar `D.z` is free data, and the leaves about `D` are false for a wrong one, so what they need of it is stated here
+(`Scalar.lean`); the notes have it for their averaged scalar. That the notes' fields can be chosen so is `Prescriptions.plus`, which is not proved. -/
 structure Renorm {P : Programme} (X : Xi.Auxiliary P) (D : BoundsSplit.Notes P.tr) : Prop where
   fields : Covariant P.R
   notes : Covariant D.R
@@ -157,6 +159,7 @@ structure Renorm {P : Programme} (X : Xi.Auxiliary P) (D : BoundsSplit.Notes P.t
   reflection : ∀ μ V, D.θ μ V = lrefl (μ - 1) V
   scalar : ∀ V, lpar V = -V → ∀ i N f, D.z i N V f = 0
   linear : ∀ i N V, IsLinearMap ℂ (D.z i N V)
+  shift : BoundsSplit.ScalarConditions D
   plus : CarriesPlus X
 
 theorem Renorm.conventions {P : Programme} {X : Xi.Auxiliary P} {D : BoundsSplit.Notes P.tr} (h : Renorm X D) : BoundsSplit.Conventions D :=
