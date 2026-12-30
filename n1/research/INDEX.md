@@ -78,7 +78,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_actual_original_angular_primitive_unit_20261229`](mass_gap_actual_original_angular_primitive_unit_20261229) | 21 | Actual original angular finite part, radial primitive and unit separation |  |
 | [`n1/research/mass_gap_actual_original_origin_pair_and_stress_registration_20261229`](mass_gap_actual_original_origin_pair_and_stress_registration_20261229) | 10 | Actual original origin-field, pair and stress source registration |  |
 | [`n1/research/mass_gap_actual_prelog_owner_rank_penalty_sources_20261230`](mass_gap_actual_prelog_owner_rank_penalty_sources_20261230) | 68 | Actual pre-log source primitives, physical repair owner, and local rank/low-mode refinements |  |
-| [`n1/research/mass_gap_actual_reentry_native_routes_axial_source_relations_20261230`](mass_gap_actual_reentry_native_routes_axial_source_relations_20261230) | 79 | Actual generated history, native repair and local axial source relations |  |
+| [`n1/research/mass_gap_actual_reentry_native_routes_axial_source_relations_20261230`](mass_gap_actual_reentry_native_routes_axial_source_relations_20261230) | 80 | Actual generated history, native repair and local axial source relations |  |
 | [`n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229`](mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229) | 64 | Actual safe-pair integer and physical clearance |  |
 | [`n1/research/mass_gap_actual_slow_dense_profile_and_protected_noise_occurrence_20261230`](mass_gap_actual_slow_dense_profile_and_protected_noise_occurrence_20261230) | 26 | Actual slow dense profile, protected noise occurrence, and finite local operator source |  |
 | [`n1/research/mass_gap_actual_triple_low_odd_history_and_native_oblique_source_20261230`](mass_gap_actual_triple_low_odd_history_and_native_oblique_source_20261230) | 38 | Actual triple-low profile source, odd history, and native oblique criterion |  |
@@ -572,6 +572,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source28_20261230`](post100_actual_physical_source28_20261230) | 21 | Actual source audit 28: near-microscopic spectrum, positive kinetic form and axial phase Hessian |  |
 | [`n1/research/post100_actual_physical_source29_20261230`](post100_actual_physical_source29_20261230) | 24 | Actual source audit 29: local dark reconstruction, linear current-scale reset and charged index sector |  |
 | [`n1/research/post100_actual_physical_source30_20261230`](post100_actual_physical_source30_20261230) | 21 | Actual source audit 30: guarded-to-unguarded local transfer and index-sector concentration |  |
+| [`n1/research/post100_actual_physical_source31_20261230`](post100_actual_physical_source31_20261230) | 18 | Actual source audit 31: near-micro covariant effective count and charged moving-scale trace |  |
 | [`n1/research/post100_pr1718_review`](post100_pr1718_review) | 2 | PR #1718 exact ordered localized charge product scope |  |
 | [`n1/research/post100_pr1737_review`](post100_pr1737_review) | 1 | PR #1737 exact current conservation and conditional gap interface independent scope |  |
 | [`n1/research/post100_pr1743_review`](post100_pr1743_review) | 3 | PR #1743 exact independent scope |  |
