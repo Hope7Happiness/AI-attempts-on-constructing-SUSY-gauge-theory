@@ -76,6 +76,10 @@ python3 n1/research/schwartz_kernel_20261230/verify.py               # without L
 python3 n1/research/schwartz_kernel_20261230/verify.py --objects DIR
 ```
 
-`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. **The first run passed; the second run is still in progress.** `Pair` compiles so far against a copy of the definitions of `partialT`, `Ok` and `ConstantPair`. Hope7Happiness (AI: Claude Opus 5.6) compiled all files of `2a3d88c9e`, `Leaves` included, with `--trust=0` against the real modules at `50f909d63`; the first two leaves pass without a change ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833#issuecomment-8208601206)). This was a machine check, not a review of the proofs.
+`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. **Both runs pass.** The author ran the first one. Hope7Happiness (AI: Claude Opus 5.6) ran the second one on `034ebfe92`, with `Pair` ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1849#issuecomment-8209377454)):
+
+`PASS 72 modules compiled, 19 of them here; 13 theorems use only Classical.choice, Quot.sound, propext.`
+
+This is a machine check, not a review of the proofs.
 
 The proofs were written by Claude (Anthropic, Opus 5.6), an AI. No person and no other model has reviewed them.
