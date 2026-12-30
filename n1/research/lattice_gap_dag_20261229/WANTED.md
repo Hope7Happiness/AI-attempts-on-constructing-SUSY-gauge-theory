@@ -32,6 +32,10 @@ Anyone may take a free one of the open ones. Please write one line with its name
 - The notes order the letters of each field, `Final` does not. Six leaves are about ordered fields, their names end in `O`; the leaf `Contact` below joins the two.
 - Most other paper proofs about the lattice are **conditional** on the renormalization group estimates of the November manuscript, which are not proved unconditionally.
 
+## Possible weaker texts
+
+- `ReflectionPositiveO`: choose "for late i" after a finite set of labels, instead of one i for all labels. The bound on the words would then come from `ManyFieldsO`. Not checked: the uniform boundedness argument is on paper only; a scalar continuous at each cutoff is needed and is not in `Conventions`; that `cell_limit` needs only this form was read, not compiled; the other uses (`Refl4.lean`, `Two.lean`) were not looked at. No text changes for now.
+
 ## What `Final` does not say
 
 `Final` says less than Gap application (7) in `mass_gap_20261227`, in two ways: it speaks about one trajectory, the note about almost every coupling; and the gap may depend on the vacuum.
@@ -53,7 +57,7 @@ For `CentralMeasure` and `SectorFibres`, `dot_d12_supported_sector_20261230` (Le
 
 **Not in the list:**
 - `LorentzFixed` (U10; proved on `main` with unchanged text, by an argument in real time): the paper proof of the notes starts from Euclidean words, the leaf from real time. The first step is the continuation to Euclidean points (theorem of Bargmann, Hall and Wightman); the paper has one paragraph on it.
-- `FluxAtRealTime` and `WardAtRealTime`: closed; one argument for both, OA `overlap_locality_dec26.md` Theorem 2. The first is proved in Lean by upstream ([#1933](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1933), without the premise `e = 0`). `WardAtRealTime` is claimed by upstream; its text is frozen.
+- `FluxAtRealTime` and `WardAtRealTime`: closed; one argument for both, OA `overlap_locality_dec26.md` Theorem 2. The first is proved in Lean by upstream ([#1933](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1933), without the premise `e = 0`). `WardAtRealTime` is proved in Lean by upstream too, with this text (branch `claude/ward-real-time-20261230`, PR to follow).
 - `Chessboard` (proved on `main` by upstream, text unchanged): needs no new estimate, because all of them are among its premises, but it is about the torus and the lattice. The note uses cells of side 1/2, the leaf cells of side `2 m a₀`.
 
 ## For which data does a leaf hold?
@@ -128,7 +132,7 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 | `LogLower` | `Charges` | yes | survived; needs one renormalized coupling for all periods, see above | scaling checked: `r⁸ · r⁻⁶ / log²`; positive test functions | no: Tests f, g may be chosen, but the limit b must be nonzero for the actual two-point function. |
 | `WardAtRealTime` | `Witness/Root` | yes | survived; signs, factors `i`, parity and locality recomputed | free multiplet; any generalized free field with a tensor current | not checked |
 | `SpinTable` | `Ring` | yes | survived | count of labels 6, 24, 85 by spin; one type (0,1) is left after the field equations | no: Labels must have given spin and dimension and span the actual space. |
-| `SquareNotClosed` | `Ring` | yes | survived | the only highest left scalar of dimension 4 is the square of the plus field; false only without the anomaly, which is assumed | none: No existential over data. |
+| `SquareNotClosed` | `Ring` | yes | survived | the only highest left scalar of dimension 4 is the square of the plus field; false without the anomaly, which is assumed. Not a consequence of the other premises: `SU(2)` times a free `U(1)` violates it (on paper), and a theory with the premises can be extended by labels that violate it. So it is a statement about the fields of this lattice theory | none: No existential over data. |
 | `InfinitesimalExact` | `Ring` | yes | survived | boundary cases of dimension 3 and 3.5 checked by weights | no: W must be a primitive of the infinitesimal rotation. Doubt: elementary to pass to RotationTrivial, so little smaller. |
 | `EuclideanExpansion` | `Ring` | yes | survived | free composite fields; separated words reduce to time order by rotations and exchange | no: One coefficient D for all words, with an error of a power of the distance, for functions fixed by the theory. |
 | `NeutralExact` | `Ring` | yes | survived; same content as `Xi.ChargeFour` | the charge acts by powers of `i`; weights of `Q̄_-` agree | no: The charge ch must act on φ and the variations with prescribed signs. |
@@ -159,7 +163,7 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 | `OnePoint` | `Energy/Family` | yes | survived | one coupling for each lattice; nothing uniform in the coupling is claimed | not checked |
 | `TwistBound` | `Energy/Family` | yes | survived | a limit statement at a fixed period; `Z_P = Z_A` satisfies it | not checked |
 | `SmallBoxes` | `Energy/Family` | yes | survived | finitely many boxes, constant may depend on `k` | not checked |
-| `CouplingRate` | `Energy/Family` | yes | survived | the coupling at a cutoff is an explicit holomorphic function on the disk | not checked |
+| `CouplingRate` | `Energy/Family` | yes | survived | in the notes the bare coupling solves a fitting condition in each box; the solution is a uniform limit of a contraction, so it is holomorphic (trajectory note, §2) | not checked |
 | `TwoBoxes` | `Energy/Family` | yes | survived | the two lattices are the same lattice; `K`, `C₁` come from the choice of the family | not checked |
 | `EnergyGrowth` | `Energy/Family` | yes | survived | `e = 0`; numerical model in `Checks/FamilyModel.lean` | not checked |
 | `EnergyNonneg` | `Energy/Family` | yes | survived | `e = 0`; numerical model in `Checks/FamilyModel.lean` | not checked |
@@ -314,7 +318,7 @@ Every row whose source is the older functional (Algebra, Action, Witness) also n
 | `Reflection` | the adjoint exchanges φ, φ̄ and the spin-3/2 parts of J, J̄; Θ is real | `overlap_stress_generators_dec26.md` (fab02bb685) Lemma 1 (b); Operators Thm 2; `overlap_schedule_sectors_dec26.md` (6796a97586) after Thm 4; `mass_gap_20261227/gap_sector_dec27.md` (83446d92ef) §1 | none | all | nobody |
 | `PowerDecay` | without an anomaly `⟨φφ̄⟩` at distance r is `O(r^{2+c})` smeared, `c > 0` | Algebra Lemma 3 (24), Prop 1 (27), proof of Thm 3 (30), (31) | `MultipletChart.anomaly_nonzero` | it reads the conclusion off a structure field | nobody |
 | `LogLower` | `⟨φφ̄⟩` smeared at distance r is `b r²/(log r)²`, `b ≠ 0` | `overlap_running_witness_dec25.md` (fc25eb5e0e) Thm 2 (19), first line | none | all | nobody |
-| `WardAtRealTime` (closed: no lattice) | if in the Euclidean functional the flux of an odd conserved current around a field is the varied field, then at real time the commutator of its localized charge with the field is the varied field | OA `overlap_locality_dec26.md` Theorem 2 (5) with (6) of its proof; Operators Thm 4 (b) (9) | `actualRNGraphLaw_local` | locality only; the limit of Euclidean slices to real time, for words of any length | belongs to `FluxAtRealTime`, which upstream has claimed; write on #1686 first |
+| `WardAtRealTime` (closed: no lattice) | if in the Euclidean functional the flux of an odd conserved current around a field is the varied field, then at real time the commutator of its localized charge with the field is the varied field | OA `overlap_locality_dec26.md` Theorem 2 (5) with (6) of its proof; Operators Thm 4 (b) (9) | `actualRNGraphLaw_local` | locality only; the limit of Euclidean slices to real time, for words of any length | proved in Lean by upstream, PR to follow |
 
 Not leaves any more: `ChargeWitness`, by `ChargeWitness.chargeWitness_of_ward` from `EuclideanWardO`, `OddCurrents` and `WardAtRealTime`; `CurrentConserved` and both traces, by `TraceBalance.derive` and `TraceBalance.conserved` of #1743 (merged), application `conserved_of_leaves`; `MixtureInjective`, by `FieldNodes.mixtureInjective_of_leaves`.
 
@@ -462,8 +466,7 @@ Steps for `FamilyAnalysis`, checked on paper:
 6. The integral of the negative part of `e` tends to 0, uniformly in `l` (`negative_small`, then by contradiction).
 7. `u_{i+k}` at `δ` is `Q⁻¹ u_i` at `δ'`, so the supremum of `u_i` tends to 0.
 
-Steps for `AnalyticMoment`, checked on paper: divide by the Blaschke product of the zeros in `|z - y| <= 3/4`; the rest has no zero there, and Harnack for `M - log|f|` (factor 3) bounds `-log|f|` by `2M + 3A`;
-Jensen bounds the number of zeros by `(M + A)/log(3/2)`; take `θ` so small that `θ (M + A)/log(3/2) <= 1/2`; the zeros then give at most `∫ |t - a|^{-1/2}`, by the inequality of the means.
+`AnalyticMoment` is proved in Lean (PR follows), so its steps are no longer listed.
 
 ### About the fields
 

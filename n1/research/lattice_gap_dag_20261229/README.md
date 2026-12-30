@@ -10,7 +10,9 @@ A leaf is one Lean proposition that one pull request could prove. `final_of_leav
 
 `final_of_core` starts from a family of couplings instead of one trajectory: it derives the condition `Choice` on the couplings from eight estimates of the partition functions.
 
-Seven hypotheses are choices and not leaves: `Choice` (couplings and periods), `Chosen` (`P.limit` is the reconstructed theory), `Named` (which
+`final_of_small` starts from smaller leaves: those that contain an estimate and routine work are split ([SPLITS.md](SPLITS.md)). It constructs the limit theories, so `Chosen`, `Named` and `AdjointIsReflection` are not among its hypotheses.
+
+Seven hypotheses of the other theorems are choices and not leaves: `Choice` (couplings and periods), `Chosen` (`P.limit` is the reconstructed theory), `Named` (which
 lattice fields become the currents and the charges), `Renorm` (the renormalizations commute with the reflections and with parity, the subtracted scalar is linear and respects translations, reflections and size (`ScalarConditions`), the small torus uses the same fields at mass 0 (`atZero`), and the label of the plus bilinear is the bilinear itself times `X.Z`, exactly (`plus`)),
 `AdjointIsReflection` (the adjoint of a field is its reflection in time), `PlusName` (the field named `φ` is the plus bilinear) and `OddNames` (the names of the currents are odd labels). One map for labels
 of all dimensions: `one_renormalization_20261230` (#1905, paper with a Lean check of its induction). That it can be made to commute with the reflections, together with the map of
@@ -43,6 +45,7 @@ the ordered fields, is proved here (`exists_levels`).
 | `Names.lean` | the lattice names of the currents and charges; **proved**: they can be given to every reconstructed theory |
 | `Energy.lean` | `VacuumEnergyZero`, from the choices `Choice`, `Named` and three leaves |
 | `Energy/` | `Family.lean`: the condition `Choice` from eight core leaves about one family of partition functions and three routine leaves. `Flux.lean`, `Odd.lean`: `BoxFlux` and `OddCurrents` from `FluxFormula` and `ConservedBeside` |
+| `Split/` | `final_of_small` and the 24 smaller leaves: `Fields/`, `Charges/`, `Ring/`, `Descend.lean`. **Proved**: the leaves that were split, from the smaller ones, and the construction of the limit theories |
 | `Freeze.lean` | fingerprints of all leaves, choices and final theorems (see Check) |
 | `PeriodicAlgebra.lean` | **proved**: correlation functions on the small periodic torus are linear, and odd fields anticommute |
 | `Symmetry.lean` | **proved**: reflections and fermion parity of lattice polynomials and labels |
@@ -82,4 +85,4 @@ three input modules are replaced by the definitions themselves.
 
 **Frozen texts.** `LatticeDag/Freeze.lean` has a table with one fingerprint for each leaf, each choice and each final theorem: a hash of the statement and of all definitions below it that are
 not in Mathlib. It is compiled by `verify.py` and fails if a text or a premise changes, if a hypothesis of a final theorem is not in the table, or if `final_of_nodes`, `final_of_leaves` or
-`final_of_core` does not conclude `LatticeGap.Final`. A leaf changes only together with a note on #1686.
+`final_of_core` or `final_of_small` does not conclude `LatticeGap.Final`. A leaf changes only together with a note on #1686.
