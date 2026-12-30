@@ -48,7 +48,9 @@ def Remainder (T : Theory) (ω : Word T.L → ℂ) (n m q : ℕ) : Prop :=
             C * dist x y ^ δ * ‖(T.U.energy weight w : T.H)‖ * ‖(T.U.energy weight v : T.H)‖
 
 /-- `Remainder` with the bound of the note for the coefficient `D`: the part of `D` of dimension more than `N/2` is at most of the order `|x - y|^((N+1)/2 - σ̄ - ε')`, where
-`σ̄ + ε' = (q+2)/2 - δ`. These parts are seen by the functionals that vanish on `dim N`, as in `Frame.Sizes.down`. The radius is at most 1. The rest is the text of `Remainder`. -/
+`σ̄ + ε' = (q+2)/2 - δ`. These parts are seen by the functionals that vanish on `dim N`, as in `Frame.Sizes.down`. The radius is at most 1. The rest is the text of `Remainder`.
+`ε'` is only what `δ` leaves: it need not be small, so the bound is good when `q` is the smallest dimension that the premise of the leaf allows. When `N` and `q` have the same parity, the note
+gives half a power more. -/
 def SharpRemainder (T : Theory) (ω : Word T.L → ℂ) (n m q : ℕ) : Prop :=
   ∃ (δ : ℝ) (weight : ℕ), 0 < δ ∧ ∀ κ : ℝ, ∃ (r : ℝ) (D : E4 → E4 → T.L →ₗ[ℂ] T.L →ₗ[ℂ] T.L), 0 < r ∧ r ≤ 1 ∧
     ∀ V ∈ T.dim n, ∀ W ∈ T.dim m,
