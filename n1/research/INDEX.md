@@ -695,6 +695,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source76_20261230`](post100_actual_physical_source76_20261230) | 45 | U1 original physical sources 76: native stationary frame, Fourier winding, and startup index reference |  |
 | [`n1/research/post100_actual_physical_source77_20261230`](post100_actual_physical_source77_20261230) | 70 | U1 actual physical source 77: native implicit frame, sparse dying components, and full mixed source registrati |  |
 | [`n1/research/post100_actual_physical_source78_20261230`](post100_actual_physical_source78_20261230) | 55 | U1 actual physical source 78: preselected bare full action, corrected long Gram rows, and smooth physical char |  |
+| [`n1/research/post100_actual_physical_source79_20261230`](post100_actual_physical_source79_20261230) | 62 | U1 actual source 79: bounded fixed-point index source components and signed two-color graded extraction |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
