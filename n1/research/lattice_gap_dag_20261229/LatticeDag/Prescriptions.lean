@@ -25,9 +25,12 @@ the fields of all `R n` and the plus bilinear, and is stable under the symmetrie
 it one has to define the prescriptions of the notes in Lean first. Modulo fields of `𝓕` that are 0 in the limit:
 * `refl`, `par`: a prescription commutes with the reflections of the lattice and with parity (the notes even claim it exactly for one prescription);
 * `older`: an older field in the new prescription is an older field of the old prescription;
-* `plus`: in dimension 3 the plus bilinear, times `Z`, is the field of its label up to a factor.
+* `plus`: in dimension 3 the plus bilinear, times `Z`, is the field of its label up to a factor. The fields that the notes normalize at a scale mix the two
+  chiralities by a real symmetric 2×2 matrix (OA Running witness (15), (16)), so for this clause `R n` is the prescription after the inverse change of basis. The
+  change commutes with the reflections and with parity.
 The trajectory is already thinned, so that the correlation functions of `𝓕` that are named here converge.
-Source: OA Fields of all dimensions, Theorem 4 (b); OA Older fields, Theorem 2 (b), (c) and (9); OA Schedule reflection §5 (13), (14).
+Source: OA Fields of all dimensions, Theorem 4 (b), with one trajectory for each dimension; one trajectory for all: OA Schedule columns, products, derivatives and
+limits. `older`: OA Schedule older fields, Theorem 2 (b), (c) and (9), written for dimensions up to 9/2 only. OA Schedule reflection §5 (13), (14).
 Owner: nobody. Closest merged: nothing found. -/
 structure Prescriptions (tr : Trajectory) (Z : ℕ → ℕ → ℝ) (R : ℕ → Renormalization tr) (𝓕 : Submodule ℂ Fam) : Prop where
   mem : ∀ n V, fam (R n) V ∈ 𝓕
@@ -132,16 +135,18 @@ theorem covariant_of_ren {tr tr' : Trajectory} {R : Renormalization tr} {R' : Re
   have k : ∀ V, fam R' V = fam R V := fun V => by funext i N; change R'.ren i N V = R.ren i N V; rw [e]
   exact ⟨fun μ V => by rw [k, k, h.refl], fun V => by rw [k, k, h.par]⟩
 
-/-- **Choice, not a theorem.** The two renormalizations at mass 0 commute with the reflections and with parity. If `P.R` is the map of `exists_one`, one
-may take its coefficients for `D.R` and `X.R0` (`covariant_of_ren`); then `PlusRenormalized` holds too (`plusRenormalized_of_one`). -/
+/-- **Choice, not a theorem.** The two renormalizations at mass 0 commute with the reflections and with parity. If `P.tr` has mass 0 and `P.R` is the map
+of `exists_one`, one may take its coefficients for `D.R` and `X.R0` (`covariant_of_ren`). For positive mass `P.R` has further subtractions of lower dimension, so there
+`exists_one` is used twice, on `P.tr` and on `massless P.tr`. `PlusRenormalized` holds in both cases (`plusRenormalized_of_one`). -/
 structure Renorm {P : Programme} (X : Xi.Auxiliary P) (D : BoundsSplit.Notes P.tr) : Prop where
   notes : Covariant D.R
   periodic : Covariant X.R0
   generators : D.G = homogeneous
   reflection : ∀ μ V, D.θ μ V = lrefl (μ - 1) V
   scalar : ∀ V, lpar V = -V → ∀ i N f, D.z i N V f = 0
+  linear : ∀ i N V, IsLinearMap ℂ (D.z i N V)
 
 theorem Renorm.conventions {P : Programme} {X : Xi.Auxiliary P} {D : BoundsSplit.Notes P.tr} (h : Renorm X D) : BoundsSplit.Conventions D :=
-  conventions_of_covariant h.notes h.generators h.reflection h.scalar
+  conventions_of_covariant h.notes h.generators h.reflection h.scalar h.linear
 
 end LatticeDag.OneMap

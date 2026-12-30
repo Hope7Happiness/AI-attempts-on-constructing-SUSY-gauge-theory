@@ -3,7 +3,7 @@ import LatticeDag.Prescriptions
 
 /-! Some leaves ask for data that can always be chosen, for example the logarithm of an integral. Each theorem here takes one such
 leaf and shows what is left of it when the data are chosen in the trivial way. This is no objection to the truth of a leaf. It says what a
-proof of the leaf would give, and which clause carries the content. Section 5 is about `FreeLimit` and `SectorFreeLimit` without a clause on
+proof of the leaf would give, and which clause carries the content. Section 4 is about `FreeLimit` and `SectorFreeLimit` without a clause on
 the size of `T q`: they are then statements about the number of null fields only. -/
 
 noncomputable section
@@ -62,48 +62,7 @@ theorem one_const {Z : ℕ → ℕ → ℝ} {𝓕 : Submodule ℂ Fam} {R' : Ren
 
 end prescriptions
 
-/-! ## 2. `Xi.TwistedPair`: `u` is the logarithm of the vacuum integral -/
-
-section twisted
-open Xi
-variable {P : Programme}
-
-/-- **`TwistedPair` without `u`**: the vacuum integral is positive and the pair is comparable with it. It gives no lower bound of the vacuum. -/
-theorem twistedPair_iff (X : Auxiliary P) : TwistedPair X ↔
-    ∃ c C : ℝ, 0 < c ∧ ∀ᶠ i in atTop, ∀ᶠ N in atTop, 0 < (Magnetic.vacuum (X.size N) (P.tr.β i N) 0).re ∧
-      c * (Magnetic.vacuum (X.size N) (P.tr.β i N) 0).re ≤ (pairInt X i N).re ∧
-      (pairInt X i N).re ≤ C * (Magnetic.vacuum (X.size N) (P.tr.β i N) 0).re := by
-  constructor
-  · rintro ⟨u, c, C, c0, h⟩
-    refine ⟨c / (|C| + 1), |C| / c, by positivity, ?_⟩
-    filter_upwards [h] with i hi
-    filter_upwards [hi] with N hN
-    obtain ⟨⟨v1, v2⟩, w1, w2⟩ := hN
-    set v := (Magnetic.vacuum (X.size N) (P.tr.β i N) 0).re
-    have e0 := Real.exp_pos (u i N)
-    set e := Real.exp (u i N)
-    have a : C * e ≤ |C| * e := mul_le_mul_of_nonneg_right (le_abs_self C) e0.le
-    refine ⟨(mul_pos c0 e0).trans_le v1, ?_, ?_⟩
-    · refine le_trans ?_ w1
-      rw [div_mul_eq_mul_div, div_le_iff₀ (by positivity)]
-      nlinarith [mul_le_mul_of_nonneg_left (v2.trans a) c0.le, mul_pos c0 e0]
-    · refine w2.trans (a.trans ?_)
-      rw [div_mul_eq_mul_div, le_div_iff₀ c0]
-      nlinarith [mul_le_mul_of_nonneg_left v1 (abs_nonneg C)]
-  · rintro ⟨c, C, c0, h⟩
-    refine ⟨fun i N => Real.log (Magnetic.vacuum (X.size N) (P.tr.β i N) 0).re, min c 1, max C 1, lt_min c0 one_pos, ?_⟩
-    filter_upwards [h] with i hi
-    filter_upwards [hi] with N hN
-    obtain ⟨v0, w1, w2⟩ := hN
-    rw [Real.exp_log v0]
-    refine ⟨⟨?_, ?_⟩, (mul_le_mul_of_nonneg_right (min_le_left c 1) v0.le).trans w1,
-      w2.trans (mul_le_mul_of_nonneg_right (le_max_left C 1) v0.le)⟩
-    · simpa using mul_le_mul_of_nonneg_right (min_le_right c 1) v0.le
-    · simpa using mul_le_mul_of_nonneg_right (le_max_right C 1) v0.le
-
-end twisted
-
-/-! ## 3. `Energy.BoxFlux`: with `Choice P.tr` one may take `κ = 0` -/
+/-! ## 2. `Energy.BoxFlux`: with `Choice P.tr` one may take `κ = 0` -/
 
 section flux
 open Energy GoT GoT.Theory
@@ -144,7 +103,7 @@ theorem boxFlux_iff {P : Programme} (ch : Choice P.tr) (n : FieldNodes.Names) : 
 
 end flux
 
-/-! ## 4. `Energy.BoxLimits.vacuum`: `w` is the logarithm of the vacuum integral and `H = 0` -/
+/-! ## 3. `Energy.BoxLimits.vacuum`: `w` is the logarithm of the vacuum integral and `H = 0` -/
 
 section boxes
 open Energy BoundsSplit
@@ -189,7 +148,7 @@ theorem sign_trivial {fam : CouplingFamily} (B : Boxes fam) :
 
 end boxes
 
-/-! ## 5. `FreeLimit` and `SectorFreeLimit`: `T q` can be an orthonormalization -/
+/-! ## 4. `FreeLimit` and `SectorFreeLimit`: `T q` can be an orthonormalization -/
 
 section gram
 
@@ -306,7 +265,7 @@ theorem freeLimit_of_bound {P : Programme} {E : Euclid P}
 
 end gram
 
-/-! ## 6. `HasNames`: names exist for every theory whose fields come from the lattice -/
+/-! ## 5. `HasNames`: names exist for every theory whose fields come from the lattice -/
 
 open FieldNodes in
 theorem exists_names {M : Mixture} (h : Function.Surjective M.read) : ∃ n, HasNames n M := by

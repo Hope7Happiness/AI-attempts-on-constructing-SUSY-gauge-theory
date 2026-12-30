@@ -18,7 +18,7 @@ map exists is proved from their properties (`exists_one`).
 | File | Nodes |
 |---|---|
 | `Selection.lean`, `CompactDefs.lean` | `Compactness`: **proved** by upstream's `compactness_late` (#1741). A limit exists if the bounds hold |
-| `Compact.lean` | tools: linearity, integrability, countable dense sets |
+| `Compact.lean` | tools: linearity, integrability, dense sets of test functions |
 | `Exchange.lean` | **proved**: words with the same value under the Berezin integral; exchange of odd letters |
 | `Bounds.lean` | `UniformBounds` |
 | `FieldNodes.lean` | `Tie`, `NullFields`, `FieldOperators`, `GradedLocality`, `LorentzRestored`, `FieldsInSectors` |
@@ -37,6 +37,7 @@ map exists is proved from their properties (`exists_one`).
 | `OneMap.lean`, `SameLimit.lean`, `Prescriptions.lean` | **proved**: one covariant renormalization for all dimensions, from the prescriptions of the notes (a mean over the finite group, then gluing). Leaves: `ReflectedIntegral`, `ParityOfLabels`. `Prescriptions` lists what the notes give; the prescriptions are not defined in Lean yet |
 | `Variation.lean` | **proved**: the total variation of a separated word is zero |
 | `XiKernel.lean`, `XiSymmetry.lean` | `EuclideanSymmetry` of the `ξ` part |
+| `RealWords.lean`, `TwistedReal.lean` | **proved**: the vacuum integral on the small torus is real |
 | `Xi.lean` | `PairSaturation`, `PlusField`, `PeriodicFunctional` of the `ξ` part |
 | `OneCoupling.lean` | **proved**: one coupling and one sequence of periods with vacuum energy to zero and bounded deficit |
 | `SectorNodes.lean` | `Disintegration`, `SectorExpansion`, `SectorContinuation`: from the mixture to one vacuum |

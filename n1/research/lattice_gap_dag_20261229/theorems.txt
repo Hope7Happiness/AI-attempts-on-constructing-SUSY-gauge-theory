@@ -11,7 +11,7 @@ Exchange.exchange Exchange.expect_of_null BoundsSplit.Model.leaves
 FieldNodes.Model.exists_model Sectors.Model.two_decomposes Sectors.Model.two_fibres
 pointProducts_of_vacua Xi.euclideanSymmetry_of_leaves
 one_coupling
-Charges.mirrorAnomaly_of_leaves Xi.pairSaturation_of_leaves Xi.plusField_of_leaves Xi.periodicFunctional_of_leaves
+Charges.mirrorAnomaly_of_leaves Xi.pairLower_of_leaves Xi.vacuum_real Xi.xi_of_lower Xi.plusField_of_leaves Xi.periodicFunctional_of_leaves
 final_of_family
 Energy.vacuumEnergyZero_of_leaves
 Energy.choice_of_leaves

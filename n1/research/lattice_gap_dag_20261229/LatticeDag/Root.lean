@@ -74,7 +74,6 @@ structure XiLeaves (P : Programme) (E : FieldNodes.Euclid P) (X : Xi.Auxiliary P
   words : Xi.SeparatedWords P E
   ward : Xi.EuclideanWard P
   pair : Xi.TwistedPair X
-  real : Xi.TwistedReal X
   renormalized : Xi.PlusRenormalized X
   phi : Xi.PhiIsPlus P
   mass : Xi.MassZero X
@@ -134,7 +133,7 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
   have ro := Ring.rotations_of_leaves _ lr cu la r.infinitesimal
   have sy := Xi.euclideanSymmetry_of_leaves fields closed chosen x.words x.ward
     (Charges.conserved_of_leaves fo lo lr su inj c.chiral c.variations) su inj mu cu r.exact c.spin c.action
-  have xi := Xi.xi_of_nodes X tie (Xi.clauses_of_nodes fo lo lr su mu an st cu ro) (Xi.pairSaturation_of_leaves x.pair x.real)
+  have xi := Xi.xi_of_lower X tie (Xi.clauses_of_nodes fo lo lr su mu an st cu ro) (Xi.pairLower_of_leaves x.pair)
     (Xi.periodicFunctional_of_leaves fields closed chosen x.words x.pair x.mass (OneMap.latticeParity_of_covariant X renorm.periodic parity) x.bound x.limits x.loc x.null x.same x.carried)
     (Xi.auxiliaryTransfer_of_leaves constant ward torus shell) (Xi.plusField_of_leaves x.renormalized x.phi) sy Xi.Pair.twoPointIsXi
   obtain ⟨tr, R, w, hw, h⟩ := existence_with P (fun _ => True) (BoundsSplit.selection_of_leaves b)

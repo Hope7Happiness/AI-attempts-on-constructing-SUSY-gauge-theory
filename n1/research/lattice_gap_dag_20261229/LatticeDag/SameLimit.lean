@@ -391,7 +391,8 @@ theorem par_odd (V : Label) : lpar (V - evenPart V) = -(V - evenPart V) := by
 
 /-- **`Conventions` for a covariant renormalization.** `D.θ μ` reflects the axis `μ` of `E4`, that is the lattice direction `μ - 1`. -/
 theorem conventions_of_covariant {D : BoundsSplit.Notes tr} (h : Covariant D.R) (G : D.G = homogeneous) (θ : ∀ μ V, D.θ μ V = lrefl (μ - 1) V)
-    (z : ∀ V, lpar V = -V → ∀ i N f, D.z i N V f = 0) : BoundsSplit.Conventions D where
+    (z : ∀ V, lpar V = -V → ∀ i N f, D.z i N V f = 0) (lin : ∀ i N V, IsLinearMap ℂ (D.z i N V)) : BoundsSplit.Conventions D where
+  linear := lin
   span := by
     rw [G, eq_top_iff]
     intro V _

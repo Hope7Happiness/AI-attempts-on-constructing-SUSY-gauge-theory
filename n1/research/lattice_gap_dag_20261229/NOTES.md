@@ -27,13 +27,21 @@
 ## Decisions
 - Choices are separate from leaves: `Choice`, `Chosen`, `Named`, `Renorm`, `AdjointIsReflection`. A choice is something the prover may arrange; it is not a claim.
 - All leaves speak of **one** programme `P`: the same trajectory serves the bounds, the vacuum energy and `ξ`. `final_of_family` picks the couplings.
-- `FilledNumerator` stays as it is. #1766 (draft) proves the steps after the renormalization-group estimates; the existence of its `Representation` is
-  equivalent to `FilledNumerator`, so it is no smaller leaf.
+- `FilledNumerator` stays as it is. #1766 (merged) proves the steps after the renormalization-group estimates and ends in our statement
+  (`XuGap.Filled.cell_bound`). The existence of its `Representation` is equivalent to `FilledNumerator`, so it is no smaller leaf; #1766 says the same.
+- `Notes.z i N V`, the scalar that is subtracted from a smeared field, is linear in the test function (`Conventions.linear`, `Renorm`). Before, it was an
+  arbitrary function.
+- `Compactness` comes from upstream's `compactness_late` (#1741). We keep only the finite cover (`Selection.lean`).
+- `TwistedPair` asks only for a positive vacuum and a lower bound of the pair. The upper bound in the notes is not used. That the vacuum of P is real is
+  proved (`TwistedReal.lean`).
 - `PowerDecay` is a step of an argument by contradiction. With `LogLower` it says the same as `AnomalyNonzero`.
 
 ## Open doubts
 - `LorentzFixed` has the weakest support among the sector leaves: it is false without locality.
 - Satisfiability is argued least well for `SameExpansion`, `NullInP` and `PlusCarried`.
 - No paper proof was found for: `MassZero` (clause `plus`), `PhiIsPlus`, `FluxAtRealTime`, `ParityOfLabels`, `LatticeParity`.
-- For fields of dimension 3.5 and higher no note converts contact terms.
+- **Contact terms.** The estimates of the notes are for self-ordered fields, our labels are ordinary polynomials. For dimension at most 5 the
+  difference is a number and the mean subtraction removes it (`post100_actual_physical_source34_20261230`). From dimension 7 on it need not be a number before
+  the integration. This contradicts no leaf, since the leaves speak about limits after the integration. But no paper proof was found that ordinary
+  polynomials of dimension 7 and higher obey the estimates (`FilledCells`, `Prescriptions`, and every leaf about all labels).
 - The upper and lower bound of the magnetic pair in the notes depends on estimates of November that were not checked again.

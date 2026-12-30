@@ -720,7 +720,7 @@ def centered (D : Notes tr) (i N : ℕ) (p : Mark) (U : Config ((massless tr).si
 /-- **Step B2, conventions; a theorem for a covariant renormalization (`OneMap.conventions_of_covariant`).** The generating labels `G` (monomials in the links, the gluino and their
 differences, with a definite parity, times the phases `±1, ±i`) span all labels, and the reflections act on finite sets of
 them. `D.θ` is not asked to be linear; the reflection of the notes is antilinear, and a linear one cannot satisfy
-`theta_theta` together with `ReflectionPositive`. The scalar of an odd label is 0. That two fields commute or anticommute inside a word is proved from this
+`theta_theta` together with `ReflectionPositive`. The scalar is linear in the test function, and 0 for an odd label. That two fields commute or anticommute inside a word is proved from this
 (`Conventions.perm`, file `Exchange`). It holds only under the integral, not in the free algebra `Obs`.
 Paper: OA `overlap_schedule_products_dec26.md` §§1-3 (the prescription), OA `overlap_antiperiodic_hierarchy_dec25.md`
 §4 (`Θ² = 1`). That one renormalization `D.R` of our type exists: `OneMap.exists_covariant`. -/
@@ -730,6 +730,7 @@ structure Conventions (D : Notes tr) : Prop where
   orbit : ∀ V ∈ D.G, ∃ 𝓥 : Finset Label, V ∈ 𝓥 ∧ (∀ W ∈ 𝓥, W ∈ D.G) ∧ ∀ μ, ∀ W ∈ 𝓥, D.θ μ W ∈ 𝓥
   parity : ∀ V ∈ D.G, ∃ p : ZMod 2, (∀ i N γ, D.R.ren i N V γ ∈ Exchange.RawPar p) ∧
     (p ≠ 0 → ∀ i N f, D.z i N V f = 0)
+  linear : ∀ i N V, IsLinearMap ℂ (D.z i N V)
 
 /-- A field of the notes has a definite parity. -/
 theorem Conventions.par {D : Notes tr} (hC : Conventions D) {V : Label} (hV : V ∈ D.G) :
@@ -783,8 +784,9 @@ torus, before the division, is at most `e^u K^(number of cells)`. The same `u` a
 this is the upper bound of the partition function.
 Paper: OA `overlap_schedule_limits_dec26.md` §3 (2)-(7) proves the bound for fields in every cell, already divided by the partition
 function, from the renormalization group estimates of U03 and U04. Those estimates are not proved unconditionally.
-The draft #1766 (`mass_gap_u04_filled_cells_20261229`) proves in Lean the steps after those estimates. Missing are the actual expansion, with entries,
-sheets and terms fixed by definitions, its identity with this integral, and the estimates in its `Sources` and `Account`. "There is a representation" is no
+#1766 (merged, `mass_gap_u04_filled_cells_20261229`) proves in Lean the steps after those estimates (`XuGap.Filled.cell_numerator`). Missing are the actual expansion, with entries,
+sheets and terms fixed by definitions (on paper: `post100_actual_physical_source33_20261230/B7`), its identity with this integral, and the
+estimates in its `Sources` and `Account`. A separate obligation about the chosen `D.R`: the single field of the notes is `D.R.smear` minus `D.z`. "There is a representation" is no
 smaller statement: with one entry that carries all labels it is equivalent to this bound.
 Owner: U03 and U04 (#1721, #1724, #1726; #1719 is open). Closest merged theorem: the audit of that proof in #1757,
 `post100_actual_physical_source27_20261230/B7/U1-1686-1713-actual-filled-every-cell-undivided-source-audit-dec30.md`, on paper. No Lean. -/
@@ -816,7 +818,8 @@ Paper: OA `overlap_schedule_limits_dec26.md` §3 (2)-(7) with OA `overlap_schedu
 Owner: upstream; Dot claimed it on #1686 on 2026-12-29, so change neither this statement nor what it is made of without a note there.
 Closest merged theorem: the audit of §3 (2)-(7) in #1757, on paper,
 `post100_actual_physical_source27_20261230/B7/U1-1686-1713-actual-filled-every-cell-undivided-source-audit-dec30.md`.
-Its cell walls are at `(n + 1/2) a₀`, ours at multiples of the cell side; whether that shift matters is asked on #1686. -/
+The shift of the cell walls by `a₀/2` in that audit does not matter: the unshifted cells of the later note
+`post100_actual_physical_source33_20261230/B7` are ours. -/
 def FilledCells (D : Notes tr) : Prop :=
   ∀ (𝓥 : Finset Label) (k m : ℕ) (δ : ℝ), (∀ V ∈ 𝓥, V ∈ D.G) → 0 < m → 0 < δ → ∃ (K : ℝ) (r : ℕ), 1 ≤ K ∧
     ∀ᶠ i in atTop, ∀ H : ℕ, tr.side i = 2 * H * (2 * m * D.a₀) → ∀ᶠ N in atTop, ∀ w : Word,
@@ -1178,7 +1181,7 @@ theorem to_unit {k : ℕ} {ρ ε : ℝ} (r : ℕ) {f : Fin k → Test} (hf : Adm
   set t : Fin k → ℝ := fun j => (norms r).sup (schwartzSeminormFamily ℂ E4 ℂ) (f j) + δ with ht
   have h0 : ∀ j, 0 < t j := fun j => by have := apply_nonneg ((norms r).sup (schwartzSeminormFamily ℂ E4 ℂ)) (f j); simp only [t]; linarith
   have hs : ∀ j, tsupport (((t j)⁻¹ : ℂ) • f j) ⊆ tsupport (f j) := fun j =>
-    (supp (tsupport (f j))).smul_mem _ (show f j ∈ supp (tsupport (f j)) from (subset_rfl : tsupport (f j) ⊆ tsupport (f j)))
+    closure_mono fun x hx h => hx (by simp [h])
   refine ⟨fun j => ((t j)⁻¹ : ℂ) • f j, ⟨fun j => (hs j).trans (hf.1 j), fun j j' hj x hx y hy =>
     hf.2 j j' hj x (hs j hx) y (hs j' hy)⟩, fun j q hq => ?_, fun R i N V => ?_⟩
   · rw [map_smul_eq_mul, norm_inv, Complex.norm_real, Real.norm_of_nonneg (h0 j).le, inv_mul_le_one₀ (h0 j)]

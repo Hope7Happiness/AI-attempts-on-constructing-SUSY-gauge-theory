@@ -42,7 +42,8 @@ namespace FieldNodes
 /-! ## Data -/
 
 /-- Operations on labels. In the notes they act on labels modulo null fields. They lift to labels, because
-representations of `SL2 × SL2` are completely reducible; the null part can be given the trivial action. -/
+representations of `SL2 × SL2` are completely reducible. The action on null labels is free except for the parity: `rot (-1, -1)` must be
+`-1` on every odd label, also on a null one, and `1` on every even label. So a null odd label cannot get the trivial action. -/
 structure Ops where
   star : Label →ₛₗ[starRingEnd ℂ] Label
   rot : SL2 × SL2 →* Module.End ℂ Label

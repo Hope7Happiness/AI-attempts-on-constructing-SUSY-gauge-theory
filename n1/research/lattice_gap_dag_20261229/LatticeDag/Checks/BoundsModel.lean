@@ -118,6 +118,11 @@ theorem conventions : Conventions D where
   parity V _ := ⟨0, fun i N γ => by
     show (0 : Raw) ∈ _
     exact zero_mem _, fun h => absurd rfl h⟩
+  linear _ _ _ := ⟨fun f g => by
+      show -∫ x, (f x + g x) = -(∫ x, f x) + -∫ x, g x
+      rw [integral_add f.integrable g.integrable, neg_add], fun c f => by
+      show -∫ x, c * f x = c * -∫ x, f x
+      rw [integral_const_mul, mul_neg]⟩
 
 theorem grid_ok : Grid D where
   pos := one_pos

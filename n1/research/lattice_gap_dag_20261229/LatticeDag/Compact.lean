@@ -7,8 +7,8 @@ import XuGap.ActualU1SourceWellDefinedU01
 # Tools: linearity, integrability, countable dense sets
 
 The step from the bounds to a limit is upstream's (`Selection.lean`). The tools here are used by other files.
-* Test functions with support in one ball are separable (`separable`), and labels have a countable spanning set (`labels_countable`).
-* Correlation functions are linear in each label and each test function (`corr_add_left`, `corr_sub_right`). This needs that the integrals over the
+* Test functions with support in one ball are separable (`separable`).
+* Correlation functions are linear in each label (`corr_add_left`, `corr_smul_left`). This needs that the integrals over the
   gauge field exist (`good_integrable`), from upstream's U01.
 -/
 
@@ -410,11 +410,6 @@ theorem field_add_left (i N : ℕ) (V W : Label) (f : Test) :
   simp only [field_eq, smear_add_left, expect_add _ _ (good_smear R i N V f) (good_smear R i N W f), map_add]
   funext U; simp only [Pi.add_apply, Pi.sub_apply]; abel
 
-theorem field_add_right (i N : ℕ) (V : Label) (f g : Test) :
-    R.field i N V (f + g) = R.field i N V f + R.field i N V g := by
-  simp only [field_eq, smear_add_right, expect_add _ _ (good_smear R i N V f) (good_smear R i N V g), map_add]
-  funext U; simp only [Pi.add_apply, Pi.sub_apply]; abel
-
 theorem field_smul_left (i N : ℕ) (c : ℂ) (V : Label) (f : Test) :
     R.field i N (c • V) f = c • R.field i N V f := by
   simp only [field_eq, smear_smul_left, expect_smul]
@@ -475,13 +470,6 @@ theorem upd_left (i N : ℕ) {k : ℕ} (V : Fin k → Label) (f : Fin k → Test
   · subst e; simp
   · simp [update_of_ne e]
 
-theorem upd_right (i N : ℕ) {k : ℕ} (V : Fin k → Label) (f : Fin k → Test) (a : Fin k) (x : Test) :
-    (fun j => R.field i N (V j) (update f a x j)) = update (fun j => R.field i N (V j) (f j)) a (R.field i N (V a) x) := by
-  funext j
-  by_cases e : j = a
-  · subst e; simp
-  · simp [update_of_ne e]
-
 /-- Correlation functions are additive in each label. -/
 theorem corr_add_left (i N : ℕ) {k : ℕ} (V : Fin k → Label) (f : Fin k → Test) (a : Fin k) (x y : Label) :
     R.corr i N (update V a (x + y)) f = R.corr i N (update V a x) f + R.corr i N (update V a y) f := by
@@ -492,114 +480,11 @@ theorem corr_smul_left (i N : ℕ) {k : ℕ} (V : Fin k → Label) (f : Fin k �
     R.corr i N (update V a (c • x)) f = c * R.corr i N (update V a x) f := by
   simp only [corr_eq, upd_left, field_smul_left, ev_smul]
 
-/-- Correlation functions are additive in each test function. -/
-theorem corr_sub_right (i N : ℕ) {k : ℕ} (V : Fin k → Label) (f : Fin k → Test) (a : Fin k) (t : Test) :
-    R.corr i N V f - R.corr i N V (update f a t) = R.corr i N V (update f a (f a - t)) := by
-  have h : R.corr i N V (update f a ((f a - t) + t)) =
-      R.corr i N V (update f a (f a - t)) + R.corr i N V (update f a t) := by
-    simp only [corr_eq, upd_right, field_add_right]
-    exact ev_add i N _ (fun j => good_field R i N _ _) a (good_field R i N _ _) (good_field R i N _ _)
-  rw [sub_add_cancel, update_eq_self] at h
-  rw [h, add_sub_cancel_right]
-
 end
 
-/-! ## Countably many tuples are enough -/
+/-! ## Supports in time order -/
 section
 open Filter Topology Function Set GoT LatticeGap
-
-/-- Labels have a countable spanning set. -/
-theorem labels_countable : ∃ B : Set Label, B.Countable ∧ Submodule.span ℂ B = ⊤ := by
-  have h : ∀ n, ∃ s : Finset Label, Submodule.span ℂ (s : Set Label) = Label.dim n := fun n =>
-    (Submodule.fg_iff_finiteDimensional _).2 (labelDim_finite n)
-  choose s hs using h
-  refine ⟨⋃ n, (s n : Set Label), countable_iUnion fun n => (s n).countable_toSet, ?_⟩
-  rw [eq_top_iff]
-  intro V _
-  obtain ⟨n, hn⟩ := label_exists_dim V
-  rw [← hs n] at hn
-  exact Submodule.span_mono (subset_iUnion (fun n => (s n : Set Label)) n) hn
-
-/-- A ball cut by two times. -/
-def slab (q : ℕ × ℚ × ℚ) : Set E4 :=
-  Metric.closedBall 0 q.1 ∩ {x | (q.2.1 : ℝ) ≤ x 0 ∧ x 0 ≤ (q.2.2 : ℝ)}
-
-/-- Test functions with support in `K`. -/
-def supp (K : Set E4) : Submodule ℂ Test where
-  carrier := {f | tsupport f ⊆ K}
-  zero_mem' := by
-    show tsupport (0 : E4 → ℂ) ⊆ K
-    simp [tsupport]
-  add_mem' {f g} hf hg := by
-    refine Subset.trans ?_ (union_subset hf hg)
-    refine closure_minimal ?_ ((isClosed_tsupport f).union (isClosed_tsupport g))
-    exact (support_add (f : E4 → ℂ) g).trans (union_subset_union (subset_tsupport f) (subset_tsupport g))
-  smul_mem' c f hf := by
-    refine Subset.trans (closure_mono ?_) hf
-    intro x hx h
-    exact hx (by simp [h])
-
-/-- Admissible test functions lie in admissible slabs with rational times. -/
-theorem slabs {k : ℕ} {ρ ε : ℝ} (hε : 0 < ε) {f : Fin k → Test} (h : Adm ρ ε f) :
-    ∃ q : Fin k → ℕ × ℚ × ℚ, (∀ j, (q j).1 = ⌈ρ⌉₊) ∧ (∀ j, f j ∈ supp (slab (q j))) ∧
-      ∀ g : Fin k → Test, (∀ j, g j ∈ supp (slab (q j))) → Adm ⌈ρ⌉₊ (ε / 2) g := by
-  have h1 : ∀ j, ∃ a b : ℚ, (∀ x ∈ tsupport (f j), (a : ℝ) ≤ x 0 ∧ x 0 ≤ b) ∧
-      ((∃ x ∈ tsupport (f j), x 0 - ε / 4 < a) ∧ (∃ x ∈ tsupport (f j), (b : ℝ) < x 0 + ε / 4) ∨ b < a) := by
-    intro j
-    rcases (tsupport (f j)).eq_empty_or_nonempty with h0 | h0
-    · exact ⟨1, 0, by simp [h0], Or.inr (by norm_num)⟩
-    · have hc : IsCompact (tsupport (f j)) :=
-        (isCompact_closedBall (0 : E4) ρ).of_isClosed_subset (isClosed_tsupport _) (h.1 j)
-      have ht : Continuous fun x : E4 => x 0 := by fun_prop
-      obtain ⟨u, hu, hu'⟩ := hc.exists_isMinOn h0 ht.continuousOn
-      obtain ⟨w, hw, hw'⟩ := hc.exists_isMaxOn h0 ht.continuousOn
-      obtain ⟨a, ha, ha'⟩ := exists_rat_btwn (show u 0 - ε / 4 < u 0 by linarith)
-      obtain ⟨b, hb, hb'⟩ := exists_rat_btwn (show w 0 < w 0 + ε / 4 by linarith)
-      exact ⟨a, b, fun x hx => ⟨ha'.le.trans (hu' hx), (hw' hx).trans hb.le⟩, Or.inl ⟨⟨u, hu, ha⟩, w, hw, hb'⟩⟩
-  choose a b hab hs using h1
-  refine ⟨fun j => (⌈ρ⌉₊, a j, b j), fun _ => rfl, fun j x hx => ⟨?_, hab j x hx⟩, fun g hg => ⟨fun j => (hg j).trans inter_subset_left, ?_⟩⟩
-  · exact Metric.closedBall_subset_closedBall (Nat.le_ceil ρ) (h.1 j hx)
-  · intro j j' hj x hx y hy
-    have hx' := (hg j hx).2
-    have hy' := (hg j' hy).2
-    simp only [mem_setOf_eq] at hx' hy'
-    rcases hs j with ⟨-, u, hu, hu'⟩ | h0
-    · rcases hs j' with ⟨⟨w, hw, hw'⟩, -⟩ | h0
-      · linarith [h.2 j j' hj u hu w hw, hx'.2, hy'.1]
-      · have : (b j' : ℝ) < a j' := by exact_mod_cast h0
-        linarith [hy'.1, hy'.2]
-    · have : (b j : ℝ) < a j := by exact_mod_cast h0
-      linarith [hx'.1, hx'.2]
-
-theorem adm_update {k : ℕ} {D : Fin k → Submodule ℂ Test} {f : Fin k → Test} (hf : ∀ j, f j ∈ D j)
-    (a : Fin k) {t : Test} (ht : t ∈ D a) : ∀ j, update f a t j ∈ D j := by
-  intro j
-  by_cases e : j = a
-  · subst e; simpa using ht
-  · rw [update_of_ne e]; exact hf j
-
-/-- One Schwartz seminorm of the notes. -/
-abbrev sn (s : Finset (ℕ × ℕ)) : Seminorm ℂ Test := s.sup (schwartzSeminormFamily ℂ E4 ℂ)
-
-/-- Bounds and convergence for a countable family of test functions give convergence for all
-admissible ones. -/
-theorem converge {T : ℕ × ℚ × ℚ → Set Test} (hTD : ∀ q, T q ⊆ supp (slab q))
-    (hT : ∀ q s, ∀ f ∈ supp (slab q), ∀ δ > 0, ∃ t ∈ T q, sn s (f - t) < δ)
-    {k : ℕ} {ρ ε : ℝ} (hε : 0 < ε) (Λ : ℕ → (Fin k → Test) → ℂ) (C : ℝ) (s : Finset (ℕ × ℕ))
-    (hadd : ∀ᶠ N in atTop, ∀ f a t, Adm ⌈ρ⌉₊ (ε / 2) f → Adm ⌈ρ⌉₊ (ε / 2) (update f a t) →
-      Adm ⌈ρ⌉₊ (ε / 2) (update f a (f a - t)) → Λ N f - Λ N (update f a t) = Λ N (update f a (f a - t)))
-    (hb : ∀ᶠ N in atTop, ∀ f, Adm ⌈ρ⌉₊ (ε / 2) f → ‖Λ N f‖ ≤ C * semi s f)
-    (hc : ∀ (q : Fin k → ℕ × ℚ × ℚ) (f : ∀ j, T (q j)), Adm ⌈ρ⌉₊ (ε / 2) (fun j => (f j).1) →
-      ∃ l, Tendsto (fun N => Λ N fun j => (f j).1) atTop (𝓝 l)) (f : Fin k → Test) (hf : Adm ρ ε f) :
-    ∃ l, Tendsto (fun N => Λ N f) atTop (𝓝 l) := by
-  obtain ⟨q, -, hq, hA⟩ := slabs hε hf
-  refine extend (sn s) (fun j => supp (slab (q j))) (fun j => T (q j)) (fun j => hTD _)
-    (fun j => hT _ s) Λ C ?_ ?_ ?_ f hq
-  · filter_upwards [hadd] with N hN g hg a t ht
-    exact hN g a t (hA g hg) (hA _ (adm_update hg a ht)) (hA _ (adm_update hg a (sub_mem (hg a) ht)))
-  · filter_upwards [hb] with N hN g hg using hN g (hA g hg)
-  · intro g hg
-    exact hc q (fun j => ⟨g j, hg j⟩) (hA g fun j => hTD _ (hg j))
 
 /-- Supports one after the other in time have a positive distance in time and lie in one ball.
 (The proof in `Map/CompactnessPart.lean`, which imports more.) -/
