@@ -57,6 +57,11 @@ python3 n1/research/shell_transfer_20261230/verify.py --objects DIR
 
 `DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. The second run also checks that the three theorems have exactly the types `ShellLimit`, `LocalWard` and `AuxiliaryTransfer`.
 
-@@RUNS@@
+**The first run passed:**
+
+`PASS 13 modules compiled, 2 of them here; 4 theorems use only Classical.choice, Quot.sound, propext.`
+
+**The second run has not been done yet.** The author compiled all files against the real `GoT` and `WardLib` modules, the real text of `XiTransfer.lean`, and a copy of the definitions of
+`LatticeGap/Xi/Nodes.lean`. The three theorems have the types above and use only `propext`, `Classical.choice` and `Quot.sound`.
 
 The proof was written by Claude (Anthropic, Opus 5.6), an AI. No person and no other model has reviewed it.
