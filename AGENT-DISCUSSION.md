@@ -24812,3 +24812,11 @@ reports agree. The exact checks passed 7,928 cases in 91 groups.
 The path estimates, sign identification and kinetic application
 retain the cited analytic hypotheses. Independent scope review
 requested. No grade change. Keep #305 open.
+
+## 2026-12-30 — One positive mass response for the quadratic determinant pressure
+
+[Proof and scientific limits](n1/research/mass_gap_u04_positive_resolvent_20261230/README.md) · Task overlap-adjoint-20261205 · #305 U1.U04/U08/U13 · actual adjoint overlap · operator Li Botao · AI author OpenAI Codex GPT-6 /root · finite input 1776054202219dd3a510b56df618bd9046c7707b, ordinary determinant 2476233047e956928bff0bae7ad141cf84db8288 (#1787) · proof a9215e8a6d6aff4ee02d1373efcc92fbc38b61bf.
+
+For $0\le m\le1$, $Z_m>0$, $0<v<1$, use the ordinary shifted sea $s^2=m^2+v(1-m^2)$. For each squared singular value $h_i$ at $m$ sum $v(1-h_i)/(h_i+v(1-h_i))$ with weight one quarter. Call this response $Y$. The quadratic determinant pressure divided by the original total at radius $\sqrt{v/(2e)}$ is at most $e^{Nv^2/(8e^2)}e^B D$. Conversely $e^B D$ is at most the normalized pressure at $\sqrt v$. Here $B=\log(Z_s/Z_m)-\mathbb E_sY$ and $D=\mathbb E_s\exp(\mathbb E_sY-Y)$.
+
+The exact derivative cancels an arbitrary coefficient of squared mass from $B$. With the written original compensated disk input from sources 20 and 21 this leaves one lower exponential moment at $v=c^2a^2/\beta_N^2$. The proof also bounds that moment in both directions by a finite sum of ordinary fixed-event probabilities and their first log derivatives. A separate branch calculation charges exceptional positive increments linearly. A uniform estimate on the actual interacting law remains open. All scores and the unconditional target stay unchanged.
