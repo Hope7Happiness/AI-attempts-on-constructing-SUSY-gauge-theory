@@ -213,11 +213,33 @@ factor $M_{0,N}^{-\epsilon}$. $\square$
 Since $E_NM_{0,N}^{-\epsilon}\to0$, at a fixed period the words of these `Raw` fields at mass $m$ have the same limits as the ordered ones, and by Mixed (4) the same as at mass zero. This is what `MassComparison` asks of the contact terms. It is conditional on the D01 packet. I read Mixed §§1–4 and
 did not check its inputs.
 
+**Corollary 5 (any supports at a fixed period, mass $m$).** *Take at most $k$ labels from a fixed finite set and $\delta_0>0$. Assume the inputs of Proposition 4, and at mass zero those of the
+[note on the small torus](../small_torus_contacts_20261230/README.md), Theorem 2 A. There are $r$, depending only on the labels, and $\epsilon>0$ such that for each selected period $d$ there are $C_d,N_d$ with*
+$$
+  \Big|\Big\langle\prod_i\Phi^{\rm raw}_{i,m}\Big\rangle_m-\Big\langle\prod_i\Phi_{i,m}\Big\rangle_m\Big|\le C_d\,E_N\,M_{0,N}^{-\epsilon}\qquad(N\ge N_d),                               \tag{13}
+$$
+*uniformly in test functions with $C^r$ norm at most one and supports in the box at mutual distance at least $\delta_0$. Here $\Phi_{i,m}$ are the ordered fields with the subtractions and scalars of Mixed §1, and
+$\Phi^{\rm raw}_{i,m}=\Phi_{i,m}+\rho_{i,m}$, where $\rho_{i,m}$ is the rest of Proposition 4 with its scalars subtracted by the same rule.*
+
+*Proof.* For $N\ge N_d$ the stencils of different labels have no common site, so no contact between labels is lost. Expand the product. In a term with at least one $\rho_{i,m}$ give each label its own source, and take for $p_I$ the
+finite order of the whole word. This changes nothing in Proposition 4, since from the order of one field on there is no reading. Choose its $\epsilon$ below the smallest loss that Mixed §2 uses for one input; $\rho_{i,m}$ does not depend on $\epsilon$.
+
+* *Degree zero in the mass.* This is Theorem 2 A.
+* *Degrees $1\le p<p_I$.* By Proposition 4 the arrays of $\rho_{i,m}$ obey the bound that Mixed (2) has for one label, times $M_{0,N}^{-\epsilon}$. The induction of Mixed §2 uses a label only through this bound, and each term is linear in each label.
+  So the mixed arrays and their numbers get one factor $M_{0,N}^{-\epsilon}$ for each $\rho_{i,m}$.
+* *Degrees from $p_I$ on.* The same holds for the tail Mixed (3), which is linear in the external group.
+* *Numbers of several labels.* The subtracted ones are products of jets of the profiles at one point (Products (8)). They vanish for disjoint supports.
+
+At a fixed late level the density of such a term is at most $C_{s,d}E_NM_{0,N}^{-\epsilon}$ relative to the vacuum, and the vacuum at mass $m$ is bounded below at a fixed period, both as in Mixed §4. Integrate the levels below. $\square$
+
+By Mixed (4) the ordered words at mass $m$ and at mass zero have the same limit, uniformly on the same sets of tests. A change of the scalar of one field by $o(1)$, for example to the one that `tiedScalar` takes, changes no limit,
+since each of the finitely many shorter words is bounded.
+
 ## 6. What this gives and what it does not
 
 * `ContactIsLower`, in the form (10) and (12), for all dimensions, for the massless antiperiodic torus. In WANTED this removes the special restriction on dimension 7 and more for the leaves about the
   massless fields of the notes, first `FilledCells`. Those leaves stay **conditional** on the November estimates and are **not formalized**.
-* The same at the residual mass, §5, conditional also on #1628.
+* The same at the residual mass, §5, conditional also on #1628. Corollary 5 is the part `massive` of the leaf `Contact` in [#1952](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1952).
 * The small periodic torus, and a bound at a fixed period without cells, are treated in the [note on the small torus](../small_torus_contacts_20261230/README.md), by another session.
 * `Prescriptions` still needs its definition in Lean. With $\Phi^{\rm raw}$ its fields equal the ordered ones up to a field that is zero in the limit.
 * WANTED also says that the estimates on marked arrays have not been read for orders above five. That sentence is from the note of 25 December. [Marks](../overlap_adjoint_20261205/overlap_order_marks_dec26.md) Propositions 1–2 and Columns state them for each
@@ -249,5 +271,6 @@ caught. The twelfth reverses the order of the differences in both slots, which l
 * Before (5): the reason for Columns (3) is given for the levels below $N$ also.
 * (9) is stated for a given loss $\sigma$ and factor $\Lambda$, and the exponent in Proposition 4 grows with the degree.
 * The map `ren` is defined on homogeneous parts.
+* Corollary 5 is new. The first version had one sentence for it.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
