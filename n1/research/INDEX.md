@@ -385,6 +385,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u07_conditioned_observer_20261229`](mass_gap_u07_conditioned_observer_20261229) | 83 | Reading the low modes after conditioning on occupied fermion pairs |  |
 | [`n1/research/mass_gap_u07_cross_family_decision_20261230`](mass_gap_u07_cross_family_decision_20261230) | 4 | U1.U07: cross-family ACCEPT at 3/4, on the reading that the observer may move with the cutoff |  |
 | [`n1/research/mass_gap_u07_exact_low_transport_20261229`](mass_gap_u07_exact_low_transport_20261229) | 95 | Exact low reconstruction and finite-range readings on the same sea history |  |
+| [`n1/research/mass_gap_u07_odd_source_band_rank_20261230`](mass_gap_u07_odd_source_band_rank_20261230) | 48 | How many modes must a physical reading retain? |  |
 | [`n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230`](mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230) | 11 | U07 candidate: uniform low Gram and true kinetic complement with original moving halo observer |  |
 | [`n1/research/mass_gap_u08_filtered_exterior_rows_20261229`](mass_gap_u08_filtered_exterior_rows_20261229) | 32 | Resolving spectral endpoints of the complete retained fermion vector |  |
 | [`n1/research/mass_gap_u08_filtered_exterior_rows_independent_replay_20261230`](mass_gap_u08_filtered_exterior_rows_independent_replay_20261230) | 8 | Independent filtered exterior endpoint scientific scope and original strict replay for #1716 |  |
