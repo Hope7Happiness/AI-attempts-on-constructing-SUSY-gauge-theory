@@ -172,18 +172,42 @@ $O_d(\eta_N)$. For the first part see the [note on mean values](../post100_actua
 polynomials are gauge invariant of dimension $w'\le w-|\alpha|$, which is `ren_dim`. Since $|c'|\le2|c|$, `ren_bound` holds by the same computation as for $c$ in
 the Dictionary §1.
 
-## 5. What this gives and what it does not
+## 5. The small positive mass
+
+Here $m=a_N\varrho$ is the residual mass of the [D01 packet](../mass_gap_d01_common_residual_trajectory_20261229/products.md), blob `66517c580bb313e7e39b2dd7e772f139223d7f7b`, called Mixed below. $E_N$ is its loss, smaller than
+every power of $a_N^{-1}$ and of $\varrho^{-1}$.
+
+*The contact.* By (1) of its [source note](../mass_gap_d01_vanishing_sea_mass_20261229/source.md), blob `74fb77bf805a2f4a52abec18c636b0a808baaa30`, the contact is still $C^{-1}$, and each ordered letter gets the factor
+$\sqrt{1-m}$. Give the coefficient of a polynomial with $k$ letters the factor $(1-m)^{-k/2}$. Then (2) holds with $J/(1-m)$ in the place of $J$, and §3 is unchanged. The mass now acts only through the
+factor $U_{a\varrho}$ on the ket.
+
+**Proposition 4.** *Assume the estimates Mixed (1)–(3). For one field, let $p_I$ be the finite order in Mixed §1. There are vectors $c'^{(p)}$, $0\le p<p_I$, with top dimension $w-p$ and $c'^{(0)}=c'$, such that*
+$$
+  \mathcal R_N\Big[\sum_{p<p_I}\varrho^{\,p}c'^{(p)}\Big]=(\text{the ordered field with the subtractions of Mixed at mass }m)+\text{number}+:\!\rho_m\!:,
+$$
+*and the array of $\rho_m$ of mass degree $p$ at level $s$ is at most $E_NM_{0,N}^{-\epsilon}\varrho^{\,p}M_{0,s}^{\,w-p-4+4\epsilon}$ for some $\epsilon>0$.*
+
+*Proof.* Induct on $p$. For $p=0$ this is (8) and (9). Suppose the degrees below $p$ are done. The array of degree $p$ is forced, by the rooted step of Mixed §2, by arrays of the rest of lower degree, each with one input of the rest and otherwise pure
+mass inputs (1) there. So the forcing has the bound in the claim. Solve Products (4) with top dimension $w-p$ and no reading at $r$. This gives a bounded solution and an ordered local term $\mathcal D_N[v]$ at the start, with
+$|v|\le E_NM_{0,N}^{-\epsilon}M_{0,N}^{w-p-4+4\epsilon}$. Subtract it, together with the ordered subtraction of Mixed of the same degree if it is not yet included. By (7) and (8) an ordered local term is $\mathcal R_N$ of a vector of the same size, up to a
+number and a rest that starts at degree $p$. That rest obeys (9) in degree $p$ and is an input for the degrees above $p$ only. From $p_I$ on there is no reading, and the tail argument Mixed §3 is linear in the external label, so it keeps the
+factor $M_{0,N}^{-\epsilon}$. $\square$
+
+Since $E_NM_{0,N}^{-\epsilon}\to0$, at a fixed period the words of these `Raw` fields at mass $m$ have the same limits as the ordered ones, and by Mixed (4) the same as at mass zero. This is what `MassComparison` asks of the contact terms. It is conditional on the D01 packet. I read Mixed §§1–4 and
+did not check its inputs.
+
+## 6. What this gives and what it does not
 
 * `ContactIsLower`, in the form (10) and (12), for all dimensions, for the massless antiperiodic torus. In WANTED this removes the special restriction on dimension 7 and more for the leaves about the
   massless fields of the notes, first `FilledCells`. Those leaves stay **conditional** on the November estimates and are **not formalized**.
-* Not checked: the comparison at positive mass (`MassComparison`, #1628) and the small periodic torus (`PeriodicBound`, `PeriodicLimits`, `NullInP`, `PlusCarried`). The argument applies there if the maps of that flow satisfy Columns (3), (5), (8). I did not
-  verify this.
+* The same at the residual mass, §5, conditional also on #1628.
+* Not checked: the small periodic torus (`PeriodicBound`, `PeriodicLimits`, `NullInP`, `PlusCarried`). The argument applies there if the maps of that flow satisfy Columns (3), (5), (8). I did not verify this.
 * `Prescriptions` still needs its definition in Lean. With $\Phi^{\rm raw}$ its fields equal the ordered ones up to a field that is zero in the limit.
 * WANTED also says that the estimates on marked arrays have not been read for orders above five. That sentence is from the note of 25 December. [Marks](../overlap_adjoint_20261205/overlap_order_marks_dec26.md) Propositions 1–2 and Columns state them for each
   fixed order. They have a recorded review inside the author's family.
 * The constants depend on the label. No gate is completed and no score changes.
 
-## 6. Check
+## 7. Check
 
     python3 -I -B check_contact_is_lower.py
 
@@ -196,7 +220,7 @@ the Dictionary §1.
   gains one power per level. If only the readings at the start are removed, the lowest dimension grows back.
 * **D.** The exponents in (9), in the sums and in Theorem 3.
 
-It does not test Lemma 1's bound, the estimates of the notes, or Theorem 3. Twelve deliberate errors were put into the script. Eleven were
+It does not test Lemma 1's bound, the estimates of the notes, Theorem 3 or §5. Twelve deliberate errors were put into the script. Eleven were
 caught. The twelfth reverses the order of the differences in both slots, which leaves (3) unchanged.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
