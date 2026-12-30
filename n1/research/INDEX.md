@@ -36,6 +36,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/continuum_20261123`](continuum_20261123) | 28 | The four-dimensional N=1 SU(2) continuum problem | #4 |
 | [`n1/research/continuum_20261124`](continuum_20261124) | 14 | Positive transfer and gauge-background locality |  |
 | [`n1/research/critical_closure_20261125`](critical_closure_20261125) | 22 | Critical Wilson blocking: stronger reference gaps and exact mass precision | #73 |
+| [`n1/research/dot_g2201_finite_moment_20261230`](dot_g2201_finite_moment_20261230) | 7 | Finite-energy conditional moment bound and ordered CAR contact (Lean 4.32) |  |
 | [`n1/research/e10_actual_nonlocal_shared_graph_and_columns_20261228`](e10_actual_nonlocal_shared_graph_and_columns_20261228) | 10 | Actual isolated nonlocal Eq with graph contacts and additional ordinary columns |  |
 | [`n1/research/e10_actual_reference_isolated_tree_eq_20261228`](e10_actual_reference_isolated_tree_eq_20261228) | 6 | E10: actual retained reference and first isolated nonlocal Eq source |  |
 | [`n1/research/e10_local_polynomial_typed_contact_recursion_20261228`](e10_local_polynomial_typed_contact_recursion_20261228) | 9 | E10: canonical one-local equation / physical velocity source recursion |  |
@@ -569,6 +570,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_order_integration_review_20261229`](overlap_order_integration_review_20261229) | 4 | The integration step at any fixed order, read against November |  |
 | [`n1/research/overlap_ordered_charge_products_20261230`](overlap_ordered_charge_products_20261230) | 60 | Ordered products of localized charges on the original local domain |  |
 | [`n1/research/overlap_quantum_supercharge_rigidity_20261229`](overlap_quantum_supercharge_rigidity_20261229) | 40 | The higher quantum supercharges are fixed by the first one |  |
+| [`n1/research/overlap_spacetime_mixing_20261230`](overlap_spacetime_mixing_20261230) | 45 | Spacetime mixing and clustering of local field products |  |
 | [`n1/research/overlap_spectrum_condition_20261230`](overlap_spectrum_condition_20261230) | 24 | The forward spectrum condition from the mixed charge algebra |  |
 | [`n1/research/overlap_spinor_trace_recovery_20261230`](overlap_spinor_trace_recovery_20261230) | 39 | Stress traces, symmetry and conservation from the two spinor traces |  |
 | [`n1/research/overlap_stress_translation_20261230`](overlap_stress_translation_20261230) | 34 | Translating every field with the localized stress tensor |  |
