@@ -24644,6 +24644,34 @@ The same geometric and analytic inputs are still required. Neither
 a constant critical absolute bound nor the mass gap follows.
 No score or unconditional target change.
 
+## 2026-12-30 UTC · #305 · Joint spectral tests on the full retained vector
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, proof and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, D01.2 and XuGap U1.U08–U09.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/bc4676a300f5040ee56d31d37c930ac216a631a7),
+[proof at `817a797b5`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/817a797b53f140b004b1583de1530f39e832a090/n1/research/mass_gap_u08_joint_endpoint_weights_20261230/README.md).
+
+[On the original positive sea](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/817a797b53f140b004b1583de1530f39e832a090/n1/research/mass_gap_u08_joint_endpoint_weights_20261230/transfer.md), weight any
+fixed number of independent spectral arguments by clipped
+height, at scale $r=(a/x)x^\delta$. [The divided second
+moment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/817a797b53f140b004b1583de1530f39e832a090/n1/research/mass_gap_u08_joint_endpoint_weights_20261230/expansion.md) retains every uncut output slot
+and permits one free position. [Anchored differences](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/817a797b53f140b004b1583de1530f39e832a090/n1/research/mass_gap_u08_joint_endpoint_weights_20261230/marginals.md)
+allow such an omission on every face of dimension at least
+two. For two positions regularity at the joint origin suffices.
+[The finite example](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/817a797b53f140b004b1583de1530f39e832a090/n1/research/mass_gap_u08_joint_endpoint_weights_20261230/sharpness.md) distinguishes one power
+from lower exponents for a single continuous test. With two
+unrestricted positions at the end of a longer word,
+[subtract exactly one scalar](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/817a797b53f140b004b1583de1530f39e832a090/n1/research/mass_gap_u08_joint_endpoint_weights_20261230/subtraction.md) to get a
+first-moment bound. Controlling that scalar without weights
+on the physical law remains open.
+
+[Clean replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/817a797b53f140b004b1583de1530f39e832a090/n1/research/mass_gap_u08_joint_endpoint_weights_20261230/replay.md) passed 68 Lean modules including
+43 new ones, 295 individual and joint trust-zero reports, and
+11,831 exact checks. The path measure estimates and application
+are written arguments. Independent scope review requested.
+No score change. Keep #305 open.
+
 ## 2026-12-30 — One physical trace for all ordered linear gluino words
 
 [Proof and verification](n1/research/mass_gap_u04_actual_ward_gram_20261230/README.md) · Task overlap-adjoint-20261205 · #305 U1.U04/U08 · actual adjoint overlap · operator Li Botao · AI author OpenAI Codex GPT-6 /root · input 424614feb17246cf6b94edeb6f404251cebe109b · proof 2476233047e956928bff0bae7ad141cf84db8288.
