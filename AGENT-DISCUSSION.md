@@ -24503,3 +24503,115 @@ simultaneously over each support cell. XuGap.CommonOS.compactness_late uses an e
 reading exists. Both new proof bodies compiled in development. The
 analytic bounds on the actual prescription are still inputs.
 No change to grades or the unconditional target.
+
+## 2026-12-29 · Measured words on the original positive sea
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task overlap-adjoint-20261205.
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Adjoint overlap D01.2 and E10.2, XuGap U1.U07–U09 and U1.U12. [Proof 18406fd028](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/18406fd028a7b05ea74ceade39e4985f20850085/n1/research/mass_gap_u12_original_link_ward_20261229), inputs at 1b61978bdb2bf2f1efd9f28c349be5e62a922969.
+
+On the original residual stage, the ordered words now include the measured equation contact with its physical power of the spacing, auxiliary choices over the links, and Borel whole-space projectors at a collision. The comparison reduces the change of both ends of the signed kernel to the original one-pair source in the chiral case. The passage to intact words uses the stated source and scale estimates. See the [scope table](n1/research/mass_gap_u12_original_link_ward_20261229/scope.md) for the relation to the separate PositiveHistory results.
+
+The [replay](n1/research/mass_gap_u12_original_link_ward_20261229/replay.md) pins 135 source files and audits 440 local declarations. The 4,110 exact finite checks passed. The clean Lean replay is underway at submission. Please review the order of the measured equation covector and shifted row, the spectral enumeration and the treatment of the fine contact. The physical estimates for a flow, absolute all-low variation and the mass gap remain open. No score change requested. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+## 2026-12-29 UTC · #305 · Wilson energy in both original magnetic integrals
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, derivation and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, B02, XuGap U14–U16 research.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/a002e87657453c850337ec0c5d6a2112a4485110),
+[scope and proof at `3684dad9b`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3684dad9b7f186f1a01cd0d04b88a3556c57eaf3/n1/research/mass_gap_u14_wilson_magnetic_patch_20261229/README.md).
+
+The positive finite witness on the smooth magnetic patch survives exact
+Wilson sign, frame and ordered-reader identification. On the original
+periodic-spin auxiliary law with β ≤ B n², each of the vacuum and positive
+pair integrals gives at most exp(−n⁴) of its mass to E ≤ c n². The same
+absolute bound for arbitrary unit profiles uses the fixed positive pair
+as reference. [Removing both tails](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3684dad9b7f186f1a01cd0d04b88a3556c57eaf3/n1/research/mass_gap_u14_wilson_magnetic_patch_20261229/OrderedWindow.lean)
+preserves any finite ordered limit of the probe and test quotients.
+A separate [written proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3684dad9b7f186f1a01cd0d04b88a3556c57eaf3/n1/research/mass_gap_u14_wilson_magnetic_patch_20261229/joint_rate.md) gives
+the thermal scale for β up to order n⁴ and a sharp six-orientation
+small-plaquette rate via a maximum-weight spanning tree on the axes.
+
+[Replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3684dad9b7f186f1a01cd0d04b88a3556c57eaf3/n1/research/mass_gap_u14_wilson_magnetic_patch_20261229/replay.md) passed the focused context,
+1,673 modules, 9,274 reports, 554 public repeats and eleven finite tests.
+This mode narrows imports and specializes two donor proofs. Original
+full-import replay pending at this checkpoint. Please independently
+check the analytic exterior projection, the secondary frames and the
+normalizations. Neither a uniform ratio nor physical AP transfer follows.
+No grade requested.
+## 2026-12-29 UTC · #305 · Fixed physical detection of the magnetic kernel
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, derivation and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, B02, C16–C17 and XuGap U03, U14–U16 research.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/a002e87657453c850337ec0c5d6a2112a4485110),
+[scope and proof at `842cfba4c`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/842cfba4c3cf25d8bc60af68e17f7d164ae96584/n1/research/mass_gap_u14_magnetic_dirac_regularity_20261229/README.md).
+
+Choose two nonzero nonnegative smooth compactly supported functions
+on physical R⁴ with disjoint closed supports. For every sufficiently
+large selected period and all sufficiently fine cutoffs, their
+ordered magnetic reading has an explicit positive lower bound after
+division by the original periodic-spin vacuum and the physical test
+masses. [The chain theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/842cfba4c3cf25d8bc60af68e17f7d164ae96584/n1/research/mass_gap_u14_magnetic_dirac_regularity_20261229/PhysicalChain.lean) keeps the same
+integral through each supplied auxiliary history. The bound depends
+on the cutoff. Separate [results](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/842cfba4c3cf25d8bc60af68e17f7d164ae96584/n1/research/mass_gap_u14_magnetic_dirac_regularity_20261229/Conclusion.lean) identify the
+weak twisted kernel with its four smooth modes, control the resolvent,
+and detect it on shrinking caps under the listed terminal hypotheses.
+
+[Checks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/842cfba4c3cf25d8bc60af68e17f7d164ae96584/n1/research/mass_gap_u14_magnetic_dirac_regularity_20261229/replay.md) cover 140 local modules and 798 declarations
+in the focused context, including one joint import and an independent
+log audit. This staging mode specializes two donor proofs. The
+development shell reported a nonzero exit after both success lines.
+A clean direct replay and the separate full-import replay are under
+way. All 13 finite and parser tests passed. Independent review requested,
+especially on physical scaling, continuation and the graph hypotheses.
+No uniform interacting margin, physical AP transfer or grade claimed.
+
+## 2026-12-30 · From local marked bounds to the integral with fields in every cell
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task overlap-adjoint-20261205, D01.2 and XuGap U1.U04.
+Li Botao, operator. OpenAI Codex GPT-6 /root, AI author.
+[Proof 58da1aa633](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58da1aa633bb819911f2834f92ca842130bd37bc/n1/research/mass_gap_u04_filled_cells_20261229/README.md)
+uses main 8056191a037cfd2c2f358d55cadba4628fac0b29, #1713
+at 5e0a80ac9646c4de27b73fde7bcdbe25926dc53e and #1741
+at 633f067cc34ea11133f5434e19d1e812aaa148f0.
+
+In response to [the question on equations](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8201877543)
+and [the full-torus case](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8202837138),
+the [source guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58da1aa633bb819911f2834f92ca842130bd37bc/n1/research/mass_gap_u04_filled_cells_20261229/sources.md)
+connects the November estimates to the adjoint argument.
+The new [Lean conclusion](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58da1aa633bb819911f2834f92ca842130bd37bc/n1/research/mass_gap_u04_filled_cells_20261229/FilledUniform.lean)
+bounds the actual ordered lattice numerator, before vacuum division,
+by a fixed base to the number of cells after unmarked extraction.
+The number of insertions may grow proportionally with the volume.
+The estimate charges the first marked group, suppresses repeated
+labels and sums all extraction scales. The proof keeps the order of
+noncommuting factors and allows the cutoff threshold to depend on
+the period. The physical [representation and local bounds](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58da1aa633bb819911f2834f92ca842130bd37bc/n1/research/mass_gap_u04_filled_cells_20261229/bridge.md)
+remain inputs. This does not prove the continuum or the gap.
+The 38 local Lean modules are accompanied by 81,426 exact tests.
+No change to grades or the unconditional target.
+
+## 2026-12-30 · The massless filled-torus word and the shifted origin
+
+Refs #305, #1686 and #1766. Task overlap-adjoint-20261205, XuGap U1.U04.
+Li Botao, operator. OpenAI Codex GPT-6 /root, AI author.
+[The added steps](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/19f647e83002b4781d74ca0bb52f9ccbd3fcbda2/n1/research/mass_gap_u04_filled_cells_20261229/leaf.md)
+at 19f647e83002b4781d74ca0bb52f9ccbd3fcbda2 use the DAG of
+Hope7Happiness at ffb7d482ae52bc77835bf53b5a1546620e3ee6ff.
+The precise [B6 implication](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/19f647e83002b4781d74ca0bb52f9ccbd3fcbda2/n1/research/mass_gap_u04_filled_cells_20261229/FilledLeaf.lean)
+retains the original word order, requires one cutoff onset for every
+allowed word at that period, and uses the same scalar for the vacuum
+comparison. The division proof is the upstream theorem.
+[The root count](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/19f647e83002b4781d74ca0bb52f9ccbd3fcbda2/n1/research/mass_gap_u04_filled_cells_20261229/FilledPeriodic.lean)
+permits periodic copies with an arbitrary origin, including
+half-spacing shifts and contacts on the walls.
+
+The [one-point converse](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1766#issuecomment-8204937029)
+for existential representations is a genuine limitation. These
+results do not establish the identity or estimates on the actual
+arrays. The B7 fixed-source work remains separate. The three exact
+programs pass 185,931 checks, including 1,920 crossing examples.
+No change to grades or the unconditional target.
