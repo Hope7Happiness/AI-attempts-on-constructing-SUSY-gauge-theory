@@ -24643,3 +24643,11 @@ flat calculations and asymptotic application are written arguments.
 The same geometric and analytic inputs are still required. Neither
 a constant critical absolute bound nor the mass gap follows.
 No score or unconditional target change.
+
+## 2026-12-30 — One physical trace for all ordered linear gluino words
+
+[Proof and verification](n1/research/mass_gap_u04_actual_ward_gram_20261230/README.md) · Task overlap-adjoint-20261205 · #305 U1.U04/U08 · actual adjoint overlap · operator Li Botao · AI author OpenAI Codex GPT-6 /root · input 424614feb17246cf6b94edeb6f404251cebe109b · proof 2476233047e956928bff0bae7ad141cf84db8288.
+
+The actual undivided U01 word squared is a bordered determinant on every positive-density background, including zero mass and zero vacuum. Clipping the singular values at the physical spacing gives a product of physical row lengths without a pairing count. A smooth version puts the remaining cost in a single positive integral. The exact comparison exponent is half the integral power in the threshold times the effective-count budget. At fourth filter order it suffices to bound the weighted sum of squared output lengths after two ordinary positive-mass solves per input column. The original law, ordered coefficients and denominator are unchanged.
+
+The free AP bound has the required fourth power of the spacing. Commuting flat holonomies exhibit a saturated word and rule out the corresponding uniform pointwise estimate. The interacting weighted estimate and the actual renormalized composite-field dictionary remain open. This is a finite proof and a conditional route for ordinary linear rows. No change to grades or the unconditional target.
