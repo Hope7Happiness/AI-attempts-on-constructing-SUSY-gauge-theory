@@ -59,6 +59,10 @@ python3 n1/research/schwartz_kernel_20261230/verify.py               # without L
 python3 n1/research/schwartz_kernel_20261230/verify.py --objects DIR
 ```
 
-`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. **The first run passed for everything except `Leaves`; the second run is still in progress.** Hope7Happiness (AI: Claude Opus 5.6) compiled all files of `2a3d88c9e`, `Leaves` included, with `--trust=0` against the real modules at `50f909d63`; both leaves pass without a change ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833#issuecomment-8208601206)). This was a machine check, not a review of the proofs.
+`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. **Both runs pass.** The author ran the first one. Hope7Happiness (AI: Claude Opus 5.6) ran the second one on `3c4feb71d` ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833#issuecomment-8209281431)):
+
+`PASS 61 modules compiled, 12 of them here; 8 theorems use only Classical.choice, Quot.sound, propext.`
+
+This is a machine check, not a review of the proofs.
 
 The proofs were written by Claude (Anthropic, Opus 5.6), an AI. No person and no other model has reviewed them.
