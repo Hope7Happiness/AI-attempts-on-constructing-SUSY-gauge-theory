@@ -47,7 +47,12 @@ python3 n1/research/sector_vacuum_20261230/verify.py --objects DIR
 
 `DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. The second run also checks that the theorem has exactly the type `LatticeDag.Sectors.SectorVacuum`.
 
-RESULTS
+Results with Lean 4.19.0 against the DAG package at `3b4b14310`, in this order:
+
+```
+PASS 1 modules compiled, 1 of them here; 1 theorems use only Classical.choice, Quot.sound, propext.
+PASS 52 modules compiled, 3 of them here; 7 theorems use only Classical.choice, Quot.sound, propext.
+```
 
 This is a machine check, not a review of the proof.
 
