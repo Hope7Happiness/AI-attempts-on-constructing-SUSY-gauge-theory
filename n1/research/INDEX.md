@@ -373,6 +373,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u07_1699_original_moving_observer_independent_review_20261230`](mass_gap_u07_1699_original_moving_observer_independent_review_20261230) | 7 | Independent scope and root exact algebra checks for #1699 MovingObserver |  |
 | [`n1/research/mass_gap_u07_complete_source_rank_20261229`](mass_gap_u07_complete_source_rank_20261229) | 29 | Regular rank under the complete retained source measure |  |
 | [`n1/research/mass_gap_u07_complete_source_rank_independent_replay_20261230`](mass_gap_u07_complete_source_rank_independent_replay_20261230) | 8 | Independent complete-source rank cap audit and original strict replay for #1706 |  |
+| [`n1/research/mass_gap_u07_conditioned_observer_20261229`](mass_gap_u07_conditioned_observer_20261229) | 83 | Reading the low modes after conditioning on occupied fermion pairs |  |
 | [`n1/research/mass_gap_u07_cross_family_decision_20261230`](mass_gap_u07_cross_family_decision_20261230) | 4 | U1.U07: cross-family ACCEPT at 3/4, on the reading that the observer may move with the cutoff |  |
 | [`n1/research/mass_gap_u07_exact_low_transport_20261229`](mass_gap_u07_exact_low_transport_20261229) | 95 | Exact low reconstruction and finite-range readings on the same sea history |  |
 | [`n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230`](mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230) | 11 | U07 candidate: uniform low Gram and true kinetic complement with original moving halo observer |  |

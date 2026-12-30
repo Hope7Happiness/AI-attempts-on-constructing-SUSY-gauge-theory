@@ -24743,3 +24743,30 @@ and the unconditional gap remain open. No change to grades.
 The square of the actual centered free-algebra read is one bordered determinant. The lower row block is $F(Z_m-I)$ for $A=CZ_m$. A determinant-one shear also gives the skew matrix with lower-right contact $FCF^T$. Both formulas survive a zero vacuum. The first gives the row cost $\sqrt{|1-m|/t}\,\|F_i\|_2$ with the same positive comparison as for ordinary words. For several individually centered blocks, flattening requires pairwise separation of their sites. Within one block the corrections are unrestricted.
 
 On the skew border the infinitesimal axial generator extends by an off-diagonal block. A nonzero undivided massless read forces the trace on the inserted rows to equal the original signed overlap index. This statement does not assume divisibility by four. Weighted continuity and the integral implication cover link-dependent rows. The uniform interacting pressure and the complete physical dictionary are open. The identities and the conditional estimate leave all assessments unchanged.
+
+## 2026-12-30 UTC · #305 · Low modes after conditioning on occupied pairs
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, derivation and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, D01.2 and XuGap U1.U07–U08.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/ad7c7d4ac7a587278ebce5f56ebdf216b4cafb65),
+[proof at `1592a1ece`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/README.md).
+
+[Deletion and addition](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/pairs.md) pay for the
+constraint response and the new measured inverse with the
+original Pfaffian weights. [The actual moving product](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/application.md)
+controls the whole constrained low plane, including new zero
+modes, on the even and separately normalized odd tag measures.
+There is a dimension reserve of two per occupied pair. An
+independent [regularized reading](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/reconstruction.md)
+on a fixed or sufficiently slow finer roster removes the measured
+part inside the low square at height $a/x$, costing a subpower
+in full absolute two-height variation. The unweighted residual
+with the low operator on both ends remains open.
+
+[Clean replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/replay.md) passed 272 Lean modules,
+including 74 new ones. The 1,533 individual and combined trust-zero
+reports agree. The exact checks passed 7,928 cases in 91 groups.
+The path estimates, sign identification and kinetic application
+retain the cited analytic hypotheses. Independent scope review
+requested. No grade change. Keep #305 open.
