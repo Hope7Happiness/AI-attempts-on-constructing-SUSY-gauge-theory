@@ -9,6 +9,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/admissible_coarse_fold`](admissible_coarse_fold) | 3 | Local coarse-link coefficients on plaquette-admissible tori | #42 |
 | [`n1/research/c12_joined_compensators_20261124`](c12_joined_compensators_20261124) | 19 | Joining strong compact collars: exact identities and connected bounds | #52 |
 | [`n1/research/c15_axis_quartic_20261125`](c15_axis_quartic_20261125) | 76 | C15: nonlinear reference, complete compact histories and exact axial obstructions | #71 |
+| [`n1/research/chessboard_20261230`](chessboard_20261230) | 20 | From many fields to one operator: the leaf `Chessboard` |  |
 | [`n1/research/chiral_flow_20261216`](chiral_flow_20261216) | 19 | Running soft mass, chiral overlap bounds and a sharper Wilson mass interval |  |
 | [`n1/research/cliff40_20261126/01`](cliff40_20261126/01) | 12 | Cliff40 01 — the literal composed kernel and an admitted bare calendar | #157 |
 | [`n1/research/cliff40_20261126/02`](cliff40_20261126/02) | 10 | Cliff40-02: exact centered-origin obstruction and a paid thermal defect | #158 |
@@ -52,7 +53,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
 | [`n1/research/lattice_gap_dag_20261229`](lattice_gap_dag_20261229) | 53 | The nodes of the lattice gap theorem, split into leaves |  |
-| [`n1/research/lattice_gap_statement_20261229`](lattice_gap_statement_20261229) | 45 | The lattice mass gap theorem as a Lean statement, and the nodes that would give it |  |
+| [`n1/research/lattice_gap_statement_20261229`](lattice_gap_statement_20261229) | 44 | The lattice mass gap theorem as a Lean statement, and the nodes that would give it |  |
 | [`n1/research/leaf_questions_20261230`](leaf_questions_20261230) | 1 | Three questions about the lattice leaves: residual mass, averaged scalar, reflection planes |  |
 | [`n1/research/lean_h1_annular_coefficients_20261230`](lean_h1_annular_coefficients_20261230) | 16 | Finite coefficient bounds for the physical annular readings |  |
 | [`n1/research/lean_h1_annular_coefficients_independent_scope_20261230`](lean_h1_annular_coefficients_independent_scope_20261230) | 2 | Exact conditional annular coefficient intake |  |
