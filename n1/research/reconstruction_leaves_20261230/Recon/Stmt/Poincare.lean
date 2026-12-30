@@ -61,7 +61,7 @@ def OrbitSmooth : Prop :=
 /-- It is continuous in the motion of space. -/
 def OrbitCont : Prop :=
   ∀ S G o, Axioms S G o → ∀ (K : Space S o) F, Positive F →
-    ∀ Fp : SL2 × E4 → Wd, (∀ p, Rigid o p.1 (cj p.1) p.2 F (Fp p)) →
+    ∀ Fp : SL2 × E4 → Wd, (∀ p : SL2 × E4, p.1.1 ∈ unitaryGroup (Fin 2) ℂ → Rigid o p.1 (cj p.1) p.2 F (Fp p)) →
       ContinuousOn (fun p => K.cls (Fp p)) {p | p.1.1 ∈ unitaryGroup (Fin 2) ℂ ∧ p.2 0 = 0}
 
 /-! ## The pieces of the group -/
