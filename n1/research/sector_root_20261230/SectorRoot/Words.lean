@@ -47,8 +47,8 @@ theorem word_shift (F : Sector T) (hF : Fields F.theory) (y : E4) (l : List (T.L
   induction l with
   | nil => exact (hF.vacuum_trans y).symm
   | cons p l ih =>
-    have e1 : word F (p :: l) = F.field p.1 p.2 (word F l) := by simp [word]
-    have e2 : word F ((p :: l).map fun p => (p.1, Deriv.tr y p.2)) = F.field p.1 (Deriv.tr y p.2) (word F (l.map fun p => (p.1, Deriv.tr y p.2))) := by simp [word]
+    have e1 : word F (p :: l) = F.field p.1 p.2 (word F l) := by simp [LatticeDag.Sectors.word]
+    have e2 : word F ((p :: l).map fun p => (p.1, Deriv.tr y p.2)) = F.field p.1 (Deriv.tr y p.2) (word F (l.map fun p => (p.1, Deriv.tr y p.2))) := by simp [LatticeDag.Sectors.word]
     rw [e1, e2, hF.field_trans p.1 y p.2 (Deriv.tr y p.2) (fun x => by simp) (word F l)]
     exact congrArg (fun v : F.U.smooth => (F.field p.1 (Deriv.tr y p.2) v : F.H)) (Subtype.ext ih)
 
