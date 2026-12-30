@@ -42,7 +42,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/e10_actual_reference_isolated_tree_eq_20261228`](e10_actual_reference_isolated_tree_eq_20261228) | 6 | E10: actual retained reference and first isolated nonlocal Eq source |  |
 | [`n1/research/e10_local_polynomial_typed_contact_recursion_20261228`](e10_local_polynomial_typed_contact_recursion_20261228) | 9 | E10: canonical one-local equation / physical velocity source recursion |  |
 | [`n1/research/flat_compact_gauge_response`](flat_compact_gauge_response) | 7 | Twenty curvature responses of the whole compact Wilson step at the flat field | #44 |
-| [`n1/research/flux_real_time_20261230`](flux_real_time_20261230) | 8 | Five abstract real-flux analysis modules (and one independent Gram lemma) |  |
+| [`n1/research/flux_real_time_20261230`](flux_real_time_20261230) | 14 | The charge at real time is the Euclidean flux |  |
 | [`n1/research/gap_of_theory_20261227`](gap_of_theory_20261227) | 218 | From the claimed properties of N=1 SU(2) SYM to a mass gap |  |
 | [`n1/research/intrinsic_covariance_20261125`](intrinsic_covariance_20261125) | 16 | Intrinsic linear covariance and complete local mass sources |  |
 | [`n1/research/joint60_20261209`](joint60_20261209) | 12 | Complete Wilson defect and separated overlap Wick excess |  |
@@ -52,7 +52,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
 | [`n1/research/lattice_gap_dag_20261229`](lattice_gap_dag_20261229) | 53 | The nodes of the lattice gap theorem, split into leaves |  |
-| [`n1/research/lattice_gap_statement_20261229`](lattice_gap_statement_20261229) | 44 | The lattice mass gap theorem as a Lean statement, and the nodes that would give it |  |
+| [`n1/research/lattice_gap_statement_20261229`](lattice_gap_statement_20261229) | 45 | The lattice mass gap theorem as a Lean statement, and the nodes that would give it |  |
+| [`n1/research/lattice_moves_20261230`](lattice_moves_20261230) | 18 | Translations and reflections of the finite lattice integral |  |
 | [`n1/research/leaf_questions_20261230`](leaf_questions_20261230) | 1 | Three questions about the lattice leaves: residual mass, averaged scalar, reflection planes |  |
 | [`n1/research/lean_h1_annular_coefficients_20261230`](lean_h1_annular_coefficients_20261230) | 16 | Finite coefficient bounds for the physical annular readings |  |
 | [`n1/research/lean_h1_annular_coefficients_independent_scope_20261230`](lean_h1_annular_coefficients_independent_scope_20261230) | 2 | Exact conditional annular coefficient intake |  |
@@ -66,6 +67,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/lean_h1_sharp_heat_tail_20261230`](lean_h1_sharp_heat_tail_20261230) | 23 | Strict decay and arbitrarily slow tails at the energy threshold |  |
 | [`n1/research/lean_h1_vacuum_identification_20261230`](lean_h1_vacuum_identification_20261230) | 30 | Vacuum identification of local point fields |  |
 | [`n1/research/lean_h1_vacuum_stress_20261230`](lean_h1_vacuum_stress_20261230) | 21 | One vacuum measurement per radius for the stress normalization |  |
+| [`n1/research/limit_form_bounded_20261230`](limit_form_bounded_20261230) | 5 | A limit of energy-bounded forms is energy-bounded |  |
 | [`n1/research/limit_form_general_20261230`](limit_form_general_20261230) | 5 | Limit of energy-bounded forms: general functional-analysis subset |  |
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
 | [`n1/research/mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230`](mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230) | 13 | Actual flagged shell, mixed-spike and adaptive core cofactor audits |  |
@@ -623,7 +625,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_translation_core_20261230`](overlap_translation_core_20261230) | 24 | A common core for all polynomials in the translation generators |  |
 | [`n1/research/overlap_vacuum_recovery_20261230`](overlap_vacuum_recovery_20261230) | 21 | Recovering vacuum and mirror clauses of the physical interface |  |
 | [`n1/research/overlap_weak_charge_ward_20261230`](overlap_weak_charge_ward_20261230) | 34 | A local Ward identity from charge matrix elements |  |
-| [`n1/research/point_forms_20261230`](point_forms_20261230) | 3 |  |  |
+| [`n1/research/point_forms_20261230`](point_forms_20261230) | 11 | Fields at points, one and two at a time |  |
 | [`n1/research/post100_actual_physical_source19_20261230`](post100_actual_physical_source19_20261230) | 19 | Actual slow moving comparator low-source geometry on a coherent smooth hierarchy (not only a near-flat toron p |  |
 | [`n1/research/post100_actual_physical_source20_20261230`](post100_actual_physical_source20_20261230) | 26 | Actual original numerical mass pressure is quadratic up to a uniformly bounded all-order remainder on the c/β  |  |
 | [`n1/research/post100_actual_physical_source21_20261230`](post100_actual_physical_source21_20261230) | 20 | Exact original quadratic scalar vs same-positive-sea trace: the positive missing intermediate pressure |  |
@@ -697,15 +699,17 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_pr1785_review`](post100_pr1785_review) | 4 | Exact conditional joint endpoint spectral weights and original-measure intake |  |
 | [`n1/research/post100_pr1788_review`](post100_pr1788_review) | 10 | Exact reviewed center-sector finite supplier intake |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
-| [`n1/research/schwartz_kernel_20261230`](schwartz_kernel_20261230) | 26 | Standalone Schwartz products density and kernel theorem |  |
-| [`n1/research/sector_root_20261230`](sector_root_20261230) | 1 |  |  |
-| [`n1/research/sector_vacuum_20261230`](sector_vacuum_20261230) | 1 |  |  |
+| [`n1/research/reconstruction_leaves_20261230`](reconstruction_leaves_20261230) | 184 | Reconstruction leaves |  |
+| [`n1/research/schwartz_kernel_20261230`](schwartz_kernel_20261230) | 30 | Three standard facts about Schwartz functions: products are total, the kernel theorem, and pairs with zero der |  |
+| [`n1/research/sector_charges_20261230`](sector_charges_20261230) | 9 | The supersymmetry charges of almost every sector |  |
+| [`n1/research/sector_root_20261230`](sector_root_20261230) | 8 | The square root of the weight of a set of sectors |  |
+| [`n1/research/sector_vacuum_20261230`](sector_vacuum_20261230) | 5 | Almost every sector has one vacuum |  |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
 | [`n1/research/shaoyang_b08_correlated_histories_p03_20261201`](shaoyang_b08_correlated_histories_p03_20261201) | 27 | B08 P03: shared-exterior covariance and actual two-history inverse tails |  |
 | [`n1/research/shaoyang_b08_denominator_20261201`](shaoyang_b08_denominator_20261201) | 16 | B08 denominator: correlated-history correction and inverse-tail boundary |  |
 | [`n1/research/shaoyang_b08_endpoints_20261201`](shaoyang_b08_endpoints_20261201) | 21 | B08 endpoints: the signed transverse gap and a physical essential-supremum obstruction |  |
 | [`n1/research/shaoyang_susy_pro_p02_20261201`](shaoyang_susy_pro_p02_20261201) | 65 | P02 — signed conditional reduction at the original B08 positive endpoint |  |
-| [`n1/research/shell_transfer_20261230`](shell_transfer_20261230) | 2 |  |  |
+| [`n1/research/shell_transfer_20261230`](shell_transfer_20261230) | 14 | The common expansion carries the Ward identity and the shell coefficient |  |
 | [`n1/research/small_torus_contacts_20261230`](small_torus_contacts_20261230) | 4 | The contact terms of a `Raw` field on the small periodic torus |  |
 | [`n1/research/stage30_20261124`](stage30_20261124) | 63 | From the 25-point assessment to a coherent 30-point route |  |
 | [`n1/research/stage35_20261124`](stage35_20261124) | 47 | Research toward 35: two closures and the actual blocking obstructions |  |
@@ -753,6 +757,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/team_20261124/c14`](team_20261124/c14) | 158 | C14: canonical sources, signed normalization and finite Ward certificates | #80, #161 |
 | [`n1/research/team_20261124/e07`](team_20261124/e07) | 22 | E07 Wilson: term-by-term inventory of the defect in the finite Ward identity |  |
 | [`n1/research/team_20261124/reproduce`](team_20261124/reproduce) | 1 | Replay receipt: finite Wilson non-Abelian fillings | #24 |
+| [`n1/research/torus_ward_sum_20261230`](torus_ward_sum_20261230) | 8 | A conserved odd current has zero total variation on the torus |  |
 | [`n1/research/transport_bounds_20261216`](transport_bounds_20261216) | 86 | Overlap contact bounds at every fixed order and Wilson sources at the one-loop edge |  |
 | [`n1/research/two_cut_massive`](two_cut_massive) | 4 | Two local cuts in a uniformly massive Majorana integral | #40 |
 | [`n1/research/ultraviolet_20261123`](ultraviolet_20261123) | 13 | Further ultraviolet and positivity estimates | #5 |
