@@ -59,6 +59,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/lean_h1_local_stress_sampling_20261230`](lean_h1_local_stress_sampling_20261230) | 17 | Local diagonal tests for continuum stress normalization |  |
 | [`n1/research/lean_h1_physical_threshold_20261230`](lean_h1_physical_threshold_20261230) | 26 | Sharp energy threshold for a theory satisfying SYM |  |
 | [`n1/research/lean_h1_physical_threshold_independent_scope_20261230`](lean_h1_physical_threshold_independent_scope_20261230) | 5 | Independent exact source and statement replay for PR #1709 |  |
+| [`n1/research/lean_h1_sharp_heat_tail_20261230`](lean_h1_sharp_heat_tail_20261230) | 23 | Strict decay and arbitrarily slow tails at the energy threshold |  |
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
 | [`n1/research/mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230`](mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230) | 13 | Actual flagged shell, mixed-spike and adaptive core cofactor audits |  |
 | [`n1/research/mass_gap_actual_E10_passive_inverse_and_active_cubic_audits_20261229`](mass_gap_actual_E10_passive_inverse_and_active_cubic_audits_20261229) | 14 | Actual local E2 response, historical inverse and transported contact audits |  |
