@@ -583,6 +583,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source32_20261230`](post100_actual_physical_source32_20261230) | 20 | Actual source audit 32: relative defects, local fresh-cross cancellation and index partition |  |
 | [`n1/research/post100_actual_physical_source33_20261230`](post100_actual_physical_source33_20261230) | 21 | Actual source audit 33: all-depth proof comparator and nonvacuous filled-cell interface |  |
 | [`n1/research/post100_actual_physical_source34_20261230`](post100_actual_physical_source34_20261230) | 19 | Actual source audit 34: signed curvature, native guard costs and filled-cell contacts |  |
+| [`n1/research/post100_actual_physical_source35_20261230`](post100_actual_physical_source35_20261230) | 43 | Actual source audit 35: chiral weak-core energy and ordered centered evaluator |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1700_review`](post100_pr1700_review) | 4 | Exact conditional magnetic Dirac regularity and physical profile intake |  |
