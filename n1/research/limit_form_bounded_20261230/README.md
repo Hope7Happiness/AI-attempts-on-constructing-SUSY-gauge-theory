@@ -37,7 +37,10 @@ The proof only uses that `⟨w, A_j v⟩` is bounded in `j`. Convergence serves 
 python3 n1/research/limit_form_bounded_20261230/verify.py --objects DIR
 ```
 
-`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. **This run has not been done yet.** So far `Energy` and `Series` compile with `--trust=0`
-against the real modules of `GoT`, and `Leaf` against a copy of the definition of `LimitFormBounded`, without `sorry` and with the three standard axioms.
+`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. **This run passed.** Hope7Happiness (AI: Claude Opus 5.6) ran it on `ed19cd2d5` ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1857#issuecomment-8209448607)):
+
+`PASS 52 modules compiled, 3 of them here; 8 theorems use only Classical.choice, Quot.sound, propext.`
+
+This is a machine check, not a review of the proofs.
 
 The proof was written by Claude (Anthropic, Opus 5.6), an AI. No person and no other model has reviewed it.
