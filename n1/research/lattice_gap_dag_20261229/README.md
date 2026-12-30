@@ -9,7 +9,7 @@ A leaf is one Lean proposition that one pull request could prove. `final_of_leav
 `final_of_family` starts from a family of couplings instead of one trajectory: it derives the condition `Choice` on the couplings.
 
 Five hypotheses are choices and not leaves: `Choice` (couplings and periods), `Chosen` (`P.limit` is the reconstructed theory), `Named` (which
-lattice fields become the currents and the charges), `Renorm` (the renormalizations commute with the reflections and with parity, the subtracted scalar is linear and respects translations, reflections and size (`ScalarConditions`), and `P.R` carries the plus bilinear) and
+lattice fields become the currents and the charges), `Renorm` (the renormalizations commute with the reflections and with parity, the subtracted scalar is linear and respects translations, reflections and size (`ScalarConditions`), the small torus uses the same fields at mass 0 (`atZero`), and `P.R` carries the plus bilinear) and
 `AdjointIsReflection` (the adjoint of a field is its reflection in time). The notes write one prescription for each highest dimension; that one covariant
 map exists is proved from their properties (`exists_one`).
 

@@ -36,7 +36,7 @@ moves back into the box by its own number of periods. The expectation gets one s
 True for every `D` with `Grid`: it is a change of variables in the integral at finite cutoff, with a sign at the sites that passed the seam. The Haar measure,
 the plaquettes and the overlap operator do not change, and a site has 12 gluino components, so the Berezin integral does not change either. The
 finite set `S` only bounds the numbers of periods.
-Source: Operators, Lemma 1 (17), which uses the cyclic symmetry without a proof; Translations (3) for a shift. Owner: nobody. Closest merged: nothing found. -/
+Source: Operators, Lemma 1 (17), which uses the cyclic symmetry without a proof; Translations (3) for a shift. Owner: upstream, see `WANTED.md`. Closest merged: nothing found. -/
 def SeamTranslation (D : Notes tr) : Prop :=
   ∀ᶠ i in atTop, ∀ (𝓥 : Finset Label) (S : Finset (Fin 4 → ℤ)) (par : Label → ZMod 2) (δ : ℝ) (q : Fin 4 → ℤ),
     (∀ V ∈ 𝓥, V ∈ D.G ∧ IsPar D V (par V)) → 0 < δ → ∀ᶠ N in atTop, ∀ w : List (Mark × (Fin 4 → ℤ)),

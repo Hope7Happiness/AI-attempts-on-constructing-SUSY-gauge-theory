@@ -33,7 +33,7 @@ def Ok (Q Z : Set E4) (f g : Test) : Prop :=
 derivatives is a constant times the two integrals. Reason: it is a distribution that is locally constant on
 `{(x, y) ∈ Q × Q | x - y ∉ Z}`, and this set is connected, since `Z` is countable and the dimension is four.
 Source: standard; used without proof in [MG Nonvanishing §2 (6)] and [OA Chiral ring relation §6].
-Owner: nobody. Closest theorem: none in Lean; `GoT.ValueSquared` treats ordered times only. -/
+Owner: upstream, see `WANTED.md`. Closest theorem: none in Lean; `GoT.ValueSquared` treats ordered times only. -/
 def ConstantPair : Prop :=
   ∀ Q Z : Set E4, IsOpen Q → Convex ℝ Q → Q.Nonempty → IsClosed Z → Z.Countable →
     ∀ B : Test → Test → ℂ,
@@ -77,7 +77,7 @@ def LocalWard : Prop := ∀ T ω ν ch d r, Pair T ω ν ch d r → WardP T d ν
 /-- **Leaf.** On a torus a conserved odd current with a local Ward identity has zero total variation. The
 variation `δ` must be odd too: otherwise a varied field cannot pass an odd field. Proof: a
 partition of unity on the torus, conservation away from the fields, and `Periodic`. No expansion is used.
-Source: [MG Nonvanishing §1 (5)]. Owner: nobody.
+Source: [MG Nonvanishing §1 (5)]. Owner: upstream, see `WANTED.md`.
 Closest theorem: `PeriodicRows.descend` (OA CommonRing) passes to the quotient by periods, with finite rows as
 input. -/
 def TorusSum : Prop :=

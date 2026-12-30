@@ -326,13 +326,13 @@ def products (k : ℕ) : Set 𝓢(Fin k → E4, ℂ) :=
   {P | ∃ f : Fin k → Test, (∀ j, HasCompactSupport (f j)) ∧ ∀ x, P x = ∏ j, f j (x j)}
 
 /-- **Leaf.** The product of `k` smeared fields on the vacuum is one continuous map of a Schwartz function of all points.
-Paper: used in SECTORS.md §4.1 (*Distribution*) with the kernel theorem quoted; no paper proof found in the notes. Owner: nobody.
+Paper: used in SECTORS.md §4.1 (*Distribution*) with the kernel theorem quoted; no paper proof found in the notes. Owner: upstream, see `WANTED.md`.
 Closest: `Fields.field_bound`, which gives the bound for products only. -/
 def JointSmearing : Prop :=
   ∀ T : Theory, Fields T → ∀ (k : ℕ) (V : Fin k → T.L), ∃ Φ, IsSmearing T V Φ
 
 /-- **Leaf.** Products of compactly supported test functions are total in the Schwartz functions of `k` points.
-Standard; quoted in SECTORS.md §4.1, no paper proof found in the notes. Owner: nobody. Closest: none for `k` points of `E4`. -/
+Standard; quoted in SECTORS.md §4.1, no paper proof found in the notes. Owner: upstream, see `WANTED.md`. Closest: none for `k` points of `E4`. -/
 def ProductsDense : Prop := ∀ k, Dense (Submodule.span ℂ (products k) : Set 𝓢(Fin k → E4, ℂ))
 
 /-- **Leaf.** The function in the tube, and its integral over Euclidean points as the value of the distribution on a test function
@@ -524,7 +524,7 @@ def FieldAtPoint : Prop :=
     Tendsto (fun j => ⟪(w : T.H), (T.field V (e j) v : T.H)⟫_ℂ) atTop (𝓝 c)
 
 /-- **Leaf.** A pointwise limit of forms, each bounded in some energy norm, is bounded in one energy norm (Banach and Steinhaus on the
-smooth vectors). Paper: SECTORS.md §3.3, step 1. Owner: nobody. Closest: `banach_steinhaus` of Mathlib, for one norm. -/
+smooth vectors). Paper: SECTORS.md §3.3, step 1. Owner: upstream, see `WANTED.md`. Closest: `banach_steinhaus` of Mathlib, for one norm. -/
 def LimitFormBounded : Prop :=
   ∀ (H : Type) [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] (U : PoincareRep H),
     U.SpectrumIn forwardCone → ∀ (A : ℕ → Module.End ℂ U.smooth) (r : U.smooth → U.smooth → ℂ),
