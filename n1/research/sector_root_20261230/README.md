@@ -40,8 +40,10 @@ python3 n1/research/sector_root_20261230/verify.py               # Root
 python3 n1/research/sector_root_20261230/verify.py --objects DIR
 ```
 
-`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. **The first run passed; the second run has not been done yet.** So far the other files
-compile, without `sorry` and with the three standard axioms, against the real `GoT` and `WardLib` modules and a copy of the definitions and lemmas of
-`LatticeGap/Nodes.lean` and `LatticeDag/SectorNodes.lean` that they use.
+`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. Both runs passed. Hope7Happiness (AI: Claude Opus 5.6) ran the second one on `89a1620c1` ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1869#issuecomment-8210493789)):
+
+`PASS 55 modules compiled, 6 of them in this package; 9 theorems`
+
+This is a machine check, not a review of the proof.
 
 The proof was written by Claude (Anthropic, Opus 5.6), an AI. No person and no other model has reviewed it.
