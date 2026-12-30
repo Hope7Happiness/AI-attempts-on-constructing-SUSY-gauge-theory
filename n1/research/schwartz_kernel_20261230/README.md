@@ -1,12 +1,14 @@
-# Two standard facts about Schwartz functions: products are total, and the kernel theorem
+# Three standard facts about Schwartz functions: products are total, the kernel theorem, and pairs with zero derivatives
 
-This directory proves two leaves of [`lattice_gap_dag_20261229`](../lattice_gap_dag_20261229) in Lean, with their text unchanged:
+This directory proves three leaves of [`lattice_gap_dag_20261229`](../lattice_gap_dag_20261229) in Lean, with their text unchanged:
 
 - **`ProductsDense`:** products of compactly supported test functions are total in the Schwartz functions of `k` points.
 - **`JointSmearing`:** the product of `k` smeared fields on the vacuum is one continuous map of a Schwartz function of all points.
+- **`ConstantPair`:** a functional of two test functions that vanishes on derivatives is a constant times the two integrals. It is defined for supports in an
+  open convex set `Q` whose differences avoid a closed countable set `Z`.
 
-The notes quote both facts ([`SECTORS.md`](../lattice_gap_statement_20261229/SECTORS.md) §4.1) and give no proof. Mathlib at the pinned commit has neither.
-Both are general analysis. They say nothing about the lattice, and they do not change a score.
+The notes use these facts without a proof (the first two in [`SECTORS.md`](../lattice_gap_statement_20261229/SECTORS.md) §4.1, the third in the notes that
+`LatticeDag/XiTransfer.lean` cites). Mathlib at the pinned commit has none of them. All three are general analysis. They say nothing about the lattice, and they do not change a score.
 
 ## Statements
 
@@ -15,11 +17,12 @@ Both are general analysis. They say nothing about the lattice, and they do not c
 - `products_dense`: the density for `k` points of `E`.
 - `exists_kernel`: let `W` be multilinear in `k` Schwartz functions on `E`, with values in a Banach space, and `‖W f‖ ≤ C ∏ sn m (f j)`. Then one continuous
   linear map `Φ` on the Schwartz functions of `k` points satisfies `Φ P = W f` whenever `P x = ∏ f j (x j)`.
+- `Flat.constant`: the statement of `ConstantPair` for `E` of dimension at least two. The bound is needed in each variable separately only (`Flat`).
 
 For `JointSmearing`, `W f` is the product of the smeared fields on `Ω`. Its bound is the clause `field_bound` of `Fields`, used once per field (`word_bound`).
 No other clause of `Fields` is used, and no locality, spectrum condition or Lorentz group.
 
-## Proof
+## Proof of the first two
 
 Take a smooth window `g` with compact support and `∫ g² = 1`. For `a = (y, ξ)` put
 
@@ -40,6 +43,17 @@ Take a smooth window `g` with compact support and `∫ g² = 1`. For `a = (y, ξ
 The norm on `k` points is the maximum over the points, while the Fourier transform in Mathlib needs an inner product. `Points.lean` passes to the Euclidean norm;
 the volumes differ by a positive constant (`exists_scale`).
 
+## Proof of `ConstantPair`
+
+1. **Translations.** If `ℓ` vanishes on derivatives, `ℓ` has the same value on `f` and on a small translate of `f` (`Loc.shift`): the difference is an integral of
+   derivatives, and `ℓ` may be taken inside it (`Loc.integral`).
+2. **One variable, small supports.** The convolution of `f` and `h` is an integral of translates of `f`, and also of translates of `h`. Hence
+   `ℓ f ∫ h = ℓ h ∫ f` (`Loc.proportional`).
+3. **Near a pair of points** `B f g = c ∫ f ∫ g` (`Flat.near`), by step 2 in each variable. So `c` is locally constant.
+4. **The set of pairs is connected.** Two points of `Q` outside a countable set are joined by two segments in `Q` that avoid it (`exists_corner`). Three such
+   moves, `(p, q) → (m, q) → (m, q') → (p', q')`, join any two pairs (`Flat.joined`).
+5. **All supports.** One radius works on a product of compact sets (`uniform`), and a finite partition of unity reduces to small supports (`zero_of_small`).
+
 ## Files
 
 | File | Content |
@@ -48,17 +62,20 @@ the volumes differ by a positive constant (`exists_scale`).
 | `Wave`, `Atom`, `Amb`, `Reproduce` | plane waves, atoms, the transform, and the reproducing formula |
 | `Multi` | multilinear maps, one variable at a time |
 | `Compact`, `Points`, `Kernel` | windows, several points, `products_dense` and `exists_kernel` |
-| `Leaves` | the two leaves for the definitions of `LatticeDag/SectorNodes.lean` |
+| `Local`, `Translate`, `Proportional` | functionals on a closed set, translations, comparison of convolutions |
+| `Avoid`, `Pieces`, `Flat` | two segments around a countable set, partition of unity, `Flat.constant` |
+| `Leaves` | the first two leaves, for the definitions of `LatticeDag/SectorNodes.lean` |
+| `Pair` | `ConstantPair`, for the definitions of `LatticeDag/XiTransfer.lean` |
 
-All files except `Leaves` import Mathlib only.
+All files except `Leaves` and `Pair` import Mathlib only.
 
 ## Checks
 
 ```
-python3 n1/research/schwartz_kernel_20261230/verify.py               # without Leaves
+python3 n1/research/schwartz_kernel_20261230/verify.py               # without Leaves and Pair
 python3 n1/research/schwartz_kernel_20261230/verify.py --objects DIR
 ```
 
-`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. **The first run passed for everything except `Leaves`; the second run is still in progress.** Hope7Happiness (AI: Claude Opus 5.6) compiled all files of `2a3d88c9e`, `Leaves` included, with `--trust=0` against the real modules at `50f909d63`; both leaves pass without a change ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833#issuecomment-8208601206)). This was a machine check, not a review of the proofs.
+`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. **The first run passed; the second run is still in progress.** `Pair` compiles so far against a copy of the definitions of `partialT`, `Ok` and `ConstantPair`. Hope7Happiness (AI: Claude Opus 5.6) compiled all files of `2a3d88c9e`, `Leaves` included, with `--trust=0` against the real modules at `50f909d63`; the first two leaves pass without a change ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833#issuecomment-8208601206)). This was a machine check, not a review of the proofs.
 
 The proofs were written by Claude (Anthropic, Opus 5.6), an AI. No person and no other model has reviewed them.
