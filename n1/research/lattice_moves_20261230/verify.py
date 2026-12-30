@@ -1,4 +1,4 @@
-"""Compile the two leaves and everything below them from source.  Python >= 3.9, Lean 4.19.0.
+"""Compile the three leaves and everything below them from source.  Python >= 3.9, Lean 4.19.0.
 
     python3 n1/research/lattice_moves_20261230/verify.py --objects DIR [--jobs 8] [--lean LEAN] [--library DIR ...]
 
@@ -14,7 +14,7 @@ sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 DAG, GAP = HERE.parent / "lattice_gap_dag_20261229", HERE.parent / "lattice_gap_statement_20261229"
 THEOREMS = """Move.expect_move corr_translate wordVal_translate gridTranslation gridTranslation_raw scalarTranslation_mean
-expect_mir words_frefl mean_frefl reflectedIntegral majorana_rcfg polyAt_refl""".split()
+Move.polyAt_sgn wordVal_seam seamTranslation_raw expect_mir words_frefl mean_frefl reflectedIntegral majorana_rcfg polyAt_refl""".split()
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 
