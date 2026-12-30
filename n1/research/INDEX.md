@@ -50,6 +50,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
 | [`n1/research/lean_h1_annular_coefficients_20261230`](lean_h1_annular_coefficients_20261230) | 16 | Finite coefficient bounds for the physical annular readings |  |
 | [`n1/research/lean_h1_annular_coefficients_independent_scope_20261230`](lean_h1_annular_coefficients_independent_scope_20261230) | 2 | Exact conditional annular coefficient intake |  |
+| [`n1/research/lean_h1_energy_realization_20261230`](lean_h1_energy_realization_20261230) | 30 | Which energy laws can a single vector realize? |  |
 | [`n1/research/lean_h1_euclidean_gap_20261230`](lean_h1_euclidean_gap_20261230) | 64 | A Euclidean one-step test for the conditional H1 gap |  |
 | [`n1/research/lean_h1_full_energy_support_20261230`](lean_h1_full_energy_support_20261230) | 24 | Energy laws and smooth Weyl sequences in a theory satisfying SYM |  |
 | [`n1/research/lean_h1_full_energy_support_independent_scope_20261230`](lean_h1_full_energy_support_independent_scope_20261230) | 2 | Exact conditional H1 energy support intake |  |
