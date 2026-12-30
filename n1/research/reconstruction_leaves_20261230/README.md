@@ -14,8 +14,8 @@ from Euclidean correlation functions to a quantum theory. They are general: no l
 | `RealTimeFields` | The Hilbert space of the words carries fields at real time with energy bounds, and their matrix elements continue to the words | proved: `Recon.realTimeFields` (`Recon/Proof/RealTimeFields.lean`) |
 | `CovariantCyclic` | The Lorentz group moves these fields, and local fields applied to the vacuum give a dense set of vectors | proved: `Recon.covariantCyclic` (`Recon/Proof/CovariantCyclic.lean`) |
 | `Swap` | Two fields at spacelike distance commute or anticommute | proved: `Recon.swap` (`Recon/Proof/Swap.lean`) |
-| `PoincareAction` | The Lorentz group and the translations act on the Hilbert space of the words, with the spectrum in the forward cone | open: split into 13 statements, composition proved (`Recon/Compose/Poincare.lean`), 7 of them proved |
-| `CentralMeasure` | The mixture of vacua has one probability space of labels, with projections that commute with the fields | open: split into 6 statements, composition proved (`Recon/Compose/Central.lean`) |
+| `PoincareAction` | The Lorentz group and the translations act on the Hilbert space of the words, with the spectrum in the forward cone | proved: `Recon.poincareAction` (`Recon/Proof/PoincareAction.lean`) |
+| `CentralMeasure` | The mixture of vacua has one probability space of labels, with projections that commute with the fields | proved: `Recon.centralMeasure` (`Recon/Proof/CentralMeasure.lean`) |
 | `SectorFibres` | For almost every label there is one theory, and its vacuum expectation values are the densities of the mixture | open: split into 3 statements, composition proved (`Recon/Compose/Fibres.lean`) |
 
 `WordSpace` takes four clauses of `Axioms`: `points.kernel`, `refl.positive`, `refl.real` and `refl.star_star`. The new part is the form on finite combinations
@@ -47,13 +47,18 @@ of two fields are boundary values of the same function (`PointPairing`, `PairBou
 `PoincareAction` is split in `Recon/Stmt/Poincare.lean`. Euclidean motions act on words as long as the times stay positive. Rotations and translations of space are unitary at
 once. Translations in time and rotations in a plane with the time axis are local symmetric families of vectors, and `LocalGroup` makes a unitary group of such a family. The group
 law of `SL(2, C)` then needs one relation between boosts and rotations (`RankOne`), and `Assemble` builds the representation from the decomposition `u a u'` (`KAK`).
-Proved so far: `LocalGroup`, `RigidGram`, `KAK`, `AxisTurn`, `Assemble`, `RankOne`, `BoostTranslation`. The leaf stays open until all 13 are proved.
+The vectors that rotate with the time axis are followed inside a complex strip (`StripDer`, `SpinFrameExists`, `MotionFrameExists`).
 
 `CentralMeasure` is split in `Recon/Stmt/Central.lean`. The mean of a local operator over far translations is a function of the label of the vacuum. These means commute
 (`FarCommute`), so Gelfand's theorem and Riesz's theorem give the space of labels (`SpectralMeasure`), and the projections extend to all vectors (`LiftExists`).
 
 `SectorFibres` is split in `Recon/Stmt/Fibres.lean`. No measurable family of Hilbert spaces is chosen. The densities of all words are chosen at once (`Densities`), almost
 every density has the properties of a vacuum expectation value (`StateLaws`), and such a functional gives a theory (`StateSector`).
+
+Six leaves (`WordSpace`, `PoincareAction`, `RealTimeFields`, `CovariantCyclic`, `TubeContinuation`, `Swap`) are the premises
+of `built_of_leaves`. So `Recon.built` (`Recon/Proof/Built.lean`) has only one premise: correlation
+functions `S`, `G` with the clauses `Axioms S G o` give a theory. `Recon.latticeNodes` derives the nodes `Tie`, `FieldOperators`, `GradedLocality` and
+`LorentzRestored` from `LatticeFacts P E` (the six clauses for the limits of the lattice) and `Chosen P E` (the choice that `P.limit` is this theory).
 
 What this does not say: that lattice limits satisfy `Axioms`. That is what other leaves are for. `TubeFunction` takes the operators as given.
 
