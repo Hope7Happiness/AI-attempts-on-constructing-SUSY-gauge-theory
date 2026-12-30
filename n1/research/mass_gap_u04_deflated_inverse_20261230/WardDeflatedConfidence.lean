@@ -1,4 +1,5 @@
 import XuGap.WardDeflatedEstimator
+import XuGap.WardDeflatedComparison
 
 /-!
 # A dimension-free error probability for a single draw of the sixteen columns
