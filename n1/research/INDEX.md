@@ -593,6 +593,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source38_20261230`](post100_actual_physical_source38_20261230) | 29 | Actual source audit 38: local thermal action pressure, physical two-sea removal and odd-current dictionary |  |
 | [`n1/research/post100_actual_physical_source39_20261230`](post100_actual_physical_source39_20261230) | 27 | Actual source audit 39: raw annular thermal localization, weighted native count and weight-four selected dicti |  |
 | [`n1/research/post100_actual_physical_source40_20261230`](post100_actual_physical_source40_20261230) | 24 | Actual source audit 40: thick weak shell, retained axial phase and weight-nine-halves dictionary |  |
+| [`n1/research/post100_actual_physical_source41_20261230`](post100_actual_physical_source41_20261230) | 25 | Actual source audit 41: undivided composite pressure receiver and true near-micro shells |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
