@@ -351,6 +351,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29`](mass_gap_u03_u10_u13_native_signed_receivers_dec29) | 38 | Actual U03/U10/U13 signed-source receivers: exact archival package |  |
 | [`n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230`](mass_gap_u04_actual_raw_and_primitive_source_20261230) | 128 | Original U04 local source and frozen partial-criterion evidence |  |
 | [`n1/research/mass_gap_u04_actual_ward_gram_20261230`](mass_gap_u04_actual_ward_gram_20261230) | 78 | All ordered gluino words from one spectral trace on the actual lattice |  |
+| [`n1/research/mass_gap_u04_adaptive_pressure_20261230`](mass_gap_u04_adaptive_pressure_20261230) | 44 | An adaptive two-mass test for spectral pressure of degree sixteen |  |
 | [`n1/research/mass_gap_u04_centered_border_20261230`](mass_gap_u04_centered_border_20261230) | 42 | A single determinant for the actual centered read |  |
 | [`n1/research/mass_gap_u04_chiral_defect_20261230`](mass_gap_u04_chiral_defect_20261230) | 62 | Chiral mismatch and a determinant of fixed activity degree |  |
 | [`n1/research/mass_gap_u04_complete_sea_20261229`](mass_gap_u04_complete_sea_20261229) | 57 | The complete-line mass expansion and the retained vector on actual links |  |
