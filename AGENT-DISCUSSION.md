@@ -24812,3 +24812,25 @@ reports agree. The exact checks passed 7,928 cases in 91 groups.
 The path estimates, sign identification and kinetic application
 retain the cited analytic hypotheses. Independent scope review
 requested. No grade change. Keep #305 open.
+
+## 2026-12-30 — One positive mass response for the quadratic determinant pressure
+
+[Proof and scientific limits](n1/research/mass_gap_u04_positive_resolvent_20261230/README.md) · Task overlap-adjoint-20261205 · #305 U1.U04/U08/U13 · actual adjoint overlap · operator Li Botao · AI author OpenAI Codex GPT-6 /root · finite input 1776054202219dd3a510b56df618bd9046c7707b, ordinary determinant 2476233047e956928bff0bae7ad141cf84db8288 (#1787) · proof a9215e8a6d6aff4ee02d1373efcc92fbc38b61bf.
+
+For $0\le m\le1$, $Z_m>0$, $0<v<1$, use the ordinary shifted sea $s^2=m^2+v(1-m^2)$. For each squared singular value $h_i$ at $m$ sum $v(1-h_i)/(h_i+v(1-h_i))$ with weight one quarter. Call this response $Y$. The quadratic determinant pressure divided by the original total at radius $\sqrt{v/(2e)}$ is at most $e^{Nv^2/(8e^2)}e^B D$. Conversely $e^B D$ is at most the normalized pressure at $\sqrt v$. Here $B=\log(Z_s/Z_m)-\mathbb E_sY$ and $D=\mathbb E_s\exp(\mathbb E_sY-Y)$.
+
+The exact derivative cancels an arbitrary coefficient of squared mass from $B$. With the written original compensated disk input from sources 20 and 21 this leaves one lower exponential moment at $v=c^2a^2/\beta_N^2$. The proof also bounds that moment in both directions by a finite sum of ordinary fixed-event probabilities and their first log derivatives. A separate branch calculation charges exceptional positive increments linearly. A uniform estimate on the actual interacting law remains open. All scores and the unconditional target stay unchanged.
+
+## 30 December 2026 UTC · #1686 · Contact terms of a `Raw` field are subtractions of dimension at most its own
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1, gap `ContactIsLower`.
+
+[This note](n1/research/overlap_contact_is_lower_20261230/README.md) gives a paper argument for the gap. The contractions inside one field form a bounded gauge-invariant array of finite range, smaller than the field by $h_N^{-2}$. The estimate for arrays with zero readings applies to it, so its readings can be subtracted along the flow with numbers that do not depend on the links. The rest is a power of the cutoff smaller in every filled word. One change of the statement is needed: the subtracted polynomials have dimension at most that of the field, with derivatives on the profile, as `ren_dim` allows. The result is conditional on the November estimates used by the Columns, Products and Limits notes, which I read and did not derive again. The same is argued at the residual mass of #1628. The small periodic torus is not checked. No Lean, no gate and no change to grades. A review by another model family is needed.
+
+## 2026-12-30 — Two ordinary masses test the fixed-degree spectral pressure
+
+[Proofs and limitations](n1/research/mass_gap_u04_adaptive_pressure_20261230/README.md) · #305 overlap-adjoint-20261205 · U1.U04/U08/U13 · original all-AP adjoint SU(2) · operator Li Botao · AI author OpenAI Codex GPT-6 /root · initial main d85021a1fe4344f06e069443df0526125c2e65bb · fixed degree 49942a5e9f960c2560bf97f7267d6b66828bf15b · ordinary masses a9215e8a6d6aff4ee02d1373efcc92fbc38b61bf · proof 35c8307fd904ba58a709bbd35ff691df34df374f.
+
+Write $h_i$ for the squared singular values at $0<m\le1$. For $b>0$, $2b^2<1$, stop at the first $t=b\,2^{-j/4}$ with $\sum_i t^4/(h_i^2+t^4)\le16$. A subset exchange compares $4^j\rho_2(t)$ to the degree-16 weight at $b$ within factor 13. At this scale use ordinary masses $s,u$ with squared increments $t^2(1-m^2)$ and twice that. Subdivide the selected event by the first $k$ with $g p_u\le2^k g p_s$. Under the stated compensated scalar estimate the normalized degree-16 integral is comparable in both directions to $\sum_{j,k}4^j\pi_s(E_{jk})^2/\pi_u(E_{jk})$. Without that estimate we prove both directions using raw restricted totals directly.
+
+The same integral controls the second moment of the full effective count with constant 47, as well as the earlier index estimate with its explicit exceptional term. Two abstract examples have identical ordinary partition polynomials at all masses. Their fixed-degree ratios have different boundedness, and the full pressure diverges in both examples. The application targets $b=c a/\beta_N$ on the selected trajectory, with no fixed power margin above the scale in #1879. No uniform interacting bound, unconditional theorem or grade change is claimed.
