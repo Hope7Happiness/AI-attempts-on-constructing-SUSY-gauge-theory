@@ -127,10 +127,10 @@ theorem difference (hA : Axioms S G o) (hB : Built S G o M) (P Q : Label) (p q :
       funext j μ
       fin_cases j <;> refine Fin.cases ?_ (fun k => ?_) μ <;> simp [Z, euclid, Fin.succ_ne_zero] <;> ring_nf
     have a2 : Y (s * I) = cp (((s * (q.1 - p.1) + e : ℝ) : ℂ) * I) fun k => (((q.2 - p.2) k : ℝ) : ℂ) := by
-      simp only [Y, Pi.sub_apply]; congr 1; push_cast; ring
+      simp only [Y, Pi.sub_apply]; push_cast; ring_nf
     show M.W 2 ![P, Q] (Z (s * I)) = M.W 2 ![P, Q] (Y (s * I))
     rw [a1, a2, axis hB P Q hs, hB.value 2 ![P, Q] _ fun i j h => ?_, shift_point hA.trans P Q ne]
-    · exact Prod.ext (by simp; ring_nf) rfl
+    · exact congrArg _ (Prod.ext (by simp; ring) rfl)
     · obtain rfl : i = 0 := by omega
       obtain rfl : j = 1 := by omega
       simp only [cons_val_zero, cons_val_one, e4_zero]
