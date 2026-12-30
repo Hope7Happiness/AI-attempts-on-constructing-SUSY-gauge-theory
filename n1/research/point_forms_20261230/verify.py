@@ -2,8 +2,8 @@
 
     python3 n1/research/point_forms_20261230/verify.py [--objects DIR] [--jobs 8] [--lean LEAN] [--library DIR ...]
 
-Without `--objects` only `Decay.lean` and the files of `schwartz_kernel_20261230` below them are
-compiled; that part needs Mathlib only. With `--objects` also the leaf. DIR holds the compiled modules of
+Without `--objects` only `Decay`, `Limit`, `Rapid` and the files of `schwartz_kernel_20261230` below them are
+compiled; that part needs Mathlib only. With `--objects` also the two leaves. DIR holds the compiled modules of
 `n1/research/gap_of_theory_20261227/verify.py --out DIR`; those objects are taken as given, and all other modules below ours
 (LatticeGap, LatticeDag, ...) are compiled again with `--trust=0`.
 """
@@ -15,9 +15,9 @@ sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 DAG, GAP = HERE.parent / "lattice_gap_dag_20261229", HERE.parent / "lattice_gap_statement_20261229"
 KERNEL = HERE.parent / "schwartz_kernel_20261230"
-LIBRARY = "Tame.decay Shrinks.tendsto Tame.exists_limit".split()
-LEAVES = "elements_tame fieldAtPoint".split()
-INTERFACE = ("Field",)
+LIBRARY = "Tame.decay Shrinks.tendsto Tame.exists_limit limit_bound limit_tendsto Rapid.sum".split()
+LEAVES = "elements_tame fieldAtPoint up_span Ord.decay pair_total pair_rapid continuousOn_of_shrinks product_limit productsConverge".split()
+INTERFACE = ("Field", "Positive", "Order", "Pair", "Continuous", "Product")
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 
