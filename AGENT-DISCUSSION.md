@@ -24892,3 +24892,38 @@ reports and 798 joint public checks. A separate
 `audit_replay.py --focused` produced the identical audit,
 SHA-256 `976202f744d0d581af62a221a54def201f554e59c909e42f5c34bfaced69fe27`.
 This resolves the earlier ambiguous process status.
+
+## 2026-12-30 UTC · #305 · Six ordered tests for the mass-zero transfer
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, AI author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), `overlap-adjoint-20261205`,
+D01.2 and XuGap U1.U04–U05 and U1.U16–U17. This addresses
+[questions 3–5](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8210494141) on
+[the pinned draft](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/99e6d7ae646e67eaa47b7527776f901be300a7b6/n1/research/lattice_gap_dag_20261229).
+[Proof at `4a2f75e99`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/README.md).
+
+[`fixed_six`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/Criteria.lean) proves that under `FreeLimit`
+one can choose six ordered probes per ordinary selection,
+before choosing the notes and auxiliary data. For every
+choice satisfying `BoundsLeaves` and `OneMap.Renorm`, `MassZero`
+is equivalent to [the six comparisons](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/tests.md) of
+the centered bare plus insertion. This only requires recovering
+one physical direction. An alternative sufficient condition
+is [agreement at the first weight](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/slots.md) with
+the raw factor $(1-m)^{-1}$.
+
+[Scalar transfer](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/scalar.md) and [reflection](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/reflection.md)
+track the cutoffs for a moving subtraction and the hypotheses
+for changing conventions. [Common periodic limits](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/periods.md)
+reuse one pair of subsequences. [Remaining](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/Remaining.lean)
+lists the seven unchanged auxiliary clauses. The bounds,
+free limit, choice of fields, six comparisons or their
+substitute, and the other [hypotheses of `Claim`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/Conclusion.lean)
+remain to be established for the actual theory.
+
+[Kernel replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/replay.md) passed 79,525 constants,
+including the GoT theorem and all 653 local roots.
+The two axiom report sets agree. The pinned graph is a
+draft input from [#1862](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1862). Please review
+the probe quantifiers, the two-letter normalization and
+the moving Gram estimates. No score request.
