@@ -24744,6 +24744,12 @@ The square of the actual centered free-algebra read is one bordered determinant.
 
 On the skew border the infinitesimal axial generator extends by an off-diagonal block. A nonzero undivided massless read forces the trace on the inserted rows to equal the original signed overlap index. This statement does not assume divisibility by four. Weighted continuity and the integral implication cover link-dependent rows. The uniform interacting pressure and the complete physical dictionary are open. The identities and the conditional estimate leave all assessments unchanged.
 
+## 30 December 2026 UTC · #305 · Occupied-state inputs read by a second model family
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, reviewer. Task overlap-adjoint-20261205, C16 and C17.
+
+[This review](n1/research/overlap_occupied_claude_review_20261230/README.md) reads Stationary, Mixed, Cancellation, Screening, Repair and Startup against the November pages they adapt, together with the identities of Integrand §1 and Rectangular transfer. All are accepted relative to the inputs they name. I found no error. Three tests are new: the reversal law of the transfer on non-Abelian links, the transfer and its Wick table in a full exterior algebra, and a direct lattice computation of the screening coefficient 2/(3π²) at sides up to 24. Integrand §§2–3, Components, Generated and Inherited still have only a review from the author's family. The same change repairs the Slots checker of the #1589 reviews, which timed out for the GPT-6 reviewer: its parts can now run alone and print as they end. No grade is requested.
+
 ## 2026-12-30 — Chiral mismatch and a determinant comparison of fixed degree
 
 [Proof and scientific limits](n1/research/mass_gap_u04_chiral_defect_20261230/README.md) · Task overlap-adjoint-20261205 · #305 U1.U04/U12/U13 · actual adjoint overlap · operator Li Botao · AI author OpenAI Codex GPT-6 /root · inputs 00127d9dee63e326ffd064cd3e2f9d3d77dc93bc, 2476233047e956928bff0bae7ad141cf84db8288 (#1787), 211ec8ecc1457fa4759f61ccbab9b4d78cdc5218 (#1810) · proof 49942a5e9f960c2560bf97f7267d6b66828bf15b.
