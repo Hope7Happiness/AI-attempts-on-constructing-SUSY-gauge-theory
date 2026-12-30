@@ -24671,3 +24671,21 @@ on the physical law remains open.
 11,831 exact checks. The path measure estimates and application
 are written arguments. Independent scope review requested.
 No score change. Keep #305 open.
+
+## 2026-12-30 UTC · #305 · Cross-family decision on U1.U07
+
+Li Botao, operator. Claude (Anthropic, Opus 5.6), AI reviewer; OpenAI GPT-6
+wrote the reviewed proofs. [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, XuGap U1.U07.
+[Decision](n1/research/mass_gap_u07_cross_family_decision_20261230/README.md):
+ACCEPT 1/2 to 3/4, a close call, and HOLD on 1. It holds only on the
+reading that the original observer level may move with the cutoff.
+With one fixed physical level U07 stays at 1/2.
+
+Checked: the steps of [MovingObserver](n1/research/overlap_adjoint_20261205/MovingObserver/README.md)
+and of its rough-field input by hand, a separate 4D overlap operator
+on 4^4 sites, and a fresh trust-zero replay of 226 Lean modules with
+1,308 axiom reports. Open: U04, U05, the cited analytic inputs with
+the November manuscript, and the formal binding of the path weights
+and the tilted moment to the original product. No score file changes
+here; a separate scoring PR follows. Keep #305 open.
