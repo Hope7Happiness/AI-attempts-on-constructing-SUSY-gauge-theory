@@ -138,6 +138,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_raw_contact_and_pathwise_metric_20261229`](mass_gap_d01_raw_contact_and_pathwise_metric_20261229) | 5 | Exact raw contact defect, conditional isolated-line pole halving, and active pathwise metric |  |
 | [`n1/research/mass_gap_d01_raw_reference_neutral_paid_charge_dec29`](mass_gap_d01_raw_reference_neutral_paid_charge_dec29) | 5 | Raw-restorable neutral-or-paid noise charge and proof-reference lift |  |
 | [`n1/research/mass_gap_d01_raw_restore_group_neutrality_dec29`](mass_gap_d01_raw_restore_group_neutrality_dec29) | 4 | Local raw predictor rank transfer and restored group neutrality |  |
+| [`n1/research/mass_gap_d01_residual_plus_transfer_20261230`](mass_gap_d01_residual_plus_transfer_20261230) | 135 | Transferring the residual-mass bilinear with six ordered tests |  |
 | [`n1/research/mass_gap_d01_rough_overlap_concentration_20261229`](mass_gap_d01_rough_overlap_concentration_20261229) | 23 | Rough microscopic concentration in the actual low spectral projection |  |
 | [`n1/research/mass_gap_d01_screened_source_range_tail_20261229`](mass_gap_d01_screened_source_range_tail_20261229) | 70 | Actual screened repeated quaternion line and penalized source-range tail criterion |  |
 | [`n1/research/mass_gap_d01_separated_low_frames_20261229`](mass_gap_d01_separated_low_frames_20261229) | 13 | Separated measurements of low overlap modes |  |
