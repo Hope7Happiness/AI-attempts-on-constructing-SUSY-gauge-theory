@@ -60,7 +60,7 @@ direction, for the bare projection (`M = 1`, no graph):
 The last column settles to a constant, as (6) says. The sign and the factor 1/2 in (1) are confirmed. The longitudinal response is zero to `10^{-11}`.
 
 **Repair.** November fills faces with a map into `SU(5)` by a compactness argument. The note uses `SU(2) = S³` and an explicit
-filling: the boundary of a face of dimension `j ≤ 3` has an image of volume at most `C ε^{4−j}`, so it misses a ball. This is
+filling: the boundary of a face of dimension `j ≤ 3` has an image whose `ε`-neighborhood has volume at most `C ε^{4−j}`, so the image misses a ball. This is
 correct, and it is not claimed for a four-cell, where it would fail. The four-cell only needs a boundary fit, as in November.
 The bounds `η + 8d_0` and `2Ld_0` in (2) follow because a replicated plaquette crosses at most one coarse face and a straight segment crosses exactly one.
 
