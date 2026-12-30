@@ -118,6 +118,7 @@ Two readers (Gemini) compared them with the notes; the main points were checked 
 
 A third reader (upstream's Claude) compared the 18 leaves that need physics with the notes, at `cc877d97b`, by reading and without compiling: each of them says what the notes mean, no objection (#1686, comments 8217323839 and 8217345793).
 Its three remarks are in the table, marked "upstream". It compared texts and did not check the proofs in the notes again. `WardBeside` and `OuterDecay` are newer; a separate agent of ours compared them with the note and tried to break them, without success.
+
 | leaf | verdict | difference |
 |---|---|---|
 | `PeriodicEstimate` | DIFFERENT | for the plain fields, where the note has the self-ordered ones; #1910, Theorem 2 (P) bounds the difference, uniformly in the test functions |
