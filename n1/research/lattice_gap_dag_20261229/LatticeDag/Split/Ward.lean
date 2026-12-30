@@ -67,7 +67,8 @@ def SmallFlux (P : Programme) (R' : Renormalization P.tr) (J : Fin 4 → Label) 
 [OA overlap_schedule_symmetry_dec26.md, Theorem 2, l.109-114: "Let the vacuum energy `e` of the older functional on the same sequences be zero. (a) If `f=1` near all supports of a word `F`, then
 `ω(q_α F) = ω(q̄_α̇ F) = ... = 0`. So the numbers `c` in (2) are zero"]
 The note has it for every `f`; here one `F` for each `ε` is asked, for example with a large shell. `EnergyZero` speaks only about the flux around the current itself.
-It is meant for limit theories with `Chosen` and `Named`. That `EnergyZero` implies the `e = 0` of the note is not in the note; in the root `e = 0` comes from `Energy.Choice`. -/
+It is meant for limit theories with `Chosen` and `Named`. That `EnergyZero` implies the `e = 0` of the note is not in the note, and it is not needed:
+on the trajectory of the root `e = 0` holds by the choice of the periods, `Energy.Choice` [OA overlap_vacuum_energy_zero_dec26.md, Proposition 1]. -/
 def OuterDecay (P : Programme) (R' : Renormalization P.tr) (n : Names) : Prop :=
   ∀ α, SmallFlux P R' (fun μ => n.J μ α) ∧ SmallFlux P R' fun μ => n.Jb μ α
 
