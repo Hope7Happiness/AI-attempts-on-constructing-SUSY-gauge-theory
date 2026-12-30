@@ -9,6 +9,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/admissible_coarse_fold`](admissible_coarse_fold) | 3 | Local coarse-link coefficients on plaquette-admissible tori | #42 |
 | [`n1/research/c12_joined_compensators_20261124`](c12_joined_compensators_20261124) | 19 | Joining strong compact collars: exact identities and connected bounds | #52 |
 | [`n1/research/c15_axis_quartic_20261125`](c15_axis_quartic_20261125) | 76 | C15: nonlinear reference, complete compact histories and exact axial obstructions | #71 |
+| [`n1/research/chessboard_20261230`](chessboard_20261230) | 20 | From many fields to one operator: the leaf `Chessboard` |  |
 | [`n1/research/chiral_flow_20261216`](chiral_flow_20261216) | 19 | Running soft mass, chiral overlap bounds and a sharper Wilson mass interval |  |
 | [`n1/research/cliff40_20261126/01`](cliff40_20261126/01) | 12 | Cliff40 01 — the literal composed kernel and an admitted bare calendar | #157 |
 | [`n1/research/cliff40_20261126/02`](cliff40_20261126/02) | 10 | Cliff40-02: exact centered-origin obstruction and a paid thermal defect | #158 |
@@ -447,6 +448,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u14_wilson_magnetic_patch_20261229`](mass_gap_u14_wilson_magnetic_patch_20261229) | 102 | Wilson energy and the two original magnetic integrals |  |
 | [`n1/research/mass_gap_u15_localized_same_P_BPS_reference_20261229`](mass_gap_u15_localized_same_P_BPS_reference_20261229) | 8 | A localized four-mode smooth-reference candidate for U15/U17 (944) |  |
 | [`n1/research/mass_gap_u18_actual_selected_E4_application_dec29`](mass_gap_u18_actual_selected_E4_application_dec29) | 10 | U18 actual selected E4 application |  |
+| [`n1/research/mass_gap_u19_cross_family_decision_20261230`](mass_gap_u19_cross_family_decision_20261230) | 3 | U19 cross-family review of the lattice limit and sector interface |  |
 | [`n1/research/mass_gap_u1_1589_claude_reviews_20261229`](mass_gap_u1_1589_claude_reviews_20261229) | 21 | Reviews of the U1 packets of PR #1589 from a second model family |  |
 | [`n1/research/mass_gap_u1_1589_reviewed_three_packets_20261229`](mass_gap_u1_1589_reviewed_three_packets_20261229) | 3 | PR #1589 first three reviewed source packets, no grade |  |
 | [`n1/research/mass_gap_u1_1589_six_exact_root_replay_20261230`](mass_gap_u1_1589_six_exact_root_replay_20261230) | 7 | PR #1589: independent exact-source six-package Lean replay receipt |  |
@@ -503,7 +505,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 8516 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 8526 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_connected_scalar_and_chiral_windows_20261230`](overlap_connected_scalar_and_chiral_windows_20261230) | 66 | Connected scalar tails and chiral windows in the adjoint overlap construction |  |
 | [`n1/research/overlap_construction_lean_coverage_20261230`](overlap_construction_lean_coverage_20261230) | 8 | Construction Lean Coverage Map |  |
@@ -679,6 +681,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source69_20261230`](post100_actual_physical_source69_20261230) | 20 | Actual physical source work after Map 1.40 — packet 69 |  |
 | [`n1/research/post100_actual_physical_source70_20261230`](post100_actual_physical_source70_20261230) | 27 | Actual physical source work after Map 1.40 — packet 70 |  |
 | [`n1/research/post100_actual_physical_source71_20261230`](post100_actual_physical_source71_20261230) | 35 | U1 original physical sources 71: local thermal birth, raw inertia and native low-mode bounds |  |
+| [`n1/research/post100_actual_physical_source72_20261230`](post100_actual_physical_source72_20261230) | 27 | U1 original physical sources 72: reverse Fisher, held Schur and ancestor Huber energy |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
