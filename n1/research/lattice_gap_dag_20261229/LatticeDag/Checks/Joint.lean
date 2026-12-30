@@ -76,27 +76,6 @@ theorem selection_agree {tr : Trajectory} {R : Renormalization tr} {S₀ : Schwi
   filter_upwards [s.hp.tendsto_atTop.eventually h1, h3] with i h5 h6
   exact tendsto_nhds_unique (h5.comp s.hc.tendsto_atTop) h6
 
-/-! ## Fermion parity of null labels -/
-
-/-- One choice of the renormalization that respects the splitting `V = p V + (V - p V)` of labels into even and odd parts gives
-`LatticeParity`, for all selections at once, also for labels that vanish in the limit. So it is a condition on `X.R0` only. -/
-theorem parity_of_split {P : Programme} (X : Xi.Auxiliary P) (p : Label → Label)
-    (h0 : ∀ i N V γ, X.R0.ren i N (p V) γ ∈ Exchange.RawPar 0) (h1 : ∀ i N V γ, X.R0.ren i N (V - p V) γ ∈ Exchange.RawPar 1)
-    (r0 : ∀ s V, (P.limit s).T.par ((P.limit s).read (p V)) = (P.limit s).read (p V))
-    (r1 : ∀ s V, (P.limit s).T.par ((P.limit s).read (V - p V)) = -(P.limit s).read (V - p V)) : Xi.LatticeParity X := by
-  refine ⟨fun s _ V h => ⟨p V, ?_, fun i N => h0 i N V⟩, fun s _ V h => ⟨V - p V, ?_, fun i N => h1 i N V⟩⟩
-  · have a := r1 s V
-    rw [map_sub, map_sub, h, r0] at a
-    have b : (2 : ℂ) • ((P.limit s).read V - (P.limit s).read (p V)) = 0 := by rw [two_smul]; nth_rw 1 [a]; exact neg_add_cancel _
-    exact (sub_eq_zero.1 ((smul_eq_zero.1 b).resolve_left two_ne_zero)).symm
-  · have a := r1 s V
-    rw [map_sub, map_sub, h, r0] at a
-    have b : (2 : ℂ) • (P.limit s).read (p V) = 0 := by
-      have c : -(P.limit s).read (p V) = (P.limit s).read (p V) :=
-        add_left_cancel (a := -(P.limit s).read V) (by rw [← sub_eq_add_neg, a]; abel)
-      rw [two_smul]; nth_rw 1 [← c]; exact neg_add_cancel _
-    rw [map_sub, (smul_eq_zero.1 b).resolve_left two_ne_zero, sub_zero]
-
 /-! ## One trajectory: `Grid`, the sides and `Auxiliary.lattice_side` at once -/
 
 /-- The numbers of the notes: spacings `a N = 1 / (32 · 3^j · L^N)`, first lattice `a₀ = a s`, periods `3 ^ p i` along any

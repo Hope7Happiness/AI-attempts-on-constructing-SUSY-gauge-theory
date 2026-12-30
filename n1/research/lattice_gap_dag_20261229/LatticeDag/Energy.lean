@@ -328,7 +328,7 @@ Euclidean flux of `J̄` around `J`. Both sides are a constant times `∫ g`. The
 Clauses of the reconstruction that are used: `value` and `continues` (the two-point function at Euclidean and at real points), `der`,
 `locality` (the edge of `f` does not matter, as `2ρ + τ < r`), translations, and the exchange of odd labels in `PointClauses`.
 Source: OA `overlap_supercharge_algebra_dec25.md` (23) on the Euclidean side; OA `overlap_integrated_stress_generators_dec26.md` Theorem 1 for profiles.
-As one statement: **no paper proof found**; the argument is in `energy/REPORT.md`. Owner: nobody. Closest merged: `actualRNGraphLaw_local`. -/
+As one statement: **no paper proof found**; an argument is in `WANTED.md`. Owner: offered to upstream on #1686; write there before starting. Closest merged: `actualRNGraphLaw_local`. -/
 def FluxAtRealTime : Prop :=
   ∀ S G o M, Axioms S G o → Built S G o M → OddConserved M.T →
     ∀ (V Vb : Fin 4 → Fin 2 → Label), (∀ μ α, M.read (V μ α) = M.T.J μ α ∧ M.read (Vb μ α) = M.T.Jb μ α) →

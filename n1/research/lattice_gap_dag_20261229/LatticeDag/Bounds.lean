@@ -716,14 +716,13 @@ def centered (D : Notes tr) (i N : ℕ) (p : Mark) (U : Config ((massless tr).si
     Obs ((massless tr).size i N) :=
   D.R.smear i N p.1 p.2 U - algebraMap ℂ _ (D.z i N p.1 p.2)
 
-/-- **Leaf B2, conventions.** The generating labels `G` (monomials in the links, the gluino and their
+/-- **Step B2, conventions; a theorem for a covariant renormalization (`OneMap.conventions_of_covariant`).** The generating labels `G` (monomials in the links, the gluino and their
 differences, with a definite parity, times the phases `±1, ±i`) span all labels, and the reflections act on finite sets of
 them. `D.θ` is not asked to be linear; the reflection of the notes is antilinear, and a linear one cannot satisfy
 `theta_theta` together with `ReflectionPositive`. The scalar of an odd label is 0. That two fields commute or anticommute inside a word is proved from this
 (`Conventions.perm`, file `Exchange`). It holds only under the integral, not in the free algebra `Obs`.
 Paper: OA `overlap_schedule_products_dec26.md` §§1-3 (the prescription), OA `overlap_antiperiodic_hierarchy_dec25.md`
-§4 (`Θ² = 1`). That the reading of the notes is one renormalization `D.R` of our type and spans is in no
-note: **no paper proof found**. Owner: nobody. Closest merged theorem: none. -/
+§4 (`Θ² = 1`). That one renormalization `D.R` of our type exists: `OneMap.exists_covariant`. -/
 structure Conventions (D : Notes tr) : Prop where
   span : Submodule.span ℂ D.G = ⊤
   theta_theta : ∀ μ, ∀ V ∈ D.G, D.θ μ (D.θ μ V) = V
@@ -783,6 +782,9 @@ torus, before the division, is at most `e^u K^(number of cells)`. The same `u` a
 this is the upper bound of the partition function.
 Paper: OA `overlap_schedule_limits_dec26.md` §3 (2)-(7) proves the bound for fields in every cell, already divided by the partition
 function, from the renormalization group estimates of U03 and U04. Those estimates are not proved unconditionally.
+The draft #1766 (`mass_gap_u04_filled_cells_20261229`) proves in Lean the steps after those estimates. Missing are the actual expansion, with entries,
+sheets and terms fixed by definitions, its identity with this integral, and the estimates in its `Sources` and `Account`. "There is a representation" is no
+smaller statement: with one entry that carries all labels it is equivalent to this bound.
 Owner: U03 and U04 (#1721, #1724, #1726; #1719 is open). Closest merged theorem: the audit of that proof in #1757,
 `post100_actual_physical_source27_20261230/B7/U1-1686-1713-actual-filled-every-cell-undivided-source-audit-dec30.md`, on paper. No Lean. -/
 def FilledNumerator (D : Notes tr) (u : ℕ → ℕ → ℝ) : Prop :=
@@ -806,7 +808,7 @@ def MassComparison (R : Renormalization tr) (z : ℕ → ℕ → Label → Test 
 
 /-- **Leaf B6, the filled torus, mass 0.** The expectation of a word with at most `k` fields in each cell of the torus is at most
 `K^(number of cells)`. `K` depends on neither the period nor the cutoff. The notes prove it, conditional on the renormalization group
-estimates of U03 and U04; those are the open part, so this is to become an inner node. It also follows in two steps with one scalar `u`: `VacuumLower` and `FilledNumerator` give it by `filledCells`. There is such a `u` exactly when the leaf holds
+estimates of U03 and U04; those are the open part. It follows in two steps with one scalar `u`: `VacuumLower` and `FilledNumerator` give it by `filledCells`. There is such a `u` exactly when the leaf holds
 (`Model.filled_iff`), so the two steps are not two leaves.
 Paper: OA `overlap_schedule_limits_dec26.md` §3 (2)-(7) with OA `overlap_schedule_common_dec26.md` §1 (3), at a finite cutoff as here; or OA
 `overlap_schedule_operators_dec26.md` Proposition 1 (11), after the cutoff limit; conditional on the November manuscript.

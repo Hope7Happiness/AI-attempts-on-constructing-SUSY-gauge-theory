@@ -8,8 +8,9 @@ A leaf is one Lean proposition that one pull request could prove. `final_of_leav
 
 `final_of_family` starts from a family of couplings instead of one trajectory: it derives the condition `Choice` on the couplings.
 
-Three hypotheses are choices and not leaves: `Choice` (couplings and periods), `Chosen` (`P.limit` is the reconstructed theory) and `Named` (which
-lattice fields become the currents and the charges). `Names.lean` also lists what the one renormalization `P.R` has to satisfy; no note writes it.
+Four hypotheses are choices and not leaves: `Choice` (couplings and periods), `Chosen` (`P.limit` is the reconstructed theory), `Named` (which
+lattice fields become the currents and the charges) and `Renorm` (`P.R` is one map that commutes with the reflections and with parity). The notes write one
+prescription for each highest dimension; that one map exists is proved from them (`exists_one`).
 
 **No leaf is proved. No analytic estimate is claimed and no score change is requested.** Proved is the step from the leaves to the nodes.
 
@@ -27,7 +28,9 @@ lattice fields become the currents and the charges). `Names.lean` also lists wha
 | `XiPair.lean`, `XiTransfer.lean` | `XiNonzero`: from the small torus to `ξ` |
 | `Names.lean` | the lattice names of the currents and charges; **proved**: they can be given to every reconstructed theory |
 | `Energy.lean` | `VacuumEnergyZero`, from seven leaves and the choices `Choice` and `Named` |
-| `PeriodicAlgebra.lean` | **proved**: correlation functions on the small periodic torus are linear, and odd fields anticommute; one small leaf remains (`Xi.LatticeParity`) |
+| `PeriodicAlgebra.lean` | **proved**: correlation functions on the small periodic torus are linear, and odd fields anticommute |
+| `Symmetry.lean` | **proved**: reflections and fermion parity of lattice polynomials and labels |
+| `OneMap.lean`, `SameLimit.lean`, `Prescriptions.lean` | **proved**: one covariant renormalization for all dimensions, from the prescriptions of the notes (a mean over the finite group, then gluing). Leaves: `Prescriptions`, `ReflectedIntegral`, `ParityOfLabels` |
 | `Variation.lean` | **proved**: the total variation of a separated word is zero |
 | `XiKernel.lean`, `XiSymmetry.lean` | `EuclideanSymmetry` of the `ξ` part |
 | `Xi.lean` | `PairSaturation`, `PlusField`, `PeriodicFunctional` of the `ξ` part |

@@ -79,7 +79,7 @@ theorem pairSaturation_of_leaves {X : Auxiliary P} (b : TwistedPair X) (r : Twis
 
 /-! ## `PlusField` -/
 
-/-- **Leaf.** The bare plus bilinear times the scalar `Z`, minus its mean value, is a renormalized field of A: a multiple of the field
+/-- **Step, proved from the choice of the renormalization (`OneMap.plusRenormalized_of_one`).** The bare plus bilinear times the scalar `Z`, minus its mean value, is a renormalized field of A: a multiple of the field
 whose label is this bilinear. This is the clause that fixes `Z`.
 Source: OA Running witness (1), (15), (16); OA Schedule older fields (9), Theorem 2; MG Twisted pair (2). Owner: nobody. Closest merged:
 `actualFaithfulScalar_point_label`; it assumes the label. -/
@@ -155,7 +155,7 @@ structure Converges (X : Auxiliary P) (s : Selection P.R) (q e : ℕ → ℕ) : 
   words : ∀ l : Word Label, SepP X.d (tests l) → ∃ c, IterLim (fun i N => X.corr (s.p (q i)) (s.c (e N)) l) c
   pair : ∀ f g : Test, SepP X.d [f, g] → ∃ c, IterLim (fun i N => X.pair (s.p (q i)) (s.c (e N)) f g) c
 
-/-- **Leaf.** A label that is even (odd) in the limit of A has a representative whose renormalized polynomials have only words with an
+/-- **Step, proved from the choice of the renormalization (`OneMap.latticeParity_of_covariant`).** A label that is even (odd) in the limit of A has a representative whose renormalized polynomials have only words with an
 even (odd) number of gluinos, on each lattice. `V` and `V'` have the same field in the limit.
 It is a condition on the choice of the renormalization: `X.R0.ren` must not mix the two kinds of polynomials. The lattice actions and
 weights are invariant under `ψ → -ψ`, so such a choice is possible, and `V'` is the even (odd) part of `V`. The rest of the exact algebra

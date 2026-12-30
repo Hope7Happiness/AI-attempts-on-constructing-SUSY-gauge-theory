@@ -16,11 +16,13 @@ renormalized gluino bilinears, the chiral current, the supercurrents and the str
 1. for each dimension the fields of the labels up to it are **all** fields up to it, modulo fields that are 0 in the limit
    (`Derivatives`, `FreeLimit`, `FieldEquations`). One map does this for all dimensions if the dimensions of the graded pieces agree
    (`Checks/Joint.lean`, `one_map`), and `FieldEquations` with `NullFields` says that they do;
-2. it keeps fermion parity (`BoundsSplit.Conventions`, `Xi.LatticeParity`);
-3. it commutes with the lattice reflections exactly, because `BoundsSplit.ReflectionPositive` is at a fixed period;
-4. in dimension 3 the label of `φ` goes to a multiple of the microscopic plus field (`Xi.PlusRenormalized`, `Xi.PhiIsPlus`).
-**No note** writes such a map. It may depend on the limit through the fields that are 0 there, so the trajectory has to be thinned first until all
-correlation functions converge; then all selections have the same limit (`Checks/Joint.lean`, `selection_agree`).
+2. it commutes with fermion parity and with the four lattice reflections, exactly, because `BoundsSplit.ReflectionPositive` is at a fixed period;
+3. in dimension 3 the label of `φ` goes to a multiple of the microscopic plus field (`Xi.PlusRenormalized`, `Xi.PhiIsPlus`).
+No note writes such a map. The notes have one prescription for each highest dimension, with these properties modulo fields that are 0 in the limit; this
+is the leaf `OneMap.Prescriptions`. **From it one map with 2 and 3 is proved to exist** (`OneMap.exists_one`): the mean over the finite group of the
+reflections and parity makes a prescription exactly covariant, and invariant complements of the spaces of labels glue the prescriptions. The map changes only by fields
+that are 0 in the limit, so the limits are the same (`OneMap.limitIs_of_null`), and its fields are all fields of the prescriptions. For 1 the leaves are kept.
+The trajectory has to be thinned first until all correlation functions converge; then all selections have the same limit (`Checks/Joint.lean`, `selection_agree`).
 OA is `n1/research/overlap_adjoint_20261205`.
 -/
 
