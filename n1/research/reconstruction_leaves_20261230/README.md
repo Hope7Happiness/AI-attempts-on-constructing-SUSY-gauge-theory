@@ -14,6 +14,7 @@ from Euclidean correlation functions to a quantum theory. They are general: no l
 | `RealTimeFields` | The Hilbert space of the words carries fields at real time with energy bounds, and their matrix elements continue to the words | proved: `Recon.realTimeFields` (`Recon/Proof/RealTimeFields.lean`) |
 | `CovariantCyclic` | The Lorentz group moves these fields, and local fields applied to the vacuum give a dense set of vectors | proved: `Recon.covariantCyclic` (`Recon/Proof/CovariantCyclic.lean`) |
 | `Swap` | Two fields at spacelike distance commute or anticommute | proved: `Recon.swap` (`Recon/Proof/Swap.lean`) |
+| `PoincareAction` | The Lorentz group and the translations act on the Hilbert space of the words, with the spectrum in the forward cone | open: split into 13 statements, composition proved (`Recon/Compose/Poincare.lean`), 5 of them proved |
 
 `WordSpace` takes four clauses of `Axioms`: `points.kernel`, `refl.positive`, `refl.real` and `refl.star_star`. The new part is the form on finite combinations
 of words. Its completion is upstream's `originalU05OSCompletion851`.
@@ -40,6 +41,11 @@ boundary value along any direction in the forward cone (`StepAny`).
 `Swap` is split in `Recon/Stmt/Swap.lean`. One small Euclidean rotation moves a spacelike pair of neighbours into the tube of both orders, so the two orders have a common
 continuation (`WedgeExchange`). This replaces the complex Lorentz group and the theorem of Bargmann, Hall and Wightman, which Mathlib does not have. The matrix elements
 of two fields are boundary values of the same function (`PointPairing`, `PairBoundary`), and a partition of unity gives all supports at spacelike distance.
+
+`PoincareAction` is split in `Recon/Stmt/Poincare.lean`. Euclidean motions act on words as long as the times stay positive. Rotations and translations of space are unitary at
+once. Translations in time and rotations in a plane with the time axis are local symmetric families of vectors, and `LocalGroup` makes a unitary group of such a family. The group
+law of `SL(2, C)` then needs one relation between boosts and rotations (`RankOne`), and `Assemble` builds the representation from the decomposition `u a u'` (`KAK`).
+Proved so far: `KAK`, `AxisTurn`, `Assemble`, `RankOne`, `BoostTranslation`. The leaf stays open until all 13 are proved.
 
 What this does not say: that lattice limits satisfy `Axioms`. That is what other leaves are for. `TubeFunction` takes the operators as given.
 

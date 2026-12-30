@@ -4,3 +4,8 @@ tubeContinuation : LatticeDag.FieldNodes.TubeContinuation
 realTimeFields : LatticeDag.FieldNodes.RealTimeFields
 covariantCyclic : LatticeDag.FieldNodes.CovariantCyclic
 swap : LatticeDag.FieldNodes.Swap
+kak : Recon.KAK
+axisTurn : Recon.AxisTurn
+assemble : Recon.Assemble
+rankOne : Recon.RankOne
+boostTranslation : Recon.BoostTranslation
