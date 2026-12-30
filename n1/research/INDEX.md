@@ -677,6 +677,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/shaoyang_b08_endpoints_20261201`](shaoyang_b08_endpoints_20261201) | 21 | B08 endpoints: the signed transverse gap and a physical essential-supremum obstruction |  |
 | [`n1/research/shaoyang_susy_pro_p02_20261201`](shaoyang_susy_pro_p02_20261201) | 65 | P02 — signed conditional reduction at the original B08 positive endpoint |  |
 | [`n1/research/shell_transfer_20261230`](shell_transfer_20261230) | 2 |  |  |
+| [`n1/research/small_torus_contacts_20261230`](small_torus_contacts_20261230) | 4 | The contact terms of a `Raw` field on the small periodic torus |  |
 | [`n1/research/stage30_20261124`](stage30_20261124) | 63 | From the 25-point assessment to a coherent 30-point route |  |
 | [`n1/research/stage35_20261124`](stage35_20261124) | 47 | Research toward 35: two closures and the actual blocking obstructions |  |
 | [`n1/research/stage35_followup_20261124`](stage35_followup_20261124) | 65 | Wilson construction: 32 + 1 + 2 = 35 |  |
