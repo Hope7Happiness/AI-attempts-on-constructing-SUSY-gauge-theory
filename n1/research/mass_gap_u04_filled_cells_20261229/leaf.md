@@ -38,6 +38,23 @@ part to derive from the physical integration, and it remains open.
 In particular, the proof gives no inference from cutoff bounds for
 one fixed word to simultaneous control over words.
 
+### What an existential representation does not settle
+
+The DAG authors' [one-point example](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1766#issuecomment-8204937029)
+shows in Lean that unrestricted existence of a `Representation`
+at the relevant quantifiers is equivalent to the numerator estimate.
+The example makes the entire integral one term and gives it a
+scalar account. This is a useful test of how to read the implication.
+Here `CellSources` exposes the individual charges, tree and actions,
+but still quantifies over input data. We do **not** claim that
+existence of such data by itself is a strictly simpler open problem.
+The [B7 source work](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1766#issuecomment-8205084631)
+is fixing the physical arrays and contractions separately. To apply
+the calculation, instantiate it on those arrays and derive the
+identity and the estimates for those fixed objects separately.
+
+### Division
+
 With these data `cell_numerator` gives the actual
 [`FilledNumerator D u`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ffb7d482ae52bc77835bf53b5a1546620e3ee6ff/n1/research/lattice_gap_dag_20261229/LatticeDag/Bounds.lean#L788-L791).
 For the divided result use [`VacuumLower u`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ffb7d482ae52bc77835bf53b5a1546620e3ee6ff/n1/research/lattice_gap_dag_20261229/LatticeDag/Bounds.lean#L777-L779)
@@ -46,6 +63,15 @@ $\ell=2m a_0$, the extra factor in the base is at most
 $\exp(|C|\ell^4)$. This division and its proof are due to the
 upstream DAG authors. We do not claim a proof of the lower bound for
 the scalar from the block integration.
+
+If an independent vacuum comparison uses $v$ in place of $u$, it
+suffices to prove, eventually at the same two stages,
+$u(i,N)-v(i,N)\le E\,\mathrm{side}(i)^4$ with $E$ independent
+of the stages. Indeed
+$u-(C+E)\,\mathrm{side}^4\le v-C\,\mathrm{side}^4$,
+so the lower bound with $v,C$ gives the required one with $u,C+E$
+by monotonicity of the exponential. One needs only this direction.
+We have no such comparison for an unverified physical scalar.
 
 ## The half-spacing shift
 
