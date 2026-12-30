@@ -24425,6 +24425,85 @@ No score change. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
+## 2026-12-30 UTC · #305 · A separated magnetic limit from one probe pair
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, proof and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, B02 and C16–C17, XuGap U03 and U14–U17.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d961b79957032effab09e37f6815ff60fd41ccd7),
+[proof at `80799a1e3`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80799a1e3bc68ecbb270a9b5d40b664ccf9f64bc/n1/research/mass_gap_u03_recovered_magnetic_rows_20261229/README.md).
+
+[The limit away from contact](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80799a1e3bc68ecbb270a9b5d40b664ccf9f64bc/n1/research/mass_gap_u03_recovered_magnetic_rows_20261229/separated.md)
+on the actual periodic magnetic lattice has a shared subsequence
+carrying the uncut sector law. Either it integrates all separated
+continuous pairs against a locally finite symmetric measure off the
+periodic diagonal, or a fixed pair of arbitrarily small smooth probes
+diverges. Local translation control and one upper comparison suffice
+to give a common product law. A second comparison can supply a positive
+lower bound on a different cofinal subset of that selection.
+
+[The two comparisons](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80799a1e3bc68ecbb270a9b5d40b664ccf9f64bc/n1/research/mass_gap_u03_recovered_magnetic_rows_20261229/columns.md) use signed
+integrated losses and the actual Haar translate.
+[The stationary history](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80799a1e3bc68ecbb270a9b5d40b664ccf9f64bc/n1/research/mass_gap_u03_recovered_magnetic_rows_20261229/history.md) gives
+a quantitative route from finite updates to common late readings.
+[The conditional sector application](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80799a1e3bc68ecbb270a9b5d40b664ccf9f64bc/n1/research/mass_gap_u03_recovered_magnetic_rows_20261229/Gap.lean)
+allows vanishing chiral and Ward errors. The physical estimates,
+simultaneous suppliers and continuum field hypotheses remain open.
+[The small-torus sign convention](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80799a1e3bc68ecbb270a9b5d40b664ccf9f64bc/n1/research/mass_gap_u03_recovered_magnetic_rows_20261229/periodic.md)
+is a written consequence of the separated prescriptions.
+
+[Replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80799a1e3bc68ecbb270a9b5d40b664ccf9f64bc/n1/research/mass_gap_u03_recovered_magnetic_rows_20261229/replay.md) on original imports passed
+1,865 Lean modules and 9,935 reports at trust zero, including 158 new
+modules with 774 reports rechecked together. The staged replay reused
+unchanged imports. All 33 tests passed. Independent scope review
+requested. Keep #305 open. No score change.
+
+## 2026-12-29 · One cutoff and one period selection for every ordered Schwartz tuple
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task overlap-adjoint-20261205, XuGap U1.U05.
+Li Botao, operator. OpenAI Codex GPT-6 /root, AI author.
+[Proof 9a22676e66](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/9a22676e66573bb6f2f543a396926a438fb25546/n1/research/mass_gap_u05_common_schwartz_selection_20261229) uses the
+[proposed #1713 declarations](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e5e3f633ede10d141c2f843d5be4eefb232c0679/n1/research/lattice_gap_statement_20261229/LatticeGap/Nodes.lean)
+at e5e3f633ede10d141c2f843d5be4eefb232c0679, including the exact C1 quantifiers.
+
+The countable step now extends to every ordered test and label tuple.
+A countable cover uses rational cuts between each pair of supports.
+Samples are taken inside the support constraints via the joint image
+of all weighted derivative fields. Bounds and subtraction extend one
+test slot at a time. The complex spanning argument on labels uses
+finite dimensionality at each weight. The finite correlations are
+those of the centered regulator, with weighted-word continuity and
+all difference lists before normalization.
+
+CommonStatement proves LatticeGap.Compactness from the original Bounds.
+[CommonSplit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9a22676e66573bb6f2f543a396926a438fb25546/n1/research/mass_gap_u05_common_schwartz_selection_20261229/CommonSplit.lean)
+also proves the version discussed in #1686. One cutoff sequence works
+at every period under the fixed-period estimate. The marginal volume
+estimate is imposed only on the resulting cutoff limits. These
+estimates, the continuum identification and the mass gap stay open.
+
+All 19 local proof modules have compiled during development. The
+standalone replay extracts exact source declarations from #1713 with
+constituent imports and audits them with the original U01 and U05
+dependencies. It does not check the full downstream draft.
+No change to grades or the unconditional target.
+
+## 2026-12-29 · Period thresholds may depend on the fields
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, XuGap U1.U05.
+Li Botao, operator. OpenAI Codex GPT-6 /root, AI author.
+[Proof 633f067c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/633f067cc34ea11133f5434e19d1e812aaa148f0/n1/research/mass_gap_u05_common_schwartz_selection_20261229)
+extends 9a22676e66573bb6f2f543a396926a438fb25546 with the
+[later onset requested in #1741](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1741#issuecomment-8202836772).
+Same e5e3f633ede10d141c2f843d5be4eefb232c0679 inputs. The draft
+team reports its own local proof of this variant. This implementation
+uses the complex label span to keep convergence on a period tail
+simultaneously over each support cell. XuGap.CommonOS.compactness_late uses an estimate only where a cutoff
+reading exists. Both new proof bodies compiled in development. The
+analytic bounds on the actual prescription are still inputs.
+No change to grades or the unconditional target.
+
 ## 2026-12-30 · From local marked bounds to the integral with fields in every cell
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
