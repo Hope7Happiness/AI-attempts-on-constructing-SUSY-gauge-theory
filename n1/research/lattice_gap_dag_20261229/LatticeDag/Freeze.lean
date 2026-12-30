@@ -1,5 +1,6 @@
 import LatticeDag.Root
 import LatticeDag.SameLimit
+import LatticeDag.Split.Root
 
 /-!
 # The list of leaves is complete, and their texts are frozen
@@ -60,10 +61,12 @@ def fingerprint (env : Environment) (c : Name) : UInt64 := Id.run do
 
 /-- Bundles of hypotheses. They are opened; every field must be a leaf, a choice or a bundle. -/
 def bundles : List Name := [``BoundsLeaves, ``ChargeLeaves, ``RingLeaves, ``FieldLeaves, ``XiLeaves, ``VacuaLeaves, ``ClosedPart, ``ProgrammePart, ``FamilyClosed,
-  ``Energy.CoreLeaves, ``Ordered.Leaves, ``FieldNodes.ClosedLeaves]
+  ``Energy.CoreLeaves, ``Energy.FamilyEstimates, ``Ordered.Leaves, ``FieldNodes.ClosedLeaves,
+  ``SmallLattice, ``AfterWords, ``SmallPoints, ``SmallLimit, ``SmallClosed, ``Construct.ListConditions]
 
 /-- What a prover may arrange. No leaf. -/
-def choices : List Name := [``Energy.Choice, ``FieldNodes.Chosen, ``FieldNodes.Named, ``OneMap.Renorm, ``FieldNodes.AdjointIsReflection, ``Xi.PlusName, ``Energy.OddNames]
+def choices : List Name := [``Energy.Choice, ``FieldNodes.Chosen, ``FieldNodes.Named, ``OneMap.Renorm, ``FieldNodes.AdjointIsReflection, ``Xi.PlusName, ``Energy.OddNames,
+  ``Action.NameDims, ``Construct.MirrorList, ``Energy.Lattices, ``Energy.Formulas]
 
 /-- The propositions among the hypotheses of `c`, by the name at the head of the conclusion. -/
 def heads (c : Name) : MetaM (Array Name × Name) := do
@@ -94,10 +97,11 @@ elab_rules : command | `(check_frozen $[$n:ident $k:num]*) => liftTermElabM do
   let mut bad : Array String := #[]
   let known := tab.map (·.1)
   let mut used : NameSet := {}
-  for t in [``LatticeGap.final_of_nodes, ``final_of_leaves, ``final_of_core] do
+  for t in [``LatticeGap.final_of_nodes, ``final_of_leaves, ``final_of_core, ``final_of_small, ``final_of_lattices] do
     let (hs, concl) ← heads t
     if concl != ``LatticeGap.Final then bad := bad.push s!"{t} concludes {concl}"
     unless t == ``LatticeGap.final_of_nodes do for h in hs do used ← openBundles h used
+  for b in [``SmallLattice, ``AfterWords] do used ← openBundles b used  -- the same for `final_of_small` and `final_of_lattices`
   used ← openBundles ``ProgrammePart used  -- it occurs inside the hypothesis `rest` of `final_of_core`
   -- order relations on the numbers of `final_of_core`, and its two hypotheses about the choice of the coupling
   let rest : List Name := [``LT.lt, ``Filter.Eventually, ``Exists]
@@ -163,7 +167,7 @@ check_frozen
   LatticeDag.Ordered.ManyFieldsO 18273513157943426347
   LatticeDag.Ordered.SeparatedWordsO 10419132343902643687
   LatticeDag.Ordered.EuclideanWardO 7762130597258901860
-  LatticeDag.Ordered.Contact 7837797308752050883
+  LatticeDag.Ordered.Contact 17029868964310444838
   LatticeDag.Ring.SpinTable 17809190789791493855
   LatticeDag.Ring.SquareNotClosed 13719445903700722329
   LatticeDag.Ring.InfinitesimalExact 18318313351131384157
@@ -204,5 +208,38 @@ check_frozen
   LatticeDag.Energy.OddNames 9394162647370408249
   LatticeGap.Final 14211787169190504812
   LatticeGap.final_of_nodes 16918613510013641647
-  LatticeDag.final_of_leaves 10303649119102664263
-  LatticeDag.final_of_core 1511565590742245789
+  LatticeDag.final_of_leaves 15147365836313440226
+  LatticeDag.final_of_core 7252209807487234672
+  LatticeDag.Action.HalfMultiplet 10921935643762135170
+  LatticeDag.Decay.DilationFlux 11444727623246782810
+  LatticeDag.Decay.SmallCluster 6291194249228393066
+  LatticeDag.Decay.RunningWitness 7472500707414170424
+  LatticeDag.Decay.ChargesAct 566793081630495349
+  LatticeDag.NameList.TotalVariationHalf 2230727842581162744
+  LatticeDag.Action.ChargesFromLabels 16541587398496483216
+  LatticeDag.WardLabels.StressWard 8667529388913281339
+  LatticeDag.NameList.CurrentSpinHalf 8288802848827476331
+  LatticeDag.NameList.RSquareHalf 16181240822982143699
+  LatticeDag.Split.LatticeTranslation 512468741472339750
+  LatticeDag.Split.RotationsOnLabels 1757925423286213660
+  LatticeDag.Split.PeriodicDerivative 14942790740067169327
+  LatticeDag.Split.WordRotationO 15097008973821046180
+  LatticeDag.Split.OrderedKernel 12040656820983103327
+  LatticeDag.Split.PeriodicEstimate 9123383709374033842
+  LatticeDag.Split.TorusTranslation 5115701183054535489
+  LatticeDag.RingSplit.ExpansionBound 14057003611553764226
+  LatticeDag.RingSplit.RegularKernel 9206752186840174687
+  LatticeDag.RingSplit.ShortDistanceFrame 4121256613783197348
+  LatticeDag.RingSplit.FreeFacts 2889650488002152031
+  LatticeDag.RingSplit.LatticeCharge 16271743381084048871
+  LatticeDag.RingSplit.ScalarStep 5610176363545377969
+  LatticeDag.Action.NameDims 15104677840944310963
+  LatticeDag.Construct.VariationDescends 4882038211158087615
+  LatticeDag.Construct.MirrorList 4841184861627772196
+  LatticeDag.final_of_small 5410968111121160218
+  LatticeDag.Energy.CouplingShift 15085169622307932650
+  LatticeDag.Energy.Lattices 10475094948605131821
+  LatticeDag.Energy.PartitionHolomorphic 7327592716643590301
+  LatticeDag.Energy.PartitionBound 9033089540372833087
+  LatticeDag.Energy.Formulas 5643804498498370556
+  LatticeDag.final_of_lattices 7110192102444515955
