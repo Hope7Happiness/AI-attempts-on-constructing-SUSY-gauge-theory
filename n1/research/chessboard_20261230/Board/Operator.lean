@@ -75,7 +75,8 @@ theorem slabs_positive {W' : Label} (he : 0 < e) (hg : ∀ x ∈ tsupport g, ∀
   have t0 : (0 : ℝ) ≤ 2 * n * e := by positivity
   refine ⟨gap.ordered (lt_min (by linarith) h0) fun p hp => ?_, fun p hp x hx => ?_⟩
   · rcases List.mem_append.1 hp with hp | hp
-    · obtain ⟨j, -, rfl⟩ := List.mem_map.1 (by simpa using hp); exact slab_compact hc j
+    · have hp : p ∈ slabs e W W' g n := by simpa using hp
+      obtain ⟨j, -, rfl⟩ := List.mem_map.1 hp; exact slab_compact hc j
     · exact (later_ordered hw.1).1 p hp
   · rcases List.mem_append.1 hp with hp | hp
     · obtain ⟨j, -, rfl⟩ := List.mem_map.1 hp
@@ -127,8 +128,8 @@ theorem ip_op (he : 0 < e) (hg : ∀ x ∈ tsupport g, ∀ μ, |x μ - b μ| ≤
     rw [a1, later_append, later_append, later_later, e2, List.append_assoc]
     refine congrArg _ ?_
     show shiftM _ (shiftM _ _) :: shiftM _ (shiftM _ _) :: later _ j.1 = shiftM _ _ :: shiftM _ _ :: later _ _
-    rw [shiftM_shiftM, shiftM_shiftM, ← add_smul, ← add_smul]
-    congr 3 <;> [skip; congr 2] <;> push_cast <;> ring
+    rw [shiftM_shiftM, shiftM_shiftM, ← add_smul, ← add_smul, show -(2 * e) + e = -e by ring, show -(2 * e) + 3 * e = e by ring,
+      show -(2 * e) + 2 * ((2 : ℕ) : ℝ) * e = 2 * e by push_cast; ring]
   unfold ip
   rw [← e1]
   exact val_shift h ht o1 _ (later_ordered o1)
@@ -183,10 +184,11 @@ theorem op_le (he : 0 < e) (hg : ∀ x ∈ tsupport g, ∀ μ, |x μ - b μ| ≤
       obtain ⟨r, hr, z, hz, e2⟩ := rf_supp hp hx
       linarith [i.2.2 r hr z hz]) j.2.2
     refine ⟨B, fun n => ?_⟩
-    have := hB (2 * n)
     rw [← pow_mul]
-    rw [List.append_assoc] at this
-    exact this
+    refine le_trans (le_of_eq ?_) (hB (2 * n))
+    show ‖val s.S (rf o i.1 ++ (slabs e W (o.star W) g (2 * n) ++ later (2 * ((2 * n : ℕ) : ℝ) * e) j.1))‖ = _
+    beta_reduce
+    rw [List.append_assoc]
   · rw [← e1]; exact IP_nonneg s hr _
 
 end op
