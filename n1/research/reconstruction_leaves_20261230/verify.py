@@ -4,7 +4,7 @@
 
 DIR holds the compiled modules of `n1/research/gap_of_theory_20261227/verify.py --out DIR`; those objects are taken as
 given. All other modules below ours (LatticeGap, LatticeDag, SchwartzKernel, upstream's) are compiled again with `--trust=0`.
-`theorems.txt` lists the theorems, one `name : type` in each line. The script compiles `example : type := Recon.name`,
+`theorems.txt` and `leaves/*.txt` list the theorems, one `name : type` in each line. The script compiles `example : type := Recon.name`,
 so a theorem that proves something else than the leaf does not pass.
 """
 import argparse, concurrent.futures as futures, importlib.util, os, re, shutil, sys, tempfile
@@ -53,7 +53,7 @@ def main():
     lean, libs, files = got.compiler(a.lean), got.libraries(a.library), sources(gap)
     got.ensure((given / "GapOfTheory.olean").exists(), "no GapOfTheory.olean in --objects")
     ours = [".".join(p.relative_to(HERE).with_suffix("").parts) for p in sorted((HERE / "Recon").rglob("*.lean"))]
-    theorems = [x.split(" : ", 1) for x in (HERE / "theorems.txt").read_text().splitlines() if x.strip()]
+    theorems = [x.split(" : ", 1) for f in [HERE / "theorems.txt", *sorted((HERE / "leaves").glob("*.txt"))] for x in f.read_text().splitlines() if x.strip()]
     deps, todo = {}, list(ours)
     while todo:
         m = todo.pop()
