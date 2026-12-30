@@ -601,6 +601,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source42_20261230`](post100_actual_physical_source42_20261230) | 9 | Actual physical source audit 42: reduced charged soft radius and near-micro weak-core exclusion |  |
 | [`n1/research/post100_actual_physical_source43_20261230`](post100_actual_physical_source43_20261230) | 24 | Actual physical source audit 43: spectral pressure barriers and actual rank genealogy |  |
 | [`n1/research/post100_actual_physical_source44_20261230`](post100_actual_physical_source44_20261230) | 15 | Actual physical source audit 44: direct separated charged source at physical mass scale |  |
+| [`n1/research/post100_actual_physical_source45_20261230`](post100_actual_physical_source45_20261230) | 26 | Actual physical source audit 45: original signed integration, full weight-five roster and neutral scalar extra |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
