@@ -441,6 +441,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u13_original_actual_Band_and_marked_real_limit_dec29`](mass_gap_u13_original_actual_Band_and_marked_real_limit_dec29) | 23 | Actual countable native Band and marked real limit receiver |  |
 | [`n1/research/mass_gap_u13_original_reflected_heat_mixed_scale_20261229`](mass_gap_u13_original_reflected_heat_mixed_scale_20261229) | 16 | U13 original reflected core moment, heat cut and mixed-scale source estimates |  |
 | [`n1/research/mass_gap_u13_primary_remote_flat_seed_20261229`](mass_gap_u13_primary_remote_flat_seed_20261229) | 18 | Original primary remote flat + seed energy conditional source |  |
+| [`n1/research/mass_gap_u13_tapered_pressure_20261230`](mass_gap_u13_tapered_pressure_20261230) | 58 | Resampling selected links under the original Majorana law |  |
 | [`n1/research/mass_gap_u13_two_mass_order_20261230`](mass_gap_u13_two_mass_order_20261230) | 47 | Testing the index bound by comparing two ordinary massive gauge fields |  |
 | [`n1/research/mass_gap_u14_actual_reference_four_mode_partial_20261229`](mass_gap_u14_actual_reference_four_mode_partial_20261229) | 4 | U14 original magnetic reference and four-mode reader: frozen partial 3/4 |  |
 | [`n1/research/mass_gap_u14_kernel_cross_review_20261229`](mass_gap_u14_kernel_cross_review_20261229) | 17 | A second proof of the smooth magnetic kernel, and a review of #1491 |  |
@@ -685,6 +686,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source71_20261230`](post100_actual_physical_source71_20261230) | 35 | U1 original physical sources 71: local thermal birth, raw inertia and native low-mode bounds |  |
 | [`n1/research/post100_actual_physical_source72_20261230`](post100_actual_physical_source72_20261230) | 27 | U1 original physical sources 72: reverse Fisher, held Schur and ancestor Huber energy |  |
 | [`n1/research/post100_actual_physical_source73_20261230`](post100_actual_physical_source73_20261230) | 32 | U1 original physical sources 73: depth-uniform Huber ancestry, charged marks and positive normal Schur |  |
+| [`n1/research/post100_actual_physical_source74_20261230`](post100_actual_physical_source74_20261230) | 56 | U1 original physical sources 74: sparse rank genealogy, exact stopped variance and adaptive soft low-mode prob |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
