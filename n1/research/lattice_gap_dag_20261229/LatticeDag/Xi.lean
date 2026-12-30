@@ -29,7 +29,7 @@ variable {P : Programme}
 
 /-- **Leaf.** The vacuum integral of P has a positive real part, and the integral of the pair is at least a constant times it. The constant
 depends on neither the period nor the cutoff.
-`X.Z` must be the scalar of the notes. No upper bound is asked: only the lower bound is used for `ξ ≠ 0`.
+`X.Z` must be the scalar of the notes, and `X.d`, `X.f`, `X.g` must be theirs: first the profiles, then the coupling, then the side in the window (1). No upper bound is asked: only the lower bound is used for `ξ ≠ 0`.
 Source: MG Twisted pair (4), blob `0f4334c0`; conditional on the November estimates. Owner: upstream, U14 and U15 (#1700, #1687, #1491).
 Closest merged: `XuGap.MagneticGrid.Regularity.physical_response` (#1700): for large periods and all fine cutoffs the vacuum of their P is positive and the
 normalized pair is real and above a positive number, but this number may tend to 0 with the cutoff; and `held_ratio`, a ratio with assumed inputs. -/

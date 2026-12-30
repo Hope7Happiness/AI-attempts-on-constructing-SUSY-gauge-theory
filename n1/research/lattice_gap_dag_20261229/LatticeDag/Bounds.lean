@@ -747,7 +747,7 @@ def Inside (tr : Trajectory) (i : ℕ) (δ : ℝ) (w : Word) : Prop :=
 
 /-- **Leaf B3, translations.** Words may be translated by the vectors of `a₀ ℤ⁴`, exactly and at finite cutoff.
 Paper: OA `overlap_schedule_translations_dec26.md` (3) for the fields and (4) for the scalar. With the averaged scalar of
-its §2 this holds for all lattice vectors. Owner: nobody. Closest merged theorem: none was found for the
+its §2 this holds for all lattice vectors. Owner: upstream, see `WANTED.md`. Closest merged theorem: none was found for the
 integral `expect` (Haar measure and Berezin integral of U01, with the spin sign at the seam). -/
 def GridTranslation (D : Notes tr) : Prop :=
   ∀ᶠ i in atTop, ∀ (𝓥 : Finset Label) (δ : ℝ) (q : Fin 4 → ℤ), (∀ V ∈ 𝓥, V ∈ D.G) → 0 < δ →
