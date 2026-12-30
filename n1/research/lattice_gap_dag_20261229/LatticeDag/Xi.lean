@@ -155,6 +155,7 @@ def PeriodicLimits (X : Auxiliary P) : Prop :=
 /-- **Leaf.** A label that vanishes in the limit of A vanishes in the limit of P. This is asked for the one renormalization `X.R0`, so it is also a
 condition on its choice: a finite change of a renormalized field that is 0 on A must be 0 on P. The identity is no `Label`, so a nonzero mean value on P of a field that is 0 on
 A is no counterexample: such a field is a multiple of the field equations. `Tiny` speaks of large periods only: at a small fixed period the statement can be false (#1910).
+The premise `read V = 0` is about `P.R`, at the mass of the trajectory, the conclusion about `X.R0`, at mass 0; the note compares both at mass 0. So a proof needs `MassZero X`, which the root has.
 Source: MG Periodic functional §1, assertion 2, and §4 (7); `periodic.md` of #1767 assumes it and draws the descent to the quotient. Owner: upstream, U16. Closest merged: `PeriodicRows.descend` and
 `actual_ordered_centered_quotient`; they assume the field equations with small remainders. -/
 def NullInP (X : Auxiliary P) : Prop :=
