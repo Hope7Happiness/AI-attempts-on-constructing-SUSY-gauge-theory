@@ -575,6 +575,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e12_individual_fermion_rays_20261229`](overlap_e12_individual_fermion_rays_20261229) | 21 | Individual overlap variations on fixed-anchor fermion rays |  |
 | [`n1/research/overlap_e12_physical_draw_actions_20261229`](overlap_e12_physical_draw_actions_20261229) | 24 | The two weak variations on a measured physical product |  |
 | [`n1/research/overlap_e12_weak_graph_derivative_20261229`](overlap_e12_weak_graph_derivative_20261229) | 23 | Weak variation of a measured overlap graph |  |
+| [`n1/research/overlap_euclidean_energy_20261230`](overlap_euclidean_energy_20261230) | 217 | One reflection space from ordered kernels to real-time fields |  |
 | [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |
 | [`n1/research/overlap_fermion_antifields_20261229`](overlap_fermion_antifields_20261229) | 29 | The quantum gluino equations at every rank |  |
 | [`n1/research/overlap_formal_center_sector_20261230`](overlap_formal_center_sector_20261230) | 780 | Adjoint center-sector and zero-mode-safe finite source suppliers |  |
