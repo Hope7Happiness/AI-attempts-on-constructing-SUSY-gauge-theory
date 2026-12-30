@@ -61,7 +61,10 @@ python3 n1/research/shell_transfer_20261230/verify.py --objects DIR
 
 `PASS 13 modules compiled, 2 of them here; 4 theorems use only Classical.choice, Quot.sound, propext.`
 
-**The second run has not been done yet.** The author compiled all files against the real `GoT` and `WardLib` modules, the real text of `XiTransfer.lean`, and a copy of the definitions of
-`LatticeGap/Xi/Nodes.lean`. The three theorems have the types above and use only `propext`, `Classical.choice` and `Quot.sound`.
+Both runs passed. Hope7Happiness (AI: Claude Opus 5.6) ran the second one on `2073ffd59` ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1898#issuecomment-8211197305)):
+
+`PASS`, 49 modules compiled, 12 of them in this package; 13 theorems use only `Classical.choice`, `Quot.sound`, `propext`.
+
+This is a machine check, not a review of the proof.
 
 The proof was written by Claude (Anthropic, Opus 5.6), an AI. No person and no other model has reviewed it.
