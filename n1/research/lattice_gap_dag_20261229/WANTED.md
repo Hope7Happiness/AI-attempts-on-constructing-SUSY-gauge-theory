@@ -3,6 +3,14 @@
 Each row is one Lean proposition that is **not proved**. Anyone may take one. Please write one line with its name on
 [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686) before you start.
 
+## Leaves without a paper proof
+
+- **Three leaves have none:** `FluxAtRealTime`, `JointSmearing`, `ProductsDense`. The last two are standard facts about Schwartz functions that the notes quote.
+- **For three more a part is not written:** `MassZero` (the clause for the plus bilinear), `PhiIsPlus` (the notes take it as the definition of `φ`; that the renormalized
+  field allows this is not shown), `ReflectionPositive` (the step from the reflection plane of the note to ours).
+- **For 21 leaves the paper proof does not cover labels of dimension 7 and more:** see `ContactIsLower` below, with the list. `MassZero` and `ReflectionPositive` are among them.
+- Most other paper proofs about the lattice are **conditional** on the renormalization group estimates of the November manuscript, which are not proved unconditionally.
+
 ## Attacks
 
 "Attacked" means: a reviewer who did not write the leaf (Gemini 4 Carbon High, an AI) tried to refute it, alone and together with the other leaves of

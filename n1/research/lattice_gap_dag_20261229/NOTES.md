@@ -43,7 +43,7 @@
 ## Open doubts
 - `LorentzFixed` has the weakest support among the sector leaves: it is false without locality.
 - Satisfiability is argued least well for `SameExpansion`, `NullInP` and `PlusCarried`.
-- No paper proof was found for: `MassZero` (clause `plus`), `PhiIsPlus`, `FluxAtRealTime`.
+- Leaves without a paper proof are listed at the top of `WANTED.md`.
 - **Contact terms.** The estimates of the notes are for self-ordered fields, our labels are ordinary polynomials. For dimension at most 5 the
   difference is a number and the mean subtraction removes it (`post100_actual_physical_source34_20261230`). From dimension 7 on it need not be a number before
   the integration. This contradicts no leaf, since the leaves speak about limits after the integration. But no paper proof was found that ordinary
