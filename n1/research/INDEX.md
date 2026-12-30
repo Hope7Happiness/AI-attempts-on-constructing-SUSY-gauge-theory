@@ -66,6 +66,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/lean_h1_physical_threshold_20261230`](lean_h1_physical_threshold_20261230) | 26 | Sharp energy threshold for a theory satisfying SYM |  |
 | [`n1/research/lean_h1_physical_threshold_independent_scope_20261230`](lean_h1_physical_threshold_independent_scope_20261230) | 5 | Independent exact source and statement replay for PR #1709 |  |
 | [`n1/research/lean_h1_sharp_heat_tail_20261230`](lean_h1_sharp_heat_tail_20261230) | 23 | Strict decay and arbitrarily slow tails at the energy threshold |  |
+| [`n1/research/lean_h1_stress_calibration_20261230`](lean_h1_stress_calibration_20261230) | 26 | Calibrating the stress from three positive settings |  |
+| [`n1/research/lean_h1_stress_errors_20261230`](lean_h1_stress_errors_20261230) | 21 | Three noisy stress readings or their three cumulative totals |  |
 | [`n1/research/lean_h1_vacuum_identification_20261230`](lean_h1_vacuum_identification_20261230) | 30 | Vacuum identification of local point fields |  |
 | [`n1/research/lean_h1_vacuum_stress_20261230`](lean_h1_vacuum_stress_20261230) | 21 | One vacuum measurement per radius for the stress normalization |  |
 | [`n1/research/limit_form_bounded_20261230`](limit_form_bounded_20261230) | 5 | A limit of energy-bounded forms is energy-bounded |  |
@@ -508,7 +510,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/one_renormalization_20261230`](one_renormalization_20261230) | 3 | One renormalization for the fields of all dimensions |  |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 8526 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 8528 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_connected_scalar_and_chiral_windows_20261230`](overlap_connected_scalar_and_chiral_windows_20261230) | 66 | Connected scalar tails and chiral windows in the adjoint overlap construction |  |
 | [`n1/research/overlap_construction_lean_coverage_20261230`](overlap_construction_lean_coverage_20261230) | 8 | Construction Lean Coverage Map |  |
@@ -691,6 +693,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source74_20261230`](post100_actual_physical_source74_20261230) | 56 | U1 original physical sources 74: sparse rank genealogy, exact stopped variance and adaptive soft low-mode prob |  |
 | [`n1/research/post100_actual_physical_source75_20261230`](post100_actual_physical_source75_20261230) | 48 | U1 original physical sources 75: generated curvature inputs, genealogy collars and local spectral leverage |  |
 | [`n1/research/post100_actual_physical_source76_20261230`](post100_actual_physical_source76_20261230) | 45 | U1 original physical sources 76: native stationary frame, Fourier winding, and startup index reference |  |
+| [`n1/research/post100_actual_physical_source77_20261230`](post100_actual_physical_source77_20261230) | 70 | U1 actual physical source 77: native implicit frame, sparse dying components, and full mixed source registrati |  |
+| [`n1/research/post100_actual_physical_source78_20261230`](post100_actual_physical_source78_20261230) | 55 | U1 actual physical source 78: preselected bare full action, corrected long Gram rows, and smooth physical char |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
