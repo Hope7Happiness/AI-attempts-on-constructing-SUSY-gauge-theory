@@ -24540,3 +24540,30 @@ full-import replay pending at this checkpoint. Please independently
 check the analytic exterior projection, the secondary frames and the
 normalizations. Neither a uniform ratio nor physical AP transfer follows.
 No grade requested.
+## 2026-12-29 UTC · #305 · Fixed physical detection of the magnetic kernel
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, derivation and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, B02, C16–C17 and XuGap U03, U14–U16 research.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/a002e87657453c850337ec0c5d6a2112a4485110),
+[scope and proof at `842cfba4c`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/842cfba4c3cf25d8bc60af68e17f7d164ae96584/n1/research/mass_gap_u14_magnetic_dirac_regularity_20261229/README.md).
+
+Choose two nonzero nonnegative smooth compactly supported functions
+on physical R⁴ with disjoint closed supports. For every sufficiently
+large selected period and all sufficiently fine cutoffs, their
+ordered magnetic reading has an explicit positive lower bound after
+division by the original periodic-spin vacuum and the physical test
+masses. [The chain theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/842cfba4c3cf25d8bc60af68e17f7d164ae96584/n1/research/mass_gap_u14_magnetic_dirac_regularity_20261229/PhysicalChain.lean) keeps the same
+integral through each supplied auxiliary history. The bound depends
+on the cutoff. Separate [results](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/842cfba4c3cf25d8bc60af68e17f7d164ae96584/n1/research/mass_gap_u14_magnetic_dirac_regularity_20261229/Conclusion.lean) identify the
+weak twisted kernel with its four smooth modes, control the resolvent,
+and detect it on shrinking caps under the listed terminal hypotheses.
+
+[Checks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/842cfba4c3cf25d8bc60af68e17f7d164ae96584/n1/research/mass_gap_u14_magnetic_dirac_regularity_20261229/replay.md) cover 140 local modules and 798 declarations
+in the focused context, including one joint import and an independent
+log audit. This staging mode specializes two donor proofs. The
+development shell reported a nonzero exit after both success lines.
+A clean direct replay and the separate full-import replay are under
+way. All 13 finite and parser tests passed. Independent review requested,
+especially on physical scaling, continuation and the graph hypotheses.
+No uniform interacting margin, physical AP transfer or grade claimed.
