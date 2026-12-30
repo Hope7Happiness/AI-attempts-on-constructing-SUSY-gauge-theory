@@ -19,7 +19,8 @@ open LatticeDag.FieldNodes (Euclid)
 
 variable {P : Programme}
 
-/-- **Data.** The fields of the notes, each ordered by itself, with their scalars: at the mass of the trajectory and at mass 0. -/
+/-- **Data.** The fields of the notes, each ordered by itself, with their scalars: at the mass of the trajectory and at mass 0. The scalars are
+averaged over cyclic translations (#1913 §1), so they read a test function modulo the period, as `Lattice.smear` does with the sites of the box. -/
 structure Fields (P : Programme) where
   R : Renormalization P.tr
   z : ℕ → ℕ → Label → Test → ℂ
@@ -32,30 +33,33 @@ def Fields.notes (o : Fields P) (D : Notes P.tr) : Notes P.tr := swap D (atZero 
 /-- **Leaf.** Contact is lower: the plain fields `P.R`, `D.R` give on the large torus the same words as the ordered fields `o`, up to an error that tends to 0 with the cutoff at
 each fixed period, uniformly in the words. The scalar of `P.R` is the one that `MassComparison` uses.
 The labels are in `D.G`, the fields of definite parity, as in the other leaves for the notes' data: outside `D.G` the scalar `D.z` is free, and the statement is false for some choices of it. `near_mean`
-carries the result to all labels.
+carries the result to all labels. The period from which it holds does not depend on the labels: the note has it at each fixed period, and only `r` depends on the labels.
+`D` and `o` are chosen together, as the two sets of fields of the notes. The conditions on `D` alone do not give this leaf: change `D.z` at one label, or at the label `k` for the periods below `k`, and
+all of `Renorm` still holds, but this leaf fails (attack of 2026-12-30, in Lean).
 Source: #1884 (merged through #1896, accepted conditionally on the November estimates), Theorem 3 (12), for supports in separate cells; without cells as here: #1910
 Theorem 2, part A (merged, accepted conditionally in #1916). #1884 constructs the plain coefficients from the ordered ones, linearly in the label and covariantly. Mass above 0: #1884 §5, conditional on
-D01. Owner: upstream. Closest merged: `plus_contact` of #1884, one identity for the inverse of the overlap operator. -/
+D01, and for words of one field #1628, `products.md` §4 (4). Owner: upstream. Closest merged: `plus_contact` of #1884, one identity for the inverse of the overlap operator. -/
 structure Contact (D : Notes P.tr) (o : Fields P) : Prop where
   massive : ContactIsLower D.G P.R (tiedScalar P.R D) o.R o.z
   zero : ContactIsLower (tr := massless P.tr) D.G D.R D.z (atZero o.R0) o.z0
 
-/-- The six leaves about words on the large torus, for ordered fields. `SeparatedWords` holds for zero vacuum energy, as in the notes. -/
-structure Leaves (X : Xi.Auxiliary P) (D : Notes P.tr) (E : Euclid P) (o : Fields P) : Prop where
+/-- The six leaves about words on the large torus, for ordered fields. `SeparatedWords` holds for zero vacuum energy, as in the notes: the two premises say this for the
+trajectory, the same as in `FieldLeaves.points` and `FieldLeaves.rot`. -/
+structure Leaves (X : Xi.Auxiliary P) (D : Notes P.tr) (E : Euclid P) (n : FieldNodes.Names) (o : Fields P) : Prop where
   filled : FilledCellsO (o.notes D)
   reflection : ReflectionPositiveO (o.notes D)
   many : ManyFieldsO (o.notes D)
   mass : MassComparisonO o.R o.z (o.notes D)
-  words : Energy.Choice P.tr → SeparatedWordsO P o.R E
+  words : Energy.Choice P.tr → Energy.BoxFlux P n → SeparatedWordsO P o.R E
   ward : EuclideanWardO P o.R
 
 /-- The same for plain fields, and `MassZero`, which follows from `mass`. -/
-structure PlainLeaves (X : Xi.Auxiliary P) (D : Notes P.tr) (E : Euclid P) : Prop where
+structure PlainLeaves (X : Xi.Auxiliary P) (D : Notes P.tr) (E : Euclid P) (n : FieldNodes.Names) : Prop where
   filled : FilledCells D
   reflection : ReflectionPositive D
   many : FieldNodes.ManyFields D
   mass : MassComparison P.R (tiedScalar P.R D) D
-  words : Energy.Choice P.tr → Xi.SeparatedWords P E
+  words : Energy.Choice P.tr → Energy.BoxFlux P n → Xi.SeparatedWords P E
   ward : Xi.EuclideanWard P
   massZero : Xi.MassZero X
 
@@ -67,22 +71,22 @@ theorem atZero_eq {tr : Trajectory} {R : Renormalization tr} {S : Renormalizatio
   cases R; cases S; cases h; rfl
 
 /-- **The plain leaves from the ordered ones and the bridge.** -/
-theorem plain_of_ordered {X : Xi.Auxiliary P} {D : Notes P.tr} {E : Euclid P} {o : Fields P} (h : OneMap.Renorm X D) (ha : 0 < D.a₀)
-    (b : Contact D o) (t : Leaves X D E o) : PlainLeaves X D E := by
+theorem plain_of_ordered {X : Xi.Auxiliary P} {D : Notes P.tr} {E : Euclid P} {n : FieldNodes.Names} {o : Fields P} (h : OneMap.Renorm X D) (ha : 0 < D.a₀)
+    (b : Contact D o) (t : Leaves X D E n o) : PlainLeaves X D E n := by
   have hC := h.conventions
   have hz : ∀ i N V, D.z i N V 0 = 0 := fun i N V => (hC.linear i N V).map_zero
   have hs := fun i N V (c : ℂ) f => (hC.linear i N V).map_smul c f
   have many : FieldNodes.ManyFields D := manyFields_of_ordered (D := o.notes D) hz b.zero t.many
   have mass : MassComparison P.R (tiedScalar P.R D) D := massComparison_of_ordered (D := o.notes D) b.massive b.zero t.mass
-  have n : Near P.tr (Xi.corrA P.R) (corrAO o.R) :=
+  have m : Near P.tr (Xi.corrA P.R) (corrAO o.R) :=
     near_mean (LatticeMap.vacuumNonzero P) hC.span b.massive (bounded_mass (tiedScalar_smul P.R D hs) hs mass (bounded_many many))
   exact {
     filled := filledCells_of_ordered (D := o.notes D) ha b.zero t.filled
     reflection := reflectionPositive_of_ordered (D := o.notes D) (fun μ V hV => by obtain ⟨S, h1, h2, h3⟩ := hC.orbit V hV; exact h2 _ (h3 μ V h1)) b.zero t.reflection
     many := many
     mass := mass
-    words := fun c => separatedWords_of_ordered n (t.words c)
-    ward := (euclideanWard_iff n).2 t.ward
+    words := fun c box => separatedWords_of_ordered m (t.words c box)
+    ward := (euclideanWard_iff m).2 t.ward
     massZero := massZero_of_near (atZero_eq h.atZero) (near_massZero (LatticeMap.vacuumNonzero P) (vac_zero P) hC.span (tiedScalar_smul P.R D hs) hs mass (bounded_many many)) }
 
 end LatticeDag.Ordered

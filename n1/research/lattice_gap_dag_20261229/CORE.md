@@ -51,7 +51,7 @@ The 26 leaves one by one, grouped by subject:
 | leaf | in words | place | what is missing |
 |---|---|---|---|
 | `Derivatives` | the derivative of a renormalized field is a renormalized field of the same map. The only place where "these are all fields" enters | OA Schedule derivatives (2), (8); #1905 Lemmas 1, 2 | that the new labels of each dimension can be normalized at one interior level for all selections (paper, open review) |
-| `FieldEquations` | in each dimension at least as many fields vanish as in the free theory | OA Schedule field equations, Theorem 1 (15) | the remainder of the lattice field equation goes to 0 |
+| `FieldEquations` | in each dimension at least as many fields vanish as in the free theory; proved up to dimension 7/2 (#1957), open from dimension 4 on | OA Schedule field equations, Theorem 1 (15) | the remainder of the lattice field equation goes to 0 |
 | `Rotations` | the limit is invariant under all rotations, and the fields rotate as in the free theory. Needs vacuum energy zero | OA Schedule rotations, Theorem 3; Schedule symmetry, Theorem 2 | the irrelevance of the lattice axes |
 
 ## 4. The vacuum energy is zero

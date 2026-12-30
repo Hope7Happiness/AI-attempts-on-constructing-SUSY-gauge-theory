@@ -141,7 +141,7 @@ check_frozen
   LatticeDag.Energy.FluxNonneg 1886265727336498259
   LatticeDag.Energy.AnalyticMoment 16680037097786797309
   LatticeDag.Energy.FamilyAnalysis 4896091141760521064
-  LatticeDag.Energy.FluxFormula 6983295218809086954
+  LatticeDag.Energy.FluxFormula 4811585195903178642
   LatticeDag.Energy.ConservedBeside 15260791568915977693
   LatticeDag.FieldNodes.PointFunctions 4002329992096427239
   LatticeDag.FieldNodes.Translations 659146168550207223
@@ -188,7 +188,7 @@ check_frozen
   LatticeDag.Xi.TwistedPair 12020468492069665563
   LatticeDag.Xi.PeriodicBound 8156507825426136679
   LatticeDag.Xi.PeriodicLimits 3438311896992353848
-  LatticeDag.Xi.PeriodicLocal 905450394972477302
+  LatticeDag.Xi.PeriodicLocal 17122024173165154763
   LatticeDag.Xi.NullInP 14001279876322940165
   LatticeDag.Xi.SameExpansion 11443027344413841149
   LatticeDag.Xi.ConstantPair 17706655966344481441
@@ -204,5 +204,5 @@ check_frozen
   LatticeDag.Energy.OddNames 9394162647370408249
   LatticeGap.Final 14211787169190504812
   LatticeGap.final_of_nodes 16918613510013641647
-  LatticeDag.final_of_leaves 13292784578686612837
-  LatticeDag.final_of_core 2335045121854932599
+  LatticeDag.final_of_leaves 10303649119102664263
+  LatticeDag.final_of_core 1511565590742245789

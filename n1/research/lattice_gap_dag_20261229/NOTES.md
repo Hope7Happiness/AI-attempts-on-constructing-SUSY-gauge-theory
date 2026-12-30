@@ -38,7 +38,11 @@
   parts of `Renorm`. The scalar of `P.R` in `MassComparison` was free too; it is now `tiedScalar`.
 - **Two texts that were false, found by the attacks of 2026-12-30.** (1) `Contact` spoke about all labels, but `Renorm` fixes the scalar `D.z` only for labels in `D.G`; for other labels it may be anything. The
   leaf now has the guard `V ∈ D.G`, and `ScalarCentred` holds in the whole box, with a number of derivatives that depends on the field only, because `Contact` speaks about tests in the whole box. (2) `FluxFormula` fixed
-  the box before the test function `h`. With `h = 1` on the whole box its derivative vanishes on every site, so the flux is 0 and `κ e = 0`. The support of `h` now lies inside the box; `BoxFlux` has `h` before the period and did not have this error.
+  the box before the test function `h`. With `h = 1` on the whole box its derivative vanishes on every site, so the flux is 0 and `κ e = 0`. The test functions are now fixed before the period, as in `BoxFlux`, which did not have this error.
+- **A second attack on the repaired texts, 2026-12-30.** (1) `Contact` fails for scalars `D.z` that satisfy `Renorm` but are not those of the notes. No change: `D` and `o` are chosen together. The order of its quantifiers is that of
+  #1910 Theorem 2 A: the statement holds at each fixed period, and only the number of derivatives depends on the labels. (2) `FluxFormula` survived; we took the weaker text that `BoxFlux` needs. (3) `PeriodicLocal.der` could be false for functions `E` with
+  no relation to `P`, because `Derivatives` does not mention `P`. It now has the premises that the root has at that place.
+- **A second reader of the changed leaves, 2026-12-30,** found no false text among the first eight. One premise was missing: `SeparatedWordsO` had `Choice` without `BoxFlux`, and only both together give zero vacuum energy.
 - **The fields of the periodic torus.** `X.R0`, the renormalization at mass 0 for the small torus, was free data at positive mass. With `X.R0 = 0` all choices held, but the leaves
   `PlusCarried` and `MassZero` were false as soon as the other leaves they are used with hold and a limit exists (counterexample in Lean by the reviewer). In the notes the two tori have the same fields. `Renorm.atZero` now says
   `X.R0.ren = D.R.ren`; that `X.R0` commutes with reflections and parity is a consequence and no longer a hypothesis.

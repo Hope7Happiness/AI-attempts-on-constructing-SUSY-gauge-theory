@@ -127,12 +127,12 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
     (choice : Energy.Choice P.tr) (named : FieldNodes.Named P n) (name : Xi.PlusName n) (oddNames : Energy.OddNames n) (flux : Energy.FluxFormula D n) (cons : Energy.ConservedBeside P n) (real : Energy.FluxAtRealTime)
     (wardReal : ChargeWitness.WardAtRealTime)
     (c : ChargeLeaves P) (r : RingLeaves P) (average : Ring.AverageClosed) (X : Xi.Auxiliary P) (x : XiLeaves P E X)
-    (renorm : OneMap.Renorm X D) (o : Ordered.Fields P) (contact : Ordered.Contact D o) (ordered : Ordered.Leaves X D E o) : Final := by
+    (renorm : OneMap.Renorm X D) (o : Ordered.Fields P) (contact : Ordered.Contact D o) (ordered : Ordered.Leaves X D E n o) : Final := by
   have plain := Ordered.plain_of_ordered renorm bounds.grid.pos contact ordered
   have b : BoundsSplit.Leaves P.R (BoundsSplit.tiedScalar P.R D) D :=
     ⟨bounds.grid, renorm.conventions, BoundsSplit.gridTranslation_of_raw bounds.translation renorm.shift.translation, plain.reflection, plain.filled, plain.mass⟩
-  have words := plain.words choice
   have box := Energy.boxFlux_of_formula b flux
+  have words := plain.words choice box
   have fields := (leaves.lattice choice box plain.many).facts b renorm.shift.translation adjoint
   have parity := OneMap.parityOfLabels_of_covariant fields closed chosen words renorm.fields
   have odd := Energy.oddCurrents_of_conserved cons oddNames named parity words fields closed chosen
@@ -191,7 +191,7 @@ structure ProgrammePart (P : Programme) (E : FieldNodes.Euclid P) (D : BoundsSpl
     (X : Xi.Auxiliary P) (n : FieldNodes.Names) (o : Ordered.Fields P) : Prop where
   renorm : OneMap.Renorm X D
   contact : Ordered.Contact D o
-  ordered : Ordered.Leaves X D E o
+  ordered : Ordered.Leaves X D E n o
   bounds : BoundsLeaves D
   fields : FieldLeaves P E D n
   adjoint : FieldNodes.AdjointIsReflection E D

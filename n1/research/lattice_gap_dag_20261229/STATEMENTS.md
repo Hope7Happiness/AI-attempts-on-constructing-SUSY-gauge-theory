@@ -50,7 +50,7 @@ a complex disk. For closed leaves no data occur. `DATA.md` says which data to us
 | `ReflectionPositiveO` | `Ordered.Leaves.reflection` | `Ordered.ReflectionPositiveO (o.notes D)` | none |
 | `MassComparisonO` | `Ordered.Leaves.mass` | `Ordered.MassComparisonO o.R o.z (o.notes D)` | none |
 | `ManyFieldsO` | `Ordered.Leaves.many` | `Ordered.ManyFieldsO (o.notes D)` | none |
-| `SeparatedWordsO` | `Ordered.Leaves.words` | `Ordered.SeparatedWordsO P o.R E` | `Energy.Choice P.tr` |
+| `SeparatedWordsO` | `Ordered.Leaves.words` | `Ordered.SeparatedWordsO P o.R E` | `Energy.Choice P.tr`, `Energy.BoxFlux P n` |
 | `EuclideanWardO` | `Ordered.Leaves.ward` | `Ordered.EuclideanWardO P o.R` | none |
 | `Contact` | `ProgrammePart.contact` | `Ordered.Contact D o` | none |
 | `SpinTable` | `RingLeaves.spins` | `Ring.SpinTable P` | none |
@@ -76,8 +76,8 @@ a complex disk. For closed leaves no data occur. `DATA.md` says which data to us
 | `TwistedPair` | `XiLeaves.pair` | `Xi.TwistedPair X` | none |
 | `PeriodicBound` | `XiLeaves.bound` | `Xi.PeriodicBound X` | none |
 | `PeriodicLimits` | `XiLeaves.limits` | `Xi.PeriodicLimits X` | none |
-| `PeriodicLocal` | `XiLeaves.loc` | `Xi.PeriodicLocal X E` | none |
 | `NullInP` | `XiLeaves.null` | `Xi.NullInP X` | none |
+| `PeriodicLocal` | `XiLeaves.loc` | `Xi.PeriodicLocal X E` | none |
 | `SameExpansion` | `XiLeaves.same` | `Xi.SameExpansion X` | none |
 | `ConstantPair` | `ClosedPart.constant` | `Xi.ConstantPair` | none |
 | `LocalWard` | `ClosedPart.ward` | `Xi.LocalWard` | none |

@@ -207,7 +207,7 @@ theorem iterLim_iff {F G : ℕ → ℕ → ℂ} (h : ∀ᶠ i in atTop, Tendsto 
 /-- **Leaf, ordered fields.** The lattice words with separated supports come close to the integrals of the point functions, also if they are not
 ordered in time. `Selection` gives this for time-ordered words only. The statement says `Tiny`: at a fixed period a word that is not
 ordered in time need not converge along the given cutoffs. The note turns points at equal times into points at
-different times by a rotation, so it assumes zero vacuum energy: the premise `Energy.Choice P.tr` in `Leaves`. The node `VacuumEnergyZero` is proved with this leaf and must not be used.
+different times by a rotation, so it assumes zero vacuum energy: the premises `Energy.Choice P.tr` and `Energy.BoxFlux P n` in `Leaves`. The node `VacuumEnergyZero` is proved with this leaf and must not be used.
 Source: OA Schedule operators, Lemma 2 (b) (24), (25); OA Schedule limits, Theorem in §1. Owner: nobody. Closest merged:
 `actualNativeRow_locality`; locality of one operator limit, without point functions. -/
 def SeparatedWordsO (P : Programme) (R' : Renormalization P.tr) (E : Euclid P) : Prop :=

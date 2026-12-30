@@ -152,12 +152,23 @@ no other leaf gives a bound that is uniform in the test functions; the source is
 def PeriodicLimits (X : Auxiliary P) : Prop :=
   ∀ s : Selection P.R, EnergyZero (P.limit s).T → ∃ q e : ℕ → ℕ, StrictMono q ∧ StrictMono e ∧ Converges X s q e
 
+/-- **Leaf.** A label that vanishes in the limit of A vanishes in the limit of P. This is asked for the one renormalization `X.R0`, so it is also a
+condition on its choice: a finite change of a renormalized field that is 0 on A must be 0 on P. The identity is no `Label`, so a nonzero mean value on P of a field that is 0 on
+A is no counterexample: such a field is a multiple of the field equations. `Tiny` speaks of large periods only: at a small fixed period the statement can be false (#1910).
+Source: MG Periodic functional §1, assertion 2, and §4 (7); `periodic.md` of #1767 assumes it and draws the descent to the quotient. Owner: upstream, U16. Closest merged: `PeriodicRows.descend` and
+`actual_ordered_centered_quotient`; they assume the field equations with small remainders. -/
+def NullInP (X : Auxiliary P) : Prop :=
+  ∀ (s : Selection P.R) (q e : ℕ → ℕ), EnergyZero (P.limit s).T → StrictMono q → StrictMono e → Converges X s q e →
+    ∀ (l₁ l₂ : Word Label) (V : Label) (f : Test), (P.limit s).read V = 0 → SepP X.d (tests (l₁ ++ (V, f) :: l₂)) →
+      Tiny fun i N => X.corr (s.p (q i)) (s.c (e N)) (l₁ ++ (V, f) :: l₂)
+
 /-- **Leaf.** The limit of P is local: a derivative of a field is a field, a translation that keeps the supports in the cube does not change the limit, and a
-test function may be moved by a period. `der` has the premise `Derivatives`: the note on the periodic functional does not say that a derivative of a field is again a field.
+test function may be moved by a period. `der` has four premises, which are leaves or proved from leaves: with `SeparatedWords` and `Derivatives` the label `der μ V` is the derivative of the field in the limit of A;
+`MassZero` ties `X.R0` to `P.R`; `NullInP` is needed because `der μ V` is determined only up to labels that vanish on A. The note on the periodic functional does not say that a derivative of a field is again a field.
 Source: MG Periodic functional §1, assertion 1, and the end of §3; for `der` OA Field equations, Corollary 1 on A, with the choice of the fields of #1905, then
 assertion 2 and §4 there, which carry the relation from A to P (reviewed for ordinary and ordered words with #1910). Owner: upstream, U16. Closest merged: `PeriodicRows.descend`. -/
 structure PeriodicLocal (X : Auxiliary P) (E : Euclid P) : Prop where
-  der : FieldNodes.Derivatives P E → ∀ (s : Selection P.R) (q e : ℕ → ℕ), EnergyZero (P.limit s).T → StrictMono q → StrictMono e → Converges X s q e →
+  der : SeparatedWords P E → FieldNodes.Derivatives P E → MassZero X → NullInP X → ∀ (s : Selection P.R) (q e : ℕ → ℕ), EnergyZero (P.limit s).T → StrictMono q → StrictMono e → Converges X s q e →
     ∀ (l₁ l₂ : Word Label) (V : Label) (μ : Fin 4) (f : Test), SepP X.d (tests (l₁ ++ (V, f) :: l₂)) →
       Tiny fun i N => X.corr (s.p (q i)) (s.c (e N)) (l₁ ++ ((E.o s).der μ V, f) :: l₂) +
         X.corr (s.p (q i)) (s.c (e N)) (l₁ ++ (V, partialT μ f) :: l₂)
@@ -170,16 +181,6 @@ structure PeriodicLocal (X : Auxiliary P) (E : Euclid P) : Prop where
       (∀ x, f' (x + v) = f x) → SepP X.d (tests (l₁ ++ (V, f) :: l₂)) → SepP X.d (tests (l₁ ++ (V, f') :: l₂)) →
       Tiny fun i N => X.corr (s.p (q i)) (s.c (e N)) (l₁ ++ (V, f') :: l₂) -
         X.corr (s.p (q i)) (s.c (e N)) (l₁ ++ (V, f) :: l₂)
-
-/-- **Leaf.** A label that vanishes in the limit of A vanishes in the limit of P. This is asked for the one renormalization `X.R0`, so it is also a
-condition on its choice: a finite change of a renormalized field that is 0 on A must be 0 on P. The identity is no `Label`, so a nonzero mean value on P of a field that is 0 on
-A is no counterexample: such a field is a multiple of the field equations. `Tiny` speaks of large periods only: at a small fixed period the statement can be false (#1910).
-Source: MG Periodic functional §1, assertion 2, and §4 (7); `periodic.md` of #1767 assumes it and draws the descent to the quotient. Owner: upstream, U16. Closest merged: `PeriodicRows.descend` and
-`actual_ordered_centered_quotient`; they assume the field equations with small remainders. -/
-def NullInP (X : Auxiliary P) : Prop :=
-  ∀ (s : Selection P.R) (q e : ℕ → ℕ), EnergyZero (P.limit s).T → StrictMono q → StrictMono e → Converges X s q e →
-    ∀ (l₁ l₂ : Word Label) (V : Label) (f : Test), (P.limit s).read V = 0 → SepP X.d (tests (l₁ ++ (V, f) :: l₂)) →
-      Tiny fun i N => X.corr (s.p (q i)) (s.c (e N)) (l₁ ++ (V, f) :: l₂)
 
 /-- **Leaf.** A and P have the same short-distance expansion of a pair, with the same field and the same number. Both have mass zero and
 the renormalization `X.R0`.
@@ -429,7 +430,7 @@ theorem rules_odd (onto : Surjective (P.limit s).read) (e0 : EnergyZero (P.limit
     rw [neg_one_mul]; exact (Periodic.corr_odd pV pW _ _ l₁ l₂ f g).symm))
 
 theorem rulesP {E : Euclid P} (B : Built s.S (E.G s) (E.o s) (P.limit s)) (e0 : EnergyZero (P.limit s).T) (hq : StrictMono q)
-    (he : StrictMono e) (pair : TwistedPair X) (al : LatticeParity X) (bd : PeriodicBound X) (lo : PeriodicLocal X E) (dv : FieldNodes.Derivatives P E)
+    (he : StrictMono e) (pair : TwistedPair X) (al : LatticeParity X) (bd : PeriodicBound X) (lo : PeriodicLocal X E) (sw : SeparatedWords P E) (dv : FieldNodes.Derivatives P E) (mz : MassZero X) (np : NullInP X)
     (cv : Converges X s q e) {ν : Word (P.limit s).T.L → ℂ} (h : IsLimitP X s q e ν) :
     Rules (P.limit s).T (SepP X.d) ν ∧ Periodic (P.limit s).T X.d ν := by
   have h' : ∀ l, SepP X.d (tests l) → IterLim (fun i N => X.corr (s.p (q i)) (s.c (e N)) l) (ν (rd s l)) := h
@@ -474,7 +475,7 @@ theorem rulesP {E : Euclid P} (B : Built s.S (E.G s) (E.o s) (P.limit s)) (e0 : 
     rw [← rd_cons, ← rd_append, tests_rd] at hd
     have a := (h' (l₁ ++ ((E.o s).der μ V, f) :: l₂) (sepP_shrink subset_rfl hd)).add
       (h' (l₁ ++ (V, partialT μ f) :: l₂) (sepP_shrink (tsupport_partialT μ f) hd))
-    exact eq_neg_of_add_eq_zero_left (a.unique (iterLim_of_tiny (lo.der dv s q e e0 hq he cv l₁ l₂ V μ f hd) a))
+    exact eq_neg_of_add_eq_zero_left (a.unique (iterLim_of_tiny (lo.der sw dv mz np s q e e0 hq he cv l₁ l₂ V μ f hd) a))
   · intro v w w' hw d1 d2
     obtain ⟨l, rfl⟩ := lw w
     obtain ⟨l', rfl, hl⟩ := lift_forall l v w' hw
@@ -523,7 +524,7 @@ theorem periodicFunctional_of_leaves {X : Auxiliary P} {E : Euclid P} (l : Latti
     have := ((mass s l hl).sub hq he).add (tiny_of_iterLim (hω l hl))
     simpa only [sub_add_sub_cancel] using this
   obtain ⟨r, r0, r1, r2⟩ := same s q e _ ν e0 B.onto hq he h0 hν
-  obtain ⟨h1, h2⟩ := rulesP B e0 hq he pair parity bound loc l.der cv hν
+  obtain ⟨h1, h2⟩ := rulesP B e0 hq he pair parity bound loc words l.der mass null cv hν
   exact ⟨q, e, _, ν, r, hq, he, hω, hν, h1, h2, r0, r1, r2⟩
 
 /-- `LatticeGap.Xi.xi_of_nodes` with only a lower bound of the pair, and without its convergence. -/

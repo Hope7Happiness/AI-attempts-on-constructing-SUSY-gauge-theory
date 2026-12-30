@@ -14,8 +14,8 @@ open Filter LatticeGap LatticeDag.Symmetry
 
 namespace LatticeDag.OneMap
 
-/-- The label of the plus bilinear goes to `Z` times the bare bilinear, exactly, on each lattice, at mass zero. The factor `c` is there because a label is a polynomial modulo
-the classical field equations and `Z` is positive.
+/-- The label of the plus bilinear goes to `Z` times the bare bilinear, exactly, on each lattice, at mass zero. The factor `c` is there because `Z` is positive and the name `φ` may carry a phase. A label is a polynomial modulo
+those that vanish on all smooth fields; no field equation is used.
 Source: MG Twisted pair (2), "the exact identity": the field with the reference vector `G_N v_+` (OA Running witness (15)) is a positive number times the bare bilinear, and the vectors converge
 to a nonzero vector, so this field may stand for the label. The number that the notes remove from the bilinear (contact) is removed here with the mean value.
 So `X.Z` is the exact factor of this field. The quotient of `X.Z` and the `Z` of Twisted pair (2) need not converge at a fixed period, only in the sense of `Tiny`; that uses that the bilinear is not null on A (#1910). -/

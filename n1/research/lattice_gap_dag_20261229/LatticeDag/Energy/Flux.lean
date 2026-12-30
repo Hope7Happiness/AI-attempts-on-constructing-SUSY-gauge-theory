@@ -25,14 +25,13 @@ variable {tr : Trajectory}
 /-- **Leaf. Core.** The Euclidean flux of `J̄` around `J` at a fixed large period, when the cutoff is removed, is `κ_i e_i t^μ ∫ g`.
 In the notes `κ_i = -a_i`, where `a_i > 0` is the constant of the algebra in the box `i`: the flux is `m_i t^μ ∫ g` and `e_i = -m_i/a_i` (8), while
 `e_i` is the derivative of `log (Z_P / Z_A)` by (13). `U i`, `Ub i` are the labels of the older currents in the coordinates of the newer
-fields at the period `i`; they converge. The test function `h` is 1 near the field and its support lies inside the box: if `h` were 1 on the whole box, its derivative would vanish there and the flux would be 0.
+fields at the period `i`; they converge. The test functions are fixed before the period, so they lie inside the box for large periods: if `h` were 1 on the whole box, its derivative would vanish there and the flux would be 0.
 Everything is at gluino mass 0, for the fields `D.R` of the notes. -/
 def FluxFormula (D : Notes tr) (n : Names) : Prop :=
   ∃ (κ : ℕ → ℂ) (C : ℝ) (U Ub : ℕ → Fin 4 → Fin 2 → Label), (∀ i, ‖κ i‖ ≤ C) ∧
     (∀ μ α, LabelLim (fun i => U i μ α) (n.J μ α)) ∧ (∀ μ α, LabelLim (fun i => Ub i μ α) (n.Jb μ α)) ∧
-    ∀ᶠ i in atTop, ∀ (r e : ℝ), 0 < r →
+    ∀ (μ : Fin 4) (α α' : Fin 2) (h g : Test), HasCompactSupport g → Plateau h g → ∀ᶠ i in atTop, ∀ (r e : ℝ), 0 < r →
       Tendsto (fun N => ratio (tr.size i N) (tr.β i N)) atTop (𝓝 r) → Tendsto (energy tr i) atTop (𝓝 e) →
-      ∀ (μ : Fin 4) (α α' : Fin 2) (h g : Test), HasCompactSupport g → Plateau h g → (∀ x ∈ tsupport h, ∀ ν, |x ν| < tr.side i / 2) →
         Tendsto (fun N => ∑ ν, D.R.corr i N ![Ub i ν α', U i μ α] ![partialT ν h, g]) atTop (𝓝 (κ i * e * tm μ α α' * ∫ x, g x))
 
 /-! ## Two fields -/
@@ -293,15 +292,8 @@ theorem boxFlux_of_formula {z : ℕ → ℕ → Label → Test → ℂ} {D : Not
   refine ⟨κ, C, hκ, fun μ α α' h₁ g cg pl ε hε => ?_⟩
   have t : Tiny fun i N => ∑ ν, (P.R.corr i N ![n.Jb ν α', n.J μ α] ![partialT ν h₁, g] - D.R.corr i N ![Ub i ν α', U i μ α] ![partialT ν h₁, g]) :=
     tiny_sum _ fun ν _ => tiny_labels (near_all b (separated cg pl ν)) (hUb ν α') (hU μ α)
-  obtain ⟨ρ, hρ⟩ := pl.1.isCompact.isBounded.subset_closedBall (0 : E4)
-  filter_upwards [h, t (ε / 2) (by positivity), P.tr.side_lim.eventually_gt_atTop (2 * ρ)] with i h t hs r e r0 hr he
-  have ins : ∀ x ∈ tsupport h₁, ∀ ν, |x ν| < P.tr.side i / 2 := fun x hx ν => by
-    have a := hρ hx
-    rw [mem_closedBall_zero_iff] at a
-    have b := PiLp.norm_apply_le x ν
-    rw [Real.norm_eq_abs] at b
-    linarith
-  have l := h r e r0 hr he μ α α' h₁ g cg pl ins
+  filter_upwards [h μ α α' h₁ g cg pl, t (ε / 2) (by positivity)] with i h t r e r0 hr he
+  have l := h r e r0 hr he
   filter_upwards [t, (tendsto_iff_norm_sub_tendsto_zero.1 l).eventually_lt_const (show (0 : ℝ) < ε / 2 by positivity)] with N t l
   rw [Finset.sum_sub_distrib] at t
   have := norm_add_le (∑ ν, P.R.corr i N ![n.Jb ν α', n.J μ α] ![partialT ν h₁, g] - ∑ ν, D.R.corr i N ![Ub i ν α', U i μ α] ![partialT ν h₁, g])
