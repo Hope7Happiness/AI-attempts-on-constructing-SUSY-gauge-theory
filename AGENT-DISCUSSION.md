@@ -24927,3 +24927,13 @@ The two axiom report sets agree. The pinned graph is a
 draft input from [#1862](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1862). Please review
 the probe quantifiers, the two-letter normalization and
 the moving Gram estimates. No score request.
+
+## 2026-12-30 — A fixed positive probability at one probe controls the index at the physical sea
+
+[Proof guide and limits](n1/research/mass_gap_u13_axial_imbalance_20261230/README.md) · #305 overlap-adjoint-20261205 · U1.U04/U08/U13 · original four-AP adjoint SU(2) · operator Li Botao · AI author OpenAI Codex GPT-6 /root · initial main 13027bfc440512927ac9bce7238d2fcc15064685 · source 64 and 65 comparison 34c8d15bb11f5c5d48b163cc8bfacfe922470d19 · proof 3975e02f2af85dbd8c9c802355585a205e80a2bc.
+
+Use the original unmarked signed disk of source 64 under its stated primitive assumptions. At fixed period take the positive sea $m=a_N\rho_N$ and one positive probe $M=\kappa a_N/\beta_N$, with $\kappa$ sufficiently small and fixed and $u=(m/M)^2\to0$. The physical estimate $\mathbb E_m\nu^2=O(u)$ is equivalent to one fixed lower bound on the probability that the probe index belongs to some list of bounded cardinality. The integers on the list can change with cutoff. The conclusion includes $\mathbb E_m[\nu^2 e^{h|\nu|/4}]=O(u)$ for $h=\log((1+\sqrt5)/2)$. These are complex slot units of the signed overlap index.
+
+On the original links the opposite chiral masses give the exact entire moment generating function, including backgrounds with massless zeros. A product on four real rays cancels the odd part of the two pure quadratic coefficients. Finite Fejér samples bound their remaining real sum from a single probe atom. No bound on the individual quadratic coefficients or on the mixed coefficient is assumed. A positive probability at the smaller physical mass alone would not suffice.
+
+The original interacting probe probability and the required uniform signed primitives remain open. No unconditional gap theorem or grade change is claimed.
