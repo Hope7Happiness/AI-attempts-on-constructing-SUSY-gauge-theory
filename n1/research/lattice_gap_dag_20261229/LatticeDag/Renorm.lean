@@ -18,7 +18,7 @@ namespace LatticeDag.OneMap
 those that vanish on all smooth fields; no field equation is used.
 Source: MG Twisted pair (2), "the exact identity": the field with the reference vector `G_N v_+` (OA Running witness (15)) is a positive number times the bare bilinear, and the vectors converge
 to a nonzero vector, so this field may stand for the label. The number that the notes remove from the bilinear (contact) is removed here with the mean value.
-So `X.Z` is the exact factor of this field. The quotient of `X.Z` and the `Z` of Twisted pair (2) need not converge at a fixed period, only in the sense of `Tiny`; that uses that the bilinear is not null on A (#1910). -/
+So `X.Z` is the exact factor of this field. -/
 def PlusClause {P : Programme} (X : Xi.Auxiliary P) : Prop :=
   ∃ c : ℂ, c ≠ 0 ∧ ∃ V : Label, V.1 = c • classicalZero.mkQ Xi.plusRaw ∧ Xi.PlusExact X V
 
@@ -31,8 +31,8 @@ theorem covariant_of_ren {tr tr' : Trajectory} {R : Renormalization tr} {R' : Re
 /-- **Choice, not a theorem.** `P.R` and the renormalization `D.R` at mass 0 commute with the reflections and with parity. The map of #1905, Lemma 1, can be made so
 (`exists_levels`, with the ordered map of the notes beside it). That `P.R` has all fields is not a clause here: the replacing label depends on the
 selection, so it is the leaf `Derivatives`. The coefficients on each lattice are chosen before any selection. They use projections that commute with parity and the
-reflections (`exists_proj`); where the notes have no field yet (coarse cutoffs, small periods) bare polynomials are used, piece by piece in the dimension, so that the map stays linear. `X.R0` has the coefficients of `D.R`: both are the fields at mass 0 (MG Periodic functional §1). Without `atZero` nothing ties `X.R0` to
-the other data at positive mass, and the leaves of `Xi.lean` about it are false for a wrong one, for example for `X.R0 = 0`.
+reflections (`exists_proj`); where the notes have no field yet (coarse cutoffs, small periods) bare polynomials are used, piece by piece in the dimension, so that the map stays linear. `X.R0` has the coefficients of `D.R`: both are the fields at mass 0 (MG Periodic functional §1). Without `atZero` nothing but `plus` ties `X.R0` to
+the other data at positive mass, and the inner node `Xi.MassZero` is false for a wrong one, for example for one that is 0 on all other labels.
 If `P.tr` has mass 0, one may take the coefficients of `P.R` for `D.R` (`covariant_of_ren`). For positive mass `P.R` has further subtractions of lower dimension, so there
 the two are chosen one after the other; the leaf `MassComparisonO` ties them. `plus` ties the scalar `X.Z` to the fields; in dimension 3 the 2 x 2 mixing of the two chiralities is inverted for it; nothing is asked of `P.R` there, because `MassComparisonO` gives it.
 `shift`: the scalar `D.z` is free data, and the leaves about `D` are false for a wrong one, so what they need of it is stated here

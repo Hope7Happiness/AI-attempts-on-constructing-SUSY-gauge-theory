@@ -32,6 +32,12 @@ Anyone may take a free one of the open ones. Please write one line with its name
 - The notes order the letters of each field, `Final` does not. Six leaves are about ordered fields, their names end in `O`; the leaf `Contact` below joins the two.
 - Most other paper proofs about the lattice are **conditional** on the renormalization group estimates of the November manuscript, which are not proved unconditionally.
 
+## Possible weaker texts
+
+- `ReflectionPositiveO`: choose "for late i" after a finite set of labels, instead of one i for all labels. The bound on the words would then come from `ManyFieldsO`. Not checked: the uniform boundedness argument is on paper only; a scalar continuous at each cutoff is needed and is not in `Conventions`; that `cell_limit` needs only this form was read, not compiled; the other uses (`Refl4.lean`, `Two.lean`) were not looked at. No text changes for now.
+
+- `EuclideanWardO` with `VariationDescends`: both follow from two estimates, `ConnectedOnce` (the flux through one shell around a field, compared with the varied field) and `OuterDecay` (at zero vacuum energy the flux around a whole word goes to 0; words of two fields are enough). The reduction is compiled, but it is not in this package. It also uses `SeparatedWordsO`, `Named` and the conservation of the currents beside all words; for `J` that is on paper only (the mirror of `ConservedBeside`). No text changes for now.
+
 ## What `Final` does not say
 
 `Final` says less than Gap application (7) in `mass_gap_20261227`, in two ways: it speaks about one trajectory, the note about almost every coupling; and the gap may depend on the vacuum.
@@ -53,7 +59,7 @@ For `CentralMeasure` and `SectorFibres`, `dot_d12_supported_sector_20261230` (Le
 
 **Not in the list:**
 - `LorentzFixed` (U10; proved on `main` with unchanged text, by an argument in real time): the paper proof of the notes starts from Euclidean words, the leaf from real time. The first step is the continuation to Euclidean points (theorem of Bargmann, Hall and Wightman); the paper has one paragraph on it.
-- `FluxAtRealTime` and `WardAtRealTime`: closed; one argument for both, OA `overlap_locality_dec26.md` Theorem 2. The first is proved in Lean by upstream ([#1933](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1933), without the premise `e = 0`). `WardAtRealTime` is claimed by upstream; its text is frozen.
+- `FluxAtRealTime` and `WardAtRealTime`: closed; one argument for both, OA `overlap_locality_dec26.md` Theorem 2. The first is proved in Lean by upstream ([#1933](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1933), without the premise `e = 0`). `WardAtRealTime` is proved in Lean by upstream too, with this text (branch `claude/ward-real-time-20261230`, PR to follow).
 - `Chessboard` (proved on `main` by upstream, text unchanged): needs no new estimate, because all of them are among its premises, but it is about the torus and the lattice. The note uses cells of side 1/2, the leaf cells of side `2 m a₀`.
 
 ## For which data does a leaf hold?
@@ -316,7 +322,7 @@ Every row whose source is the older functional (Algebra, Action, Witness) also n
 | `Reflection` | the adjoint exchanges φ, φ̄ and the spin-3/2 parts of J, J̄; Θ is real | `overlap_stress_generators_dec26.md` (fab02bb685) Lemma 1 (b); Operators Thm 2; `overlap_schedule_sectors_dec26.md` (6796a97586) after Thm 4; `mass_gap_20261227/gap_sector_dec27.md` (83446d92ef) §1 | none | all | nobody |
 | `PowerDecay` | without an anomaly `⟨φφ̄⟩` at distance r is `O(r^{2+c})` smeared, `c > 0` | Algebra Lemma 3 (24), Prop 1 (27), proof of Thm 3 (30), (31) | `MultipletChart.anomaly_nonzero` | it reads the conclusion off a structure field | nobody |
 | `LogLower` | `⟨φφ̄⟩` smeared at distance r is `b r²/(log r)²`, `b ≠ 0` | `overlap_running_witness_dec25.md` (fc25eb5e0e) Thm 2 (19), first line | none | all | nobody |
-| `WardAtRealTime` (closed: no lattice) | if in the Euclidean functional the flux of an odd conserved current around a field is the varied field, then at real time the commutator of its localized charge with the field is the varied field | OA `overlap_locality_dec26.md` Theorem 2 (5) with (6) of its proof; Operators Thm 4 (b) (9) | `actualRNGraphLaw_local` | locality only; the limit of Euclidean slices to real time, for words of any length | belongs to `FluxAtRealTime`, which upstream has claimed; write on #1686 first |
+| `WardAtRealTime` (closed: no lattice) | if in the Euclidean functional the flux of an odd conserved current around a field is the varied field, then at real time the commutator of its localized charge with the field is the varied field | OA `overlap_locality_dec26.md` Theorem 2 (5) with (6) of its proof; Operators Thm 4 (b) (9) | `actualRNGraphLaw_local` | locality only; the limit of Euclidean slices to real time, for words of any length | proved in Lean by upstream, PR to follow |
 
 Not leaves any more: `ChargeWitness`, by `ChargeWitness.chargeWitness_of_ward` from `EuclideanWardO`, `OddCurrents` and `WardAtRealTime`; `CurrentConserved` and both traces, by `TraceBalance.derive` and `TraceBalance.conserved` of #1743 (merged), application `conserved_of_leaves`; `MixtureInjective`, by `FieldNodes.mixtureInjective_of_leaves`.
 
@@ -464,8 +470,7 @@ Steps for `FamilyAnalysis`, checked on paper:
 6. The integral of the negative part of `e` tends to 0, uniformly in `l` (`negative_small`, then by contradiction).
 7. `u_{i+k}` at `δ` is `Q⁻¹ u_i` at `δ'`, so the supremum of `u_i` tends to 0.
 
-Steps for `AnalyticMoment`, checked on paper: divide by the Blaschke product of the zeros in `|z - y| <= 3/4`; the rest has no zero there, and Harnack for `M - log|f|` (factor 3) bounds `-log|f|` by `2M + 3A`;
-Jensen bounds the number of zeros by `(M + A)/log(3/2)`; take `θ` so small that `θ (M + A)/log(3/2) <= 1/2`; the zeros then give at most `∫ |t - a|^{-1/2}`, by the inequality of the means.
+`AnalyticMoment` is proved in Lean (PR follows), so its steps are no longer listed.
 
 ### About the fields
 

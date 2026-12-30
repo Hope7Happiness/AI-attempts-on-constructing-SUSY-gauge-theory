@@ -66,6 +66,8 @@ def SquareNotClosed : Prop := ∀ s, EnergyZero (P.limit s).T → FieldInjective
 
 /-- **Leaf.** The infinitesimal left rotations of a closed label are exact, with a primitive one half lower in
 dimension. `up` and `lo` are the two one-parameter groups that generate `SL(2)`.
+`CurlExact` does not say that the curl is not zero (`B = 0` is allowed), but the proof in the notes starts from `q B_* ≠ 0`. So a proof for the fields of the notes
+needs `Anomaly` and `curl ≠ 0` too.
 Source: [OA Chiral ring relation, Theorem 1 (a), §§2-4]. The proof uses the curl identity, therefore the premise.
 Owner: nobody. Closest theorem: `XuGap.RotationCollision.RotationShell.point_rotation` (merged). It assumes the shell
 with its Ward identities and remainder as data. Missing is this shell for the fields of `(P.limit s).T`. -/
@@ -185,6 +187,7 @@ def neutral (T : Theory) (ch : Module.End ℂ T.L) : Submodule ℂ T.L where
 `Q̄_-` is a variation. The primitive is a left scalar of right weight one half.
 Source: [OA Schedule charge equivariance §4; OA Chiral ring relation, Theorem 1 (b), §5, and Theorem 2 for the sector
 of the primitive]. The proof uses the curl identity. Owner: nobody.
+As for `InfinitesimalExact`, a proof needs `Anomaly` and `curl ≠ 0` too: `CurlExact` allows `B = 0`.
 Closest theorem: `NeutralShell.exactness` of `CommonRing` (merged). Its ranks and coefficients are assumptions.
 `Xi.ChargeFour` has the same statement for the Euclidean functional, without the sector of the primitive. -/
 def NeutralExact : Prop := ∀ s, EnergyZero (P.limit s).T → FieldInjective (P.limit s).T → CurlExact (P.limit s).T →

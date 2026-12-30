@@ -86,7 +86,7 @@ The last two, and the bounded `κ` in the next group, use the same estimate (19)
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `FluxFormula` | on one large lattice the flux of the supercurrent around the other one is `κ` times the energy density | Vacuum energy, Lemma 4 | at a fixed period the label of the current may depend on the cutoff; its limit is used and not written |
+| `FluxFormula` | on one large lattice the flux of the supercurrent around the other one is `κ` times the energy density | Vacuum energy, Lemma 4 | at a fixed period the label of the current may depend on the cutoff; the two limits are in the notes (Older fields, Theorem 2, proof (a); Trace action), their assembly into this one formula is not |
 | `ConservedBeside` | the supercurrent is conserved beside other fields, also if the energy is not zero | OA Schedule symmetry, Lemma 1 (a) | #1737 proves it from the charges, so only for energy zero |
 
 ## 5. Short distances

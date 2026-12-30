@@ -21,7 +21,7 @@ variable {M : Free} {P : Programme} {E : Euclid P} {n : Names}
 /-- **Leaf, routine.** If a theory has a frame, its closed scalars of dimension at most six are multiples of `φ`
 plus variations. Paper proof, after [OA `overlap_chiral_ring_relation_dec27.md`, lines 332-393, Lemmas 5, 6, Steps 1-3], without the charge: a sector is a left spin and a right weight.
 `im q⁰ ⊂ 𝓑_∞ ⊂ 𝓩_∞ ⊂ im q⁰ ⊕ ℂS ⊕ ℂS²`, because a letter of the cohomology without right weight is a `λ`. Steps 1 and 2 give `S² ∈ 𝓑_∞`. The limits of `φ` are
-multiples of `S`, because the frame is one map for all dimensions (`Frame.step`) and `S` is the only scalar of dimension three. If `φ` is a variation, then `S ∈ 𝓑_∞` and `𝓩 = 𝓑`; if not, `dim 𝓩 ≤ dim 𝓑 + 1` and `𝓩 = 𝓑 ⊕ ℂφ`.
+multiples of `S`, because the frame is one map for all dimensions (`Frame.step`) and `S` is the only closed scalar of dimension three. If `φ` is a variation, then `S ∈ 𝓑_∞` and `𝓩 = 𝓑`; if not, `dim 𝓩 ≤ dim 𝓑 + 1` and `𝓩 = 𝓑 ⊕ ℂφ`.
 Needs: the table of [lines 316-324] and Lemma 6 for the concrete `M` (finite computation), projections to a spin that pass to the limit, dimensions of limits
 of subspaces. It is false for a wrong `M`, as `FreeFacts`. -/
 def ScalarStep (M : Free) : Prop := ∀ T : Theory, LabelSpaces T → LabelRotations T → LabelCharges T → LabelRules T → Multiplet T → Anomaly T → CurlExact T →

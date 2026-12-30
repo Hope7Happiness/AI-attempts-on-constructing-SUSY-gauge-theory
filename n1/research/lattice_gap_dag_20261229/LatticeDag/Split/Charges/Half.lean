@@ -192,7 +192,7 @@ end
 variable {P : Programme} {E : Euclid P}
 
 /-- **Leaf, core.** The current multiplet of one chirality, for some numbers `a, r`.
-Source: OA `overlap_supercharge_algebra_dec25.md` Theorem 2 (17), (18) and Theorem 4 (32)–(36). -/
+Source: OA `overlap_supercharge_algebra_dec25.md` Theorem 2 (17), (18) and Theorem 4 (32)–(36); for the rotations of `φ` and `R` Lemma 2 (13) and Theorem 5 (38). -/
 def HalfMultiplet (P : Programme) : Prop := ∀ s, EnergyZero (P.limit s).T → ∃ (a : ℝ) (r : ℂ), HalfT (withNumbers (P.limit s).T a r 0)
 
 /-- **Condition on the names.** The reflection of an axis exchanges `φ` with `φ̄` and `J` with `J̄`, and `R`, `Θ` are real.
