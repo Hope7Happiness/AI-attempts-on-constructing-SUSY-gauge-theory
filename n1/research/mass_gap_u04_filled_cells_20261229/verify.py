@@ -13,11 +13,11 @@ import tempfile
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 PROJECT = HERE.parent / "mass_gap_formal_20261227"
-REVISIONS = {'finite': '8056191a037cfd2c2f358d55cadba4628fac0b29', 'common': '633f067cc34ea11133f5434e19d1e812aaa148f0', 'statement': '5e0a80ac9646c4de27b73fde7bcdbe25926dc53e'}
-INDEX = "39369d34fa9d99ecfbdd5b4fe68485e9a0264b591f3ed5af5bda0b0ed19860ba"
+REVISIONS = {'finite': '8056191a037cfd2c2f358d55cadba4628fac0b29', 'common': '633f067cc34ea11133f5434e19d1e812aaa148f0', 'statement': '5e0a80ac9646c4de27b73fde7bcdbe25926dc53e', 'dag': 'ffb7d482ae52bc77835bf53b5a1546620e3ee6ff'}
+INDEX = "28cb6bdd800674668ca9cb1db100a9228cda857ecf479c6ed15f146e59b1fa20"
 LAKE = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
 TOOLCHAIN = "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
-LOCAL = (38, 109, 161)
+LOCAL = (45, 123, 183)
 REPORT = re.compile(r"'([\w.']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])")
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 
@@ -118,9 +118,14 @@ def inventory(git=False):
         for path, blob in data["statement"].items():
             check(trees[REVISIONS["statement"]].get(path) == blob, path)
     script = HERE / "slices.py"
-    pinned(script, "5e10406f833f1c18c6c1cd5483de8e3020c0e961f3dba0249649d5899574816e")
+    pinned(script, "198af073b9bf1997759da1b7ddcac97e1903db5adcea8526682af4eab24f3239")
     extract = runpy.run_path(str(script))
     check(extract["HEAD"] == REVISIONS["statement"], script)
+    check(extract["DAG"] == REVISIONS["dag"], script)
+    if git:
+        for group in ("statement", "dag"):
+            for path, blob in data[group].items():
+                check(trees[REVISIONS["dag"]].get(path) == blob, path)
     slices = extract["audited"](ROOT)
     check(slices.keys() == data["slices"].keys(), "extracted modules")
     for name, raw in slices.items():

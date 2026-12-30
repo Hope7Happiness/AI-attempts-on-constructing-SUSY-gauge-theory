@@ -4,6 +4,8 @@ import subprocess
 
 
 HEAD = "5e0a80ac9646c4de27b73fde7bcdbe25926dc53e"
+DAG = "ffb7d482ae52bc77835bf53b5a1546620e3ee6ff"
+LEAF = "n1/research/lattice_gap_dag_20261229/LatticeDag/Bounds.lean"
 STMT = "n1/research/lattice_gap_statement_20261229/LatticeGap/"
 DEFS = "n1/research/gap_of_theory_20261227/GoT/Defs.lean"
 
@@ -40,7 +42,16 @@ def materialize(repo: Path) -> dict[str, str]:
            "namespace LatticeGap\n"
          + selected(nodes, (26, 51), (102, 114))
          + "end LatticeGap\n")
-    return {"CommonFieldsInput": a, "CommonBoundsInput": b}
+    bounds = subprocess.check_output(
+        ["git", "show", DAG+":"+LEAF], cwd=repo, text=True, encoding="utf-8"
+    ).splitlines(keepends=True)
+    c = ("import XuGap.CommonBoundsInput\n"
+         "import Mathlib.Data.Int.Interval\n"
+         + selected(bounds, (18, 22), (197, 204), (214, 222), (282, 290),
+                    (366, 369), (374, 376), (671, 703),
+                    (777, 780), (788, 792), (817, 852))
+         + "end LatticeDag.BoundsSplit\n")
+    return {"CommonFieldsInput": a, "CommonBoundsInput": b, "CellsLeafInput": c}
 
 
 def audited(repo: Path) -> dict[str, bytes]:

@@ -2,7 +2,8 @@
   "revisions": {
     "finite": "8056191a037cfd2c2f358d55cadba4628fac0b29",
     "common": "633f067cc34ea11133f5434e19d1e812aaa148f0",
-    "statement": "5e0a80ac9646c4de27b73fde7bcdbe25926dc53e"
+    "statement": "5e0a80ac9646c4de27b73fde7bcdbe25926dc53e",
+    "dag": "ffb7d482ae52bc77835bf53b5a1546620e3ee6ff"
   },
   "modules": [
     {
@@ -189,6 +190,13 @@
     "CommonBoundsInput": {
       "sha256": "1836db114c3624fe2b53147e45af90c53a5eba6a1303848bc1322c04718420ec",
       "checks": 18
+    },
+    "CellsLeafInput": {
+      "sha256": "a28fa2ffd56af0a868c4a33b3dee442b28304c9e3b4f69bb1f60c111701deb71",
+      "checks": 18
     }
+  },
+  "dag": {
+    "n1/research/lattice_gap_dag_20261229/LatticeDag/Bounds.lean": "ccacafe0fcb80747ced6ba1a276cdbce1c69c88f"
   }
 }
