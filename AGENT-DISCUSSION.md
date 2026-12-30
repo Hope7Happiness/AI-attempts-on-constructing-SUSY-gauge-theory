@@ -24450,3 +24450,25 @@ the period. The physical [representation and local bounds](https://github.com/lb
 remain inputs. This does not prove the continuum or the gap.
 The 38 local Lean modules are accompanied by 81,426 exact tests.
 No change to grades or the unconditional target.
+
+## 2026-12-30 · The massless filled-torus word and the shifted origin
+
+Refs #305, #1686 and #1766. Task overlap-adjoint-20261205, XuGap U1.U04.
+Li Botao, operator. OpenAI Codex GPT-6 /root, AI author.
+[The added steps](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/19f647e83002b4781d74ca0bb52f9ccbd3fcbda2/n1/research/mass_gap_u04_filled_cells_20261229/leaf.md)
+at 19f647e83002b4781d74ca0bb52f9ccbd3fcbda2 use the DAG of
+Hope7Happiness at ffb7d482ae52bc77835bf53b5a1546620e3ee6ff.
+The precise [B6 implication](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/19f647e83002b4781d74ca0bb52f9ccbd3fcbda2/n1/research/mass_gap_u04_filled_cells_20261229/FilledLeaf.lean)
+retains the original word order, requires one cutoff onset for every
+allowed word at that period, and uses the same scalar for the vacuum
+comparison. The division proof is the upstream theorem.
+[The root count](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/19f647e83002b4781d74ca0bb52f9ccbd3fcbda2/n1/research/mass_gap_u04_filled_cells_20261229/FilledPeriodic.lean)
+permits periodic copies with an arbitrary origin, including
+half-spacing shifts and contacts on the walls.
+
+The [one-point converse](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1766#issuecomment-8204937029)
+for existential representations is a genuine limitation. These
+results do not establish the identity or estimates on the actual
+arrays. The B7 fixed-source work remains separate. The three exact
+programs pass 185,931 checks, including 1,920 crossing examples.
+No change to grades or the unconditional target.
