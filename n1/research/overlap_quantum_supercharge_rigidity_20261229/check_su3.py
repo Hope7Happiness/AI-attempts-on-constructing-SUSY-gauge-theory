@@ -37,9 +37,7 @@ PAGE2 = {2: {}, 3: {(2, 2): 1}, 4: {}, 5: {(5, 1): 1, (2, 4): 1}, 6: {(4, 2): 1}
 
 # signed number of classes without letters b, and independent products of jets of S by ghosts
 COUNTS = [(3, 4, 7, {2: 1, 4: 5, 6: 1}), (3, 5, 15, {2: 1, 4: 8, 6: 7}), (4, 5, 18, {2: 1, 4: 8, 6: 8, 8: 1}),
-          (4, 6, 40, {2: 1, 4: 13, 6: 19, 8: 8}), (5, 6, 43, {2: 1, 4: 13, 6: 19, 8: 9, 10: 1})]
-# the same for SU(5) at p^7 q^7, five minutes
-LONG = (5, 7, 95, {2: 1, 4: 18, 6: 42, 8: 27, 10: 8})
+          (4, 6, 40, {2: 1, 4: 13, 6: 19, 8: 8})]
 
 
 def ok(value, what):
@@ -105,10 +103,10 @@ def character(shape, cycles):
     return total
 
 
-def without_b(n, w):
-    """Signed number of SU(n) singlets without letters b at the weight (w,w), exact.
+def signed_numbers(n, w):
+    """Signed numbers of SU(n) singlets without letters b at the weights (i,j) with i, j <= w, exact.
 
-    It is the coefficient of p^w q^w in the average of prod det(1 - p^i q^j Ad g) over (i,j) != (0,0). For U(n) the product is
+    They are the coefficients of p^i q^j in the average of prod det(1 - p^i q^j Ad g) over (i,j) != (0,0). For U(n) the product is
     exp(-sum_k X(p^k,q^k) |tr g^k|^2/k) with X = sum p^i q^j, and the average of prod |tr g^k|^2 over the parts k of a partition mu
     is the sum of chi(mu)^2 over the characters of the symmetric group with at most n rows.
     """
@@ -140,9 +138,13 @@ def without_b(n, w):
             for k, l in places:
                 if k >= i and l >= j:
                     total[k, l] += total[k-i, l-j]
-    if total[w, w].denominator != 1:
+    if any(x.denominator != 1 for x in total.values() if x):
         sys.exit("FAIL characters")
-    return int(total[w, w])
+    return {k: int(x) for k, x in total.items() if x}
+
+
+def without_b(n, w):
+    return signed_numbers(n, w).get((w, w), 0)
 
 
 def wedge(a, b):
@@ -240,13 +242,12 @@ def main():
     parser.add_argument("--first", type=int, default=1, help="leave out the full-colour pages at (u,v) with v below this")
     parser.add_argument("--last", type=int, default=5, help="largest w of the full-colour pages at (w,w)")
     parser.add_argument("--walls", type=int, default=0, help="7 or 8: also the places up to p^w q^w, on the Cartan subalgebra")
-    parser.add_argument("--su5", action="store_true", help="also the exact count for SU(5) at p^7 q^7")
     parser.add_argument("--threads", type=int, default=os.cpu_count())
     args = parser.parse_args()
 
     last = max(6, args.walls)
     ok([index(w) for w in range(last+1)] == INDEX[:last+1], f"index of SU(3) through p^{last} q^{last}: "+str(INDEX[:last+1]))
-    for n, w, number, independent in COUNTS+[LONG]*args.su5:
+    for n, w, number, independent in COUNTS:
         got, products = without_b(n, w), products_of_s(n, w)
         ok(got == number and products == independent, f"SU({n}) at p^{w} q^{w} without letters b: signed number of classes {number}, "
            f"{sum(products.values())} independent products of jets of S"+(", so an odd class exists" if sum(products.values()) > number else ""))

@@ -1,6 +1,7 @@
 // Tree cohomology and one-loop page for SU(2), SU(3) and SU(4) in full colour, on rotation scalars or highest weights.
 //
-//   colour N w1 w2 [first b, last b] [seed]      with w1 <= w2
+//   colour N w1 w2 [first b, last b] [seed]                        with w1 <= w2
+//   colour N w1 w2 b b seed [first r, last r]                      only the ranks of d on r ghosts and b letters b
 //
 // Letters c_{mn}, (m,n) != (0,0), and b_{mn} are traceless N x N matrices, the jets divided by m! n!. The weight of c_{mn} is
 // (m,n), that of b_{mn} is (m+1,n+1). Singlets are products of traces of words. For every set of letters random products are
@@ -446,6 +447,9 @@ int main(int argc, char **argv) {
     if (N < 2 || N > 4 || W1 < 1 || W1 > W2 || W1 + W2 > 16) fail("arguments");
     int b0 = argc > 5 ? atoi(argv[4]) : 0, b1 = argc > 5 ? atoi(argv[5]) : W1;
     if (argc > 6) seed = atol(argv[6]);
+    const bool part = argc > 8;
+    const int r0 = part ? atoi(argv[7]) : 0, r1 = part ? atoi(argv[8]) : W1 + W2;
+    if (part && b0 != b1) fail("arguments");
     fact[0] = ifact[0] = 1;
     for (int i = 1; i < 64; i++) { fact[i] = red(fact[i - 1] * i); ifact[i] = inverse(fact[i]); }
     ghosts = (W1 + 2) * (W2 + 2) * N * N;
@@ -470,11 +474,11 @@ int main(int argc, char **argv) {
     int top = W1 + W2;
     for (int b = std::max(0, b0 - 1); b <= std::min(b1, W1); b++) for (int r = 0; r <= top + 1; r++) num[{r, b}] = highest(r, b);
     auto width = [&](int r, int b) { size_t h = num.count({r, b}) ? num[{r, b}] : 0; return h ? h + h / 4 + 80 : 0; };
-    for (int b = std::max(0, b0 - 1); b <= std::min(b1, W1); b++) {
+    for (int b = part ? b0 : std::max(0, b0 - 1); b <= std::min(b1, W1); b++) {
         image_before.swap(image);
         image.clear();
-        for (int r = 0; r <= top; r++) {
-            size_t h = num[{r, b}], K0 = width(r + 1, b), K1 = b >= b0 && b ? width(r + 1, b - 1) : 0;
+        for (int r = r0; r <= std::min(r1, top); r++) {
+            size_t h = num[{r, b}], K0 = width(r + 1, b), K1 = b >= b0 && b && !part ? width(r + 1, b - 1) : 0;
             if (!h) continue;
             auto A = build(r, b, h, K0, K1);
             auto &I = image[r];
@@ -492,6 +496,10 @@ int main(int argc, char **argv) {
             rank_D[{r, b}] = eliminate(B, K1) - rb;
             if (rb != rank_d[{r, b - 1}] || rd > h) fail("ranks");
         }
+    }
+    if (part) {
+        for (auto &x : rank_d) printf("rank %d %d  %zu of %zu, restriction of the kernel %zu\n", x.first.first, x.first.second, x.second, num[x.first], rank_C[x.first]);
+        return 0;
     }
     auto get = [](std::map<std::pair<int, int>, size_t> &m, int r, int b) { auto i = m.find({r, b}); return i == m.end() ? 0L : (long)i->second; };
     for (int b = b0; b <= std::min(b1, W1); b++) for (int r = 0; r <= top; r++) if (long h = num[{r, b}]) {

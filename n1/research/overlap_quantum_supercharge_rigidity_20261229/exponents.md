@@ -125,5 +125,5 @@ This is again the place where instantons need it. One instanton lowers `w` by `N
 ## 6. What is not shown
 
 * (5) for `1 < k < N-1`, and the analogue for other gauge groups.
-* The odd classes for `N ≥ 4`, except through the index and, for SU(4) at `w = 6` and SU(5) at `w = 7`, by the exact counts in su3.md §2. Their number of ghosts should be `2N+1` at `w = N+2`, by (3) of su3.md for general `N`.
+* The odd classes for `N ≥ 4`, except through the index and, at `w = N+2`, by Proposition G' of su3.md for the tree cohomology. Their number of ghosts should be `2N+1` at `w = N+2`, by (3) of su3.md for general `N`.
 * Whether the `O_F` stay closed beyond one loop, for general `N`.

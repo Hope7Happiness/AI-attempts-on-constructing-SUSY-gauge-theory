@@ -44,18 +44,44 @@ which is 15. So there is at least one class with an odd number of ghosts. ∎
 
 Both numbers take less than a second. The 16 is a rank modulo a prime, so it is a lower bound over the rational numbers, which is what the proof needs. At `p⁴q⁴` both numbers are 7.
 
-**Other gauge groups.** The same count for SU(4) and SU(5):
+**Proposition G'.** *For every `N ≥ 3` the tree cohomology of SU(N) at `p^{N+2}q^{N+2}` without letters `b` contains a class with an odd number of ghosts, which is not a polynomial in the single-trace classes.*
 
-| place | signed number | independent products |
-|---|---|---|
-| SU(4), `p⁵q⁵` | 18 | 18 |
-| SU(4), `p⁶q⁶` | 40 | 41 = 1 + 13 + 19 + 8 |
-| SU(5), `p⁶q⁶` | 43 | 43 |
-| SU(5), `p⁷q⁷` | 95 | 96 = 1 + 18 + 42 + 27 + 8 |
+The proof compares the same two numbers. Both are measured against the number of all products of jets of `S` at this weight, where products are counted as if the jets were free variables. For `N = 3, 4, 5` this number is 20, 45, 100.
 
-So Proposition G also holds for `sl_4` at `p⁶q⁶` and for `sl_5` at `p⁷q⁷`. This is the place `p^{N+2}q^{N+2}` where [exponents.md](exponents.md) §5 expects such a class for every `N ≥ 3`.
+*Step 1: on the Cartan subalgebra at most four relations hold between these products.* In an orthonormal basis `S` is a sum of `N-1` copies, `S = Σ_i s_i` with `s_i = ∂_1g_i∂_2g_i`. The jets of one `s_i` are not zero and have different weights, so they are linearly independent. Products with different numbers of factors have different numbers of ghosts and can be treated separately.
 
-The rank calculation says more. There is exactly one such class, at `r = 7`, and all other tree classes at `p⁵q⁵`, for every `b`, are lists. Call it `X_7`. It is a scalar of the rotations, and it is not zero on the Cartan subalgebra. There it is a polynomial of degree seven in the jets of two ghosts that is invariant under the permutations, but not a polynomial in lists. §3 explains how such elements arise. `X_7` can be written with four letters `∂_ic` and three letters `∂_i∂_jc`. In gauge theory this is an operator with seven gauginos and three derivatives. I found no short formula: among 1014 contractions of this form no combination of three represents it. The obvious candidates fail. `S³` is exact, `S³ = dT`, so `Y_i = S∂_iT - 3T∂_iS` is closed. Its derivatives `∂_jY_i` have the ghosts and, for `i ≠ j`, the weight of `X_7`. But `Y_i` is exact, since there is no class with seven ghosts at `p⁴q⁵`, and so are its derivatives.
+* Products of `k ≤ N-1` jets are independent. The part with two ghosts from each of `k` copies is the complete polarization of a polynomial of degree `k` in the jets, and polarization is injective.
+* Products of `N` jets have at most one relation. The jets carry only the additional weight `p²q²`, so there are nine products, or eight for `N = 3`. Take the part with four ghosts from one copy and two from each other. This is a linear system whose entries are linear in `N`. For `N ≥ 4` it has a minor of size eight that does not vanish for any `N`, and for `N = 3` its rank is seven. The relation is `∂_1²∂_2²(S^N) = 0`.
+* There are two products of `N+1` jets and one of `N+2`.
+
+*Step 2: the signed number of classes is the number of products minus five.* Let `a(p,q) = Σ_{(i,j)≠(0,0)} p^iq^j`. For U(N) the signed generating function is the average of `exp(-Σ_k a(p^k,q^k)|tr g^k|²/k)`. Expand it in products of power sums. By Schur's orthogonality it equals
+
+    Σ_{λ'_1 ≤ N} ⟨ s_λ(t) s_λ(t̄) ⟩,
+
+where `t_k`, `t̄_k` are the power sums and `⟨ ⟩` is the linear map with the Gaussian moments of `⟨t_k t̄_k⟩ = k g_k`, `g_k = -a(p^k,q^k)`. Let `m(λ)` be the number of `i` with `λ'_i - i ≥ N`. The restriction `λ'_1 ≤ N` means `m(λ) = 0`, so it can be written as `Σ_k (-1)^k C(m(λ),k)`, a sum over all `λ`.
+
+* The term `k = 0` is the sum over all `λ`. After division by the part of U(1) it is `Π_{i,j≥1} 1/(1-p^iq^j)`, the generating function of the products.
+* The term `k = 1` is a one-point function of free fermions. With `ζ = z/w` the average of the kernel is
+
+      Φ(ζ) = (1-pq)²(1-pζ)(1-p/ζ)(1-qζ)(1-q/ζ) / ( (1-p)²(1-q)²(1-pqζ)(1-pq/ζ) ),
+
+  because `g_k/(1-g_k) = -p^k - q^k + p^kq^k`. The term is `-Σ_{m>N}(m-N)Φ_m`. Here `Φ_m` is a constant times `(pq)^m` for `m ≥ 2`, from the pole at `ζ = 1/(pq)`. The sum gives
+
+      signed number = coefficient of  Π_{i,j≥1} 1/(1-p^iq^j) · ( 1 - (pq)^N (1-p²q)(1-pq²)/((1-p)(1-q)(1-p²q²)) + … ).      (2')
+
+* In the terms `k ≥ 2` one has `λ'_k ≥ N+k`, so `|λ| ≥ k(N+k)`. Each of the `|λ|` letters has at least one derivative, and the total weight is `2N+4`. Lower weights therefore do not occur, and only `k = 2` with `λ' = (N+2,N+2)` is possible, with letters of weight `p` and `q` only. Its value is `±(s_λ*s_{λ'})(p,q)` with the inner product of Schur functions. It contains only `s_ν` with at most two rows, with the multiplicity of `ν'` in the square of `λ'`. But `ν'` has at least `N+2 ≥ 5` rows, and the square of a partition with two rows contains only partitions with at most four. So these terms vanish.
+
+In (2') the correction at `p^{N+2}q^{N+2}` does not depend on `N` and is 5.
+
+*Conclusion.* The number of independent products, which are even classes, is larger than the signed number of all classes by at least one. So there is an odd class. A polynomial in the single-trace classes without letters `b` is a polynomial in jets of `S`, so it is even. ∎
+
+[check_sun.py](check_sun.py) computes the system and the minor with rational numbers. It also compares (2') with the exact signed numbers from characters of the symmetric group. For SU(2) to SU(8) they agree at all weights that were computed below `p^iq^j` with `i+j = 4N`.
+
+The expansion in `k` is known as the giant graviton expansion. The method of step 2 is that of Borodin and Okounkov, [math/9907165](https://arxiv.org/abs/math/9907165), and of Murthy, [arXiv:2202.06897](https://arxiv.org/abs/2202.06897), who averages it as here. Lee, [arXiv:2204.09286](https://arxiv.org/abs/2204.09286) §3.4, studies the index of the present theory with the letters `b` in this way and relates the first correction to determinants of the gauginos. For an algebra with three odd variables, which belongs to N=4 SYM, classes that exist only at finite `N` are called *fortuitous*. See Chang, [arXiv:2604.23549](https://arxiv.org/abs/2604.23549), and the references there. I did not find the present statement in these papers.
+
+For SU(4) at `p⁶q⁶` the ranks in full colour leave no scalar class with three, five or seven ghosts. These numbers are exact by the lemma of §7, because a computed zero is a true zero. So the odd class has at least nine ghosts. Nine is what (3) of §5, with `N` for 3, asks of a partner of `C_1`.
+
+For SU(3) the rank calculation says more. There is exactly one such class, at `r = 7`, and all other tree classes at `p⁵q⁵`, for every `b`, are lists. Call it `X_7`. It is a scalar of the rotations, and it is not zero on the Cartan subalgebra. There it is a polynomial of degree seven in the jets of two ghosts that is invariant under the permutations, but not a polynomial in lists. §3 explains how such elements arise. `X_7` can be written with four letters `∂_ic` and three letters `∂_i∂_jc`. In gauge theory this is an operator with seven gauginos and three derivatives. I found no short formula: among 1014 contractions of this form no combination of three represents it. The obvious candidates fail. `S³` is exact, `S³ = dT`, so `Y_i = S∂_iT - 3T∂_iS` is closed. Its derivatives `∂_jY_i` have the ghosts and, for `i ≠ j`, the weight of `X_7`. But `Y_i` is exact, since there is no class with seven ghosts at `p⁴q⁵`, and so are its derivatives.
 
 At the next weights the tree classes outside the lists are
 
@@ -175,8 +201,9 @@ The tree numbers at `p³q³`, `p⁴q⁴` and `p⁵q⁵` were first obtained by a
 python3 -I -B -W error check_su3.py                   # through p^5 q^5, 4 minutes with 120 shared threads
 python3 -I -B -W error check_su3.py --first 6 --last 6     # p^4 q^6, p^5 q^6 and p^6 q^6 in full colour
 python3 -I -B -W error check_su3.py --last 0 --walls 8     # p^5 q^7 to p^8 q^8 on the Cartan subalgebra
-python3 -I -B -W error check_su3.py --last 0 --su5         # the count for SU(5) at p^7 q^7
+python3 -I -B -W error check_sun.py                   # Proposition G', half a minute
 TIMES=1 ./colour 3 7 7 0 0                            # colour.cpp compiled as in check_su3.py: Y and its restriction
+./colour 4 6 6 0 0 1 5 8                              # SU(4): ranks of d on five to eight ghosts, 15 minutes with 50 shared threads
 ```
 
 **Related work.** Trace relations at finite `N` that create new classes are well known in N=4 SYM, where the paper cites examples for SU(2). For the pure N=1 theory I found no example in a short search. It was not systematic, and no priority is claimed.
