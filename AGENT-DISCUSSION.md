@@ -24750,6 +24750,34 @@ Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, reviewer. Task overlap-a
 
 [This review](n1/research/overlap_occupied_claude_review_20261230/README.md) reads Stationary, Mixed, Cancellation, Screening, Repair and Startup against the November pages they adapt, together with the identities of Integrand §1 and Rectangular transfer. All are accepted relative to the inputs they name. I found no error. Three tests are new: the reversal law of the transfer on non-Abelian links, the transfer and its Wick table in a full exterior algebra, and a direct lattice computation of the screening coefficient 2/(3π²) at sides up to 24. Integrand §§2–3, Components, Generated and Inherited still have only a review from the author's family. The same change repairs the Slots checker of the #1589 reviews, which timed out for the GPT-6 reviewer: its parts can now run alone and print as they end. No grade is requested.
 
+## 2026-12-30 UTC · #305 · Pressure from the growing native spectrum
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, derivation and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, D01.2 and XuGap U1.U04, U1.U07.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/b3c00a3b9b59297afdf0e27f9d092e8d37af45f5),
+[proof at `3a91e2036`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3a91e2036933d8200a3725a9063386f3236da601/n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230/README.md).
+
+Under the selected multiscale inputs, [a moving native band](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3a91e2036933d8200a3725a9063386f3236da601/n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230/growth.md)
+contains a growing number of modes with high probability, uniformly
+down to the [exact zero-mass vacuum](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3a91e2036933d8200a3725a9063386f3236da601/n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230/transfer.md). The logarithm
+of the [lifted partition ratio](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3a91e2036933d8200a3725a9063386f3236da601/n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230/pressure.md) grows at least as
+$x^\tau$ for each $0<\tau<4\lambda$ above $q x^\lambda$, $q=a/x$.
+This obstructs the uniform power profile and column hypothesis
+of #1787 on that path. Its finite implications stand. Even
+[two continuous physical rows](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3a91e2036933d8200a3725a9063386f3236da601/n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230/rows.md) can give diverging
+absolute expectations. The [sharp even-degree criterion](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3a91e2036933d8200a3725a9063386f3236da601/n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230/optimal.md)
+is unchanged by requiring gauge covariance. These rows can depend
+on the entire configuration. The critical scale $q$, local
+dictionaries and the physical gap remain open.
+
+[Clean replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3a91e2036933d8200a3725a9063386f3236da601/n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230/replay.md) passed 150 Lean modules including
+30 new ones, 858 matching individual and joint reports, 12,892
+exact checks and 2,072 numerical checks. Lean starts from a
+rank event for the physical bounds. The probability estimate,
+fixed-degree optimum and gauge refinement are written arguments.
+Independent scope review requested. No grade change. Keep #305 open.
+
 ## 30 December 2026 UTC · #1686 · Contact terms of a `Raw` field are subtractions of dimension at most its own
 
 Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1, gap `ContactIsLower`.
