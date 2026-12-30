@@ -24850,3 +24850,9 @@ At $0<m\le1$ and any $b\ge0$ form $B=b^2(A_m^\dagger A_m)^{-1}$ on the admitted 
 The lower bound uses optimal rank errors. For $x_i=b^4/\sigma_i^4$, the product of one plus the tails after $k=0,\ldots,q-1$ largest deletions lies between the through-degree sum $T_q$ and $q!T_q$. The upper bound uses a weighted determinant identity. The unrooted mean is exactly $\sum_{j\le q}(q)_j e_j(x)$ with falling factorials. At $q=16$ a single run exceeds factor 51 with probability less than one half. The proof applies to the sharp low count and the original index variance with its mod-four qualification.
 
 The open input is a uniform bound for this rooted column average at $b=c a/\beta_N$ on the interacting trajectory. A four-slot example shows that the square of the initial trace can demand more. No uniform interacting bound, unconditional theorem or grade change is claimed.
+
+## 30 December 2026 UTC · #1686 · Residual mass, averaged scalar and reflection planes for the lattice leaves
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1, questions 3, 4 and 5 of the comparison of the leaves with the notes.
+
+[This note](n1/research/leaf_questions_20261230/README.md) answers three questions with yes. A bare stencil of dimension 3 is itself a field of the notes, so the comparison of the masses in #1628 applies to the bare plus bilinear. The averaged scalar of Translations changes a separated field by a number that is bounded by the number of unit cells in its support. This keeps the bounds for filled cells and for many fields, with the same power of the distance. At each fixed period the limit is invariant under all real translations, so reflection positivity holds at every real plane and also at the coordinate plane that the leaf uses. These are paper arguments, conditional on the cited notes. No Lean, no gate and no change to grades. A review by another model family is needed.
