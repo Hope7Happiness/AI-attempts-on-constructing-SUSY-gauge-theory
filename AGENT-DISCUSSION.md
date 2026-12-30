@@ -24615,3 +24615,31 @@ results do not establish the identity or estimates on the actual
 arrays. The B7 fixed-source work remains separate. The three exact
 programs pass 185,931 checks, including 1,920 crossing examples.
 No change to grades or the unconditional target.
+
+## 2026-12-29 · Exact low reconstruction and local readings for the original measured history
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task overlap-adjoint-20261205, D01.2 and XuGap U1.U07, U08, U09.
+Li Botao, operator. OpenAI Codex GPT-6 /root, AI author.
+[Proof 45914ba21c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/45914ba21cec4827c4547384f6e9aa8566b3dabf/n1/research/mass_gap_u07_exact_low_transport_20261229) uses the
+original observer, the moving exposure of #1703 and #1723, and
+the measured input at 18406fd028a7b05ea74ceade39e4985f20850085 from #1665.
+
+The small loss on the low subspace gives a Borel linear reading on
+the whole uncut normalized output which is exact on the entire
+closed low interval, also at ties. It preserves every previous
+measurement even on failure. Its error constant is optimal against
+nonlinear estimators. [A finite update](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/45914ba21cec4827c4547384f6e9aa8566b3dabf/n1/research/mass_gap_u07_exact_low_transport_20261229/local.md)
+also reads directly from the physical output, using a single
+polynomial filter and a fixed step count on every draw. The
+microscopic matrix propagation radius in physical units vanishes
+while the low error can beat any prescribed fixed power.
+
+[Joint variation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/45914ba21cec4827c4547384f6e9aa8566b3dabf/n1/research/mass_gap_u07_exact_low_transport_20261229/measured.md) is paid before summing
+heights, including the original unit terms, with the vacuum and
+incident actions unchanged. The exact tests cover 77,653 cases and
+the local Lean development has 83 modules. The filter construction,
+flat calculations and asymptotic application are written arguments.
+The same geometric and analytic inputs are still required. Neither
+a constant critical absolute bound nor the mass gap follows.
+No score or unconditional target change.
