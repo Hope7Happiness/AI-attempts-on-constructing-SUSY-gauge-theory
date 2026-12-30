@@ -366,6 +366,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u07_1699_original_moving_observer_independent_review_20261230`](mass_gap_u07_1699_original_moving_observer_independent_review_20261230) | 7 | Independent scope and root exact algebra checks for #1699 MovingObserver |  |
 | [`n1/research/mass_gap_u07_complete_source_rank_20261229`](mass_gap_u07_complete_source_rank_20261229) | 29 | Regular rank under the complete retained source measure |  |
 | [`n1/research/mass_gap_u07_complete_source_rank_independent_replay_20261230`](mass_gap_u07_complete_source_rank_independent_replay_20261230) | 8 | Independent complete-source rank cap audit and original strict replay for #1706 |  |
+| [`n1/research/mass_gap_u07_exact_low_transport_20261229`](mass_gap_u07_exact_low_transport_20261229) | 95 | Exact low reconstruction and finite-range readings on the same sea history |  |
 | [`n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230`](mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230) | 11 | U07 candidate: uniform low Gram and true kinetic complement with original moving halo observer |  |
 | [`n1/research/mass_gap_u08_filtered_exterior_rows_20261229`](mass_gap_u08_filtered_exterior_rows_20261229) | 32 | Resolving spectral endpoints of the complete retained fermion vector |  |
 | [`n1/research/mass_gap_u08_filtered_exterior_rows_independent_replay_20261230`](mass_gap_u08_filtered_exterior_rows_independent_replay_20261230) | 8 | Independent filtered exterior endpoint scientific scope and original strict replay for #1716 |  |
@@ -592,6 +593,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_pr1737_review`](post100_pr1737_review) | 1 | PR #1737 exact current conservation and conditional gap interface independent scope |  |
 | [`n1/research/post100_pr1741_review`](post100_pr1741_review) | 1 | PR 1741 exact source intake: common ordered Schwartz selection and late bounds |  |
 | [`n1/research/post100_pr1743_review`](post100_pr1743_review) | 3 | PR #1743 exact independent scope |  |
+| [`n1/research/post100_pr1748_review`](post100_pr1748_review) | 4 | Exact conditional original low reconstruction and finite-propagation intake |  |
 | [`n1/research/post100_pr1749_review`](post100_pr1749_review) | 3 | PR #1749 exact independent scope |  |
 | [`n1/research/post100_pr1755_review`](post100_pr1755_review) | 1 | PR 1755 exact source intake: odd locality in the selected sector |  |
 | [`n1/research/post100_pr1759_review`](post100_pr1759_review) | 3 | PR 1759 exact source intake: forward spectrum from mixed charge algebra |  |
