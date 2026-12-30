@@ -700,6 +700,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source80_20261230`](post100_actual_physical_source80_20261230) | 23 | U1 actual fixed-stop index and joint thermal source: variable schedule |  |
 | [`n1/research/post100_actual_physical_source81_20261230`](post100_actual_physical_source81_20261230) | 8 | Common variable cutoff: prescribed kernels, fitted vacuum and one marked source column |  |
 | [`n1/research/post100_actual_physical_source82_20261230`](post100_actual_physical_source82_20261230) | 3 | Fixed-period finite-word convergence and canonical quaternionic phase |  |
+| [`n1/research/post100_actual_physical_source83_20261230`](post100_actual_physical_source83_20261230) | 8 | Fixed-period joint source line, complete positive label tails and common ambient |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
