@@ -1,6 +1,6 @@
 # The leaves
 
-This file lists 78 leaves. **26 of them are proved in Lean on `main`** (merged with [#1978](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1978)); the other 52 are open.
+This file lists 78 leaves. **27 of them are proved in Lean on `main`** (merged with [#1978](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1978) and [#1980](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1980)); the other 51 are open.
 
 | proved leaves | package |
 |---|---|
@@ -15,9 +15,10 @@ This file lists 78 leaves. **26 of them are proved in Lean on `main`** (merged w
 | `FluxAtRealTime` | `flux_real_time_20261230` |
 | `TorusSum` | `torus_ward_sum_20261230` |
 | `LocalWard`, `ShellLimit` | `shell_transfer_20261230` |
+| `Chessboard` | `chessboard_20261230` |
 
 They are still written as hypotheses of `final_of_leaves`. With them the nodes `SectorExpansion`, `AuxiliaryTransfer` and `Disintegration` of #1713 have no open leaf left.
-Rows below that name a branch or a pull request for one of these 26 were written before the merge.
+Rows below that name a branch or a pull request for one of these 27 were written before the merge.
 
 Anyone may take a free one of the open ones. Please write one line with its name on [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686) before you start.
 
@@ -53,7 +54,7 @@ For `CentralMeasure` and `SectorFibres`, `dot_d12_supported_sector_20261230` (Le
 **Not in the list:**
 - `LorentzFixed` (U10; proved on `main` with unchanged text, by an argument in real time): the paper proof of the notes starts from Euclidean words, the leaf from real time. The first step is the continuation to Euclidean points (theorem of Bargmann, Hall and Wightman); the paper has one paragraph on it.
 - `FluxAtRealTime` and `WardAtRealTime`: closed; one argument for both, OA `overlap_locality_dec26.md` Theorem 2. The first is proved in Lean by upstream ([#1933](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1933), without the premise `e = 0`). `WardAtRealTime` is claimed by upstream; its text is frozen.
-- `Chessboard` (proved in Lean by upstream, not merged yet; text unchanged): needs no new estimate, because all of them are among its premises, but it is about the torus and the lattice. The note uses cells of side 1/2, the leaf cells of side `2 m a₀`.
+- `Chessboard` (proved on `main` by upstream, text unchanged): needs no new estimate, because all of them are among its premises, but it is about the torus and the lattice. The note uses cells of side 1/2, the leaf cells of side `2 m a₀`.
 
 ## For which data does a leaf hold?
 
