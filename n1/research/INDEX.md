@@ -370,6 +370,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230`](mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230) | 11 | U07 candidate: uniform low Gram and true kinetic complement with original moving halo observer |  |
 | [`n1/research/mass_gap_u08_filtered_exterior_rows_20261229`](mass_gap_u08_filtered_exterior_rows_20261229) | 32 | Resolving spectral endpoints of the complete retained fermion vector |  |
 | [`n1/research/mass_gap_u08_filtered_exterior_rows_independent_replay_20261230`](mass_gap_u08_filtered_exterior_rows_independent_replay_20261230) | 8 | Independent filtered exterior endpoint scientific scope and original strict replay for #1716 |  |
+| [`n1/research/mass_gap_u08_joint_endpoint_weights_20261230`](mass_gap_u08_joint_endpoint_weights_20261230) | 52 | Joint spectral weights on the complete retained fermion vector |  |
 | [`n1/research/mass_gap_u08_spectral_20261228`](mass_gap_u08_spectral_20261228) | 112 | Joint spectral windows in the original finite overlap measure |  |
 | [`n1/research/mass_gap_u10_actual_RN_groundcut_primitive_20261229`](mass_gap_u10_actual_RN_groundcut_primitive_20261229) | 30 | Actual RN primitive and ground spectral cut, odd word variance |  |
 | [`n1/research/mass_gap_u10_actual_RN_integrated_algebra_dec29`](mass_gap_u10_actual_RN_integrated_algebra_dec29) | 30 | Actual integrated Gaussian and original countable *-algebra norm closure |  |
@@ -604,6 +605,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_pr1767_review`](post100_pr1767_review) | 1 | PR 1767 exact source intake: magnetic subsequence alternative and one-pair reduction |  |
 | [`n1/research/post100_pr1769_review`](post100_pr1769_review) | 1 | PR 1769 exact source intake: localized Ward action from weak charge limits |  |
 | [`n1/research/post100_pr1774_review`](post100_pr1774_review) | 1 | PR 1774 exact source intake: conditional spectral realization and smooth energy law |  |
+| [`n1/research/post100_pr1785_review`](post100_pr1785_review) | 4 | Exact conditional joint endpoint spectral weights and original-measure intake |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
 | [`n1/research/shaoyang_b08_correlated_histories_p03_20261201`](shaoyang_b08_correlated_histories_p03_20261201) | 27 | B08 P03: shared-exterior covariance and actual two-history inverse tails |  |
