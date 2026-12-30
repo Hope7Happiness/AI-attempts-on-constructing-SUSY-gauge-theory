@@ -37,8 +37,8 @@ carries the result to all labels. The period from which it holds does not depend
 `D` and `o` are chosen together, as the two sets of fields of the notes. The conditions on `D` alone do not give this leaf: change `D.z` at one label, or at the label `k` for the periods below `k`, and
 all of `Renorm` still holds, but this leaf fails (attack of 2026-12-30, in Lean).
 Source: #1884 (merged through #1896, accepted conditionally on the November estimates), Theorem 3 (12), for supports in separate cells; without cells as here: #1910
-Theorem 2, part A (merged, accepted conditionally in #1916). #1884 constructs the plain coefficients from the ordered ones, linearly in the label and covariantly. Mass above 0: #1884 §5, conditional on
-D01, and for words of one field #1628, `products.md` §4 (4). Owner: upstream. Closest merged: `plus_contact` of #1884, one identity for the inverse of the overlap operator. -/
+Theorem 2, part A (merged, accepted conditionally in #1916). #1884 constructs the plain coefficients from the ordered ones, linearly in the label and covariantly. Mass above 0 (`massive`): Corollary 5 of the
+same note (added by #1992, merged; conditional on D01, open for review), and for words of one field #1628, `products.md` §4 (4). Owner: upstream. Closest merged: `plus_contact` of #1884, one identity for the inverse of the overlap operator. -/
 structure Contact (D : Notes P.tr) (o : Fields P) : Prop where
   massive : ContactIsLower D.G P.R (tiedScalar P.R D) o.R o.z
   zero : ContactIsLower (tr := massless P.tr) D.G D.R D.z (atZero o.R0) o.z0

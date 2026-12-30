@@ -48,7 +48,8 @@ structure Formulas {fam : CouplingFamily} (S : Disk fam) (W : ℕ → ℕ → �
   F_def : ∀ i N z, S.F i N z = Complex.exp (-W i N z) * zA ((fam.tr fam.lo).size i N) (S.b i N z)
   FP_def : ∀ i N z, S.FP i N z = Complex.exp (-W i N z) * zP ((fam.tr fam.lo).size i N) (S.b i N z)
 
-/-- **Leaf. Core.** The bound of `PartitionSize`, uniform in period and cutoff. [First boxes (1); Vacuum energy, Lemma 1 (b)] -/
+/-- **Leaf. Core.** The bound of `PartitionSize`, uniform in period and cutoff. [OA First boxes (1), third line:
+`sup_{|z|<1} |D_{i,N}(z)| ≤ e^(M V₀)`, where `D = e^(-u₀) Z`; for the twisted boundary condition Vacuum energy, Lemma 1 (b)] -/
 def PartitionBound {fam : CouplingFamily} (S : Disk fam) : Prop :=
   ∃ M : ℝ, ∀ i N, ∀ z ∈ Metric.ball (0 : ℂ) S.R, ‖S.F i N z‖ ≤ Real.exp (M * S.L i ^ 4) ∧ ‖S.FP i N z‖ ≤ Real.exp (M * S.L i ^ 4)
 
