@@ -61,12 +61,12 @@ def fingerprint (env : Environment) (c : Name) : UInt64 := Id.run do
 
 /-- Bundles of hypotheses. They are opened; every field must be a leaf, a choice or a bundle. -/
 def bundles : List Name := [``BoundsLeaves, ``ChargeLeaves, ``RingLeaves, ``FieldLeaves, ``XiLeaves, ``VacuaLeaves, ``ClosedPart, ``ProgrammePart, ``FamilyClosed,
-  ``Energy.CoreLeaves, ``Ordered.Leaves, ``FieldNodes.ClosedLeaves,
+  ``Energy.CoreLeaves, ``Energy.FamilyEstimates, ``Ordered.Leaves, ``FieldNodes.ClosedLeaves,
   ``SmallLattice, ``AfterWords, ``SmallPoints, ``SmallLimit, ``SmallClosed, ``Construct.ListConditions]
 
 /-- What a prover may arrange. No leaf. -/
 def choices : List Name := [``Energy.Choice, ``FieldNodes.Chosen, ``FieldNodes.Named, ``OneMap.Renorm, ``FieldNodes.AdjointIsReflection, ``Xi.PlusName, ``Energy.OddNames,
-  ``Action.NameDims, ``Construct.MirrorList]
+  ``Action.NameDims, ``Construct.MirrorList, ``Energy.Lattices, ``Energy.Formulas]
 
 /-- The propositions among the hypotheses of `c`, by the name at the head of the conclusion. -/
 def heads (c : Name) : MetaM (Array Name × Name) := do
@@ -97,11 +97,11 @@ elab_rules : command | `(check_frozen $[$n:ident $k:num]*) => liftTermElabM do
   let mut bad : Array String := #[]
   let known := tab.map (·.1)
   let mut used : NameSet := {}
-  for t in [``LatticeGap.final_of_nodes, ``final_of_leaves, ``final_of_core, ``final_of_small] do
+  for t in [``LatticeGap.final_of_nodes, ``final_of_leaves, ``final_of_core, ``final_of_small, ``final_of_lattices] do
     let (hs, concl) ← heads t
     if concl != ``LatticeGap.Final then bad := bad.push s!"{t} concludes {concl}"
     unless t == ``LatticeGap.final_of_nodes do for h in hs do used ← openBundles h used
-  for b in [``SmallLattice, ``AfterWords] do used ← openBundles b used  -- the same for `final_of_small`
+  for b in [``SmallLattice, ``AfterWords] do used ← openBundles b used  -- the same for `final_of_small` and `final_of_lattices`
   used ← openBundles ``ProgrammePart used  -- it occurs inside the hypothesis `rest` of `final_of_core`
   -- order relations on the numbers of `final_of_core`, and its two hypotheses about the choice of the coupling
   let rest : List Name := [``LT.lt, ``Filter.Eventually, ``Exists]
@@ -236,4 +236,10 @@ check_frozen
   LatticeDag.Action.NameDims 15104677840944310963
   LatticeDag.Construct.VariationDescends 4882038211158087615
   LatticeDag.Construct.MirrorList 4841184861627772196
-  LatticeDag.final_of_small 17986427493444817819
+  LatticeDag.final_of_small 6371450352954246235
+  LatticeDag.Energy.CouplingShift 15085169622307932650
+  LatticeDag.Energy.Lattices 10475094948605131821
+  LatticeDag.Energy.PartitionHolomorphic 7327592716643590301
+  LatticeDag.Energy.PartitionBound 9033089540372833087
+  LatticeDag.Energy.Formulas 5643804498498370556
+  LatticeDag.final_of_lattices 5104617760936307490

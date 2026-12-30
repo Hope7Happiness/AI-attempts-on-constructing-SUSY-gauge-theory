@@ -73,12 +73,12 @@ One family of partition functions with its continuation to complex couplings (`E
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `PartitionSize` | both partition functions are at most `e^{M V}` on a disk of complex couplings | OA Division small (1); Vacuum energy, Lemma 1 (b) | for the twisted boundary condition the note refers to the untwisted packets and does not go through them again: the weakest point of this group |
+| `PartitionSize` | both partition functions are at most `e^{M V}` on a disk of complex couplings (in `final_of_lattices` only this bound: `PartitionBound`) | OA Division small (1); Vacuum energy, Lemma 1 (b) | for the twisted boundary condition the note refers to the untwisted packets and does not go through them again: the weakest point of this group |
 | `OnePoint` | on each lattice, at one real coupling, `Z_A ≥ e^{-A V}` | OA Division periods (3) | |
 | `TwistBound` | in the limit `Z_P ≤ Z_A` | OA Vacuum energy, Lemma 2 | |
 | `SmallBoxes` | in the first boxes `Z_P` is not small | Lemma 3 | |
 | `CouplingRate` | the bare coupling moves with the renormalized one at a bounded rate | OA Occupied trajectory (6) | |
-| `TwoBoxes` | a larger box at one coupling is a smaller box at a slightly smaller coupling | Vacuum energy (15), (16) | the shift `C₁` is the same for all boxes |
+| `TwoBoxes` | a larger box at one coupling is a smaller box at a slightly smaller coupling | Vacuum energy (15), (16) | the shift `C₁` is the same for all boxes. For the lattices of the notes only this clause is left: the leaf `CouplingShift` ([SPLITS.md](SPLITS.md)) |
 | `EnergyGrowth` | the energy density grows less than any exponential of the deficit | Lemma 6 (b) | the bounds on small cells (19)-(21) |
 | `EnergyNonneg` | at bounded deficit it is not negative for large boxes | Lemma 7 (22) | compactness with a coupling that varies with the box |
 

@@ -91,7 +91,7 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 
 | leaf | file | attacked | verdict | satisfiable because | trivial witness? |
 |---|---|---|---|---|---|
-| `Grid` | `Bounds` | yes | survived | model `dyadic` (Lean, `model_grid`); on the notes' trajectory `m = 8 M₀ 3^k`, periods `3^p` | none: Only integers (q, m, H): spacings and sides are commensurable. |
+| `Grid` | `Bounds` | yes | **proved** for the lattices of the notes (`Split/Lattice.lean`, `ExplicitLattice.grid`); model `dyadic` (Lean, `model_grid`); on the notes' trajectory `m = 8 M₀ 3^k`, periods `3^p` | none: Only integers (q, m, H): spacings and sides are commensurable. |
 | `GridTranslation` | `Bounds` | yes | the attack missed an error that upstream found: false for a scalar `D.z` that is not translation invariant. The leaf is now `GridTranslation D.raw`, without the scalar | Lean model (`model_translation`); supports stay away from the seam, so no sign and no wrapping occurs | none: No existential. |
 | `FilledCellsO` | `Ordered/Bridge` | yes | survived | holds for the model of the other bounds leaves; from Limits §3 (6) and Common (3) on paper; `|w|` and the distances are bounded at a fixed period, so one threshold in the cutoff serves all words | not checked |
 | `ReflectionPositiveO` | `Ordered/Bridge` | yes | survived; one odd and two odd fields tested numerically on the exact 4D integral, all four axes | Lean model (`model_reflection`); the shift by half a spacing vanishes in the cutoff limit | not checked |
@@ -155,12 +155,14 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 | `PeriodicLocal` | `Xi` | yes | survived twice, **then repaired 2026-12-30**: the clause `der` did not tie `E` and `X.R0` to `P` (counterexample with `E = 0`, in Lean). It has now the premises `SeparatedWords`, `Derivatives`, `MassZero`, `NullInP` | the shift is periodic on all four axes; the twist acts trivially on gauge invariant fields | none: No existential. |
 | `NullInP` | `Xi` | yes | survived twice; true only because the mean value of A is subtracted | a field that is 0 in A is a multiple of the field equations | none: No existential. |
 | `SameExpansion` | `Xi` | yes | survived | a mean value that differs between A and P is absorbed by the nonzero one-point values | no: The same coefficients must serve the two functionals ω and ν. It is a clause of the parent, taken verbatim. |
-| `PartitionSize` | `Energy/Family` | yes | survived | compact link variables and a finite Grassmann integral; the constant counts volume in physical units | not checked |
+| `PartitionHolomorphic` | `Split/Partition` | yes | routine, closed; not proved here | the coupling occurs only in the exponent of the Wilson weight, link space is compact | none |
+| `PartitionBound` | `Split/Partition` | yes | the bound of `PartitionSize`, same place in the notes | as `PartitionSize` | not checked |
+| `PartitionSize` | `Energy/Family` | yes | survived; in `final_of_lattices` it follows from the two rows above | compact link variables and a finite Grassmann integral; the constant counts volume in physical units | not checked |
 | `OnePoint` | `Energy/Family` | yes | survived | one coupling for each lattice; nothing uniform in the coupling is claimed | not checked |
 | `TwistBound` | `Energy/Family` | yes | survived | a limit statement at a fixed period; `Z_P = Z_A` satisfies it | not checked |
 | `SmallBoxes` | `Energy/Family` | yes | survived | finitely many boxes, constant may depend on `k` | not checked |
 | `CouplingRate` | `Energy/Family` | yes | survived | in the notes the bare coupling solves a fitting condition in each box; the solution is a uniform limit of a contraction, so it is holomorphic (trajectory note, §2) | not checked |
-| `TwoBoxes` | `Energy/Family` | yes | survived | the two lattices are the same lattice; `K`, `C₁` come from the choice of the family | not checked |
+| `TwoBoxes` | `Energy/Family` | yes | survived | for the lattices of the notes `side` and `size` are proved, and `coupling` is the leaf `CouplingShift`; the two lattices are the same lattice; `K`, `C₁` come from the choice of the family | not checked |
 | `EnergyGrowth` | `Energy/Family` | yes | survived | `e = 0`; numerical model in `Checks/FamilyModel.lean` | not checked |
 | `EnergyNonneg` | `Energy/Family` | yes | survived | `e = 0`; numerical model in `Checks/FamilyModel.lean` | not checked |
 | `FluxNonneg` | `Energy/Family` | yes | survived | the Pfaffian is nonnegative at mass 0 | not checked |
