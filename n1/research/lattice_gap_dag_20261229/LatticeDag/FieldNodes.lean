@@ -182,7 +182,9 @@ structure Axioms (S : Schwinger) (G : Points) (o : Ops) : Prop where
 section lattice
 variable (P : Programme) (E : Euclid P)
 
-/-- **Leaf.** The limits have smooth kernels, and fields have Bose or Fermi statistics.
+/-- **Leaf.** The limits have smooth kernels, and fields have Bose or Fermi statistics. The note assumes that the vacuum energy is zero.
+It needs this for the Euclidean flux of the supercurrents: `Energy.Choice P.tr`, a condition on the couplings, and `Energy.BoxFlux P`. Both are
+premises in `Root.lean`. The node `VacuumEnergyZero` is proved with this leaf, so it must not be used for it.
 Source: Operators, Lemma 2 (b) (24), (25). Owner: nobody. Closest merged: `actualNativeRow_locality`; it has commutation of lattice fields,
 not of the limits of renormalized fields. -/
 def PointFunctions : Prop := ∀ s, PointClauses s.S (E.G s) (E.o s)
@@ -191,14 +193,16 @@ def PointFunctions : Prop := ∀ s, PointClauses s.S (E.G s) (E.o s)
 Source: Translations note, Theorem (1). Owner: nobody. Closest merged: `originalU06ActualTransport851`, lattice translations. -/
 def Translations : Prop := ∀ s, TranslationClause (E.G s)
 
-/-- **Leaf.** The limit is covariant under `Spin(4)`. The couplings of `P.tr` must be those with vacuum energy zero.
+/-- **Leaf.** The limit is covariant under `Spin(4)`. The couplings of `P.tr` must be those with vacuum energy zero. As for
+`PointFunctions`, use `Energy.Choice P.tr` and `Energy.BoxFlux P` for this, not the node `VacuumEnergyZero`.
 Source: Symmetry, Proposition 1 and Theorem 2 (b); Rotations note. Owner: nobody. Closest merged: `originalRNMultiplierRep851`; it takes the
 representation as a hypothesis. -/
 def Rotations : Prop := ∀ s, RotationClauses (E.G s) (E.o s)
 
 /-- **Leaf.** A derivative of a renormalized field is a renormalized field. This needs that each lower field with a derivative
 on the test function is one of the fields of `P.R`. The note shows it for fields normalized at a small scale, and
-says in §5 that it is not shown for fields normalized at the fixed scale. So this is also a condition on the choice of `P.R`.
+says in §5 that it is not shown for fields normalized at the fixed scale. So this is also a condition on the choice of `P.R`;
+`Names.lean` lists all of them. The small scale of the note depends on the dimension, and **no note** writes one `P.R` for all dimensions.
 Source: Field equations, Corollary 1. Owner: nobody. Closest merged: nothing found. -/
 def Derivatives : Prop := ∀ s, DerivativeClause (E.G s) (E.o s)
 
@@ -209,19 +213,22 @@ def ReflectionPositivity : Prop := ∀ s, ReflectionClauses s.S (E.G s) (E.o s)
 
 /-- **Leaf.** A product of any number of separated fields is bounded by the product of one factor for each field and one factor
 for the volume. The constants depend on the labels, not on the number of fields, their distance `ε` or the period. Small periods do not matter.
+The norms have no weight `|x|^a`, as in the note: with a weight the bound would grow when cells are shifted, and `Chessboard` could not use it.
 Source: Operators, Proposition 1 (11), also for the fields without their mean value. Owner: nobody. Closest merged: nothing found. -/
 def ManyFields : Prop :=
-  ∀ A : Finset Label, ∃ (C : ℝ) (K : ℕ) (s : Finset (ℕ × ℕ)), ∀ᶠ i in atTop, ∀ k (V : Fin k → Label) (f : Fin k → Test) (ε : ℝ),
+  ∀ A : Finset Label, ∃ (C : ℝ) (K r : ℕ), ∀ᶠ i in atTop, ∀ k (V : Fin k → Label) (f : Fin k → Test) (ε : ℝ),
     0 < ε → ε ≤ 1 → (∀ j, V j ∈ A) → (∀ j, HasCompactSupport (f j)) →
     (∀ j, ∀ x ∈ tsupport (f j), ∀ μ, |x μ| ≤ P.tr.side i / 2 - ε) →
     (∀ j j', j ≠ j' → ∀ x ∈ tsupport (f j), ∀ y ∈ tsupport (f j'), ε ≤ dist x y) →
     ∀ᶠ N in atTop, ‖P.R.corr i N V f‖ ≤
-      Real.exp (C * P.tr.side i ^ 4) * ∏ j, (C / ε ^ K * s.sup (schwartzSeminormFamily ℂ E4 ℂ) (f j))
+      Real.exp (C * P.tr.side i ^ 4) * ∏ j, (C / ε ^ K * (Finset.range (r + 1)).sup (SchwartzMap.seminorm ℂ 0) (f j))
 
 /-- **Leaf.** The chessboard inequality on the torus turns the bound of many fields into the bound of one operator.
 Source: Operators, Lemma 1 (17), Proposition 2 (18) and Theorem 1 (1); Limits §4. Owner: nobody. Closest merged: `OriginalU05OSContractionScalar851`,
 the same iteration of Cauchy and Schwarz for one abstract contraction. The sides of `P.tr` must be those of the note (`d = 3^i`),
-so that reflections in cells of side `1/2` are possible. -/
+so that reflections in cells of side `1/2` are possible (`BoundsSplit.Grid`). `ManyFields` alone does not give this bound. The proof also needs
+facts about the lattices of `P`: reflection positivity on the torus in the limit of the cutoff (`BoundsSplit.ReflectionPositive`, for the fields without mean
+value at mass 0; `MassComparison`) and that `E.o.star` is the reflection of the labels. -/
 def Chessboard : Prop := ManyFields P → ∀ s, OperatorBound s.S (E.o s)
 
 /-- **Leaf.** At short distance the two-point functions of suitable fields of `P.R` tend to those of the free theory, where

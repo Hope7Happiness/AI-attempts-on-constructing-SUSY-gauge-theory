@@ -2,6 +2,7 @@ import LatticeDag.Charges
 import LatticeDag.Compact
 import LatticeDag.FieldNodes
 import LatticeDag.Ring
+import LatticeDag.Variation
 import LatticeDag.XiKernel
 import Map.VacuumNonzero
 import CurrentOdd
@@ -292,25 +293,28 @@ theorem eq_of_tiny {F G : ℕ → ℕ → ℂ} {c c' : ℂ} (h : IterLim F c) (h
 
 /-- **Leaf.** The lattice words with separated supports come close to the integrals of the point functions, also if they are not
 ordered in time. `Selection` gives this for time-ordered words only. The statement says `Tiny`: at a fixed period a word that is not
-ordered in time need not converge along the given cutoffs.
+ordered in time need not converge along the given cutoffs. The note turns points at equal times into points at
+different times by a rotation, so it assumes zero vacuum energy. As for `FieldNodes.Rotations`, use `Energy.Choice P.tr` and `Energy.BoxFlux P` for this, not the node
+`VacuumEnergyZero`, which is proved with this leaf.
 Source: OA Schedule operators, Lemma 2 (b) (24), (25); OA Schedule limits, Theorem in §1. Owner: nobody. Closest merged:
-`actualNativeRow_locality`; it exchanges lattice fields and has no limit. -/
+`actualNativeRow_locality`; locality of one operator limit, without point functions. -/
 def SeparatedWords (P : Programme) (E : Euclid P) : Prop :=
   ∀ (s : Selection P.R) (k : ℕ) (V : Fin k → Label) (f : Fin k → Test), Sp f →
     Tiny fun i N => P.R.corr (s.p i) (s.c N) V f - ∫ x : Fin k → E4, E.G s k x V * ∏ j, f j (x j)
 
-/-- The two clauses of `Flux` that are Ward identities. -/
-structure Ward (T : Theory) (ω : Word T.L → ℂ) (J : Fin 4 → T.L) (δ : Module.End ℂ T.L) : Prop where
-  ward : ∀ (V : T.L) (g F : Test) (l : Word T.L), SepA (tests ((V, g) :: l)) → HasCompactSupport F →
+/-- The flux of `J` around one field is the variation of the field, in every separated word. -/
+def Ward (T : Theory) (ω : Word T.L → ℂ) (J : Fin 4 → T.L) (δ : Module.End ℂ T.L) : Prop :=
+  ∀ (V : T.L) (g F : Test) (l : Word T.L), SepA (tests ((V, g) :: l)) → HasCompactSupport F →
     (∃ O, IsOpen O ∧ tsupport g ⊆ O ∧ ∀ x ∈ O, F x = 1) →
     (∀ f ∈ tests l, Disjoint (tsupport F) (tsupport f)) →
     ∑ μ, ω ((J μ, partialT μ F) :: (V, g) :: l) = ω ((δ V, g) :: l)
-  total : ∀ l, SepA (tests l) → varied δ ω [] l = 0
 
-/-- **Leaf.** The flux of each supercurrent around one field is the variation of the field, and the total variation of a
-separated word is zero. Zero vacuum energy is needed for the contact term of `J̄` around `J`.
-Source: OA Schedule symmetry, Lemma 1 (a), Theorem 1 (2), Theorem 2 (a) (3). Owner: upstream, #1665 (measured Ward words) and #1718
-(ordered local charge products) for parts at a cutoff. Closest merged: `originalU11RawFluxFromActual851`, raw fluxes at a cutoff. -/
+/-- **Leaf.** The flux of each supercurrent around one field is the variation of the field. That the total variation of a
+separated word is zero is not part of the leaf; `total_of_chargeAction` proves it. Zero vacuum energy is needed: with energy density
+`e ≠ 0` the flux of `J̄` around `J` alone is a multiple of `e`, and the centered variation has mean zero.
+Source: OA Schedule symmetry, Lemma 1 (a), Theorem 1 (2). Owner: upstream, #1665 (measured Ward words) and #1718
+(ordered local charge products) for parts at a cutoff. Closest merged: `originalU11RawFluxFromActual851`, a construction in one Hilbert
+space without lattice, cutoff function or current. -/
 def EuclideanWard (P : Programme) : Prop :=
   ∀ s : Selection P.R, EnergyZero (P.limit s).T → ∀ (q e : ℕ → ℕ) (ω : Word (P.limit s).T.L → ℂ), StrictMono q →
     StrictMono e → IsLimitA s q e ω → ∀ α,
@@ -367,11 +371,84 @@ theorem centered_of_limit {s : Selection P.R} (onto : Surjective (P.limit s).rea
   simp only [corrA_single]
   exact ⟨fun _ => 0, Eventually.of_forall fun _ => tendsto_const_nhds, tendsto_const_nhds⟩
 
+/-- The total variation of a separated word is zero in every limit of the words of A. -/
+theorem total_of_chargeAction {P : Programme} {E : Euclid P}
+    (l : LatticeLeaves P E) (c : ClosedLeaves) (chosen : Chosen P E)
+    (words : SeparatedWords P E) (sp : Charges.ChargeSpin P) (ca : Charges.ChargeAction P)
+    (s : Selection P.R) (e0 : EnergyZero (P.limit s).T)
+    {q e : ℕ → ℕ} (hq : StrictMono q) (he : StrictMono e)
+    {ω : Word (P.limit s).T.L → ℂ} (hω : IsLimitA s q e ω) (α : Fin 2) :
+    (∀ w, SepA (tests w) → varied ((P.limit s).T.δ α) ω [] w = 0) ∧
+    (∀ w, SepA (tests w) → varied ((P.limit s).T.δb α) ω [] w = 0) := by
+  have B := built l c chosen s
+  have cl := clauses (l.points s) (l.trans s) (l.rot s) (l.der s) B
+  have r := rep_of_limit words s B hq he hω
+  have ord_zero : ∀ (δ : Module.End ℂ (P.limit s).T.L),
+      (∀ w, varied δ (vev (P.limit s).T) [] w = 0) →
+      ∀ k (V : Fin k → (P.limit s).T.L) (x : Fin k → E4), (∀ i j, i < j → x i 0 < x j 0) →
+        kerVaried (P.limit s).T (kernelOf (E.G s) (P.limit s) B.onto) δ k x V = 0 := by
+    intro δ hvev k V x hx
+    have inj : Injective x := fun a b e => by
+      by_contra n
+      rcases lt_or_gt_of_ne n with lt | lt
+      · exact (hx _ _ lt).ne (by rw [e])
+      · exact (hx _ _ lt).ne (by rw [e])
+    choose U hU using fun a b => B.onto (varTuple (P.limit s).T δ V a b)
+    have hK : ∀ a, kernelOf (E.G s) (P.limit s) B.onto k x (varTuple (P.limit s).T δ V a) =
+        (P.limit s).W k (U a) (euclid x) := fun a => by
+      rw [B.value k (U a) x hx, ← kernel_read B inj (U a)]
+      congr 1; funext b; exact (hU a b).symm
+    rw [kerVaried_apply]
+    simp only [hK]
+    let Wsum : (Fin k → Fin 4 → ℂ) → ℂ := fun z => ∑ a : Fin k, (P.limit s).W k (U a) z
+    have hdiff : DifferentiableOn ℂ Wsum (tube k) :=
+      DifferentiableOn.sum fun a _ => (B.continues k (U a)).1
+    have hlim : ∀ h : Fin k → Test, (∀ j, HasCompactSupport (h j)) →
+        Tendsto (fun ε : ℝ => ∫ y : Fin k → E4, Wsum (pt y (ε * I)) * ∏ j, h j (y j))
+          (𝓝[>] 0) (𝓝 0) := by
+      intro h hh
+      have hint : ∀ (a : Fin k) {ε : ℝ}, 0 < ε →
+          Integrable fun y : Fin k → E4 => (P.limit s).W k (U a) (pt y (ε * I)) * ∏ j, h j (y j) := by
+        intro a ε hε
+        refine Continuous.integrable_of_hasCompactSupport (Continuous.mul ?_ ?_) (HasCompactSupport.mul_left ?_)
+        · exact (B.continues k (U a)).1.continuousOn.comp_continuous
+            (pt_cont.comp (f := fun y : Fin k → E4 => (y, (ε * I : ℂ))) (by fun_prop))
+            fun y => pt_mem y (by simpa [upper] using hε)
+        · exact continuous_finset_prod _ fun j _ => (h j).continuous.comp (continuous_apply j)
+        · refine HasCompactSupport.of_support_subset_isCompact
+            (isCompact_univ_pi fun j => (hh j).isCompact) fun y hy j _ => subset_tsupport _ fun h' => hy ?_
+          exact Finset.prod_eq_zero (Finset.mem_univ j) h'
+      have hsum_tend : Tendsto (fun ε : ℝ => ∑ a : Fin k,
+          ∫ y : Fin k → E4, (P.limit s).W k (U a) (pt y (ε * I)) * ∏ j, h j (y j))
+          (𝓝[>] 0)
+          (𝓝 (∑ a : Fin k, vev (P.limit s).T
+            (List.ofFn fun b => (varTuple (P.limit s).T δ V a b, h b)))) := by
+        refine tendsto_finset_sum _ fun a _ => ?_
+        have ca := (B.continues k (U a)).2 h hh
+        simp only [hU a] at ca
+        convert ca using 2 with ε
+        · congr 1; funext y; congr 2; funext j μ
+          by_cases hμ : μ = 0 <;> simp [pt, hμ] <;> ring
+        · simp [vev, List.map_ofFn, Function.comp_def]
+      have hz : (∑ a : Fin k, vev (P.limit s).T
+          (List.ofFn fun b => (varTuple (P.limit s).T δ V a b, h b))) = 0 := by
+        have := hvev (List.ofFn fun b => (V b, h b))
+        rw [varied_ofFn] at this
+        simpa only [List.nil_append] using this
+      rw [hz] at hsum_tend
+      refine hsum_tend.congr' ?_
+      filter_upwards [self_mem_nhdsWithin] with ε hε
+      rw [← integral_finset_sum _ fun a _ => hint a hε]
+      exact integral_congr_ae (Eventually.of_forall fun y => by simp [Wsum, Finset.sum_mul])
+    exact tube_unique hdiff hlim (euclid_mem hx)
+  exact ⟨total_of_ordered cl r (Charges.par_δ (sp s e0) α) (ord_zero _ (vev_varied_Q (ca s e0) α)),
+         total_of_ordered cl r (Charges.par_δb (sp s e0) α) (ord_zero _ (vev_varied_Qb (ca s e0) α))⟩
+
 /-- **Node `EuclideanSymmetry`.** The premises after `ward` are leaves or nodes of other files. -/
 theorem euclideanSymmetry_of_leaves (l : LatticeLeaves P E) (c : ClosedLeaves) (chosen : Chosen P E)
     (words : SeparatedWords P E) (ward : EuclideanWard P)
     (cc : Charges.CurrentConserved P) (su : P.Supercharges) (inj : Charges.MixtureInjective P) (mu : P.CurrentMultiplet)
-    (cu : P.Curl) (exact : Ring.NeutralExact P) : EuclideanSymmetry P := by
+    (cu : P.Curl) (exact : Ring.NeutralExact P) (spin : Charges.ChargeSpin P) (action : Charges.ChargeAction P) : EuclideanSymmetry P := by
   intro s e0
   have B := built l c chosen s
   have cl := clauses (l.points s) (l.trans s) (l.rot s) (l.der s) B
@@ -395,10 +472,11 @@ theorem euclideanSymmetry_of_leaves (l : LatticeLeaves P E) (c : ClosedLeaves) (
       δbJ := (mu s e0).δbJ
       δJb := (mu s e0).δJb }
   have w := ward s e0 q e ω hq he hω
+  have t := total_of_chargeAction l c chosen words spin action s e0 hq he hω
   exact
     { rules := rules cl r
-      flux := fun α => ⟨LocalStress.current_odd seed α, (cc s e0).1 α, (w α).1.ward, (w α).1.total⟩
-      fluxb := fun α => ⟨LocalStress.mirror_odd seed α, (cc s e0).2.1 α, (w α).2.ward, (w α).2.total⟩
+      flux := fun α => ⟨LocalStress.current_odd seed α, (cc s e0).1 α, (w α).1, (t α).1⟩
+      fluxb := fun α => ⟨LocalStress.mirror_odd seed α, (cc s e0).2.1 α, (w α).2, (t α).2⟩
       rotate := rotate cl r
       four :=
         { order := hc.order

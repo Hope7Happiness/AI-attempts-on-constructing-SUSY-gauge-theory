@@ -6,6 +6,11 @@ Hope7Happiness, operator. Claude (Anthropic, Opus 5.6), author. December 2026 UT
 `lattice_gap_statement_20261229` states the final theorem `Final` and 22 nodes that give it. Here each open node is split into **leaves**.
 A leaf is one Lean proposition that one pull request could prove. `final_of_leaves` (`LatticeDag/Root.lean`) proves `Final` from the leaves.
 
+`final_of_family` starts from a family of couplings instead of one trajectory: it derives the condition `Choice` on the couplings.
+
+Three hypotheses are choices and not leaves: `Choice` (couplings and periods), `Chosen` (`P.limit` is the reconstructed theory) and `Named` (which
+lattice fields become the currents and the charges). `Names.lean` also lists what the one renormalization `P.R` has to satisfy; no note writes it.
+
 **No leaf is proved. No analytic estimate is claimed and no score change is requested.** Proved is the step from the leaves to the nodes.
 
 | File | Nodes |
@@ -20,11 +25,15 @@ A leaf is one Lean proposition that one pull request could prove. `final_of_leav
 | `Mirror.lean` | **proved**: the two anomaly terms vanish together, from charge and field leaves |
 | `PairConstant.lean` | **proved**: the two-point function of `φ` is constant in every mixture, from four charge leaves |
 | `XiPair.lean`, `XiTransfer.lean` | `XiNonzero`: from the small torus to `ξ` |
+| `Names.lean` | the lattice names of the currents and charges; **proved**: they can be given to every reconstructed theory |
+| `Energy.lean` | `VacuumEnergyZero`, from seven leaves and the choices `Choice` and `Named` |
+| `PeriodicAlgebra.lean` | **proved**: correlation functions on the small periodic torus are linear, and odd fields anticommute; one small leaf remains (`Xi.LatticeParity`) |
+| `Variation.lean` | **proved**: the total variation of a separated word is zero |
 | `XiKernel.lean`, `XiSymmetry.lean` | `EuclideanSymmetry` of the `ξ` part |
 | `Xi.lean` | `PairSaturation`, `PlusField`, `PeriodicFunctional` of the `ξ` part |
 | `OneCoupling.lean` | **proved**: one coupling and one sequence of periods with vacuum energy to zero and bounded deficit |
 | `SectorNodes.lean` | `Disintegration`, `SectorExpansion`, `SectorContinuation`: from the mixture to one vacuum |
-| `Checks/` | small models in which leaves hold together. They test quantifiers, not physics |
+| `Checks/` | small models in which leaves hold together. They test quantifiers, not physics. `Joint.lean`, `TwoVacua.lean`: the same for leaves of several files at once |
 
 [WANTED.md](WANTED.md) has one row for each leaf: the paper proof or "no paper proof found", the closest merged theorem, what is missing, who works on
 it, the attack by a reviewer who did not write the leaf, and why the leaf can be satisfied.

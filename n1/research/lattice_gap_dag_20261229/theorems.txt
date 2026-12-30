@@ -12,3 +12,10 @@ FieldNodes.Model.exists_model Sectors.Model.two_decomposes Sectors.Model.two_fib
 pointProducts_of_vacua Xi.euclideanSymmetry_of_leaves
 one_coupling
 Charges.mirrorAnomaly_of_leaves Xi.pairSaturation_of_leaves Xi.plusField_of_leaves Xi.periodicFunctional_of_leaves
+final_of_family
+Energy.vacuumEnergyZero_of_leaves
+Energy.choice_of_leaves
+Xi.total_of_chargeAction
+Exchange.even_comm Exchange.odd_comm Exchange.berezinOf_odd
+Periodic.slack_bound Periodic.good_integrable Periodic.corr_label Periodic.corr_test Periodic.corr_even Periodic.corr_odd
+FieldNodes.exists_named

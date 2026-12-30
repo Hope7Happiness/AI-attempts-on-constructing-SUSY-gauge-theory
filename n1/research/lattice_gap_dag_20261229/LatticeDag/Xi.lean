@@ -1,3 +1,4 @@
+import LatticeDag.PeriodicAlgebra
 import LatticeDag.XiSymmetry
 
 /-!
@@ -87,8 +88,9 @@ def PlusRenormalized (X : Auxiliary P) : Prop :=
     ∃ (c : ℂ) (V : Label), c ≠ 0 ∧ V.1 = c • classicalZero.mkQ plusRaw ∧ PlusInA X s V
 
 /-- **Leaf.** The field `φ` of the multiplet is the field of the plus bilinear, up to a factor.
-Source: OA Supercharge algebra (13)-(16); there the factor is one. Owner: nobody. It is a condition on the choice of `P.limit`, like the
-leaves of `Charges.lean` about `φ`. Closest merged: nothing found. -/
+Source: OA Supercharge algebra (13)-(16); there the factor is one. Owner: nobody. It is a condition on the names of `P.limit` and, with
+`PlusRenormalized`, on `P.R` in dimension 3: the fields normalized at a scale mix the two chiralities (OA Running witness (15), (16)), and the label of `φ`
+has to go to the pure microscopic plus field. See `Names.lean`. Closest merged: nothing found. -/
 def PhiIsPlus (P : Programme) : Prop :=
   ∀ s : Selection P.R, EnergyZero (P.limit s).T → ∀ V : Label, V.1 = classicalZero.mkQ plusRaw →
     ∃ z : ℂ, z ≠ 0 ∧ (P.limit s).read V = z • (P.limit s).T.φ
@@ -153,20 +155,19 @@ structure Converges (X : Auxiliary P) (s : Selection P.R) (q e : ℕ → ℕ) : 
   words : ∀ l : Word Label, SepP X.d (tests l) → ∃ c, IterLim (fun i N => X.corr (s.p (q i)) (s.c (e N)) l) c
   pair : ∀ f g : Test, SepP X.d [f, g] → ∃ c, IterLim (fun i N => X.pair (s.p (q i)) (s.c (e N)) f g) c
 
-/-- **Leaf.** Exact algebra of P on each finite lattice: the correlation functions are linear in each label and each test function, and
-fields of definite parity exchange with their sign. The signs hold for the values, not in `Obs`.
-Source: no note writes it; MG Periodic functional §1 uses it. Owner: nobody. Closest merged: nothing. For A it is proved here:
-`Compact.corr_add_left`, `Exchange.exchange`. The same proofs should apply; the one missing step is the continuity of
-`gaugeDensity * berezin` for `Magnetic`. `X.R0.ren` must keep the parity of labels. -/
-structure PeriodicAlgebra (X : Auxiliary P) (E : Euclid P) : Prop where
-  label : ∀ i N (l₁ l₂ : Word Label) (V W : Label) (c : ℂ) (f : Test),
-    X.corr i N (l₁ ++ (c • V + W, f) :: l₂) = c * X.corr i N (l₁ ++ (V, f) :: l₂) + X.corr i N (l₁ ++ (W, f) :: l₂)
-  test : ∀ i N (l₁ l₂ : Word Label) (V : Label) (c : ℂ) (f g : Test),
-    X.corr i N (l₁ ++ (V, c • f + g) :: l₂) = c * X.corr i N (l₁ ++ (V, f) :: l₂) + X.corr i N (l₁ ++ (V, g) :: l₂)
-  even : ∀ (s : Selection P.R) i N (l₁ l₂ : Word Label) (V W : Label) (f g : Test), (E.o s).par V = V →
-    X.corr i N (l₁ ++ (V, f) :: (W, g) :: l₂) = X.corr i N (l₁ ++ (W, g) :: (V, f) :: l₂)
-  odd : ∀ (s : Selection P.R) i N (l₁ l₂ : Word Label) (V W : Label) (f g : Test), (E.o s).par V = -V →
-    (E.o s).par W = -W → X.corr i N (l₁ ++ (V, f) :: (W, g) :: l₂) = -X.corr i N (l₁ ++ (W, g) :: (V, f) :: l₂)
+/-- **Leaf.** A label that is even (odd) in the limit of A has a representative whose renormalized polynomials have only words with an
+even (odd) number of gluinos, on each lattice. `V` and `V'` have the same field in the limit.
+It is a condition on the choice of the renormalization: `X.R0.ren` must not mix the two kinds of polynomials. The lattice actions and
+weights are invariant under `ψ → -ψ`, so such a choice is possible, and `V'` is the even (odd) part of `V`. The rest of the exact algebra
+of P is proved in `PeriodicAlgebra.lean`. The parity of the limit may be trivial on a label that vanishes there, so the exchange rule on
+the lattice cannot be claimed for `V` itself.
+Source: no note writes it; MG Periodic functional §1 uses it. Owner: nobody. Closest merged: nothing. For A the same condition is a part
+of `Conventions` (clause `parity`) in `Bounds.lean`. -/
+structure LatticeParity (X : Auxiliary P) : Prop where
+  even : ∀ s : Selection P.R, EnergyZero (P.limit s).T → ∀ V : Label, (P.limit s).T.par ((P.limit s).read V) = (P.limit s).read V →
+    ∃ V' : Label, (P.limit s).read V' = (P.limit s).read V ∧ ∀ i N γ, X.R0.ren i N V' γ ∈ Exchange.RawPar 0
+  odd : ∀ s : Selection P.R, EnergyZero (P.limit s).T → ∀ V : Label, (P.limit s).T.par ((P.limit s).read V) = -(P.limit s).read V →
+    ∃ V' : Label, (P.limit s).read V' = (P.limit s).read V ∧ ∀ i N γ, X.R0.ren i N V' γ ∈ Exchange.RawPar 1
 
 /-- **Leaf.** The separated correlation functions of P are bounded, with finitely many derivatives of each test function. This needs the
 lower bound of the vacuum of P (`TwistedPair`).
@@ -181,7 +182,7 @@ def PeriodicBound (X : Auxiliary P) : Prop :=
 /-- **Leaf.** Along a further choice of cutoffs and periods all separated words of A and of P converge, and so do the pairs of the plus
 bilinear.
 Source: MG Periodic functional §1, assertion 1, and §3. Owner: upstream, U16. Closest merged: `bounded_complex_tests`, applied in
-`Map/PeriodicExtraction.lean` to countably many words. It should follow from `PeriodicBound` and `PeriodicAlgebra` as
+`Map/PeriodicExtraction.lean` to countably many words. It should follow from `PeriodicBound` and `Periodic.corr_label`, `corr_test` as
 `selection_of_bounds` does for A, with `Compact.extend` and `Compact.separable`. -/
 def PeriodicLimits (X : Auxiliary P) : Prop :=
   ∀ s : Selection P.R, EnergyZero (P.limit s).T → ∃ q e : ℕ → ℕ, StrictMono q ∧ StrictMono e ∧ Converges X s q e
@@ -413,7 +414,7 @@ theorem lift_forall (l : Word Label) (v : E4) : ∀ l' : Word (P.limit s).T.L,
       exact ⟨(V, g) :: m', rfl, .cons ⟨rfl, h5⟩ h3⟩
 
 /-- The limit of P is a function of the labels of the limit theory. -/
-theorem exists_nu {E : Euclid P} (onto : Surjective (P.limit s).read) (al : PeriodicAlgebra X E) (cv : Converges X s q e)
+theorem exists_nu (onto : Surjective (P.limit s).read) (cv : Converges X s q e)
     (z : ∀ (l₁ l₂ : Word Label) (V : Label) (f : Test), (P.limit s).read V = 0 → SepP X.d (tests (l₁ ++ (V, f) :: l₂)) →
       IterLim (fun i N => X.corr (s.p (q i)) (s.c (e N)) (l₁ ++ (V, f) :: l₂)) 0) : ∃ ν, IsLimitP X s q e ν := by
   classical
@@ -421,14 +422,55 @@ theorem exists_nu {E : Euclid P} (onto : Surjective (P.limit s).read) (al : Peri
   refine ⟨fun w => if h : SepP X.d (tests (L w)) then (cv.words _ h).choose else 0, fun l hl => ?_⟩
   change IterLim _ ((fun w => if h : SepP X.d (tests (L w)) then (cv.words _ h).choose else 0) (rd s l))
   have h : SepP X.d (tests (L (rd s l))) := by rwa [← tests_rd (s := s), hL, tests_rd]
-  have h1 := same_labels al.label z l (L (rd s l)) [] (hL _).symm (by simpa using hl)
+  have h1 := same_labels (Periodic.corr_label X) z l (L (rd s l)) [] (hL _).symm (by simpa using hl)
   have h2 := h1.add (cv.words _ h).choose_spec
   simp only [dif_pos h]
   rw [zero_add] at h2
   exact h2.congr_ev (Eventually.of_forall fun i => Eventually.of_forall fun N => by simp)
 
+/-- In the limit of P an even field exchanges with every field. -/
+theorem rules_even (onto : Surjective (P.limit s).read) (e0 : EnergyZero (P.limit s).T) (al : LatticeParity X)
+    {ν : Word (P.limit s).T.L → ℂ}
+    (h : ∀ l, SepP X.d (tests l) → IterLim (fun i N => X.corr (s.p (q i)) (s.c (e N)) l) (ν (rd s l)))
+    {w₁ w₂ : Word (P.limit s).T.L} {V W : (P.limit s).T.L} {f g : Test} (hd : SepP X.d (tests (w₁ ++ (V, f) :: (W, g) :: w₂)))
+    (hV : (P.limit s).T.par V = V) : ν (w₁ ++ (V, f) :: (W, g) :: w₂) = ν (w₁ ++ (W, g) :: (V, f) :: w₂) := by
+  obtain ⟨l₁, rfl⟩ := lift_word (s := s) onto w₁
+  obtain ⟨l₂, rfl⟩ := lift_word (s := s) onto w₂
+  obtain ⟨V, rfl⟩ := onto V
+  obtain ⟨W, rfl⟩ := onto W
+  obtain ⟨V', hr, pV⟩ := al.even s e0 V hV
+  rw [← hr] at hd ⊢
+  rw [← rd_cons, ← rd_cons, ← rd_append, tests_rd] at hd
+  have a := h _ hd
+  have b := h _ (sepP_swap hd)
+  simp only [rd_append, rd_cons] at a b
+  exact a.unique (b.congr_ev (Eventually.of_forall fun i => Eventually.of_forall fun N =>
+    (Periodic.corr_even pV _ _ l₁ l₂ W f g).symm))
+
+/-- In the limit of P two odd fields exchange with a minus sign. -/
+theorem rules_odd (onto : Surjective (P.limit s).read) (e0 : EnergyZero (P.limit s).T) (al : LatticeParity X)
+    {ν : Word (P.limit s).T.L → ℂ}
+    (h : ∀ l, SepP X.d (tests l) → IterLim (fun i N => X.corr (s.p (q i)) (s.c (e N)) l) (ν (rd s l)))
+    {w₁ w₂ : Word (P.limit s).T.L} {V W : (P.limit s).T.L} {f g : Test} (hd : SepP X.d (tests (w₁ ++ (V, f) :: (W, g) :: w₂)))
+    (hV : (P.limit s).T.par V = -V) (hW : (P.limit s).T.par W = -W) :
+    ν (w₁ ++ (V, f) :: (W, g) :: w₂) = -ν (w₁ ++ (W, g) :: (V, f) :: w₂) := by
+  obtain ⟨l₁, rfl⟩ := lift_word (s := s) onto w₁
+  obtain ⟨l₂, rfl⟩ := lift_word (s := s) onto w₂
+  obtain ⟨V, rfl⟩ := onto V
+  obtain ⟨W, rfl⟩ := onto W
+  obtain ⟨V', hr, pV⟩ := al.odd s e0 V hV
+  obtain ⟨W', hr', pW⟩ := al.odd s e0 W hW
+  rw [← hr, ← hr'] at hd ⊢
+  rw [← rd_cons, ← rd_cons, ← rd_append, tests_rd] at hd
+  have a := h _ hd
+  have b := (h _ (sepP_swap hd)).mul_left (-1)
+  simp only [rd_append, rd_cons] at a b
+  rw [neg_one_mul] at b
+  exact a.unique (b.congr_ev (Eventually.of_forall fun i => Eventually.of_forall fun N => by
+    rw [neg_one_mul]; exact (Periodic.corr_odd pV pW _ _ l₁ l₂ f g).symm))
+
 theorem rulesP {E : Euclid P} (B : Built s.S (E.G s) (E.o s) (P.limit s)) (e0 : EnergyZero (P.limit s).T) (hq : StrictMono q)
-    (he : StrictMono e) (pair : TwistedPair X) (al : PeriodicAlgebra X E) (bd : PeriodicBound X) (lo : PeriodicLocal X E)
+    (he : StrictMono e) (pair : TwistedPair X) (al : LatticeParity X) (bd : PeriodicBound X) (lo : PeriodicLocal X E)
     (cv : Converges X s q e) {ν : Word (P.limit s).T.L → ℂ} (h : IsLimitP X s q e ν) :
     Rules (P.limit s).T (SepP X.d) ν ∧ Periodic (P.limit s).T X.d ν := by
   have h' : ∀ l, SepP X.d (tests l) → IterLim (fun i N => X.corr (s.p (q i)) (s.c (e N)) l) (ν (rd s l)) := h
@@ -454,7 +496,7 @@ theorem rulesP {E : Euclid P} (B : Built s.S (E.G s) (E.o s) (P.limit s)) (e0 : 
     have a := h' (l₁ ++ (c • V + W, f) :: l₂) (sepP_shrink subset_rfl hd)
     have b := h' (l₁ ++ (W, f) :: l₂) (sepP_shrink subset_rfl hd)
     exact a.unique ((((h' _ hd).mul_left c).add b).congr_ev
-      (Eventually.of_forall fun i => Eventually.of_forall fun N => (al.label _ _ l₁ l₂ V W c f).symm))
+      (Eventually.of_forall fun i => Eventually.of_forall fun N => (Periodic.corr_label X _ _ l₁ l₂ V W c f).symm))
   · intro w₁ w₂ V c f g hf hg
     obtain ⟨l₁, rfl⟩ := lw w₁
     obtain ⟨l₂, rfl⟩ := lw w₂
@@ -462,28 +504,9 @@ theorem rulesP {E : Euclid P} (B : Built s.S (E.G s) (E.o s) (P.limit s)) (e0 : 
     rw [← rd_cons, ← rd_cons, ← rd_cons, ← rd_append, ← rd_append, ← rd_append]
     rw [← rd_cons, ← rd_append, tests_rd] at hf hg
     exact (h' _ (sepP_comb hf hg)).unique ((((h' _ hf).mul_left c).add (h' _ hg)).congr_ev
-      (Eventually.of_forall fun i => Eventually.of_forall fun N => (al.test _ _ l₁ l₂ V c f g).symm))
-  · intro w₁ w₂ V W f g hd hV
-    obtain ⟨l₁, rfl⟩ := lw w₁
-    obtain ⟨l₂, rfl⟩ := lw w₂
-    obtain ⟨V, rfl, pV⟩ := lift_even B V hV
-    obtain ⟨W, rfl⟩ := B.onto W
-    rw [← rd_cons, ← rd_cons, ← rd_cons, ← rd_cons, ← rd_append, ← rd_append]
-    rw [← rd_cons, ← rd_cons, ← rd_append, tests_rd] at hd
-    exact (h' _ hd).unique ((h' _ (sepP_swap hd)).congr_ev
-      (Eventually.of_forall fun i => Eventually.of_forall fun N => (al.even s _ _ l₁ l₂ V W f g pV).symm))
-  · intro w₁ w₂ V W f g hd hV hW
-    obtain ⟨l₁, rfl⟩ := lw w₁
-    obtain ⟨l₂, rfl⟩ := lw w₂
-    obtain ⟨V, rfl, pV⟩ := lift_odd B V hV
-    obtain ⟨W, rfl, pW⟩ := lift_odd B W hW
-    rw [← rd_cons, ← rd_cons, ← rd_cons, ← rd_cons, ← rd_append, ← rd_append]
-    rw [← rd_cons, ← rd_cons, ← rd_append, tests_rd] at hd
-    refine (h' _ hd).unique ?_
-    have := (h' _ (sepP_swap hd)).mul_left (-1)
-    rw [neg_one_mul] at this
-    exact this.congr_ev (Eventually.of_forall fun i => Eventually.of_forall fun N => by
-      rw [neg_one_mul]; exact (al.odd s _ _ l₁ l₂ V W f g pV pW).symm)
+      (Eventually.of_forall fun i => Eventually.of_forall fun N => (Periodic.corr_test X _ _ l₁ l₂ V c f g).symm))
+  · exact fun _ _ _ _ _ _ hd hV => rules_even B.onto e0 al h' hd hV
+  · exact fun _ _ _ _ _ _ hd hV hW => rules_odd B.onto e0 al h' hd hV hW
   · intro w₁ w₂ V μ f hd
     obtain ⟨l₁, rfl⟩ := lw w₁
     obtain ⟨l₂, rfl⟩ := lw w₂
@@ -520,20 +543,20 @@ end P
 
 /-- `PeriodicFunctional` from its leaves. -/
 theorem periodicFunctional_of_leaves {X : Auxiliary P} {E : Euclid P} (l : LatticeLeaves P E) (c : ClosedLeaves) (chosen : Chosen P E)
-    (words : SeparatedWords P E) (pair : TwistedPair X) (mass : MassZero X) (algebra : PeriodicAlgebra X E) (bound : PeriodicBound X)
+    (words : SeparatedWords P E) (pair : TwistedPair X) (mass : MassZero X) (parity : LatticeParity X) (bound : PeriodicBound X)
     (limits : PeriodicLimits X) (loc : PeriodicLocal X E) (null : NullInP X) (same : SameExpansion X) (plus : PlusCarried X) :
     PeriodicFunctional X := by
   intro s e0
   have B := built l c chosen s
   obtain ⟨q, e, hq, he, cv⟩ := limits s e0
-  obtain ⟨ν, hν⟩ := exists_nu B.onto algebra cv fun l₁ l₂ V f hV hd =>
+  obtain ⟨ν, hν⟩ := exists_nu B.onto cv fun l₁ l₂ V f hV hd =>
     iterLim_of_tiny (null s q e e0 hq he cv l₁ l₂ V f hV hd) (cv.words _ hd).choose_spec
   have hω := limitA words s B hq he cv.wordsA
   have h0 : IsLimit0 X s q e (omegaOf (kernelOf (E.G s) (P.limit s) B.onto)) := fun l hl => by
     have := ((mass.words s l hl).sub hq he).add (tiny_of_iterLim (hω l hl))
     simpa only [sub_add_sub_cancel] using this
   obtain ⟨r, r0, r1, r2⟩ := same s q e _ ν e0 B.onto hq he h0 hν
-  obtain ⟨h1, h2⟩ := rulesP B e0 hq he pair algebra bound loc cv hν
+  obtain ⟨h1, h2⟩ := rulesP B e0 hq he pair parity bound loc cv hν
   refine ⟨q, e, _, ν, r, hq, he, hω, hν, h1, h2, r0, r1, r2, fun V hV f g hd => ?_⟩
   have hl : SepP X.d (tests [(V, f), (V, g)]) := hd
   obtain ⟨p, hp⟩ := cv.pair f g hd

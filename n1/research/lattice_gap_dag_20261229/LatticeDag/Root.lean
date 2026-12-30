@@ -4,6 +4,7 @@ import LatticeGap.Xi.Root
 import Map.VacuumNonzero
 import LatticeDag.Bounds
 import LatticeDag.Charges
+import LatticeDag.Energy
 import LatticeDag.FieldNodes
 import LatticeDag.Ring
 import LatticeDag.SectorNodes
@@ -21,8 +22,13 @@ import LatticeDag.XiTransfer
 `P.limit` is one fixed choice of the limit theories, and all leaves are about this choice. `FieldNodes.Chosen` says that it is a
 reconstructed theory whenever there is one. The reconstruction determines the Hilbert space, the fields, the rotations and the
 derivatives. It does not determine the charges, the currents and the constants of `GoT.Theory`. So the leaves about charges
-must not be asked of every choice: a choice with the charge zero would refute them. Whoever proves them also has to
-say which charges `P.limit` has.
+must not be asked of every choice: a choice with the charge zero would refute them. `Names` is the list of lattice fields that become
+the currents and the variations, and `Named` says that `P.limit` has these names. `exists_named` gives such a `P.limit`; `exists_chosen` does not.
+
+The same holds for the other two parts of `P`. There is one renormalization `P.R`, and `Names.lean` lists what it has to satisfy: `Derivatives`, `FreeLimit`, `FieldEquations`,
+`Conventions`, `MassComparison` and the leaves about charges all speak of it. No note writes
+this `P.R`. And there is one trajectory `P.tr`:
+its couplings and periods must serve `Grid`, the zero vacuum energy and the leaves about `ξ` together.
 -/
 
 open LatticeGap
@@ -62,7 +68,7 @@ structure XiLeaves (P : Programme) (E : FieldNodes.Euclid P) (X : Xi.Auxiliary P
   renormalized : Xi.PlusRenormalized X
   phi : Xi.PhiIsPlus P
   mass : Xi.MassZero X
-  algebra : Xi.PeriodicAlgebra X E
+  algebra : Xi.LatticeParity X
   bound : Xi.PeriodicBound X
   limits : Xi.PeriodicLimits X
   loc : Xi.PeriodicLocal X E
@@ -93,8 +99,10 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
     (free : FieldNodes.FreeLimit P E) (equations : FieldNodes.FieldEquations P E)
     (v : VacuaLeaves)
     (constant : Xi.ConstantPair) (ward : Xi.LocalWard) (torus : Xi.TorusSum) (shell : Xi.ShellLimit)
-    (chosen : FieldNodes.Chosen P E) (sectors : FieldNodes.SectorFreeLimit P) (energy : P.VacuumEnergyZero)
+    (chosen : FieldNodes.Chosen P E) (sectors : FieldNodes.SectorFreeLimit P)
+    (choice : Energy.Choice P.tr) (n : FieldNodes.Names) (named : FieldNodes.Named P n) (box : Energy.BoxFlux P n) (odd : Energy.OddCurrents P) (real : Energy.FluxAtRealTime)
     (c : ChargeLeaves P) (r : RingLeaves P) (X : Xi.Auxiliary P) (x : XiLeaves P E X) : Final := by
+  have energy := Energy.vacuumEnergyZero_of_leaves choice named box odd real x.words fields closed chosen
   have tie := FieldNodes.tie_of_leaves fields closed chosen
   have fo := FieldNodes.fieldOperators_of_leaves fields closed chosen
   have lo := FieldNodes.gradedLocality_of_leaves fields closed chosen
@@ -112,7 +120,7 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
   have cu := Ring.curl_of_leaves _ fo lr su mu an la r.spins r.square
   have ro := Ring.rotations_of_leaves _ lr cu la r.infinitesimal
   have sy := Xi.euclideanSymmetry_of_leaves fields closed chosen x.words x.ward
-    (Charges.conserved_of_leaves fo lo lr su inj c.chiral c.variations) su inj mu cu r.exact
+    (Charges.conserved_of_leaves fo lo lr su inj c.chiral c.variations) su inj mu cu r.exact c.spin c.action
   have xi := Xi.xi_of_nodes X tie (Xi.clauses_of_nodes fo lo lr su mu an st cu ro) (Xi.pairSaturation_of_leaves x.pair x.real)
     (Xi.periodicFunctional_of_leaves fields closed chosen x.words x.pair x.mass x.algebra x.bound x.limits x.loc x.null x.same x.carried)
     (Xi.auxiliaryTransfer_of_leaves constant ward torus shell) (Xi.plusField_of_leaves x.renormalized x.phi) sy Xi.Pair.twoPointIsXi
@@ -128,6 +136,46 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
     (FieldNodes.fieldsInSectors_of_leaves fields closed chosen equations sectors)
     fun _ _ _ _ => Filter.Eventually.of_forall fun _ => trivial
   exact final_of_existence ⟨tr, R, w, hw, h.mono fun _ h => h.1⟩
+
+/-- The leaves that do not mention the lattice. -/
+structure ClosedPart : Prop where
+  closed : FieldNodes.ClosedLeaves
+  vacua : VacuaLeaves
+  constant : Xi.ConstantPair
+  ward : Xi.LocalWard
+  torus : Xi.TorusSum
+  shell : Xi.ShellLimit
+  real : Energy.FluxAtRealTime
+
+/-- The leaves about one programme, all for the same `P.tr`, `P.R` and `P.limit`. -/
+structure ProgrammePart (P : Programme) (E : FieldNodes.Euclid P) (z : ℕ → ℕ → Label → GoT.Test → ℂ) (D : BoundsSplit.Notes P.tr)
+    (X : Xi.Auxiliary P) (n : FieldNodes.Names) : Prop where
+  bounds : BoundsSplit.Leaves P.R z D
+  fields : FieldNodes.LatticeLeaves P E
+  free : FieldNodes.FreeLimit P E
+  equations : FieldNodes.FieldEquations P E
+  chosen : FieldNodes.Chosen P E
+  sectors : FieldNodes.SectorFreeLimit P
+  named : FieldNodes.Named P n
+  box : Energy.BoxFlux P n
+  odd : Energy.OddCurrents P
+  charges : ChargeLeaves P
+  ring : RingLeaves P
+  xi : XiLeaves P E X
+
+/-- **`Final` from a family of couplings.** `Energy.choice_of_leaves` fixes one coupling `δ` and the periods `p`. Every programme on this
+trajectory, or on a thinner one, has `Energy.Choice`. So the leaves about the family replace the hypothesis `choice`. `S n` are further
+conditions that hold for almost every coupling; the leaves about the programme may use them, `Choice` and the bound of the vacuum. -/
+theorem final_of_family {fam : CouplingFamily} {B : Energy.Boxes fam} (h : Energy.FamilyLeaves B) (cl : ClosedPart) {S : ℕ → ℝ → Prop}
+    (cond : ∀ n, ∀ᵐ δ ∂MeasureTheory.volume.restrict fam.I, S n δ)
+    (rest : ∀ δ ∈ fam.I, (∀ n, S n δ) → ∀ (p : ℕ → ℕ) (hp : StrictMono p), Energy.Choice ((fam.tr δ).sub p B.c hp B.mono) →
+      BoundsSplit.VacuumLower (tr := (fam.tr δ).sub p B.c hp B.mono) (fun i N => B.w δ (p i) (B.c N)) →
+      ∃ (P : Programme) (p' c' : ℕ → ℕ) (hp' : StrictMono p') (hc' : StrictMono c'),
+        P.tr = ((fam.tr δ).sub p B.c hp B.mono).sub p' c' hp' hc' ∧ ∃ E z D X n, ProgrammePart P E z D X n) : Final := by
+  obtain ⟨δ, hδ, hS, p, hp, ch, lower⟩ := Energy.choice_of_leaves h cond
+  obtain ⟨P, p', c', hp', hc', e, E, z, D, X, n, l⟩ := rest δ hδ hS p hp ch lower
+  exact final_of_leaves P E z D l.bounds l.fields cl.closed l.free l.equations cl.vacua cl.constant cl.ward cl.torus cl.shell l.chosen
+    l.sectors (e ▸ ch.sub hp' hc') n l.named l.box l.odd cl.real l.charges l.ring X l.xi
 
 end LatticeDag
 

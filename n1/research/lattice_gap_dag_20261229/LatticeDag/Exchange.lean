@@ -1,4 +1,4 @@
-import LatticeGap.Root
+import LatticeGap.Xi.Ensemble
 
 /-!
 # The order of the fields under the Berezin integral
@@ -6,6 +6,9 @@ import LatticeGap.Root
 In `Obs` the gluino slots are free symbols: two different ones neither commute nor anticommute there. Signs appear
 only under `berezin`. Here: the integral of U01 changes sign when two neighbouring slots of a word are exchanged,
 so fields of definite parity may be exchanged inside a word up to a sign. No equation is claimed in `Obs`.
+
+Nothing here depends on the matrix in the Gaussian weight. So the proofs are for any matrix `M` (`berezinOf M`). The integrals of the
+lattices A and P are two cases (`berezin_eq`, `magnetic_eq`).
 -/
 
 open XuGap.ActualFiniteSU2OverlapU01 LatticeGap GoT Equiv
@@ -70,8 +73,20 @@ theorem mon_append (l l' : List (Slot n)) : mon (l ++ l') = mon l * mon l' := by
 theorem mon_cons (i : Slot n) (l : List (Slot n)) : mon (i :: l) = FreeAlgebra.ι ℂ i * mon l := by simp [mon]
 theorem mon_nil : mon ([] : List (Slot n)) = 1 := rfl
 
-theorem berezin_mon (U : Config n) (m : ℝ) (l : List (Slot n)) :
-    berezin U m (mon l) = fieldWord U m l.length fun j i => if i = l.get j then 1 else 0 := by
+/-- The Berezin integral of words with the matrix `M` in the weight. -/
+def berezinOf (M : Op n) : Obs n →ₗ[ℂ] ℂ :=
+  Finsupp.linearCombination ℂ (fun l : FreeMonoid (Slot n) => orderedWord (slotCount n) l.toList.length (orderedMatrix M)
+      fun j i => if (slotOrder n).symm i = l.toList.get j then 1 else 0) ∘ₗ
+    (FreeAlgebra.equivMonoidAlgebraFreeMonoid (R := ℂ) (X := Slot n)).toLinearMap
+
+/-- The integral of A. -/
+theorem berezin_eq (U : Config n) (m : ℝ) : berezin U m = berezinOf (majoranaMatrix U m) := rfl
+
+/-- The integral of P. -/
+theorem magnetic_eq (U : Config n) (m : ℝ) : Magnetic.berezin U m = berezinOf (Magnetic.majorana U m) := rfl
+
+theorem berezinOf_mon (M : Op n) (l : List (Slot n)) : berezinOf M (mon l) =
+    orderedWord (slotCount n) l.length (orderedMatrix M) fun j i => if (slotOrder n).symm i = l.get j then 1 else 0 := by
   have h : (FreeAlgebra.equivMonoidAlgebraFreeMonoid (R := ℂ) (X := Slot n)) (mon l) =
       Finsupp.single (FreeMonoid.ofList l) (1 : ℂ) := by
     induction l with
@@ -84,19 +99,21 @@ theorem berezin_mon (U : Config n) (m : ℝ) (l : List (Slot n)) :
       rw [this]
       erw [MonoidAlgebra.single_mul_single]
       rw [one_mul]; rfl
-  rw [berezin, LinearMap.comp_apply]
+  rw [berezinOf, LinearMap.comp_apply]
   erw [h, Finsupp.linearCombination_single]
   rw [one_smul]; rfl
 
+theorem berezin_mon (U : Config n) (m : ℝ) (l : List (Slot n)) :
+    berezin U m (mon l) = fieldWord U m l.length fun j i => if i = l.get j then 1 else 0 := berezinOf_mon _ l
+
 /-- Two neighbours. -/
-theorem berezin_swap (U : Config n) (m : ℝ) (l l' : List (Slot n)) (i j : Slot n) :
-    berezin U m (mon (l ++ i :: j :: l')) = -berezin U m (mon (l ++ j :: i :: l')) := by
+theorem berezinOf_swap (M : Op n) (l l' : List (Slot n)) (i j : Slot n) :
+    berezinOf M (mon (l ++ i :: j :: l')) = -berezinOf M (mon (l ++ j :: i :: l')) := by
   let ind : Slot n → Fin (slotCount n) → ℂ := fun s x => if (slotOrder n).symm x = s then 1 else 0
-  have key : ∀ v : List (Slot n), berezin U m (mon v) =
-      orderedWord (slotCount n) v.length (orderedMatrix (majoranaMatrix U m)) fun x => ind (v.getD x.val i) := by
+  have key : ∀ v : List (Slot n), berezinOf M (mon v) =
+      orderedWord (slotCount n) v.length (orderedMatrix M) fun x => ind (v.getD x.val i) := by
     intro v
-    rw [berezin_mon]
-    unfold fieldWord
+    rw [berezinOf_mon]
     congr 1
     funext x y
     simp only [ind, List.get_eq_getElem, List.getD_eq_getElem _ _ x.2]
@@ -108,13 +125,12 @@ theorem berezin_swap (U : Config n) (m : ℝ) (l l' : List (Slot n)) (i j : Slot
   have hb : l.length + 1 < k := by simp [hk]
   let σ : Perm (Fin k) := Equiv.swap ⟨l.length, ha⟩ ⟨l.length + 1, hb⟩
   have hσ : Perm.sign σ = -1 := Perm.sign_swap (by simp [Fin.ext_iff])
-  have h := orderedWord_perm (orderedMatrix (majoranaMatrix U m))
+  have h := orderedWord_perm (orderedMatrix M)
     (fun x : Fin k => ind ((l ++ j :: i :: l').getD x.val i)) σ
   rw [hσ] at h
   have e : (fun x : Fin k => ind ((l ++ i :: j :: l').getD x.val i)) =
       fun x : Fin k => ind ((l ++ j :: i :: l').getD (σ x).val i) := by
     funext x
-    congr 1
     by_cases h1 : x = ⟨l.length, ha⟩
     · subst h1; simp [σ, List.getD_append_right]
     by_cases h2 : x = ⟨l.length + 1, hb⟩
@@ -144,21 +160,24 @@ theorem mem_mon (x : Obs n) : x ∈ Submodule.span ℂ (Set.range (mon (n := n))
     exact ⟨u ++ v, mon_append u v⟩
   | add a b ha hb => exact add_mem ha hb
 
-/-- The elements whose integral vanishes inside every word. -/
+theorem berezin_swap (U : Config n) (m : ℝ) (l l' : List (Slot n)) (i j : Slot n) :
+    berezin U m (mon (l ++ i :: j :: l')) = -berezin U m (mon (l ++ j :: i :: l')) := berezinOf_swap _ l l' i j
+
+/-- The elements whose integral vanishes inside every word, for each matrix in the weight. -/
 def null (n : ℕ) [NeZero n] : Submodule ℂ (Obs n) where
-  carrier := {x | ∀ U m A B, berezin U m (A * x * B) = 0}
-  zero_mem' U m A B := by simp
-  add_mem' h h' U m A B := by rw [mul_add, add_mul, map_add, h, h', add_zero]
-  smul_mem' c x h U m A B := by rw [mul_smul_comm, smul_mul_assoc, map_smul, h, smul_zero]
+  carrier := {x | ∀ M A B, berezinOf M (A * x * B) = 0}
+  zero_mem' M A B := by simp
+  add_mem' h h' M A B := by rw [mul_add, add_mul, map_add, h, h', add_zero]
+  smul_mem' c x h M A B := by rw [mul_smul_comm, smul_mul_assoc, map_smul, h, smul_zero]
 
-theorem null_mul_left {x : Obs n} (h : x ∈ null n) (y : Obs n) : y * x ∈ null n := fun U m A B => by
-  rw [← mul_assoc]; exact h U m (A * y) B
+theorem null_mul_left {x : Obs n} (h : x ∈ null n) (y : Obs n) : y * x ∈ null n := fun M A B => by
+  rw [← mul_assoc]; exact h M (A * y) B
 
-theorem null_mul_right {x : Obs n} (h : x ∈ null n) (y : Obs n) : x * y ∈ null n := fun U m A B => by
-  rw [← mul_assoc, mul_assoc _ y B]; exact h U m A (y * B)
+theorem null_mul_right {x : Obs n} (h : x ∈ null n) (y : Obs n) : x * y ∈ null n := fun M A B => by
+  rw [← mul_assoc, mul_assoc _ y B]; exact h M A (y * B)
 
 theorem anti (i j : Slot n) : (FreeAlgebra.ι ℂ i * FreeAlgebra.ι ℂ j + FreeAlgebra.ι ℂ j * FreeAlgebra.ι ℂ i : Obs n) ∈ null n := by
-  intro U m A B
+  intro M A B
   induction mem_mon A using Submodule.span_induction with
   | zero => simp
   | add x y _ _ h h' => rw [add_mul, add_mul, map_add, h, h', add_zero]
@@ -174,7 +193,7 @@ theorem anti (i j : Slot n) : (FreeAlgebra.ι ℂ i * FreeAlgebra.ι ℂ j + Fre
       have : mon u * (FreeAlgebra.ι ℂ i * FreeAlgebra.ι ℂ j + FreeAlgebra.ι ℂ j * FreeAlgebra.ι ℂ i) * mon v =
           mon (u ++ i :: j :: v) + mon (u ++ j :: i :: v) := by
         simp only [mon_append, mon_cons]; noncomm_ring
-      rw [this, map_add, berezin_swap, neg_add_cancel]
+      rw [this, map_add, berezinOf_swap, neg_add_cancel]
 
 theorem one_word (i : Slot n) (v : List (Slot n)) :
     FreeAlgebra.ι ℂ i * mon v - (-1 : ℂ) ^ v.length • (mon v * FreeAlgebra.ι ℂ i) ∈ null n := by
@@ -215,12 +234,14 @@ theorem Par.scalar (c : ℂ) : algebraMap ℂ (Obs n) c ∈ Par n 0 := by
   rw [Algebra.algebraMap_eq_smul_one]
   exact Submodule.smul_mem _ _ (Submodule.subset_span ⟨[], by simp, mon_nil.symm⟩)
 
-theorem Par.row (f : Slot n → ℂ) : LatticeGap.row f ∈ Par n 1 :=
-  Submodule.sum_mem _ fun i _ => Submodule.smul_mem _ _ (Submodule.subset_span ⟨[i], by simp, by simp [mon]⟩)
+theorem Par.slot (i : Slot n) : FreeAlgebra.ι ℂ i ∈ Par n 1 := Submodule.subset_span ⟨[i], by simp, by simp [mon]⟩
 
-/-- **The exchange rule.** Two observables of definite parity exchange up to a sign, inside every integral. -/
-theorem exchange (p q : ZMod 2) : ∃ s : ℂ, ‖s‖ = 1 ∧ ∀ x ∈ Par n p, ∀ y ∈ Par n q, x * y - s • (y * x) ∈ null n := by
-  refine ⟨(-1) ^ (p.val * q.val), by simp, fun x hx y hy => ?_⟩
+theorem Par.row (f : Slot n → ℂ) : LatticeGap.row f ∈ Par n 1 :=
+  Submodule.sum_mem _ fun i _ => Submodule.smul_mem _ _ (Par.slot i)
+
+/-- **The exchange rule** with its sign, inside every integral. -/
+theorem exchange_sign {p q : ZMod 2} {x y : Obs n} (hx : x ∈ Par n p) (hy : y ∈ Par n q) :
+    x * y - (-1 : ℂ) ^ (p.val * q.val) • (y * x) ∈ null n := by
   induction hx using Submodule.span_induction with
   | zero => simp
   | add a b _ _ h h' =>
@@ -246,6 +267,47 @@ theorem exchange (p q : ZMod 2) : ∃ s : ℂ, ‖s‖ = 1 ∧ ∀ x ∈ Par n p
           neg_one_pow_eq_pow_mod_two (n := u.length * v.length), ← Nat.mul_mod]
       rw [e]
       exact word_word u v
+
+/-- **The exchange rule.** Two observables of definite parity exchange up to a sign, inside every integral. -/
+theorem exchange (p q : ZMod 2) : ∃ s : ℂ, ‖s‖ = 1 ∧ ∀ x ∈ Par n p, ∀ y ∈ Par n q, x * y - s • (y * x) ∈ null n :=
+  ⟨(-1) ^ (p.val * q.val), by simp, fun _ hx _ hy => exchange_sign hx hy⟩
+
+/-- An even observable exchanges with every observable. -/
+theorem even_comm {x : Obs n} (hx : x ∈ Par n 0) (y : Obs n) : x * y - y * x ∈ null n := by
+  induction mem_mon y using Submodule.span_induction with
+  | zero => simp
+  | add a b _ _ h h' =>
+    convert (null n).add_mem h h' using 1
+    simp only [add_mul, mul_add]; abel
+  | smul c a _ h =>
+    convert (null n).smul_mem c h using 1
+    rw [smul_mul_assoc, mul_smul_comm, smul_sub]
+  | mem y hy =>
+    obtain ⟨v, rfl⟩ := hy
+    simpa using exchange_sign hx (Submodule.subset_span ⟨v, rfl, rfl⟩ : mon v ∈ Par n v.length)
+
+/-- Two odd observables exchange with a minus sign. -/
+theorem odd_comm {x y : Obs n} (hx : x ∈ Par n 1) (hy : y ∈ Par n 1) : x * y - (-1 : ℂ) • (y * x) ∈ null n := by
+  have h := exchange_sign hx hy
+  rwa [ZMod.val_one, one_mul, pow_one] at h
+
+/-- The number of slots is even, so the integral of an odd observable is zero. -/
+theorem berezinOf_odd (M : Op n) {x : Obs n} (hx : x ∈ Par n 1) : berezinOf M x = 0 := by
+  induction hx using Submodule.span_induction with
+  | zero => simp
+  | add a b _ _ h h' => rw [map_add, h, h', add_zero]
+  | smul c a _ h => rw [map_smul, h, smul_zero]
+  | mem x hx =>
+    obtain ⟨l, hl, rfl⟩ := hx
+    have o : l.length % 2 = 1 := by
+      have := congrArg ZMod.val hl
+      rwa [ZMod.val_natCast, ZMod.val_one] at this
+    have e : slotCount n % 2 = 0 := by rw [slotCount_eq]; omega
+    rw [berezinOf_mon]
+    unfold orderedWord
+    split
+    · rw [if_neg (by omega)]
+    · rw [if_neg (by omega)]
 
 /-! ## Parity of the polynomials -/
 
@@ -288,8 +350,8 @@ theorem smear_par {tr : Trajectory} (R : Renormalization tr) (i N : ℕ) {V : La
 theorem expect_of_null {β m : ℝ} {A B : Config n → Obs n} {s : ℂ} (h : ∀ U, A U - s • B U ∈ null n) :
     expect β m A = s * expect β m B := by
   have e : ∀ U, berezin U m (A U) = s * berezin U m (B U) := fun U => by
-    have := h U U m 1 1
-    rw [one_mul, mul_one, map_sub, map_smul, sub_eq_zero] at this
+    have := h U (majoranaMatrix U m) 1 1
+    rw [← berezin_eq, one_mul, mul_one, map_sub, map_smul, sub_eq_zero] at this
     exact this
   unfold expect
   simp only [e]
@@ -297,8 +359,15 @@ theorem expect_of_null {β m : ℝ} {A B : Config n → Obs n} {s : ℂ} (h : �
   congr 2
   funext U; ring
 
+/-- The expectation of an odd observable of A is zero. -/
+theorem expect_odd (β m : ℝ) {O : Config n → Obs n} (h : ∀ U, O U ∈ Par n 1) : expect β m O = 0 := by
+  simp [expect, berezin_eq, fun U => berezinOf_odd (majoranaMatrix U m) (h U)]
+
 end LatticeDag.Exchange
 
 #print axioms LatticeDag.Exchange.exchange
 #print axioms LatticeDag.Exchange.smear_par
 #print axioms LatticeDag.Exchange.expect_of_null
+#print axioms LatticeDag.Exchange.even_comm
+#print axioms LatticeDag.Exchange.odd_comm
+#print axioms LatticeDag.Exchange.berezinOf_odd

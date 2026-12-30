@@ -781,10 +781,10 @@ def VacuumLower (u : ℕ → ℕ → ℝ) : Prop :=
 /-- **Step of leaf B6, the filled torus before the division, mass 0.** The integral of a word with at most `k` fields in each cell of the
 torus, before the division, is at most `e^u K^(number of cells)`. The same `u` as in `VacuumLower`. For the empty word
 this is the upper bound of the partition function.
-Paper: OA `overlap_schedule_limits_dec26.md` §3 (2)-(7); conditional on the November manuscript.
-Owner: U03 and U04 (#1721, #1724, #1726; #1719 is open). Closest merged theorem: the uniform bound for the
-**empty** word in #1721 `B1`. The packets prove no bound for a field in every cell; #1724
-`NP/np-twist-pr1713-conditional-UniformBounds-original-Limits-residual-bridge.md` says so. -/
+Paper: OA `overlap_schedule_limits_dec26.md` §3 (2)-(7) proves the bound for fields in every cell, already divided by the partition
+function, from the renormalization group estimates of U03 and U04. Those estimates are not proved unconditionally.
+Owner: U03 and U04 (#1721, #1724, #1726; #1719 is open). Closest merged theorem: the audit of that proof in #1757,
+`post100_actual_physical_source27_20261230/B7/U1-1686-1713-actual-filled-every-cell-undivided-source-audit-dec30.md`, on paper. No Lean. -/
 def FilledNumerator (D : Notes tr) (u : ℕ → ℕ → ℝ) : Prop :=
   ∀ (𝓥 : Finset Label) (k m : ℕ) (δ : ℝ), (∀ V ∈ 𝓥, V ∈ D.G) → 0 < m → 0 < δ → ∃ (K : ℝ) (r : ℕ),
     ∀ᶠ i in atTop, ∀ H : ℕ, tr.side i = 2 * H * (2 * m * D.a₀) → ∀ᶠ N in atTop, ∀ w : Word,
@@ -805,12 +805,15 @@ def MassComparison (R : Renormalization tr) (z : ℕ → ℕ → Label → Test 
 /-! ## Division by the vacuum -/
 
 /-- **Leaf B6, the filled torus, mass 0.** The expectation of a word with at most `k` fields in each cell of the torus is at most
-`K^(number of cells)`. `K` depends on neither the period nor the cutoff. This is the main analytic leaf. The notes prove it in two steps
-with one scalar `u`: `VacuumLower` and `FilledNumerator` give it by `filledCells`. There is such a `u` exactly when the leaf holds
+`K^(number of cells)`. `K` depends on neither the period nor the cutoff. The notes prove it, conditional on the renormalization group
+estimates of U03 and U04; those are the open part, so this is to become an inner node. It also follows in two steps with one scalar `u`: `VacuumLower` and `FilledNumerator` give it by `filledCells`. There is such a `u` exactly when the leaf holds
 (`Model.filled_iff`), so the two steps are not two leaves.
-Paper: OA `overlap_schedule_operators_dec26.md` Proposition 1 (11), or OA `overlap_schedule_limits_dec26.md` §3 (2)-(7) with OA
-`overlap_schedule_common_dec26.md` §1 (3); conditional on the November manuscript.
-Owner: U03 and U04 (#1721, #1724, #1726; #1719 is open). Closest merged theorem: the bound for the **empty** word in #1721, on paper. -/
+Paper: OA `overlap_schedule_limits_dec26.md` §3 (2)-(7) with OA `overlap_schedule_common_dec26.md` §1 (3), at a finite cutoff as here; or OA
+`overlap_schedule_operators_dec26.md` Proposition 1 (11), after the cutoff limit; conditional on the November manuscript.
+Owner: upstream; Dot claimed it on #1686 on 2026-12-29, so change neither this statement nor what it is made of without a note there.
+Closest merged theorem: the audit of §3 (2)-(7) in #1757, on paper,
+`post100_actual_physical_source27_20261230/B7/U1-1686-1713-actual-filled-every-cell-undivided-source-audit-dec30.md`.
+Its cell walls are at `(n + 1/2) a₀`, ours at multiples of the cell side; whether that shift matters is asked on #1686. -/
 def FilledCells (D : Notes tr) : Prop :=
   ∀ (𝓥 : Finset Label) (k m : ℕ) (δ : ℝ), (∀ V ∈ 𝓥, V ∈ D.G) → 0 < m → 0 < δ → ∃ (K : ℝ) (r : ℕ), 1 ≤ K ∧
     ∀ᶠ i in atTop, ∀ H : ℕ, tr.side i = 2 * H * (2 * m * D.a₀) → ∀ᶠ N in atTop, ∀ w : Word,
