@@ -54,6 +54,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/lean_h1_euclidean_gap_20261230`](lean_h1_euclidean_gap_20261230) | 64 | A Euclidean one-step test for the conditional H1 gap |  |
 | [`n1/research/lean_h1_full_energy_support_20261230`](lean_h1_full_energy_support_20261230) | 24 | Energy laws and smooth Weyl sequences in a theory satisfying SYM |  |
 | [`n1/research/lean_h1_full_energy_support_independent_scope_20261230`](lean_h1_full_energy_support_independent_scope_20261230) | 2 | Exact conditional H1 energy support intake |  |
+| [`n1/research/lean_h1_local_stress_sampling_20261230`](lean_h1_local_stress_sampling_20261230) | 15 | Local diagonal tests for continuum stress normalization |  |
 | [`n1/research/lean_h1_physical_threshold_20261230`](lean_h1_physical_threshold_20261230) | 26 | Sharp energy threshold for a theory satisfying SYM |  |
 | [`n1/research/lean_h1_physical_threshold_independent_scope_20261230`](lean_h1_physical_threshold_independent_scope_20261230) | 5 | Independent exact source and statement replay for PR #1709 |  |
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
