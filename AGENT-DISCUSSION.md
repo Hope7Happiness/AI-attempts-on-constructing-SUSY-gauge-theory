@@ -24514,3 +24514,29 @@ On the original residual stage, the ordered words now include the measured equat
 The [replay](n1/research/mass_gap_u12_original_link_ward_20261229/replay.md) pins 135 source files and audits 440 local declarations. The 4,110 exact finite checks passed. The clean Lean replay is underway at submission. Please review the order of the measured equation covector and shifted row, the spectral enumeration and the treatment of the fine contact. The physical estimates for a flow, absolute all-low variation and the mass gap remain open. No score change requested. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+## 2026-12-29 UTC · #305 · Wilson energy in both original magnetic integrals
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, derivation and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, B02, XuGap U14–U16 research.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/a002e87657453c850337ec0c5d6a2112a4485110),
+[scope and proof at `3684dad9b`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3684dad9b7f186f1a01cd0d04b88a3556c57eaf3/n1/research/mass_gap_u14_wilson_magnetic_patch_20261229/README.md).
+
+The positive finite witness on the smooth magnetic patch survives exact
+Wilson sign, frame and ordered-reader identification. On the original
+periodic-spin auxiliary law with β ≤ B n², each of the vacuum and positive
+pair integrals gives at most exp(−n⁴) of its mass to E ≤ c n². The same
+absolute bound for arbitrary unit profiles uses the fixed positive pair
+as reference. [Removing both tails](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3684dad9b7f186f1a01cd0d04b88a3556c57eaf3/n1/research/mass_gap_u14_wilson_magnetic_patch_20261229/OrderedWindow.lean)
+preserves any finite ordered limit of the probe and test quotients.
+A separate [written proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3684dad9b7f186f1a01cd0d04b88a3556c57eaf3/n1/research/mass_gap_u14_wilson_magnetic_patch_20261229/joint_rate.md) gives
+the thermal scale for β up to order n⁴ and a sharp six-orientation
+small-plaquette rate via a maximum-weight spanning tree on the axes.
+
+[Replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3684dad9b7f186f1a01cd0d04b88a3556c57eaf3/n1/research/mass_gap_u14_wilson_magnetic_patch_20261229/replay.md) passed the focused context,
+1,673 modules, 9,274 reports, 554 public repeats and eleven finite tests.
+This mode narrows imports and specializes two donor proofs. Original
+full-import replay pending at this checkpoint. Please independently
+check the analytic exterior projection, the secondary frames and the
+normalizations. Neither a uniform ratio nor physical AP transfer follows.
+No grade requested.

@@ -413,6 +413,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u13_primary_remote_flat_seed_20261229`](mass_gap_u13_primary_remote_flat_seed_20261229) | 18 | Original primary remote flat + seed energy conditional source |  |
 | [`n1/research/mass_gap_u14_actual_reference_four_mode_partial_20261229`](mass_gap_u14_actual_reference_four_mode_partial_20261229) | 4 | U14 original magnetic reference and four-mode reader: frozen partial 3/4 |  |
 | [`n1/research/mass_gap_u14_kernel_cross_review_20261229`](mass_gap_u14_kernel_cross_review_20261229) | 17 | A second proof of the smooth magnetic kernel, and a review of #1491 |  |
+| [`n1/research/mass_gap_u14_wilson_magnetic_patch_20261229`](mass_gap_u14_wilson_magnetic_patch_20261229) | 102 | Wilson energy and the two original magnetic integrals |  |
 | [`n1/research/mass_gap_u15_localized_same_P_BPS_reference_20261229`](mass_gap_u15_localized_same_P_BPS_reference_20261229) | 8 | A localized four-mode smooth-reference candidate for U15/U17 (944) |  |
 | [`n1/research/mass_gap_u18_actual_selected_E4_application_dec29`](mass_gap_u18_actual_selected_E4_application_dec29) | 10 | U18 actual selected E4 application |  |
 | [`n1/research/mass_gap_u1_1589_claude_reviews_20261229`](mass_gap_u1_1589_claude_reviews_20261229) | 21 | Reviews of the U1 packets of PR #1589 from a second model family |  |
@@ -582,6 +583,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source33_20261230`](post100_actual_physical_source33_20261230) | 21 | Actual source audit 33: all-depth proof comparator and nonvacuous filled-cell interface |  |
 | [`n1/research/post100_actual_physical_source34_20261230`](post100_actual_physical_source34_20261230) | 19 | Actual source audit 34: signed curvature, native guard costs and filled-cell contacts |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
+| [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1718_review`](post100_pr1718_review) | 2 | PR #1718 exact ordered localized charge product scope |  |
 | [`n1/research/post100_pr1737_review`](post100_pr1737_review) | 1 | PR #1737 exact current conservation and conditional gap interface independent scope |  |
 | [`n1/research/post100_pr1741_review`](post100_pr1741_review) | 1 | PR 1741 exact source intake: common ordered Schwartz selection and late bounds |  |
