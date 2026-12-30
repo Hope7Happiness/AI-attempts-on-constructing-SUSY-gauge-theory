@@ -79,7 +79,7 @@
    "title": "Native soft-mass matching, signed Wilson sources and reproduction of the October Yang–Mills construction",
    "updatedAt": "2026-12-01T18:35:47Z",
    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/53",
-   "head": "e9984fcc8b27b7dfea86cd5339d404b086dec89d",
+   "head": "5884e998493c44981587568f31c21cfe000da252",
    "disposition": "closed",
    "reason": "Wilson gluino route; 1325 run files"
   },
@@ -1023,7 +1023,7 @@
    "title": "Use the November OpenAI constructions for 4d N=1 SYM existence",
    "updatedAt": "2026-12-12T01:59:49Z",
    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/268",
-   "head": "e56e38c916aeaeaafe4c5a12d9502c0f080b33e2",
+   "head": "257969de6f6c691dbe721b14bd6e66e50d3bd2d5",
    "disposition": "closed",
    "reason": "3819 copied run files of a reproduction"
   },
@@ -2238,9 +2238,9 @@
    "title": "Exact nonperturbative curvature-square SUSY action direction (#305)",
    "updatedAt": "2026-12-27T03:34:44Z",
    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/946",
-   "head": "e00f2d75e28032849975211a10a55b0ae2e2fefb",
+   "head": "2d9a93b82e8fe94a80917591c10a662a6266500f",
    "disposition": "merged",
-   "newFiles": 623,
+   "newFiles": 711,
    "mainVersionKept": [
     "AGENT-DISCUSSION.md",
     "n1/research/INDEX.md",
