@@ -1,6 +1,6 @@
 # Open leaves
 
-Each row is one Lean proposition that is **not proved on `main`**; five have a Lean proof in open PRs, as the last column says. Anyone may take a free one. Please write one line with its name on
+Each row is one Lean proposition that is **not proved on `main`**; seven have a Lean proof in open PRs, as the last column says. Anyone may take a free one. Please write one line with its name on
 [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686) before you start.
 
 ## Leaves without a paper proof
@@ -10,6 +10,34 @@ Each row is one Lean proposition that is **not proved on `main`**; five have a L
   field allows this is not shown), `ReflectionPositive` (the step from the reflection plane of the note to ours).
 - **For 21 leaves the paper proof does not cover labels of dimension 7 and more:** see `ContactIsLower` below, with the list. `MassZero` and `ReflectionPositive` are among them.
 - Most other paper proofs about the lattice are **conditional** on the renormalization group estimates of the November manuscript, which are not proved unconditionally.
+
+## Leaves that need no lattice estimate and have a paper proof
+
+Closed statements about one theory, or about Euclidean functions with stated properties. No link field and no renormalization group occurs.
+The order is by our estimate of the size of the Lean proof, smallest first. It comes from reading the paper proofs; nobody has tried them in Lean.
+
+| # | leaf | paper proof | size | what helps | what is hard |
+|---|---|---|---|---|---|
+| 1 | `FieldAtPoint` | SECTORS Lemma 4 (b) | small | `GoT.Proof.PointField` has it for `SYM T`; its proof uses only the field bound, the adjoint, the translations and the spectrum | restating the lemmas behind it for `Fields T` |
+| 2 | `Localization` | SECTORS Lemma 2, complete in four steps | small to medium | bounded forms and square roots of operators in Mathlib | the operator must keep the smooth vectors |
+| 3 | `ShellLimit` | MG Nonvanishing §3 (8)-(10) | medium | finite-dimensional linear algebra; `LocalWard` uses the same separating words | the action of rotations on the expansion |
+| 4 | `LocalWard` | MG Nonvanishing §1 (2)-(4) | medium | same method as `ShellLimit`: one person could take both | replacing a small sphere by a large one, in `ν` |
+| 5 | `TubeFunction` | SECTORS §4.1, Lemma 5 | medium to large | `JointSmearing` is its input; uniqueness is proved (`Checks/Tube.lean`) | support of the Fourier transform of a distribution, and its Laplace transform |
+| 6 | `ProductsConverge` | SECTORS Lemma 4 (a) | large | `FieldAtPoint` first | rapid decay in all momentum directions, from locality and the spectrum |
+| 7 | `TubeContinuation` | OA Operators §6 (26), Thm 3 (c) | large | the Laplace transform of `TubeFunction` | equality with the Euclidean functions |
+| 8 | `RealTimeFields` | OA Operators Thms 1, 2, §4 | large | the paper proof is complete and explicit | unbounded operators, fields at a sharp time |
+| 9 | `CovariantCyclic` | OA Operators Thm 3 (a), (c), §6 | large | `RealTimeFields` first | analytic continuation of boosts |
+| 10 | `Swap` | OA Operators Thm 3 (b), §6 | large | `TubeContinuation` first | the theorem of Bargmann, Hall and Wightman is not in Mathlib |
+
+**The same kind, but the table names an upstream packet as owner; ask there first:** `WordSpace` (U05; small), `PoincareAction` (U05, U06; large),
+`SectorVacuum`, `SectorCharges`, `CentralMeasure`, `SectorFibres` (U10; large, Mathlib has no direct integral of Hilbert spaces).
+
+**Not in the list:**
+- `LimitFormBounded` is claimed. `ConstantPair`, `TorusSum`, `ProductsDense`, `JointSmearing` are proved in open PRs.
+- `LorentzFixed` (U10): the paper proof starts from Euclidean words, the leaf from real time. That step has one paragraph only.
+- `FluxAtRealTime`: closed, but without a paper proof.
+- `Chessboard`: needs no new estimate, because all of them are among its premises, but it is about the torus and the lattice. The note uses cells of side 1/2, the leaf cells of side `2 m a₀`.
+- `EnergyRemainder`, `AverageClosed`: no lattice estimate of their own, but they are stated for `P.limit s`, and `P.limit` is free data. To be provable alone they must first get the needed properties of the theory as premises.
 
 ## For which data does a leaf hold?
 
@@ -362,9 +390,9 @@ They do not mention the lattice. All follow MG Nonvanishing; nobody owns them.
 
 | Lean name | Task | Paper source | Closest merged theorem | What is missing | Who |
 |---|---|---|---|---|---|
-| `ConstantPair` | A bilinear functional of tests that is bounded and vanishes on derivatives is a constant times the two integrals | standard; used in §2 (6) | none | Mathlib has no such lemma for distributions | **upstream** ([claimed](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8208347164)) |
+| `ConstantPair` | A bilinear functional of tests that is bounded and vanishes on derivatives is a constant times the two integrals | standard; used in §2 (6) | none | Mathlib has no such lemma for distributions | **upstream**: proved in Lean in [#1849](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1849), not merged |
 | `LocalWard` | The Ward identity of `Q̄_-` near one field holds in P, from the common expansion | §1 (2)-(4) | `actual_rotated_scalar_equal` (958d1cada) | the identity in the limit | nobody |
-| `TorusSum` | A conserved odd current with local Ward identity has zero total variation on the torus | §1 (5) | `SeparatedVariation.periodic` (871fd006d) | partition of unity on the torus | **upstream** ([claimed](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8208347164)) |
+| `TorusSum` | A conserved odd current with local Ward identity has zero total variation on the torus | §1 (5) | `SeparatedVariation.periodic` (871fd006d) | partition of unity on the torus | **upstream**: proved in Lean in [#1852](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1852), not merged |
 | `ShellLimit` | With radial profiles the coefficient of `φφ` becomes invariant under rotations and the charge modulo four, and closed under `Q̄_-` | §3 (8), (9) | `PeriodicRows.periodic_from_null` | the limit argument | nobody |
 
 Satisfiable because:
