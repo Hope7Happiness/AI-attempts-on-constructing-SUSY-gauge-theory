@@ -73,7 +73,7 @@ One family of partition functions with its continuation to complex couplings (`E
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `PartitionSize` | both partition functions are at most `e^{M V}` on a disk of complex couplings (in `final_of_lattices` only this bound: `PartitionBound`) | OA Division small (1); Vacuum energy, Lemma 1 (b) | for the twisted boundary condition the note refers to the untwisted packets and does not go through them again: the weakest point of this group |
+| `PartitionSize` | both partition functions are at most `e^{M V}` on a disk of complex couplings (in `final_of_lattices` only this bound: `PartitionBound`) | OA Division small (1); Vacuum energy, Lemma 1 (b) | for the twisted boundary condition the note refers to the untwisted packets and does not go through them again: the weakest point of this group. This part (Lemma 1 (a), (b) and the bound for the twisted condition) is claimed by upstream on #1686, paper |
 | `OnePoint` | on each lattice, at one real coupling, `Z_A ≥ e^{-A V}` | OA Division periods (3) | |
 | `TwistBound` | in the limit `Z_P ≤ Z_A` | OA Vacuum energy, Lemma 2 | |
 | `SmallBoxes` | in the first boxes `Z_P` is not small | Lemma 3 | |
@@ -86,7 +86,7 @@ The last two, and the bounded `κ` in the next group, use the same estimate (19)
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `FluxFormula` | on one large lattice the flux of the supercurrent around the other one is `κ` times the energy density | Vacuum energy, Lemma 4 | at a fixed period the label of the current may depend on the cutoff; the two limits are in the notes (Older fields, Theorem 2, proof (a); Trace action), their assembly into this one formula is not |
+| `FluxFormula` | on one large lattice the flux of the supercurrent around the other one is `κ` times the energy density | Vacuum energy, Lemma 4; assembled in `overlap_flux_fixed_period_dec30.md` (#1999) | written on paper, conditional on the notes that it cites. `n.J`, `n.Jb` are defined as its limits; `n.Jb` is the reflection of `n.J`, because the vector of the reflected current is the conjugate and `U_{i,N}` commutes with the reflections (Matching §1). The trace identity in it uses the running of the coupling (Running witness, Theorem 2) in the finite box, so this leaf needs the estimate of row 12 too |
 | `ConservedBeside` | the supercurrent is conserved beside other fields, also if the energy is not zero | OA Schedule symmetry, Lemma 1 (a) | #1737 proves it from the charges, so only for energy zero |
 
 ## 5. Short distances
