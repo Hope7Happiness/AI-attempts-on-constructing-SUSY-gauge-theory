@@ -36,6 +36,14 @@
 - **The same question for the other data.** `ReflectionPositive` needs that the scalar of a reflected field is the complex conjugate
   (`ScalarReflection`; `mean_reflection_of_positive` shows what the leaf forces). A bound of words needs a scalar near the mean value (`ScalarCentred`). Both are now
   parts of `Renorm`. The scalar of `P.R` in `MassComparison` was free too; it is now `tiedScalar`.
+- **The fields of the periodic torus.** `X.R0`, the renormalization at mass 0 for the small torus, was free data at positive mass. With `X.R0 = 0` all choices held, but the leaves
+  `PlusCarried` and `MassZero` were false as soon as the other leaves they are used with hold and a limit exists (counterexample in Lean by the reviewer). In the notes the two tori have the same fields. `Renorm.atZero` now says
+  `X.R0.ren = D.R.ren`; that `X.R0` commutes with reflections and parity is a consequence and no longer a hypothesis.
+- **What we did not add.** The reviewer proposed that the bare coupling, `P.R` and `X.Z` do not depend on the period. In the notes they do: there is one bare coupling for each
+  period and cutoff (Antiperiodic common §1), and the small torus takes the numbers of that pair (Gap application §1). What is common to all periods is the renormalized
+  coupling. `Trajectory` does not state this; the leaves that need it (`LogLower`, `TwistedPair`) must be proved for a trajectory that has it.
+- **Leaves that hold only for the data of the notes.** Most leaves do not hold for every admissible choice of the data, and are not meant to. `WANTED.md` lists what
+  each group needs. Only `final_of_leaves` joins them: all leaves for one choice of the data.
 - **`FreeLimit`, `SectorFreeLimit`.** The rescaling `T q` was free, so orthonormalizing at each scale proved them from the bound that they should give. The
   clause `CanonicalSize` now asks that `T q` scales by the canonical dimension up to a small power (`Checks/CanonicalSize.lean`). The limit form `Γ` is still not
   required to be the free one.
