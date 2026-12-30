@@ -41,6 +41,8 @@ boundary value along any direction in the forward cone (`StepAny`).
 continuation (`WedgeExchange`). This replaces the complex Lorentz group and the theorem of Bargmann, Hall and Wightman, which Mathlib does not have. The matrix elements
 of two fields are boundary values of the same function (`PointPairing`, `PairBoundary`), and a partition of unity gives all supports at spacelike distance.
 
+Each further leaf has its own two files in `leaves/`: what it says and how it is proved (`.md`), and the theorems to check (`.txt`).
+
 What this does not say: that lattice limits satisfy `Axioms`. That is what other leaves are for. `TubeFunction` takes the operators as given.
 
 ## Check
@@ -48,5 +50,5 @@ What this does not say: that lattice limits satisfy `Axioms`. That is what other
     python3 n1/research/reconstruction_leaves_20261230/verify.py --objects DIR --jobs 8
 
 `DIR` is the output directory of `n1/research/gap_of_theory_20261227/verify.py --out DIR`. The script compiles the modules here and the modules below them
-with `--trust=0`. For each line `name : type` of `theorems.txt` it compiles `example : type := Recon.name` and checks the axioms
+with `--trust=0`. For each line `name : type` of `theorems.txt` and `leaves/*.txt` it compiles `example : type := Recon.name` and checks the axioms
 (`propext`, `Classical.choice`, `Quot.sound` only). `modules.txt` lists the upstream modules that the packages below do not list.
