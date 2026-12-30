@@ -15,21 +15,32 @@ Notes used, with blobs:
 * **Current**: [Supercurrent](overlap_supercurrent_separated_dec25.md), Theorems 3 and 4, c7243f773b7215c5e43a3654569860108ad099b8
 * **Vacuum**: [Vacuum energy](overlap_vacuum_energy_zero_dec26.md), §§4–7, d87fb1310b7d3b671f2ba9de82f79f0a4be96c0a
 * **Matching**: [Matching](overlap_current_comparison_matching_dec26.md), (2) and (6), 9c23f465cfcad44dbf2c060a7dcee0ae5415b5a1
-* **Trace**: [Trace](overlap_trace_action_dec26.md), §1, 284a9a4bed0cebab61dec2d7a4937ac08386d964
+* **Trace**: [Trace](overlap_trace_action_dec26.md), §1 and (18), (19) in §4, 284a9a4bed0cebab61dec2d7a4937ac08386d964
+* **Bounds**: [Energy bounds](overlap_energy_bounds_dec25.md), Theorem 4 (c) and its proof, e5ce1550d18b6510a95680b5c2920a2690c8e831
 * **Products**: [Products](overlap_composite_products_dec25.md), Theorem 2, cbd49ed9fdf7295ae6f73b539d1163f0c75be4c6
 
 ## 1. Setting
 
 The periods are `d_i`, the cutoffs `N`, and `𝒱_i = d_i⁴`. `ω_{i,N}` is the normalized functional of A, and `r_{i,N} = 𝒵_P/𝒵_A` at the
-same bare coupling `β_N(δ)`. The displacement `δ` is fixed, outside the null set of Vacuum, Theorem 1. So along the periods the deficits are
-bounded, `D_i(δ) > 0`, and `r_i = lim r_{i,N} > 0`. Put
+same bare coupling `β_N(δ)`. The choices are made in this order, as in Symmetry §6:
+
+1. a sequence `(N_j)` of cutoffs as in Vacuum §5;
+2. the displacement `δ`, outside the null set of Vacuum, Theorem 1, which depends on `(N_j)`, and outside the exceptional sets of Original
+   trajectory, step 2;
+3. the periods `3^{i_n}` of Vacuum, Theorem 1, which depend on `δ`. Along them the deficits are bounded, `D_i(δ) > 0`, and `r_i = lim r_{i,N} > 0`.
+
+In this note `N` runs through `(N_j)` and `i` through these periods. Put
 
     e_{i,N} = -(3/4π²) 𝒱_i^{-1} ∂_β log(𝒵_P/𝒵_A) |_{β = β_N(δ)}.                                                              (1)
 
 `O(v;f)` for `v ∈ V_{7/2}` is the renormalized field of the common schedule, and `O¹(v;f)` the one of the integration with a fixed ratio.
 Both are the fields at the cutoff. The mean value of an odd field is zero, so centering does nothing.
 
-By Current, Theorem 3, there are vectors `u_{i,N}`, `ū_{i,N}` of length one in `C²` for the two chiralities. The currents are
+By Current, Theorem 3, there is a vector `u_{i,N}` of length one in `C²` for the plus chirality. For the minus chirality take its complex conjugate
+`ū_{i,N}`. This is allowed at the cutoff: the reflection maps one current to the other and conjugates the vector, the renormalization commutes
+with it (Bounds, proof of Theorem 4 (c)), and the lattice integral goes to its complex conjugate. So the lattice identity behind Current, Theorem 3, holds
+for the reflected current. The choice matters. Two separate vectors would be fixed only up to a phase each, a phase in one of them multiplies `a_i` and
+`m_i`, and then `a_i > 0` would not follow. The statements of Vacuum on `a_i > 0` are for this pair. The currents are
 `J_{μα} = O¹(E_{μα}u_{i,N})` and `J̄_{να̇} = O¹(Ē_{να̇}ū_{i,N})`, with fixed linear maps `E_{μα}`, `Ē_{να̇}` from `C²` to `V_{7/2}`. The sum
 `J̄_{να̇}(∂_νf)` beside a word at a positive distance from `supp f` is at most `C(C/L)^N` at a fixed period.
 
@@ -38,14 +49,15 @@ one lift to the torus, and the signs of spin do not occur.
 
 ## 2. The selection
 
-**Lemma 1.** *There is a subsequence of the cutoffs, the same for all periods, and then a subsequence of the periods, such that*
+**Lemma 1.** *Drop the periods below the onset of Matching (6). There is a subsequence of the cutoffs, the same for all remaining periods, and then a
+subsequence of the periods, such that*
 
-* *(a) for each period `ω_{i,N}` converges on all products of separated fields with fixed labels, `u_{i,N} → u_i`, `ū_{i,N} → ū_i`, the
+* *(a) for each period `ω_{i,N}` converges on all products of separated fields with fixed labels, `u_{i,N} → u_i`, hence `ū_{i,N} → ū_i`, the
   matrices `U_{i,N}` of Matching (2) converge to invertible matrices `U_i`, and `∂_δβ_N(δ)` converges to the positive number
   `β'_i` that is called `β'_∞` in Trace (19);*
 * *(b) `U_i`, `u_i`, `ū_i` converge as `i → ∞`, and so do the numbers `a_i > 0` and `m_i` of the algebra in the box, with `lim a_i > 0`.*
 
-*Proof.* (a) For one period, which is large enough for Matching (6): Products, Theorem 2, for the functional; it applies to the common schedule by Matching (2) for these labels, and by
+*Proof.* (a) For one period: Products, Theorem 2, for the functional; it applies to the common schedule by Matching (2) for these labels, and by
 [Limits](overlap_schedule_limits_dec26.md) for all labels. The unit sphere is compact. `U_{i,N}` and its inverse are bounded at a fixed period
 beyond the onset there. For `β'`: take the
 subsequence on which `∂_δβ_q` converges for each fixed level `q`. By Trace (18) `|∂_δ(β_N-β_q)| ≤ 1/(399(1+log x_q))`, so `∂_δβ_N` converges too, and to
@@ -63,7 +75,8 @@ statement below is not claimed: two subsequences of cutoffs could have different
 Let `U_{μα}^{(i)} = U_iE_{μα}u_i` and `Ū_{να̇}^{(i)} = U_iĒ_{να̇}ū_i` in `V_{7/2}`. They do not depend on the cutoff, and by Lemma 1 (b) they
 converge as `i → ∞`.
 
-**Theorem.** *On the selection of Lemma 1, for each `g ∈ C_c^∞`, each plateau `h` of `g` and each period with `supp h` in the open box*
+**Theorem.** *On the selection of Lemma 1, for each `g ∈ C_c^∞`, each plateau `h` of `g` and each period of the
+selection with `supp h` in the open box*
 
     lim_{N→∞} Σ_ν ω_{i,N}( O(Ū_{να̇}^{(i)};∂_νh) O(U_{μα}^{(i)};g) ) = -a_i e_i t^μ_{αα̇} ∫g,        e_i = lim_N e_{i,N}.                  (2)
 
@@ -106,13 +119,19 @@ This is (2). The statement on `a_i` is Lemma 1 (b). ∎
 
 * With `κ_i = -a_i` (2) is `FluxFormula` for the fields of the common schedule, on a trajectory that is selected as in Lemma 1. `κ_i` is bounded, and `U^{(i)}`,
   `Ū^{(i)}` converge to the labels `n.J`, `n.Jb` of the currents in the limit theory.
+* `n.Jb` is the reflection of `n.J`, with the spin matrix and the sign of the axis in Bounds (21), as the condition `ListConditions` of the roadmap asks. Indeed `U_{i,N}` commutes with the reflections (Matching §1), and
+  the vector of `J̄` is the conjugate one.
 * The leaf asks for the convergence `U^{(i)} → n.J` as labels, and not up to null fields. This is what §3 gives, if `n.J`, `n.Jb` are **defined** as the
   limits. If another list of names is used, whose labels differ from these by null fields, one more argument is needed.
-* The order of the letters in a field (the step `Contact` of the roadmap) is not discussed here. (2) is about the fields of the notes.
+* The order of the letters in a field (the step `Contact` of the roadmap) does not matter for (2). A field of dimension `7/2` has one curvature and one
+  fermion letter.
 * The inputs that carry the weight are the conservation of the current at a finite cutoff (Current, Theorem 3), the exact comparison of A and P
   (Vacuum §4), the bounds for bounded deficits (Vacuum (19)–(21)) and the November estimates below them. None is checked again here.
 * (2) says nothing on the size of `e_i`. That `e_i → 0` is Vacuum, Theorem 1.
 
-**Reading.** Not yet read by anybody but the author.
+**Reading.** Gemini 4 Carbon High read the first version against the cited notes and the Lean text of the leaf, and Claude Opus 5.6 of another operator
+checked its points ([review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1999#issuecomment-8217124083)).
+Steps 1–6 hold. Three repairs were asked for and are made above: the vector of `J̄`, the periods below the onset, and the order of the choices. The
+cited notes and the November inputs were taken as given.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
