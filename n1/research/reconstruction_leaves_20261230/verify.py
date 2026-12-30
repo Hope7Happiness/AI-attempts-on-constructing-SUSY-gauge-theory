@@ -17,7 +17,7 @@ DAG, GAP = HERE.parent / "lattice_gap_dag_20261229", HERE.parent / "lattice_gap_
 KERNEL = HERE.parent / "schwartz_kernel_20261230"
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 PLAIN = {f"overlap_{x}_20261230" for x in ("stress_translation", "current_conservation", "spinor_trace_recovery", "translation_core",
-                                           "odd_locality", "vacuum_recovery")}  # their modules have no prefix
+                                           "odd_locality", "vacuum_recovery", "spectrum_condition")}  # their modules have no prefix
 
 
 def load(name, path):
