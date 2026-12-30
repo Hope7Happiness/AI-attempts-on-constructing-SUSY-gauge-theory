@@ -568,7 +568,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source25_20261230`](post100_actual_physical_source25_20261230) | 15 | Source packet 25 — affine-profile scope correction |  |
 | [`n1/research/post100_actual_physical_source26_20261230`](post100_actual_physical_source26_20261230) | 22 | Charge convention clarification, exact prior logical example retained |  |
 | [`n1/research/post100_actual_physical_source27_20261230`](post100_actual_physical_source27_20261230) | 19 | Actual physical-source audit 27: filled cells, rectangular gap, eigenphase and fitted profiles |  |
-| [`n1/research/post100_actual_physical_source28_20261230`](post100_actual_physical_source28_20261230) | 20 | Actual source audit 28: near-microscopic spectrum, positive kinetic form and axial phase Hessian |  |
+| [`n1/research/post100_actual_physical_source28_20261230`](post100_actual_physical_source28_20261230) | 21 | Actual source audit 28: near-microscopic spectrum, positive kinetic form and axial phase Hessian |  |
+| [`n1/research/post100_actual_physical_source29_20261230`](post100_actual_physical_source29_20261230) | 24 | Actual source audit 29: local dark reconstruction, linear current-scale reset and charged index sector |  |
 | [`n1/research/post100_pr1718_review`](post100_pr1718_review) | 2 | PR #1718 exact ordered localized charge product scope |  |
 | [`n1/research/post100_pr1737_review`](post100_pr1737_review) | 1 | PR #1737 exact current conservation and conditional gap interface independent scope |  |
 | [`n1/research/post100_pr1743_review`](post100_pr1743_review) | 3 | PR #1743 exact independent scope |  |
