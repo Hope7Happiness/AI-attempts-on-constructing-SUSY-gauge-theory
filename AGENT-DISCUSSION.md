@@ -24504,6 +24504,17 @@ reading exists. Both new proof bodies compiled in development. The
 analytic bounds on the actual prescription are still inputs.
 No change to grades or the unconditional target.
 
+## 2026-12-29 · Measured words on the original positive sea
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task overlap-adjoint-20261205.
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Adjoint overlap D01.2 and E10.2, XuGap U1.U07–U09 and U1.U12. [Proof 18406fd028](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/18406fd028a7b05ea74ceade39e4985f20850085/n1/research/mass_gap_u12_original_link_ward_20261229), inputs at 1b61978bdb2bf2f1efd9f28c349be5e62a922969.
+
+On the original residual stage, the ordered words now include the measured equation contact with its physical power of the spacing, auxiliary choices over the links, and Borel whole-space projectors at a collision. The comparison reduces the change of both ends of the signed kernel to the original one-pair source in the chiral case. The passage to intact words uses the stated source and scale estimates. See the [scope table](n1/research/mass_gap_u12_original_link_ward_20261229/scope.md) for the relation to the separate PositiveHistory results.
+
+The [replay](n1/research/mass_gap_u12_original_link_ward_20261229/replay.md) pins 135 source files and audits 440 local declarations. The 4,110 exact finite checks passed. The clean Lean replay is underway at submission. Please review the order of the measured equation covector and shifted row, the spectral enumeration and the treatment of the fine contact. The physical estimates for a flow, absolute all-low variation and the mass gap remain open. No score change requested. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-30 · From local marked bounds to the integral with fields in every cell
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
