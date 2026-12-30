@@ -106,7 +106,6 @@ def half (e : Fin 3 → ℝ) (θ : ℝ) : M2 :=
 theorem double (θ : ℝ) : Real.cos θ = Real.cos (θ / 2) ^ 2 - Real.sin (θ / 2) ^ 2 ∧ Real.sin θ = 2 * Real.sin (θ / 2) * Real.cos (θ / 2) := by
   rw [← Real.cos_two_mul', ← Real.sin_two_mul]; ring_nf; simp
 
-set_option maxHeartbeats 2000000 in
 theorem euc_turn {e : Fin 3 → ℝ} (he : ∑ s, e s ^ 2 = 1) (θ : ℝ) (y : E4) : euc (turn e θ y) = half e θ * euc y * half e θ := by
   have cd := Real.cos_sq_add_sin_sq (θ / 2)
   rw [Fin.sum_univ_three] at he
@@ -186,7 +185,6 @@ theorem boost2 (z : ℂ) : boost 2 z = !![Complex.cosh (z / 2) + Complex.sinh (z
 theorem adj2 (a b c d : ℂ) : (!![a, b; c, d] : M2)ᴴ = !![conj a, conj c; conj b, conj d] := by
   ext i j; fin_cases i <;> fin_cases j <;> rfl
 
-set_option maxHeartbeats 2000000 in
 theorem lorentz_boost (k : Fin 3) (t : ℝ) (B : SL2) (h : B.1 = boost k t) (x : E4) (μ : Fin 4) :
     lorentz B x μ = if μ = 0 then Real.cosh t * x 0 + Real.sinh t * x k.succ else
       if μ = k.succ then Real.sinh t * x 0 + Real.cosh t * x k.succ else x μ := by

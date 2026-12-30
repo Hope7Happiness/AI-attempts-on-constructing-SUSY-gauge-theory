@@ -12,8 +12,8 @@ from Euclidean correlation functions to a quantum theory. They are general: no l
 | `TubeFunction` | In a theory with the spectrum condition a vacuum expectation value of fields is the boundary value of one function, holomorphic in the forward tube. Its averages at Euclidean points are matrix elements of the smearing with one Schwartz function, which does not depend on the theory | proved: `Recon.tubeFunction` (`Recon/Proof/TubeFunction.lean`) |
 | `TubeContinuation` | For the theory of the correlation functions `G`, the function of `TubeFunction` has the values `G` at Euclidean points in time order | proved: `Recon.tubeContinuation` (`Recon/Proof/TubeContinuation.lean`) |
 | `RealTimeFields` | The Hilbert space of the words carries fields at real time with energy bounds, and their matrix elements continue to the words | proved: `Recon.realTimeFields` (`Recon/Proof/RealTimeFields.lean`) |
-| `CovariantCyclic` | These fields are covariant under the Poincaré group, and the vacuum is cyclic and unique | in work: nodes in `Recon/Stmt/Lorentz.lean`, composition `Recon.covariantCyclic_of_nodes` |
-| `Swap` | Two fields at spacelike distance commute or anticommute | in work: nodes in `Recon/Stmt/Swap.lean`, composition `Recon.swap_of_nodes` |
+| `CovariantCyclic` | The Lorentz group moves these fields, and local fields applied to the vacuum give a dense set of vectors | proved: `Recon.covariantCyclic` (`Recon/Proof/CovariantCyclic.lean`) |
+| `Swap` | Two fields at spacelike distance commute or anticommute | proved: `Recon.swap` (`Recon/Proof/Swap.lean`) |
 
 `WordSpace` takes four clauses of `Axioms`: `points.kernel`, `refl.positive`, `refl.real` and `refl.star_star`. The new part is the form on finite combinations
 of words. Its completion is upstream's `originalU05OSCompletion851`.
@@ -33,8 +33,13 @@ is a bounded operator for each `ε > 0` (`FormOfLabel`), because a word with the
 (`DensityBound`). A Taylor formula in `ε` then removes the heat operators at the price of powers of the energy (`FieldOfForm`). Linearity, adjoint, derivative and matrix
 elements follow from the same facts about words.
 
-`CovariantCyclic` and `Swap` use no theorem on the complex Lorentz group. A Lorentz map is a product of rotations of space and boosts along the axes. A boost is continued from
-small Euclidean rotations. For the exchange one small Euclidean rotation moves a spacelike pair into the tube of both orders.
+`CovariantCyclic` is split in `Recon/Stmt/Lorentz.lean`. A Lorentz map is a product of rotations of space and boosts along the axes (`Generated`). Both move the vectors at complex
+points: a rotation of space by the axiom, a boost by continuation in its parameter from small Euclidean rotations (`BoostFamily`). The law of the fields follows with a
+boundary value along any direction in the forward cone (`StepAny`).
+
+`Swap` is split in `Recon/Stmt/Swap.lean`. One small Euclidean rotation moves a spacelike pair of neighbours into the tube of both orders, so the two orders have a common
+continuation (`WedgeExchange`). This replaces the complex Lorentz group and the theorem of Bargmann, Hall and Wightman, which Mathlib does not have. The matrix elements
+of two fields are boundary values of the same function (`PointPairing`, `PairBoundary`), and a partition of unity gives all supports at spacelike distance.
 
 What this does not say: that lattice limits satisfy `Axioms`. That is what other leaves are for. `TubeFunction` takes the operators as given.
 
