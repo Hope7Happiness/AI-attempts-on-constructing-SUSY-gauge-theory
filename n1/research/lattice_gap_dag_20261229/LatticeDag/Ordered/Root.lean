@@ -38,7 +38,7 @@ carries the result to all labels. The period from which it holds does not depend
 all of `Renorm` still holds, but this leaf fails (attack of 2026-12-30, in Lean).
 Source: #1884 (merged through #1896, accepted conditionally on the November estimates), Theorem 3 (12), for supports in separate cells; without cells as here: #1910
 Theorem 2, part A (merged, accepted conditionally in #1916). #1884 constructs the plain coefficients from the ordered ones, linearly in the label and covariantly. Mass above 0 (`massive`): Corollary 5 of the
-same note (added by #1992, merged; conditional on D01, open for review), and for words of one field #1628, `products.md` §4 (4). Owner: upstream. Closest merged: `plus_contact` in `LatticeGap/Xi/Ensemble.lean`, one identity for the inverse of the overlap operator. -/
+same note (added by #1992, merged; conditional on D01). It does not give `massive` completely; two steps are open on paper: `tiedScalar` against its scalar, uniformly in the test functions, and `ren_bound` at mass `m` with a constant for all periods (review on #1992), and for words of one field #1628, `products.md` §4 (4). Owner: upstream. Closest merged: `plus_contact` in `LatticeGap/Xi/Ensemble.lean`, one identity for the inverse of the overlap operator. -/
 structure Contact (D : Notes P.tr) (o : Fields P) : Prop where
   massive : ContactIsLower D.G P.R (tiedScalar P.R D) o.R o.z
   zero : ContactIsLower (tr := massless P.tr) D.G D.R D.z (atZero o.R0) o.z0
