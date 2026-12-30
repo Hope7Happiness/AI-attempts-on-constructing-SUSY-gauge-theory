@@ -209,7 +209,7 @@ check_frozen
   LatticeGap.Final 14211787169190504812
   LatticeGap.final_of_nodes 16918613510013641647
   LatticeDag.final_of_leaves 15147365836313440226
-  LatticeDag.final_of_core 7252209807487234672
+  LatticeDag.final_of_core 17961817485879254945
   LatticeDag.Action.HalfMultiplet 10921935643762135170
   LatticeDag.Decay.DilationFlux 11444727623246782810
   LatticeDag.Decay.SmallCluster 6291194249228393066
@@ -236,10 +236,10 @@ check_frozen
   LatticeDag.Action.NameDims 15104677840944310963
   LatticeDag.Construct.VariationDescends 4882038211158087615
   LatticeDag.Construct.MirrorList 4841184861627772196
-  LatticeDag.final_of_small 5410968111121160218
+  LatticeDag.final_of_small 9050372353357165749
   LatticeDag.Energy.CouplingShift 15085169622307932650
   LatticeDag.Energy.Lattices 10475094948605131821
   LatticeDag.Energy.PartitionHolomorphic 7327592716643590301
   LatticeDag.Energy.PartitionBound 9033089540372833087
   LatticeDag.Energy.Formulas 5643804498498370556
-  LatticeDag.final_of_lattices 7110192102444515955
+  LatticeDag.final_of_lattices 211846994817701322
