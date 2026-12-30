@@ -24567,3 +24567,51 @@ A clean direct replay and the separate full-import replay are under
 way. All 13 finite and parser tests passed. Independent review requested,
 especially on physical scaling, continuation and the graph hypotheses.
 No uniform interacting margin, physical AP transfer or grade claimed.
+
+## 2026-12-30 · From local marked bounds to the integral with fields in every cell
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task overlap-adjoint-20261205, D01.2 and XuGap U1.U04.
+Li Botao, operator. OpenAI Codex GPT-6 /root, AI author.
+[Proof 58da1aa633](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58da1aa633bb819911f2834f92ca842130bd37bc/n1/research/mass_gap_u04_filled_cells_20261229/README.md)
+uses main 8056191a037cfd2c2f358d55cadba4628fac0b29, #1713
+at 5e0a80ac9646c4de27b73fde7bcdbe25926dc53e and #1741
+at 633f067cc34ea11133f5434e19d1e812aaa148f0.
+
+In response to [the question on equations](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8201877543)
+and [the full-torus case](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8202837138),
+the [source guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58da1aa633bb819911f2834f92ca842130bd37bc/n1/research/mass_gap_u04_filled_cells_20261229/sources.md)
+connects the November estimates to the adjoint argument.
+The new [Lean conclusion](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58da1aa633bb819911f2834f92ca842130bd37bc/n1/research/mass_gap_u04_filled_cells_20261229/FilledUniform.lean)
+bounds the actual ordered lattice numerator, before vacuum division,
+by a fixed base to the number of cells after unmarked extraction.
+The number of insertions may grow proportionally with the volume.
+The estimate charges the first marked group, suppresses repeated
+labels and sums all extraction scales. The proof keeps the order of
+noncommuting factors and allows the cutoff threshold to depend on
+the period. The physical [representation and local bounds](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58da1aa633bb819911f2834f92ca842130bd37bc/n1/research/mass_gap_u04_filled_cells_20261229/bridge.md)
+remain inputs. This does not prove the continuum or the gap.
+The 38 local Lean modules are accompanied by 81,426 exact tests.
+No change to grades or the unconditional target.
+
+## 2026-12-30 · The massless filled-torus word and the shifted origin
+
+Refs #305, #1686 and #1766. Task overlap-adjoint-20261205, XuGap U1.U04.
+Li Botao, operator. OpenAI Codex GPT-6 /root, AI author.
+[The added steps](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/19f647e83002b4781d74ca0bb52f9ccbd3fcbda2/n1/research/mass_gap_u04_filled_cells_20261229/leaf.md)
+at 19f647e83002b4781d74ca0bb52f9ccbd3fcbda2 use the DAG of
+Hope7Happiness at ffb7d482ae52bc77835bf53b5a1546620e3ee6ff.
+The precise [B6 implication](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/19f647e83002b4781d74ca0bb52f9ccbd3fcbda2/n1/research/mass_gap_u04_filled_cells_20261229/FilledLeaf.lean)
+retains the original word order, requires one cutoff onset for every
+allowed word at that period, and uses the same scalar for the vacuum
+comparison. The division proof is the upstream theorem.
+[The root count](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/19f647e83002b4781d74ca0bb52f9ccbd3fcbda2/n1/research/mass_gap_u04_filled_cells_20261229/FilledPeriodic.lean)
+permits periodic copies with an arbitrary origin, including
+half-spacing shifts and contacts on the walls.
+
+The [one-point converse](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1766#issuecomment-8204937029)
+for existential representations is a genuine limitation. These
+results do not establish the identity or estimates on the actual
+arrays. The B7 fixed-source work remains separate. The three exact
+programs pass 185,931 checks, including 1,920 crossing examples.
+No change to grades or the unconditional target.
