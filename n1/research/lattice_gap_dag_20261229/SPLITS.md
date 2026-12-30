@@ -1,0 +1,110 @@
+# Smaller leaves below the mixed ones
+
+18 leaves of `CORE.md` and `WANTED.md` contain an estimate **and** routine work. Here 16 of them, and 5 other leaves of the same groups, are derived from 23 smaller ones. A 24th leaf, `VariationDescends`, replaces a claim that stood in a condition (see below).
+The theorem is `final_of_small` (`LatticeDag/Split/Root.lean`): `Final`, with standard axioms, from the smaller leaves and the leaves that did not change. **None of the smaller leaves is proved here.**
+
+- The old texts stay as they are and stay frozen. Whoever proves an old leaf directly may still do so.
+- `ReflectionPositiveO` and `EuclideanWardO` are mixed and are not split.
+- Counted for `final_of_small`: 81 leaves (one of them, `ReflectedIntegral`, only serves the choice `Renorm`). 40 need physics, 2 are mixed, 39 are routine. Before: 78, with 26, 18 and 34. The number of leaves that need physics does not fall. What falls is what each of them asks.
+
+## Which old leaf follows from what
+
+| old leaves, now theorems | smaller leaves |
+|---|---|
+| `SeparatedWordsO`, `PointFunctions`, `Translations`, `Rotations`, `ReflectionPositivity` | `WordRotationO`, `RotationsOnLabels`, `OrderedKernel`, `LatticeTranslation`; with the bounds of group 1 of `CORE.md` |
+| `PeriodicBound`, `PeriodicLimits`, `PeriodicLocal` | `PeriodicEstimate`, `PeriodicDerivative`, `TorusTranslation` |
+| `ChargeScale`, `LabelAlgebra`, `ChargeSpin`, `ChargeAction`, `ChiralLabels`, `CurrentVariations`, `Reflection` | `StressWard`, `TotalVariationHalf`, `CurrentSpinHalf`, `RSquareHalf`, `HalfMultiplet`, `ChargesAct`, `ChargesFromLabels` |
+| `PowerDecay`, `LogLower` | `DilationFlux`, `SmallCluster`, `RunningWitness` |
+| `SpinTable`, `InfinitesimalExact` | `ShortDistanceFrame`, `FreeFacts` (and `SquareNotClosed`, unchanged) |
+| `EuclideanExpansion` | `ExpansionBound`, `RegularKernel` |
+| `NeutralExact` | `LatticeCharge`, `ScalarStep` |
+
+## The 18 that need physics
+
+OA is `n1/research/overlap_adjoint_20261205/`, MG is `n1/research/mass_gap_20261227/`. Quotations are in the docstrings.
+
+| leaf | in words | place |
+|---|---|---|
+| `WordRotationO` | rotating all fields of a word changes nothing in the limit | OA Schedule symmetry, Theorem 2 (b) |
+| `RotationsOnLabels` | the rotation by 2π is the parity of the lattice, and the time reflection exchanges the two factors of `Spin(4)`; up to fields that are 0 | the same theorem and §9 (b) |
+| `OrderedKernel` | at ordered times a word is a smooth function of the points | OA Schedule operators, proof of Lemma 2 (b) |
+| `PeriodicEstimate` | on the small torus separated words are bounded, uniformly in the period of the large one | MG Periodic functional §3 |
+| `PeriodicDerivative` | there the label `∂V` is the derivative of the field | MG Periodic functional §1; OA Schedule symmetry §1 |
+| `StressWard` | the flux of the stress tensor around a field is its derivative | OA Schedule symmetry, Theorem 1 (2), first line |
+| `TotalVariationHalf` | the variation of a whole word by `Q` is zero | OA Schedule symmetry, Theorem 2 (3) |
+| `CurrentSpinHalf` | the supercurrent rotates as a vector-spinor | OA Supercharge algebra, Theorem 5 |
+| `RSquareHalf` | `Q²` is zero on the axial current | Theorem 1 (15) |
+| `HalfMultiplet` | the variations of `φ`, `R`, `J` by one chirality, with two numbers `a`, `r` | Theorems 2 (17), (18) and 4 |
+| `ChargesAct` | some field has a variation that is not zero | OA Supercharge action, Theorem 4 |
+| `DilationFlux` | if the stress tensor has trace zero, the plus bilinear has dimension 3 up to a nilpotent part | OA Supercharge algebra, Lemma 3 |
+| `SmallCluster` | two close bilinears beside the stress tensor are smaller than the free size by a power | Proposition 1 (27) |
+| `RunningWitness` | `⟨φ φ̄⟩` at distance `r` is a constant times `r²/(log r)²` | OA Running witness, Theorem 2 (19) |
+| `ShortDistanceFrame` | at short distance the fields, rotations and charges converge to those of free fields, with rates | OA Schedule symmetry, Theorem 3; Chiral ring relation (5), Lemma 3 |
+| `ExpansionBound` | two close fields are a number plus one field, up to a positive power of the distance | OA Schedule expansion, Theorem 1 (2); operators, Theorem 2 (5) |
+| `LatticeCharge` | at mass 0 a word and the word turned by the charge modulo four have the same limit | OA Charge equivariance, Theorem; Axial anomaly, l. 74 |
+| `VariationDescends` | the variation of a field that is 0 is 0 | OA Schedule symmetry, Theorem 1 and §5, "Uniqueness and descent" |
+
+## The 6 routine ones
+
+| leaf | what has to be done |
+|---|---|
+| `LatticeTranslation` | finite lattice; follows from upstream's #1832. Wait for its merge |
+| `TorusTranslation` | the same on the small torus: a change of variables in a finite integral |
+| `ChargesFromLabels` | operators from variations of labels. Closed statement about one theory. **Claimed by us, text frozen** |
+| `RegularKernel` | make a coefficient continuous and covariant by a mean over `SU(2) × SU(2)`. Closed. **Claimed by us, text frozen** |
+| `FreeFacts` | finite linear algebra in the free model `freeM` (`Split/Ring/FreeModel.lean`) |
+| `ScalarStep` | the closed scalars of the free model up to dimension six, then a limit of subspaces |
+
+`freeM` is one fixed Lean object: the free gluons and gluinos of `SU(2)`, their invariant polynomials, rotations and free supercharges. A second reader compared it with the notes by exact computations: jets, both signs of the contractions,
+the propagator, the order in the shell and the numbers of fields agree. The reader found one defect, now repaired: the cutoffs were not known to be radial. One difference is intended: `Low N` has the fields of both parities, as `Theory.dim N`.
+
+## The limit theories are constructed
+
+`final_of_core` has the limit theories `P.limit` as data, with three conditions about them: `Chosen` (they are the reconstructed ones), `Named` (their currents and charges are the named lattice fields), and
+`AdjointIsReflection`. `final_of_small` has none of these. It makes the theories in the proof (`exists_limits`):
+
+1. `SmallLattice`: conditions on the list of names, the renormalization, and leaves about words. No limit theory occurs. They give the functions `G` of the words.
+2. `AfterWords.points`: leaves about `G`. With them the reconstruction gives a theory for every selection, and the names and numbers in it are chosen.
+3. `AfterWords.limit`: leaves about the limit theories. They are asked for every choice that has `Chosen`, `Named` and `Supplied`, so a prover may use these three.
+
+`G` is asked for in this form: every `G` that represents the words **and is smooth** at different points. Without "smooth" the demand would be false, because integrals do not see single points (`not_derivatives`); with it `G` is unique there (`points_unique`).
+
+The reconstruction uses the closed leaves `WordSpace`, `PoincareAction`, `RealTimeFields`, `CovariantCyclic`, `TubeContinuation`, `Swap`. All six are proved on other branches. After their merge they leave the list.
+
+## The conditions on the choice that remain
+
+`Choice` (couplings and periods), `Renorm` (renormalizations), and `ListConditions n` for the list of names:
+
+| condition | in words |
+|---|---|
+| `PlusName`, `OddNames` | `φ` is the plus bilinear; the currents are odd |
+| `NameDims` | the dimensions of the named fields |
+| `MirrorList` | the time reflection exchanges `φ` with `φ̄`, `J` with `J̄` and `δ` with `δ̄`; it keeps `R` and `Θ`, up to the sign of the axis |
+
+**Proved**: every list with the first three can be made to satisfy the fourth (`listConditions_mirrored`), and there is a list that is not zero (`listConditions_exists`).
+
+`Named` contained a claim about the limit: a variation of a field that is 0 is 0. The notes prove it, and it is now the leaf `VariationDescends`. It is necessary (`descends_of_named`) and not trivial (`descends_false`).
+
+## Do the smaller leaves say what the notes say?
+
+Two readers (Gemini) compared them with the notes; the main points were checked again by the author. The words are those of `CONSISTENCY.md`. No leaf was refuted for the data of the notes.
+
+| leaf | verdict | difference |
+|---|---|---|
+| `PeriodicEstimate`, `TorusTranslation` | SAME | |
+| `WordRotationO` | LEAN STRONGER | every selection, not one thinned sequence; the action is lifted from fields to labels. Asked only if the vacuum energy is 0 |
+| `RotationsOnLabels` | LEAN WEAKER | only the rotation by 2π and the first factor of `Spin(4)`; checked by hand for a free gluino: side, sign and complex conjugate are right |
+| `OrderedKernel` | DIFFERENT | smooth, where the note has real analytic; every selection |
+| `PeriodicDerivative` | SAME | the clause `der` of `PeriodicLocal`, with its premises |
+| `LatticeTranslation` | DIFFERENT | all lattice translations, where the note has multiples of `a₀`. This is right: the exact mean is subtracted, and it is invariant |
+| `StressWard`, `TotalVariationHalf`, `CurrentSpinHalf` | LEAN STRONGER | every limit functional of every selection; complex rotations. One chirality of each; the other half is proved |
+| `RSquareHalf`, `HalfMultiplet`, `ChargesAct`, `DilationFlux` | LEAN WEAKER | only the fields and the chirality that the proofs use; `a ≠ 0` is not asked, it is proved later |
+| `SmallCluster` | DIFFERENT | some positive power, where the note has `14/5 - ε`; every test function away from 0. It uses that `T.dim 6` has only fields of dimension 3 |
+| `RunningWitness` | LEAN WEAKER | products of two test functions; a constant `≠ 0`, where the note has one `> 0` |
+| `ShortDistanceFrame` | LEAN WEAKER | leaves out the undotted charges, the size of `c`, the lower components in (5) and the charge sectors of Lemma 3. It asks that the frame is one map for all dimensions (`Frame.step`), as in the notes |
+| `ExpansionBound` | LEAN WEAKER | some positive power of the distance |
+| `LatticeCharge` | SAME | since the statement is at mass 0; a first version had the mass and was no statement of the notes |
+| `VariationDescends` | SAME | one list for all selections. This needs a trajectory thinned until all words converge |
+| `ChargesFromLabels` | DIFFERENT | an abstract theory in place of the reconstructed one. A reader's proof on paper covers every theory with the premises |
+| `RegularKernel` | DIFFERENT | not in the notes as a statement; elementary mean over a compact group |
+| `FreeFacts`, `ScalarStep` | DIFFERENT | without the charge, which the notes use. The kernels were computed exactly: `FreeFacts` holds without it. For `ScalarStep` a proof is sketched in its docstring |

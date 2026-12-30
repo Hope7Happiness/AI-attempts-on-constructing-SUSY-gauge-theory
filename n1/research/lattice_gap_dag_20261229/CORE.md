@@ -30,6 +30,19 @@ Row 1 comes first, the cited proofs of most other rows use it.
 | 13 | The short distance expansion with a bound on its remainder | `SquareNotClosed`, `SameExpansion` | OA Curl identity §§2-5; Schedule expansion, Theorem 1 (2); MG Periodic functional §5 (9) |
 | 14 | On the small torus with flux the zero modes give a lower bound, uniform in the cutoff | `TwistedPair` | MG Twisted pair (4), (10) |
 
+**The smaller leaves** of [SPLITS.md](SPLITS.md) belong to the same estimates. Take them instead of a leaf marked MIXED, and instead of `Rotations`, `PeriodicBound`, `ChargeScale`, `LogLower`, which follow from them:
+
+| estimate | smaller leaves |
+|---|---|
+| 1 | `PeriodicEstimate`, `OrderedKernel` |
+| 4 | `PeriodicDerivative`, `VariationDescends` |
+| 5 | `WordRotationO`, `RotationsOnLabels` |
+| 6 | `StressWard`, `TotalVariationHalf`, `CurrentSpinHalf`, `RSquareHalf`, `HalfMultiplet`, `ChargesAct`, `DilationFlux` |
+| 11 | `ShortDistanceFrame` |
+| 12 | `RunningWitness` |
+| 13 | `ExpansionBound`, `SmallCluster` |
+| new: the charge modulo four is a symmetry on the lattice at mass 0 | `LatticeCharge` |
+
 The 26 leaves one by one, grouped by subject:
 
 ## 1. Size of correlation functions on the large torus
@@ -102,5 +115,5 @@ The last two, and the bounded `κ` in the next group, use the same estimate (19)
 
 ## What does not belong here
 
-18 leaves contain an estimate **and** routine work; they are marked MIXED in `CONSISTENCY.md`. Their estimates are those of the groups above. We are writing smaller leaves below them, in further files.
-This does not change the present texts: each of these leaves will be a theorem from smaller ones. If you want to work on one of the 18, please ask on #1686 first; the smaller core leaf may already exist.
+18 leaves contain an estimate **and** routine work; they are marked MIXED in `CONSISTENCY.md`. Their estimates are those of the groups above. [SPLITS.md](SPLITS.md) has smaller leaves below 16 of them.
+The old texts do not change; each of the 16 is a theorem from smaller ones. If you want to work on one of the 18, take its smaller leaf in the table above.

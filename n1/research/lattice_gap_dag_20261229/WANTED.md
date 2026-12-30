@@ -33,7 +33,7 @@ The six about Euclidean functions (`WordSpace`, `TubeFunction`, `TubeContinuatio
 | `SectorCharges` | OA Sectors Thm 3 (b) | | proved in Lean by upstream, #1951 |
 
 For `CentralMeasure` and `SectorFibres`, `dot_d12_supported_sector_20261230` (Lean 4.32) has the closest theorems: the normalization of the vacuum vectors in the fibres and the ground space of the fibre. It proves none of the leaves.
-**Free:** `AverageClosed` (Ring §6): closed, about every theory with nine stated properties.
+**Claimed by us, text frozen:** `AverageClosed` (Ring §6): closed, about every theory with nine stated properties; `AnalyticMoment` (Vacuum energy, Lemma 6 (a)): closed, about one holomorphic function.
 
 **Not in the list:**
 - `LorentzFixed` (U10; claimed by us with unchanged text, by an argument in real time): the paper proof of the notes starts from Euclidean words, the leaf from real time. The first step is the continuation to Euclidean points (theorem of Bargmann, Hall and Wightman); the paper has one paragraph on it.
@@ -317,7 +317,7 @@ Ring = `overlap_chiral_ring_relation_dec27.md` (4629843c), Charge = `overlap_sch
 | `InfinitesimalExact` | The derivative at zero of the left rotations `up t`, `lo t` of a closed label is `Q̄_-` of a label one half lower in dimension. | Ring, Theorem 1 (a), §§2-4 | `XuGap.RotationCollision.RotationShell.point_rotation` | the shell, its Ward identities and its remainder for the fields of `T` | nobody |
 | `EuclideanExpansion` | Two fields at short Euclidean distance are, to each order, a number plus one field beside all separated words, with covariant, continuous, power-bounded coefficients; and the remainder is bounded between powers of `1+H` on the time-zero plane. | Expansion, Theorem 1 (2), (26), Proposition 3; Energy (20), Theorem 2 (4)-(6) | `CommonRing.ShortExpansion`, `WindowExpansion` | expansion at points from the actual theory; covariance | nobody |
 | `NeutralExact` | There is a charge modulo four, and a closed neutral scalar of dimension at most 6 is `Q̄_-` of a left scalar of right weight one half. | Charge §4; Ring, Theorem 1 (b), §5, and Theorem 2 | `CommonRing.NeutralShell.exactness` | ranks and coefficients are assumptions there | nobody; same content as `Xi.ChargeFour`, prove once |
-| `AverageClosed` | In every theory with nine stated properties the invariant part of the `φφ` coefficient has a `Q̄_-` variation that is small like a power of the distance. | Ring §6 "Variation"; Symmetry (3) | `GoT.Proof.ExpansionCompatible` | closed; average over rotations | free |
+| `AverageClosed` | In every theory with nine stated properties the invariant part of the `φφ` coefficient has a `Q̄_-` variation that is small like a power of the distance. | Ring §6 "Variation"; Symmetry (3) | `GoT.Proof.ExpansionCompatible` | closed; average over rotations | claimed by us |
 
 Not leaves: `NeutralExpansion` is proved from `EuclideanExpansion` (`Neutral/Root.lean`). `PairConstant` is proved (`PairConstant.lean`). `Ring.LabelAlgebra` follows from `ChargeScale`, `Charges.LabelAlgebra`, `ChargeSpin` (`labelRules`). `MixtureInjective` (used for `AverageClosed`) follows from the field
 leaves (`FieldNodes.mixtureInjective_of_leaves`).
@@ -434,7 +434,7 @@ about one `S : Disk fam`: the scalar taken out of `Z_A`, `Z_P` and the continuat
 | `EnergyGrowth` | `\|e\| <= C_η e^{η H}`, uniformly | Vacuum energy Lemma 6 (b) | `OriginalU05AdaptiveNormalization851` | the small cells (19)-(21) | nobody |
 | `EnergyNonneg` | at bounded deficit `e` is not negative for large periods, uniformly in the coupling | Vacuum energy Lemma 7 (22); Sign Thm 2 | `originalU05BoundedDeficitSign_ae851` | compactness with a coupling that varies with the period | nobody |
 | `FluxNonneg` (finite lattice) | `Z_P >= 0` at mass 0 | Vacuum energy §1: "The Pfaffian is nonnegative" | `actualU2_original_denominator_positive` for `Z_A`; `Xi.vacuum_real` | the argument for the twisted boundary condition | nobody |
-| `AnalyticMoment` (closed) | a holomorphic function with an upper bound on a disk and a lower bound at one point is rarely very small | Vacuum energy Lemma 6 (a) | `originalU05DeficitFactorSource851` | the factorization (Jensen, Blaschke, Harnack); about 300 lines | nobody |
+| `AnalyticMoment` (closed) | a holomorphic function with an upper bound on a disk and a lower bound at one point is rarely very small | Vacuum energy Lemma 6 (a) | `originalU05DeficitFactorSource851` | the factorization (Jensen, Blaschke, Harnack); about 300 lines | claimed by us |
 | `FamilyAnalysis` (closed) | subsequences, analytic continuation, recursion in the volume | Vacuum energy §§4-7 without the estimates | `originalU05EnergyUniform_tendsto851` | about 600 lines; steps below | nobody |
 
 Steps for `FamilyAnalysis`, checked on paper:

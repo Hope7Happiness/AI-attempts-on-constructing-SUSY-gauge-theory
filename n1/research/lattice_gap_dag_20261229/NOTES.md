@@ -95,6 +95,12 @@
   allow this choice is MG Twisted pair (2); not proved in Lean.
 - `PowerDecay` is a step of an argument by contradiction. With `LogLower` it says the same as `AnomalyNonzero`.
 
+- **The split (`Split/`, `final_of_small`).** The limit theories are made in the proof, not given, so `Chosen` and `Named` can hide no claim. One was hidden there: a variation of a field that is 0 is 0. It is the leaf `VariationDescends`.
+- Leaves about the functions of the words are asked for functions that are smooth at different points. Without it the leaf would speak about every function that is equal almost everywhere, and would be false.
+- `LatticeCharge` is stated at mass 0. The first version had the mass of the programme, where the charge modulo four is no symmetry.
+- `Frame.step` was added after a proof of `ScalarStep` on paper needed it: the frame at short distance is one map for all dimensions.
+- The cutoffs of `freeM` are radial by definition. The first version took any smooth cutoff, which need not be invariant under rotations.
+
 ## Open doubts
 - `LorentzFixed` has the weakest support among the sector leaves: it is false without locality.
 - Satisfiability is argued least well for `SameExpansion` and `NullInP`.
