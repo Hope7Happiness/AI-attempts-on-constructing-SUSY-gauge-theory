@@ -36,7 +36,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/continuum_20261123`](continuum_20261123) | 28 | The four-dimensional N=1 SU(2) continuum problem | #4 |
 | [`n1/research/continuum_20261124`](continuum_20261124) | 14 | Positive transfer and gauge-background locality |  |
 | [`n1/research/critical_closure_20261125`](critical_closure_20261125) | 22 | Critical Wilson blocking: stronger reference gaps and exact mass precision | #73 |
-| [`n1/research/dot_d12_supported_sector_20261230`](dot_d12_supported_sector_20261230) | 33 | D12 supported-sector selection in Lean 4.32 |  |
+| [`n1/research/dot_d12_supported_sector_20261230`](dot_d12_supported_sector_20261230) | 37 | D12 supported-sector selection in Lean 4.32 |  |
 | [`n1/research/dot_g2201_finite_moment_20261230`](dot_g2201_finite_moment_20261230) | 7 | Finite-energy conditional moment bound and ordered CAR contact (Lean 4.32) |  |
 | [`n1/research/e10_actual_nonlocal_shared_graph_and_columns_20261228`](e10_actual_nonlocal_shared_graph_and_columns_20261228) | 10 | Actual isolated nonlocal Eq with graph contacts and additional ordinary columns |  |
 | [`n1/research/e10_actual_reference_isolated_tree_eq_20261228`](e10_actual_reference_isolated_tree_eq_20261228) | 6 | E10: actual retained reference and first isolated nonlocal Eq source |  |
@@ -489,6 +489,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29`](overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29) | 8 | Original source-paid mesoscopic local diffuse rank-one low exclusion |  |
 | [`n1/research/overlap_d01_actual_one_core_observer_sources141_147_dec29`](overlap_d01_actual_one_core_observer_sources141_147_dec29) | 3 | One localized chirality plus asymmetric observed-row suppression in six-slot sharp sum |  |
 | [`n1/research/overlap_d01_actual_partial_mass_relative_shell_20261229`](overlap_d01_actual_partial_mass_relative_shell_20261229) | 1 | Actual partial-mass relative shell localization |  |
+| [`n1/research/overlap_d01_projected_sea_rows_20261230`](overlap_d01_projected_sea_rows_20261230) | 36 | Two projected rows on the original positive sea |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e07_physical_scope_20261229`](overlap_e07_physical_scope_20261229) | 10 | E07.2 on original links, including the measured coincidences |  |
 | [`n1/research/overlap_e07_summable_tests_20261230`](overlap_e07_summable_tests_20261230) | 59 | From one common test bound to a sum of independent suprema |  |
