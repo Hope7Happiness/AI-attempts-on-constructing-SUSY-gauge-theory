@@ -212,7 +212,13 @@ This follows from the Macdonald identities, Y. Lü, [arXiv:2511.08468](https://a
 | `N+2` | 1 | `N ≥ 3` |
 | `N+3` | 2 | `N ≥ 4` |
 
-So the words of §4 account for the index through `w = N+1`, for `w ≤ N` without a proviso, and at `w = N+2` the index requires at least one class with an odd number of ghosts. For SU(3) this is the class `X_7` of su3.md.
+For `w ≤ N+2` the proviso holds. For `b ≤ N-k` this is Proposition K (b). For larger `b` one uses the corollary to Theorem J.
+
+* `b = N-k+1`, `k ≥ 2`: products with all `b_i ≤ N-k` give all monomial symmetric functions except the pure power sum `p_b`, and `h_{N-k}p_1` contains `p_b`.
+* `b = N-k+2`, `k ≥ 2`: only `m_{(b)}` and `m_{(b-1,1)}` are left. The relations `h_{N-k}p_1²` and `h_{N-k}p_2` contain them with the independent coefficients `(1,3)` and `(1,1)`. For `k = 2` the variable `c` appears as well, and `X̃_NX̃_0` supplies it.
+* `k = 1`: the space has dimension one or zero, and is spanned by the bilinear.
+
+So the words of §4 are classes in full colour and account for the index through `w = N+1`, and at `w = N+2` the index requires at least one class with an odd number of ghosts. For SU(3) this is the class `X_7` of su3.md.
 
 This is again the place where instantons need it. One instanton lowers `w` by `N`. Apart from the powers of `S` there is one class at `w = 2`, `O_{F_3}`, and there are two at `w = 3`, `O_{F_4}` and `S·O_{F_3}`, for large enough `N`. The index requires one odd class above the first and two above the others. For larger `w` the numbers are no longer equal: for large `N` the difference is 5 at `w = N+4`, with four unwanted classes at `w = 4`.
 
