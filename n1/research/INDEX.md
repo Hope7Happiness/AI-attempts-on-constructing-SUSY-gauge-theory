@@ -611,6 +611,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source45_20261230`](post100_actual_physical_source45_20261230) | 26 | Actual physical source audit 45: original signed integration, full weight-five roster and neutral scalar extra |  |
 | [`n1/research/post100_actual_physical_source46_20261230`](post100_actual_physical_source46_20261230) | 38 | Actual physical source audit 46: finite local Borel transfer and weak noise-only rank pressure |  |
 | [`n1/research/post100_actual_physical_source47_20261230`](post100_actual_physical_source47_20261230) | 29 | Actual physical source audit 47: oriented finite catalogue, retained transport and actual paired-source routes |  |
+| [`n1/research/post100_actual_physical_source48_20261230`](post100_actual_physical_source48_20261230) | 34 | Actual physical source audit 48: full-incident compulsory owner and restricted Ward transport |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
