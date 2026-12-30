@@ -375,6 +375,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u05_actual_energy_deficit_selection_20261229`](mass_gap_u05_actual_energy_deficit_selection_20261229) | 47 | Original energy density: exact scalar deficit, adaptive normalization, common coupling |  |
 | [`n1/research/mass_gap_u05_actual_forward_cone_dec29`](mass_gap_u05_actual_forward_cone_dec29) | 69 | Actual forward cone from original Pauli spectral rows |  |
 | [`n1/research/mass_gap_u05_actual_sign_log_ratio_trace_20261229`](mass_gap_u05_actual_sign_log_ratio_trace_20261229) | 37 | Original vacuum energy sign, shifted positive ratio and trace |  |
+| [`n1/research/mass_gap_u05_anisotropic_chessboard_20261230`](mass_gap_u05_anisotropic_chessboard_20261230) | 78 | From a torus full of fields to one bounded insertion |  |
 | [`n1/research/mass_gap_u05_common_schwartz_selection_20261229`](mass_gap_u05_common_schwartz_selection_20261229) | 27 | One cutoff sequence and one period sequence for all ordered insertions |  |
 | [`n1/research/mass_gap_u06_actual_original_heat_compact_20261229`](mass_gap_u06_actual_original_heat_compact_20261229) | 39 | U06: literal original heat source to graph-regular physical field |  |
 | [`n1/research/mass_gap_u06_u10_actual_RMK_and_compact_test_dec29`](mass_gap_u06_u10_actual_RMK_and_compact_test_dec29) | 44 | Same original selected C*-closure, compact Riesz measures and compact-test extension |  |
@@ -441,6 +442,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u13_original_actual_Band_and_marked_real_limit_dec29`](mass_gap_u13_original_actual_Band_and_marked_real_limit_dec29) | 23 | Actual countable native Band and marked real limit receiver |  |
 | [`n1/research/mass_gap_u13_original_reflected_heat_mixed_scale_20261229`](mass_gap_u13_original_reflected_heat_mixed_scale_20261229) | 16 | U13 original reflected core moment, heat cut and mixed-scale source estimates |  |
 | [`n1/research/mass_gap_u13_primary_remote_flat_seed_20261229`](mass_gap_u13_primary_remote_flat_seed_20261229) | 18 | Original primary remote flat + seed energy conditional source |  |
+| [`n1/research/mass_gap_u13_tapered_pressure_20261230`](mass_gap_u13_tapered_pressure_20261230) | 58 | Resampling selected links under the original Majorana law |  |
 | [`n1/research/mass_gap_u13_two_mass_order_20261230`](mass_gap_u13_two_mass_order_20261230) | 47 | Testing the index bound by comparing two ordinary massive gauge fields |  |
 | [`n1/research/mass_gap_u14_actual_reference_four_mode_partial_20261229`](mass_gap_u14_actual_reference_four_mode_partial_20261229) | 4 | U14 original magnetic reference and four-mode reader: frozen partial 3/4 |  |
 | [`n1/research/mass_gap_u14_kernel_cross_review_20261229`](mass_gap_u14_kernel_cross_review_20261229) | 17 | A second proof of the smooth magnetic kernel, and a review of #1491 |  |
@@ -504,6 +506,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w7_final_normalization`](october_route_20261125/w7_final_normalization) | 1 | W7: a body-and-soul admission budget for the signed terminal integral |  |
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
+| [`n1/research/one_renormalization_20261230`](one_renormalization_20261230) | 3 | One renormalization for the fields of all dimensions |  |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
 | [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 8526 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
@@ -519,6 +522,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29`](overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29) | 8 | Original source-paid mesoscopic local diffuse rank-one low exclusion |  |
 | [`n1/research/overlap_d01_actual_one_core_observer_sources141_147_dec29`](overlap_d01_actual_one_core_observer_sources141_147_dec29) | 3 | One localized chirality plus asymmetric observed-row suppression in six-slot sharp sum |  |
 | [`n1/research/overlap_d01_actual_partial_mass_relative_shell_20261229`](overlap_d01_actual_partial_mass_relative_shell_20261229) | 1 | Actual partial-mass relative shell localization |  |
+| [`n1/research/overlap_d01_height_spectators_20261230`](overlap_d01_height_spectators_20261230) | 24 | Complex height tests on the original two-row word |  |
 | [`n1/research/overlap_d01_joint_widths_20261230`](overlap_d01_joint_widths_20261230) | 25 | Joint path widths and Borel local rows |  |
 | [`n1/research/overlap_d01_measured_path_geometry_20261230`](overlap_d01_measured_path_geometry_20261230) | 32 | Measured paths on the positive sea |  |
 | [`n1/research/overlap_d01_projected_sea_rows_20261230`](overlap_d01_projected_sea_rows_20261230) | 36 | Two projected rows on the original positive sea |  |
@@ -615,6 +619,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_order_integration_review_20261229`](overlap_order_integration_review_20261229) | 4 | The integration step at any fixed order, read against November |  |
 | [`n1/research/overlap_ordered_charge_products_20261230`](overlap_ordered_charge_products_20261230) | 60 | Ordered products of localized charges on the original local domain |  |
 | [`n1/research/overlap_quantum_supercharge_rigidity_20261229`](overlap_quantum_supercharge_rigidity_20261229) | 58 | The higher quantum supercharges are fixed by the first one |  |
+| [`n1/research/overlap_rotation_groups_20261230`](overlap_rotation_groups_20261230) | 95 | Euclidean rotations and one-parameter boosts on the reflection space |  |
 | [`n1/research/overlap_sector_fibres_20261230`](overlap_sector_fibres_20261230) | 109 | Polynomial fibres, the diagonal algebra and standard probability coordinates |  |
 | [`n1/research/overlap_sector_operators_20261230`](overlap_sector_operators_20261230) | 85 | Operators and positive functionals in a mixed vacuum |  |
 | [`n1/research/overlap_sector_spectrum_20261230`](overlap_sector_spectrum_20261230) | 164 | Central spectrum, chiral integrals and the sector rank test |  |
@@ -682,6 +687,10 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source70_20261230`](post100_actual_physical_source70_20261230) | 27 | Actual physical source work after Map 1.40 — packet 70 |  |
 | [`n1/research/post100_actual_physical_source71_20261230`](post100_actual_physical_source71_20261230) | 35 | U1 original physical sources 71: local thermal birth, raw inertia and native low-mode bounds |  |
 | [`n1/research/post100_actual_physical_source72_20261230`](post100_actual_physical_source72_20261230) | 27 | U1 original physical sources 72: reverse Fisher, held Schur and ancestor Huber energy |  |
+| [`n1/research/post100_actual_physical_source73_20261230`](post100_actual_physical_source73_20261230) | 32 | U1 original physical sources 73: depth-uniform Huber ancestry, charged marks and positive normal Schur |  |
+| [`n1/research/post100_actual_physical_source74_20261230`](post100_actual_physical_source74_20261230) | 56 | U1 original physical sources 74: sparse rank genealogy, exact stopped variance and adaptive soft low-mode prob |  |
+| [`n1/research/post100_actual_physical_source75_20261230`](post100_actual_physical_source75_20261230) | 48 | U1 original physical sources 75: generated curvature inputs, genealogy collars and local spectral leverage |  |
+| [`n1/research/post100_actual_physical_source76_20261230`](post100_actual_physical_source76_20261230) | 45 | U1 original physical sources 76: native stationary frame, Fourier winding, and startup index reference |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
