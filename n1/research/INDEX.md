@@ -688,6 +688,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source72_20261230`](post100_actual_physical_source72_20261230) | 27 | U1 original physical sources 72: reverse Fisher, held Schur and ancestor Huber energy |  |
 | [`n1/research/post100_actual_physical_source73_20261230`](post100_actual_physical_source73_20261230) | 32 | U1 original physical sources 73: depth-uniform Huber ancestry, charged marks and positive normal Schur |  |
 | [`n1/research/post100_actual_physical_source74_20261230`](post100_actual_physical_source74_20261230) | 56 | U1 original physical sources 74: sparse rank genealogy, exact stopped variance and adaptive soft low-mode prob |  |
+| [`n1/research/post100_actual_physical_source75_20261230`](post100_actual_physical_source75_20261230) | 48 | U1 original physical sources 75: generated curvature inputs, genealogy collars and local spectral leverage |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
