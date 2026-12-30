@@ -32,6 +32,10 @@ Anyone may take a free one of the open ones. Please write one line with its name
 - The notes order the letters of each field, `Final` does not. Six leaves are about ordered fields, their names end in `O`; the leaf `Contact` below joins the two.
 - Most other paper proofs about the lattice are **conditional** on the renormalization group estimates of the November manuscript, which are not proved unconditionally.
 
+## Possible weaker texts
+
+- `ReflectionPositiveO`: choose "for late i" after a finite set of labels, instead of one i for all labels. The bound on the words would then come from `ManyFieldsO`. Not checked: the uniform boundedness argument is on paper only; a scalar continuous at each cutoff is needed and is not in `Conventions`; that `cell_limit` needs only this form was read, not compiled; the other uses (`Refl4.lean`, `Two.lean`) were not looked at. No text changes for now.
+
 ## What `Final` does not say
 
 `Final` says less than Gap application (7) in `mass_gap_20261227`, in two ways: it speaks about one trajectory, the note about almost every coupling; and the gap may depend on the vacuum.

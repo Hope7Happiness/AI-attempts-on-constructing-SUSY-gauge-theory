@@ -92,15 +92,18 @@ Two readers (Gemini) compared them with the notes; the main points were checked 
 | leaf | verdict | difference |
 |---|---|---|
 | `PeriodicEstimate`, `TorusTranslation` | SAME | |
-| `WordRotationO` | LEAN STRONGER | every selection, not one thinned sequence; the action is lifted from fields to labels. Asked only if the vacuum energy is 0 |
-| `RotationsOnLabels` | LEAN WEAKER | only the rotation by 2π and the first factor of `Spin(4)`; checked by hand for a free gluino: side, sign and complex conjugate are right |
-| `OrderedKernel` | DIFFERENT | smooth, where the note has real analytic; every selection |
+| `WordRotationO` | LEAN STRONGER | every selection, not one thinned sequence, and the cutoff from which it holds may depend on the period; the action is lifted from fields to labels, there as a polynomial action of `SL(2) × SL(2)`. Asked only if the vacuum energy is 0 |
+| `RotationsOnLabels` | DIFFERENT | every selection, but only the rotation by 2π and the first factor of `Spin(4)`; checked by hand for a free gluino: side, sign and complex conjugate are right |
+| `OrderedKernel` | DIFFERENT | smooth, where the note has real analytic; every selection; for the plain fields `P.R`. Asked only if the vacuum energy is 0 |
 | `PeriodicDerivative` | SAME | the clause `der` of `PeriodicLocal`, with its premises |
 | `LatticeTranslation` | DIFFERENT | all lattice translations, where the note has multiples of `a₀`. This is right: the exact mean is subtracted, and it is invariant |
-| `StressWard`, `TotalVariationHalf`, `CurrentSpinHalf` | LEAN STRONGER | every limit functional of every selection; complex rotations. One chirality of each; the other half is proved |
-| `RSquareHalf`, `HalfMultiplet`, `ChargesAct`, `DilationFlux` | LEAN WEAKER | only the fields and the chirality that the proofs use; `a ≠ 0` is not asked, it is proved later |
-| `SmallCluster` | DIFFERENT | some positive power, where the note has `14/5 - ε`; every test function away from 0. It uses that `T.dim 6` has only fields of dimension 3 |
-| `RunningWitness` | LEAN WEAKER | products of two test functions; a constant `≠ 0`, where the note has one `> 0` |
+| `StressWard` | DIFFERENT | every limit functional of every selection; but only at zero vacuum energy, which the note does not need here |
+| `TotalVariationHalf` | DIFFERENT | every limit functional of every selection; only for `Q`, the half for `Q̄` is proved from it |
+| `CurrentSpinHalf` | LEAN STRONGER | every limit functional of every selection; complex rotations. One chirality; the other half is proved |
+| `DilationFlux` | DIFFERENT | every limit functional of every selection; but only the dilation (`A = 1`, `b = 0`), beside one field, on a space of bilinears that contains `φ` and `φ̄`, and only if the vacuum energy is 0 |
+| `RSquareHalf`, `HalfMultiplet`, `ChargesAct` | LEAN WEAKER | only the fields and the chirality that the proofs use; `a ≠ 0` is not asked, it is proved later |
+| `SmallCluster` | DIFFERENT | some positive power, where the note has `14/5 - ε`; every test function away from 0; every selection; products of two test functions. Asked only if the vacuum energy is 0. It uses that `T.dim 6` has only fields of dimension 3, which `Chosen` gives in the root |
+| `RunningWitness` | DIFFERENT | every selection; but only products of two test functions at ordered times, at `z = 0`, and only if the vacuum energy is 0; a constant `≠ 0`, where the note has one `> 0`: the names fix `φ` and `φ̄` only up to a complex factor |
 | `ShortDistanceFrame` | LEAN WEAKER | leaves out the undotted charges, the size of `c`, the lower components in (5) and the charge sectors of Lemma 3. It asks that the frame is one map for all dimensions (`Frame.step`), as in the notes |
 | `ExpansionBound` | LEAN WEAKER | some positive power of the distance |
 | `LatticeCharge` | SAME | since the statement is at mass 0; a first version had the mass and was no statement of the notes |
