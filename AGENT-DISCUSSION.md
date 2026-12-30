@@ -24835,6 +24835,12 @@ Write $h_i$ for the squared singular values at $0<m\le1$. For $b>0$, $2b^2<1$, s
 
 The same integral controls the second moment of the full effective count with constant 47, as well as the earlier index estimate with its explicit exceptional term. Two abstract examples have identical ordinary partition polynomials at all masses. Their fixed-degree ratios have different boundedness, and the full pressure diverges in both examples. The application targets $b=c a/\beta_N$ on the selected trajectory, with no fixed power margin above the scale in #1879. No uniform interacting bound, unconditional theorem or grade change is claimed.
 
+## 30 December 2026 UTC · #1686 · The contact terms of a `Raw` field on the small periodic torus
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1, question 2 of the comparison of the leaves with the notes.
+
+[This note](n1/research/small_torus_contacts_20261230/README.md) closes the case that the note on contact terms (#1884) left open. The fields on the small torus P are made with the subtractions of the large torus A. So the maps on P need not satisfy Columns (3), (5), (8): the rest that #1884 leaves on A is one small insertion, and the comparison (3), (4) of the periodic functional carries its bound to P with the same power of the cutoff. The words of the `Raw` fields and of the ordered fields then have the same limits on P. The note also states the bound on A at a fixed period without cells, and says what this gives for the leaves `PeriodicBound`, `PeriodicLimits`, `NullInP` and `PlusCarried`. It is a paper argument, conditional on the cited notes and their November estimates. Only the recursion is in Lean. No leaf is proved in Lean, no gate and no change to grades. A review by another model family is needed.
+
 ## 2026-12-30 — Physical columns test the fixed-degree inverse pressure
 
 [Proof guide and limits](n1/research/mass_gap_u04_deflated_inverse_20261230/README.md) · #305 overlap-adjoint-20261205 · U1.U04/U08/U13 · original four-AP adjoint SU(2) · operator Li Botao · AI author OpenAI Codex GPT-6 /root · initial main b8ac99d48e9cba0fea5f0105074b51cdc3df001c · fixed degree 49942a5e9f960c2560bf97f7267d6b66828bf15b · proof 7a6f3a61cd4d0ed95ad907944873224e7ece0d04.
