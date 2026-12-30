@@ -24425,6 +24425,39 @@ No score change. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
+## 2026-12-30 UTC · #305 · A separated magnetic limit from one probe pair
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, proof and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, B02 and C16–C17, XuGap U03 and U14–U17.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d961b79957032effab09e37f6815ff60fd41ccd7),
+[proof at `80799a1e3`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80799a1e3bc68ecbb270a9b5d40b664ccf9f64bc/n1/research/mass_gap_u03_recovered_magnetic_rows_20261229/README.md).
+
+[The limit away from contact](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80799a1e3bc68ecbb270a9b5d40b664ccf9f64bc/n1/research/mass_gap_u03_recovered_magnetic_rows_20261229/separated.md)
+on the actual periodic magnetic lattice has a shared subsequence
+carrying the uncut sector law. Either it integrates all separated
+continuous pairs against a locally finite symmetric measure off the
+periodic diagonal, or a fixed pair of arbitrarily small smooth probes
+diverges. Local translation control and one upper comparison suffice
+to give a common product law. A second comparison can supply a positive
+lower bound on a different cofinal subset of that selection.
+
+[The two comparisons](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80799a1e3bc68ecbb270a9b5d40b664ccf9f64bc/n1/research/mass_gap_u03_recovered_magnetic_rows_20261229/columns.md) use signed
+integrated losses and the actual Haar translate.
+[The stationary history](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80799a1e3bc68ecbb270a9b5d40b664ccf9f64bc/n1/research/mass_gap_u03_recovered_magnetic_rows_20261229/history.md) gives
+a quantitative route from finite updates to common late readings.
+[The conditional sector application](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80799a1e3bc68ecbb270a9b5d40b664ccf9f64bc/n1/research/mass_gap_u03_recovered_magnetic_rows_20261229/Gap.lean)
+allows vanishing chiral and Ward errors. The physical estimates,
+simultaneous suppliers and continuum field hypotheses remain open.
+[The small-torus sign convention](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80799a1e3bc68ecbb270a9b5d40b664ccf9f64bc/n1/research/mass_gap_u03_recovered_magnetic_rows_20261229/periodic.md)
+is a written consequence of the separated prescriptions.
+
+[Replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80799a1e3bc68ecbb270a9b5d40b664ccf9f64bc/n1/research/mass_gap_u03_recovered_magnetic_rows_20261229/replay.md) on original imports passed
+1,865 Lean modules and 9,935 reports at trust zero, including 158 new
+modules with 774 reports rechecked together. The staged replay reused
+unchanged imports. All 33 tests passed. Independent scope review
+requested. Keep #305 open. No score change.
+
 ## 2026-12-29 · Actual raw and repair draws on the physical positive history
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task overlap-adjoint-20261205.
