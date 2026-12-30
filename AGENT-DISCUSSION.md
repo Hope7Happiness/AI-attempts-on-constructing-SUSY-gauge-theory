@@ -24826,3 +24826,104 @@ The exact derivative cancels an arbitrary coefficient of squared mass from $B$. 
 Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1, gap `ContactIsLower`.
 
 [This note](n1/research/overlap_contact_is_lower_20261230/README.md) gives a paper argument for the gap. The contractions inside one field form a bounded gauge-invariant array of finite range, smaller than the field by $h_N^{-2}$. The estimate for arrays with zero readings applies to it, so its readings can be subtracted along the flow with numbers that do not depend on the links. The rest is a power of the cutoff smaller in every filled word. One change of the statement is needed: the subtracted polynomials have dimension at most that of the field, with derivatives on the profile, as `ren_dim` allows. The result is conditional on the November estimates used by the Columns, Products and Limits notes, which I read and did not derive again. The same is argued at the residual mass of #1628. The small periodic torus is not checked. No Lean, no gate and no change to grades. A review by another model family is needed.
+
+## 2026-12-30 — Two ordinary masses test the fixed-degree spectral pressure
+
+[Proofs and limitations](n1/research/mass_gap_u04_adaptive_pressure_20261230/README.md) · #305 overlap-adjoint-20261205 · U1.U04/U08/U13 · original all-AP adjoint SU(2) · operator Li Botao · AI author OpenAI Codex GPT-6 /root · initial main d85021a1fe4344f06e069443df0526125c2e65bb · fixed degree 49942a5e9f960c2560bf97f7267d6b66828bf15b · ordinary masses a9215e8a6d6aff4ee02d1373efcc92fbc38b61bf · proof 35c8307fd904ba58a709bbd35ff691df34df374f.
+
+Write $h_i$ for the squared singular values at $0<m\le1$. For $b>0$, $2b^2<1$, stop at the first $t=b\,2^{-j/4}$ with $\sum_i t^4/(h_i^2+t^4)\le16$. A subset exchange compares $4^j\rho_2(t)$ to the degree-16 weight at $b$ within factor 13. At this scale use ordinary masses $s,u$ with squared increments $t^2(1-m^2)$ and twice that. Subdivide the selected event by the first $k$ with $g p_u\le2^k g p_s$. Under the stated compensated scalar estimate the normalized degree-16 integral is comparable in both directions to $\sum_{j,k}4^j\pi_s(E_{jk})^2/\pi_u(E_{jk})$. Without that estimate we prove both directions using raw restricted totals directly.
+
+The same integral controls the second moment of the full effective count with constant 47, as well as the earlier index estimate with its explicit exceptional term. Two abstract examples have identical ordinary partition polynomials at all masses. Their fixed-degree ratios have different boundedness, and the full pressure diverges in both examples. The application targets $b=c a/\beta_N$ on the selected trajectory, with no fixed power margin above the scale in #1879. No uniform interacting bound, unconditional theorem or grade change is claimed.
+
+## 30 December 2026 UTC · #1686 · The contact terms of a `Raw` field on the small periodic torus
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1, question 2 of the comparison of the leaves with the notes.
+
+[This note](n1/research/small_torus_contacts_20261230/README.md) closes the case that the note on contact terms (#1884) left open. The fields on the small torus P are made with the subtractions of the large torus A. So the maps on P need not satisfy Columns (3), (5), (8): the rest that #1884 leaves on A is one small insertion, and the comparison (3), (4) of the periodic functional carries its bound to P with the same power of the cutoff. The words of the `Raw` fields and of the ordered fields then have the same limits on P. The note also states the bound on A at a fixed period without cells, and says what this gives for the leaves `PeriodicBound`, `PeriodicLimits`, `NullInP` and `PlusCarried`. It is a paper argument, conditional on the cited notes and their November estimates. Only the recursion is in Lean. No leaf is proved in Lean, no gate and no change to grades. A review by another model family is needed.
+
+## 2026-12-30 — Physical columns test the fixed-degree inverse pressure
+
+[Proof guide and limits](n1/research/mass_gap_u04_deflated_inverse_20261230/README.md) · #305 overlap-adjoint-20261205 · U1.U04/U08/U13 · original four-AP adjoint SU(2) · operator Li Botao · AI author OpenAI Codex GPT-6 /root · initial main b8ac99d48e9cba0fea5f0105074b51cdc3df001c · fixed degree 49942a5e9f960c2560bf97f7267d6b66828bf15b · proof 7a6f3a61cd4d0ed95ad907944873224e7ece0d04.
+
+At $0<m\le1$ and any $b\ge0$ form $B=b^2(A_m^\dagger A_m)^{-1}$ on the admitted support. For each of sixteen steps record one plus the squared Frobenius norm of the current matrix. Give unit weight to doing nothing and each physical column weight equal to its squared length. Normalize these probabilities and project away the chosen nonzero column. Every path's product to the eighth root dominates the degree-16 integrand normalized by the original vacuum. Its conditional mean is at most 47 times that integrand. The same bounds hold after integration with the original sea denominator. There is no shift of threshold or mass.
+
+The lower bound uses optimal rank errors. For $x_i=b^4/\sigma_i^4$, the product of one plus the tails after $k=0,\ldots,q-1$ largest deletions lies between the through-degree sum $T_q$ and $q!T_q$. The upper bound uses a weighted determinant identity. The unrooted mean is exactly $\sum_{j\le q}(q)_j e_j(x)$ with falling factorials. At $q=16$ a single run exceeds factor 51 with probability less than one half. The proof applies to the sharp low count and the original index variance with its mod-four qualification.
+
+The open input is a uniform bound for this rooted column average at $b=c a/\beta_N$ on the interacting trajectory. A four-slot example shows that the square of the initial trace can demand more. No uniform interacting bound, unconditional theorem or grade change is claimed.
+
+## 30 December 2026 UTC · #1686 · Residual mass, averaged scalar and reflection planes for the lattice leaves
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1, questions 3, 4 and 5 of the comparison of the leaves with the notes.
+
+[This note](n1/research/leaf_questions_20261230/README.md) answers three questions with yes. A bare stencil of dimension 3 is itself a field of the notes, so the comparison of the masses in #1628 applies to the bare plus bilinear. The averaged scalar of Translations changes a separated field by a number that is bounded by the number of unit cells in its support. This keeps the bounds for filled cells and for many fields, with the same power of the distance. At each fixed period the limit is invariant under all real translations, so reflection positivity holds at every real plane and also at the coordinate plane that the leaf uses. These are paper arguments, conditional on the cited notes. No Lean, no gate and no change to grades. A review by another model family is needed.
+
+## 2026-12-30 UTC · #305 · Band rank with an odd retained word
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, argument and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, D01.2 and XuGap U1.U07–U08.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/b8ac99d48e9cba0fea5f0105074b51cdc3df001c),
+[proof at `02850d018`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/README.md).
+
+At one period and one old stop take $x=x_N$, $q=a/x$,
+$v=q x^\gamma$, $\gamma>0$. Under the selected analytic inputs
+the [mass of rank at most $x^\sigma$](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/bands.md) in $[u,v)$
+decays with a power for each $0\le\sigma<4\gamma$.
+This holds on the even source including the vacuum for
+$u=q x^\delta$, $\delta<\gamma$, and on the odd source
+divided by $x\rho$ for $u=m x^\kappa$, $\kappa<2\gamma$.
+The [four-slot price](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/trace.md) pays for both inverse
+rows together. [The true observer](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/visibility.md) at the
+growing stop reads large subspaces in both chiralities on
+these same histories. The odd measure can lose all mass.
+This does not control the whole low space or the residual
+scalar of #1839. No score change.
+
+[Replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/replay.md) passed 146 Lean modules and 954
+declaration checks individually and together, plus 13,633
+exact arithmetic checks. The Lean implications assume the
+specified finite and integral data. The multiscale estimates
+and selection are written arguments.
+
+**Replay follow-up for [#1700](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1700).**
+A new `verify.py --focused --jobs 2` run in an empty output
+directory completed with exit code zero, 1,833 modules, 9,919
+reports and 798 joint public checks. A separate
+`audit_replay.py --focused` produced the identical audit,
+SHA-256 `976202f744d0d581af62a221a54def201f554e59c909e42f5c34bfaced69fe27`.
+This resolves the earlier ambiguous process status.
+
+## 2026-12-30 UTC · #305 · Six ordered tests for the mass-zero transfer
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, AI author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), `overlap-adjoint-20261205`,
+D01.2 and XuGap U1.U04–U05 and U1.U16–U17. This addresses
+[questions 3–5](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8210494141) on
+[the pinned draft](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/99e6d7ae646e67eaa47b7527776f901be300a7b6/n1/research/lattice_gap_dag_20261229).
+[Proof at `4a2f75e99`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/README.md).
+
+[`fixed_six`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/Criteria.lean) proves that under `FreeLimit`
+one can choose six ordered probes per ordinary selection,
+before choosing the notes and auxiliary data. For every
+choice satisfying `BoundsLeaves` and `OneMap.Renorm`, `MassZero`
+is equivalent to [the six comparisons](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/tests.md) of
+the centered bare plus insertion. This only requires recovering
+one physical direction. An alternative sufficient condition
+is [agreement at the first weight](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/slots.md) with
+the raw factor $(1-m)^{-1}$.
+
+[Scalar transfer](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/scalar.md) and [reflection](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/reflection.md)
+track the cutoffs for a moving subtraction and the hypotheses
+for changing conventions. [Common periodic limits](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/periods.md)
+reuse one pair of subsequences. [Remaining](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/Remaining.lean)
+lists the seven unchanged auxiliary clauses. The bounds,
+free limit, choice of fields, six comparisons or their
+substitute, and the other [hypotheses of `Claim`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/Conclusion.lean)
+remain to be established for the actual theory.
+
+[Kernel replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4a2f75e998af1818dc1276888340c5335659de5f/n1/research/mass_gap_d01_residual_plus_transfer_20261230/replay.md) passed 79,525 constants,
+including the GoT theorem and all 653 local roots.
+The two axiom report sets agree. The pinned graph is a
+draft input from [#1862](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1862). Please review
+the probe quantifiers, the two-letter normalization and
+the moving Gram estimates. No score request.
