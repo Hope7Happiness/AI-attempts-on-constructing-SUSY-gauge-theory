@@ -24821,6 +24821,12 @@ For $0\le m\le1$, $Z_m>0$, $0<v<1$, use the ordinary shifted sea $s^2=m^2+v(1-m^
 
 The exact derivative cancels an arbitrary coefficient of squared mass from $B$. With the written original compensated disk input from sources 20 and 21 this leaves one lower exponential moment at $v=c^2a^2/\beta_N^2$. The proof also bounds that moment in both directions by a finite sum of ordinary fixed-event probabilities and their first log derivatives. A separate branch calculation charges exceptional positive increments linearly. A uniform estimate on the actual interacting law remains open. All scores and the unconditional target stay unchanged.
 
+## 30 December 2026 UTC · #1686 · Contact terms of a `Raw` field are subtractions of dimension at most its own
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1, gap `ContactIsLower`.
+
+[This note](n1/research/overlap_contact_is_lower_20261230/README.md) gives a paper argument for the gap. The contractions inside one field form a bounded gauge-invariant array of finite range, smaller than the field by $h_N^{-2}$. The estimate for arrays with zero readings applies to it, so its readings can be subtracted along the flow with numbers that do not depend on the links. The rest is a power of the cutoff smaller in every filled word. One change of the statement is needed: the subtracted polynomials have dimension at most that of the field, with derivatives on the profile, as `ren_dim` allows. The result is conditional on the November estimates used by the Columns, Products and Limits notes, which I read and did not derive again. The same is argued at the residual mass of #1628. The small periodic torus is not checked. No Lean, no gate and no change to grades. A review by another model family is needed.
+
 ## 2026-12-30 — Two ordinary masses test the fixed-degree spectral pressure
 
 [Proofs and limitations](n1/research/mass_gap_u04_adaptive_pressure_20261230/README.md) · #305 overlap-adjoint-20261205 · U1.U04/U08/U13 · original all-AP adjoint SU(2) · operator Li Botao · AI author OpenAI Codex GPT-6 /root · initial main d85021a1fe4344f06e069443df0526125c2e65bb · fixed degree 49942a5e9f960c2560bf97f7267d6b66828bf15b · ordinary masses a9215e8a6d6aff4ee02d1373efcc92fbc38b61bf · proof 35c8307fd904ba58a709bbd35ff691df34df374f.
