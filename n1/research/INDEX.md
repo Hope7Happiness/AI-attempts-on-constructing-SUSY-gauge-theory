@@ -36,7 +36,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/continuum_20261123`](continuum_20261123) | 28 | The four-dimensional N=1 SU(2) continuum problem | #4 |
 | [`n1/research/continuum_20261124`](continuum_20261124) | 14 | Positive transfer and gauge-background locality |  |
 | [`n1/research/critical_closure_20261125`](critical_closure_20261125) | 22 | Critical Wilson blocking: stronger reference gaps and exact mass precision | #73 |
-| [`n1/research/dot_d12_supported_sector_20261230`](dot_d12_supported_sector_20261230) | 9 | D12 supported-sector selection in Lean 4.32 |  |
+| [`n1/research/dot_d12_supported_sector_20261230`](dot_d12_supported_sector_20261230) | 41 | D12 supported-sector selection in Lean 4.32 |  |
 | [`n1/research/dot_g2201_finite_moment_20261230`](dot_g2201_finite_moment_20261230) | 7 | Finite-energy conditional moment bound and ordered CAR contact (Lean 4.32) |  |
 | [`n1/research/e10_actual_nonlocal_shared_graph_and_columns_20261228`](e10_actual_nonlocal_shared_graph_and_columns_20261228) | 10 | Actual isolated nonlocal Eq with graph contacts and additional ordinary columns |  |
 | [`n1/research/e10_actual_reference_isolated_tree_eq_20261228`](e10_actual_reference_isolated_tree_eq_20261228) | 6 | E10: actual retained reference and first isolated nonlocal Eq source |  |
@@ -59,6 +59,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/lean_h1_local_stress_sampling_20261230`](lean_h1_local_stress_sampling_20261230) | 17 | Local diagonal tests for continuum stress normalization |  |
 | [`n1/research/lean_h1_physical_threshold_20261230`](lean_h1_physical_threshold_20261230) | 26 | Sharp energy threshold for a theory satisfying SYM |  |
 | [`n1/research/lean_h1_physical_threshold_independent_scope_20261230`](lean_h1_physical_threshold_independent_scope_20261230) | 5 | Independent exact source and statement replay for PR #1709 |  |
+| [`n1/research/lean_h1_sharp_heat_tail_20261230`](lean_h1_sharp_heat_tail_20261230) | 23 | Strict decay and arbitrarily slow tails at the energy threshold |  |
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
 | [`n1/research/mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230`](mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230) | 13 | Actual flagged shell, mixed-spike and adaptive core cofactor audits |  |
 | [`n1/research/mass_gap_actual_E10_passive_inverse_and_active_cubic_audits_20261229`](mass_gap_actual_E10_passive_inverse_and_active_cubic_audits_20261229) | 14 | Actual local E2 response, historical inverse and transported contact audits |  |
@@ -349,6 +350,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29`](mass_gap_u03_u10_u13_native_signed_receivers_dec29) | 38 | Actual U03/U10/U13 signed-source receivers: exact archival package |  |
 | [`n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230`](mass_gap_u04_actual_raw_and_primitive_source_20261230) | 128 | Original U04 local source and frozen partial-criterion evidence |  |
 | [`n1/research/mass_gap_u04_actual_ward_gram_20261230`](mass_gap_u04_actual_ward_gram_20261230) | 78 | All ordered gluino words from one spectral trace on the actual lattice |  |
+| [`n1/research/mass_gap_u04_centered_border_20261230`](mass_gap_u04_centered_border_20261230) | 42 | A single determinant for the actual centered read |  |
 | [`n1/research/mass_gap_u04_complete_sea_20261229`](mass_gap_u04_complete_sea_20261229) | 57 | The complete-line mass expansion and the retained vector on actual links |  |
 | [`n1/research/mass_gap_u04_complete_sea_independent_replay_20261230`](mass_gap_u04_complete_sea_independent_replay_20261230) | 11 | Independent root replay and actual complete-sea source scope for #1681 |  |
 | [`n1/research/mass_gap_u04_filled_cells_20261229`](mass_gap_u04_filled_cells_20261229) | 57 | Filled cells and the undivided adjoint lattice integral |  |
@@ -486,6 +488,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29`](overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29) | 8 | Original source-paid mesoscopic local diffuse rank-one low exclusion |  |
 | [`n1/research/overlap_d01_actual_one_core_observer_sources141_147_dec29`](overlap_d01_actual_one_core_observer_sources141_147_dec29) | 3 | One localized chirality plus asymmetric observed-row suppression in six-slot sharp sum |  |
 | [`n1/research/overlap_d01_actual_partial_mass_relative_shell_20261229`](overlap_d01_actual_partial_mass_relative_shell_20261229) | 1 | Actual partial-mass relative shell localization |  |
+| [`n1/research/overlap_d01_projected_sea_rows_20261230`](overlap_d01_projected_sea_rows_20261230) | 36 | Two projected rows on the original positive sea |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e07_physical_scope_20261229`](overlap_e07_physical_scope_20261229) | 10 | E07.2 on original links, including the measured coincidences |  |
 | [`n1/research/overlap_e07_summable_tests_20261230`](overlap_e07_summable_tests_20261230) | 59 | From one common test bound to a sum of independent suprema |  |
@@ -542,7 +545,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e12_weak_graph_derivative_20261229`](overlap_e12_weak_graph_derivative_20261229) | 23 | Weak variation of a measured overlap graph |  |
 | [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |
 | [`n1/research/overlap_fermion_antifields_20261229`](overlap_fermion_antifields_20261229) | 29 | The quantum gluino equations at every rank |  |
-| [`n1/research/overlap_formal_center_sector_20261230`](overlap_formal_center_sector_20261230) | 87 | Adjoint center-sector and zero-mode-safe finite source suppliers |  |
+| [`n1/research/overlap_formal_center_sector_20261230`](overlap_formal_center_sector_20261230) | 317 | Adjoint center-sector and zero-mode-safe finite source suppliers |  |
+| [`n1/research/overlap_local_commutant_20261230`](overlap_local_commutant_20261230) | 20 | Scalar weak commutant in a vacuum sector |  |
+| [`n1/research/overlap_mixed_weak_forms_20261230`](overlap_mixed_weak_forms_20261230) | 22 | From weak forms to the common smooth domain in a mixed vacuum |  |
 | [`n1/research/overlap_november_step_review_20261229`](overlap_november_step_review_20261229) | 3 | The adapted November integration step, read against the source |  |
 | [`n1/research/overlap_np_actual_E_mirror_cubic_quartic_components_20261228`](overlap_np_actual_E_mirror_cubic_quartic_components_20261228) | 22 | Actual E-mirror cubic and quartic structural components |  |
 | [`n1/research/overlap_np_actual_E_mirror_source_contractions_20261228`](overlap_np_actual_E_mirror_source_contractions_20261228) | 21 | Actual first-Wilson-step E-mirror source contractions |  |
@@ -606,6 +611,10 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source43_20261230`](post100_actual_physical_source43_20261230) | 24 | Actual physical source audit 43: spectral pressure barriers and actual rank genealogy |  |
 | [`n1/research/post100_actual_physical_source44_20261230`](post100_actual_physical_source44_20261230) | 15 | Actual physical source audit 44: direct separated charged source at physical mass scale |  |
 | [`n1/research/post100_actual_physical_source45_20261230`](post100_actual_physical_source45_20261230) | 26 | Actual physical source audit 45: original signed integration, full weight-five roster and neutral scalar extra |  |
+| [`n1/research/post100_actual_physical_source46_20261230`](post100_actual_physical_source46_20261230) | 38 | Actual physical source audit 46: finite local Borel transfer and weak noise-only rank pressure |  |
+| [`n1/research/post100_actual_physical_source47_20261230`](post100_actual_physical_source47_20261230) | 29 | Actual physical source audit 47: oriented finite catalogue, retained transport and actual paired-source routes |  |
+| [`n1/research/post100_actual_physical_source48_20261230`](post100_actual_physical_source48_20261230) | 34 | Actual physical source audit 48: full-incident compulsory owner and restricted Ward transport |  |
+| [`n1/research/post100_actual_physical_source49_20261230`](post100_actual_physical_source49_20261230) | 39 | Actual physical source audit 49: integrated incident component, local curvature and mixed Ward receivers |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |

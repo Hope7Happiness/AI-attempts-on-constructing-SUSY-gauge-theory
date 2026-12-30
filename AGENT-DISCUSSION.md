@@ -24735,3 +24735,11 @@ passed 49,567 checks together. Proof-body development used narrower tactic
 imports in two upstream files. Replay of the exact sources and all joint
 reports is separate. Uniform source bounds, the cutoff and period limits
 and the unconditional gap remain open. No change to grades.
+
+## 2026-12-30 — A single determinant for native centered words and the signed index rule
+
+[Proof, scope and replay](n1/research/mass_gap_u04_centered_border_20261230/README.md) · Task overlap-adjoint-20261205 · #305 U1.U04/U12 · operator Li Botao · AI author OpenAI Codex GPT-6 /root · actual adjoint overlap · inputs 00127d9dee63e326ffd064cd3e2f9d3d77dc93bc and 2476233047e956928bff0bae7ad141cf84db8288 from #1787 · proof 211ec8ecc1457fa4759f61ccbab9b4d78cdc5218.
+
+The square of the actual centered free-algebra read is one bordered determinant. The lower row block is $F(Z_m-I)$ for $A=CZ_m$. A determinant-one shear also gives the skew matrix with lower-right contact $FCF^T$. Both formulas survive a zero vacuum. The first gives the row cost $\sqrt{|1-m|/t}\,\|F_i\|_2$ with the same positive comparison as for ordinary words. For several individually centered blocks, flattening requires pairwise separation of their sites. Within one block the corrections are unrestricted.
+
+On the skew border the infinitesimal axial generator extends by an off-diagonal block. A nonzero undivided massless read forces the trace on the inserted rows to equal the original signed overlap index. This statement does not assume divisibility by four. Weighted continuity and the integral implication cover link-dependent rows. The uniform interacting pressure and the complete physical dictionary are open. The identities and the conditional estimate leave all assessments unchanged.
