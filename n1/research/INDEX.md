@@ -551,12 +551,15 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_np_signed_bridge_20261228`](overlap_np_signed_bridge_20261228) | 13 | Conditional same-physical signed curvature-square action and relative BV first jet |  |
 | [`n1/research/overlap_np_undivided_finite_assay_20261228`](overlap_np_undivided_finite_assay_20261228) | 3 | Original undivided finite lower Ward assay |  |
 | [`n1/research/overlap_np_unexpanded_scalar_wave_20261228`](overlap_np_unexpanded_scalar_wave_20261228) | 2 | Original unexpanded scalar and wave fit |  |
+| [`n1/research/overlap_odd_locality_20261230`](overlap_odd_locality_20261230) | 47 | Odd locality from even locality, supersymmetry and the invariant line |  |
 | [`n1/research/overlap_order_integration_review_20261229`](overlap_order_integration_review_20261229) | 4 | The integration step at any fixed order, read against November |  |
 | [`n1/research/overlap_ordered_charge_products_20261230`](overlap_ordered_charge_products_20261230) | 60 | Ordered products of localized charges on the original local domain |  |
 | [`n1/research/overlap_quantum_supercharge_rigidity_20261229`](overlap_quantum_supercharge_rigidity_20261229) | 32 | The higher quantum supercharges are fixed by the first one |  |
+| [`n1/research/overlap_spectrum_condition_20261230`](overlap_spectrum_condition_20261230) | 24 | The forward spectrum condition from the mixed charge algebra |  |
 | [`n1/research/overlap_spinor_trace_recovery_20261230`](overlap_spinor_trace_recovery_20261230) | 39 | Stress traces, symmetry and conservation from the two spinor traces |  |
 | [`n1/research/overlap_stress_translation_20261230`](overlap_stress_translation_20261230) | 34 | Translating every field with the localized stress tensor |  |
 | [`n1/research/overlap_stress_translation_independent_scope_20261230`](overlap_stress_translation_independent_scope_20261230) | 2 | Exact independent conditional stress translation intake |  |
+| [`n1/research/overlap_translation_core_20261230`](overlap_translation_core_20261230) | 24 | A common core for all polynomials in the translation generators |  |
 | [`n1/research/overlap_vacuum_recovery_20261230`](overlap_vacuum_recovery_20261230) | 21 | Recovering vacuum and mirror clauses of the physical interface |  |
 | [`n1/research/post100_actual_physical_source19_20261230`](post100_actual_physical_source19_20261230) | 19 | Actual slow moving comparator low-source geometry on a coherent smooth hierarchy (not only a near-flat toron p |  |
 | [`n1/research/post100_actual_physical_source20_20261230`](post100_actual_physical_source20_20261230) | 26 | Actual original numerical mass pressure is quadratic up to a uniformly bounded all-order remainder on the c/β  |  |
@@ -566,10 +569,17 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source24_20261230`](post100_actual_physical_source24_20261230) | 22 | Source packet 24 — corrections, read before using the original notes |  |
 | [`n1/research/post100_actual_physical_source25_20261230`](post100_actual_physical_source25_20261230) | 15 | Source packet 25 — affine-profile scope correction |  |
 | [`n1/research/post100_actual_physical_source26_20261230`](post100_actual_physical_source26_20261230) | 22 | Charge convention clarification, exact prior logical example retained |  |
+| [`n1/research/post100_actual_physical_source27_20261230`](post100_actual_physical_source27_20261230) | 19 | Actual physical-source audit 27: filled cells, rectangular gap, eigenphase and fitted profiles |  |
+| [`n1/research/post100_actual_physical_source28_20261230`](post100_actual_physical_source28_20261230) | 21 | Actual source audit 28: near-microscopic spectrum, positive kinetic form and axial phase Hessian |  |
+| [`n1/research/post100_actual_physical_source29_20261230`](post100_actual_physical_source29_20261230) | 24 | Actual source audit 29: local dark reconstruction, linear current-scale reset and charged index sector |  |
+| [`n1/research/post100_actual_physical_source30_20261230`](post100_actual_physical_source30_20261230) | 21 | Actual source audit 30: guarded-to-unguarded local transfer and index-sector concentration |  |
 | [`n1/research/post100_pr1718_review`](post100_pr1718_review) | 2 | PR #1718 exact ordered localized charge product scope |  |
 | [`n1/research/post100_pr1737_review`](post100_pr1737_review) | 1 | PR #1737 exact current conservation and conditional gap interface independent scope |  |
 | [`n1/research/post100_pr1743_review`](post100_pr1743_review) | 3 | PR #1743 exact independent scope |  |
 | [`n1/research/post100_pr1749_review`](post100_pr1749_review) | 3 | PR #1749 exact independent scope |  |
+| [`n1/research/post100_pr1755_review`](post100_pr1755_review) | 1 | PR 1755 exact source intake: odd locality in the selected sector |  |
+| [`n1/research/post100_pr1759_review`](post100_pr1759_review) | 3 | PR 1759 exact source intake: forward spectrum from mixed charge algebra |  |
+| [`n1/research/post100_pr1762_review`](post100_pr1762_review) | 1 | PR 1762 exact source intake: common translation polynomial core |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
 | [`n1/research/shaoyang_b08_correlated_histories_p03_20261201`](shaoyang_b08_correlated_histories_p03_20261201) | 27 | B08 P03: shared-exterior covariance and actual two-history inverse tails |  |
