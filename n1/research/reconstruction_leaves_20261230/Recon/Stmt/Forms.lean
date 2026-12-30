@@ -65,11 +65,6 @@ def HeatFlow : Prop :=
   ∀ (H : Type) [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] (U : PoincareRep H), U.SpectrumIn forwardCone →
     ∀ κ, IsHeat κ → ∀ v : H, ∃ u : ℂ → H, DifferentiableOn ℂ u {z | 0 < z.im} ∧ ∀ (t σ : ℝ), 0 < σ → u (t + σ * I) = U.trans (t • e0) (heat U κ σ v)
 
-/-- For `Smeared`: a vector with finite energies is smooth. -/
-def SmoothCriterion : Prop :=
-  ∀ (H : Type) [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] (U : PoincareRep H), U.SpectrumIn forwardCone →
-    ∀ v : H, (∀ k, ∃ C : ℝ, ∀ w : U.smooth, ‖⟪(U.energy k w : H), v⟫_ℂ‖ ≤ C * ‖(w : H)‖) → v ∈ U.smooth
-
 /-! ## Steps for `FormOfLabel` and the laws of the form -/
 
 /-- Words. A word with the label `V` near time zero has a smooth density in the position of `V`. -/

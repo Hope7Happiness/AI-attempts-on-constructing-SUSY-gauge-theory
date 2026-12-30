@@ -11,7 +11,9 @@ from Euclidean correlation functions to a quantum theory. They are general: no l
 | `WordSpace` | Correlation functions with the Euclidean axioms have a Hilbert space. It is spanned by the classes `[F]` of words `F` at positive times, with inner product `⟨[F], [K]⟩ = S(F' K)`, where `F'` is the reflected word | proved: `Recon.wordSpace` (`Recon/Proof/WordSpace.lean`) |
 | `TubeFunction` | In a theory with the spectrum condition a vacuum expectation value of fields is the boundary value of one function, holomorphic in the forward tube. Its averages at Euclidean points are matrix elements of the smearing with one Schwartz function, which does not depend on the theory | proved: `Recon.tubeFunction` (`Recon/Proof/TubeFunction.lean`) |
 | `TubeContinuation` | For the theory of the correlation functions `G`, the function of `TubeFunction` has the values `G` at Euclidean points in time order | proved: `Recon.tubeContinuation` (`Recon/Proof/TubeContinuation.lean`) |
-| `RealTimeFields` | The Hilbert space of the words carries fields at real time with energy bounds, and their matrix elements continue to the words | in work: nodes in `Recon/Stmt/Fields.lean` and `Recon/Stmt/Forms.lean`, composition `Recon.realTimeFields_of_nodes` |
+| `RealTimeFields` | The Hilbert space of the words carries fields at real time with energy bounds, and their matrix elements continue to the words | proved: `Recon.realTimeFields` (`Recon/Proof/RealTimeFields.lean`) |
+| `CovariantCyclic` | These fields are covariant under the Poincaré group, and the vacuum is cyclic and unique | in work: nodes in `Recon/Stmt/Lorentz.lean`, composition `Recon.covariantCyclic_of_nodes` |
+| `Swap` | Two fields at spacelike distance commute or anticommute | in work: nodes in `Recon/Stmt/Swap.lean`, composition `Recon.swap_of_nodes` |
 
 `WordSpace` takes four clauses of `Axioms`: `points.kernel`, `refl.positive`, `refl.real` and `refl.star_star`. The new part is the form on finite combinations
 of words. Its completion is upstream's `originalU05OSCompletion851`.
@@ -25,6 +27,14 @@ of `Fields` and the spectrum condition, no locality and no Lorentz covariance. S
 `TubeContinuation` is split in `Recon/Stmt/Points.lean`. A word of point-like functions gives a vector for each point of the tube (`Tower`, `PointVectors`), with the heat
 operator `exp(-εH)` between neighbours. The operator of one field between two heat operators is found by continuation in one time variable from the matrix elements that
 `Quantized` gives (`OneField`), and the word at Euclidean points is the product of these operators.
+
+`RealTimeFields` is split in `Recon/Stmt/Fields.lean` and `Recon/Stmt/Forms.lean`. The field of a label is first constructed between two heat operators: `P ε = exp(-εH) φ(0) exp(-εH)`
+is a bounded operator for each `ε > 0` (`FormOfLabel`), because a word with the label near time zero has a smooth density, and the axiom `bound` gives a power of `1/ε`
+(`DensityBound`). A Taylor formula in `ε` then removes the heat operators at the price of powers of the energy (`FieldOfForm`). Linearity, adjoint, derivative and matrix
+elements follow from the same facts about words.
+
+`CovariantCyclic` and `Swap` use no theorem on the complex Lorentz group. A Lorentz map is a product of rotations of space and boosts along the axes. A boost is continued from
+small Euclidean rotations. For the exchange one small Euclidean rotation moves a spacelike pair into the tube of both orders.
 
 What this does not say: that lattice limits satisfy `Axioms`. That is what other leaves are for. `TubeFunction` takes the operators as given.
 

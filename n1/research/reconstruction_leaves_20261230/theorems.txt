@@ -1,3 +1,4 @@
 wordSpace : LatticeDag.FieldNodes.WordSpace
 tubeFunction : LatticeDag.Sectors.TubeFunction
 tubeContinuation : LatticeDag.FieldNodes.TubeContinuation
+realTimeFields : LatticeDag.FieldNodes.RealTimeFields
