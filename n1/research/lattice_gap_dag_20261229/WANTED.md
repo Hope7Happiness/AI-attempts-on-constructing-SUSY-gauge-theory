@@ -1,12 +1,27 @@
-# Open leaves
+# The leaves
 
-Each row is one Lean proposition that is **not proved on `main`**. 21 of the 78 have a Lean proof that is not merged: 15 by upstream, in open PRs
-([#1832](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1832), [#1833](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833), [#1849](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1849), [#1852](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1852), [#1857](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1857), [#1861](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1861), [#1869](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1869), [#1876](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1876), [#1898](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1898), [#1933](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1933), [#1941](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1941)),
-and `WordSpace`, `TubeFunction`, `TubeContinuation`, `RealTimeFields`, `CovariantCyclic` and `Swap` by us ([#1908](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1908)). With them the nodes `SectorExpansion` and `AuxiliaryTransfer` of #1713 have no open leaf left.
-Anyone may take a free one. Please write one line with its name on [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686) before you start.
+This file lists 78 leaves. **26 of them are proved in Lean on `main`** (merged with [#1978](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1978)); the other 52 are open.
+
+| proved leaves | package |
+|---|---|
+| `WordSpace`, `TubeFunction`, `TubeContinuation`, `RealTimeFields`, `CovariantCyclic`, `Swap`, `PoincareAction`, `CentralMeasure`, `SectorFibres`, `LorentzFixed` | `reconstruction_leaves_20261230` |
+| `GridTranslation D.raw`, `SeamTranslation D.raw`, `ReflectedIntegral` | `lattice_moves_20261230` |
+| `ProductsDense`, `JointSmearing`, `ConstantPair` | `schwartz_kernel_20261230` |
+| `FieldAtPoint`, `ProductsConverge` | `point_forms_20261230` |
+| `Localization` | `sector_root_20261230` |
+| `LimitFormBounded` | `limit_form_bounded_20261230` |
+| `SectorVacuum` | `sector_vacuum_20261230` |
+| `SectorCharges` | `sector_charges_20261230` |
+| `FluxAtRealTime` | `flux_real_time_20261230` |
+| `TorusSum` | `torus_ward_sum_20261230` |
+| `LocalWard`, `ShellLimit` | `shell_transfer_20261230` |
+
+They are still written as hypotheses of `final_of_leaves`. With them the nodes `SectorExpansion`, `AuxiliaryTransfer` and `Disintegration` of #1713 have no open leaf left.
+Rows below that name a branch or a pull request for one of these 26 were written before the merge.
+
+Anyone may take a free one of the open ones. Please write one line with its name on [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686) before you start.
 
 `CONSISTENCY.md` compares the text of every leaf with the sentence of the notes that it stands for. `CORE.md` lists the leaves that need physics input and leaves out the rest. `STATEMENTS.md` gives the exact Lean proposition and the premises of each leaf.
-The 21 include `ReflectedIntegral`, which is a leaf but no hypothesis of the final theorem; without it they are 20 of 77.
 77 of the leaves are hypotheses of `final_of_leaves` or `final_of_core`. The other one, `ReflectedIntegral`, helps to choose the maps of `Renorm` (`null_refl`).
 
 ## Leaves without a paper proof
@@ -23,12 +38,12 @@ The 21 include `ReflectedIntegral`, which is a leaf but no hypothesis of the fin
 ## Leaves that need no lattice estimate and have a paper proof
 
 Closed statements about one theory, or about Euclidean functions with stated properties. No link field and no renormalization group occurs.
-The six about Euclidean functions (`WordSpace`, `TubeFunction`, `TubeContinuation`, `RealTimeFields`, `CovariantCyclic`, `Swap`) are proved in #1908.
+The six about Euclidean functions (`WordSpace`, `TubeFunction`, `TubeContinuation`, `RealTimeFields`, `CovariantCyclic`, `Swap`) are proved.
 
 | leaf | paper proof | size | who |
 |---|---|---|---|
-| `PoincareAction` | OA Schedule rotations Thm 3; Schedule symmetry Thm 4 (b) | large | proved in Lean by us, branch `work/poincare-action-20261230` |
-| `SectorFibres`, `CentralMeasure` | OA Sectors Thm 3 (a) | large, Mathlib has no direct integral of Hilbert spaces | both proved in Lean by us, branches `work/sector-fibres-20261230`, `work/central-measure-20261230` |
+| `PoincareAction` | OA Schedule rotations Thm 3; Schedule symmetry Thm 4 (b) | large | proved on `main` |
+| `SectorFibres`, `CentralMeasure` | OA Sectors Thm 3 (a) | large, Mathlib has no direct integral of Hilbert spaces | both proved on `main` |
 | `SectorVacuum` | OA Sectors Thm 3 (c) | | proved in Lean, [#1941](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1941) |
 | `SectorCharges` | OA Sectors Thm 3 (b) | | proved in Lean by upstream, #1951 |
 
@@ -36,9 +51,9 @@ For `CentralMeasure` and `SectorFibres`, `dot_d12_supported_sector_20261230` (Le
 **Claimed by us, text frozen:** `AverageClosed` (Ring §6): closed, about every theory with nine stated properties; `AnalyticMoment` (Vacuum energy, Lemma 6 (a)): closed, about one holomorphic function.
 
 **Not in the list:**
-- `LorentzFixed` (U10; claimed by us with unchanged text, by an argument in real time): the paper proof of the notes starts from Euclidean words, the leaf from real time. The first step is the continuation to Euclidean points (theorem of Bargmann, Hall and Wightman); the paper has one paragraph on it.
-- `FluxAtRealTime` and `WardAtRealTime`: closed; one argument for both, OA `overlap_locality_dec26.md` Theorem 2. The first is proved in Lean by upstream ([#1933](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1933), without the premise `e = 0`).
-- `Chessboard` (claimed by upstream, text unchanged): needs no new estimate, because all of them are among its premises, but it is about the torus and the lattice. The note uses cells of side 1/2, the leaf cells of side `2 m a₀`.
+- `LorentzFixed` (U10; proved on `main` with unchanged text, by an argument in real time): the paper proof of the notes starts from Euclidean words, the leaf from real time. The first step is the continuation to Euclidean points (theorem of Bargmann, Hall and Wightman); the paper has one paragraph on it.
+- `FluxAtRealTime` and `WardAtRealTime`: closed; one argument for both, OA `overlap_locality_dec26.md` Theorem 2. The first is proved in Lean by upstream ([#1933](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1933), without the premise `e = 0`). `WardAtRealTime` is claimed by upstream; its text is frozen.
+- `Chessboard` (proved in Lean by upstream, not merged yet; text unchanged): needs no new estimate, because all of them are among its premises, but it is about the torus and the lattice. The note uses cells of side 1/2, the leaf cells of side `2 m a₀`.
 
 ## For which data does a leaf hold?
 
@@ -263,7 +278,7 @@ Notes are in `n1/research/overlap_adjoint_20261205/`. Short names:
 | Lean name | wanted | paper source | closest merged theorem | what is missing | who |
 |---|---|---|---|---|---|
 | `WordSpace` | the Hilbert space of words at positive times | Operators §1; Generation §1 | `originalU05OSCompletion851` (3341582b6) | the form on words of fields as input; short | **proved in Lean by us** in [#1908](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1908), not merged |
-| `PoincareAction` | the Poincaré group acts, invariant vacuum, spectrum in the forward cone | Generation Cor. 2; Forward cone Thm 2; Symmetry Thm 4 (b) | `originalU05ConeBandsAssemble851` (ae5e567dc), `originalRNMultiplierRep851` | cone bands and multiplier are hypotheses; no Euclidean rotations | proved in Lean by us, branch `work/poincare-action-20261230` |
+| `PoincareAction` | the Poincaré group acts, invariant vacuum, spectrum in the forward cone | Generation Cor. 2; Forward cone Thm 2; Symmetry Thm 4 (b) | `originalU05ConeBandsAssemble851` (ae5e567dc), `originalRNMultiplierRep851` | cone bands and multiplier are hypotheses; no Euclidean rotations | proved on `main` |
 | `RealTimeFields` | fields as operators at real time with energy bounds; null labels give zero | Operators Thms 1, 2, (1)-(5) | `originalU06ActualSmear_adjoint851` (59425a255) | one bounded observable only | **proved in Lean by us** in [#1908](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1908), not merged |
 | `CovariantCyclic` | the Lorentz group moves the fields; local vectors are dense in the norm (all powers of the energy follow, #1762) | Operators Thm 3 (a) (6), (c) | `originalRNMultiplierRep851` | no fields there | **proved in Lean by us** in [#1908](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1908), not merged |
 | `TubeContinuation` | vacuum expectation values continue to the tube, with values `G` at Euclidean points | Operators §6 (26), Thm 3 (c) | `LatticeGap.continues_unique` (ours) | existence | **proved in Lean by us** in [#1908](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1908), not merged |

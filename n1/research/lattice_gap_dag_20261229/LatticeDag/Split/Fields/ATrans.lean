@@ -10,7 +10,7 @@ open Filter Topology Function MeasureTheory Complex GoT LatticeGap LatticeGap.Xi
 open scoped ContDiff
 
 /-- **Leaf, routine.** Finite lattice, true for all data. The correlation functions of A do not change under a translation by a vector of the mesh, as long as
-the supports stay inside the box. This is `LatticeMove.corr_translate` of upstream's #1832 (`Check1832.lean`).
+the supports stay inside the box. It follows from `LatticeMove.corr_translate` in `lattice_moves_20261230` (upstream).
 [OA overlap_schedule_translations_dec26.md §1 (3)] -/
 def LatticeTranslation {tr : Trajectory} (R : Renormalization tr) : Prop :=
   ∀ (i N k : ℕ) (V : Fin k → Label) (f : Fin k → Test) (d : Fin 4 → ℤ), (∀ j, ∀ x ∈ tsupport (f j), ∀ μ, |x μ| < tr.side i / 2) →

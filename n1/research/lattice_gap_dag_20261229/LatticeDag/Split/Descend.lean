@@ -72,7 +72,8 @@ theorem listConditions_mirrored {n : Names} (h1 : PlusName n) (h2 : ∀ μ α, l
   have ⟨a, b, c, _⟩ := exists_list h1 h2 h3
   ⟨a, b, c, mirrorList_mirrored n⟩
 
-/-- There is such a list. -/
+/-- There is such a list, so the four conditions do not contradict each other. This one has `δ = 0` and cannot serve for the leaves: `ChargesAct` excludes it.
+The list of the notes is covered by `listConditions_mirrored`. -/
 theorem listConditions_exists : ∃ n : Names, n.φ = plusLabel ∧ ListConditions n :=
   ⟨mirrored ⟨plusLabel, 0, 0, 0, 0, 0, 0, 0⟩, rfl, listConditions_mirrored ⟨1, one_ne_zero, (one_smul _ _).symm⟩ (fun _ _ => by simp)
     ⟨plusLabel_dim, fun _ => zero_mem _, fun _ _ _ _ => zero_mem _⟩⟩

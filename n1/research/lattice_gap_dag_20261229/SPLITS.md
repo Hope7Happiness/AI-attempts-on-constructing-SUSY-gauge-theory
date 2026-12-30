@@ -48,7 +48,7 @@ OA is `n1/research/overlap_adjoint_20261205/`, MG is `n1/research/mass_gap_20261
 
 | leaf | what has to be done |
 |---|---|
-| `LatticeTranslation` | finite lattice; follows from upstream's #1832. Wait for its merge |
+| `LatticeTranslation` | finite lattice; follows in five lines from `LatticeMove.corr_translate` of `lattice_moves_20261230`, on `main` |
 | `TorusTranslation` | the same on the small torus: a change of variables in a finite integral |
 | `ChargesFromLabels` | operators from variations of labels. Closed statement about one theory. **Claimed by us, text frozen** |
 | `RegularKernel` | make a coefficient continuous and covariant by a mean over `SU(2) × SU(2)`. Closed. **Claimed by us, text frozen** |
@@ -67,7 +67,7 @@ the propagator, the order in the shell and the numbers of fields agree. The read
 2. `AfterWords.points`: leaves about `G`. With them the reconstruction gives a theory for every selection, and the names and numbers in it are chosen.
 3. `AfterWords.limit`: leaves about the limit theories. They are asked for every choice that has `Chosen`, `Named` and `Supplied`, so a prover may use these three.
 
-`G` is asked for in this form: every `G` that represents the words **and is smooth** at different points. Without "smooth" the demand would be false, because integrals do not see single points (`not_derivatives`); with it `G` is unique there (`points_unique`).
+`G` is asked for in this form: every `G` that represents the words **and is smooth** at different points. Without "smooth" the demand would be false, because integrals do not see single points (`not_derivatives`); with it `G` is unique there (`points_unique`), and it is enough to prove the leaves for one `G` (`Split/Agree.lean`, `after_iff`).
 
 The reconstruction uses the closed leaves `WordSpace`, `PoincareAction`, `RealTimeFields`, `CovariantCyclic`, `TubeContinuation`, `Swap`. All six are proved on other branches. After their merge they leave the list.
 
@@ -81,7 +81,7 @@ The reconstruction uses the closed leaves `WordSpace`, `PoincareAction`, `RealTi
 | `NameDims` | the dimensions of the named fields |
 | `MirrorList` | the time reflection exchanges `φ` with `φ̄`, `J` with `J̄` and `δ` with `δ̄`; it keeps `R` and `Θ`, up to the sign of the axis |
 
-**Proved**: every list with the first three can be made to satisfy the fourth (`listConditions_mirrored`), and there is a list that is not zero (`listConditions_exists`).
+**Proved**: every list with the first three can be made to satisfy the fourth (`listConditions_mirrored`), and there is a list that is not zero (`listConditions_exists`). That one has `δ = 0` and only shows that the conditions do not contradict each other; the list of the notes is covered by the first theorem.
 
 `Named` contained a claim about the limit: a variation of a field that is 0 is 0. The notes prove it, and it is now the leaf `VariationDescends`. It is necessary (`descends_of_named`) and not trivial (`descends_false`).
 
