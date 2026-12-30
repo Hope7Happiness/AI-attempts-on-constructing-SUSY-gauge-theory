@@ -1,6 +1,6 @@
 # SU(3): operators that the lists miss, and partners for the unwanted classes
 
-Status: formal theory only. Proposition G and Theorem H are written proofs, and Theorem H assumes a statement about SU(2) that is checked for `N ≤ 16`. The tables are ranks modulo a prime, [check_su3.py](check_su3.py): in full colour through `p⁶q⁶`, and on the Cartan subalgebra with exact counts at `p⁷q⁷` and `p⁸q⁸`. The lattice in this repository has gauge group SU(2), so nothing here concerns it. Another instance of the same model rederived the proofs and found no error in them. Its corrections to other statements are included. A reading by a different model family is pending.
+Status: formal theory only. Proposition G and Theorem H are written proofs, and Theorem H assumes a statement about SU(2) that is checked for `N ≤ 16`. The tables are ranks modulo a prime, [check_su3.py](check_su3.py). In full colour, through `p⁶q⁶`, they hold over the rational numbers by the lemma of §7. At `p⁷q⁷` and `p⁸q⁸` they come from the Cartan subalgebra and from exact counts, with an assumption. The lattice in this repository has gauge group SU(2), so nothing here concerns it. Another instance of the same model rederived the proofs and found no error in them. Its corrections to other statements are included. A reading by a different model family is pending.
 
 Budzik, Gaiotto, Kulp, Williams, Wu and Yu, [arXiv:2306.01039](https://arxiv.org/abs/2306.01039) §8, compute the SU(3) cohomology through `p⁴q²` at tree level and through `p²q²` with one loop. They leave two questions open.
 
@@ -42,9 +42,20 @@ The classes with two and with four ghosts are explained in [exponents.md](expone
 
 which is 15. So there is at least one class with an odd number of ghosts. ∎
 
-Both numbers are found with integers and rational numbers in less than a second. At `p⁴q⁴` both are 7.
+Both numbers take less than a second. The 16 is a rank modulo a prime, so it is a lower bound over the rational numbers, which is what the proof needs. At `p⁴q⁴` both numbers are 7.
 
-The rank calculation says more. There is exactly one such class, at `r = 7`, and all other tree classes at `p⁵q⁵`, for every `b`, are lists. Call it `X_7`. It is a scalar of the rotations, and it is not zero on the Cartan subalgebra. There it is a polynomial of degree seven in the jets of two ghosts that is invariant under the permutations, but not a polynomial in lists. §3 explains how such elements arise. `X_7` can be written with four letters `∂_ic` and three letters `∂_i∂_jc`. In gauge theory this is an operator with seven gauginos and three derivatives. I found no short formula: among 1014 contractions of this form no combination of three represents it.
+**Other gauge groups.** The same count for SU(4) and SU(5):
+
+| place | signed number | independent products |
+|---|---|---|
+| SU(4), `p⁵q⁵` | 18 | 18 |
+| SU(4), `p⁶q⁶` | 40 | 41 = 1 + 13 + 19 + 8 |
+| SU(5), `p⁶q⁶` | 43 | 43 |
+| SU(5), `p⁷q⁷` | 95 | 96 = 1 + 18 + 42 + 27 + 8 |
+
+So Proposition G also holds for `sl_4` at `p⁶q⁶` and for `sl_5` at `p⁷q⁷`. This is the place `p^{N+2}q^{N+2}` where [exponents.md](exponents.md) §5 expects such a class for every `N ≥ 3`.
+
+The rank calculation says more. There is exactly one such class, at `r = 7`, and all other tree classes at `p⁵q⁵`, for every `b`, are lists. Call it `X_7`. It is a scalar of the rotations, and it is not zero on the Cartan subalgebra. There it is a polynomial of degree seven in the jets of two ghosts that is invariant under the permutations, but not a polynomial in lists. §3 explains how such elements arise. `X_7` can be written with four letters `∂_ic` and three letters `∂_i∂_jc`. In gauge theory this is an operator with seven gauginos and three derivatives. I found no short formula: among 1014 contractions of this form no combination of three represents it. The obvious candidates fail. `S³` is exact, `S³ = dT`, so `Y_i = S∂_iT - 3T∂_iS` is closed. Its derivatives `∂_jY_i` have the ghosts and, for `i ≠ j`, the weight of `X_7`. But `Y_i` is exact, since there is no class with seven ghosts at `p⁴q⁵`, and so are its derivatives.
 
 At the next weights the tree classes outside the lists are
 
@@ -91,7 +102,7 @@ In homological terms the kernel and the cokernel are the local cohomology `H⁰_
 
 ## 4. `p⁷q⁷` and `p⁸q⁸`
 
-The signed number of tree classes in full colour is known for each `b` from characters, in integers. It is compared with the signed dimension of `R`, for highest weights. They agree for all `b` except
+The signed number of tree classes in full colour is known for each `b` from characters, in integers. It is compared with the signed dimension of `R`, for highest weights. They agree at `p⁵q⁷` and `p⁶q⁷` for all `b`, and at the other places except
 
 | place | exact number minus number from `R` | explanation |
 |---|---|---|
@@ -99,7 +110,7 @@ The signed number of tree classes in full colour is known for each `b` from char
 | `p⁷q⁸` | -1 at `b = 0`, +1 at `b = 1` | `∂_iY` and `i_{x_j}Y` |
 | `p⁸q⁸` | +2 at `b = 1`, -1 at `b = 2` | `i_1Y`, `∂_ji_{x_j}Y` and `i_{x_1}i_{x_2}Y` |
 
-Among the places computed this is the first where `ρ` is not injective, one of the exceptions that Theorem H permits. The number of ghosts of `Y` was found in full colour, with all words at `p⁷q⁷` without letters `b`. The tree classes are four with six ghosts, one with eight and one with nine. The rank of `ρ` is 4, 1 and 0. So `ρ(Y) = 0`, and for `b = 0` `ρ` has no other kernel and no cokernel. This run took an hour with 240 shared threads and is not part of the check.
+Among the places computed this is the first where `ρ` is not injective, one of the exceptions that Theorem H permits. The number of ghosts of `Y` was found in full colour, with all words at `p⁷q⁷` without letters `b`. The tree classes are four with six ghosts, one with eight and one with nine. The rank of `ρ` is 4, 1 and 0. So `ρ(Y) = 0`, and for `b = 0` `ρ` has no other kernel and no cokernel. This run took an hour with 240 shared threads and is not part of the check. The lists also give 4 and 1, so by §7 the class `Y` exists over the rational numbers.
 
 `R` gives the one-loop classes `(4,5), (2,6), (7,2)` at `p⁷q⁷` and `(4,6)` twice, `(2,7)`, `(7,3)` twice and `(9,0)` at `p⁸q⁸`.
 
@@ -148,13 +159,23 @@ Formula (3) of localization.md gives the one-loop charge for any gauge algebra o
 
 ## 7. Method
 
-[colour.cpp](colour.cpp) works with products of traces of words in 3×3 matrices, on highest weight vectors of the rotations. For every set of letters it draws random products until they span the invariants. Their number is known from characters, so this step cannot go wrong unnoticed. The images under the tree charge and the one-loop charge are expanded in the matrix entries and projected to a random space modulo `2³¹-1` that is a quarter larger than the target. The one-loop class numbers are ranks of the charge on the kernel of the tree charge, modulo its image. A random projection or an unlucky prime could only lower a rank. Lower ranks would give more classes, and they would have to change in pairs. The program also gives the rank of `ρ` on the tree classes. With `N = 2` it reproduces the known SU(2) classes at `w ≤ 6`.
+[colour.cpp](colour.cpp) works with products of traces of words in 3×3 matrices, on highest weight vectors of the rotations. For every set of letters it draws random products until they span the invariants. Their number is known from characters, so this step cannot go wrong unnoticed. The images under the tree charge and the one-loop charge are expanded in the matrix entries and projected to a random space modulo `2³¹-1` that is a quarter larger than the target. The one-loop class numbers come from ranks of the charge on the kernel of the tree charge, modulo its image. The program also gives the rank of `ρ` on the tree classes. With `N = 2` it reproduces the known SU(2) classes at `w ≤ 6`.
+
+**Can a rank be too small?** A random projection or an unlucky prime can only lower the rank of the tree charge `d`. This gives too many tree classes, and then the one-loop ranks have no direct meaning. A reader of the first version pointed this out. The tables exclude it themselves.
+
+**Lemma.** *Let `t(r,b)` be the computed numbers of tree classes at one place and `l(r,b)` those of the lists. Suppose that for each `(r,b)` one of the numbers `t(r,b)`, `t(r+1,b)` is zero or equal to `l`. Then all `t` are the numbers over the rational numbers. If in addition the computed one-loop page has no two entries `(r,b)` and `(r+1,b-1)`, it is also exact.*
+
+*Proof.* The spaces are exact, because their dimensions agree with the characters. Let `δ(r,b) ≥ 0` be the rank that is lost in `d: (r,b) → (r+1,b)`. Then `t(r,b)` is the true number plus `δ(r,b) + δ(r-1,b)`, and `t(r+1,b)` is the true number plus `δ(r+1,b) + δ(r,b)`. So where one of the two computed numbers is not above its true value, `δ(r,b) = 0`. This is clear for zero. For `l` it holds because the lists are closed for `d`, `ρ` vanishes on the image of `d`, and `l` is a rank of `ρ` on highest weight vectors. The highest weight vectors of the lists modulo `p` are reductions of such vectors, since `p` is larger than all weights, so `l` is a lower bound for the true number. Now all ranks of `d` are exact, so the kernel of `d` modulo `p` is the reduction of the true kernel. The one-loop charge has no denominators divisible by `p`. So the computed rank of `D: (r,b) → (r+1,b-1)` on tree classes is again at most the true one, a loss would raise the entries `(r,b)` and `(r+1,b-1)` of the page together, and both would be nonzero. ∎
+
+The check verifies the condition at every place in full colour. The classes outside the lists are never neighbours of each other, and by §1 no two entries of a row are related by one loop. The rank of `ρ` can also only be too small, and it is equal to the number of tree classes. So `ρ` is injective there without further assumptions.
+
 The tree numbers at `p³q³`, `p⁴q⁴` and `p⁵q⁵` were first obtained by another program, which works in a basis of `sl_3` and finds the invariants with Casimir operators. [lists3.cpp](lists3.cpp) treats the lists.
 
 ```sh
 python3 -I -B -W error check_su3.py                   # through p^5 q^5, 4 minutes with 120 shared threads
-python3 -I -B -W error check_su3.py --last 6          # adds p^4 q^6, p^5 q^6 and p^6 q^6 in full colour
-python3 -I -B -W error check_su3.py --walls 8         # adds p^7 q^7, p^7 q^8 and p^8 q^8 on the Cartan subalgebra
+python3 -I -B -W error check_su3.py --first 6 --last 6     # p^4 q^6, p^5 q^6 and p^6 q^6 in full colour
+python3 -I -B -W error check_su3.py --last 0 --walls 8     # p^5 q^7 to p^8 q^8 on the Cartan subalgebra
+python3 -I -B -W error check_su3.py --last 0 --su5         # the count for SU(5) at p^7 q^7
 TIMES=1 ./colour 3 7 7 0 0                            # colour.cpp compiled as in check_su3.py: Y and its restriction
 ```
 

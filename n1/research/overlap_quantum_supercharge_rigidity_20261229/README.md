@@ -62,9 +62,9 @@ fixes `α + β`, not `α`. One operator with more letters, such as `(b·b)²`, o
 | One-loop condition on `F_{AB}(b)∂_1c^A∂_2c^B`, for every simple `g`, seen on the Cartan subalgebra | written proof in [exponents.md](exponents.md) |
 | Its solutions and the affine exponents | written proof for classical types, literature for one root length, ranks modulo a prime for `G_2`, `F_4` |
 | Closed formula for products of these bilinears, SU(N) | **conjecture**, checked for `N ≤ 5` at low degree and against the index |
-| SU(3): a tree class at `p⁵q⁵` that is not a polynomial in single traces | written proof in [su3.md](su3.md), with two integers computed exactly |
+| SU(3) at `p⁵q⁵`, SU(4) at `p⁶q⁶`, SU(5) at `p⁷q⁷`: a tree class that is not a polynomial in single traces | written proof in [su3.md](su3.md), with an integer computed exactly and a lower bound for a rank |
 | SU(3): the tree cohomology is given by the SU(2) one at the walls, for all but finitely many `b` at each place | written proof in [su3.md](su3.md), **conditional** on injectivity of `ρ` and generation by lists for SU(2), which are checked for `w_1+w_2 ≤ 16` |
-| SU(3): one-loop classes | ranks modulo a prime, in full colour for `w ≤ 6`. At `w = 7, 8` on the Cartan subalgebra, with an exact count of what it misses and an assumption stated in [su3.md](su3.md) §4 |
+| SU(3): one-loop classes | in full colour for `w ≤ 6`: ranks modulo a prime, which hold over the rational numbers by the lemma in [su3.md](su3.md) §7. At `w = 7, 8` on the Cartan subalgebra, with an exact count of what it misses and an assumption stated in §4 there |
 | Physical charge equals this `Q` coefficient by coefficient, or with instanton terms | **not proved**, see [lattice.md](lattice.md) and [physical.md](physical.md) §7 |
 
 A quick literature search found no uniqueness statement of this kind. It was not exhaustive, and no priority is claimed.
@@ -79,7 +79,8 @@ python3 -I -B -W error check_relative.py --jobs 10     # about 25 seconds
 python3 -I -B -W error check_action.py                # about 15 seconds
 python3 -I -B -W error check_descent.py               # one second
 python3 -I -B -W error check_product.py               # two seconds
-python3 -I -B -W error check_center.py                # 12 seconds
+python3 -I -B -W error check_center.py                # 16 seconds
+python3 -I -B -W error check_sb.py                    # one second
 python3 -I -B -W error check_cohomology.py --jobs 9   # about 15 seconds, more bidegrees with --large
 python3 -I -B -W error check_operators.py --jobs 9    # about 20 seconds
 python3 -I -B -W error check_physical.py --jobs 9     # about 10 seconds
@@ -91,7 +92,8 @@ python3 -I -B -W error check_localized.py --jobs 40 --threads 4    # 15 seconds
 python3 -I -B -W error check_localized.py --jobs 40 --threads 6 --lines 6 --last 22 --compare 16    # 6 minutes with 40 processes
 python3 -I -B -W error check_exponents.py --jobs 60    # 20 seconds, 14 minutes with --long on a busy machine
 python3 -I -B -W error check_su3.py                   # SU(3) through p^5 q^5, 4 minutes with 120 shared threads
-python3 -I -B -W error check_su3.py --last 6 --walls 8     # more weights, about an hour
+python3 -I -B -W error check_su3.py --first 6 --last 6     # p^4 q^6, p^5 q^6 and p^6 q^6 in full colour
+python3 -I -B -W error check_su3.py --last 0 --walls 8     # through p^8 q^8 on the Cartan subalgebra
 ```
 
 The `--large` run of the cohomology passed in 22 minutes with 24 processes.
