@@ -2,8 +2,8 @@
 
     python3 n1/research/schwartz_kernel_20261230/verify.py [--objects DIR] [--jobs 8] [--lean LEAN] [--library DIR ...]
 
-Without `--objects` everything except `Leaves.lean` is compiled; that part needs Mathlib only. With `--objects` also
-`Leaves.lean`. DIR holds the compiled modules of `n1/research/gap_of_theory_20261227/verify.py --out DIR`; those objects
+Without `--objects` everything except `Leaves.lean` and `Pair.lean` is compiled; that part needs Mathlib only. With
+`--objects` also these two. DIR holds the compiled modules of `n1/research/gap_of_theory_20261227/verify.py --out DIR`; those objects
 are taken as given, and all other modules below ours (LatticeGap, LatticeDag, ...) are compiled again with `--trust=0`.
 """
 import argparse, concurrent.futures as futures, importlib.util, os, re, shutil, sys, tempfile
@@ -13,8 +13,9 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 DAG, GAP = HERE.parent / "lattice_gap_dag_20261229", HERE.parent / "lattice_gap_statement_20261229"
-LIBRARY = "integral_clm reproduce atoms_dense multi_integral products_dense exists_kernel".split()
-LEAVES = "productsDense jointSmearing".split()
+LIBRARY = "integral_clm reproduce atoms_dense multi_integral products_dense exists_kernel Loc.shift Loc.proportional exists_corner Flat.constant".split()
+LEAVES = "productsDense jointSmearing constantPair".split()
+INTERFACE = ("Leaves", "Pair")
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -52,7 +53,7 @@ def main():
     gap = load("statement", GAP / "verify.py")
     got, given = gap.got, a.objects and a.objects.resolve()
     lean, libs, files = got.compiler(a.lean), got.libraries(a.library), sources(gap)
-    ours = ["SchwartzKernel." + p.stem for p in sorted((HERE / "SchwartzKernel").glob("*.lean")) if given or p.stem != "Leaves"]
+    ours = ["SchwartzKernel." + p.stem for p in sorted((HERE / "SchwartzKernel").glob("*.lean")) if given or p.stem not in INTERFACE]
     theorems = LIBRARY + (LEAVES if given else [])
     deps, todo = {}, list(ours)
     while todo:
