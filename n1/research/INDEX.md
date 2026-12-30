@@ -506,6 +506,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w7_final_normalization`](october_route_20261125/w7_final_normalization) | 1 | W7: a body-and-soul admission budget for the signed terminal integral |  |
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
+| [`n1/research/one_renormalization_20261230`](one_renormalization_20261230) | 3 | One renormalization for the fields of all dimensions |  |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
 | [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 8527 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
@@ -688,6 +689,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source72_20261230`](post100_actual_physical_source72_20261230) | 27 | U1 original physical sources 72: reverse Fisher, held Schur and ancestor Huber energy |  |
 | [`n1/research/post100_actual_physical_source73_20261230`](post100_actual_physical_source73_20261230) | 32 | U1 original physical sources 73: depth-uniform Huber ancestry, charged marks and positive normal Schur |  |
 | [`n1/research/post100_actual_physical_source74_20261230`](post100_actual_physical_source74_20261230) | 56 | U1 original physical sources 74: sparse rank genealogy, exact stopped variance and adaptive soft low-mode prob |  |
+| [`n1/research/post100_actual_physical_source75_20261230`](post100_actual_physical_source75_20261230) | 48 | U1 original physical sources 75: generated curvature inputs, genealogy collars and local spectral leverage |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
