@@ -148,7 +148,29 @@ So `M` is a module over the Weyl algebra of the `p_r` and `E_r = ∂/∂p_r`, an
 
 **Corollary.** *The space of closed words is isomorphic to* `C[c] ⊗ C[q_1,…,q_k]^{S_k}/(h_{N-k})`, *with the complete symmetric polynomial `h_{N-k}`.* For `W ≅ M/(p_2,…,p_{m+1})M`. On the locus `p_1 = ⋯ = p_{m+1} = 0` the symmetric functions of the `q_j`, `j ∈ J`, are determined by the `q_i`, `i ∈ I`, and what remains is the relation `h_{m+1}(q_I) = 0`. There `λ(x) = x^N +` a polynomial of degree at most `k-1`. So a closed word is determined by its values for such `λ`, and these are arbitrary.
 
-[check_ghosts.py](check_ghosts.py) tests (7) from the charge at random rational points, the formula for `∇_jp_r`, and the final count for SU(3) to SU(6). [check_exponents.py](check_exponents.py) found the same numbers earlier with `D` itself on all Weyl-invariant words, for SU(2) with `b ≤ 8`, SU(3) with `b ≤ 9`, SU(4) with `b ≤ 8, 10, 7` for `k = 1, 2, 3` and SU(5) with `b ≤ 7, 6, 4`. In all these cases the closed words are spanned by the products of `k` bilinears. That this always holds is not proved. For example, SU(4) with four ghosts has `1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3` closed words for `b = 0, …, 10`.
+**The bilinears in closed form.** Let `ζ = λ(x)^{1/N} = x + O(1/x)` be the coordinate at `x = ∞` and `x(ζ)` its inverse. *For the invariant polynomial (2) of degree `d = b+2` the component `X_i` of `O_F` is, up to a nonzero constant that depends only on `b` and `N`,*
+
+    X̃_b(q_i) = coefficient of ζ^{-b-1} in 1/(x(ζ)-q_i) = q_i^b + ⋯ .                                         (8)
+
+*Where `b+1 ≡ 0 mod N` this coefficient is zero.*
+
+*Proof.* Let `[ ]` be the coefficient of `x^{-1}`, `s = (b+1)/N`, `F = [λ^s]`. Then `∂_aF = -s[λ^s/(x-β_a)]`, up to a term that does not depend on `a` and drops out on `h`. Differentiate with respect to `w_i` by step 1, use `sλ^{s-1}λ' = (λ^s)'` and integrate by parts. The result is `∂²F/∂w_i∂β_a = -s[λ^s/(x-q_i)²] ∂β_a/∂w_i`, so `X_i = -s[λ^s/(x-q_i)²]`. Since `λ^s = ζ^{b+1}`, a second integration by parts gives `[ζ^{b+1}/(x-q_i)²] = (b+1)[ζ^bζ'/(x-q_i)]`, which is `b+1` times (8). For the last statement let `x_1, …, x_N` be the zeros of `λ(x) - ζ^N`, that is `x(ωζ)` for the `N`-th roots of unity `ω`. Then `Σ_r 1/(x_r-q_i) = -λ'(q_i)/(λ(q_i)-ζ^N) = 0`. ∎
+
+By partial fractions also `Σ_r Π_{i∈I} 1/(x_r-q_i) = 0` for every set `I` of `k ≤ N-1` different critical points. So the products of `k` bilinears satisfy the relations
+
+    Σ_{b_1+⋯+b_k = nN-k} X̃_{b_1}X̃_{b_2}⋯X̃_{b_k} = 0,        n = 1, 2, …,                                      (9)
+
+where `X̃_b` stands for the closed word `Σ_iX̃_b(q_i)θ_i`. For `k = 2` the first one removes one class at `b = N-2`. There are further relations.
+
+**Do the products span the closed words?** In every case computed they do, but I have no proof for all degrees. By the corollary it is enough to look at the locus where `λ = x^N +` a polynomial of degree at most `k-1`, and there (8) is quickly evaluated. [check_span.py](check_span.py) computes the rank of the products at random points of this locus modulo a prime. This rank is a lower bound for the rank over the rational numbers, and Theorem J is an upper bound. So equality proves the statement in that degree. It holds for `3 ≤ N ≤ 8` in all degrees up to
+
+| `k` | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|
+| `b ≤` | 30 | 24 (`N ≤ 6`), 22 (`N = 7, 8`) | 20 (`N ≤ 6`), 18 (`N = 7, 8`) | 16 | 14 (`N = 7`) |
+
+for all `k ≤ N-1` except `N = 8`, `k = 6, 7`. The operator `∂_c` maps the closed words of degree `b+N` onto those of degree `b`, and products to products, because `∂_cX̃_b = ((b+1)/N-1)X̃_{b-N}`. So if the products span in one degree, they span in all lower degrees that differ from it by a multiple of `N`. In the cases tried (`--ordered`) even the products without symmetrization, `X̃_{b_1}(q_1)⋯X̃_{b_k}(q_k)`, span `C[c,q_1,…,q_k]/(h_{N-k})`.
+
+[check_ghosts.py](check_ghosts.py) tests (7) from the charge at random rational points, the formula for `∇_jp_r`, and the final count for SU(3) to SU(6). [check_exponents.py](check_exponents.py) found the same numbers earlier with `D` itself on all Weyl-invariant words, for SU(2) with `b ≤ 8`, SU(3) with `b ≤ 9`, SU(4) with `b ≤ 8, 10, 7` for `k = 1, 2, 3` and SU(5) with `b ≤ 7, 6, 4`. For example, SU(4) with four ghosts has `1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3` closed words for `b = 0, …, 10`.
 
 * For `k = 1` this is Theorem I (b) for SU(N) again. For `k = N-1` every invariant polynomial `P` gives a closed word `P(β)Π_aγ_1^aγ_2^a`, and (5) becomes `1/Π_{i=2}^N(1-t^i)`.
 * `N → ∞` gives `1/((1-t)⋯(1-t^k))`. This counts the products of `k` free bilinears, the known planar result.
@@ -162,11 +184,11 @@ For SU(3) this is the complete list of the classes with even `r ≤ 4` in the ta
 
 At the weight `p^wq^w` a word of §4 has `b = w-k`. So (5) gives `A_N(w) = Σ_k [t^{w-k}] G_{N,k}(t)` even classes, if closed words on the Cartan subalgebra are closed in `H`, as in §1. The signed number of all classes is the index. It is the number of `N`-cores of size `w`, partitions without a hook of length `N`:
 
-    Σ_w I_N(w) x^w = Π_{n≥1} (1-x^{Nn})^N/(1-x^n),        x = pq.                                               (8)
+    Σ_w I_N(w) x^w = Π_{n≥1} (1-x^{Nn})^N/(1-x^n),        x = pq.                                               (10)
 
 This follows from the Macdonald identities, Y. Lü, [arXiv:2511.08468](https://arxiv.org/abs/2511.08468). The check confirms it as a constant term for small `N` and `w`. For SU(2) it is the sum in localization.md §4, and for SU(3) the index column of su3.md.
 
-(5) counts words on the Cartan subalgebra and (8) is a sum over all operators. The comparison shows which other classes are needed. For `2 ≤ N ≤ 24`:
+(5) counts words on the Cartan subalgebra and (10) is a sum over all operators. The comparison shows which other classes are needed. For `2 ≤ N ≤ 24`:
 
 | `w` | `A_N(w) - I_N(w)` | |
 |---|---|---|
@@ -181,6 +203,6 @@ This is again the place where instantons need it. One instanton lowers `w` by `N
 ## 6. What is not shown
 
 * The analogue of Theorem J for other gauge groups.
-* That products of `k` bilinears span the closed words, and that the closed words on the Cartan subalgebra are restrictions of classes with zero variation. For both see the checks in §4 and in su3.md.
+* That products of `k` bilinears span the closed words in all degrees, and that the closed words on the Cartan subalgebra are restrictions of classes with zero variation. For both see the checks in §4 and in su3.md.
 * The odd classes for `N ≥ 4`, except through the index and, at `w = N+2`, by Proposition G' of su3.md for the tree cohomology. For SU(4) it has nine ghosts. Their number of ghosts should be `2N+1` at `w = N+2`, by (3) of su3.md for general `N`.
 * Whether the `O_F` stay closed beyond one loop, for general `N`.
