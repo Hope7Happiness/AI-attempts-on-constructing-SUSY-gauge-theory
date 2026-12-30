@@ -123,9 +123,9 @@ theorem val_le_size {P : Programme} {z : ℕ → ℕ → Label → Test → ℂ}
   have ts : ∀ p, tsupport (scaleM c p).2 = tsupport p.2 := fun p => tsupport_scale (hc p) p.2
   have fits : Fits κ (2 * m * D.a₀) (fun p => cellOf (2 * m * D.a₀) (tsupport p.2)) τ (w.map (scaleM c)) := by
     refine ⟨?_, ?_, ?_, ?_⟩
-    · intro p hp; obtain ⟨q, hq, rfl⟩ := List.mem_map.1 hp; beta_reduce; rw [ts]; exact h1 q hq
-    · intro p hp; obtain ⟨q, hq, rfl⟩ := List.mem_map.1 hp; beta_reduce; rw [ts]; exact h2 q hq
-    · intro p hp; obtain ⟨q, hq, rfl⟩ := List.mem_map.1 hp; beta_reduce; rw [ts]
+    · intro p hp; obtain ⟨q, hq, rfl⟩ := List.mem_map.1 hp; rw [ts]; exact h1 q hq
+    · intro p hp; obtain ⟨q, hq, rfl⟩ := List.mem_map.1 hp; rw [ts]; exact h2 q hq
+    · intro p hp; obtain ⟨q, hq, rfl⟩ := List.mem_map.1 hp; rw [ts]
       intro j hj
       show SchwartzMap.seminorm ℂ 0 j (c q • q.2) ≤ 1
       rw [map_smul_eq_mul, Complex.norm_real, norm_inv, Real.norm_of_nonneg (hB q).le, inv_mul_le_one₀ (hB q)]
@@ -148,7 +148,6 @@ theorem val_le_size {P : Programme} {z : ℕ → ℕ → Label → Test → ℂ}
   rw [← mul_assoc, e, one_mul, ← List.prod_map_mul] at key
   refine key.trans_eq (congrArg _ (List.map_congr_left fun p _ => ?_))
   rw [comp_apply]
-  beta_reduce
   rw [ts]
 
 end Board
