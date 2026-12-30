@@ -410,7 +410,7 @@ theorem conventions_of_covariant {D : BoundsSplit.Notes tr} (h : Covariant D.R) 
     · exact ⟨0, ren_par h 0 (by simpa using e), fun h => absurd rfl h⟩
     · exact ⟨1, ren_par h 1 (by simpa [ZMod.val_one] using e), fun _ => z V e⟩
 
-/-- **Leaf.** Fermion parity of the limit is fermion parity of the labels. -/
+/-- Fermion parity of the limit is fermion parity of the labels. Proved in `Parity.lean` for a renormalization that commutes with parity. -/
 def ParityOfLabels (P : Programme) : Prop := ∀ s V, (P.limit s).read (lpar V) = (P.limit s).T.par ((P.limit s).read V)
 
 /-- One choice of the renormalization that respects the splitting `V = p V + (V - p V)` of labels into even and odd parts gives

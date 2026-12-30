@@ -6,6 +6,7 @@ import LatticeDag.Bounds
 import LatticeDag.Charges
 import LatticeDag.Energy
 import LatticeDag.Chessboard
+import LatticeDag.Parity
 import LatticeDag.Ring
 import LatticeDag.SectorNodes
 import LatticeDag.Mirror
@@ -74,7 +75,6 @@ structure XiLeaves (P : Programme) (E : FieldNodes.Euclid P) (X : Xi.Auxiliary P
   words : Xi.SeparatedWords P E
   ward : Xi.EuclideanWard P
   pair : Xi.TwistedPair X
-  renormalized : Xi.PlusRenormalized X
   phi : Xi.PhiIsPlus P
   mass : Xi.MassZero X
   bound : Xi.PeriodicBound X
@@ -110,10 +110,11 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
     (chosen : FieldNodes.Chosen P E) (sectors : FieldNodes.SectorFreeLimit P)
     (choice : Energy.Choice P.tr) (n : FieldNodes.Names) (named : FieldNodes.Named P n) (box : Energy.BoxFlux P n) (odd : Energy.OddCurrents P) (real : Energy.FluxAtRealTime)
     (c : ChargeLeaves P) (r : RingLeaves P) (X : Xi.Auxiliary P) (x : XiLeaves P E X)
-    (renorm : OneMap.Renorm X D) (parity : OneMap.ParityOfLabels P) : Final := by
+    (renorm : OneMap.Renorm X D) : Final := by
   have b : BoundsSplit.Leaves P.R z D :=
     ⟨bounds.grid, renorm.conventions, bounds.translation, bounds.reflection, bounds.filled, bounds.mass⟩
   have fields := leaves.facts b adjoint
+  have parity := OneMap.parityOfLabels_of_covariant fields closed chosen x.words renorm.fields
   have energy := Energy.vacuumEnergyZero_of_leaves choice named box odd real x.words fields closed chosen
   have tie := FieldNodes.tie_of_leaves fields closed chosen
   have fo := FieldNodes.fieldOperators_of_leaves fields closed chosen
@@ -135,7 +136,7 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
     (Charges.conserved_of_leaves fo lo lr su inj c.chiral c.variations) su inj mu cu r.exact c.spin c.action
   have xi := Xi.xi_of_lower X tie (Xi.clauses_of_nodes fo lo lr su mu an st cu ro) (Xi.pairLower_of_leaves x.pair)
     (Xi.periodicFunctional_of_leaves fields closed chosen x.words x.pair x.mass (OneMap.latticeParity_of_covariant X renorm.periodic parity) x.bound x.limits x.loc x.null x.same x.carried)
-    (Xi.auxiliaryTransfer_of_leaves constant ward torus shell) (Xi.plusField_of_leaves x.renormalized x.phi) sy Xi.Pair.twoPointIsXi
+    (Xi.auxiliaryTransfer_of_leaves constant ward torus shell) (Xi.plusField_of_leaves (OneMap.plusRenormalized_of_carries X renorm.plus) x.phi) sy Xi.Pair.twoPointIsXi
   obtain ⟨tr, R, w, hw, h⟩ := existence_with P (fun _ => True) (BoundsSplit.selection_of_leaves b)
     (Sectors.disintegration_of_leaves v.lorentz v.central v.fibres v.charges v.vacuum)
     (Sectors.sectorExpansion_of_leaves v.localization v.products v.point v.form)
@@ -163,7 +164,6 @@ structure ClosedPart : Prop where
 structure ProgrammePart (P : Programme) (E : FieldNodes.Euclid P) (z : ℕ → ℕ → Label → GoT.Test → ℂ) (D : BoundsSplit.Notes P.tr)
     (X : Xi.Auxiliary P) (n : FieldNodes.Names) : Prop where
   renorm : OneMap.Renorm X D
-  parity : OneMap.ParityOfLabels P
   bounds : BoundsLeaves P.R z D
   fields : FieldNodes.LatticeLeaves P E
   adjoint : FieldNodes.AdjointIsReflection E D
@@ -190,7 +190,7 @@ theorem final_of_family {fam : CouplingFamily} {B : Energy.Boxes fam} (h : Energ
   obtain ⟨δ, hδ, hS, p, hp, ch, lower⟩ := Energy.choice_of_leaves h cond
   obtain ⟨P, p', c', hp', hc', e, E, z, D, X, n, l⟩ := rest δ hδ hS p hp ch lower
   exact final_of_leaves P E z D l.bounds l.fields l.adjoint cl.closed l.free l.equations cl.vacua cl.constant cl.ward cl.torus cl.shell l.chosen
-    l.sectors (e ▸ ch.sub hp' hc') n l.named l.box l.odd cl.real l.charges l.ring X l.xi l.renorm l.parity
+    l.sectors (e ▸ ch.sub hp' hc') n l.named l.box l.odd cl.real l.charges l.ring X l.xi l.renorm
 
 end LatticeDag
 

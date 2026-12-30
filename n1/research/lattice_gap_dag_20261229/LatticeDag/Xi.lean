@@ -53,8 +53,8 @@ theorem pairLower_of_leaves {X : Auxiliary P} (b : TwistedPair X) :
 
 /-! ## `PlusField` -/
 
-/-- **Leaf.** The bare plus bilinear times the scalar `Z`, minus its mean value, is a renormalized field of A: a multiple of the field
-whose label is this bilinear. This is the clause that fixes `Z`. It holds if `P.R` is the map of `OneMap.exists_one` (`OneMap.plusRenormalized_of_one`).
+/-- The bare plus bilinear times the scalar `Z`, minus its mean value, is a renormalized field of A: a multiple of the field
+whose label is this bilinear. This is the clause that fixes `Z`. Not a leaf: it follows from the choice of `P.R` and `Z` (`OneMap.plusRenormalized_of_carries`).
 Source: OA Running witness (1), (15), (16); OA Schedule older fields (9), Theorem 2; MG Twisted pair (2). Owner: nobody. Closest merged:
 `actualFaithfulScalar_point_label`; it assumes the label. -/
 def PlusRenormalized (X : Auxiliary P) : Prop :=

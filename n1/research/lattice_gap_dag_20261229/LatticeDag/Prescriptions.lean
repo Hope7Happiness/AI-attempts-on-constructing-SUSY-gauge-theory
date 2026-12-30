@@ -82,11 +82,21 @@ theorem corr_cons {tr : Trajectory} (R : Renormalization tr) (i N : ℕ) (F : Fa
   conv_rhs => rw [← List.ofFn_get l, List.map_ofFn]
   rfl
 
+/-- `P.R` sends the label of the plus bilinear to `Z` times the bare plus bilinear, up to a factor and up to a field that is 0 in the limit beside the
+fields of `P.R`. A condition on the choice of `P.R` and `Z`: the map of `exists_one` has it (`One.carriesPlus`). -/
+def CarriesPlus {P : Programme} (X : Xi.Auxiliary P) : Prop :=
+  ∃ 𝓕 : Submodule ℂ Fam, (∀ V, fam P.R V ∈ 𝓕) ∧
+    ∃ c : ℂ, c ≠ 0 ∧ ∃ V : Label, V.1 = c • classicalZero.mkQ Xi.plusRaw ∧ fam P.R V - plusFam X.Z ∈ null P.tr 𝓕
+
+theorem One.carriesPlus {P : Programme} {X : Xi.Auxiliary P} {R : ℕ → Renormalization P.tr} {𝓕 : Submodule ℂ Fam} (h : One P.tr X.Z R 𝓕 P.R) :
+    CarriesPlus X :=
+  let ⟨c, hc, V, _, e, d⟩ := h.plus
+  ⟨𝓕, h.mem, c, hc, V, e, d⟩
+
 /-- The plus bilinear is a renormalized field of `P.R`. -/
-theorem plusRenormalized_of_one {P : Programme} (X : Xi.Auxiliary P) {R : ℕ → Renormalization P.tr} {𝓕 : Submodule ℂ Fam} (h : One P.tr X.Z R 𝓕 P.R) :
-    Xi.PlusRenormalized X := by
+theorem plusRenormalized_of_carries {P : Programme} (X : Xi.Auxiliary P) (h : CarriesPlus X) : Xi.PlusRenormalized X := by
   intro s _
-  obtain ⟨c, hc, V, -, e, d⟩ := h.plus
+  obtain ⟨𝓕, mem, c, hc, V, e, d⟩ := h
   refine ⟨c, V, hc, e, fun f l hl => ?_⟩
   have d' : plusFam X.Z - fam P.R V ∈ null P.tr 𝓕 := by simpa using neg_mem d
   have hs : Separated (Fin.cons f fun j : Fin l.length => (l.get j).2 : Fin (l.length + 1) → GoT.Test) := by
@@ -106,7 +116,7 @@ theorem plusRenormalized_of_one {P : Programme} (X : Xi.Auxiliary P) {R : ℕ �
         · simpa using h3 i j q
         · simpa using (h3 j i q).symm
   have key := d'.2 _ (Fin.cons (plusFam X.Z - fam P.R V) fun j : Fin l.length => fam P.R (l.get j).1) _ 0
-    (fun j => Fin.cases d'.1 (fun j => by simpa using h.mem _) j) hs rfl
+    (fun j => Fin.cases d'.1 (fun j => by simpa using mem _) j) hs rfl
   have e1 : ∀ i N, corr P.tr i N (Fin.cons (plusFam X.Z - fam P.R V) fun j : Fin l.length => fam P.R (l.get j).1)
       (Fin.cons f fun j : Fin l.length => (l.get j).2) =
       LatticeGap.expect (P.tr.β i N) (P.tr.m i N) (fun U => Xi.plusA X i N f U * (l.map fun p => P.R.field i N p.1 p.2 U).prod) -
@@ -135,16 +145,19 @@ theorem covariant_of_ren {tr tr' : Trajectory} {R : Renormalization tr} {R' : Re
   have k : ∀ V, fam R' V = fam R V := fun V => by funext i N; change R'.ren i N V = R.ren i N V; rw [e]
   exact ⟨fun μ V => by rw [k, k, h.refl], fun V => by rw [k, k, h.par]⟩
 
-/-- **Choice, not a theorem.** The two renormalizations at mass 0 commute with the reflections and with parity. If `P.tr` has mass 0 and `P.R` is the map
-of `exists_one`, one may take its coefficients for `D.R` and `X.R0` (`covariant_of_ren`). For positive mass `P.R` has further subtractions of lower dimension, so there
-`exists_one` is used twice, on `P.tr` and on `massless P.tr`. `PlusRenormalized` holds in both cases (`plusRenormalized_of_one`). -/
+/-- **Choice, not a theorem.** `P.R` and the two renormalizations at mass 0 commute with the reflections and with parity. The map of `exists_one` does
+(`One.covariant`). If `P.tr` has mass 0, one may take the coefficients of `P.R` for `D.R` and `X.R0` (`covariant_of_ren`). For positive mass `P.R` has
+further subtractions of lower dimension, so there `exists_one` is used twice, on `P.tr` and on `massless P.tr`. `plus` ties the scalar `X.Z` to `P.R`; it gives
+`PlusRenormalized`. That the notes' fields can be chosen so is `Prescriptions.plus`, which is not proved. -/
 structure Renorm {P : Programme} (X : Xi.Auxiliary P) (D : BoundsSplit.Notes P.tr) : Prop where
+  fields : Covariant P.R
   notes : Covariant D.R
   periodic : Covariant X.R0
   generators : D.G = homogeneous
   reflection : ∀ μ V, D.θ μ V = lrefl (μ - 1) V
   scalar : ∀ V, lpar V = -V → ∀ i N f, D.z i N V f = 0
   linear : ∀ i N V, IsLinearMap ℂ (D.z i N V)
+  plus : CarriesPlus X
 
 theorem Renorm.conventions {P : Programme} {X : Xi.Auxiliary P} {D : BoundsSplit.Notes P.tr} (h : Renorm X D) : BoundsSplit.Conventions D :=
   conventions_of_covariant h.notes h.generators h.reflection h.scalar h.linear

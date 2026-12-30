@@ -9,7 +9,7 @@ A leaf is one Lean proposition that one pull request could prove. `final_of_leav
 `final_of_family` starts from a family of couplings instead of one trajectory: it derives the condition `Choice` on the couplings.
 
 Five hypotheses are choices and not leaves: `Choice` (couplings and periods), `Chosen` (`P.limit` is the reconstructed theory), `Named` (which
-lattice fields become the currents and the charges), `Renorm` (the renormalizations at mass 0 commute with the reflections and with parity) and
+lattice fields become the currents and the charges), `Renorm` (the renormalizations commute with the reflections and with parity, the subtracted scalar is linear, and `P.R` carries the plus bilinear) and
 `AdjointIsReflection` (the adjoint of a field is its reflection in time). The notes write one prescription for each highest dimension; that one covariant
 map exists is proved from their properties (`exists_one`).
 
@@ -34,7 +34,7 @@ map exists is proved from their properties (`exists_one`).
 | `Energy.lean` | `VacuumEnergyZero`, from seven leaves and the choices `Choice` and `Named` |
 | `PeriodicAlgebra.lean` | **proved**: correlation functions on the small periodic torus are linear, and odd fields anticommute |
 | `Symmetry.lean` | **proved**: reflections and fermion parity of lattice polynomials and labels |
-| `OneMap.lean`, `SameLimit.lean`, `Prescriptions.lean` | **proved**: one covariant renormalization for all dimensions, from the prescriptions of the notes (a mean over the finite group, then gluing). Leaves: `ReflectedIntegral`, `ParityOfLabels`. `Prescriptions` lists what the notes give; the prescriptions are not defined in Lean yet |
+| `OneMap.lean`, `SameLimit.lean`, `Prescriptions.lean`, `Parity.lean` | **proved**: one covariant renormalization for all dimensions, from the prescriptions of the notes (a mean over the finite group, then gluing); fermion parity of the limit is fermion parity of the labels. Leaf: `ReflectedIntegral`. `Prescriptions` lists what the notes give; the prescriptions are not defined in Lean yet |
 | `Variation.lean` | **proved**: the total variation of a separated word is zero |
 | `XiKernel.lean`, `XiSymmetry.lean` | `EuclideanSymmetry` of the `ξ` part |
 | `RealWords.lean`, `TwistedReal.lean` | **proved**: the vacuum integral on the small torus is real |

@@ -34,14 +34,18 @@
 - `Compactness` comes from upstream's `compactness_late` (#1741). We keep only the finite cover (`Selection.lean`).
 - `TwistedPair` asks only for a positive vacuum and a lower bound of the pair. The upper bound in the notes is not used. That the vacuum of P is real is
   proved (`TwistedReal.lean`).
+- `ParityOfLabels` was a leaf without a paper proof. It is now proved (`Parity.lean`): under the integral, the first field of a word may go to the last place with
+  the sign of its parity. It uses that `P.R` commutes with parity, now a clause of the choice `Renorm`, and the leaf `SeparatedWords`.
+- `PlusRenormalized` was a leaf. It only says how `P.R` and the scalar `X.Z` are chosen, so it is now the clause `plus` of the choice `Renorm`. That the fields of the notes
+  allow this choice is `Prescriptions.plus`, not proved.
 - `PowerDecay` is a step of an argument by contradiction. With `LogLower` it says the same as `AnomalyNonzero`.
 
 ## Open doubts
 - `LorentzFixed` has the weakest support among the sector leaves: it is false without locality.
 - Satisfiability is argued least well for `SameExpansion`, `NullInP` and `PlusCarried`.
-- No paper proof was found for: `MassZero` (clause `plus`), `PhiIsPlus`, `FluxAtRealTime`, `ParityOfLabels`, `LatticeParity`.
+- No paper proof was found for: `MassZero` (clause `plus`), `PhiIsPlus`, `FluxAtRealTime`.
 - **Contact terms.** The estimates of the notes are for self-ordered fields, our labels are ordinary polynomials. For dimension at most 5 the
   difference is a number and the mean subtraction removes it (`post100_actual_physical_source34_20261230`). From dimension 7 on it need not be a number before
   the integration. This contradicts no leaf, since the leaves speak about limits after the integration. But no paper proof was found that ordinary
-  polynomials of dimension 7 and higher obey the estimates (`FilledCells`, `Prescriptions`, and every leaf about all labels).
+  polynomials of dimension 7 and higher obey the estimates. The statement that would close this is `ContactIsLower` in `WANTED.md`, with the leaves it touches.
 - The upper and lower bound of the magnetic pair in the notes depends on estimates of November that were not checked again.
