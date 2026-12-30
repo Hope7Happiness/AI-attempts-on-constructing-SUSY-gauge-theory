@@ -34,7 +34,7 @@ theorem renorm_mean {P : Programme} {X : Xi.Auxiliary P} {D : BoundsSplit.Notes 
     (t : BoundsSplit.GridTranslation D.raw) (r : BoundsSplit.ScalarReflection D.mean) : Renorm X D.mean where
   fields := h.fields
   notes := h.notes
-  periodic := h.periodic
+  atZero := h.atZero
   generators := h.generators
   reflection := h.reflection
   scalar _ e i N f := meanScalar_odd h.notes e i N f

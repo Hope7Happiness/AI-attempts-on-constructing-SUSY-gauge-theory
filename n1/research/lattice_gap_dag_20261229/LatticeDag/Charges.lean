@@ -173,6 +173,8 @@ def PowerDecay : Prop := ∀ s, EnergyZero (P.limit s).T →
 
 /-- **Leaf.** The running of the coupling is seen in `⟨φ(x) φ̄(y)⟩`: smeared at distance `r` it is
 `b r² / (log r)²` with `b ≠ 0`.
+The coupling at a fixed physical length must be the same for all periods. The bare coupling is not: the notes have one for each period and cutoff
+[OA Antiperiodic common §1 (1)]. `Trajectory` says nothing about this, and the leaf fails for a trajectory that drifts to the free theory with the period.
 Source: [OA Running witness, Theorem 2, first line of (19)], for `f, g ≥ 0`. Owner: nobody.
 Closest theorem: none. -/
 def LogLower : Prop := ∀ s, EnergyZero (P.limit s).T → ∃ f g : Test, TimeOrdered ![f, g] ∧
