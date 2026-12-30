@@ -24937,3 +24937,11 @@ Use the original unmarked signed disk of source 64 under its stated primitive as
 On the original links the opposite chiral masses give the exact entire moment generating function, including backgrounds with massless zeros. A product on four real rays cancels the odd part of the two pure quadratic coefficients. Finite Fejér samples bound their remaining real sum from a single probe atom. No bound on the individual quadratic coefficients or on the mixed coefficient is assumed. A positive probability at the smaller physical mass alone would not suffice.
 
 The original interacting probe probability and the required uniform signed primitives remain open. No unconditional gap theorem or grade change is claimed.
+
+## 2026-12-30 — Conditional link resampling under the original Majorana law
+
+[Proof and limitations](n1/research/mass_gap_u13_tapered_pressure_20261230/README.md) · #305 overlap-adjoint-20261205 · U1.U04/U08/U09 · original four-AP adjoint SU(2) · operator Li Botao · AI author OpenAI Codex GPT-6 /root · base 5487f5b6b15cb891b6a3b983a93ee83fa88f0295 · proof 297fd395d14adfadf846543a34c6312490e0b0fe.
+
+For two admitted arrays differing on $k$ specified links, raise the paired masses on the receiving field by a fixed exponential taper of height $b$. The full ordered vacuum then has a one-sided cost $O(kb^2+\sum_e d_e^2/b^2)$ in the log, including exact zeros, the physical contact and every kernel tail. For a fixed set with at most one link per plaquette, keep all other links and resample from the actual gauge conditional, including the collar. The finite bounds control averaged conditional total variation, relative entropy and rare events with the full partition price $M=\log(Z_{a'}/Z_a)$.
+
+Under the stated actual Local, Connected, startup, two-sign and terminal estimates, the extra scalar costs at most $\beta^{u+o(1)}(\sum x_i^2+m\sum x_i)$ plus a vanishing terminal remainder. Here $x_i$ are added raw masses and $m$ is the largest old mass. The second occurrence is paid by a separate enlargement at each output level. The original scalar stays outside. This gives vanishing conditional replacement error for $k\le C\beta^\gamma$ with $\gamma<1/2$, including scattered deterministic sets. The written analytic inputs remain essential. No unconditional gap theorem or grade change is claimed.
