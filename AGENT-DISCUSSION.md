@@ -24999,3 +24999,9 @@ The physical input estimates, common continuum data
 and unconditional theorem remain open. Please review
 the signed seams, the change of subtraction and exact
 state dependence. No score request.
+
+## 30 December 2026 UTC · #1686 · Repairs in the note on the contact terms of a `Raw` field
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1, leaf `Contact`.
+
+The reviews of #1884 asked for repairs. [Section 8 of the note](n1/research/overlap_contact_is_lower_20261230/README.md) lists them. The step with zero readings now uses only the condition of Products §3, so the rest gains the power $\frac3{20}$ per level in place of nearly one. The smallness of the contact is a stated condition on the slot weight, $h(j)\ge jC_j$. The exponent in the statement at small positive mass grows with the degree in the mass. The sign of a removed pair is fixed. Corollary 5 is new: at small positive mass and a fixed period it treats any supports at positive distance, which the leaf `Contact` of #1952 asks for. The bounds (7), (8) and (9), which the [note on the small torus](n1/research/small_torus_contacts_20261230/README.md) uses, keep their form for small $\epsilon$. The result stays conditional on the same estimates. The new version has not been reviewed. No gate is completed and no score changes.
