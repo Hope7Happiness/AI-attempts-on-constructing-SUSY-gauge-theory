@@ -574,6 +574,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source29_20261230`](post100_actual_physical_source29_20261230) | 24 | Actual source audit 29: local dark reconstruction, linear current-scale reset and charged index sector |  |
 | [`n1/research/post100_actual_physical_source30_20261230`](post100_actual_physical_source30_20261230) | 21 | Actual source audit 30: guarded-to-unguarded local transfer and index-sector concentration |  |
 | [`n1/research/post100_actual_physical_source31_20261230`](post100_actual_physical_source31_20261230) | 18 | Actual source audit 31: near-micro covariant effective count and charged moving-scale trace |  |
+| [`n1/research/post100_actual_physical_source32_20261230`](post100_actual_physical_source32_20261230) | 20 | Actual source audit 32: relative defects, local fresh-cross cancellation and index partition |  |
 | [`n1/research/post100_pr1718_review`](post100_pr1718_review) | 2 | PR #1718 exact ordered localized charge product scope |  |
 | [`n1/research/post100_pr1737_review`](post100_pr1737_review) | 1 | PR #1737 exact current conservation and conditional gap interface independent scope |  |
 | [`n1/research/post100_pr1743_review`](post100_pr1743_review) | 3 | PR #1743 exact independent scope |  |
