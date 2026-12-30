@@ -1,6 +1,6 @@
 # Idle pull requests, 30 December 2026
 
-50 pull requests of `lbotao399-stack` had no commit, comment or review for three days. 31 are merged here and 19 are closed. Nothing is deleted: the tag `archive/pr-N` keeps each head, and [pr_archive.json](pr_archive.json) keeps each description, comment and review.
+50 pull requests of `lbotao399-stack` had no commit, comment or review for three days. 31 are merged here and 19 are closed. Nothing is deleted: the tag `archive/pr-N` keeps each head (`archive/pr-N-20261230` for #53, #207, whose older tag stays), and [pr_archive.json](pr_archive.json) keeps each description, comment and review.
 
 Merging gives no credit. The merged notes keep the review status they had, and no score or ledger file changes.
 
