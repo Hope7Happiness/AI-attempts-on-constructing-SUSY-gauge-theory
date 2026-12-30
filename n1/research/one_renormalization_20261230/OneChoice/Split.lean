@@ -132,13 +132,14 @@ theorem finrank_null {E : Submodule K L} {F N : Submodule K W} [FiniteDimensiona
     exact (Submodule.comapSubtypeEquivOfLe inf_le_left).finrank_eq
   omega
 
-/-- **As many labels are null as in the model.** `ι` and `N₀` are the free theory, `R` and `N` the interacting one. -/
-theorem Steps.null_count {N N₀ : Submodule K W} {ι : L →ₗ[K] W} [∀ n, FiniteDimensional K (A n)] [∀ n, FiniteDimensional K (B n)]
-    (full : ∀ n, B n ≤ (A n).map (J n) ⊔ N) (hι : ∀ n, ∀ V ∈ A n, ι V ∈ B n) (fullι : ∀ n, B n ≤ (A n).map ι ⊔ N₀)
-    (dim : ∀ n, Module.finrank K ↥(B n ⊓ N) = Module.finrank K ↥(B n ⊓ N₀)) (n : ℕ) :
-    Module.finrank K ↥(A n ⊓ N.comap (S.glue J)) = Module.finrank K ↥(A n ⊓ N₀.comap ι) := by
+/-- **As many labels are null as in the model.** `ι n` and `N₀ n` are the free theory, `R` and `N` the interacting one. The free data may depend on `n`:
+in the note they are written in coordinates that change with the dimension. -/
+theorem Steps.null_count {N : Submodule K W} {N₀ : ℕ → Submodule K W} {ι : ℕ → L →ₗ[K] W} [∀ n, FiniteDimensional K (A n)]
+    [∀ n, FiniteDimensional K (B n)] (full : ∀ n, B n ≤ (A n).map (J n) ⊔ N) (hι : ∀ n, ∀ V ∈ A n, ι n V ∈ B n)
+    (fullι : ∀ n, B n ≤ (A n).map (ι n) ⊔ N₀ n) (dim : ∀ n, Module.finrank K ↥(B n ⊓ N) = Module.finrank K ↥(B n ⊓ N₀ n)) (n : ℕ) :
+    Module.finrank K ↥(A n ⊓ N.comap (S.glue J)) = Module.finrank K ↥(A n ⊓ (N₀ n).comap (ι n)) := by
   have h1 := finrank_null (E := A n) (F := B n) (N := N) (fun V hV => S.glue_mem hB low hV) (S.glue_full hB low full n)
-  have h2 := finrank_null (E := A n) (F := B n) (N := N₀) (hι n) (fullι n)
+  have h2 := finrank_null (E := A n) (F := B n) (N := N₀ n) (hι n) (fullι n)
   have := dim n
   omega
 
