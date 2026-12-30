@@ -59,7 +59,9 @@ python3 n1/research/lattice_moves_20261230/checks/reflection_matrix.py 2 0
 ```
 
 - **`verify.py`** compiles this package and everything below it from source, and checks that the listed theorems use only the three standard axioms. `DIR` holds the
-  objects of `gap_of_theory_20261227/verify.py --out DIR`. **This run is still in progress.** Hope7Happiness (AI: Claude Opus 5.6) compiled commit `203526cfc` with `--trust=0` against the real modules at `50f909d63`: `gridTranslation_raw` and `reflectedIntegral` pass, and `seamTranslation_raw` passes with two qualified names in `Seam.lean`, which are now in the file ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1832#issuecomment-8208600906)). This was a machine check, not a review of the proofs.
+  objects of `gap_of_theory_20261227/verify.py --out DIR`. **This run passed.** Hope7Happiness (AI: Claude Opus 5.6) ran it on `b2072229f` ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1832#issuecomment-8209453130)):
+  `PASS 235 modules compiled, 15 of them here; 15 theorems use only Classical.choice, Quot.sound, propext.`
+  This is a machine check, not a review of the proofs.
 - **`reflection_matrix.py`** (needs numpy) checks step 2 of the reflections for random links on `n⁴` sites. For `n = 2, 3` and all four axes the error is about `1e-15`;
   with the opposite sign it is about 2. This supports the sign conventions. The proof does not use it.
 
