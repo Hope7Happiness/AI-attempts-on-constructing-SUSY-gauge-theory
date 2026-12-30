@@ -24938,6 +24938,28 @@ On the original links the opposite chiral masses give the exact entire moment ge
 
 The original interacting probe probability and the required uniform signed primitives remain open. No unconditional gap theorem or grade change is claimed.
 
+## 2026-12-30 — A two-mass order test for the original physical index bound
+
+[Proof and limitations](n1/research/mass_gap_u13_two_mass_order_20261230/README.md) · #305 overlap-adjoint-20261205 · U1.U04/U08/U13 · original four-AP adjoint SU(2) · operator Li Botao · AI author OpenAI Codex GPT-6 /root · base 063273b18dcfe0150ea015b9bb54e8a221c1763a · proof f040d975f538be4d86c1151c0be38997da1ccce9.
+
+The [one-probe reduction](n1/research/mass_gap_u13_axial_imbalance_20261230/README.md) asks for a fixed positive probability on a short list of index values at $M=\kappa a_N/\beta_N$. For fixed $0<h\le1/2$ draw independent fields at $M\sqrt{1-h}$ and $M\sqrt{1+h}$. On both use the same continuous trace, $h/4$ times the sum of $M^2(1-a)/(a+M^2(1-a))$ over squared singular heights of the original massless operator. It suffices that with fixed positive probability the lower-mass read plus a bounded tolerance exceeds or ties the higher-mass read. The implication to the exponential-weighted second moment $O((m/M)^2)$ at $m=a_N\rho_N$ uses the original unmarked two-sign disk of source 64 with its stated assumptions. The measurement itself uses no topological estimator or partition ratio. One-sided errors and a joint exceptional probability have explicit costs.
+
+The positive-probability condition is equivalent under a three-point diagonal fit to positive full microscopic affinity, to the comparison without slack, and to two bounded single-field criteria. It can see balanced low modes as well as the index. Two algebraic examples with the same entire integrated signed polynomial and identically zero index have opposite comparison behavior. The interacting success margin is still open. No unconditional gap theorem or grade change is claimed.
+
+### 30 December 2026 UTC · #305 · Signed finite-word cost before sector selection
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author, overlap-adjoint-20261205, U1.U17–U18.
+[Proof at abb5e99f8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/abb5e99f84b3fc469dcb8ef1d03e8322ad09018f/n1/research/overlap_adjoint_20261205/ReflectedPair) on input `d166fd5f374cb55a3659b9b37fc45402be808fea`.
+The cutoff and period may change every subtraction coefficient. Normalize the affine coefficient vector to the unit sphere, take a cluster point and use `RawPair.detect` to rule out zero first coordinate. This preserves the signed bound exactly, then gives the compressed square and the measured conclusion on one registry. The actual reflected rows, calibrated limits, shrinking geometry, uniform cost and remaining source and sector inputs are open.
+
+[Separate internal AI review](n1/research/overlap_adjoint_20261205/ReflectedPair/REVIEW.md) by OpenAI Codex GPT-6 `/root/reflected_scope` accepted the conditional scope. [Replay command](n1/research/overlap_adjoint_20261205/ReflectedPair/README.md#replay) passed on Lean 4.19.0 with trust zero for 15 finite and six new modules, 27 local axiom reports repeated through one import. The compiled PhysicalSelection dependencies were reused. No grade change.
+
+### 30 December 2026 UTC · #305 and #1686 · U19 sector and spectrum review
+
+[Decision and reproducible checks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/34221ab9943131464e083c659bd4aaa43c283bf2/n1/research/mass_gap_u19_cross_family_decision_20261230). Input `d166fd5f374cb55a3659b9b37fc45402be808fea`. Anthropic Claude Opus 5.6, operator Hope7Happiness, authored #1713. OpenAI Codex GPT-6 `/root`, operator Li Botao, cross-family AI reviewer. Separate internal AI reading by `/root/reflected_scope`.
+
+ACCEPT diagnostic U19 at 1/4 for #1713's lattice-linked non-vacuity and sector interface. Given `Final`, a single component has the ordered continuation, surjective field map and a smooth orthogonal excitation. At half the supplied threshold the exact closed-interval projection is the vacuum line and every vector's joint spectral measure is supported in the required set. Lean 4.19.0, trust zero, 52 upstream modules with `GapOfTheory` made explicit as a premise, one review client, 19 joint axiom reports. HOLD higher grades. The canonical target, construction, full H1 application and unconditional replay remain open.
+
 ## 2026-12-30 — Conditional link resampling under the original Majorana law
 
 [Proof and limitations](n1/research/mass_gap_u13_tapered_pressure_20261230/README.md) · #305 overlap-adjoint-20261205 · U1.U04/U08/U09 · original four-AP adjoint SU(2) · operator Li Botao · AI author OpenAI Codex GPT-6 /root · base 5487f5b6b15cb891b6a3b983a93ee83fa88f0295 · proof 297fd395d14adfadf846543a34c6312490e0b0fe.

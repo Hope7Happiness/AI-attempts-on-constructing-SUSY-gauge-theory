@@ -1,6 +1,6 @@
 # Actual lattice-to-gap input frontier — 30 December 2026
 
-This is a proof dependency guide for the active adjoint-overlap route, not a new scorecard. The [canonical U1 assessment](assessment.json) is unchanged: 72.50 graded, 10 completed weight, with U01 and U02 complete. The [construction scope](../../milestones/CONSTRUCTION_SCOPE_CURRENT.md) and [conditional Xu theorem](../mass_gap_formal_20261227/SCORE.md) are separate: the latter has 92/92 conditional steps and a checked conditional H1 composition. U1 requires the actual inputs of that composition on one physical history.
+This is a proof dependency guide for the active adjoint-overlap route, not a new scorecard. The [canonical U1 assessment](assessment.json) gives the current grades. U01 and U02 remain the only completed obligations. The [construction scope](../../milestones/CONSTRUCTION_SCOPE_CURRENT.md) and [conditional Xu theorem](../mass_gap_formal_20261227/SCORE.md) are separate: the latter has 92/92 conditional steps and a checked conditional H1 composition. U1 requires the actual inputs of that composition on one physical history.
 
 ## 1. Actual stationary hierarchy (U03/U04)
 
