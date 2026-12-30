@@ -356,6 +356,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u04_chiral_defect_20261230`](mass_gap_u04_chiral_defect_20261230) | 62 | Chiral mismatch and a determinant of fixed activity degree |  |
 | [`n1/research/mass_gap_u04_complete_sea_20261229`](mass_gap_u04_complete_sea_20261229) | 57 | The complete-line mass expansion and the retained vector on actual links |  |
 | [`n1/research/mass_gap_u04_complete_sea_independent_replay_20261230`](mass_gap_u04_complete_sea_independent_replay_20261230) | 11 | Independent root replay and actual complete-sea source scope for #1681 |  |
+| [`n1/research/mass_gap_u04_deflated_inverse_20261230`](mass_gap_u04_deflated_inverse_20261230) | 60 | The degree-sixteen pressure from residual columns at the original mass |  |
 | [`n1/research/mass_gap_u04_filled_cells_20261229`](mass_gap_u04_filled_cells_20261229) | 57 | Filled cells and the undivided adjoint lattice integral |  |
 | [`n1/research/mass_gap_u04_positive_resolvent_20261230`](mass_gap_u04_positive_resolvent_20261230) | 54 | Uniform soft determinant pressure from one physical mass response |  |
 | [`n1/research/mass_gap_u04_raw_history_20261229`](mass_gap_u04_raw_history_20261229) | 54 | Raw and repair draws on the original positive history |  |
