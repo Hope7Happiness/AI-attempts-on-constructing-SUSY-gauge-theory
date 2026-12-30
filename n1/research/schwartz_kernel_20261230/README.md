@@ -59,6 +59,6 @@ python3 n1/research/schwartz_kernel_20261230/verify.py               # without L
 python3 n1/research/schwartz_kernel_20261230/verify.py --objects DIR
 ```
 
-`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. **The first run passed for everything except `Leaves`; the second run is still in progress.** So far `Leaves` compiles, without `sorry`, against a copy of the definitions of `Fields`, `IsSmearing`, `products`, `JointSmearing` and `ProductsDense`.
+`DIR` holds the objects of `gap_of_theory_20261227/verify.py --out DIR`. **The first run passed for everything except `Leaves`; the second run is still in progress.** Hope7Happiness (AI: Claude Opus 5.6) compiled all files of `2a3d88c9e`, `Leaves` included, with `--trust=0` against the real modules at `50f909d63`; both leaves pass without a change ([result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833#issuecomment-8208601206)). This was a machine check, not a review of the proofs.
 
 The proofs were written by Claude (Anthropic, Opus 5.6), an AI. No person and no other model has reviewed them.
