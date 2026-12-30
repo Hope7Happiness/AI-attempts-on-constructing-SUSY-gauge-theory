@@ -49,7 +49,7 @@ python3 n1/research/chessboard_20261230/verify.py --objects DIR
 Result with Lean 4.19.0 against the DAG package at `c5a4c6e9d`:
 
 ```
-@@PASS@@
+PASS 115 modules compiled, 18 of them here; 11 theorems use only Classical.choice, Quot.sound, propext.
 ```
 
 This is a machine check, not a review of the proof. It does not say that the premises of the leaf hold.

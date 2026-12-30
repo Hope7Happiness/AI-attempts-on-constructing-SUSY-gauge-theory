@@ -13,7 +13,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 DAG, GAP = HERE.parent / "lattice_gap_dag_20261229", HERE.parent / "lattice_gap_statement_20261229"
-THEOREMS = "tiling_le_one word_le val_le mixed_le slabs_le chain_refine iterate contract op_le exists_split chessboard".split()
+THEOREMS = "tiling_le_one Setup.word_le val_le mixed_le slabs_le chain_refine iterate contract op_le exists_split chessboard".split()
 TYPES = {"∀ (P : LatticeGap.Programme) (E : LatticeDag.FieldNodes.Euclid P), LatticeDag.FieldNodes.Chessboard P E": "Board.chessboard"}
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
